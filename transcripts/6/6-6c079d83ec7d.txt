@@ -1,0 +1,2045 @@
+0:00:00.6 --> 0:00:05.4
+Well, hey there, freaks. It's your boy, Marty, here to introduce this week's sponsor. I'm
+
+0:00:05.4 --> 0:00:09.3
+not sure if you've heard of them yet. They've been around for a bit, though. The Cash App,
+
+0:00:09.5 --> 0:00:13.8
+this week's episode of Tales from the Crypt, is sponsored by The Cash App, the number one
+
+0:00:13.8 --> 0:00:18.1
+finance app in the app store for the last two years. You freaks already know the first
+
+0:00:18.5 --> 0:00:25.8
+P2P payments app to allow you freaks to buy Bitcoin, one of the best UX flows in the Bitcoin
+
+0:00:25.8 --> 0:00:31.8
+buying world in my opinion right now on top of this they have their boost program which allows
+
+0:00:31.8 --> 0:00:36.4
+you to get a boost card and that's tied up with a bunch of merchants you get your card you get
+
+0:00:36.4 --> 0:00:42.4
+your personalized signature on it and you go to places like whole foods taco bell chipotle your
+
+0:00:42.4 --> 0:00:46.8
+local coffee shop the list goes on i believe they added more merchants earlier this week i got a
+
+0:00:46.8 --> 0:00:52.3
+notification um you go there you use your boost card you get a little savings and you can use
+
+0:00:52.3 --> 0:00:57.8
+those savings stack some sats maybe one day they'll have sats back who knows so go to the uh
+
+0:00:57.8 --> 0:01:02.9
+app store the apple app store or the google play store today and download the cash app
+
+0:01:12.3 --> 0:01:18.3
+what is up freaks welcome back to tales from the crypt we're chugging along here on hell week in
+
+0:01:18.3 --> 0:01:25.8
+new york city blockchain week sitting down with a very special man uh a man of many skills open
+
+0:01:25.8 --> 0:01:33.3
+source uh software advocate uh creator of green address and now uh the chief architect at block
+
+0:01:33.3 --> 0:01:38.9
+stream i'd like to introduce you freaks to lawrence nahum hi welcome to the podcast i just butchered
+
+0:01:38.9 --> 0:01:44.5
+your name after you told me how to say thank you well pleasure to be here well it's a pleasure to
+
+0:01:44.5 --> 0:01:49.3
+have you I've been uh I was just fanboying I've been a big fan of Larry Bitcoin on Twitter for
+
+0:01:49.3 --> 0:01:53.9
+a while I've been putting out good information and it was uh it's been cool sitting here for
+
+0:01:53.9 --> 0:01:59.2
+the last five minutes hearing your story of how you came to Bitcoin uh let's jump into that so
+
+0:01:59.2 --> 0:02:03.1
+how did you find Bitcoin what were you doing before you found Bitcoin and sort of what drew
+
+0:02:03.1 --> 0:02:09.4
+your attention towards this right so my background is computer science um and um after I finished
+
+0:02:09.4 --> 0:02:15.7
+university i mostly worked in finance um otc electronic confirmations and that sort of thing
+
+0:02:16.4 --> 0:02:22.3
+um i think i heard of bitcoin uh maybe even in 2011 or beginning of 2012
+
+0:02:22.8 --> 0:02:29.8
+on slash dot and i sort of ignored it because uh it it sounded you know more better than
+
+0:02:30.9 --> 0:02:36.9
+uh you know overselling and uh most most comments on slash that were very negative
+
+0:02:36.9 --> 0:02:44.4
+but then at some point later um 2012 i heard about silk road and i was surprised that drug
+
+0:02:44.4 --> 0:02:48.8
+dealers would accept bitcoin because usually you know they like hard cash and so i started
+
+0:02:48.8 --> 0:02:53.2
+investigating bitcoin a little bit more i got i finally got to read the white paper and that
+
+0:02:53.2 --> 0:02:56.6
+made the whole difference once i read the white paper i was like okay i don't understand everything
+
+0:02:56.6 --> 0:03:02.8
+but i understand enough to know that this is truly different and it makes sense too and so
+
+0:03:02.8 --> 0:03:08.8
+So I started, you know, going down the rabbit hole of reading, reading more, reading more, reading more.
+
+0:03:10.7 --> 0:03:15.8
+And, you know, I know that key management is really a tough issue.
+
+0:03:16.3 --> 0:03:23.0
+And I know that it's trivial to get malware on your computer, whether it's a game or something else that you install.
+
+0:03:23.3 --> 0:03:28.8
+And so when I understood that you could do multisig on Bitcoin, I was really excited.
+
+0:03:28.8 --> 0:03:39.1
+And, you know, I thought, how can I take advantage of multi-sig, you know, to make a more secure wallet and maybe even offer more advanced functionality on top of it?
+
+0:03:39.9 --> 0:03:42.2
+And that's where Green Address comes from.
+
+0:03:42.6 --> 0:03:44.3
+The Green Address has been around for a while.
+
+0:03:44.7 --> 0:03:44.8
+Yeah.
+
+0:03:45.0 --> 0:03:50.4
+One of the first multi-sig solutions, or mass multi-sig solutions that's easy for people to use.
+
+0:03:50.7 --> 0:03:57.5
+So what was it about multi-sig solutions that lured you in specifically?
+
+0:03:57.5 --> 0:04:02.7
+Was it something about the clearing products you were working on before, or was it simply...
+
+0:04:02.7 --> 0:04:09.9
+Oh, the fact that I simply don't trust one single device, especially a generic computer, an online generic computer.
+
+0:04:10.4 --> 0:04:15.1
+And so I thought, you know, if I have two, then you really have to compromise both, which really makes it harder.
+
+0:04:15.9 --> 0:04:23.4
+Nowadays, I think, you know, it's, that's not the hard, you know, it's easier to just lose your coins than get hacked, to be honest.
+
+0:04:24.1 --> 0:04:30.6
+but at some point you know and and already today people get targeted uh and so you know the more
+
+0:04:30.6 --> 0:04:36.9
+security the better yeah no that's uh the five dollar wrench attack that's an existential fear
+
+0:04:36.9 --> 0:04:41.2
+that's on the top of every bitcoin bitcoiners mine but i do think losing your coins is probably
+
+0:04:41.2 --> 0:04:46.7
+more likely than yes especially for average end user right they forget where they wrote the piece
+
+0:04:46.7 --> 0:04:53.3
+of paper with their backup words and maybe they lose their device and uh you know yeah it's it's
+
+0:04:53.3 --> 0:04:56.0
+No, it's a sad story that we hear every soft time.
+
+0:04:56.2 --> 0:05:01.4
+I don't know if I want to live in a future where the world is just attacking Bitcoiners and trying to steal their money.
+
+0:05:03.9 --> 0:05:11.1
+I go back and forth at whether or not that dystopian LOP-centered future, OPSEC-centered future comes to be.
+
+0:05:11.4 --> 0:05:11.6
+I don't know.
+
+0:05:12.2 --> 0:05:12.9
+Do you have any thoughts on that?
+
+0:05:16.4 --> 0:05:19.0
+I mean, it's already happening today even without Bitcoin, right?
+
+0:05:19.0 --> 0:05:25.5
+like they try to get your credit card data they try to get uh maybe your username passwords and
+
+0:05:25.5 --> 0:05:30.3
+other information that's all done online right i'm talking about like the physical attacks
+
+0:05:31.5 --> 0:05:36.8
+sorry that's all done online though right mostly like credit cards sold on dark market right
+
+0:05:36.8 --> 0:05:40.6
+information sold in dark markets i'm talking about more like physical oh physical attacks on
+
+0:05:40.6 --> 0:05:48.6
+bitcoin yeah right yeah yeah well you shouldn't really disclose how much you have you shouldn't
+
+0:05:48.6 --> 0:05:57.9
+really um i don't know don't tell people you're on it yeah maybe um no it seems like to go on
+
+0:05:57.9 --> 0:06:02.4
+little tangents here so i saw you were hanging with a bitcoin sign guy last night i was what
+
+0:06:02.4 --> 0:06:11.4
+was that freak up to um i don't know i i changed the place like three times last night and i ended
+
+0:06:11.4 --> 0:06:16.9
+up in a place where he was there he's a really cool guy i really like him uh he's also fun and
+
+0:06:16.9 --> 0:06:22.1
+smart um yeah he was like let's take a picture and i'm like yeah let's do it it's a very
+
+0:06:22.1 --> 0:06:28.2
+intimidating picture it is it is he wanted the guns out then we got the guns out it's just like
+
+0:06:28.2 --> 0:06:34.0
+your your uh your avatar on twitter it's uh does not do your beard justice at all so seeing that
+
+0:06:34.0 --> 0:06:40.2
+picture i was like whoa i know that that picture is from um the bitcoin embassy in tel aviv um and
+
+0:06:40.2 --> 0:06:47.8
+behind me there's um there's a photocopy of um uh you know the the newspaper that ended up
+
+0:06:47.8 --> 0:06:52.6
+on the first block in the first block in the genesis block oh really yeah and so that that's
+
+0:06:52.6 --> 0:06:58.2
+why i have that picture there because i i love it i love to have that um i usually shave every
+
+0:06:58.2 --> 0:07:03.4
+couple of months it's just when it gets too long of shape i become a beard man myself yeah it's
+
+0:07:03.4 --> 0:07:09.6
+just easier yeah easier streaming it is more work than just trimming the whole thing yeah no it's
+
+0:07:10.1 --> 0:07:12.4
+a good way to signal like, hey, I'm at Bitcoin.
+
+0:07:12.5 --> 0:07:13.7
+I don't give a fuck what you think about me.
+
+0:07:14.4 --> 0:07:15.3
+There's some of that.
+
+0:07:17.1 --> 0:07:18.2
+So how did you
+
+0:07:18.2 --> 0:07:20.6
+start at Green Address? How did you come to work at Blockstream?
+
+0:07:20.9 --> 0:07:22.3
+Become the chief architect
+
+0:07:22.3 --> 0:07:23.1
+at Blockstream?
+
+0:07:23.4 --> 0:07:26.3
+It's a very interesting question.
+
+0:07:26.6 --> 0:07:27.1
+So I
+
+0:07:28.7 --> 0:07:30.4
+you know, the rabbit hole, it's not
+
+0:07:30.4 --> 0:07:31.8
+like it has an end.
+
+0:07:32.1 --> 0:07:33.9
+So starting Green Address was just
+
+0:07:33.9 --> 0:07:35.2
+a way for me to
+
+0:07:36.6 --> 0:07:37.8
+like in hindsight
+
+0:07:38.3 --> 0:07:45.7
+I was clueless when I started I knew enough to you know to do it but it
+
+0:07:45.7 --> 0:07:50.2
+wasn't done maybe the the perfect way the first time in fact the green address
+
+0:07:50.2 --> 0:07:54.1
+that you see today is fairly different to the the first iteration we were using
+
+0:07:54.1 --> 0:07:58.6
+bare multisig you know before p2sh was a thing mm-hmm but no wallet supported
+
+0:07:58.6 --> 0:08:02.0
+that you know format so that it was really hard to send into the wallet in
+
+0:08:02.0 --> 0:08:06.0
+first place you needed to use raw RPC and that sort of stuff that's not gonna
+
+0:08:06.0 --> 0:08:10.0
+be a very user-friendly wallet right and also i learned that you know you don't want to use
+
+0:08:10.0 --> 0:08:15.8
+reuse addresses and so uh bp32 just came out i was like okay we have to use bp32 so i rewrote
+
+0:08:15.8 --> 0:08:22.4
+it a couple times before it came out and uh it has been a continuous learning experience
+
+0:08:23.6 --> 0:08:29.8
+and at some point um i got you know really excited that uh you know the bookstream company was formed
+
+0:08:29.8 --> 0:08:34.2
+because uh the you know we're planning to work on very interesting things interesting tech
+
+0:08:35.3 --> 0:08:43.7
+I'm very interested in privacy and fungibility and the deal of you know confidentiality on
+
+0:08:43.7 --> 0:08:48.8
+train and making it harder for people to see what you're doing or how much you're spending
+
+0:08:48.8 --> 0:09:00.7
+I think it's great and so back then we there was a test sidechain called elements alpha and we
+
+0:09:00.7 --> 0:09:04.8
+decided to support that in green I think we were the only wallet at the time that
+
+0:09:04.8 --> 0:09:12.9
+supported that supported you know the sidechain tech with confidentiality on
+
+0:09:15.8 --> 0:09:22.3
+on our end-user wallet and we started talking because it was a you know a good
+
+0:09:22.3 --> 0:09:29.2
+marriage in a way because box you didn't have a wallet team and and I really
+
+0:09:29.2 --> 0:09:34.1
+wanted to work with uh with the people at blockstream uh people you know like adam or
+
+0:09:34.1 --> 0:09:40.7
+peter uh andrew and so on and so forth it seems like a ragtag group of all-stars you got there
+
+0:09:40.7 --> 0:09:47.7
+blockstream um the so blockstream green let's talk about the specifics of the wallet so it's
+
+0:09:47.7 --> 0:09:52.2
+a two of two multi-sig this um two of two and two of three and two of three if you want to
+
+0:09:52.2 --> 0:09:57.0
+initially or the default is two of two but you can create a two of three sub accounts which is
+
+0:09:57.0 --> 0:10:01.0
+separate and then you have two out of the three keys is block stream ever not
+
+0:10:01.0 --> 0:10:05.4
+gonna sign the second key sorry it's block stream ever not gonna sign the
+
+0:10:05.4 --> 0:10:09.4
+second yes what people yeah that's that's it well actually that's not true
+
+0:10:09.4 --> 0:10:13.3
+that we had that at the beginning the instant functionality but that was opt-in
+
+0:10:13.3 --> 0:10:19.7
+so we will co-sign it again if you didn't opt-in in the instant but we we
+
+0:10:19.7 --> 0:10:25.0
+deprecated the functionality actually because you know with lining and whatnot
+
+0:10:25.0 --> 0:10:29.5
+it's not as needed as it as I thought it was when when I created green address
+
+0:10:30.6 --> 0:10:33.9
+and so we will cosign as long as you provide the right to factor
+
+0:10:33.9 --> 0:10:37.5
+authentication and so on and so forth yeah and then you have the the time lock
+
+0:10:37.5 --> 0:10:40.8
+function as well too yeah can you describe that because that's a that's
+
+0:10:40.8 --> 0:10:46.1
+pretty cool creative way to set up this this wall structure yeah so basically
+
+0:10:46.1 --> 0:10:53.5
+we could we're actually changing it soon but let me explain what we do today all
+
+0:10:53.5 --> 0:11:01.3
+addresses that we generate are a multisig script p2sh multisig script of two of two and as soon
+
+0:11:01.3 --> 0:11:07.0
+as you either receive something from outside or maybe make some change make a transaction and
+
+0:11:07.0 --> 0:11:14.0
+have some change we send you an email with an encrypted email with the pre-signed transactions
+
+0:11:15.5 --> 0:11:21.9
+that at least sign our side of the transaction they're locked they have a time lock such that
+
+0:11:21.9 --> 0:11:26.8
+they can only be broadcasted assuming that the other party signs the user
+
+0:11:26.8 --> 0:11:32.1
+signs they can only be broadcasted after some time I think the default is or was
+
+0:11:32.1 --> 0:11:36.6
+90 days and so what happens is if you lose your two-factor the service
+
+0:11:36.6 --> 0:11:39.6
+disappears you take this pre-signed transaction you add your signature you
+
+0:11:39.6 --> 0:11:43.2
+wait a time lock and then you broadcast them yourselves and and those send to
+
+0:11:43.2 --> 0:11:47.2
+your single side of the key so at that point you are in full control I mean
+
+0:11:47.2 --> 0:11:51.6
+yeah you're always in full control it's just that you have the time lock no
+
+0:11:51.6 --> 0:11:56.3
+Yeah, that's the interesting thing about these wallets and products built on top of Bitcoin
+
+0:11:56.3 --> 0:11:59.7
+is you get sort of a range of optionality of how you want to engage.
+
+0:12:00.0 --> 0:12:03.5
+And again, it's all about trust models and trade-offs.
+
+0:12:03.7 --> 0:12:08.1
+And this is a very unique sort of trade-off I think you guys found at blockchain green and green address.
+
+0:12:09.0 --> 0:12:11.6
+Yeah, I think at the time was the best you could do.
+
+0:12:11.7 --> 0:12:13.6
+Nowadays, there's better options.
+
+0:12:13.9 --> 0:12:19.7
+You can use CSV, check sequence verify, so that you don't have the window of trust
+
+0:12:19.7 --> 0:12:22.3
+where you have to trust the server to send you those pre-signed transactions
+
+0:12:22.3 --> 0:12:25.2
+because if the server was to target you and not send you those,
+
+0:12:25.9 --> 0:12:27.7
+then you'll be on the hook.
+
+0:12:28.3 --> 0:12:34.6
+So with CSV, the addresses have the spendability option
+
+0:12:34.6 --> 0:12:39.5
+of the user on its own embedding the address.
+
+0:12:39.7 --> 0:12:44.8
+So your wallet, as it generates, it knows that if not now,
+
+0:12:45.0 --> 0:12:48.9
+later you'll be the only one being able to spend them on your own
+
+0:12:48.9 --> 0:12:57.5
+without any window where you could get attacked or targeted.
+
+0:12:57.8 --> 0:13:03.1
+And do you think if Schnorr signatures does get implemented at some point in the future
+
+0:13:03.1 --> 0:13:04.6
+it would make these schemes even more creative?
+
+0:13:05.3 --> 0:13:09.2
+It would be much better for Green once we have that.
+
+0:13:09.2 --> 0:13:13.4
+because then we can be on the chain.
+
+0:13:13.6 --> 0:13:19.2
+We will look exactly like a vanilla Bitcoin single-sig transaction.
+
+0:13:19.5 --> 0:13:22.5
+People wouldn't know that you have the multi-sig security,
+
+0:13:22.6 --> 0:13:24.0
+which means you're leaking less information.
+
+0:13:24.7 --> 0:13:28.1
+But also it's cheaper because, you know,
+
+0:13:29.8 --> 0:13:31.5
+you know the way it should not work.
+
+0:13:31.6 --> 0:13:36.2
+You can basically add signatures together
+
+0:13:36.2 --> 0:13:38.6
+and they wait as much as one.
+
+0:13:39.6 --> 0:13:47.9
+Yeah, so that sort of incentivizes people to engage in snore signatures and make Bitcoin a little bit more private at the protocol level.
+
+0:13:48.3 --> 0:13:57.6
+Exactly. Now, for us, because we want to use the CSV and maybe we want to hide some of these conditions when you don't use them, maybe we want to wait for Taproot as well.
+
+0:13:58.6 --> 0:14:02.6
+That's good. Thanks for providing a great segue into BipTaproot.
+
+0:14:02.6 --> 0:14:08.5
+um peter will obviously when you Peter Willa obviously when he dropped that two weeks ago um what are your thoughts on that
+
+0:14:08.5 --> 0:14:16.0
+particular proposal and its likelihood of getting uh merged well i don't see why not um i don't see
+
+0:14:16.0 --> 0:14:22.9
+the i don't see too much controversy there um obviously you never know and i didn't see any
+
+0:14:22.9 --> 0:14:29.4
+controversy with segwit to be honest so no true true yeah i didn't but uh but then i think the
+
+0:14:29.4 --> 0:14:35.3
+ecosystem is also very different from where we were when SegWit came out. And I
+
+0:14:35.3 --> 0:14:42.3
+think many more people than back then are keen on privacy and fungibility. So I
+
+0:14:43.0 --> 0:14:49.4
+think there's a strong push towards having, you know, these improvements added.
+
+0:14:49.7 --> 0:14:54.8
+If you were able to sort of design the soft fork in the way in which it gets
+
+0:14:54.8 --> 0:14:59.2
+merged how how would you sort of design the signaling for this for this upgrade
+
+0:15:00.6 --> 0:15:01.7
+I hate to put you on the spot.
+
+0:15:01.9 --> 0:15:03.4
+That's an interesting question.
+
+0:15:03.5 --> 0:15:11.4
+Well, I would do something like allow the miners to signal readiness in a window,
+
+0:15:11.5 --> 0:15:14.7
+say, I don't know, a year, six months, whatever it is. um and then um
+
+0:15:15.8 --> 0:15:21.8
+And then some sort of USF sort of activation after another six months.
+
+0:15:22.0 --> 0:15:24.4
+So if the miners are willing, it happens earlier.
+
+0:15:24.6 --> 0:15:27.5
+If they're not, it happens slightly later.
+
+0:15:27.9 --> 0:15:32.2
+my mind's a little fuzzy going back to this bit 91 and segue they'd signal that
+
+0:15:32.2 --> 0:15:36.5
+in the version bits or yeah well the version bits at the moment I think are
+
+0:15:36.5 --> 0:15:42.2
+a little bit abused miners are throwing in their stuff to grind you know the
+
+0:15:42.2 --> 0:15:46.9
+blocks I don't know if you notice but sometimes when you run bit concord you
+
+0:15:46.9 --> 0:15:51.7
+see the version number looks wrong or you know the last few blocks have such
+
+0:15:51.7 --> 0:15:58.5
+and such wrong version number i don't know i don't know you know what's gonna be used what's
+
+0:15:58.5 --> 0:16:05.2
+best but i think a mix you know more or less what we did with segway but defined from the one
+
+0:16:05.8 --> 0:16:12.5
+as opposed to you know yelling at the miners and i am uh i'm but a lowly podcaster
+
+0:16:12.5 --> 0:16:17.4
+and newsletter peddler but i've been saying that uh if biptap route in particular
+
+0:16:18.4 --> 0:16:19.9
+that proposal gets merged
+
+0:16:19.9 --> 0:16:21.5
+it seems to me at least, I don't know
+
+0:16:21.5 --> 0:16:22.2
+I'm dumb
+
+0:16:22.2 --> 0:16:23.0
+that
+
+0:16:25.5 --> 0:16:27.5
+Bitcoin is less replacing parts
+
+0:16:27.5 --> 0:16:29.5
+after that and more tightening screws
+
+0:16:29.5 --> 0:16:31.9
+like you're not replacing ECDSA with Schnorr
+
+0:16:33.0 --> 0:16:34.1
+adding Tabard, Groot
+
+0:16:34.1 --> 0:16:34.8
+and stuff like that
+
+0:16:34.8 --> 0:16:37.8
+is that a fair assumption do you think?
+
+0:16:38.4 --> 0:16:40.0
+well this is the last set of changes
+
+0:16:40.0 --> 0:16:41.3
+no not the last set of changes
+
+0:16:43.0 --> 0:16:43.9
+not sure
+
+0:16:43.9 --> 0:16:44.6
+maybe
+
+0:16:44.6 --> 0:16:45.2
+Maybe.
+
+0:16:45.7 --> 0:16:49.4
+I mean, the whole thing is built for extensibility, right?
+
+0:16:50.3 --> 0:16:55.3
+The scripts, the versions, I don't know.
+
+0:16:55.5 --> 0:16:58.1
+I mean, there's quite a few smart people.
+
+0:17:00.2 --> 0:17:09.4
+And, you know, there's also GraphRoot and there's a few other proposals that maybe can go in later after more people, you know, think more about them.
+
+0:17:10.7 --> 0:17:13.9
+Yeah, but GraphRoot's in the BipTapRoot proposal, right?
+
+0:17:14.6 --> 0:17:21.9
+i thought it was separate it's a separate thing yeah i'm wrong um no what are your what are your
+
+0:17:21.9 --> 0:17:28.3
+thoughts on ossification like uh on ossification that's another like i'm for it yeah i mean even
+
+0:17:28.3 --> 0:17:33.7
+if bitcoin was taken before segwith and locked there i'll still love bitcoin even if lining
+
+0:17:33.7 --> 0:17:40.6
+wasn't invented i still love bitcoin and uh and i still think that you know it's not like because
+
+0:17:40.6 --> 0:17:44.1
+we have lining that now we don't need to increase the block size that's regardless of lining
+
+0:17:44.8 --> 0:17:48.3
+You need to keep it down to a reasonable fashion
+
+0:17:48.3 --> 0:17:53.2
+so that it's relatively easy for people to synchronize and keep up
+
+0:17:53.2 --> 0:18:00.2
+and whatnot, regardless of the L2, L3 scaling layer solutions.
+
+0:18:00.7 --> 0:18:03.7
+Those are just ice on the cake.
+
+0:18:04.0 --> 0:18:05.5
+Right, just added benefits.
+
+0:18:05.8 --> 0:18:07.9
+Yeah, just added benefits that we're getting,
+
+0:18:08.2 --> 0:18:09.3
+and great that we have them.
+
+0:18:10.3 --> 0:18:13.5
+They're not a solution to everything either.
+
+0:18:14.3 --> 0:18:20.8
+yeah no that was uh actually interesting watching an interview that uh adam had earlier this week
+
+0:18:20.8 --> 0:18:25.0
+i forget what i think it might have been like to block tv and he was talking about how how traders
+
+0:18:25.0 --> 0:18:29.5
+sort of deprecate the use case of bitcoin at the protocol level by trading and and talking about
+
+0:18:29.5 --> 0:18:34.5
+how uh you can move certain use cases to layers like lightning and liquid in particular so just
+
+0:18:34.5 --> 0:18:42.8
+jumping to um liquid and how you guys are you're but have you been working on liquid outside the
+
+0:18:42.8 --> 0:18:49.7
+a little bit I mean I worked on it on on green side on the Explorer side I've
+
+0:18:49.7 --> 0:18:55.2
+been working on helping out with building the releases and testing the
+
+0:18:55.2 --> 0:19:02.1
+releases of you know liquid is based on Bitcoin core we recently rebased a
+
+0:19:02.1 --> 0:19:07.7
+recent version and we recently had the support for the QT wallet so the GUI
+
+0:19:07.7 --> 0:19:12.7
+from Bitcoin core and there was quite a bit of effort in you know testing it and
+
+0:19:12.7 --> 0:19:18.9
+uh making sure that it has all the features needed to you know visualize the issued assets
+
+0:19:18.9 --> 0:19:26.8
+and so on and so forth um i've also built a couple of tools on top of liquid um i did
+
+0:19:27.7 --> 0:19:30.9
+the bridges for liquid liquid is a federation so it's not like
+
+0:19:30.9 --> 0:19:37.7
+it's a entirely peer-to-peer network where where people can come in and live like in bitcoin right
+
+0:19:37.7 --> 0:19:42.0
+When there is no known set of participants or whatever.
+
+0:19:42.8 --> 0:19:46.7
+So Liquid is a federation and I basically created some bridges
+
+0:19:46.7 --> 0:19:51.6
+so that anyone can connect to the network, not just a federation member.
+
+0:19:52.1 --> 0:19:53.5
+So I worked a little bit on that.
+
+0:19:54.7 --> 0:19:55.5
+And the Explorer.
+
+0:19:56.0 --> 0:20:00.2
+The Explorer has Bitcoin support, Desnet support, and Liquid support.
+
+0:20:01.6 --> 0:20:04.9
+And I must say I learned a ton about Liquid in the last year.
+
+0:20:04.9 --> 0:20:09.1
+So how does Liquid leverage the assurances of Bitcoin at the protocol level
+
+0:20:09.1 --> 0:20:13.9
+and what sort of new functionalities does it allow for people using that sidechain?
+
+0:20:17.4 --> 0:20:26.5
+Well, I can say the main features are pretty much confidential transaction, confidential assets.
+
+0:20:26.7 --> 0:20:27.7
+What does that mean?
+
+0:20:27.8 --> 0:20:34.1
+That means that when you send a transaction, only the sender and the recipient can see the amounts.
+
+0:20:35.6 --> 0:20:40.1
+and maybe some auditor if you choose auditory features to you know to disclose to them you know your
+
+0:20:40.1 --> 0:20:46.0
+blinding keys or information such that they can you know decrypt the data and
+
+0:20:46.0 --> 0:20:50.7
+verify for themselves now that the chain enforces that you know the you're not
+
+0:20:50.7 --> 0:20:59.4
+inflating or creating bitcoins out of nowhere and and the team went you know a
+
+0:20:59.4 --> 0:21:06.4
+step ahead and also the confidential assets so that that's to say that it's
+
+0:21:06.4 --> 0:21:10.9
+almost like the amount but it's for the asset type so now you don't know how
+
+0:21:10.9 --> 0:21:17.7
+much I'm sending and of what only the send and receiver know and and auditors
+
+0:21:17.7 --> 0:21:22.3
+if if there are any if you choose to you know give them the opportunity to
+
+0:21:22.3 --> 0:21:32.5
+to verify um confidentiality is uh um you know i think is very important and it's good for traders
+
+0:21:32.5 --> 0:21:38.7
+as well it uh it helps in preventing things like front running you know there's um every so often
+
+0:21:38.7 --> 0:21:44.3
+there's people go on reddit and twitter oh i saw so many bitcoins move to bitfinex so many bitcoins
+
+0:21:44.3 --> 0:21:49.9
+move to coinbase so many so someone is about to dump them and and now i already have coins on the
+
+0:21:49.9 --> 0:21:54.6
+exchange and i know the exchange is going to take three comps or six comps or whatever before the
+
+0:21:54.6 --> 0:22:00.3
+crazy guy so i'm going to act before he does and front run him or something like that with liquid
+
+0:22:00.3 --> 0:22:03.3
+it's going to be a little bit harder because you don't know what i sent and how much i sent
+
+0:22:03.3 --> 0:22:10.0
+and so uh you you can't use that data yeah the whale report bot is helping people front run these
+
+0:22:10.0 --> 0:22:17.9
+whales uh yeah all over the internet and it's uh it's crazy watching this stuff evolve and become
+
+0:22:17.9 --> 0:22:22.4
+more sophisticated over time because bitcoin is like an expanding universe that we discover like
+
+0:22:22.4 --> 0:22:28.6
+the limits of as more blocks are produced and more people are using it and uh sort of figuring out
+
+0:22:28.6 --> 0:22:35.5
+these pain points and and finding unique solutions creative solutions to these it's uh it's been
+
+0:22:35.5 --> 0:22:41.4
+crazy to watch how how creative number one people are getting on top of this uh yeah and so do you
+
+0:22:41.4 --> 0:22:46.2
+think uh this is only the beginning of the creativity that we can we can uh sort of leverage
+
+0:22:46.2 --> 0:22:53.5
+on top of bitcoin i think so yeah i mean the it is just the beginning right we're
+
+0:22:54.6 --> 0:23:02.2
+i i cannot really say with precision but i feel like um you know when google just came out and
+
+0:23:02.2 --> 0:23:08.6
+we were all using alta vista and whatnot i was so young yeah yeah right uh this is where i feel
+
+0:23:08.6 --> 0:23:14.4
+like maybe we're even earlier than that i'm not sure like comparatively i remember aol kids that
+
+0:23:14.4 --> 0:23:20.3
+was like my first uh my first internet you remember hasta la vista hasta la vista no it's
+
+0:23:20.3 --> 0:23:27.4
+a um a search engine for crux for applications oh like you know to piracy and stuff okay yeah
+
+0:23:27.4 --> 0:23:31.9
+i was probably too i was probably pirating rugrats episodes or something like that back in the day
+
+0:23:32.9 --> 0:23:39.6
+um you are uh you're a man of uh many talents you co-host a podcast a reckless review with duty
+
+0:23:39.6 --> 0:23:43.9
+yeah that's been fun fun to uh watch you guys put that you're putting it out what every two weeks
+
+0:23:43.9 --> 0:23:50.7
+Every two weeks. Well, we're not very professional, and we're not very good at keeping the schedule.
+
+0:23:52.6 --> 0:23:57.1
+And especially recently, I've been very busy, so it's been very hard to find the time we were both good.
+
+0:23:57.5 --> 0:24:00.6
+Plus, I have two kids, one on the way, two dogs.
+
+0:24:00.9 --> 0:24:01.2
+Congrats.
+
+0:24:01.7 --> 0:24:03.7
+So it's very hard to find time.
+
+0:24:04.0 --> 0:24:04.6
+Right here.
+
+0:24:07.0 --> 0:24:10.9
+You and Udi are also working on something very cool, AB Core.
+
+0:24:11.4 --> 0:24:11.6
+Yep.
+
+0:24:11.6 --> 0:24:18.8
+which allows you to run a bitcoin full node on android devices and thank you for for working
+
+0:24:18.8 --> 0:24:23.6
+on this this is something that uh we always say decentralization is ideal that we strive for and
+
+0:24:23.6 --> 0:24:29.3
+i think things like this uh help us get closer to that ideal so what uh what was sort of obviously
+
+0:24:29.3 --> 0:24:34.8
+we want more people to run full nodes why did you decide android devices and why why did you
+
+0:24:34.8 --> 0:24:42.0
+would attack this problem no it it went kind of backwards someone gave me an under tv for christmas
+
+0:24:42.0 --> 0:24:49.3
+i i i'm like i'm i have no use for i don't watch tv so i'm gonna install linux on it i did but then
+
+0:24:49.3 --> 0:24:54.3
+it didn't really work well because of binary drivers wi-fi so i had okay i have to go back
+
+0:24:54.3 --> 0:25:00.3
+to android to have the network working because on linux i can run bitcoin core like no problem
+
+0:25:00.3 --> 0:25:05.5
+as arm binaries no issues and 100 is linux but it's a bit different it's it's
+
+0:25:05.5 --> 0:25:09.3
+not it's not your average Linux distribution it's a specialized Linux
+
+0:25:09.3 --> 0:25:14.1
+distribution it has a different C library Linux usually uses glibc
+
+0:25:15.3 --> 0:25:22.3
+under uses bionic or ulipsy so there's a few differences enough to make it
+
+0:25:22.3 --> 0:25:28.8
+complex to run software on both inter exchangeably and so I stole under it
+
+0:25:28.8 --> 0:25:33.0
+again and I was like okay but I want this thing to be useful in a way or
+
+0:25:33.0 --> 0:25:39.6
+another to run my full node so I'm gonna have to to get you know the the arm
+
+0:25:39.6 --> 0:25:42.9
+Bitcoin core binaries bitcoin core banner is running on this thing so the first thing I did was a
+
+0:25:42.9 --> 0:25:47.9
+really really hacky this was three years ago actually yeah yeah it's really
+
+0:25:47.9 --> 0:25:53.4
+hacky I was actually taking the banners from the Arch Linux repositories and
+
+0:25:53.4 --> 0:25:58.1
+Debian Linux repositories and downloading those plus all the
+
+0:25:58.1 --> 0:26:03.2
+dependencies of those banners so like hundreds and hundreds of megs put dumping them in a directory
+
+0:26:03.2 --> 0:26:11.1
+and i don't know if you're familiar with ch roots um but it's basically like you you can fake that
+
+0:26:11.1 --> 0:26:16.8
+you're inside a linux operating system okay inside a linux operating system by just saying
+
+0:26:16.8 --> 0:26:25.5
+this directory is like my root assume that that's like a new computer and so um that kind of worked
+
+0:26:25.5 --> 0:26:32.6
+it was really really hacky kind of worked but um it uh it broke um um dns peering so when um
+
+0:26:33.3 --> 0:26:38.5
+when your node starts the first time it connects to some dns seed servers they will tell him um
+
+0:26:38.5 --> 0:26:44.5
+you know here's some ips and some nodes that you can use to um you know to synchronize the
+
+0:26:44.5 --> 0:26:48.5
+blockchain and whatnot and there's a bunch of volunteers running them plus there's some hard
+
+0:26:48.5 --> 0:26:56.3
+coded notes uh fallback uh are coded notes in the client um and so the it was hockey the dns
+
+0:26:56.3 --> 0:27:02.1
+part wasn't working so it was always going to use the fallback notes and uh and it was crashing on
+
+0:27:02.1 --> 0:27:06.8
+some variety of samsung and lg because i put it out almost immediately i did it in a weekend
+
+0:27:06.8 --> 0:27:12.2
+put it out almost immediately uh it was very bad at the beginning it used to crash all the time
+
+0:27:13.6 --> 0:27:18.3
+and that should be expected right yeah kind of but then i took a completely different approach
+
+0:27:18.3 --> 0:27:20.6
+I looked at how others were, like Orbot.
+
+0:27:20.8 --> 0:27:23.4
+How are they running Tor properly on Android?
+
+0:27:24.7 --> 0:27:27.9
+There's another project called, I think, Debian CH Root.
+
+0:27:28.2 --> 0:27:32.0
+How are they running a vanilla Debian distribution on Android?
+
+0:27:32.5 --> 0:27:33.7
+So I kind of reversed.
+
+0:27:34.4 --> 0:27:37.0
+It wasn't really reverse engineering because it's all open source.
+
+0:27:37.4 --> 0:27:39.3
+But I had a look at that.
+
+0:27:40.2 --> 0:27:41.7
+And I took a different approach.
+
+0:27:41.8 --> 0:27:44.1
+Instead of downloading binaries from the Linux distribution,
+
+0:27:44.2 --> 0:27:47.6
+I built them myself with the Android native development toolkit,
+
+0:27:47.6 --> 0:27:56.2
+also called ndk and that was a mission i had to uh actually um patch a lot bitcoin core and every
+
+0:27:56.2 --> 0:28:02.5
+time i did this i i would do a pr to core to bring my patch up stream so the next time there's a new
+
+0:28:02.5 --> 0:28:10.4
+release of core i wouldn't have to patch it again and slowly um with a lot of help from uh wumpus
+
+0:28:10.4 --> 0:28:16.9
+Vladimir but also others you know I started upstream in some of these
+
+0:28:16.9 --> 0:28:22.3
+changes and now the diff is minimal it's basically configuration and we have a
+
+0:28:22.3 --> 0:28:27.7
+very tiny binaries three mags and now we even added the tor support I saw that
+
+0:28:29.1 --> 0:28:34.2
+yeah would he would you contribute a couple of PRs recently and really good
+
+0:28:34.2 --> 0:28:38.4
+because I made it runnable on some other devices that wasn't runnable on before
+
+0:28:39.2 --> 0:28:42.7
+and so i took the opportunity to say hey do you want to help more you want to be the co-mentainer
+
+0:28:42.7 --> 0:28:50.0
+why not you know help me i don't have enough time no that's uh so talking about the the latest
+
+0:28:50.0 --> 0:28:58.0
+update uh you have tour and then you leverage luke jr's new bitcoin p2p links yeah it's uh
+
+0:28:58.0 --> 0:29:03.7
+url format i i had that idea three two two years and a half ago three years ago i had an issue on
+
+0:29:03.7 --> 0:29:11.1
+maybe core to create this QR code thing but I didn't really you know investigate
+
+0:29:11.1 --> 0:29:15.7
+until recently and actually what triggered me was was Luke with that
+
+0:29:15.7 --> 0:29:20.8
+thing I was like okay he's doing it it's what I want to do for a long time so can
+
+0:29:20.8 --> 0:29:29.7
+we describe this to the freaks out there yes sorry so this is a URI format you
+
+0:29:29.7 --> 0:29:37.0
+know like you can have HTTP or Bitcoin column like you have for addresses with
+
+0:29:37.0 --> 0:29:48.3
+21 links basically it's a URI handle that you can use to give to software
+
+0:29:48.3 --> 0:29:54.5
+that needs to connect to a full node you know the address and port and it works
+
+0:29:54.5 --> 0:30:00.2
+with you know clearnet as well as a tor onion and so you
+
+0:30:00.2 --> 0:30:03.2
+You put that link into a QR code and then you can have a wallet, scan it.
+
+0:30:03.5 --> 0:30:11.7
+And, you know, rather than talking to random peers on the internet, rather than talking to a server, you can talk to your own full node at home.
+
+0:30:11.8 --> 0:30:17.2
+And what's cool about Tor is that, with Onion especially, it allows you to not pass through.
+
+0:30:17.4 --> 0:30:24.9
+It allows you to, even if you don't open the ports on your router, it allows you to make your node reachable by you.
+
+0:30:25.2 --> 0:30:25.8
+Oh, really?
+
+0:30:26.0 --> 0:30:26.6
+Yeah, it does.
+
+0:30:27.5 --> 0:30:31.1
+Because that's the big UX problem with Tor, right,
+
+0:30:31.2 --> 0:30:32.0
+is opening your ports.
+
+0:30:32.5 --> 0:30:34.2
+You mean with Bitcoin, not with Tor?
+
+0:30:35.0 --> 0:30:36.9
+Well, I think it's harder, well, for both, right?
+
+0:30:37.0 --> 0:30:38.8
+With Bitcoin, you want to open up your 833 ports
+
+0:30:38.8 --> 0:30:41.7
+so other people can pull the blocks from your node.
+
+0:30:42.0 --> 0:30:44.3
+With Tor, too, isn't like another UX similar thing?
+
+0:30:44.6 --> 0:30:46.2
+With Tor, you only need to open the port
+
+0:30:46.2 --> 0:30:47.4
+if you want to be a relay node
+
+0:30:47.4 --> 0:30:48.6
+or if you want to be an exit node.
+
+0:30:48.7 --> 0:30:48.9
+Yes.
+
+0:30:49.1 --> 0:30:49.9
+Otherwise, you don't.
+
+0:30:50.3 --> 0:30:51.0
+Would you want to be?
+
+0:30:51.4 --> 0:30:52.4
+So that's another thing.
+
+0:30:52.5 --> 0:30:53.2
+Like, Bitcoin's going to be YouTube.
+
+0:30:53.2 --> 0:30:53.8
+Well, you should, right?
+
+0:30:53.8 --> 0:30:58.9
+Like in the tour network um can can can do it somehow right um the Tor network can do with some help, right?
+
+0:31:00.1 --> 0:31:01.5
+We shouldn't be just leeching.
+
+0:31:01.9 --> 0:31:05.6
+I think Pierre, I never pronounced his surname right, Rochard? for sure yeah right
+
+0:31:05.8 --> 0:31:06.4
+Rochard, yeah.
+
+0:31:06.5 --> 0:31:06.7
+Right.
+
+0:31:07.7 --> 0:31:08.8
+He's very keen as well.
+
+0:31:08.8 --> 0:31:09.3
+I think that's right.
+
+0:31:09.4 --> 0:31:10.1
+You know I'm bad with last name.
+
+0:31:10.7 --> 0:31:11.1
+Yeah.
+
+0:31:12.4 --> 0:31:16.7
+I think he's the first one to say we really should, you know,
+
+0:31:16.9 --> 0:31:22.0
+it's good to open up all these Tor Onion firewall bypass nodes,
+
+0:31:22.0 --> 0:31:29.9
+but ultimately we're relying on relay nodes on tor relay nodes and uh you know we need to create
+
+0:31:29.9 --> 0:31:35.0
+more of those if we want this to work yeah exactly it's something matt odell and i've been preaching
+
+0:31:35.0 --> 0:31:39.2
+on rabbit hole recap is we're going to be leeching off this network pretty pretty heavily it seems
+
+0:31:39.2 --> 0:31:47.0
+as tor we we put our noddle node behind tor uh recently and um that is something as bitcoiners
+
+0:31:47.0 --> 0:31:51.1
+running full nodes we should probably run tor relay nodes as well yeah you should i think you
+
+0:31:51.6 --> 0:31:56.0
+Unless maybe you're in one of those places where, you know,
+
+0:31:56.1 --> 0:32:00.0
+maybe it goes against your safety or it's illegal or so on and so forth.
+
+0:32:00.1 --> 0:32:02.4
+Maybe you want to avoid that.
+
+0:32:03.0 --> 0:32:03.9
+Yeah, yeah.
+
+0:32:04.9 --> 0:32:08.5
+So there's a variant of this protocol that I would like to do.
+
+0:32:09.0 --> 0:32:10.0
+Let's jump into it.
+
+0:32:10.6 --> 0:32:11.2
+Excuse me?
+
+0:32:11.2 --> 0:32:11.9
+Let's jump into it.
+
+0:32:12.1 --> 0:32:12.3
+Yeah.
+
+0:32:12.3 --> 0:32:22.4
+So this thing I just described, it really only works with full nodes that are not pruned
+
+0:32:24.2 --> 0:32:30.5
+because a pruned node won't have the information that you seek unless you told it to watch
+
+0:32:30.5 --> 0:32:34.5
+for it in advance ahead of pruning.
+
+0:32:36.0 --> 0:32:42.2
+so what i think we should also have is uh one of this uh you know this is called bitcoin dash
+
+0:32:42.2 --> 0:32:50.6
+peer-to-peer the the protocol that luke um created uh i think we should also have a bitcoin dash
+
+0:32:50.6 --> 0:32:57.2
+rpc now there's a lot of debate um you know in the space about oh don't expose the rpc on the
+
+0:32:57.2 --> 0:33:02.1
+internet that's terrible and i completely agree however at the moment there's no way to have a
+
+0:33:02.1 --> 0:33:09.0
+prune node that you can connect to remotely and also tell you what to watch for because you cannot
+
+0:33:09.0 --> 0:33:15.5
+do that through the peer-to-peer port now if you use something like onion v3 you can have
+
+0:33:16.2 --> 0:33:21.7
+encryption authentication so on and so forth so you can actually protect the rpc beyond the rpc
+
+0:33:21.7 --> 0:33:26.2
+user password because keep in mind that rpc is all in clear text so even if you have a password
+
+0:33:26.2 --> 0:33:31.2
+If someone has your Wi-Fi or your ASP, they can get it.
+
+0:33:31.7 --> 0:33:34.3
+With the Tor V3 Onion addresses, they cannot.
+
+0:33:34.7 --> 0:33:36.6
+So then you have two layers of protection.
+
+0:33:36.8 --> 0:33:38.9
+It's the Onion encryption and then also the password.
+
+0:33:40.9 --> 0:33:46.0
+And so that way you could have a very lightweight wallet on the go.
+
+0:33:47.1 --> 0:33:50.8
+And even multiple people around the world using the same server,
+
+0:33:50.9 --> 0:33:54.6
+like say one family or a business, they can use OneNote at home.
+
+0:33:54.6 --> 0:33:56.4
+and then they all connect to it,
+
+0:33:56.5 --> 0:33:58.9
+they tell you what to watch for, forward.
+
+0:34:00.0 --> 0:34:01.9
+And whenever they need to spend
+
+0:34:01.9 --> 0:34:03.8
+or verify that they received something,
+
+0:34:04.1 --> 0:34:05.4
+they query the RPC
+
+0:34:05.4 --> 0:34:10.6
+and they do so in an authenticated, encrypted, safe way.
+
+0:34:11.8 --> 0:34:15.0
+Is that the future of Bitcoin decentralization
+
+0:34:15.0 --> 0:34:18.4
+that you envision is having a smart member of the family
+
+0:34:18.4 --> 0:34:19.6
+maintain the node,
+
+0:34:20.1 --> 0:34:21.6
+having everybody else connect to it?
+
+0:34:22.6 --> 0:34:23.9
+I think that's a good question
+
+0:34:23.9 --> 0:34:28.5
+because um obviously ab core is like a project that's working to to get a full node in a lot
+
+0:34:28.5 --> 0:34:33.2
+of people's hands it seems like this is something that uh that you're passionate about yeah i
+
+0:34:33.2 --> 0:34:38.7
+envision people running their own full node at home um i don't think they need to run more than
+
+0:34:38.7 --> 0:34:45.3
+one unless they don't trust the their family which is you know fair enough possible um
+
+0:34:47.8 --> 0:34:54.9
+and you know we need we need to make it simpler but so what they really like
+
+0:34:54.9 --> 0:35:00.2
+about the ab core is that under it's so so available right there's a everyone
+
+0:35:00.2 --> 0:35:05.8
+has at least an old mobile with Android and they're fairly powerful like most
+
+0:35:05.8 --> 0:35:08.8
+mobiles are more powerful than a Raspberry Pi and there's people running
+
+0:35:08.8 --> 0:35:15.1
+northern Raspberry Pis right so you know it's a cheap easy convenient way and
+
+0:35:15.1 --> 0:35:19.2
+also it's harder to target you because there's you know a guy running and buying
+
+0:35:19.2 --> 0:35:24.2
+an Android phone or an Android tablet or an Android TV it's unlikely to be that
+
+0:35:24.2 --> 0:35:33.7
+he's buying it to run a big or you know all ten of us but someone buying full
+
+0:35:33.7 --> 0:35:38.0
+note whether it's a castle or another or not well it could be a little bit more
+
+0:35:38.0 --> 0:35:42.1
+targeted because I'm buying this for you know Bitcoin purposes and so you know
+
+0:35:42.1 --> 0:35:47.7
+you know you could put pet software on it or and so on and so forth now there's an argument that
+
+0:35:47.7 --> 0:35:51.7
+goes for well if you're shipping hardware and i'm trusting you and i'm trusting your hardware anyway
+
+0:35:51.7 --> 0:35:56.6
+then you may as well send it pre-synced i think casa does that casa does that yep i don't know
+
+0:35:56.6 --> 0:36:01.7
+if anyone else does that um and you you heard about samsung's coming about to do it right
+
+0:36:03.1 --> 0:36:08.2
+samsung samsung with their new htc no wait wait htc is a company samsung is another company oh
+
+0:36:08.2 --> 0:36:10.0
+HTC, I'm sorry, I'm getting confused.
+
+0:36:10.2 --> 0:36:12.6
+No, no, yes, but HTC is doing AB Core.
+
+0:36:13.2 --> 0:36:14.1
+They're using AB Core?
+
+0:36:14.2 --> 0:36:15.2
+Yes, that's what I was going to ask you.
+
+0:36:15.3 --> 0:36:16.8
+We've been talking last week.
+
+0:36:17.2 --> 0:36:18.1
+Congrats on that, man.
+
+0:36:19.1 --> 0:36:21.0
+It's over, sorry, they don't need to ask permission.
+
+0:36:21.2 --> 0:36:22.3
+They just take it.
+
+0:36:22.8 --> 0:36:26.3
+But they were nice enough to get in touch and chat
+
+0:36:26.3 --> 0:36:28.7
+and discuss the pros and cons,
+
+0:36:28.8 --> 0:36:31.2
+how can we make this better, improve.
+
+0:36:31.5 --> 0:36:33.2
+And the device is kind of powerful.
+
+0:36:33.5 --> 0:36:35.0
+It has six gigs of RAM.
+
+0:36:35.6 --> 0:36:41.3
+it's uh you know that's six times more than a raspberry pi as far as i recall so it's a it's
+
+0:36:41.3 --> 0:36:47.5
+quite a bit of a beast of a beast and yeah they were asking about prune mode they were asking
+
+0:36:47.5 --> 0:36:52.1
+whether it makes sense to pre-sync it or not they were asking whether we should use the internal
+
+0:36:52.1 --> 0:36:59.4
+flash or the sd card and the trade-offs and how can we make it not drain the battery but keep it
+
+0:36:59.4 --> 0:37:05.1
+on 24 7 it's nice to see they're asking these questions yeah yeah they're smart they're smart
+
+0:37:05.1 --> 0:37:09.3
+they're asking the right questions and they're learning fast they actually left me one of the
+
+0:37:09.3 --> 0:37:14.8
+devices so that i can help them tune it and they're they're going to pre-sync it first right
+
+0:37:15.3 --> 0:37:19.5
+sorry they're going to pre-sync it first i'm not sure i'm not sure what they're going to do in the
+
+0:37:19.5 --> 0:37:28.0
+end we're um i mean even if they pre-sync it uh the to catch up to the tip yes and you could
+
+0:37:28.0 --> 0:37:33.1
+always go okay i'm i want to do it from scratch but you know you're trusting the hardware if they
+
+0:37:33.1 --> 0:37:37.6
+really wanted to to do something to you maybe they could have hidden in a you know in a boot
+
+0:37:37.6 --> 0:37:45.8
+rom or something that and and you know i don't know yeah it's um it's crazy like again we're
+
+0:37:45.8 --> 0:37:51.7
+talking about still the early days but it feels like this year in particular like a lot of good
+
+0:37:51.7 --> 0:38:01.2
+news is happening from the uh sort of incumbent industrial economy like uh htc square uh fidelity
+
+0:38:01.2 --> 0:38:07.1
+getting in it seems like bitcoin's reaching a level of legitimacy in the eyes of uh the normies
+
+0:38:07.1 --> 0:38:13.6
+if you will yeah so about the qr code and the bitcoin peer-to-peer link um i added to a bitcoin
+
+0:38:13.6 --> 0:38:18.5
+but at the same time i added to green so now you can scan that qr code on green and link it to your
+
+0:38:18.5 --> 0:38:25.2
+full node and so the way we use that with green it's uh it's not um you still connect to our server
+
+0:38:25.2 --> 0:38:32.3
+because we have the multi-sig stuff and there's no way around that but um uh we basically check
+
+0:38:32.3 --> 0:38:37.2
+that the server is not lying so the the balance you see there it's green rest is not telling you
+
+0:38:37.2 --> 0:38:42.4
+rubbish it's it's actually yours then you check it by by talking to your own full node but what
+
+0:38:42.4 --> 0:38:47.7
+i'm actually doing in the background as well is i'm working on single sig for green and so that
+
+0:38:47.7 --> 0:38:53.4
+will rely on uh you know a full node somewhere and then that could either be ab core or it can
+
+0:38:53.4 --> 0:38:58.9
+be something else it could even be on the same device and uh and you know that means you basically
+
+0:38:58.9 --> 0:39:05.8
+have um a front end to bitcoin core but for android which is kind of cool it's crazy because
+
+0:39:05.8 --> 0:39:11.4
+um yeah it's we can basically use an entire set of gui for green but instead of using our servers
+
+0:39:11.4 --> 0:39:18.0
+just just only talk to your own full note that's it what type of use cases do you think this opens
+
+0:39:18.0 --> 0:39:25.3
+opens up um because obviously it frees people up from having to be well as i told you earlier i
+
+0:39:25.3 --> 0:39:30.9
+i like privacy i like privacy i like various things but also like security and so that's
+
+0:39:30.9 --> 0:39:37.4
+why multi-seek was my first um thing but uh we had tons of people that also want other options
+
+0:39:37.9 --> 0:39:42.1
+So I always hit behind, well, I want a generic multi-sig.
+
+0:39:42.4 --> 0:39:43.8
+I wasn't really hiding behind it.
+
+0:39:43.9 --> 0:39:45.6
+It's just that it takes time to do it properly.
+
+0:39:45.8 --> 0:39:49.0
+And by generic multi-sig, I mean you want single-sig, you go single-sig.
+
+0:39:49.1 --> 0:39:55.7
+You want N of M with the N are a variable, and it's not fixed like it is right now with 2 of 2 and 2 of 3 only.
+
+0:39:56.2 --> 0:39:57.8
+So I wanted that originally.
+
+0:39:58.4 --> 0:40:05.0
+But it turns out that doing single-sig was a weekend project, and it's not done, but it's very close.
+
+0:40:05.2 --> 0:40:06.0
+Just a weekend project?
+
+0:40:06.6 --> 0:40:07.7
+Maybe three days.
+
+0:40:10.2 --> 0:40:11.6
+So are you testing it out right now?
+
+0:40:11.8 --> 0:40:12.8
+We're testing it, yes.
+
+0:40:15.5 --> 0:40:18.7
+As you know, I like to do things iteratively.
+
+0:40:19.2 --> 0:40:20.6
+So the first, that was a little bit of a hack.
+
+0:40:20.8 --> 0:40:23.5
+I'm using Bitcoin Core's wallet and just using the RPC.
+
+0:40:24.6 --> 0:40:25.5
+And that works well.
+
+0:40:25.7 --> 0:40:28.7
+But I actually want the key management to happen in the mobile wallet,
+
+0:40:28.9 --> 0:40:30.4
+not in the remote node.
+
+0:40:31.4 --> 0:40:33.2
+That was just a test to prove that things worked.
+
+0:40:35.0 --> 0:40:39.4
+um yeah because i want to use mnemonics and bip 39 i don't want to use you know bitcoin
+
+0:40:39.4 --> 0:40:45.1
+core doesn't use that it uses uh hex seeds or wallet dot that you know and that's not as
+
+0:40:45.1 --> 0:40:51.2
+convenient for backup purposes i like the you know 24 words yeah now i do as well it's very easy
+
+0:40:51.2 --> 0:40:57.6
+it's very normie friendly as well yeah um so i like that you said that uh your building is like
+
+0:40:57.6 --> 0:41:01.9
+an iterative process i'm a big fan of baptism by fire as well i'm just sort of jumping into the
+
+0:41:01.9 --> 0:41:07.2
+fray and and start building stuff so obviously there's more tension around bitcoin that's getting
+
+0:41:07.2 --> 0:41:11.4
+more attention from developers in particular do you have like any advice to somebody approaching
+
+0:41:11.4 --> 0:41:18.0
+bitcoin development uh or building tools on top of bitcoin uh it could be daunting for some people
+
+0:41:18.0 --> 0:41:26.8
+but as somebody's been building for years um imposter syndrome we all have it uh and uh you
+
+0:41:26.8 --> 0:41:28.0
+You know, you just got to start somewhere.
+
+0:41:28.2 --> 0:41:35.3
+So I think my first PR was removing a single white space from a read me in Bitcoin core.
+
+0:41:35.5 --> 0:41:37.4
+And someone said, what the hell are you doing?
+
+0:41:37.7 --> 0:41:38.6
+What is this PR?
+
+0:41:38.7 --> 0:41:39.4
+You're wasting your time.
+
+0:41:40.2 --> 0:41:41.4
+Like, come on.
+
+0:41:42.8 --> 0:41:43.8
+That was my first one.
+
+0:41:43.9 --> 0:41:44.5
+It's a baby step.
+
+0:41:44.7 --> 0:41:45.4
+Yeah, baby steps.
+
+0:41:48.2 --> 0:41:53.8
+And in general, you have to really read a lot and know that there's someone better than you out there always.
+
+0:41:54.3 --> 0:41:56.2
+So what are your sources for reading?
+
+0:41:56.4 --> 0:41:56.9
+Are you going to?
+
+0:41:57.6 --> 0:41:58.8
+Well, I love Optech.
+
+0:41:59.1 --> 0:42:01.1
+So that's relatively new, right?
+
+0:42:01.2 --> 0:42:03.5
+It has been out for a year now.
+
+0:42:04.3 --> 0:42:05.9
+Issue 47 went out yesterday.
+
+0:42:06.1 --> 0:42:07.9
+So a year and five weeks.
+
+0:42:08.3 --> 0:42:08.6
+Right.
+
+0:42:08.8 --> 0:42:09.3
+Right.
+
+0:42:09.8 --> 0:42:10.7
+And they're amazing.
+
+0:42:11.1 --> 0:42:12.2
+I love what they're doing.
+
+0:42:12.6 --> 0:42:14.2
+So that's a great starting point.
+
+0:42:14.7 --> 0:42:17.9
+There's far more boot camps than there were when I started.
+
+0:42:18.6 --> 0:42:20.1
+There's a bunch of people online.
+
+0:42:20.5 --> 0:42:22.0
+Justin Moon, Jimmy Song.
+
+0:42:22.4 --> 0:42:22.5
+Yeah.
+
+0:42:22.5 --> 0:42:24.9
+21 lectures in Switzerland, I believe.
+
+0:42:25.9 --> 0:42:27.3
+Yeah, they're popping up all over the place.
+
+0:42:28.0 --> 0:42:30.3
+Yeah, so one of those, go to one of those, learn.
+
+0:42:31.7 --> 0:42:32.1
+Hackathons.
+
+0:42:33.6 --> 0:42:36.6
+But it's really bouncing ideas with other people.
+
+0:42:37.4 --> 0:42:41.8
+Like getting other people to review your code and to tell you off,
+
+0:42:41.9 --> 0:42:43.0
+to tell you how bad it is.
+
+0:42:43.2 --> 0:42:47.4
+And then to listen and to try to understand why they're telling you what they're telling you.
+
+0:42:47.6 --> 0:42:50.5
+Is it a big ego check, this development process?
+
+0:42:50.5 --> 0:43:00.0
+I was set straight many years before another company what happened well I was working with
+
+0:43:00.0 --> 0:43:07.0
+this guy that I was he wasn't officially my mentor but unofficially was my mentor because every time
+
+0:43:07.0 --> 0:43:11.9
+I made a change and he didn't like it he would tell me and he didn't have to tell me it wasn't
+
+0:43:11.9 --> 0:43:16.1
+his role to tell me but he will tell me and he would tell me in an angry way but not not really
+
+0:43:16.1 --> 0:43:25.4
+angry but you know in a way that that they will teach me what was right and
+
+0:43:25.4 --> 0:43:33.9
+what was wrong and and basically you know you should always be be humble
+
+0:43:33.9 --> 0:43:37.7
+when it comes to code and there's always something you may have missed I mean
+
+0:43:37.7 --> 0:43:45.0
+bugs are all over the place so yeah this guy was a you know I think it was a big
+
+0:43:45.0 --> 0:43:53.0
+one contributor uh one is not an emulator and uh you know he taught me everything i knew about
+
+0:43:53.0 --> 0:43:57.7
+programming pretty much because everything i knew before you know starting that job was basically
+
+0:43:57.7 --> 0:44:03.6
+university experience which is really rubbish i mean rubbish compared to you know the the levels
+
+0:44:03.6 --> 0:44:09.3
+requested to be a proficient proficient developer university teaches you you you you get an idea
+
+0:44:09.3 --> 0:44:11.9
+you get to try
+
+0:44:11.9 --> 0:44:12.8
+but you're not
+
+0:44:12.8 --> 0:44:13.7
+professional yet
+
+0:44:13.7 --> 0:44:14.0
+no
+
+0:44:14.0 --> 0:44:15.2
+like you said
+
+0:44:15.2 --> 0:44:16.0
+it's an iterative process
+
+0:44:16.0 --> 0:44:16.4
+you gotta go
+
+0:44:16.4 --> 0:44:17.4
+try to build shit
+
+0:44:17.4 --> 0:44:17.6
+right
+
+0:44:17.6 --> 0:44:18.1
+yeah
+
+0:44:18.1 --> 0:44:18.7
+and basically
+
+0:44:18.7 --> 0:44:19.2
+code reviews
+
+0:44:19.2 --> 0:44:19.6
+is something
+
+0:44:19.6 --> 0:44:20.4
+that doesn't happen
+
+0:44:20.4 --> 0:44:21.2
+in every company
+
+0:44:21.2 --> 0:44:22.4
+if you
+
+0:44:22.4 --> 0:44:23.4
+if you get a chance
+
+0:44:23.4 --> 0:44:23.8
+to have
+
+0:44:23.8 --> 0:44:24.6
+your code
+
+0:44:24.6 --> 0:44:25.3
+code review
+
+0:44:25.3 --> 0:44:26.0
+please do
+
+0:44:26.0 --> 0:44:27.8
+because it's an amazing
+
+0:44:27.8 --> 0:44:28.9
+learning experience
+
+0:44:28.9 --> 0:44:29.8
+another thing I like
+
+0:44:29.8 --> 0:44:30.5
+is pair programming
+
+0:44:31.3 --> 0:44:32.4
+I don't get
+
+0:44:32.4 --> 0:44:33.0
+to do that
+
+0:44:33.0 --> 0:44:33.6
+very often
+
+0:44:33.6 --> 0:44:34.6
+but you know
+
+0:44:34.6 --> 0:44:35.0
+occasionally
+
+0:44:35.6 --> 0:44:36.8
+and it's a pleasure
+
+0:44:36.8 --> 0:44:37.1
+because you
+
+0:44:37.1 --> 0:44:38.4
+you learn tricks
+
+0:44:38.4 --> 0:44:39.1
+and other things
+
+0:44:39.1 --> 0:44:44.2
+that other people do and you don't what's uh what's the best practice for a pair program are
+
+0:44:44.2 --> 0:44:48.6
+you like video conferencing sharing screen or are you able to hop in uh like an editor with each
+
+0:44:48.6 --> 0:44:54.9
+other the best thing is sit on the you know close by but obviously in today's age of people working
+
+0:44:54.9 --> 0:45:03.0
+remotely is it's fairly hard uh what i do with uh some members of my team is we have a server
+
+0:45:03.0 --> 0:45:10.5
+somewhere with ssh into it and then we use tmax in shared mode okay tmax is a screen multiplexer
+
+0:45:10.5 --> 0:45:16.7
+so you can have multiple shells within one screen one console but the nice thing is that you can
+
+0:45:16.7 --> 0:45:22.5
+detach and you know go on your way take the tube go back and reattach yourself and you're back to
+
+0:45:22.5 --> 0:45:26.4
+where you were so if you had a long-standing process running or some python script running
+
+0:45:26.4 --> 0:45:30.9
+it's still there running and you don't lose anything and you can have multiple people
+
+0:45:30.9 --> 0:45:35.6
+connecting to it and multiple people typing at the same time and so you can say oh okay you drive
+
+0:45:35.6 --> 0:45:41.9
+now or i drive now and ideally ideally you also do with voice who's uh who's your favorite person
+
+0:45:41.9 --> 0:45:48.2
+to pair program with oh um i don't have one you don't have one no no you learned something there
+
+0:45:48.2 --> 0:45:54.7
+from everybody yes from everybody definitely yes i mean as again as a lily podcaster newsletter
+
+0:45:54.7 --> 0:46:01.8
+coding is always uh fascinating to me because again it's unique to the person who's writing
+
+0:46:01.8 --> 0:46:07.8
+the code right um and everybody has a different way and these languages can be manipulated
+
+0:46:07.8 --> 0:46:14.6
+differently and uh different editors and yeah to be fair programming itself is it's not trivial if
+
+0:46:14.6 --> 0:46:20.5
+you're not using the same tools because then uh it's a little bit harder to follow or to know
+
+0:46:20.5 --> 0:46:27.2
+what's going on but um you know many many people in the space use vi or them and they're familiar
+
+0:46:27.2 --> 0:46:36.5
+with shells and scripts and ssh and whatnot and so you know once you have a lingua franca of sorts
+
+0:46:37.8 --> 0:46:43.4
+yeah is there consolidation going on in the uh software like a lingua franca is there people
+
+0:46:43.4 --> 0:46:49.6
+consolidating on a certain uh dev environment or no not really i mean there's people using
+
+0:46:49.6 --> 0:46:50.9
+all sorts of editors
+
+0:46:50.9 --> 0:46:51.8
+all sorts of
+
+0:46:51.8 --> 0:46:53.1
+there's still a big war
+
+0:46:53.1 --> 0:46:54.0
+with Vi, Vim
+
+0:46:54.0 --> 0:46:54.6
+and Emacs
+
+0:46:56.2 --> 0:46:57.4
+do you think it's good
+
+0:46:57.4 --> 0:46:57.8
+it's that way
+
+0:46:57.8 --> 0:46:59.4
+I don't think we're going
+
+0:46:59.4 --> 0:47:01.1
+to get away from that
+
+0:47:01.1 --> 0:47:01.4
+no
+
+0:47:02.0 --> 0:47:02.8
+there's more editors
+
+0:47:02.8 --> 0:47:03.6
+coming out
+
+0:47:04.9 --> 0:47:06.0
+there's a very good one
+
+0:47:06.0 --> 0:47:06.7
+called
+
+0:47:07.6 --> 0:47:08.0
+Pi
+
+0:47:10.0 --> 0:47:11.0
+I don't know
+
+0:47:11.0 --> 0:47:11.8
+because I only use Vi
+
+0:47:12.6 --> 0:47:13.5
+or Vim
+
+0:47:13.5 --> 0:47:14.8
+but there are
+
+0:47:14.8 --> 0:47:15.5
+very good editors
+
+0:47:15.5 --> 0:47:15.8
+I hear
+
+0:47:16.9 --> 0:47:17.7
+what I don't like
+
+0:47:17.7 --> 0:47:18.2
+about editors
+
+0:47:18.2 --> 0:47:18.8
+is that
+
+0:47:18.8 --> 0:47:21.8
+but they help you too much.
+
+0:47:22.3 --> 0:47:25.2
+And so when you don't have it, then you become paralyzed.
+
+0:47:25.7 --> 0:47:26.9
+With the autofill function?
+
+0:47:27.2 --> 0:47:28.1
+That sort of thing.
+
+0:47:28.2 --> 0:47:30.8
+Search, autofill, click here, and I take you to the definition.
+
+0:47:30.8 --> 0:47:33.0
+No, I don't like that because when I'm on a server
+
+0:47:33.0 --> 0:47:34.5
+and I'm debugging and production is crashing,
+
+0:47:34.8 --> 0:47:35.8
+I have none of that.
+
+0:47:37.1 --> 0:47:37.7
+You know.
+
+0:47:38.1 --> 0:47:39.2
+That forces bad habits.
+
+0:47:39.5 --> 0:47:39.9
+Yeah, yeah.
+
+0:47:40.6 --> 0:47:44.6
+I need to keep my brain trained on...
+
+0:47:44.6 --> 0:47:45.5
+Your mental acuity.
+
+0:47:46.3 --> 0:47:46.6
+Yeah.
+
+0:47:48.8 --> 0:47:50.2
+Lawrence, thank you for sitting down.
+
+0:47:50.3 --> 0:47:51.7
+We only have 45 minutes here.
+
+0:47:53.0 --> 0:47:54.2
+Thank you for having me.
+
+0:47:54.3 --> 0:47:55.8
+I could go on for like another hour with you.
+
+0:47:56.1 --> 0:48:00.9
+But do you have any final thoughts on the current state of Bitcoin?
+
+0:48:02.1 --> 0:48:04.4
+Are you optimistic, pessimistic about the future?
+
+0:48:06.2 --> 0:48:08.4
+A tidbit for the freaks out there, a word of advice?
+
+0:48:09.6 --> 0:48:10.4
+I'm optimistic.
+
+0:48:15.6 --> 0:48:22.0
+i i would like to ask you if i can ask i basically would like more abcord contributors
+
+0:48:23.2 --> 0:48:27.5
+even even if you know you're not strong on the coding side maybe you can help on the
+
+0:48:27.5 --> 0:48:32.0
+documentation or maybe you can help with guides or maybe you can help with the gui
+
+0:48:32.0 --> 0:48:40.2
+or maybe you can help you know teaching people um so that's the message i would like to well
+
+0:48:40.2 --> 0:48:46.3
+Well, I know Matt Odell started downloading, started syncing his, his AB core node on one
+
+0:48:46.3 --> 0:48:47.2
+of his Android devices.
+
+0:48:47.2 --> 0:48:51.3
+I think it was right after the P2P links he saw they were integrated and runs on tour.
+
+0:48:51.4 --> 0:48:53.6
+So we'll definitely be talking about a rabbit hole recap.
+
+0:48:53.8 --> 0:48:54.1
+That's cool.
+
+0:48:54.4 --> 0:48:54.7
+Freaks.
+
+0:48:55.2 --> 0:48:55.5
+Yeah.
+
+0:48:55.6 --> 0:49:00.3
+If any of you are listening to this and think you contribute to AB core, where, what's the
+
+0:49:00.3 --> 0:49:01.3
+depository on GitHub?
+
+0:49:02.2 --> 0:49:05.4
+It's github.com slash green address slash AB core.
+
+0:49:05.5 --> 0:49:05.7
+Okay.
+
+0:49:06.4 --> 0:49:07.3
+ABC or.
+
+0:49:08.8 --> 0:49:13.3
+well again lawrence thank you for sitting down it's been a busy week i'm uh i'm sure you got
+
+0:49:13.3 --> 0:49:18.4
+a busy day ahead of you got a big party tonight oh yeah the dragon's party the dragon's party
+
+0:49:18.4 --> 0:49:22.6
+it's uh it's where is this where you guys unzip your human suits and the lizards come out
+
+0:49:26.1 --> 0:49:29.8
+again um no again thank you uh i'll see you tonight
+
+0:49:29.8 --> 0:49:32.1
+cheers enjoy the rest of your day peace and love freaks

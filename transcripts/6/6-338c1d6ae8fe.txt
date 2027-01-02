@@ -1,0 +1,3308 @@
+0:00:00.6 --> 0:00:04.8
+Well, hey there, freaks. It's your boy, Marty Bent, here to introduce this week's sponsor
+
+0:00:04.8 --> 0:00:10.2
+before our incredible conversation with Andrew Polstra from Blockstream. We talked about really
+
+0:00:10.2 --> 0:00:14.4
+cool stuff. A lot of it went over my head because I'm an idiot, but I think you guys
+
+0:00:14.4 --> 0:00:17.7
+are going to enjoy it. This week's episode of Tales from the Crypt is brought to you
+
+0:00:17.7 --> 0:00:22.6
+by the Cash App. You freaks already know about it, but we also got some goddamn good news
+
+0:00:22.6 --> 0:00:28.1
+this week. It looks like they're finally rolling out deposits on the app. So if you have Bitcoin
+
+0:00:28.1 --> 0:00:32.8
+and you want to deposit on the cash app it looks like they're rolling out that functionality i
+
+0:00:32.8 --> 0:00:38.2
+currently have the ability to do that you got to go through a little um you got to share a little
+
+0:00:38.2 --> 0:00:41.8
+bit of information with them and then they enable deposits so it looks like they're they're about
+
+0:00:41.8 --> 0:00:45.7
+to close the loop on the cash app and you guys know the cash app's been the number one finance
+
+0:00:45.7 --> 0:00:52.2
+app in the app stores for the last two years with 15 million plus users uh they've also got the
+
+0:00:52.2 --> 0:00:57.9
+boost program uh which allows you to go to merchants and save and get uh get money back
+
+0:00:57.9 --> 0:01:02.2
+you get a boost card you get to personalize it with your signature uh with a little bitcoin
+
+0:01:02.2 --> 0:01:06.3
+symbol with the lightning bolt whatever you whatever floats your fancy whatever tickles
+
+0:01:06.3 --> 0:01:11.2
+your fancy that's the correct term there um so yeah go to your local app store today download
+
+0:01:11.2 --> 0:01:16.3
+the cash app again they're enabling uh bitcoin deposits on the app and rolling that out right
+
+0:01:16.3 --> 0:01:23.9
+now as we speak um as uh it seems that uh things are things again they're closing the loop on the
+
+0:01:23.9 --> 0:01:29.3
+cash app i hope you freaks enjoy this episode with andrew polstra i know i did i learned a lot
+
+0:01:29.3 --> 0:01:37.3
+about cryptography taproot uh bitcoin development uh culture and other things enjoy
+
+0:01:47.2 --> 0:01:53.0
+what is up freaks welcome back to tales from the crypt here in the blockstream suite for
+
+0:01:53.0 --> 0:01:57.3
+interview two of the day with the head of research from blockstream andrew polstra
+
+0:01:57.3 --> 0:02:02.4
+andrew welcome to the podcast hey thanks for having me thanks for coming on i was uh
+
+0:02:02.4 --> 0:02:14.3
+And listening to your most recent episode, podcast appearance, excuse me, on Noted with Pierre and Michael, two stand-up gentlemen in the Bitcoin world, learned a lot about Miniscript.
+
+0:02:14.6 --> 0:02:17.9
+We're going to jump more into that in a little bit.
+
+0:02:18.0 --> 0:02:23.5
+But first, as is par for the course here, Tales from the Crypt, what were you doing before you found Bitcoin?
+
+0:02:23.5 --> 0:02:26.6
+How did you find Bitcoin and why are you working on it now?
+
+0:02:26.6 --> 0:02:29.9
+So I first found Bitcoin in 2011.
+
+0:02:30.3 --> 0:02:38.5
+And at the time, I was about halfway through my mathematics degree at Simon Fraser University in Burnaby, Canada.
+
+0:02:39.9 --> 0:02:41.4
+And I first heard of it.
+
+0:02:41.5 --> 0:02:42.1
+This is kind of funny.
+
+0:02:42.2 --> 0:02:47.8
+You just interviewed Lawrence, and he talked about finding Bitcoin on Slashdot, and it seemed like way too good to be true.
+
+0:02:48.0 --> 0:02:50.5
+And so I also heard of Bitcoin on Slashdot.
+
+0:02:50.8 --> 0:02:54.1
+But unlike Lawrence, I did not have such a positive impression of it.
+
+0:02:54.1 --> 0:03:07.5
+Back in 2011, there was this meme going around on Reddit and on Slashdot and other uninformed places that the way that Bitcoin worked is that you had these people grinding through all of these hashes until they found a very low hash.
+
+0:03:07.6 --> 0:03:08.3
+And that part is true.
+
+0:03:08.6 --> 0:03:12.1
+But then the story was that the hashes were the Bitcoin.
+
+0:03:12.2 --> 0:03:13.7
+Somehow you were selling these hashes.
+
+0:03:14.1 --> 0:03:16.9
+And I thought, that doesn't make any sense.
+
+0:03:19.6 --> 0:03:21.0
+Sounds a bit stupid.
+
+0:03:21.0 --> 0:03:29.1
+Yeah. I'm like, you know, I should go to this Bitcoin website and just copy all their hashes because this sounds ridiculous.
+
+0:03:29.1 --> 0:03:33.1
+But OK, if they'll pay me for these hashes, I'll find a list of hashes.
+
+0:03:33.9 --> 0:03:41.2
+And so I went I wound up on, I guess, bitcointalk.org and on IRC.
+
+0:03:41.4 --> 0:03:44.0
+I forget the exact sequence of steps that led me there.
+
+0:03:44.0 --> 0:03:51.2
+And I wound up hanging out with a lot of people who we now know as giants in the Bitcoin community.
+
+0:03:51.3 --> 0:03:54.7
+At the time in 2011, they were just normal people.
+
+0:03:55.0 --> 0:03:55.4
+Enthusiasts.
+
+0:03:55.5 --> 0:03:56.4
+Yeah, just enthusiasts.
+
+0:03:57.0 --> 0:03:59.6
+And I would go on IRC and I'd say dumb things.
+
+0:03:59.7 --> 0:04:00.7
+And Greg Maxwell was there.
+
+0:04:00.8 --> 0:04:06.9
+And he was always on IRC in those days, very patiently answering questions for new people and getting people up to speed.
+
+0:04:08.4 --> 0:04:13.2
+and I had shown up like many people in that era and many people still like trying to prove that
+
+0:04:13.2 --> 0:04:17.3
+this whole thing was ridiculous and it was never going to work but the more that I looked into it
+
+0:04:17.3 --> 0:04:24.3
+the more interesting it became and funnily the more time I spent in the Bitcoin community it was
+
+0:04:24.3 --> 0:04:30.8
+so welcoming and it was such a friendly place at the time before any of the controversies that
+
+0:04:30.8 --> 0:04:35.4
+we've since lived through that I just stopped going to Slashdot so Slashdot basically killed
+
+0:04:35.4 --> 0:04:43.9
+itself with this anti-bitcoin rhetoric as as have so many giants uh so it seems like you
+
+0:04:44.9 --> 0:04:49.0
+stumbled into bitcoin like an opportune time towards the end of your your studies and you
+
+0:04:49.0 --> 0:04:53.2
+so it seems like this is your career now and how how does that feel to come straight from college
+
+0:04:53.2 --> 0:04:59.2
+into into this world yeah i was extremely fortunate um as i was finishing my my degree i had a year
+
+0:04:59.2 --> 0:05:04.0
+almost two years uh to sort of bum around in the bitcoin community tried to compile bitcoin
+
+0:05:04.7 --> 0:05:07.4
+Bitcoin Core at the time was just called Bitcoin.
+
+0:05:07.6 --> 0:05:10.6
+It didn't have the GUI that we have today.
+
+0:05:10.6 --> 0:05:14.0
+It was using a toolkit called WXWidgets,
+
+0:05:14.5 --> 0:05:16.4
+which is not important what that is,
+
+0:05:16.4 --> 0:05:17.8
+except that it didn't compile for me.
+
+0:05:18.0 --> 0:05:20.4
+I spent two years trying to compile the software,
+
+0:05:20.4 --> 0:05:21.2
+and I couldn't do it.
+
+0:05:21.3 --> 0:05:24.1
+And then eventually, I think Corey or Vlad or somebody
+
+0:05:24.1 --> 0:05:25.7
+added an option to disable the GUI
+
+0:05:25.7 --> 0:05:28.8
+and also replaced it with more modern toolkits
+
+0:05:28.8 --> 0:05:29.5
+that actually work.
+
+0:05:30.5 --> 0:05:33.5
+But by that time, I had gotten into the habit
+
+0:05:33.5 --> 0:05:36.8
+of just compiling without the GUI, and I've never used the Bitcoin Core GUI, even though
+
+0:05:36.8 --> 0:05:38.5
+I use the command line since then.
+
+0:05:40.3 --> 0:05:47.0
+But when I finished my degree, I went straight from SFU to the University of Texas at Austin,
+
+0:05:47.1 --> 0:05:48.8
+where I was starting a PhD in mathematics.
+
+0:05:49.8 --> 0:05:54.6
+And around that time, I discovered the IRC channel Bitcoin Wizards, where all of these
+
+0:05:54.6 --> 0:06:00.2
+people were doing amateur cryptography, like reading papers off the ePrint archive, studying
+
+0:06:00.2 --> 0:06:05.1
+all these cool ideas that it hadn't occurred to me I would have access to
+
+0:06:05.1 --> 0:06:07.5
+without doing a degree in cryptography.
+
+0:06:07.9 --> 0:06:10.3
+So this had been something I'd wanted to do for quite a while,
+
+0:06:10.3 --> 0:06:13.9
+but I couldn't because I couldn't find anyone to supervise me doing a crypto degree.
+
+0:06:14.1 --> 0:06:17.0
+I was having trouble directing my studies toward cryptography,
+
+0:06:17.0 --> 0:06:18.4
+so I had been doing mathematical physics.
+
+0:06:18.7 --> 0:06:23.2
+Is cryptography sort of a very, very niche area of mathematics
+
+0:06:23.2 --> 0:06:24.9
+that very few people are in?
+
+0:06:24.9 --> 0:06:42.8
+It's not very, very niche, but it is a fairly small community, people who do academic cryptography, at least in the very applied window of academic cryptography that Bitcoin people are involved in.
+
+0:06:42.8 --> 0:06:53.2
+So when I go to academic crypto conferences, there are conferences like Real World Crypto or Financial Crypto or things like this that are not so much general cryptography.
+
+0:06:53.3 --> 0:06:55.8
+It's not discussing applications of encryption.
+
+0:06:55.8 --> 0:07:01.3
+It's not discussing a lot of what people use cryptography for in the outside world.
+
+0:07:01.4 --> 0:07:07.3
+It's very much focused on signatures and zero-knowledge proofs and the kind of things that apply to Bitcoin and financial technology.
+
+0:07:07.8 --> 0:07:11.0
+And I always see the same hundred people at all of these conferences.
+
+0:07:11.0 --> 0:07:17.5
+like it's really kind of a narrow community um having said that it's not so niche that it would
+
+0:07:17.5 --> 0:07:22.1
+have been difficult to find somewhere where I could study cryptography but I would have had to
+
+0:07:22.1 --> 0:07:26.4
+look and at the time that I started my degree I wasn't really looking so I just sort of found
+
+0:07:26.4 --> 0:07:32.4
+myself unable to do it and when I started my degree I wasn't so into cryptography that I was
+
+0:07:32.4 --> 0:07:36.7
+going to do anything to do it right I also wanted to study mathematics I also wanted to study physics
+
+0:07:36.7 --> 0:07:43.2
+and that's what i wound up doing is it scary at all that uh there's uh you see the hundred
+
+0:07:43.2 --> 0:07:47.8
+same people at these conferences about a technology that is very imperative to to
+
+0:07:47.8 --> 0:07:59.7
+the future of humans i would argue so sometimes yes so this is getting better as more people come
+
+0:07:59.7 --> 0:08:04.8
+into the bitcoin community and as information spreads out more widely but it certainly has
+
+0:08:04.8 --> 0:08:10.3
+been true in the past and it is still true now to some extent that there's a fairly small community
+
+0:08:10.3 --> 0:08:18.8
+of people who really understand this technology quite deeply and every so often an enormous
+
+0:08:18.8 --> 0:08:24.2
+proportion of those people wind up in the same room or on the same plane or something like that
+
+0:08:24.2 --> 0:08:28.4
+and in the early days this would seem to happen quite a bit and we kind of we both wisened up
+
+0:08:28.4 --> 0:08:33.2
+and stopped riding the same planes all the time and also it's a much more open it's a much wider
+
+0:08:33.2 --> 0:08:40.1
+community it's much easier to get into this stuff so it would be less of a i mean it wouldn't kill
+
+0:08:40.1 --> 0:08:45.9
+bitcoin if like if something were to go wrong with one of these rooms full of a small set of people
+
+0:08:45.9 --> 0:08:52.9
+that is uh it does like conferences like that even not even cryptography specific bitcoin
+
+0:08:52.9 --> 0:08:58.7
+specific freaks me out when when bitcoiners aggregate uh or congregate excuse me in a very
+
+0:08:58.7 --> 0:09:03.2
+very centralized location but uh it is something i had actually had this conversation a couple
+
+0:09:03.2 --> 0:09:11.1
+weeks ago like like you see this in uh in countries like venezuela in zimbabwe that have
+
+0:09:11.1 --> 0:09:15.4
+gone through hyperinflation and kicked out the smart people like how how quickly their
+
+0:09:15.4 --> 0:09:22.0
+infrastructure goes to shit so thinking like yep we need we need to uh to groom more cryptographers
+
+0:09:22.0 --> 0:09:29.1
+it seems to to limit that risk i mean it seems that way um like i agree with you in principle
+
+0:09:29.1 --> 0:09:34.2
+um but it seems like there are a lot of things in the world that works this way it's very
+
+0:09:34.2 --> 0:09:40.8
+interesting and like historically this has gone wrong before um for example um all of the people
+
+0:09:40.8 --> 0:09:46.4
+involved in the apollo programs for nasa in the 60s and 70s retired since then in the 50 years
+
+0:09:47.0 --> 0:09:49.5
+since NASA has sent anybody to the moon.
+
+0:09:50.3 --> 0:09:51.9
+And the current, like all of,
+
+0:09:52.0 --> 0:09:53.8
+there's a lot of specialized engineering knowledge
+
+0:09:53.8 --> 0:09:55.0
+related to how to do that,
+
+0:09:55.1 --> 0:09:56.3
+which is effectively lost
+
+0:09:56.3 --> 0:09:58.8
+and is more or less being rediscovered right now
+
+0:09:59.3 --> 0:10:01.1
+because there was a small community of people
+
+0:10:01.1 --> 0:10:02.8
+who knew what they were doing
+
+0:10:02.8 --> 0:10:05.6
+and had all of this kind of tribal knowledge.
+
+0:10:06.2 --> 0:10:07.2
+And that went away.
+
+0:10:07.3 --> 0:10:09.6
+It wasn't passed on, it stopped being used, it went away.
+
+0:10:11.1 --> 0:10:13.6
+The maybe happier example would be
+
+0:10:13.6 --> 0:10:19.5
+all of the people qualified to do nuclear physics in Germany in the 1940s
+
+0:10:19.5 --> 0:10:24.2
+were all either sent out of the country or captured in some way.
+
+0:10:24.5 --> 0:10:27.6
+And it became a very hostile place for intellectuals and academics.
+
+0:10:28.1 --> 0:10:32.0
+And as a result, Germany faced a tremendous brain drain.
+
+0:10:32.4 --> 0:10:35.0
+And despite fears during the war,
+
+0:10:35.6 --> 0:10:38.4
+Germany was actually never anywhere near having a nuclear weapon
+
+0:10:38.4 --> 0:10:40.6
+because of exactly this kind of effect.
+
+0:10:41.1 --> 0:10:43.2
+They were all on the Manhattan Project at that point.
+
+0:10:43.2 --> 0:10:46.3
+Yeah, a lot of them came over to the Manhattan Project.
+
+0:10:49.2 --> 0:10:52.0
+So while it would be nice to have more cryptographers
+
+0:10:52.0 --> 0:10:54.0
+and not have such a situation,
+
+0:10:54.7 --> 0:10:59.1
+ultimately there are very many different fields
+
+0:10:59.1 --> 0:11:01.3
+that require this level of specialized knowledge,
+
+0:11:01.5 --> 0:11:03.9
+and only so many people in the world.
+
+0:11:04.0 --> 0:11:05.9
+And people tend to specialize and congregate.
+
+0:11:06.9 --> 0:11:10.3
+And if we had 100 times as many cryptographers,
+
+0:11:10.3 --> 0:11:13.1
+maybe we'd be taking away people who know a whole lot
+
+0:11:13.1 --> 0:11:17.6
+about nuclear physics or about train switching or about space programs
+
+0:11:17.6 --> 0:11:21.6
+or about any of the other things that require really detailed, specialized knowledge.
+
+0:11:22.2 --> 0:11:30.0
+And it also may be that this is kind of a natural consequence of human communities
+
+0:11:30.0 --> 0:11:34.0
+not communicating information so well once they get past a few hundred people.
+
+0:11:34.2 --> 0:11:37.3
+It could be that when you have a larger community,
+
+0:11:37.3 --> 0:11:40.9
+you don't get that intense density of focused knowledge.
+
+0:11:40.9 --> 0:11:43.8
+It's not socially scalable. Is that what you're trying to say? Yeah
+
+0:11:44.6 --> 0:11:48.5
+Yeah, I mean it just may be and I'm not saying it's a good or bad thing
+
+0:11:48.5 --> 0:11:52.3
+I'm just saying like it may be that it's very difficult to scale a community in that way
+
+0:11:52.3 --> 0:11:56.0
+And that may be the reason why we see so many historical examples of exactly this happening
+
+0:11:56.6 --> 0:12:00.9
+What uh, what are the personality types of the people in this cryptography community?
+
+0:12:02.4 --> 0:12:04.2
+So they vary or is there a very
+
+0:12:04.8 --> 0:12:10.3
+Common theme among among your fellow cryptographers? I feel like there are some common themes
+
+0:12:10.3 --> 0:12:18.2
+um there's kind of so this is interesting so so cryptography as a field has quite a bit of
+
+0:12:18.2 --> 0:12:23.0
+variance but the people who i'm willing to hang around with they have much less variance um so
+
+0:12:23.0 --> 0:12:28.3
+for example there are a wide subset of cryptographers who are doing cryptography for military applications
+
+0:12:28.3 --> 0:12:32.9
+and they have all these dod grants and they're off at you know government agencies doing secret
+
+0:12:32.9 --> 0:12:37.2
+things they're not allowed to talk about and there are other subsets of the cryptographic
+
+0:12:37.2 --> 0:12:43.2
+a community who are like very um like militant pacifists or however i mean maybe you know what
+
+0:12:43.2 --> 0:12:47.1
+i mean by that and um and they would never work for the government and they would never accept
+
+0:12:47.1 --> 0:12:53.3
+these grants or anything um and then there are people and this is more of the bitcoin kind of
+
+0:12:53.3 --> 0:12:59.1
+people people who would call themselves cypher punks who are the ones trying to use cryptography
+
+0:12:59.1 --> 0:13:02.0
+to disrupt existing power structures.
+
+0:13:02.3 --> 0:13:05.2
+And these people tend to have
+
+0:13:05.2 --> 0:13:08.1
+very strongly held opinions.
+
+0:13:08.3 --> 0:13:10.2
+They tend to be very anti-patent.
+
+0:13:10.3 --> 0:13:15.5
+They tend to be very anti-centralization,
+
+0:13:15.7 --> 0:13:16.5
+anti-surveillance,
+
+0:13:19.4 --> 0:13:20.7
+anti-censorship.
+
+0:13:21.3 --> 0:13:25.8
+And they have this...
+
+0:13:26.5 --> 0:13:28.5
+A lot of the work that they do,
+
+0:13:28.5 --> 0:13:32.7
+they do in order to affect change against those things that they don't like.
+
+0:13:33.9 --> 0:13:37.9
+And so Bitcoin kind of came out of this community.
+
+0:13:38.1 --> 0:13:42.5
+The term cypherpunk was, I don't think it was coined by Tim May,
+
+0:13:42.6 --> 0:13:45.4
+but Tim May in 1995 wrote the Cypherpunk Manifesto.
+
+0:13:45.6 --> 0:13:50.7
+And this was a manifesto of a small community of cryptographers,
+
+0:13:51.2 --> 0:13:53.5
+both professional and amateur cryptographers,
+
+0:13:54.1 --> 0:13:56.8
+who had this small internet community,
+
+0:13:56.8 --> 0:14:03.3
+mostly focused around mailing lists and usenet and stuff and they would look at things like um
+
+0:14:03.9 --> 0:14:07.7
+like say the clipper chip was something proposed by the clinton administration
+
+0:14:08.6 --> 0:14:14.0
+they wanted to put a chip in your computer to track everything right yeah or in your tv to make
+
+0:14:14.0 --> 0:14:18.3
+sure you weren't watching bad content so that you could ensure that your children weren't watching
+
+0:14:18.3 --> 0:14:23.9
+bad content where i believe the the justification that was given to the public and this eventually
+
+0:14:23.9 --> 0:14:29.9
+fell on its face, perhaps because of efforts by cypherpunks taking political and other
+
+0:14:29.9 --> 0:14:33.0
+action, or it may have just been technically infeasible.
+
+0:14:35.5 --> 0:14:42.9
+One strange thing that causes things like this to work out better than you might expect,
+
+0:14:43.2 --> 0:14:48.9
+given human nature and given the incentive of that play, is that, I guess related to
+
+0:14:48.9 --> 0:14:52.0
+the situation we talked about, where there's very small groups of people who understand
+
+0:14:52.0 --> 0:14:56.8
+this stuff often when those small groups of people have some sort of ideological bent and refuse to
+
+0:14:56.8 --> 0:14:57.4
+help with things
+
+0:14:57.7 --> 0:15:02.7
+If you're a poorer nation state just trying to watch all of your people,
+
+0:15:02.9 --> 0:15:06.2
+you may have a difficult time finding anybody who's willing to help you,
+
+0:15:06.4 --> 0:15:09.0
+anybody who's competent, who's willing to help you do that.
+
+0:15:09.4 --> 0:15:11.6
+And even if you can find competent people,
+
+0:15:11.8 --> 0:15:14.0
+the people who want to undermine you are more competent,
+
+0:15:14.0 --> 0:15:16.5
+and you wind up on the losing side of an arms race.
+
+0:15:17.8 --> 0:15:22.7
+So are you under the belief that the most competent people are fighting the good fight?
+
+0:15:24.8 --> 0:15:27.6
+That would be a very optimistic thing for me to believe.
+
+0:15:29.3 --> 0:15:36.9
+um but yes yeah i'm willing to say that it would that would seem to be the case based on my
+
+0:15:36.9 --> 0:15:43.4
+experience in the bitcoin community um but having said that i live in kind of a bubble in the bitcoin
+
+0:15:43.4 --> 0:15:48.6
+world right i mean that right as i said like there are wide swallows of cryptographers who are doing
+
+0:15:48.6 --> 0:15:53.1
+also the doing all sorts of military applications and to be honest i don't have a good idea of what they do i don't
+
+0:15:53.1 --> 0:15:56.0
+like talking to them i don't really care about their research i don't know what they're doing
+
+0:15:56.0 --> 0:16:03.0
+they could be miles ahead of me and probably i wouldn't find out about that so while i do believe
+
+0:16:03.0 --> 0:16:07.4
+that the most confident people are fighting the good fight i really don't have the evidence
+
+0:16:07.4 --> 0:16:13.5
+yeah so within bitcoin in particular who are top tier cryptographers outside of yourself
+
+0:16:13.5 --> 0:16:20.4
+oh my goodness um there are not too many to list but there are too many for me to list them all
+
+0:16:20.4 --> 0:16:21.5
+without forgetting people.
+
+0:16:22.4 --> 0:16:25.8
+But the people who I work with closely, say,
+
+0:16:26.1 --> 0:16:29.5
+are Peter Willa, of course, and Gregory Maxwell,
+
+0:16:30.0 --> 0:16:33.8
+and Jonas Nick, and Tim Roofing,
+
+0:16:37.0 --> 0:16:39.3
+and there's a guy, Yannick Sarin,
+
+0:16:40.2 --> 0:16:42.6
+who helped us with Musig.
+
+0:16:42.7 --> 0:16:44.4
+He wrote the security proof for Musig.
+
+0:16:44.9 --> 0:16:49.3
+He works for INRIA in France.
+
+0:16:49.3 --> 0:16:56.8
+no that's not correct i forget um some agency like inria um there are many people i should
+
+0:16:56.8 --> 0:17:02.4
+be naming um but i'm blanking here but those are the people who come to mind at the top of my head
+
+0:17:02.4 --> 0:17:07.7
+and how like larry and i were talking about peer programming and stuff like that before how are
+
+0:17:07.7 --> 0:17:12.7
+you guys bouncing ideas off each other stress testing and and are you doing that because i
+
+0:17:12.7 --> 0:17:17.9
+know greg maxwell came out a couple months ago and said he he's only uh interacting in private
+
+0:17:17.9 --> 0:17:23.9
+it with people instead of in public more um so sidebarring ideas and stuff like that yeah that's
+
+0:17:23.9 --> 0:17:32.8
+a that's a great question so in the early days of bitcoin wizards um when the bitcoin community and
+
+0:17:32.8 --> 0:17:38.2
+the bitcoin research community was much smaller um because they're like they're the whole group
+
+0:17:38.2 --> 0:17:42.4
+of cryptographers like other groups of cryptographers who also do bitcoin stuff that i didn't just list
+
+0:17:42.9 --> 0:17:43.9
+There are folks at NYU.
+
+0:17:44.3 --> 0:17:45.6
+There are folks at Stanford.
+
+0:17:45.9 --> 0:17:48.8
+There are folks, there are some people at Cornell, I guess.
+
+0:17:50.2 --> 0:17:52.4
+There are a bunch of research groups around the world
+
+0:17:52.4 --> 0:17:54.2
+who I interact with sometimes.
+
+0:17:54.2 --> 0:17:56.0
+I meet them at conferences, but I don't do too much.
+
+0:17:56.2 --> 0:17:57.7
+I don't really collaborate with them.
+
+0:17:57.7 --> 0:17:59.5
+We don't exchange ideas too much.
+
+0:18:00.7 --> 0:18:03.8
+There are people at Purdue as well, Pedro, Marino, Sanchez.
+
+0:18:06.0 --> 0:18:08.0
+And so when the Bitcoin community was much smaller,
+
+0:18:08.0 --> 0:18:09.5
+we would talk a lot on IRC,
+
+0:18:09.6 --> 0:18:11.5
+and we would just private message each other.
+
+0:18:11.5 --> 0:18:13.9
+or not even private method, we would just talk on the Bitcoin Wizards channel.
+
+0:18:14.1 --> 0:18:16.0
+And that was an effective way of communicating
+
+0:18:16.0 --> 0:18:17.7
+when there were only a couple dozen people
+
+0:18:17.7 --> 0:18:20.5
+and there were only two or three who were talking at the same time.
+
+0:18:21.0 --> 0:18:27.7
+And as things have grown and as a lot of what we do has become politicized,
+
+0:18:27.9 --> 0:18:30.7
+it becomes difficult to have conversations in public
+
+0:18:31.5 --> 0:18:33.6
+or as publicly as we did before.
+
+0:18:34.6 --> 0:18:35.8
+There's just a lot more friction.
+
+0:18:35.8 --> 0:18:38.8
+And so we find that the conversations that we're having in public
+
+0:18:39.6 --> 0:18:42.1
+are often things where we have to consciously decide
+
+0:18:42.1 --> 0:18:43.6
+to have those conversations in public
+
+0:18:43.6 --> 0:18:45.8
+because we feel like they need to have public input
+
+0:18:45.8 --> 0:18:47.3
+and oversight and stuff.
+
+0:18:47.4 --> 0:18:49.8
+And this typically happens after we've already hashed out
+
+0:18:49.8 --> 0:18:51.3
+a lot of our internal disagreements.
+
+0:18:52.6 --> 0:18:55.0
+So the way that a lot of things happen in private
+
+0:18:55.0 --> 0:18:59.6
+or in practice is there's some semi-private,
+
+0:19:00.0 --> 0:19:03.2
+low-volume IRC channels that I'm not going to name,
+
+0:19:03.4 --> 0:19:04.1
+but that you can find.
+
+0:19:04.2 --> 0:19:06.6
+If you type slash list and look at all 18,000
+
+0:19:06.6 --> 0:19:08.1
+free note channels, they'll be in there somewhere.
+
+0:19:09.9 --> 0:19:13.3
+There are some small off-suit channels of Bitcoin Wizards
+
+0:19:13.3 --> 0:19:15.8
+where people discuss some specific topics,
+
+0:19:16.9 --> 0:19:19.8
+such as Mini-Sketch,
+
+0:19:19.9 --> 0:19:22.6
+which is a set reconciliation protocol
+
+0:19:22.6 --> 0:19:25.7
+that was developed by Greg Maxwell and Peter Willa
+
+0:19:25.7 --> 0:19:31.6
+and Gleb Naumanco, among a couple of them.
+
+0:19:31.6 --> 0:19:32.5
+It was mostly those three,
+
+0:19:32.5 --> 0:19:34.2
+and they have a channel where they talk about things.
+
+0:19:34.8 --> 0:19:37.8
+There's one where there's a whole bunch of discussion
+
+0:19:37.8 --> 0:19:39.7
+leading up to the Taproot bit proposal.
+
+0:19:39.9 --> 0:19:41.6
+There were sort of five or six of us
+
+0:19:41.6 --> 0:19:42.6
+that were iterating on that.
+
+0:19:43.3 --> 0:19:45.6
+And then in addition to that,
+
+0:19:46.4 --> 0:19:49.2
+some conversations happen in like private communication
+
+0:19:49.2 --> 0:19:51.7
+and emails and in IRC messages and stuff.
+
+0:19:52.0 --> 0:19:54.5
+And then a fair bit happens face-to-face.
+
+0:19:54.8 --> 0:19:57.2
+We try to meet people at conferences.
+
+0:19:57.2 --> 0:19:58.4
+We try to meet each other.
+
+0:19:59.2 --> 0:20:00.7
+If we're just in the same city,
+
+0:20:00.9 --> 0:20:02.2
+usually we'll call each other.
+
+0:20:02.2 --> 0:20:10.8
+um and so actually one one cool example of this actually is taproot taproot itself
+
+0:20:10.8 --> 0:20:16.0
+the original idea for taproot was developed by greg maxwell and peter willa and myself
+
+0:20:16.0 --> 0:20:25.2
+and we were at a diner in california in like you know within 100 miles of the san francisco bay
+
+0:20:25.2 --> 0:20:32.8
+i'll say and and we were just getting breakfast and talking and and uh shooting the shit as we
+
+0:20:32.8 --> 0:20:39.5
+do and taproot showed up kind of serendipitously what had happened was somebody had messaged greg
+
+0:20:39.5 --> 0:20:48.4
+privately asking about a some more efficient script construction they had for somehow hiding
+
+0:20:48.4 --> 0:20:53.6
+a time-locked emergency clause for their spending policy.
+
+0:20:54.2 --> 0:20:57.0
+And I had also had basically the same problem.
+
+0:20:57.1 --> 0:21:00.0
+It may have been with Larry working on Bloxstream Green, actually.
+
+0:21:00.5 --> 0:21:02.6
+And Greg and I were talking about this, thinking, like,
+
+0:21:02.6 --> 0:21:05.2
+if we made a future version of Bitcoin Script,
+
+0:21:05.3 --> 0:21:06.5
+how could we hide these time locks?
+
+0:21:06.6 --> 0:21:10.6
+Is there any way we can make the time locks take, like, zero space?
+
+0:21:11.0 --> 0:21:13.8
+And we got it down to 32 bytes.
+
+0:21:13.8 --> 0:21:24.4
+And then we were spitballing about this construction we knew about that would let you hide stuff inside of an elliptic curve public key with zero additional space.
+
+0:21:25.8 --> 0:21:37.2
+And I thought, hey, what if we took the public keys that we go through check sig and we ChexSig and we had an alternate ChexSig operator that would expand the public key and pull out this hidden data and then you could spend that script and stuff.
+
+0:21:37.7 --> 0:21:40.6
+And Greg said, screw ChexSig, what if that was the output?
+
+0:21:40.6 --> 0:21:44.7
+right like what if we just put the public key in the output and then by default you signed it
+
+0:21:44.7 --> 0:21:50.4
+and that was that was where taproot came from was just like a very quick exchange of ideas and
+
+0:21:51.0 --> 0:21:57.0
+this works so it was not only because we had a small set of people who all knew each other very
+
+0:21:57.0 --> 0:22:02.7
+well and we we tend not to miscommunicate and we can talk very quickly but also because we were all
+
+0:22:02.7 --> 0:22:07.7
+in person we were able to communicate very quickly and there's a lot of like facial and
+
+0:22:07.7 --> 0:22:09.4
+You can read inflection and stuff like that.
+
+0:22:09.6 --> 0:22:10.0
+Exactly.
+
+0:22:10.7 --> 0:22:12.3
+That's why I do these interviews in person.
+
+0:22:12.6 --> 0:22:12.8
+Yeah.
+
+0:22:13.0 --> 0:22:13.2
+Yeah.
+
+0:22:13.4 --> 0:22:19.0
+And it's just much easier to develop, at least to come up with ideas like that, at least a seed of ideas.
+
+0:22:19.8 --> 0:22:23.6
+And there is quite a bit of discussion that happens that way.
+
+0:22:23.6 --> 0:22:30.8
+And I think all of us try to find our way to certain conferences throughout the year where we know that there will be other people in the Bitcoin crypto community.
+
+0:22:30.8 --> 0:22:39.4
+Are these Bilderberg backdoor meetings to bastardize Bitcoin and backdoor the protocol?
+
+0:22:39.7 --> 0:22:41.9
+So these are all very open conferences.
+
+0:22:42.2 --> 0:22:43.5
+These are scaling Bitcoin.
+
+0:22:43.6 --> 0:22:48.9
+There's a conference called SBC, the Stanford Blockchain Conference, that I believe is free.
+
+0:22:50.2 --> 0:22:56.0
+There's the Real World Crypto Conference that was $100 one year, and they sold out in five minutes.
+
+0:22:56.2 --> 0:22:58.1
+And now it might be $250 or something.
+
+0:22:58.8 --> 0:23:01.0
+So these are accessible conferences
+
+0:23:01.0 --> 0:23:03.0
+that if you're interested in meeting people
+
+0:23:03.0 --> 0:23:04.4
+and you're interested in getting into this space,
+
+0:23:04.4 --> 0:23:07.0
+you can certainly show up and listen to talks
+
+0:23:07.0 --> 0:23:08.4
+and ask questions and meet people
+
+0:23:09.4 --> 0:23:12.6
+and get quite a bit of knowledge that way.
+
+0:23:17.8 --> 0:23:19.2
+And what was I going to say?
+
+0:23:19.2 --> 0:23:23.2
+I had a follow-up to that comment that I've now lost.
+
+0:23:23.9 --> 0:23:25.2
+I think the comment was going to be,
+
+0:23:25.2 --> 0:23:26.9
+yeah, we're definitely not sponsored by Bilderberg.
+
+0:23:26.9 --> 0:23:35.5
+or uh i'm kidding yeah no i i i swear on i'm kidding i'm kidding i'm kidding i get uh i get
+
+0:23:35.5 --> 0:23:39.3
+a kick out of those conspiracy theories no i do as well i think they're a lot of fun and i try
+
+0:23:39.3 --> 0:23:45.7
+i try to poke them when i can but you guys do a good job of uh satirically making fun of them
+
+0:23:45.7 --> 0:23:50.5
+in videos i like the lizard the lizard uh the lizard mask that you guys have yeah yeah those
+
+0:23:50.5 --> 0:23:54.6
+are a lot of fun we've got hats now that say block stream spy and we get people to wear those
+
+0:23:54.6 --> 0:23:58.8
+around town actually my favorite parody video that you guys made was the uh the time stamping
+
+0:23:58.8 --> 0:24:04.1
+video on april fools uh sort of visualizing why it's stupid to to blockchain your supply chain
+
+0:24:04.1 --> 0:24:11.4
+yep oh yeah i remember that that was fun it was fun um so let's jump into like taproot uh
+
+0:24:13.2 --> 0:24:20.2
+bit excuse me bip taproot schnor we were discussing this between larry larry's recording
+
+0:24:20.2 --> 0:24:26.8
+in this recording, I was sort of confused with BipTaproot, what's included, and sort of how all
+
+0:24:26.8 --> 0:24:32.6
+these things come together. So the way I understand it, Schnorr is sort of the prerequisite that makes
+
+0:24:32.6 --> 0:24:40.2
+a lot of these Taproot, Graphroot stuff work. Is this a correct assumption? Yeah, that's a
+
+0:24:40.2 --> 0:24:46.9
+reasonable way to put it. So Schnorr is a crypto primitive called the digital signature. It's a
+
+0:24:46.9 --> 0:24:55.7
+replacement for ecdsa which is also a digital signature and snore signatures are basically the
+
+0:24:55.7 --> 0:24:59.9
+simplest possible digital signature they're like the most obvious if you're going to come up with
+
+0:24:59.9 --> 0:25:04.1
+a digital signature you would come up with this um they're incredibly obvious they're they're
+
+0:25:04.1 --> 0:25:08.7
+derivative of a bunch of other work that have been done unfortunately the u.s patent office
+
+0:25:08.7 --> 0:25:13.1
+disagreed with the fact that it's obvious and derivative so they granted snore a patent that
+
+0:25:13.1 --> 0:25:18.6
+That lasted from 1990 until 2008, which is why Bitcoin uses ECDSA today.
+
+0:25:19.0 --> 0:25:22.1
+So what we're doing is we're going back to the signatures that we should have been using
+
+0:25:22.7 --> 0:25:24.8
+that have a very simple algebraic structure.
+
+0:25:25.0 --> 0:25:27.9
+And as a consequence of that simple algebraic structure, they're very extensible.
+
+0:25:28.2 --> 0:25:30.2
+There are a lot of things that we can do with Schnorr signatures.
+
+0:25:31.3 --> 0:25:35.8
+But ultimately, Schnorr itself is just a drop-in replacement for ECDSA.
+
+0:25:36.0 --> 0:25:38.2
+It's kind of not very interesting by itself.
+
+0:25:40.1 --> 0:25:42.2
+But what we can get...
+
+0:25:42.2 --> 0:25:46.5
+So I guess let me list the things in the Taproot and TapScript proposals
+
+0:25:46.5 --> 0:25:50.8
+that we are able to efficiently do or do at all
+
+0:25:50.8 --> 0:25:52.8
+because we have Schnorr signatures as a primitive
+
+0:25:52.8 --> 0:25:54.7
+rather than being stuck using ECDSA.
+
+0:25:56.0 --> 0:25:59.3
+So Taproot itself, as I mentioned,
+
+0:25:59.5 --> 0:26:04.4
+is this construction where you hide a script inside of a public key.
+
+0:26:05.2 --> 0:26:10.3
+And the idea here is that since most coins are spent
+
+0:26:10.3 --> 0:26:12.2
+by somebody just creating a single signature,
+
+0:26:12.8 --> 0:26:15.4
+we should privilege that mode of spending.
+
+0:26:16.1 --> 0:26:20.1
+So your coins, like you and I, have Bitcoin wallets.
+
+0:26:20.3 --> 0:26:22.4
+Our coins have public keys associated to them.
+
+0:26:22.6 --> 0:26:25.6
+Right now, those public keys are encoded on the Bitcoin blockchain
+
+0:26:25.6 --> 0:26:26.6
+in the form of a script.
+
+0:26:26.8 --> 0:26:28.7
+A script that says, here's a public key.
+
+0:26:29.0 --> 0:26:31.1
+Give me a signature that validates with these public keys.
+
+0:26:31.4 --> 0:26:32.8
+Here, we just make that implicit.
+
+0:26:33.0 --> 0:26:34.1
+We just put the public key there.
+
+0:26:34.2 --> 0:26:35.0
+No script, no anything.
+
+0:26:35.4 --> 0:26:40.2
+And only if there is something other than a signature you need
+
+0:26:40.2 --> 0:26:43.8
+to satisfy the conditions of spending these coins,
+
+0:26:43.9 --> 0:26:46.3
+do you need to reveal your script in Taproot?
+
+0:26:46.6 --> 0:26:47.8
+And you reveal your script,
+
+0:26:47.9 --> 0:26:49.4
+anybody can verify that the script
+
+0:26:49.4 --> 0:26:51.1
+was actually committed inside of the public key.
+
+0:26:51.2 --> 0:26:52.4
+But if you don't reveal it,
+
+0:26:52.5 --> 0:26:53.8
+nobody can tell what the script was
+
+0:26:53.8 --> 0:26:54.8
+or even that it was there.
+
+0:26:56.7 --> 0:26:59.3
+And this is cool by itself,
+
+0:26:59.8 --> 0:27:01.8
+but if that were the whole story,
+
+0:27:02.0 --> 0:27:04.0
+it probably would not get a lot of traction.
+
+0:27:04.2 --> 0:27:05.6
+People would be very suspicious of it.
+
+0:27:05.7 --> 0:27:07.4
+They'd say, well, maybe right now
+
+0:27:07.4 --> 0:27:09.4
+people are using single keys for all their Bitcoins,
+
+0:27:09.4 --> 0:27:11.4
+but they shouldn't because that's fragile
+
+0:27:11.4 --> 0:27:15.7
+and it increases the risk of lossy keys or key corruption
+
+0:27:15.7 --> 0:27:18.5
+or whatever, like the many things it increases the risk of.
+
+0:27:19.4 --> 0:27:22.0
+So one thing that Schnorr signatures get us,
+
+0:27:22.1 --> 0:27:23.6
+which makes this interesting again,
+
+0:27:24.2 --> 0:27:28.1
+is that with Schnorr you can very efficiently create multi-signatures
+
+0:27:28.1 --> 0:27:32.7
+and threshold signatures that are themselves just Schnorr signatures.
+
+0:27:33.2 --> 0:27:37.4
+So you can think of this as making a multi-signature
+
+0:27:37.4 --> 0:27:41.0
+or you can think of this as jointly producing a single signature.
+
+0:27:41.4 --> 0:27:43.9
+The idea here is that something like Blockstream Green,
+
+0:27:44.2 --> 0:27:46.3
+where we have a 2 of 3 multi-signature,
+
+0:27:46.5 --> 0:27:47.8
+or a 2 of 3 threshold signature,
+
+0:27:50.1 --> 0:27:51.5
+if we had Schnorr signatures,
+
+0:27:51.9 --> 0:27:53.7
+rather than doing that the way we do today,
+
+0:27:53.8 --> 0:27:57.1
+where you have two signatures and you just put two signatures onto the blockchain,
+
+0:27:58.6 --> 0:28:02.3
+the user of the Green Wallet and Blockstream
+
+0:28:02.3 --> 0:28:05.2
+would jointly produce a single signature that hits the blockchain.
+
+0:28:05.2 --> 0:28:10.1
+And because it's one signature, you can spend it using Taproot without revealing any scripts.
+
+0:28:10.5 --> 0:28:21.8
+So now we've extended the things you can do with just a signature from somebody sending their own coins to any kind of multi-signature or threshold signature or more complicated policy related to signatures.
+
+0:28:22.2 --> 0:28:34.9
+And this sort of looks, this is, when you're looking at it on the blockchain, you can't really tell the difference between anything and it sort of hides these functionalities.
+
+0:28:35.2 --> 0:28:40.5
+in the script correct or not in the script in the uh in the signature yeah exactly so you get a
+
+0:28:40.5 --> 0:28:46.0
+tremendous privacy and fundability boost because there is no difference from a verifier's perspective
+
+0:28:46.0 --> 0:28:51.6
+between a normal like single sign or signature and something more complicated that might have
+
+0:28:51.6 --> 0:28:57.0
+been created by blockstream green or by bitgo or by casa or by liquid or by any of these things
+
+0:28:57.0 --> 0:29:02.2
+that are using multi-signatures today they would all look the same and verify the same and that's
+
+0:29:02.2 --> 0:29:06.4
+a good segue into a mini script something that you've been working on so you're working on
+
+0:29:06.4 --> 0:29:10.9
+something this would work without taproot snore in any of this but it's something that would make
+
+0:29:12.1 --> 0:29:16.4
+the scripts the unique scripts that something like bitgo makes that you guys make for liquid
+
+0:29:18.0 --> 0:29:27.4
+and other stuff sort of you're able to communicate across correct yep yep so in the same vein but
+
+0:29:27.4 --> 0:29:33.7
+in some sense completely different yes yes the way that you
+
+0:29:35.5 --> 0:29:40.5
+today bitcoin script is actually very expressive this is for some reason not very widely known
+
+0:29:40.5 --> 0:29:45.0
+the ethereum people showed up took this word smart contract instead of memeing that smart
+
+0:29:45.0 --> 0:29:49.6
+contract meant something where you have this incredible key value store of key value stores
+
+0:29:49.6 --> 0:29:54.2
+that nobody can possibly verify and you make sure every all of your transactions are updating a
+
+0:29:54.2 --> 0:29:58.0
+tremendous amount of state and doing so in a way that their validity depends on what block they're
+
+0:29:58.0 --> 0:30:00.7
+in and what order they appear in so that every reorg is catastrophic
+
+0:30:00.9 --> 0:30:06.3
+but bitcoin has always supported a form of smart contracting that doesn't have any of those
+
+0:30:06.3 --> 0:30:13.6
+problems and we just don't call it smart contracts because in some sense it's kind of an obvious
+
+0:30:13.6 --> 0:30:21.5
+idea um or you know actually i have no idea why we don't call it smart contracts because in the
+
+0:30:21.5 --> 0:30:26.1
+early days like back when folks like nick sabo were around in the bitcoin community more actively
+
+0:30:26.1 --> 0:30:31.5
+and more visibly. We did use the term, and Bitcoin script was designed for smart contracting
+
+0:30:31.5 --> 0:30:36.7
+purposes. But here's what I think happened, and why we don't think of Bitcoin as being a smart
+
+0:30:36.7 --> 0:30:42.0
+contracting platform, and how Miniscript intends to fix what I believe happened.
+
+0:30:43.5 --> 0:30:49.7
+So, Bitcoin does interesting contracts. It does things like multi-signatures, and time locks,
+
+0:30:49.9 --> 0:30:54.5
+and hash pre-images, and lightning HDLCs, and all of this crazy stuff, using a special purpose
+
+0:30:54.5 --> 0:31:00.9
+language called bitcoin script and bitcoin script was designed to be very easy to reason about it
+
+0:31:00.9 --> 0:31:06.3
+doesn't have unbounded loops like ethereum does it doesn't have go to so you can jump around
+
+0:31:06.3 --> 0:31:12.9
+randomly in the script like ethereum does it has um and those two things are huge by themselves
+
+0:31:12.9 --> 0:31:17.7
+because if you don't have either of those then in principle given a bitcoin script somebody
+
+0:31:17.7 --> 0:31:24.4
+could look at it they could determine what the largest like how big a transaction might
+
+0:31:24.4 --> 0:31:28.4
+be that spends coins controlled by that script. They should be able to tell you how many signatures
+
+0:31:28.4 --> 0:31:33.7
+are needed, all these kind of things. But in practice, this is actually very difficult
+
+0:31:33.7 --> 0:31:38.6
+to do. It's possible to do quite pathological things with Bitcoin script, meaning that general
+
+0:31:38.6 --> 0:31:44.9
+purpose analysis of scripts is basically impossible. To the extent that it's possible, it's useless
+
+0:31:44.9 --> 0:31:50.3
+because it will give you such general answers about what a script is and does that you don't
+
+0:31:50.3 --> 0:31:55.6
+really learn anything about it at all and the reason for this is just that bitcoin script has
+
+0:31:55.6 --> 0:31:59.8
+a whole pile of opcodes that do weird things and we might talk later about the disabled opcodes
+
+0:31:59.8 --> 0:32:03.4
+believe it or not none of the disabled opcodes are problematic here it's the ones that are still
+
+0:32:03.4 --> 0:32:12.1
+there that do weird things but um but to because of this problem people doing interesting things
+
+0:32:12.1 --> 0:32:19.8
+like green or liquid or bitco who have scripts that do non-trivial things the implementers of
+
+0:32:19.8 --> 0:32:26.0
+those systems are forced to write ad hoc code to produce these scripts to assemble signatures that
+
+0:32:26.0 --> 0:32:30.7
+satisfy those scripts to reason about the fee market in the presence of those scripts trying
+
+0:32:30.7 --> 0:32:36.4
+to decide how large a transaction will be that spends them to guarantee that the scripts do what
+
+0:32:36.4 --> 0:32:41.3
+their creators expect them to like bit go acts as a counter signer they want to make sure that
+
+0:32:41.3 --> 0:32:45.5
+coins can't move without their signature or i guess some time lock i think they have to
+
+0:32:46.2 --> 0:32:47.4
+in case they go down.
+
+0:32:48.1 --> 0:32:49.4
+Similar for Blockstream Green.
+
+0:32:50.0 --> 0:32:51.7
+And the user should also be assured
+
+0:32:51.7 --> 0:32:54.2
+that the coins can't move without their consent.
+
+0:32:54.4 --> 0:32:55.6
+That's the most important thing.
+
+0:32:56.1 --> 0:32:58.8
+And because Bitcoin script is so difficult to reason about,
+
+0:32:59.0 --> 0:33:01.1
+everybody has their own independent code bases
+
+0:33:01.1 --> 0:33:02.1
+doing all of these things.
+
+0:33:02.2 --> 0:33:04.1
+And there's a lot of human analysis
+
+0:33:04.1 --> 0:33:06.2
+and a lot of very specific scripts that are done
+
+0:33:06.2 --> 0:33:07.7
+because humans need to vet everything.
+
+0:33:09.0 --> 0:33:10.8
+And what Miniscript is,
+
+0:33:11.1 --> 0:33:13.2
+is it's a,
+
+0:33:13.2 --> 0:33:18.3
+one way to look at it is a subset of bitcoin script where there is nothing confusing or
+
+0:33:18.3 --> 0:33:26.3
+difficult to analyze and it supports signatures it supports hash pre-images it supports time locks
+
+0:33:26.3 --> 0:33:31.8
+it supports any combination you can think of those so you can say like three of five signers
+
+0:33:31.8 --> 0:33:36.4
+or a time lock and then two of three or a longer time lock and a hash pre-image has to be revealed
+
+0:33:36.4 --> 0:33:41.3
+and a thing like whatever you can think of and combining these so now i think it's coming
+
+0:33:41.3 --> 0:33:46.0
+together for me so some of these like bitgo and liquid may have different uh parameters through
+
+0:33:46.0 --> 0:33:53.4
+which they they come to these scripts and you're just allowing uh like putting them putting them
+
+0:33:53.4 --> 0:33:58.3
+all in one whatever mini script and letting them communicate across each other um it's not quite
+
+0:33:58.3 --> 0:34:01.9
+that is that they would have different mini scripts but they all would be mini scripts
+
+0:34:01.9 --> 0:34:09.8
+so the distinction between script and mini script is that given a bitcoin script you can't really
+
+0:34:09.8 --> 0:34:13.2
+say anything about it without asking a human to look at it and reason about what it's supposed
+
+0:34:13.2 --> 0:34:18.4
+to do and then convince themselves like it actually does what it's supposed to do but if
+
+0:34:18.4 --> 0:34:24.8
+you have a mini script a mini script is a much more abstract thing it's like a tree of different
+
+0:34:24.8 --> 0:34:31.3
+combinations of signature requirements and hash pre-images and stuff and so if you want to
+
+0:34:32.4 --> 0:34:36.9
+convince yourself that say you are a countersigner to every branch of a mini script or at least
+
+0:34:36.9 --> 0:34:41.3
+every branch that doesn't have a time lock on it that is very easy to do with miniscript you just
+
+0:34:41.3 --> 0:34:45.3
+go through every branch of the script and you check whether or not your key is on there you
+
+0:34:45.3 --> 0:34:49.0
+say like either my key is there or the time lock and maybe the time lock has to be a certain length
+
+0:34:49.0 --> 0:34:54.5
+so you know people can't take your coins too quickly or something like that um if you want
+
+0:34:54.5 --> 0:34:57.7
+to know what the time locks are it's very easy you just scan through the miniscript looking for
+
+0:34:57.7 --> 0:35:03.2
+time locks um if you want to know and here's where things get interesting if you want to know
+
+0:35:03.2 --> 0:35:07.6
+how large a witness for a Miniscript might be.
+
+0:35:08.1 --> 0:35:09.4
+That's an easy question to answer.
+
+0:35:09.6 --> 0:35:10.7
+You can just go through this.
+
+0:35:10.8 --> 0:35:12.5
+We know the rules for encoding things on Bitcoin.
+
+0:35:13.8 --> 0:35:15.3
+Miniscript supports complicated things.
+
+0:35:15.5 --> 0:35:17.0
+It supports if statements and branches
+
+0:35:17.0 --> 0:35:17.8
+and all sorts of stuff.
+
+0:35:17.9 --> 0:35:20.1
+Sometimes you have to add extra data beyond signatures.
+
+0:35:20.4 --> 0:35:22.4
+Maybe you have to push a zero to take one branch
+
+0:35:22.4 --> 0:35:24.2
+and a one to take the other or something like that.
+
+0:35:25.9 --> 0:35:28.5
+Because Miniscript is small and self-contained,
+
+0:35:28.7 --> 0:35:30.0
+we have libraries out there
+
+0:35:30.0 --> 0:35:31.3
+that know how to take a Miniscript
+
+0:35:31.3 --> 0:35:33.8
+and just tell you how much it will cost to satisfy.
+
+0:35:34.3 --> 0:35:37.1
+And it can tell you the maximum cost, the minimum cost,
+
+0:35:37.2 --> 0:35:38.4
+the average cost, and so on.
+
+0:35:38.7 --> 0:35:41.6
+It can tell you which public keys you need to give it signatures for.
+
+0:35:41.8 --> 0:35:44.0
+The library, I have a library written in Rust,
+
+0:35:45.0 --> 0:35:48.5
+which will request signatures on a list of public keys.
+
+0:35:48.7 --> 0:35:50.9
+And you give it all the signatures that you have.
+
+0:35:51.3 --> 0:35:53.8
+And it will tell you whether the script can be satisfied
+
+0:35:53.8 --> 0:35:55.3
+with the signatures that you gave it.
+
+0:35:55.6 --> 0:35:58.2
+If you gave it enough, it will produce a satisfying witness.
+
+0:35:58.2 --> 0:36:00.4
+It will make the smallest satisfying witness.
+
+0:36:00.4 --> 0:36:02.9
+So if you have, like, you need three of five signatures
+
+0:36:02.9 --> 0:36:03.8
+and you give it all five,
+
+0:36:04.0 --> 0:36:06.4
+it will choose the three smallest ones, for example.
+
+0:36:06.6 --> 0:36:08.0
+So it's almost like an efficiency alarm?
+
+0:36:08.6 --> 0:36:11.9
+So it's, yeah, it lets you do things more efficiently.
+
+0:36:12.4 --> 0:36:14.8
+And actually, kind of amusingly,
+
+0:36:15.6 --> 0:36:19.2
+I'm aware of two examples of people who, using Miniscript,
+
+0:36:19.3 --> 0:36:21.1
+were able to find more efficient scripts
+
+0:36:21.1 --> 0:36:22.6
+than the ones they had come up with by hand.
+
+0:36:22.9 --> 0:36:24.3
+One of them was us, was Liquid.
+
+0:36:24.6 --> 0:36:26.2
+We were actually able to save two bytes
+
+0:36:26.2 --> 0:36:29.5
+in our Liquid spending policy
+
+0:36:29.5 --> 0:36:32.7
+using Miniscript versus a scheme that we'd come up with.
+
+0:36:33.1 --> 0:36:37.0
+The other is a company called Arwen in the Boston area.
+
+0:36:37.4 --> 0:36:39.7
+This is Sharon Goldberg and Ethan Hellman
+
+0:36:39.7 --> 0:36:41.0
+and a few folks like that.
+
+0:36:41.2 --> 0:36:42.4
+They're doing custody solutions.
+
+0:36:42.5 --> 0:36:46.0
+Yeah, they're doing like a split custody crypto-to-crypto exchange
+
+0:36:46.0 --> 0:36:49.0
+using sort of a custom Bitcoin smart contract
+
+0:36:49.0 --> 0:36:52.1
+that's similar to a Lightning HDLC,
+
+0:36:52.2 --> 0:36:56.1
+but it's different in a way that lets them support Bitcoin Cash,
+
+0:36:56.9 --> 0:36:58.2
+which doesn't have Segwit
+
+0:36:58.2 --> 0:37:01.4
+and therefore is vulnerable to malleability attacks.
+
+0:37:01.6 --> 0:37:04.2
+They've taken some measures to prevent that.
+
+0:37:04.6 --> 0:37:06.1
+And using Miniscript,
+
+0:37:06.4 --> 0:37:08.4
+they're able to find a slightly more efficient script
+
+0:37:08.4 --> 0:37:09.5
+than the one that they had there.
+
+0:37:10.1 --> 0:37:14.8
+But then also, because Miniscript is so general,
+
+0:37:15.4 --> 0:37:20.9
+it lets you, like, when you're spending coins,
+
+0:37:21.1 --> 0:37:24.0
+you can choose, you can find maybe a more efficient way
+
+0:37:24.0 --> 0:37:25.6
+of spending coins than you otherwise would,
+
+0:37:26.1 --> 0:37:30.5
+simply because you have a single library
+
+0:37:30.5 --> 0:37:32.9
+that everybody can use to answer the same questions.
+
+0:37:33.1 --> 0:37:36.6
+Because we, like Arwen and Blockstream Green and Liquid
+
+0:37:36.6 --> 0:37:38.4
+and BitGo and Casa and everybody,
+
+0:37:38.5 --> 0:37:41.3
+we all care about the same questions about our scripts.
+
+0:37:41.9 --> 0:37:43.4
+We care about how large they are.
+
+0:37:43.4 --> 0:37:44.9
+They care about how much they cost to satisfy.
+
+0:37:45.2 --> 0:37:46.9
+We care about how do we satisfy them
+
+0:37:46.9 --> 0:37:48.1
+if we have the right signatures.
+
+0:37:48.4 --> 0:37:51.3
+How do we satisfy them if we have to use a time lock thing?
+
+0:37:51.6 --> 0:37:53.7
+As far as I'm aware, there's no tooling out there
+
+0:37:53.7 --> 0:37:55.4
+for using time lock emergency things.
+
+0:37:55.4 --> 0:37:58.0
+I think there is in the Lightning software, but nobody else has it.
+
+0:37:58.6 --> 0:38:01.7
+Like in Liquid today, if the network goes down
+
+0:38:01.7 --> 0:38:06.4
+and we need to use the emergency alternate spending mechanism to recover coins,
+
+0:38:06.8 --> 0:38:08.9
+we're going to write software when that day comes.
+
+0:38:09.4 --> 0:38:11.5
+I mean, like Lawrence was saying, it's a weekend project.
+
+0:38:11.5 --> 0:38:12.2
+It's not a big deal.
+
+0:38:12.5 --> 0:38:15.6
+But it's silly that we have to do that, right?
+
+0:38:15.7 --> 0:38:19.1
+But with Miniscript, the Miniscript library can just do it for us.
+
+0:38:19.2 --> 0:38:23.8
+So we got for free that we no longer have that tool to write, which is great.
+
+0:38:23.8 --> 0:38:30.1
+yeah and this is um i was talking with lawrence about ab core decentralization being ideal that
+
+0:38:30.1 --> 0:38:34.6
+we strive for it's like stuff like this helps us become more decentralized because it uh sort of
+
+0:38:35.3 --> 0:38:40.9
+tames the growth of the chain uh state or not the chance to the uh the size of the chain correct
+
+0:38:41.6 --> 0:38:46.0
+so what many so miniscript actually is probably bad for the size of the chain because it's going
+
+0:38:46.0 --> 0:38:50.4
+to let people do more interesting things okay um although to the extent the miniscript is bad in
+
+0:38:50.4 --> 0:38:54.4
+that direction taproot will then recompress things and things will be even smaller than they were
+
+0:38:55.2 --> 0:39:02.4
+but what miniscript gets us is a much wider variety of possibilities for using bitcoin
+
+0:39:02.4 --> 0:39:08.5
+and much more robust uses for bitcoin so let me give you an example that affects me personally
+
+0:39:08.5 --> 0:39:12.7
+and many people that i know personally and also many institutions that i that i'm aware of which
+
+0:39:12.7 --> 0:39:21.6
+are i have a non-zero number of bitcoins that i hold personally and those bitcoins are stored on
+
+0:39:21.6 --> 0:39:27.9
+ordinary single signer seg with addresses associated to a single public key which is
+
+0:39:27.9 --> 0:39:32.9
+derived deterministically from some master seed which is then split up and stored securely in
+
+0:39:32.9 --> 0:39:39.8
+some collection of locations or something what i would like is that my coins would be stored on
+
+0:39:39.8 --> 0:39:43.8
+some sort of multi-sig at least my long-term storage coins that i don't spend very often
+
+0:39:44.4 --> 0:39:47.6
+i would like those to be stored on some sort of multi-signature some redundant
+
+0:39:47.6 --> 0:39:54.5
+like two of three like i can spend them if i go to my cold storage thing or maybe if i'm willing
+
+0:39:54.5 --> 0:39:58.9
+to call my parents or my girlfriend or somebody to countersign then we can move them i would like
+
+0:39:58.9 --> 0:40:04.4
+there to be a lock timed alternate spending path that would allow my coins to be recovered in the
+
+0:40:04.4 --> 0:40:11.6
+case that i lose my keys or i die or i disappear or something and right now because there's no
+
+0:40:11.6 --> 0:40:17.5
+tooling for doing this whatsoever i don't do this i have my coins on single key addresses
+
+0:40:17.5 --> 0:40:23.9
+my parents have a letter explaining how to recover them this letter involves them phoning multiple
+
+0:40:23.9 --> 0:40:28.9
+bitcoin core developers at home and asking them for help because i couldn't even give a reasonable
+
+0:40:28.9 --> 0:40:33.4
+workflow in this letter and part of this is because i wrote my own wallet was insane
+
+0:40:34.9 --> 0:40:39.3
+spending requirements um but part of it is just that it's difficult to use bitcoin
+
+0:40:40.3 --> 0:40:44.5
+and i've wanted for a long time to write some tools that will let you recover my coins that
+
+0:40:44.5 --> 0:40:47.9
+will let me do this and still be able to spend my coins and still be able to recover them and stuff
+
+0:40:47.9 --> 0:40:52.3
+but the problem is this doesn't help with recovery because if i write a tool on my personal github
+
+0:40:52.3 --> 0:40:57.5
+account my parents don't know how to use that right um so i'm back to square one telling them
+
+0:40:57.5 --> 0:41:02.4
+oh call you know this bitcoin core developer he looked at my tool once and he'll be able to figure
+
+0:41:02.4 --> 0:41:07.6
+it out so with miniscript now i'll be able to do that because there will be just general miniscript
+
+0:41:07.6 --> 0:41:12.3
+signing tools out there and i'll be able to give like a few simple so this would be something where
+
+0:41:12.3 --> 0:41:18.0
+like if you don't sign a message every n blocks release to this address or something like that
+
+0:41:18.0 --> 0:41:21.8
+yeah it would be something like that yeah and i'd set n to be like six or twelve months i think
+
+0:41:21.8 --> 0:41:28.1
+the most you can set in bitcoin script is 12 months i believe and i forget the exact reason
+
+0:41:28.1 --> 0:41:33.4
+i think it's a back from number of blocks so does it use unix time to to derive that or is
+
+0:41:33.4 --> 0:41:39.1
+it going up block height and a perceived uh guesstimated year length this is embarrassing
+
+0:41:39.1 --> 0:41:44.6
+for the the one in script i don't know so there are two mechanisms for it by which you can do
+
+0:41:44.6 --> 0:41:49.9
+lock times like this um one is to create a lock time transaction spending the coins normally
+
+0:41:49.9 --> 0:41:52.6
+that just has something called a lock time on it,
+
+0:41:52.7 --> 0:41:55.1
+meaning the transaction is invalid until some time is up.
+
+0:41:55.6 --> 0:42:02.0
+And for that one, if you give it a number less than some threshold,
+
+0:42:02.5 --> 0:42:05.8
+it's like 5 million or something like that,
+
+0:42:06.0 --> 0:42:07.4
+then it's interpreted as a blockade.
+
+0:42:07.6 --> 0:42:08.9
+And if you give it a larger number,
+
+0:42:09.0 --> 0:42:10.5
+that's interpreted as a Unix timestamp.
+
+0:42:10.7 --> 0:42:10.8
+Okay.
+
+0:42:13.1 --> 0:42:16.0
+And I wonder where the threshold is and if we're going to hit it soon.
+
+0:42:16.1 --> 0:42:17.0
+I should take a look at that.
+
+0:42:17.9 --> 0:42:21.4
+But the other way is to directly support this in Bitcoin script
+
+0:42:21.4 --> 0:42:24.8
+using an op code called check sequence verify,
+
+0:42:25.0 --> 0:42:25.8
+which is horribly named,
+
+0:42:25.9 --> 0:42:28.1
+but it means check how old the coin is.
+
+0:42:28.6 --> 0:42:33.1
+And for that, I believe you can only set a number of blocks.
+
+0:42:34.0 --> 0:42:37.5
+And I further believe that there is a maximum number of blocks
+
+0:42:37.5 --> 0:42:39.2
+you're allowed to set in the consensus rules.
+
+0:42:39.6 --> 0:42:41.3
+And it works out to roughly a year.
+
+0:42:41.9 --> 0:42:44.3
+So you cannot lock time things using this technique,
+
+0:42:44.3 --> 0:42:47.9
+which is a bit more robust than having a lock time transaction that you better not lose
+
+0:42:49.0 --> 0:42:55.9
+but it limits you to doing one year yeah it's um so would you get like uh would you be able
+
+0:42:55.9 --> 0:43:02.8
+to set it up with like a watch only wallet app that says like 100 blocks before the time locks
+
+0:43:02.8 --> 0:43:08.3
+up like you should probably sign a message and then it will just add to it'll just like push
+
+0:43:08.3 --> 0:43:13.9
+it more into the future is that how it works yes so here's another benefit or another specific
+
+0:43:13.9 --> 0:43:18.8
+benefit of Miniscript that makes this kind of thing very easy. So we actually have something
+
+0:43:18.8 --> 0:43:24.2
+similar today in Liquid. The way that the Liquid network works is that all the coins in the system
+
+0:43:24.2 --> 0:43:30.8
+are ultimately custodied by an 11 of 15 threshold signature of the quorum of participants in the
+
+0:43:30.8 --> 0:43:39.7
+system. And there is, after a month, I believe, what is 20, no, two weeks, so 2016 blocks,
+
+0:43:40.7 --> 0:43:45.2
+These coins then become available for spending by an emergency policy,
+
+0:43:45.3 --> 0:43:48.0
+which are some cold keys that are spread across the world.
+
+0:43:48.2 --> 0:43:50.2
+And the idea is that if the network crashes,
+
+0:43:50.3 --> 0:43:52.9
+if our HSMs all catch fire at once or something like that,
+
+0:43:53.1 --> 0:43:55.3
+then we'll be able to recover the coins in the system
+
+0:43:55.3 --> 0:43:57.7
+by some alternate human-mediated method.
+
+0:44:00.6 --> 0:44:05.3
+And so the liquid network, the functionaries who are supposed to control the coins,
+
+0:44:05.4 --> 0:44:08.8
+need to make sure that they move these coins every 2016 blocks.
+
+0:44:08.8 --> 0:44:13.7
+Otherwise, there will be an alternate spending path, which should never be available while the network is alive.
+
+0:44:14.3 --> 0:44:23.2
+And the way that our existing code, the deployed code, does this is that it has a very specific template that the coins should be controlled by.
+
+0:44:23.3 --> 0:44:24.9
+It knows how to parse that template.
+
+0:44:25.1 --> 0:44:27.4
+It knows how to recognize functionary keys in that template.
+
+0:44:27.6 --> 0:44:29.3
+It knows where to look for a lock time.
+
+0:44:29.5 --> 0:44:38.4
+It pulls out a couple bytes that represent a time, parses those as an integer, and it says, okay, as long as it's not older than that number, then I need to move the coins.
+
+0:44:39.5 --> 0:44:42.0
+With Miniscript, this is much, much easier.
+
+0:44:42.3 --> 0:44:44.8
+You take the script, you run a function that looks like
+
+0:44:44.8 --> 0:44:47.9
+Miniscript.parse this script, and now it's a Miniscript.
+
+0:44:48.0 --> 0:44:51.7
+So you're just representing the script as a Miniscript.
+
+0:44:52.2 --> 0:44:55.2
+And then you say Miniscript list all of the time locks
+
+0:44:55.2 --> 0:44:56.3
+that are available.
+
+0:44:56.4 --> 0:44:58.6
+And the first one will always be zero because, well,
+
+0:44:58.9 --> 0:45:00.6
+I guess if you had coins that you just couldn't move,
+
+0:45:00.7 --> 0:45:01.5
+then the first one would be
+
+0:45:01.8 --> 0:45:02.5
+It will give you zero.
+
+0:45:02.7 --> 0:45:03.6
+It will give you a second number.
+
+0:45:04.1 --> 0:45:06.1
+And now our code that we haven't deployed yet
+
+0:45:06.1 --> 0:45:08.2
+checks are there two numbers.
+
+0:45:08.4 --> 0:45:09.8
+The bigger one is the expiry.
+
+0:45:10.3 --> 0:45:11.4
+That's how simple it is.
+
+0:45:13.0 --> 0:45:16.2
+And this is way more robust against changes
+
+0:45:16.2 --> 0:45:20.0
+in how we control what the spending policy looks like
+
+0:45:20.0 --> 0:45:21.8
+because we're no longer templating scripts
+
+0:45:21.8 --> 0:45:23.6
+and trying to parse and doing all this ugly stuff.
+
+0:45:23.9 --> 0:45:25.2
+And it's way easier to read.
+
+0:45:25.2 --> 0:45:26.1
+You look at our source code
+
+0:45:26.1 --> 0:45:27.3
+and you can just see what's going on.
+
+0:45:27.3 --> 0:45:29.1
+So is Miniscript like a wrapper for these scripts?
+
+0:45:29.6 --> 0:45:30.8
+So this is a cool thing.
+
+0:45:30.8 --> 0:45:32.8
+So there are two ways to look at Miniscript.
+
+0:45:33.0 --> 0:45:37.2
+I think of it as an alternate language to BitcoinScript
+
+0:45:37.2 --> 0:45:39.5
+for describing spending policies for Bitcoins.
+
+0:45:40.2 --> 0:45:46.2
+But Miniscript has an encoding that is in the form of BitcoinScript.
+
+0:45:46.4 --> 0:45:50.0
+form of bitcoin script okay So you can encode and decode BitcoinScript to Miniscript.
+
+0:45:50.2 --> 0:45:54.6
+And the encoded form, when run by the BitcoinScript interpreter,
+
+0:45:55.0 --> 0:45:59.7
+will have exactly the same semantics as the Miniscript as described.
+
+0:46:00.2 --> 0:46:02.5
+So you have some policy that's kind of human-readable, right?
+
+0:46:02.6 --> 0:46:04.7
+It's like this key and this key or this key kind of thing.
+
+0:46:05.9 --> 0:46:09.2
+And the semantics of that are exactly what I described, right?
+
+0:46:09.3 --> 0:46:12.4
+That is what semantics mean, just like what it does, what the spending policy actually is.
+
+0:46:14.2 --> 0:46:18.5
+And when you encode this as Bitcoin script, it will look much more complicated.
+
+0:46:18.8 --> 0:46:23.2
+It's going to look something like push this public key, call a checksig operator,
+
+0:46:23.4 --> 0:46:28.9
+push the result to the alternate stack, push this pub key, call the checksig operator,
+
+0:46:28.9 --> 0:46:30.6
+pull the other result from the stack,
+
+0:46:30.9 --> 0:46:32.2
+run the Boolean and opcode,
+
+0:46:32.4 --> 0:46:33.1
+push the result.
+
+0:46:34.4 --> 0:46:36.3
+And the semantics of that
+
+0:46:36.3 --> 0:46:39.2
+are actually the same as just this key and this key.
+
+0:46:39.3 --> 0:46:41.3
+But you can see now that what I just said
+
+0:46:41.3 --> 0:46:42.7
+is very non-obvious,
+
+0:46:42.8 --> 0:46:45.1
+that those do the same thing.
+
+0:46:45.2 --> 0:46:46.0
+It seems arduous.
+
+0:46:46.2 --> 0:46:47.2
+Yeah, it's arduous.
+
+0:46:47.5 --> 0:46:48.9
+So with Miniscript,
+
+0:46:49.2 --> 0:46:52.4
+we have a set of predefined script templates
+
+0:46:52.4 --> 0:46:53.7
+or script fragments
+
+0:46:53.7 --> 0:46:56.2
+that, as far as we're aware,
+
+0:46:56.4 --> 0:46:58.6
+express all of the most efficient constructions.
+
+0:46:58.9 --> 0:47:01.6
+for doing ands and ors and thresholds and stuff in Bitcoin script.
+
+0:47:03.3 --> 0:47:06.3
+And that we, Peter and I, and a few other people
+
+0:47:06.3 --> 0:47:08.3
+who have gotten excited and read through our code,
+
+0:47:08.8 --> 0:47:10.9
+have basically vetted that all of these fragments
+
+0:47:10.9 --> 0:47:12.9
+do exactly what we think and the ways that we think.
+
+0:47:13.0 --> 0:47:14.6
+And now that we've vetted those fragments
+
+0:47:14.6 --> 0:47:16.2
+that required a fair bit of human work,
+
+0:47:17.4 --> 0:47:19.0
+now we can just use miniscripts.
+
+0:47:19.1 --> 0:47:22.2
+And we can take a Bitcoin script that's already on the network
+
+0:47:22.2 --> 0:47:23.9
+and just decode it as a miniscript.
+
+0:47:24.3 --> 0:47:26.4
+And then we don't have to worry about the script semantics
+
+0:47:26.4 --> 0:47:28.7
+because now it's in a form that directly represents the semantics.
+
+0:47:28.7 --> 0:47:30.3
+And you don't have to ask permission for that at all?
+
+0:47:30.5 --> 0:47:30.8
+No.
+
+0:47:31.7 --> 0:47:37.8
+And what's cool is this is, so, this is, like, way, like, on the spectrum of things that are permissionless.
+
+0:47:37.9 --> 0:47:39.2
+Like, this is to the moon.
+
+0:47:39.4 --> 0:47:39.9
+It's really cool.
+
+0:47:40.1 --> 0:47:45.0
+So, first of all, it's, I mean, it's permissionless in the Bitcoin sense of anybody can use it.
+
+0:47:45.1 --> 0:47:46.0
+Anybody can do what they want.
+
+0:47:47.0 --> 0:47:50.7
+It doesn't require any consensus changes or consensus layer logic.
+
+0:47:51.3 --> 0:47:54.3
+So, anybody can use it with the existing Bitcoin system today.
+
+0:47:55.7 --> 0:48:04.0
+um and then because it is because it encodes to a subset of script even if peter and i go and
+
+0:48:04.0 --> 0:48:07.8
+change the language as we define it i mean anybody can run whatever code but even if peter and i like
+
+0:48:07.8 --> 0:48:11.5
+change the language a hundred times and we're like oh now what we call miniscript is is this thing
+
+0:48:12.0 --> 0:48:17.2
+chances are if you're doing something that's not really contrived our new version will still encode
+
+0:48:17.2 --> 0:48:21.7
+what you were doing and you just keep on parsing your script as miniscript and don't worry about
+
+0:48:21.7 --> 0:48:23.1
+what changed at the edges if we
+
+0:48:23.1 --> 0:48:25.2
+change to like allow SHA
+
+0:48:25.2 --> 0:48:27.5
+like ripeMD instead of SHA
+
+0:48:27.5 --> 0:48:29.8
+we might add that for example. So it's backwards
+
+0:48:29.8 --> 0:48:31.9
+compatible as well? It's very backwards
+
+0:48:31.9 --> 0:48:33.7
+compatible. It's very robust to changes in the
+
+0:48:33.7 --> 0:48:35.7
+underlying script and the reason for
+
+0:48:35.7 --> 0:48:37.6
+that is that we have to be able to encode the
+
+0:48:37.6 --> 0:48:39.4
+Bitcoin script and decode from Bitcoin script
+
+0:48:39.4 --> 0:48:40.7
+and that doesn't change.
+
+0:48:41.5 --> 0:48:42.7
+It's fascinating man.
+
+0:48:44.5 --> 0:48:46.0
+How the hell did you get this smart?
+
+0:48:48.4 --> 0:48:49.8
+This is the question I have
+
+0:48:49.8 --> 0:48:51.2
+right now. This is like
+
+0:48:51.7 --> 0:48:52.6
+It's blowing my mind.
+
+0:48:52.6 --> 0:48:53.0
+Like, how?
+
+0:48:53.8 --> 0:48:56.2
+So there's a funny story about Miniscope.
+
+0:48:56.3 --> 0:48:58.7
+So all the intelligent stuff here is Peter Willa, to be clear.
+
+0:48:58.8 --> 0:48:59.2
+It's not me.
+
+0:48:59.3 --> 0:49:01.5
+All the efficient parsing and all that good stuff.
+
+0:49:03.0 --> 0:49:03.7
+Actually, it's funny.
+
+0:49:03.8 --> 0:49:05.8
+As we were designing it, sometimes Peter would put stuff in,
+
+0:49:05.9 --> 0:49:06.9
+and I wouldn't know how to parse it.
+
+0:49:07.0 --> 0:49:10.4
+And I'd say, I reject that change because I don't know how to write the code for it.
+
+0:49:10.7 --> 0:49:14.6
+And so it's deliberately very simple to write a parser for it
+
+0:49:14.6 --> 0:49:18.3
+because I didn't want to understand how, like, LAR1 parsers and stuff worked.
+
+0:49:18.5 --> 0:49:19.2
+Keep it simple, stupid.
+
+0:49:19.4 --> 0:49:20.1
+Yeah, exactly.
+
+0:49:20.1 --> 0:49:23.5
+And fortunately, we didn't have to sacrifice efficiency anywhere to get that.
+
+0:49:23.8 --> 0:49:27.2
+Like, we were worried that we would, but it turned out everywhere where something was difficult,
+
+0:49:27.2 --> 0:49:29.3
+there was an equivalent construction that wasn't so difficult.
+
+0:49:31.4 --> 0:49:38.9
+So the story behind how Miniscope started was Carl Dong, who is a Bitcoin developer who works at ChainCode right now.
+
+0:49:39.1 --> 0:49:40.7
+TFTC alum, too. He's been on this podcast.
+
+0:49:40.7 --> 0:49:41.1
+Oh, excellent.
+
+0:49:41.3 --> 0:49:42.4
+Talking about Geeks Containers.
+
+0:49:42.7 --> 0:49:46.5
+Yeah. So Carl is one of the maintainers of the Rust Bitcoin project.
+
+0:49:46.5 --> 0:49:53.8
+This is a library that does all sorts of Bitcoin transaction and block-related things for Bitcoin.
+
+0:49:54.9 --> 0:49:58.6
+And he wanted to add some support for multisignatures.
+
+0:49:59.5 --> 0:50:02.2
+And so he wrote some code, and he wrote some unit tests.
+
+0:50:02.3 --> 0:50:06.0
+It was all really solid stuff, but he had templated a specific kind of multisignature.
+
+0:50:06.5 --> 0:50:08.2
+And I said, I don't want that in the library.
+
+0:50:08.2 --> 0:50:13.2
+This is a general library, and we're not going to use your special purpose like multi-signature thing special-purpose multisignature thing,
+
+0:50:13.3 --> 0:50:15.5
+because that's one specific thing you're doing is multisignatures.
+
+0:50:15.8 --> 0:50:17.9
+Which, to be clear, I was being irrational here.
+
+0:50:18.0 --> 0:50:19.1
+I mean, multisignatures are very general.
+
+0:50:19.3 --> 0:50:20.6
+But I was like, no, that's too specific.
+
+0:50:20.8 --> 0:50:22.2
+I was like, what if I wanted to do a multisignature
+
+0:50:22.2 --> 0:50:24.2
+and a hash pretty much or something?
+
+0:50:25.0 --> 0:50:27.4
+And Carl said, well, what the hell do you want me to do?
+
+0:50:27.4 --> 0:50:30.4
+I'm not going to write a general script analysis engine
+
+0:50:30.4 --> 0:50:32.0
+or something so that you don't have templates
+
+0:50:32.0 --> 0:50:32.8
+in your unit tests.
+
+0:50:34.8 --> 0:50:37.4
+And I said, well, okay, let me think about this.
+
+0:50:37.9 --> 0:50:40.6
+And so I happened to be in Mountain View
+
+0:50:40.6 --> 0:50:42.0
+near Blockstream's office at the time.
+
+0:50:42.0 --> 0:50:44.2
+So I was able to go locate Peter Woola.
+
+0:50:44.2 --> 0:50:47.9
+And I said, Peter, I need to define a subset of script
+
+0:50:47.9 --> 0:50:50.7
+that will contain everything that I care about,
+
+0:50:50.8 --> 0:50:53.7
+but it's not just a fixed set of templates.
+
+0:50:54.3 --> 0:50:55.6
+And he said, oh, that's funny,
+
+0:50:55.6 --> 0:50:57.7
+because we need to do the same thing in Bitcoin Core.
+
+0:50:57.9 --> 0:51:02.7
+And so we both independently had the goal of creating such a thing.
+
+0:51:03.2 --> 0:51:04.8
+And so we got to work doing this.
+
+0:51:04.9 --> 0:51:06.7
+We took out two or three whiteboards
+
+0:51:06.7 --> 0:51:08.6
+in the Blockstream office in Mountain View,
+
+0:51:08.6 --> 0:51:12.1
+and we spent like 40 hours
+
+0:51:12.1 --> 0:51:16.6
+It was just laboriously going through every possible Bitcoin script construction we could think of
+
+0:51:16.6 --> 0:51:21.1
+and counting opcodes and counting bytes and reasoning about how much it would cost to satisfy them.
+
+0:51:21.4 --> 0:51:23.5
+And in the end, what we came up with was Miniscript.
+
+0:51:23.8 --> 0:51:28.7
+And it was really a combination of a lot of hard work and grinding
+
+0:51:28.7 --> 0:51:32.8
+to get the most efficient thing we could possibly do that we were a little bit obsessive of.
+
+0:51:33.4 --> 0:51:37.7
+And Peter knowing all sorts of computer science stuff about what could be efficiently satisfied
+
+0:51:37.7 --> 0:51:39.4
+and what could be efficiently reasoned about.
+
+0:51:39.4 --> 0:51:46.5
+and uh and like peter was able to write a compiler from an abstract like an even more
+
+0:51:46.5 --> 0:51:52.0
+um human readable language and miniscript to miniscript where it would choose it would
+
+0:51:52.0 --> 0:51:56.3
+choose the most optimal of all the different miniscript constructions or something um so
+
+0:51:56.3 --> 0:52:04.9
+optimizing the optimizer um almost yeah um so well the the miniscript optimizer uh what the
+
+0:52:04.9 --> 0:52:06.3
+The Miniscript library that I wrote does.
+
+0:52:06.4 --> 0:52:07.8
+It optimizes spending coins.
+
+0:52:08.2 --> 0:52:12.0
+But it doesn't find the smallest Miniscript for you.
+
+0:52:12.1 --> 0:52:13.3
+You still have to figure out.
+
+0:52:13.3 --> 0:52:14.8
+You've got a few different ways to do ORs.
+
+0:52:14.8 --> 0:52:16.0
+You've got a few different ways to do ANDs.
+
+0:52:16.0 --> 0:52:17.8
+You've got to choose the right one for your use case.
+
+0:52:17.8 --> 0:52:18.5
+That will be the smallest.
+
+0:52:19.1 --> 0:52:21.4
+And Peter wrote a compiler that would find the right one.
+
+0:52:21.5 --> 0:52:23.8
+You would just say, I want this key and this key or this key.
+
+0:52:23.9 --> 0:52:26.3
+And it would just grind through every possibility, basically,
+
+0:52:26.3 --> 0:52:27.9
+and do so in quite an efficient way.
+
+0:52:28.6 --> 0:52:32.5
+And then, actually, I wrote a compiler as well in Rust to compete with them.
+
+0:52:32.5 --> 0:52:35.0
+So he and I independently wrote compilers for the same language.
+
+0:52:35.3 --> 0:52:40.9
+And then because Peter had written a general tool for creating sentences in any language,
+
+0:52:41.1 --> 0:52:45.9
+he was able to produce the first 10 million miniscripts,
+
+0:52:46.0 --> 0:52:49.5
+just programmatically generating them with a tool that he already had lying around
+
+0:52:49.5 --> 0:52:51.3
+that he was using for password generation or something.
+
+0:52:52.7 --> 0:52:55.7
+And so he generated 10 million miniscripts,
+
+0:52:55.8 --> 0:52:58.8
+or 10 million of these abstract, what we call the policy language.
+
+0:52:58.8 --> 0:53:02.6
+And he and I both compiled all 10 million to Miniscript
+
+0:53:02.6 --> 0:53:05.6
+and then compared every single one to check we got the same result.
+
+0:53:05.7 --> 0:53:06.2
+And they lined up?
+
+0:53:06.4 --> 0:53:07.0
+They lined up.
+
+0:53:07.0 --> 0:53:09.0
+And that's how we did a lot of our software testing.
+
+0:53:09.2 --> 0:53:12.4
+Is that enough of a sample, you think?
+
+0:53:13.5 --> 0:53:14.7
+Well, we didn't think so, no.
+
+0:53:15.0 --> 0:53:17.3
+So after doing the first 10 million,
+
+0:53:17.5 --> 0:53:19.8
+then we started generating random ones that were enormous
+
+0:53:19.8 --> 0:53:22.4
+that had like 100 bits of entropy and stuff.
+
+0:53:22.9 --> 0:53:25.1
+And we found when they got too complicated,
+
+0:53:25.4 --> 0:53:27.3
+our compilers wouldn't finish in a reasonable amount of time.
+
+0:53:27.5 --> 0:53:28.4
+They would take hours to run.
+
+0:53:28.8 --> 0:53:35.1
+But we did take a random sampling of quite very deliberately random and enormous policies
+
+0:53:35.1 --> 0:53:37.1
+and checked that they would still compile to something sane.
+
+0:53:38.8 --> 0:53:42.0
+I wrote some tooling because I was using this.
+
+0:53:42.1 --> 0:53:45.0
+I was writing a production-ready Rust library for use in Liquid.
+
+0:53:45.0 --> 0:53:49.5
+I did a whole bunch of tooling for actually producing valid transactions and stuff.
+
+0:53:49.6 --> 0:53:53.7
+And I spent a while running random scripts, random mini-scripts,
+
+0:53:53.8 --> 0:53:56.4
+making sure that I could sign for them and that the resulting signatures
+
+0:53:56.4 --> 0:53:59.4
+had a weight, a transaction weight
+
+0:53:59.4 --> 0:54:01.0
+that was below what I had estimated
+
+0:54:01.0 --> 0:54:02.7
+that everything was satisfiable
+
+0:54:02.7 --> 0:54:03.9
+that I thought was satisfiable
+
+0:54:03.9 --> 0:54:06.1
+and not satisfiable when I didn't think it was
+
+0:54:06.1 --> 0:54:10.1
+and just generally sanity checking
+
+0:54:10.1 --> 0:54:12.8
+against the actual final produced Bitcoin transactions.
+
+0:54:13.1 --> 0:54:15.1
+So we actually have quite high assurance
+
+0:54:15.1 --> 0:54:18.2
+at least for the more commonly used part
+
+0:54:18.2 --> 0:54:20.7
+of Bitcoin script, just using these random samples.
+
+0:54:23.1 --> 0:54:25.7
+I just learned a lot in the last 52 minutes here.
+
+0:54:26.4 --> 0:54:29.6
+blowing my mind with it how do you keep all this in your head is because there's so many like
+
+0:54:29.6 --> 0:54:35.8
+just here trying to like uh so you have many scripts taproot like all this stuff that you
+
+0:54:35.8 --> 0:54:41.5
+can describe intently you're working on MuSig as well too right uh yeah i do yeah i am working
+
+0:54:41.5 --> 0:54:48.7
+on MuSig and that and that will that taps into taproot and graphroot to help smart contracting
+
+0:54:48.7 --> 0:54:53.5
+capabilities correct yep so MuSig is the the protocol that lets you jointly produce
+
+0:54:53.5 --> 0:54:54.6
+a Schnorr signature.
+
+0:54:54.9 --> 0:54:58.6
+So when you have a multi-signature,
+
+0:54:58.8 --> 0:54:59.7
+if you have a single signature
+
+0:54:59.7 --> 0:55:01.0
+that needs to be produced by multiple people,
+
+0:55:01.3 --> 0:55:03.7
+those people run the Musig protocol off-chain,
+
+0:55:03.7 --> 0:55:05.7
+and what comes out is a single signature
+
+0:55:05.7 --> 0:55:06.9
+that you would use as taproot.
+
+0:55:07.1 --> 0:55:09.2
+So do you like working on these different aspects?
+
+0:55:09.4 --> 0:55:12.5
+Does it help you sort of stay motivated,
+
+0:55:12.8 --> 0:55:16.4
+and do you like jumping from concept to concept?
+
+0:55:17.0 --> 0:55:18.7
+Yeah, it's very cool
+
+0:55:18.7 --> 0:55:20.7
+to have this kind of high-level view of the system.
+
+0:55:21.2 --> 0:55:24.2
+So actually, I used to wonder about Greg Maxwell,
+
+0:55:24.3 --> 0:55:26.3
+who knows everything about everything in Bitcoin.
+
+0:55:26.4 --> 0:55:27.6
+How could he possibly do this?
+
+0:55:27.7 --> 0:55:28.2
+Is he an alien?
+
+0:55:30.3 --> 0:55:31.8
+I can't answer that question.
+
+0:55:32.3 --> 0:55:38.8
+But now that I am the research director at Blockstream since Greg left,
+
+0:55:39.0 --> 0:55:41.0
+I have kind of a dirty little secret here,
+
+0:55:41.1 --> 0:55:44.1
+which is that other people are doing all of these things.
+
+0:55:44.3 --> 0:55:45.7
+So like the active MuSig development,
+
+0:55:45.7 --> 0:55:48.8
+that's mostly Jonas Nick and Tim Roofing and Peter Woola.
+
+0:55:49.0 --> 0:55:50.1
+All the Taproot stuff,
+
+0:55:50.1 --> 0:55:54.7
+That's Peter and Jonas again, and A.J. Towns and Johnson Lau.
+
+0:55:55.1 --> 0:55:57.4
+The mini-script stuff actually was me and Peter.
+
+0:55:57.4 --> 0:56:00.6
+That's the one thing that I really had a part in doing.
+
+0:56:01.4 --> 0:56:05.5
+And all of these people and many others send me messages all the time saying,
+
+0:56:05.6 --> 0:56:06.7
+like, hey, here's something I'm doing.
+
+0:56:06.8 --> 0:56:07.6
+What do you think about it?
+
+0:56:07.7 --> 0:56:08.7
+So I get this.
+
+0:56:08.8 --> 0:56:10.9
+I don't have to look to find out what's going on.
+
+0:56:11.0 --> 0:56:15.3
+Like, people come to me with information that they make an effort to make digestible by me,
+
+0:56:15.3 --> 0:56:16.4
+that they try to make understandable.
+
+0:56:16.4 --> 0:56:21.0
+understandable so i can pretend like i know all these things about all these million things but
+
+0:56:21.0 --> 0:56:25.6
+the truth is that i have people kind of processing this information and doing all the heavy lifting
+
+0:56:25.6 --> 0:56:30.6
+and stuff and i i kind of just have an executive summary of a lot of it yeah it's like uh it's like
+
+0:56:30.6 --> 0:56:35.6
+me just being a full node operator trying to understand what you guys are working on um
+
+0:56:36.3 --> 0:56:43.7
+but no it is uh you're uh you're a fascinating person andrew it's um it's thank you it's uh
+
+0:56:43.7 --> 0:56:49.3
+uh thank you i'm not as fascinating as you i don't think um but that's crazy like the
+
+0:56:50.2 --> 0:56:55.8
+intense work that you're working on and it's for something greater than yourself bitcoin right so
+
+0:56:55.8 --> 0:57:02.3
+you are you uh let's talk about the mission of bitcoin like do you see it as imperative as we
+
+0:57:02.3 --> 0:57:09.0
+move into the future yeah absolutely um so what bitcoin is for me is it's about economic sovereignty
+
+0:57:09.6 --> 0:57:12.9
+It's about people's ability to interact with each other
+
+0:57:12.9 --> 0:57:14.2
+and to transact with each other
+
+0:57:14.2 --> 0:57:17.3
+without worrying that their credit card company
+
+0:57:17.3 --> 0:57:20.2
+is going to censor them for interacting in the wrong way,
+
+0:57:20.6 --> 0:57:22.3
+without worrying that their bank
+
+0:57:22.3 --> 0:57:23.9
+is selling metadata to advertisers,
+
+0:57:24.1 --> 0:57:25.3
+without worrying that their merchant,
+
+0:57:25.3 --> 0:57:26.8
+who's an even bigger risk,
+
+0:57:27.2 --> 0:57:28.5
+is selling data to advertisers,
+
+0:57:28.8 --> 0:57:30.2
+without worrying that their government
+
+0:57:30.2 --> 0:57:31.9
+will decide one day that they don't like
+
+0:57:31.9 --> 0:57:33.2
+certain activities that they're doing
+
+0:57:33.2 --> 0:57:34.8
+or certain people that they're donating to
+
+0:57:34.8 --> 0:57:37.3
+or certain people who they're interacting with.
+
+0:57:38.3 --> 0:57:43.6
+right now basically everywhere in the world to a lesser or greater extent people are restricted
+
+0:57:44.3 --> 0:57:51.3
+in their economic activities in in these ways and with the advent advent of the internet this has
+
+0:57:51.3 --> 0:57:56.9
+gotten quite a bit worse because so much of the way that we transact with each other now happens
+
+0:57:56.9 --> 0:58:02.9
+over the internet which until bitcoin basically requires you use a credit card you have some
+
+0:58:02.9 --> 0:58:09.4
+company that's putting up, that's loaning you the money, and your transactions are basically
+
+0:58:09.4 --> 0:58:13.4
+just sending a request to them to process this transaction. So they wind up having tremendous
+
+0:58:13.4 --> 0:58:18.0
+amounts of data about what you're doing and how you're doing it, and tremendous amounts of power
+
+0:58:18.0 --> 0:58:24.2
+to prevent you from doing so, or even to have a chilling effect to imply that if you're doing
+
+0:58:24.2 --> 0:58:31.1
+bad things, then they'll stop working with you. And we see this happening a lot of U.S. banks.
+
+0:58:31.1 --> 0:58:33.5
+if you receive money from Coinbase.
+
+0:58:33.6 --> 0:58:35.0
+They'll say, you're using Bitcoin stuff,
+
+0:58:35.0 --> 0:58:35.9
+and they'll close your account.
+
+0:58:36.0 --> 0:58:38.3
+You see these kind of stories on our Bitcoin all the time.
+
+0:58:39.4 --> 0:58:40.5
+In other parts of the world,
+
+0:58:40.6 --> 0:58:42.7
+there are much more serious chilling effects happening
+
+0:58:42.7 --> 0:58:45.7
+for things that really, if you want to have a free society,
+
+0:58:45.8 --> 0:58:47.7
+it's imperative that people be able to do.
+
+0:58:49.3 --> 0:58:51.4
+And what Bitcoin does is it undermines
+
+0:58:51.4 --> 0:58:53.2
+all of that censorship infrastructure,
+
+0:58:53.3 --> 0:58:54.6
+all of that surveillance infrastructure.
+
+0:58:55.3 --> 0:58:58.1
+And it lets people just interact directly with each other,
+
+0:58:58.3 --> 0:58:59.2
+directly with merchants,
+
+0:58:59.2 --> 0:59:01.3
+directly with whoever they want to interact with
+
+0:59:01.3 --> 0:59:04.9
+in a way that is very difficult to censor
+
+0:59:04.9 --> 0:59:07.9
+and should be very difficult to surveil,
+
+0:59:08.2 --> 0:59:09.3
+although it's really not right now.
+
+0:59:09.4 --> 0:59:10.5
+A lot of what I'm working on
+
+0:59:10.5 --> 0:59:12.4
+is making it harder to monitor this,
+
+0:59:12.4 --> 0:59:13.6
+although right now, unfortunately,
+
+0:59:13.7 --> 0:59:15.0
+Bitcoin is very non-private
+
+0:59:15.0 --> 0:59:18.6
+and kind of a bad idea for people who need privacy.
+
+0:59:18.9 --> 0:59:20.1
+Thank you for that hard work.
+
+0:59:20.1 --> 0:59:22.7
+Do you think the legacy system
+
+0:59:22.7 --> 0:59:25.3
+has too much of a head start for Bitcoin to catch up?
+
+0:59:25.8 --> 0:59:26.0
+No.
+
+0:59:26.3 --> 0:59:26.5
+No.
+
+0:59:26.9 --> 0:59:27.3
+No.
+
+0:59:27.3 --> 0:59:32.6
+So the legacy system really is legacy.
+
+0:59:33.1 --> 0:59:38.3
+So one of the benefits of working for a company like Blockstream,
+
+0:59:38.5 --> 0:59:44.7
+which deals a lot with or which talks a lot to players in traditional finance,
+
+0:59:44.8 --> 0:59:50.0
+often we get requests for advice or consulting or some sort of commentary,
+
+0:59:50.4 --> 0:59:56.2
+is that I have a bit of visibility into the way that large institutions
+
+0:59:56.2 --> 0:59:58.4
+do things today, and the way that they view
+
+0:59:58.4 --> 1:00:00.3
+Bitcoin, and the way that they view
+
+1:00:00.3 --> 1:00:01.2
+this blockchain stuff,
+
+1:00:01.5 --> 1:00:08.4
+and a lot of what big banks are doing is like excel spreadsheets that they're emailing to each
+
+1:00:08.4 --> 1:00:13.8
+other and like really primitive things and a lot of the uh blockchain not bitcoin hype we like to
+
+1:00:13.8 --> 1:00:17.4
+talk about how stupid that is because like a blockchain without bitcoin is just the database
+
+1:00:17.4 --> 1:00:21.8
+like you guys surely you guys have databases they don't have databases in a lot of cases
+
+1:00:21.8 --> 1:00:27.1
+in a lot of cases this is really just trojan-ing uh like people within these companies are using
+
+1:00:27.1 --> 1:00:34.0
+the blockchain hype buzzword to like trojan horse like 1980s technologies into these banks where
+
+1:00:34.0 --> 1:00:39.2
+they should have had it forever um because and the reason this happened is that large institutions
+
+1:00:39.2 --> 1:00:44.8
+are very hesitant to change especially processes related to tremendous amounts of money and their
+
+1:00:44.8 --> 1:00:48.6
+existing processes have a ton of human oversight and that's the way everything works there's just
+
+1:00:48.6 --> 1:00:55.1
+tons of human oversight everywhere which is cool but the result is a lot of inefficiency and a lot
+
+1:00:55.1 --> 1:01:01.4
+of resistance to change and an inability to react to the kind of disruption that bitcoin is causing
+
+1:01:01.4 --> 1:01:07.8
+so i wouldn't i mean i guess they have a head start in terms of market adoption but they do
+
+1:01:07.8 --> 1:01:14.9
+not in terms of technology or in terms of expertise now that's the um that's one thing
+
+1:01:14.9 --> 1:01:22.4
+that a lot of like especially in the vc world and the uh the post.com bubble world is fintech
+
+1:01:22.4 --> 1:01:28.7
+is a buzzword and fintech sort of markets itself as new technology when it's really better ux ui on
+
+1:01:28.7 --> 1:01:34.4
+top of pre-existing technology where bitcoin is actually a new technology yeah exactly um yeah
+
+1:01:34.4 --> 1:01:42.5
+that's exactly it so it's almost like i mean the the way that most people in the financial space
+
+1:01:42.5 --> 1:01:46.2
+think about new technology right it's not new technology so they're like in the last like two
+
+1:01:46.2 --> 1:01:51.6
+generations ago of new technology is where they are so like bitcoin it's difficult for a lot of
+
+1:01:51.6 --> 1:01:55.6
+these players to even comprehend bitcoin because of that because of that inferential gap these
+
+1:01:55.6 --> 1:02:01.2
+mental blockers people the sunk i guess the sunk cost of just ingratiating yourself in that system
+
+1:02:01.2 --> 1:02:07.0
+is it's is it uh is it a old dog can't learn new tricks or is it like head in the sand don't want
+
+1:02:07.0 --> 1:02:13.8
+to learn the new tricks um i mean there are both of those but there's also um like because there's
+
+1:02:13.8 --> 1:02:20.4
+such a distance between the way that people are used to dealing with money like it takes a lot of
+
+1:02:21.3 --> 1:02:28.6
+um outreach and education and it's difficult also for bitcoin people to make to bridge that gap
+
+1:02:28.6 --> 1:02:33.9
+right it's difficult for us to understand how financial institutions are working today and to
+
+1:02:33.9 --> 1:02:39.6
+even be able to speak their language to talk about why they might like bitcoin so there's a fun kind
+
+1:02:39.6 --> 1:02:44.9
+of story i have i know we're well we're not out of time i've got time um i've got plenty of time
+
+1:02:46.6 --> 1:02:47.7
+a couple days ago
+
+1:02:47.7 --> 1:02:48.8
+my friend Eric Meltzer
+
+1:02:48.8 --> 1:02:50.2
+at the Magical Crypto Conference
+
+1:02:50.2 --> 1:02:51.1
+announced a project
+
+1:02:51.1 --> 1:02:52.0
+he's been working on
+
+1:02:52.0 --> 1:02:53.2
+called the Satoshi Treasure Hunt
+
+1:02:53.2 --> 1:02:54.8
+shout out to the DPR Avengers
+
+1:02:54.8 --> 1:02:56.2
+our team on the treasure hunt
+
+1:02:56.2 --> 1:02:56.6
+is that right?
+
+1:02:56.8 --> 1:02:57.8
+oh that's excellent
+
+1:02:57.8 --> 1:02:58.8
+10% of the proceeds
+
+1:02:58.8 --> 1:03:00.4
+go to the Ross Ulbricht
+
+1:03:00.4 --> 1:03:03.0
+and to uh the ross albricht and uh Julian Assange funds
+
+1:03:03.0 --> 1:03:03.7
+excellent
+
+1:03:03.7 --> 1:03:04.7
+I'm happy to hear that
+
+1:03:06.0 --> 1:03:07.6
+and the way the Satoshi
+
+1:03:07.6 --> 1:03:08.5
+Treasure Hunt works
+
+1:03:08.5 --> 1:03:09.2
+is really
+
+1:03:09.2 --> 1:03:10.7
+so Eric did a presentation
+
+1:03:10.7 --> 1:03:11.1
+about this
+
+1:03:11.1 --> 1:03:12.2
+at the Magical Crypto Conference
+
+1:03:12.2 --> 1:03:13.3
+and he made a really
+
+1:03:13.3 --> 1:03:14.1
+important observation
+
+1:03:14.1 --> 1:03:14.5
+I think
+
+1:03:14.5 --> 1:03:20.0
+which is that the way this treasure hunt works where he's taken private keys that store up a
+
+1:03:20.0 --> 1:03:23.9
+million dollars of bitcoin he's sharded them and he's encoding shards everywhere and he had like
+
+1:03:23.9 --> 1:03:30.5
+multiple copies and all sorts of um crazy elaborate hiding places this is literally impossible to do
+
+1:03:30.5 --> 1:03:35.3
+with any asset except for a cryptocurrency and i feel like this is something that's very exciting
+
+1:03:35.3 --> 1:03:40.9
+and very tangible that demonstrates the counterintuitive and novel properties of bitcoin
+
+1:03:40.9 --> 1:03:47.5
+to people who otherwise wouldn't see that that novelty yeah it's like real life ready player one
+
+1:03:47.5 --> 1:03:55.6
+it's incredible yeah and that's great so he used uh shamir's secrets correct to break up the key
+
+1:03:55.6 --> 1:04:02.0
+and then he broke up the keys into even more shards correct correct yeah yeah which is so like
+
+1:04:02.0 --> 1:04:08.4
+what he dropped on saturday was every teammate on his every person on his team has a special
+
+1:04:08.4 --> 1:04:13.2
+business card and if you get all their business cards you'll get one of the shards yeah yeah so
+
+1:04:13.2 --> 1:04:17.1
+i guess uh podcast listeners can't see it but i just pulled one of these cards out that he
+
+1:04:17.1 --> 1:04:21.8
+machined with a friend of his in brooklyn a couple days ago it's got the qr code that you can't really
+
+1:04:21.8 --> 1:04:27.2
+see it um this is the dopest business card i've ever seen there is a trick to getting the qr code
+
+1:04:27.2 --> 1:04:30.8
+out of there if you try to peel that paper is you're just going to ruin it yeah there's a
+
+1:04:30.8 --> 1:04:35.5
+a physical trick you can do um that i'm not allowed to say eric told me not to tell people
+
+1:04:35.5 --> 1:04:44.4
+um and this is i guess this hadn't really occurred to me until eric made this observation
+
+1:04:44.4 --> 1:04:52.4
+about how exciting that is um or how how tangible it is to see something like this
+
+1:04:52.4 --> 1:04:57.6
+and how it makes tangible a lot of weird aspects of it yeah because it's globally distributed you
+
+1:04:57.6 --> 1:05:01.0
+have teams the teams that are gathering have to be globally distributed because you need people
+
+1:05:01.0 --> 1:05:05.9
+and physical areas to find the clues and so you need people who are good hunters and then you need
+
+1:05:05.9 --> 1:05:11.7
+good cryptographers so people were basically brute forcing yeah they would read read the html css of
+
+1:05:11.7 --> 1:05:16.2
+the first three shards and were able to like brute force the the third or fourth key yeah um but
+
+1:05:16.2 --> 1:05:22.0
+that's the that's the problem they face it's making it harder um over time he said he got a call from
+
+1:05:22.0 --> 1:05:27.5
+one of his quant buddies at like a huge hedge fund is writing high frequency trading scripts and he's
+
+1:05:27.5 --> 1:05:32.4
+on the case now so trying to make it harder for those types of mines is uh it's gonna be fun to
+
+1:05:32.4 --> 1:05:36.3
+watch yeah it will absolutely be fun to watch and i really i hope that this will get a lot of
+
+1:05:36.3 --> 1:05:41.0
+traction in the public eye i think it'll be a very good thing for bitcoin if we have a bigger
+
+1:05:41.0 --> 1:05:46.8
+price pump that uh that million dollar price prize is gonna rise and uh yeah i guess it already has
+
+1:05:46.8 --> 1:05:51.8
+i didn't even think about that we've had a hell of a week on the markets so yeah so yeah that's
+
+1:05:51.8 --> 1:05:55.6
+that million is probably way above a million right not way above but above a million could
+
+1:05:55.6 --> 1:06:00.2
+be close to two yeah i don't know yeah i should ask him that's that's like it's like the fomo
+
+1:06:00.2 --> 1:06:05.2
+like think about the fomo of just like acquiring bitcoin but the fomo for this i guess around the
+
+1:06:05.2 --> 1:06:09.9
+time if the announcement i'm not sure exactly how many bitcoin but it's around like 200 bitcoin
+
+1:06:09.9 --> 1:06:14.2
+210 bitcoin or something like that like as this race goes on at the price is going up it's going
+
+1:06:14.2 --> 1:06:20.0
+to get more intense yeah uh more fomo so that's going to be fun to watch um we're an hour and
+
+1:06:20.0 --> 1:06:25.0
+five minutes in here we're 20 minutes over over my a lot of time thank you for for indulging me
+
+1:06:25.0 --> 1:06:30.5
+yeah thank you i want to uh end it on get to know a little bit more about the the person in the last
+
+1:06:30.5 --> 1:06:34.9
+five minutes so you are into climbing we were talking about free solo before what about climbing
+
+1:06:34.9 --> 1:06:38.8
+interests you does it help you get your mind away from this stuff are you thinking about the stuff
+
+1:06:38.8 --> 1:06:43.3
+while you're climbing is it therapeutic no it definitely helps me get my mind away so i was
+
+1:06:43.3 --> 1:06:48.7
+introduced to climbing actually by peter todd who's well known in the bitcoin space i was visiting
+
+1:06:48.7 --> 1:06:54.4
+some folks at the bhb lab in milan uh where peter used to spend quite a lot of time working
+
+1:06:55.2 --> 1:06:56.4
+I don't know if he does now.
+
+1:06:56.4 --> 1:06:57.6
+They restructured a little bit,
+
+1:06:57.6 --> 1:06:59.4
+and I'm not sure how his projects moved there.
+
+1:06:59.9 --> 1:07:02.4
+But I wound up in Milan visiting some friends of mine,
+
+1:07:03.0 --> 1:07:05.3
+Giacomo Luzuko, who everyone on Twitter knows,
+
+1:07:05.9 --> 1:07:08.9
+and Mir Limponi, and Peter Todd.
+
+1:07:09.6 --> 1:07:12.5
+And we went to a climbing gym in Milan,
+
+1:07:12.5 --> 1:07:14.1
+and I really got into it.
+
+1:07:15.8 --> 1:07:17.6
+What I find is it does help me.
+
+1:07:18.1 --> 1:07:19.4
+So I can't think about Bitcoin.
+
+1:07:19.5 --> 1:07:23.3
+When you're on the wall and if you screw up, then you fall,
+
+1:07:23.3 --> 1:07:28.5
+There's very much a physical need to focus on what your body is doing
+
+1:07:28.5 --> 1:07:29.7
+and how your body is positioned.
+
+1:07:30.1 --> 1:07:36.0
+And it helps to be aware of something so physical and concrete
+
+1:07:36.0 --> 1:07:41.0
+when you spend all of your time otherwise doing such incredible abstract things.
+
+1:07:41.4 --> 1:07:43.8
+And I find it's very grounding and it's very meditative,
+
+1:07:43.8 --> 1:07:45.5
+and I enjoy it for that reason.
+
+1:07:45.9 --> 1:07:47.9
+You're reintroduced to your mortality?
+
+1:07:48.6 --> 1:07:49.4
+Yes, yeah.
+
+1:07:49.9 --> 1:07:52.3
+It's good to have that happen, I think.
+
+1:07:52.3 --> 1:07:53.4
+No, it definitely is.
+
+1:07:54.3 --> 1:07:56.0
+And I'm not going to ruin Free Solo for you,
+
+1:07:56.0 --> 1:07:57.0
+but I think you're really going to like it.
+
+1:07:57.3 --> 1:07:57.9
+Yeah, I should.
+
+1:07:58.6 --> 1:08:01.4
+As I said, it's open on my Amazon page right now,
+
+1:08:01.5 --> 1:08:02.7
+and I still have not clicked play.
+
+1:08:04.2 --> 1:08:07.4
+All right, I'm going to let you get on with your day here.
+
+1:08:07.9 --> 1:08:10.4
+Before we part, do you have a word of advice,
+
+1:08:11.8 --> 1:08:14.2
+something you want to bring to the attention of the freaks out there,
+
+1:08:14.2 --> 1:08:14.4
+anything?
+
+1:08:15.8 --> 1:08:18.3
+All right, so I have something very specific that I want to say,
+
+1:08:18.3 --> 1:08:22.6
+which is that Shamir secret sharing is exactly the right tool
+
+1:08:22.6 --> 1:08:25.4
+for running an enormous treasure hunt where somebody takes all the money.
+
+1:08:25.5 --> 1:08:27.8
+It is not a substitute for multi-signatures.
+
+1:08:28.4 --> 1:08:29.8
+That's a very good point.
+
+1:08:30.4 --> 1:08:31.6
+That's an intuition.
+
+1:08:31.6 --> 1:08:33.5
+When people hear about Shamir secret sharing,
+
+1:08:33.6 --> 1:08:34.4
+they think it's super cool.
+
+1:08:34.4 --> 1:08:36.6
+I can split my Bitcoins up amongst multiple people.
+
+1:08:36.9 --> 1:08:40.8
+But the point of secret sharing is that somebody reconstructs a whole key
+
+1:08:40.8 --> 1:08:41.4
+and spends it.
+
+1:08:42.0 --> 1:08:45.6
+So if you're using it this way, that's great for a treasure hunt.
+
+1:08:46.1 --> 1:08:47.3
+It's still one key.
+
+1:08:47.3 --> 1:08:48.7
+It's still one key, exactly.
+
+1:08:49.4 --> 1:08:52.1
+Versus using a multi-signature, where it's never one key.
+
+1:08:52.3 --> 1:08:58.8
+It's actually an interactive protocol where multiple parties have to all contribute to the specific transaction they're signing.
+
+1:08:59.2 --> 1:09:01.2
+Yeah, so be aware of that, freaks. Be aware.
+
+1:09:01.5 --> 1:09:02.8
+Yeah, there we go. That is my advice.
+
+1:09:03.0 --> 1:09:05.1
+Thank you for that PSA, and thank you for joining us, Andrew.
+
+1:09:06.2 --> 1:09:07.2
+It's been a pleasure, man.
+
+1:09:07.5 --> 1:09:08.7
+Yeah, for me as well.
+
+1:09:09.0 --> 1:09:09.8
+Peace and love, freaks.
