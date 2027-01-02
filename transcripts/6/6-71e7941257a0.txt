@@ -1,0 +1,2480 @@
+0:00:00.0 --> 0:00:06.3
+What is up, freaks? I hope all is well. Happy Friday. It's your boy, Marty Bent, here to introduce this week's episode.
+
+0:00:06.5 --> 0:00:14.0
+We got Bitcoin Sign Guy in the studio again. Always a pleasure to have BSG in the studio this time, though.
+
+0:00:14.6 --> 0:00:18.4
+Talking about what may be a controversial topic to some people out there.
+
+0:00:18.6 --> 0:00:24.0
+A lot of people think this project is a shitcoin. I'm not so convinced it's a shitcoin yet.
+
+0:00:24.6 --> 0:00:28.1
+There are a lot of questions about the initial distribution of the address space,
+
+0:00:29.0 --> 0:00:45.0
+But forgetting that, I think the ethos and goals of the Erbit Project are extremely fascinating, extremely crucial, more importantly, at this particular junction that we find ourselves in here.
+
+0:00:46.3 --> 0:00:51.3
+I don't know if you guys saw the New York Times article that came out yesterday in the series
+
+0:00:51.3 --> 0:00:55.0
+I think they're on part three of the series by this point already this morning
+
+0:00:55.5 --> 0:00:58.8
+but it seems that we are not really good at securing our data
+
+0:00:58.8 --> 0:01:02.9
+and URBIT is a project that is aiming to help secure our data
+
+0:01:03.6 --> 0:01:06.0
+so I was very interested to sit down with BSG
+
+0:01:06.9 --> 0:01:10.8
+dive into URBIT, how it works
+
+0:01:11.8 --> 0:01:13.6
+and how they've been refining their pitch
+
+0:01:13.6 --> 0:01:21.0
+it's been uh erbit's always been a bit of a uh i'm not gonna lie confusing project to me
+
+0:01:21.0 --> 0:01:27.3
+i'm getting less and less confused as time goes on i learn more about it uh bsg seems to think
+
+0:01:27.3 --> 0:01:33.8
+that erbit is an essential uh system uh for bitcoin in the future if you really want to secure
+
+0:01:33.8 --> 0:01:40.8
+bitcoin at the individual level he believes that erbit is an imperative so we talked about it for
+
+0:01:40.8 --> 0:01:44.7
+about an hour and 50 minutes i believe i don't know i haven't uploaded the audio file yet
+
+0:01:45.4 --> 0:01:48.9
+recording the ad first speaking of the ad this episode of tales from the crypt is brought to you
+
+0:01:48.9 --> 0:01:54.6
+by the cash app you freaks already know all about them they're helping you stack sats they're helping
+
+0:01:54.6 --> 0:01:58.4
+you send stats they're helping you receive sats and now they're helping you stack slivers of
+
+0:01:58.4 --> 0:02:03.6
+stocks if you want to or slivers of shares uh introducing cash app investing you freaks already
+
+0:02:03.6 --> 0:02:08.6
+know all about them uh if you ever have wanted to invest in a stock but have not invested because
+
+0:02:08.6 --> 0:02:13.2
+it's a bit out of your price range cash app investing is now letting you buy slivers of
+
+0:02:13.2 --> 0:02:18.6
+shares you can buy as little as one dollar uh excuse me buy uh yeah as little as one dollar
+
+0:02:18.6 --> 0:02:24.5
+worth of your favorite stock um on top of that they still have the boost program which is an
+
+0:02:24.5 --> 0:02:30.6
+incredible program that allows you to go to uh cash app partner merchants and save my favorite
+
+0:02:31.4 --> 0:02:39.3
+uh recently i like the mta they have the mta mta boost here in new york city and uh you save a
+
+0:02:39.3 --> 0:02:44.9
+dollar on the subway um and again don't forget you can stack slivers of shot shares and because
+
+0:02:44.9 --> 0:02:47.9
+cash app is directly connected to your bank account there's no four to five day waiting
+
+0:02:47.9 --> 0:02:51.8
+periods for inbound transfers so you can start investing today broker services are provided by
+
+0:02:51.8 --> 0:02:57.0
+cash app investing a subsidiary of square and member sipc as always use the code stacking sats
+
+0:02:57.0 --> 0:03:00.4
+that's one word stacking sats you're going to get ten dollars and ten dollars going to go to
+
+0:03:00.4 --> 0:03:04.9
+our good friends at owls lacrosse owls lacrosse is going to get ten dollars if you use the code
+
+0:03:04.9 --> 0:03:09.5
+stacking sats download the cash app from the app store or google play store today
+
+0:03:10.0 --> 0:03:17.6
+enjoy this conversation uh enter it with an open mind i would i would uh suggest uh yeah enjoy
+
+0:03:28.7 --> 0:03:34.0
+explain erbit to me or i'll fucking kill you don't dumb it down don't dumb it down to some
+
+0:03:34.0 --> 0:03:40.3
+vague shit explain erbit to me right now or i'll literally fucking kill you what the fuck is arvo
+
+0:03:40.3 --> 0:03:46.7
+what the fuck are azimuth points don't dumb it down or i'll fucking kill you bitcoin sign guy
+
+0:03:46.7 --> 0:03:53.5
+what the fuck is erbit what the fuck is erbit explain erbit to me right fucking now
+
+0:03:55.4 --> 0:04:01.5
+Urbit is a it's a tent man what can I say it's a tent you bring it out into the wilderness
+
+0:04:02.9 --> 0:04:07.7
+it unfolds and then you live in it what do we talk about first why so many people hate it or
+
+0:04:07.7 --> 0:04:13.6
+why so many people like it I think only Matt O'Dell hates Urbit I don't know man I've seen
+
+0:04:13.6 --> 0:04:19.5
+a lot of haters on the internet Matt O'Dell and there's some people like Glenn Weil they
+
+0:04:19.5 --> 0:04:25.0
+they hate erbert too what is what is glenn weill like what is he is he like the quadratic voting
+
+0:04:25.0 --> 0:04:31.5
+guy i think he's a kook i'm not sure um like vitalik's big fan of that guy right probably
+
+0:04:32.4 --> 0:04:36.4
+that would that would add up yeah so if you freaks are gonna tell i'm sitting down with
+
+0:04:36.4 --> 0:04:41.0
+bitcoin sign guy again it's good to be back freaks it's always good to be back it's good
+
+0:04:41.0 --> 0:04:45.1
+to have you back at the holidays we got a nice christmas tree over here smells good yes merry
+
+0:04:45.1 --> 0:04:50.5
+christmas everyone merry christmas how have you been i've been well what have you been doing i
+
+0:04:50.5 --> 0:04:58.1
+have been up to many things one of which is being the uh the bitcoin ambassador at urbit
+
+0:05:00.3 --> 0:05:05.4
+what is the bitcoin ambassador at urbit though it well it's to make a
+
+0:05:06.7 --> 0:05:12.6
+to make a loose marriage between bitcoin and urbit since i think that there are two
+
+0:05:12.6 --> 0:05:18.1
+projects that can benefit each other in a lot of ways why the fuck would bitcoin want to engage in
+
+0:05:18.1 --> 0:05:26.8
+this marriage why would bitcoin want to engage in this marriage well it's a little scary using
+
+0:05:26.8 --> 0:05:33.9
+bitcoin uh and i say this as someone that is pretty much on the cutting edge of bitcoin you
+
+0:05:33.9 --> 0:05:39.3
+sort of have your balls in your throat every time you use a hardware wallet every time you
+
+0:05:40.9 --> 0:05:50.8
+manage your keys in any regard. It's always a little scary. And so part of this is that
+
+0:05:50.8 --> 0:06:00.8
+we don't really have an entire system that is hospitable to cryptographic assets, if you will.
+
+0:06:00.8 --> 0:06:24.6
+So Erbit is, just to back up a little bit, Erbit is a computer, a virtual machine that is functionally programmed and essentially makes it very easy to run a personal server and essentially makes it very easy to have data security over your digital life.
+
+0:06:25.5 --> 0:06:31.6
+yeah so it's bringing the storage and self-compute uh dream that a lot of bitcoiners have had for a
+
+0:06:31.6 --> 0:06:37.7
+while to the fore it seems this is something that's uh interested me for as long as i've
+
+0:06:37.7 --> 0:06:42.5
+been in bitcoin the concept of securing your own data and doing self-compute on your own machines
+
+0:06:42.5 --> 0:06:49.4
+and stuff like that right um how is how is erbit doing this what the fuck is going on explain erbit
+
+0:06:49.4 --> 0:07:00.7
+to me dude i'll explain it a bit so to back way up we have from the dawn of the personal computing
+
+0:07:00.7 --> 0:07:12.6
+revolution uh an idea that the internet would be this agora a a forum where everyone would
+
+0:07:12.6 --> 0:07:21.9
+communicate peer-to-peer and the computer would be a bicycle for the mind and so we have this
+
+0:07:21.9 --> 0:07:30.6
+i won't say utopian view of what the internet could be but it's it's certainly
+
+0:07:31.7 --> 0:07:41.8
+a an ideal of of peer-to-peer networks where you do control your digital life and you
+
+0:07:42.6 --> 0:07:49.9
+you compute in a peer-to-peer fashion and so it was originally thought that it was crazy that
+
+0:07:49.9 --> 0:07:57.8
+you'd even have a personal computer in the home uh and then now we're sort of in a in a place
+
+0:07:57.8 --> 0:08:03.6
+where everyone has a personal computer but nobody has a personal server in their home why because
+
+0:08:03.6 --> 0:08:11.2
+the unix system is incredibly hard to just keep online it's really hard to keep anything
+
+0:08:12.1 --> 0:08:18.4
+online in a self-hosted fashion just because there's so many software dependencies and
+
+0:08:18.4 --> 0:08:29.0
+what you're building on is an amalgamation of you know 30 years of protocols and and layers
+
+0:08:29.0 --> 0:08:36.4
+so it's it's all been built up into this frankenstack and erbit essentially uh
+
+0:08:36.4 --> 0:08:46.1
+just abstracts all that away gives you a virtual machine that connects to its own network it has
+
+0:08:46.1 --> 0:08:52.8
+its own infrastructure nodes and uh root servers for address space these are sometimes known as
+
+0:08:52.8 --> 0:08:59.2
+galaxies or stars but they're just don't let the jargon confuse you they're just uh the jargon
+
+0:08:59.2 --> 0:09:05.1
+sucks they're just they're just nodes they're just infrastructure nodes and so uh
+
+0:09:05.1 --> 0:09:24.7
+And then every end address on the network is a computer, a strictly typed and functional computer that an individual controls with their own networking keys.
+
+0:09:24.7 --> 0:09:51.0
+And so the goal here is to make it very easy for these people who have these computers to use peer-to-peer applications where they determine who gets to receive the content they're sending without middlemen,
+
+0:09:51.0 --> 0:09:56.1
+without any intermediary that could otherwise abuse you.
+
+0:09:56.4 --> 0:09:58.8
+So right now, for example, Facebook.
+
+0:09:59.2 --> 0:10:01.8
+If you want to send a Facebook message to someone,
+
+0:10:01.9 --> 0:10:04.1
+you don't actually send them the Facebook message.
+
+0:10:04.1 --> 0:10:08.9
+You send Facebook the message, and then Facebook sends them the message.
+
+0:10:09.3 --> 0:10:19.8
+So Erbit is something that will let you communicate directly to people.
+
+0:10:19.8 --> 0:10:24.2
+and not have to consider a middleman
+
+0:10:24.2 --> 0:10:27.2
+who might then, you know, give you a free service
+
+0:10:27.2 --> 0:10:31.6
+but abuse your privacy, serve you ads.
+
+0:10:31.8 --> 0:10:35.4
+I mean, the internet, we've discussed this before.
+
+0:10:35.6 --> 0:10:39.6
+The internet is an absolute sewer of advertisements and trackers.
+
+0:10:39.8 --> 0:10:42.0
+There were some hilarious memes on Twitter the other day
+
+0:10:42.0 --> 0:10:47.3
+where it was the steps to read an article online.
+
+0:10:47.3 --> 0:10:48.2
+Did you see that?
+
+0:10:48.2 --> 0:10:57.8
+it was nine steps is okay navigate to web page no i accept the cookies then uh turn down turn
+
+0:10:57.8 --> 0:11:05.2
+down the subscribe to the newsletter yeah subscribe button the pop out ad uh all the
+
+0:11:05.2 --> 0:11:15.4
+little pinches and pokes that the internet heaps upon you because ultimately you don't have
+
+0:11:15.4 --> 0:11:23.2
+have you don't have the keys at the end of the day to your to your data on you know gmail on
+
+0:11:23.2 --> 0:11:32.2
+facebook on twitter you don't have the keys um and so yeah the analogy that you could make there is
+
+0:11:32.2 --> 0:11:42.2
+uh google if if a lot of our lives are on google right like gmail g suite so google doesn't
+
+0:11:42.2 --> 0:11:47.5
+actually if if you consider that your house you don't actually have the keys to that house you
+
+0:11:47.5 --> 0:11:53.2
+have a secret knock that google assigns to you and that's your password right well i like that
+
+0:11:53.2 --> 0:12:02.7
+so you don't actually if you wanted to just up and leave you don't own you don't own the house
+
+0:12:02.7 --> 0:12:09.4
+you don't own the things inside of it it's it's all on google servers and until you can repatriate
+
+0:12:09.4 --> 0:12:17.2
+that data to a server that you are in full control over you will probably never have digital
+
+0:12:17.2 --> 0:12:26.6
+sovereignty and so the the parallel with bitcoin is we realized it was really in many ways bitcoin
+
+0:12:26.6 --> 0:12:34.1
+has been driving this realization is that a server is an implement of self-sovereignty
+
+0:12:34.1 --> 0:13:04.0
+What is running a Bitcoin node? Running a Bitcoin node is running a server that serves the Bitcoin blockchain. And so when you actually own valuable information, as opposed to just querying it and existing, you know, operating on it in a client only fashion, when it's owned by someone else, you know, it unlocks a greater,
+
+0:13:04.1 --> 0:13:13.4
+possibility uh frontier for for i guess human interaction online yeah
+
+0:13:17.1 --> 0:13:22.7
+so let's get back to why some people hate erbit does erbit have a blockchain
+
+0:13:22.7 --> 0:13:29.3
+erbit does not have a blockchain erbit has as i said before an address space right so
+
+0:13:29.3 --> 0:13:35.3
+let's talk a little bit about address spaces we have one address space that most people use today
+
+0:13:35.3 --> 0:13:47.8
+dns right so websites uh you know there are root servers for the domain name system that currently
+
+0:13:47.8 --> 0:13:56.4
+makes sure that there are is only one facebook.com that if you type in twitter.com you'll always get
+
+0:13:56.4 --> 0:14:06.2
+the website that's run by jack dorsey's company right so this domain name system i encourage
+
+0:14:06.2 --> 0:14:11.7
+your listeners i encourage the freaks to go back and read the history on this one
+
+0:14:11.7 --> 0:14:19.9
+the current domain name system is basically a department of defense project uh darpanet arpa
+
+0:14:19.9 --> 0:14:26.5
+and so you can go deep on that one but the question is you know how
+
+0:14:28.3 --> 0:14:37.2
+how do you make a private alternative to the domain name system how do you get an address
+
+0:14:37.2 --> 0:14:47.0
+space that people want to use and that wasn't that didn't have such a taint a tainted a tainted
+
+0:14:47.0 --> 0:14:58.6
+genesis and so erbit said okay we're going to make our own address space and the goal is to
+
+0:14:58.6 --> 0:14:59.6
+have
+
+0:14:59.6 --> 0:15:05.9
+have a few features of the address space one you want basically any address to be
+
+0:15:06.9 --> 0:15:15.5
+like nearly as good as any other so for that reason urban addresses actually mostly sound
+
+0:15:15.5 --> 0:15:24.2
+like quasi gibberish so for example my my urban address is pinned at timid and uh you know my
+
+0:15:24.2 --> 0:15:36.5
+friend logan he has takrit socrip so this i'm a niswed hassler there you go there you go um
+
+0:15:36.5 --> 0:15:43.9
+who else has a good one the the coolest one is uh there's an erbit employee joe he's got master
+
+0:15:43.9 --> 0:15:49.8
+morzod which is getting a snow squall warning right now excuse me snow squall warning what are
+
+0:15:49.8 --> 0:15:54.5
+you getting that from the erbit weather app no it's coming straight from tip cook because we have
+
+0:15:54.5 --> 0:16:06.0
+a weather app you do yeah pause yeah we have a weather app and uh in the next in maybe in the
+
+0:16:06.0 --> 0:16:13.2
+mid-spring we'll have a sundial boss these are these are the cutting edge applications that you
+
+0:16:13.2 --> 0:16:19.8
+can use on orbit before we get back to but yeah yeah i have seen like the chat app too that looks
+
+0:16:19.8 --> 0:16:24.2
+really cool like um all right so back to the namespace why are these names weird why do i why
+
+0:16:24.2 --> 0:16:34.1
+am i named niswed hassler sure so it's basically to make a name that's human readable uh and human
+
+0:16:34.1 --> 0:16:42.5
+intelligible and memorable but that doesn't really promote premium address space like we think that
+
+0:16:42.5 --> 0:16:49.4
+premium address space is kind of it misplaces some incentives like just squatting on premium
+
+0:16:49.4 --> 0:16:56.3
+address yeah premium addresses which is something that a mutual friend of ours loves to do oh yes
+
+0:16:56.3 --> 0:17:04.1
+he does maybe this is why he doesn't like erbit that may actually be the case he's like oh my
+
+0:17:04.1 --> 0:17:11.2
+my uh my primo my primo domain holdings are are going to be devalued uh but then
+
+0:17:11.2 --> 0:17:19.7
+the other aspect of urban address space that i think is really more important is that it's scarce
+
+0:17:19.7 --> 0:17:29.6
+uh so with with ip addresses you can have infinite ip addresses and so all you need
+
+0:17:29.6 --> 0:17:38.0
+to do to spin up a botnet is just you know generate a lot of ip addresses with erbit
+
+0:17:38.0 --> 0:17:49.0
+because there's only approximately four billion addresses uh you deter those types of
+
+0:17:49.0 --> 0:17:54.6
+civil attacks where people what was that number four billion approximately four billion it's two
+
+0:17:54.6 --> 0:18:07.2
+to the 32 so it's like four and change uh but around there um so the the idea there is you
+
+0:18:07.2 --> 0:18:16.3
+you want it to be costly to uh acquire an urban address it doesn't need to be a lot of money it
+
+0:18:16.3 --> 0:18:23.8
+it shouldn't really ever be more than you know 10 bucks to to acquire a networking key
+
+0:18:23.8 --> 0:18:31.6
+but it should be positive and you know not it should be non-zero and positive
+
+0:18:32.7 --> 0:18:41.6
+such that people can't just buy up tons of addresses and continue spamming you like the
+
+0:18:41.6 --> 0:18:47.6
+the reason why this is important is because actually a lot of the internet services that
+
+0:18:47.6 --> 0:18:56.0
+we currently use paper over the fact that there is and i'll use the word again just a complete sewer
+
+0:18:56.0 --> 0:19:07.8
+of you know content being being sent over over their system so twitter has massive botnets
+
+0:19:07.8 --> 0:19:18.6
+google uh has you know very sophisticated machine learning uh algorithms to basically keep the spam
+
+0:19:18.6 --> 0:19:25.0
+that you get sent in your spam folder yeah and we've been getting nicked on that on the newsletter
+
+0:19:25.0 --> 0:19:31.4
+take a look take a look i encourage anyone who has gmail at least uh or or whatever your email
+
+0:19:31.4 --> 0:19:40.8
+client is. Go to your spam folder and see how much spam you get. And it's basically like you're
+
+0:19:40.8 --> 0:19:53.4
+living in a gypsum palace, you know, where there's a very thin sort of gilded veneer between you and
+
+0:19:53.4 --> 0:20:01.8
+just the pile of shit that uh that exists all around you and so yeah the only reason why our
+
+0:20:01.8 --> 0:20:08.6
+why our internet experience is even workable is because of those sort of machine learning
+
+0:20:08.6 --> 0:20:16.6
+uh algorithms which which keep our uh which you know filter out spam very advanced spam filters
+
+0:20:16.6 --> 0:20:23.3
+but increasingly you know the only people that can design really good spam filters are people
+
+0:20:23.3 --> 0:20:31.6
+that have millions or billions of dollars and so that it further centralizes the uh the
+
+0:20:32.8 --> 0:20:39.5
+the power to even provide internet services so urbit's alternative is okay if you have a scarce
+
+0:20:39.5 --> 0:20:48.3
+address space and it becomes uh possible to associate reputation with an address because
+
+0:20:48.3 --> 0:20:56.9
+you have uh you know a limited number of them it's costly to burn one um by spamming uh you
+
+0:20:56.9 --> 0:21:06.0
+can eventually create you know a a system of online reputation that is that actually addresses
+
+0:21:06.0 --> 0:21:14.1
+the problem of uh you know digital reputation rather than just sort of plastering over it
+
+0:21:16.1 --> 0:21:20.1
+yeah let's so let's try to hone this in and peel back the layers a little bit here
+
+0:21:20.6 --> 0:21:24.5
+so going back to the address space in my mind that's like the big contention of people's like
+
+0:21:24.5 --> 0:21:29.8
+the original uh distribution of those addresses let's talk about the launch of that and then
+
+0:21:31.7 --> 0:21:35.8
+um and then let's talk to mechanics of how this like all works like when you get an address what
+
+0:21:35.8 --> 0:21:44.6
+does that represent how do you build a reputation and then like are we really trying to build a
+
+0:21:44.6 --> 0:21:52.9
+whole new internet here is it possible yes so yeah we definitely are trying to build a whole
+
+0:21:52.9 --> 0:21:59.4
+new internet but this should have been clear from the moment we started with bitcoin yes so you know
+
+0:21:59.4 --> 0:22:09.0
+bitcoin is uh you know a new erp is older than bitcoin right it it actually is yes so erbit
+
+0:22:09.0 --> 0:22:17.4
+is is still it's an older project and it's a younger project it's a more it's a more
+
+0:22:17.4 --> 0:22:24.2
+wide-ranging project than bitcoin you know bitcoin is a single network protocol whereas
+
+0:22:24.2 --> 0:22:33.6
+erbit is you know the a mathematical definition for a computer and you know then every other
+
+0:22:33.6 --> 0:22:40.8
+you know computer protocol that you want to have as well like a virtual machine a file system
+
+0:22:40.8 --> 0:22:48.9
+a networking a networking protocol etc so dissect that uh phrase you just a mathematical
+
+0:22:48.9 --> 0:22:55.4
+deterministic computer or met yes so herb when i said earlier that orbit is a functional computer
+
+0:22:55.4 --> 0:23:04.9
+if you're if any of you freaks are into cs you'll know a functional computer is a computer
+
+0:23:04.9 --> 0:23:17.1
+that is defined in terms of a function so uh you have some functional programming languages like
+
+0:23:17.1 --> 0:23:25.5
+rust and lisp and haskell um and basically what i'll butcher this slightly probably so don't sue
+
+0:23:25.5 --> 0:23:34.9
+me but essentially what this means is that the computer the way that a computer updates uh you
+
+0:23:34.9 --> 0:23:44.5
+know its state is in terms of a a function where uh you know in calculus when you can do like you
+
+0:23:44.5 --> 0:23:49.6
+have f of x and then you have some function and then you have g of x and it's another function
+
+0:23:49.6 --> 0:23:56.8
+and you can also run like f of g of x so you can basically have a deterministic
+
+0:23:56.8 --> 0:24:08.4
+uh outlook on how a computer will interpret a certain you know event or piece of data that you
+
+0:24:08.4 --> 0:24:17.2
+pass it and so this differs from object-oriented programming which is what you know our current
+
+0:24:17.2 --> 0:24:24.6
+computing paradigm is built around which is more just like doing little uh you know actions on the
+
+0:24:24.6 --> 0:24:31.4
+margin and trying to to nudge the state into into the direction you want it to go it's not actually
+
+0:24:31.4 --> 0:24:41.0
+mathematically defined yeah that's pretty crazy so so by the way like a fully functional computer
+
+0:24:41.0 --> 0:24:50.2
+if you talk to cs folks like they'll say like it's pretty much the holy grail or like an idea
+
+0:24:50.2 --> 0:24:58.0
+so crazy it's like so few people have ever attempted it i think uh you know temple os is a
+
+0:24:58.0 --> 0:25:02.4
+is a progenitor to urbit in this regard if you want to go down that rabbit hole
+
+0:25:02.4 --> 0:25:12.5
+uh but it's it's certainly an ambitious an ambitious project um and then to speak very
+
+0:25:12.5 --> 0:25:24.6
+briefly you know there's urbit has so many uh ways to discuss and um and explain so just very
+
+0:25:24.6 --> 0:25:30.6
+briefly when i said that erbit makes running a personal server very easy the reason the the
+
+0:25:30.6 --> 0:25:35.1
+core reason is that because it's a computer that's defined in terms of a pure function
+
+0:25:35.1 --> 0:25:44.0
+it can actually update itself it has basically the instructions to itself so that it knows
+
+0:25:45.6 --> 0:25:52.0
+given like a certain update known as an ota an over-the-air update it can basically
+
+0:25:52.0 --> 0:25:58.5
+keep itself running while it updates itself because it has the instructions on essentially
+
+0:25:58.5 --> 0:26:07.1
+how to do that and uh i i'm definitely transgressing your uh your command to not
+
+0:26:07.1 --> 0:26:12.9
+dumb it down but i'll just leave it at that because because an erbit computer can update itself
+
+0:26:14.6 --> 0:26:24.4
+uh uh the erbit developer community can actually update your computer for you and basically perform
+
+0:26:24.4 --> 0:26:31.2
+the tasks that would otherwise need to be performed by like a system administrator so most
+
+0:26:31.2 --> 0:26:40.3
+large companies or schools wherever whenever you have a group of people online there's usually
+
+0:26:40.3 --> 0:26:47.9
+a system administrator that just works day and night to make sure that uh content is you know
+
+0:26:47.9 --> 0:26:54.0
+continues to be delivered and at the extreme end you have things like you know the content
+
+0:26:54.0 --> 0:27:03.6
+delivery networks like cloudflare or youtube stuff like that where it all they do is you know pour
+
+0:27:03.6 --> 0:27:11.9
+millions upon millions of dollars into you know developers who are trained to keep stuff online
+
+0:27:11.9 --> 0:27:17.6
+whereas erbit it really equalizes that because the computer is functional it's like okay
+
+0:27:18.9 --> 0:27:24.0
+it can run without you needing to know how to administrate it
+
+0:27:25.7 --> 0:27:34.8
+um and so essentially that that's what lets it function as your server that is effortless
+
+0:27:34.8 --> 0:27:41.1
+basically and that and that lets you get on to like hosting your own data on peer-to-peer services
+
+0:27:42.3 --> 0:27:48.5
+okay so now let's jump we're sort of like jumping ahead but uh go ahead i was gonna say
+
+0:27:49.1 --> 0:27:52.4
+let's walk through the user experience like well let's walk through what you walked me through a
+
+0:27:52.4 --> 0:27:57.1
+few weeks ago like what is actually happening like to help people conceptualize i think it
+
+0:27:57.1 --> 0:28:02.1
+actually got a walkthrough of how people actually get on using urbit may help people understand it
+
+0:28:02.1 --> 0:28:08.8
+better sure so if you've ever you know done something like partition your drive and you know
+
+0:28:08.8 --> 0:28:16.3
+install a second operating system on your computer that's sort of what installing urbit is today
+
+0:28:16.3 --> 0:28:26.4
+uh and when you do that today uh you know erbit runs as a virtual machine on your computer and
+
+0:28:26.4 --> 0:28:38.1
+then you access it spins up your server and starts serving your erbit and then to access it you go
+
+0:28:38.1 --> 0:28:46.1
+literally through your web browser and you connect to it that way because it is literally online
+
+0:28:46.1 --> 0:28:53.8
+your your web browser connects to it through like a local host port yeah uh in the future
+
+0:28:54.6 --> 0:29:02.2
+we we think that it will be in in the very near future and it's all honestly shouldn't even call
+
+0:29:02.2 --> 0:29:10.2
+it the future like we're now at a point where uh the hardware to host things is actually incredibly
+
+0:29:10.2 --> 0:29:20.6
+cheap. So Urbit, having someone host your Urbit for you should be, you know, commodified. And so
+
+0:29:20.6 --> 0:29:32.8
+it should be very easy to securely give someone your networking, give someone the responsibility
+
+0:29:32.8 --> 0:29:39.4
+to keep your Urbit networked. And so that's something that, you know, Talon, the company
+
+0:29:39.4 --> 0:29:44.4
+that's leading development on orbit is working on and several others you sound like the trusted
+
+0:29:44.4 --> 0:29:51.0
+third parties are trying to get away from bro in it would seem that way except for the fact that
+
+0:29:51.0 --> 0:29:58.4
+at any time you revoke their access to your computer and you can
+
+0:29:58.9 --> 0:30:07.5
+pull it down and put it up with anyone else so imagine if like it would never happen but
+
+0:30:07.5 --> 0:30:12.9
+it's like bitcoin mining pools but if you could if you could you know download your entire google
+
+0:30:12.9 --> 0:30:21.4
+life uh and then give it to microsoft and they would know exactly what to do with it and they
+
+0:30:21.4 --> 0:30:30.9
+could set you up all over again um except you know they all have their own content fiefdoms
+
+0:30:30.9 --> 0:30:37.3
+and it's not in their interest to do that so that'll that'll never happen will never happen
+
+0:30:37.3 --> 0:30:44.7
+so the the way to do it is just make make the actual hardware service of
+
+0:30:44.7 --> 0:30:51.8
+like running the server just completely commodified we and then if you are a cypherpunk
+
+0:30:51.8 --> 0:30:57.6
+as i hope you would be you know it it won't actually be very it's not heavyweight at all
+
+0:30:57.6 --> 0:31:05.3
+it's very lightweight and if you want to run it yourself you could easily get something like the
+
+0:31:05.3 --> 0:31:14.3
+cypherpunk boxes like the casa node or the nodal node something like that or around that degree of
+
+0:31:15.2 --> 0:31:21.1
+you know hardware heft and you could literally keep it online yourself
+
+0:31:22.0 --> 0:31:28.2
+just keep your note in a box plugged in yeah the decision is there for you to do that if you want
+
+0:31:28.2 --> 0:31:35.7
+it right so it's still confusing i'm still a little confused i'm always confused with her but
+
+0:31:35.7 --> 0:31:47.2
+Sure. I mean, it's, um, it's probably easiest to explain just by telling you the types of things
+
+0:31:47.2 --> 0:31:55.5
+you can do. Yes. So Erbit messaging, uh, it's literally peer to peer messaging. Your server
+
+0:31:55.5 --> 0:32:02.7
+talks directly to the server of the person that you're sending the message to, uh, Erbit Twitter,
+
+0:32:02.7 --> 0:32:11.9
+uh which would be like our we're we're developing a micro threads app that will feel you know social
+
+0:32:11.9 --> 0:32:21.6
+media ish you know those erbit micro i don't want to call them tweets don't want to get uh sued but
+
+0:32:21.6 --> 0:32:32.6
+those erbit messages posts would be herbs herbs yeah all right that's it we're going with herbs
+
+0:32:33.3 --> 0:32:34.8
+Your herbs will be.
+
+0:32:36.3 --> 0:32:39.0
+Did you see what fucking BSG just herbed, dude?
+
+0:32:39.1 --> 0:32:39.5
+Dude.
+
+0:32:41.1 --> 0:32:43.0
+Talking about herbs, man.
+
+0:32:43.5 --> 0:32:44.3
+Herbs, man.
+
+0:32:45.2 --> 0:32:47.0
+What do you know about that morning ride?
+
+0:32:47.7 --> 0:32:49.3
+Give me the morning ride.
+
+0:32:49.8 --> 0:32:49.9
+Yeah.
+
+0:32:50.6 --> 0:32:52.1
+The morning herb, dude.
+
+0:32:53.5 --> 0:32:54.8
+So we're going to be herbing soon.
+
+0:32:55.0 --> 0:32:59.6
+Your herbs will be delivered to the.
+
+0:32:59.6 --> 0:33:07.5
+if you want to consume someone else's herbs uh you know their their erbit will be the one to
+
+0:33:07.5 --> 0:33:14.6
+actually deliver those to to your erbit what message relay network are those messages being
+
+0:33:14.6 --> 0:33:22.3
+relayed over so erbit has its own uh transport protocol it's called aims and it's end-to-end
+
+0:33:22.3 --> 0:33:31.6
+encrypted and you have fully peer-to-peer uh though you can you can actually so like i said
+
+0:33:31.6 --> 0:33:38.4
+urbit is an overlay network where sort of like how the internet was built on the backbone of
+
+0:33:38.4 --> 0:33:47.9
+telephone lines urbit basically is using the existing net infrastructure and sort of treating
+
+0:33:47.9 --> 0:33:54.4
+in a similar fashion so you can actually use any any network protocol that you want ultimately
+
+0:33:54.4 --> 0:34:01.7
+uh on your erbit so if you want to run your erbit and send stuff over tor i mean that's like
+
+0:34:01.7 --> 0:34:10.3
+sort of like wearing two condoms but uh it it works in the same way well no i would not use
+
+0:34:10.3 --> 0:34:14.1
+that analogy going forward using two condoms is a terrible idea because friction breaks the condom and ruins the whole purpose
+
+0:34:14.1 --> 0:34:19.1
+yeah i'm i'm i'm kidding are you gonna de-anonymize yourself if you run it through tour
+
+0:34:19.1 --> 0:34:25.5
+you know just wearing uh wearing a i'll uh i'll dial it back wearing a belt and suspenders there
+
+0:34:25.5 --> 0:34:33.2
+we go wearing it wearing a a cumber a cummerbund and suspenders is a bad luck very unnecessary
+
+0:34:33.9 --> 0:34:40.0
+no not a cummerbund you can wear cummerbund and suspenders sir oh yeah excuse me belt a belt
+
+0:34:40.0 --> 0:34:47.0
+about yeah my bad i'm sorry i'm not up to you have to post your prom pics now oh my god my
+
+0:34:47.0 --> 0:34:52.5
+prom pics yeah that's it that's what you get i have to find them shut up shut up marine and
+
+0:34:52.5 --> 0:35:04.2
+christina lovely ladies um what uh all right so i have a planet yeah let's walk and and once again
+
+0:35:04.2 --> 0:35:11.9
+uh you know here at erbit because we're i haven't heard urbit because we're reinventing the internet we make a lot of jargon
+
+0:35:11.9 --> 0:35:18.8
+to just put ourselves in the mindset that we've re to keep us in that mindset that we've reinvented
+
+0:35:18.8 --> 0:35:26.5
+things but a planet is synonymous with an urbit your urbit operating system your your particular
+
+0:35:26.5 --> 0:35:32.5
+urbit instance it's my urbit instance when i download it when i set it up when i got set it
+
+0:35:32.5 --> 0:35:38.3
+it up when i set it up uh got my name uh it was an unfortunate day for me to set up my orbit
+
+0:35:38.3 --> 0:35:43.9
+apparently i set up my orbit the day of the breach yes that's correct but uh if the breach
+
+0:35:43.9 --> 0:35:53.0
+was not going on i had to first check in with a dude named zod that's correct so zod is a a root
+
+0:35:53.0 --> 0:36:03.2
+server on uh the urban network its address is zero it's sort of the first the first galaxy or
+
+0:36:03.2 --> 0:36:10.3
+root server if you will the and it's it's analog to the current internet is like a dns root server
+
+0:36:10.3 --> 0:36:16.5
+essentially when we last met i really i really just had like a huge merkle tree envision in my
+
+0:36:16.5 --> 0:36:20.8
+head of how this data moves around so a planet is lower on the totem pool than zod which is a
+
+0:36:20.8 --> 0:36:29.4
+star that is a galaxy so it's it goes galaxy aka root node at the top and then intermediate
+
+0:36:29.4 --> 0:36:38.9
+step are the infrastructure nodes which are stars think of those as you know isps and then
+
+0:36:38.9 --> 0:36:45.7
+at the lowest level you have individual addresses which is aka planets which is what i'm interacting
+
+0:36:45.7 --> 0:36:54.8
+which is what you have uh but to to get acquainted with the network you are introduced to other
+
+0:36:54.8 --> 0:37:01.9
+addresses through through the root nodes yeah so zod is just one root node right there's many
+
+0:37:01.9 --> 0:37:12.1
+zod is one of 256 okay root nodes two to the eight and then so i think each star has a number
+
+0:37:12.1 --> 0:37:16.4
+of planets under it and then those stars communicate excuse me those planets communicate
+
+0:37:16.4 --> 0:37:21.9
+with their stars those nodes communicate with the root right so root servers so what you're trying
+
+0:37:21.9 --> 0:37:31.3
+to do is find what those what those servers are meant for is to help you find the ip address of
+
+0:37:31.3 --> 0:37:43.1
+the planet or individual erbit that you're looking to contact and so they it's designed in in that
+
+0:37:43.1 --> 0:37:51.5
+three-stage tree fashion because just algorithmically if you try to uh have you ever
+
+0:37:51.5 --> 0:37:55.0
+seen those sorting algorithms where it's like will you please change it to nodes root servers
+
+0:37:55.0 --> 0:38:00.1
+and what the plan shit just too confusing can we make an official erbit team it's it's a point
+
+0:38:00.1 --> 0:38:06.0
+well taken it's a point well taken see i i've gone through the full i've gone through the full
+
+0:38:06.0 --> 0:38:12.1
+arc of this where when you when you originally find erbit you know it is too confusing and
+
+0:38:12.1 --> 0:38:19.0
+you don't like the jargon and then eventually once you're once you fully get it it's like okay
+
+0:38:19.0 --> 0:38:26.8
+very cool like everything on this system has its own you know fun little pet name but yes your your
+
+0:38:26.8 --> 0:38:35.2
+your point is well taken but so moving back to pure discovery when you have those uh you know
+
+0:38:35.2 --> 0:38:41.7
+those sorting algorithms have you ever seen those uh youtube videos of it's like 20 different ways
+
+0:38:41.7 --> 0:38:48.6
+where they're sorting those little color bands and you see the algorithm moving back and forth
+
+0:38:48.6 --> 0:38:55.0
+and putting things in order so it's sort of like you have these algorithms to find things
+
+0:38:55.6 --> 0:39:01.5
+and so one way you could do it is a planet just starts going through all four billion addresses
+
+0:39:01.5 --> 0:39:08.7
+like okay where is the where is the one i'm looking for but it's actually much faster if you
+
+0:39:08.7 --> 0:39:16.9
+do it in a tree model where you go up a level ask that sponsor if they know where it is and if they
+
+0:39:16.9 --> 0:39:22.7
+don't know where it is you ask the other you ask the the root node sponsors like the highest level
+
+0:39:22.7 --> 0:39:29.3
+and then you go up the tree and down the tree so that's simply just meant for efficiency could
+
+0:39:29.3 --> 0:39:35.2
+this be coordinated meet space still like two people uh like if you just told me your name
+
+0:39:35.2 --> 0:39:40.8
+like why would i have to find you i have to find you to open up a communications channel right
+
+0:39:40.8 --> 0:39:45.0
+because you're in the network because you yes because for the initial contact you need to
+
+0:39:45.0 --> 0:39:56.0
+find out what IP address they're under. And so the point of that is just to encounter someone
+
+0:39:56.0 --> 0:40:01.2
+the first time. And then after that, it's peer-to-peer communication. So that's why we have
+
+0:40:01.2 --> 0:40:11.4
+these infrastructure nodes. But then after that, it's really a fully peer-to-peer experience. So
+
+0:40:11.4 --> 0:40:19.3
+you have whatever application you're running it is literally served from your from your computer
+
+0:40:19.3 --> 0:40:30.0
+and it's received uh on the other side from your friend's computer and you can do whatever you want
+
+0:40:30.0 --> 0:40:38.8
+you know chat uh blog back and forth uh in the future we are building or not in the future
+
+0:40:38.8 --> 0:40:45.0
+Currently, we're building the beginnings of payment protocols for Erbit.
+
+0:40:45.3 --> 0:40:53.2
+So you can pay someone in their hosted web store, peer-to-peer fashion.
+
+0:40:53.5 --> 0:40:56.1
+And then this is to go fully back.
+
+0:40:56.2 --> 0:40:58.7
+This is where Bitcoin comes back in.
+
+0:40:59.0 --> 0:41:04.5
+Maybe that's Erbit's first killer app is a block explorer for people who don't want uh the browser is the browsers doxing their addresses.
+
+0:41:04.8 --> 0:41:06.1
+I mean, absolutely.
+
+0:41:06.5 --> 0:41:07.2
+Absolutely.
+
+0:41:07.2 --> 0:41:27.9
+Absolutely. So when I joked that I was, you know, the Bitcoin ambassador at Urbit, my core insight is really just that a computer, a very sound computer, you know, what do you want to be able to do with it?
+
+0:41:27.9 --> 0:41:36.9
+will obviously engage in digital commerce and then simultaneously a very sound money uh you know
+
+0:41:36.9 --> 0:41:46.9
+deserves a computer like that and it's it's it will be a better user experience to use uh you
+
+0:41:46.9 --> 0:41:53.1
+know at least for your hot wallet you know something a system like erbit versus you know
+
+0:41:53.1 --> 0:42:02.0
+plugging in a, a hardware wallet or, you know, trusting some custodial, some custodial, uh,
+
+0:42:02.8 --> 0:42:09.5
+solution or, or just having regular nodes, but having them on a computer that has many
+
+0:42:09.5 --> 0:42:16.8
+dependencies itself. Yeah. So fascinating. Where does Hoon come into all of this? Hoon is the
+
+0:42:16.8 --> 0:42:23.7
+language that urbit's the urbit operating system is written in so it's a it's a functional
+
+0:42:23.7 --> 0:42:34.4
+a functional and strictly typed uh programming language that you can actually learn to uh to
+
+0:42:34.4 --> 0:42:42.6
+code for free if you want to go to hoon school hoon school is a six-week course that talon offers
+
+0:42:42.6 --> 0:42:48.8
+that is actually hosted on erbit the classroom is in erbit chat room and you basically learn the
+
+0:42:48.8 --> 0:42:55.3
+basics of the language so for someone like me who had basically zero prior coding experience
+
+0:42:55.3 --> 0:43:03.4
+i basically didn't have any i didn't have any priors to unlearn um and so i've i've been doing
+
+0:43:03.4 --> 0:43:11.2
+pretty well with it um some people who are already you know advanced programmers they
+
+0:43:11.2 --> 0:43:19.0
+they will recognize that the syntax is substantially different and there's a lot to
+
+0:43:19.0 --> 0:43:28.5
+relearn about how a computer defines itself but uh eventually when you can get through that
+
+0:43:28.5 --> 0:43:39.6
+uh it's actually orders of magnitude easier to develop applications in hoon because it's a
+
+0:43:39.6 --> 0:43:47.2
+it's a functional language it's just so much more powerful uh and then the the strictly typed
+
+0:43:47.2 --> 0:43:54.2
+aspect is you know you don't have you know how other urbits will uh interpret the information
+
+0:43:54.2 --> 0:44:04.3
+that you're giving them so it's it it's much easy it's much easier for uh a small team to make
+
+0:44:04.3 --> 0:44:12.0
+something that seems world-class um whereas you know literally i i use the youtube example youtube
+
+0:44:12.0 --> 0:44:21.1
+needs thousands of people developing round the clock to just make youtube work uh but
+
+0:44:21.1 --> 0:44:28.3
+on erbit you know you could do it with many orders of magnitude less uh developer resources
+
+0:44:28.3 --> 0:44:36.0
+so erbit's out to take all of our jobs erbit is out to pretty much blast a hole in the current
+
+0:44:36.0 --> 0:44:45.8
+internet and just completely uh completely just take over the world i mean i i i say that glibly
+
+0:44:45.8 --> 0:44:52.8
+but actually the the name talon the talon corporation which is has been spearheading
+
+0:44:52.8 --> 0:44:56.4
+development on urbit is a reference to a borges novel
+
+0:44:56.8 --> 0:45:06.1
+where there's basically a parallel world that exists basically under the nose of the official world, official culture.
+
+0:45:08.2 --> 0:45:21.5
+And they go unnoticed for so long until one day it's, you know, the realization, like, oh, my gosh, this whole parallel Internet is all around us.
+
+0:45:21.7 --> 0:45:25.7
+This is very much how I think the world will see Bitcoin.
+
+0:45:27.2 --> 0:45:36.6
+they'll try to they'll sort of be blindsided by the degree to which it's developed one day and
+
+0:45:36.6 --> 0:45:44.0
+at that point it would be sort of too too late too rhizomatic to to stop or rupture
+
+0:45:45.8 --> 0:45:49.9
+why is there so much contention between bitcoin developers that i've spoken to
+
+0:45:49.9 --> 0:45:54.4
+and just anecdotally it seems like there's a split between developers do you think it's because
+
+0:45:54.4 --> 0:45:59.2
+uh the need to relearn a lot of the syntax for the language you think they think there's something
+
+0:45:59.2 --> 0:46:05.6
+structurally wrong with the way urbit's well it's uh i would say i've had people scold me
+
+0:46:05.6 --> 0:46:11.6
+for even like looking into right sure i think that the objection there are there are some
+
+0:46:11.6 --> 0:46:17.9
+objections which are pretty fair i would say which is okay urbit is super iconoclastic it
+
+0:46:17.9 --> 0:46:29.6
+basically throws everything away and starts from scratch and while linux may be a a bugbear to
+
+0:46:29.6 --> 0:46:39.6
+uh you know literally debug and keep online if you're running a server uh at least it all of its
+
+0:46:39.6 --> 0:46:51.2
+we we have pretty good history on you know figuring out where where it fails we we understand uh that
+
+0:46:51.2 --> 0:46:58.3
+we we understand the limitations of the system very well and it's just been uh it's had the
+
+0:46:58.3 --> 0:47:06.4
+kinks sort of ironed out of it for for many many years so it's it's lindy you could say uh whereas
+
+0:47:07.7 --> 0:47:17.8
+urbit says okay yes that has been the case but it's still nowhere close to where we need to be
+
+0:47:17.8 --> 0:47:24.2
+and it will never get there for where we need to be to give people the ability to run their
+
+0:47:24.2 --> 0:47:31.9
+own servers i think a good tell that urbit's version of this is correct is that i'm a pretty
+
+0:47:31.9 --> 0:47:40.0
+technically motivated person i like bitcoin i have my own node uh i where i where i can take
+
+0:47:40.0 --> 0:47:49.6
+ownership of my digital life i i do but literally running an email server too difficult for me like
+
+0:47:49.6 --> 0:47:57.2
+and it's not just me like bitcoiners across the spectrum have you know gmail accounts why is that
+
+0:47:57.2 --> 0:48:00.9
+If you're like such a big and bad cypherpunk, why are you using Gmail?
+
+0:48:01.0 --> 0:48:02.7
+Why don't you run your own email server?
+
+0:48:02.9 --> 0:48:05.3
+The answer is it's literally just too hard.
+
+0:48:05.8 --> 0:48:11.4
+Even for as good as we've gotten with Linux and Unix,
+
+0:48:12.9 --> 0:48:20.3
+we're still not good enough to be able to keep these services online for ourselves.
+
+0:48:20.8 --> 0:48:25.5
+And you also argued that they never will be serviceable for that use case either.
+
+0:48:26.2 --> 0:48:29.6
+sorry repeat that they never will be able to keep our computers online at all times right
+
+0:48:29.6 --> 0:48:38.7
+probably not without studying system administration yeah and so if you want to
+
+0:48:38.7 --> 0:48:50.0
+if you want to if you accept that uh then you basically have no choice uh but to
+
+0:48:50.0 --> 0:48:58.6
+but to make a clean slate system that that completely starts over uh and
+
+0:49:00.4 --> 0:49:06.9
+and gives itself no no limitation on uh on how it can optimize things
+
+0:49:09.5 --> 0:49:13.0
+thank you for speaking to an empty chair there for 15 seconds but i was listening
+
+0:49:15.4 --> 0:49:18.7
+did we really fuck up the internet that the first time around that bad
+
+0:49:18.7 --> 0:49:26.3
+like is it that bad it's it's pretty bad it's pretty bad i mean there's but you know it's
+
+0:49:26.3 --> 0:49:33.6
+almost like a i can tell you this but you don't have to take it from me take it from almost you
+
+0:49:33.6 --> 0:49:43.5
+know any any uh silicon valley type that that understands you know computers well and they'll
+
+0:49:43.5 --> 0:49:50.3
+tell you yeah the internet is pretty pretty messed up uh it's i think the word i used before
+
+0:49:50.3 --> 0:50:01.4
+is frankenstack it's just an amalgamation of 30 years of code and uh it's gotten to a point where
+
+0:50:02.9 --> 0:50:11.9
+it's none of it was written with or as because we have 30 years worth of code much of it was
+
+0:50:11.9 --> 0:50:17.9
+written without knowledge of the other parts of it and we're now at a point where we can actually
+
+0:50:17.9 --> 0:50:26.3
+render it all down uh you know boil it down and simplify it tremendously uh into a much smaller
+
+0:50:26.3 --> 0:50:37.0
+and sleeker package so erbit is uh only 50 000 lines of code uh unix is something like 50 million
+
+0:50:37.0 --> 0:50:41.8
+lines of code holy crap that was actually a cool story i believe logan told it when you
+
+0:50:41.8 --> 0:50:47.5
+guys were on nick's podcast nick harter's podcast on the brink about the dude who wrote unix did it
+
+0:50:47.5 --> 0:50:54.4
+in like a two-week span of just like a fever dream or something like that well to be fair all you
+
+0:50:54.4 --> 0:51:01.0
+know perhaps all computers are born this way since you know uh the founder of erbit curtis
+
+0:51:01.0 --> 0:51:06.7
+also worked on erbit in a similar fashion it was basically like his research project for many
+
+0:51:06.7 --> 0:51:15.2
+for many years okay definitely longer than two weeks but you know he worked out knock which is
+
+0:51:15.2 --> 0:51:25.8
+the the mathematical rules of that that define urbit that make urbit urbit and so he he set
+
+0:51:25.8 --> 0:51:34.6
+those down pretty much on his own at first they've been slightly revised but uh that's that's the
+
+0:51:34.6 --> 0:51:45.2
+basic story yeah um and well yeah and the dude wrote it like a two-week fever pitch but then
+
+0:51:45.2 --> 0:51:50.6
+it's been obviously been uh added to and developed on for the last three decades but
+
+0:51:51.9 --> 0:51:57.2
+um it's just interesting to see some some man's two-week that story that logan told
+
+0:51:57.2 --> 0:52:03.8
+it was just fascinating to hear that one man's two-week sprint can lead to a system that we've
+
+0:52:03.8 --> 0:52:10.6
+build like an entire internet stack right on top of sure yes i mean perhaps this is always the way
+
+0:52:10.6 --> 0:52:19.1
+i mean how how much premeditation did satoshi give the bitcoin code or whatever but i guess
+
+0:52:19.1 --> 0:52:24.0
+the point i'm making is we're now at a point where we know what we want to do with a personal
+
+0:52:24.0 --> 0:52:33.6
+computer we have the benefit of retrospect and we can look and say okay this is people want to
+
+0:52:33.6 --> 0:52:42.7
+have you know group file sharing they want to share videos and messages with their friends
+
+0:52:42.7 --> 0:52:53.5
+online they want to stream some content they want to uh you know have a text editor blah blah blah
+
+0:52:53.5 --> 0:53:01.7
+like we we basically know what the personal computer can do and what people want it to do
+
+0:53:01.7 --> 0:53:15.2
+Uh, and now we can basically make it, we can basically hone it as a tool and just make it something that is far more slim and primarily also that something that does not abuse you.
+
+0:53:15.2 --> 0:53:31.0
+So because we live in this, because we live as serfs on the cloud servers of Google and Facebook and Apple, basically they make the rules and many of their services are free.
+
+0:53:31.0 --> 0:53:37.9
+so they have to monetize them by you know doing things like selling your data inundating you with
+
+0:53:37.9 --> 0:53:45.1
+advertisements etc and generally just designing their applications to keep you hooked on using
+
+0:53:45.1 --> 0:53:56.0
+their applications since time is time is money uh for these people the integral of the time that
+
+0:53:56.0 --> 0:54:03.6
+you spend using the app is is equal to their to their profit uh usually in in most cases
+
+0:54:03.6 --> 0:54:14.4
+for twitter with twitter for example um so you don't get a the developers that create these
+
+0:54:14.4 --> 0:54:24.5
+applications they don't design them with respect for the user's time uh and so that's why you get
+
+0:54:24.5 --> 0:54:31.2
+things like the little red bubbles that pop up uh to be a to serve as like a dopamine vending
+
+0:54:31.2 --> 0:54:36.7
+machine to keep you perpetually hooked on using their apps speaking about being respectful of
+
+0:54:36.7 --> 0:54:41.8
+time do i need to be respectful of yours right now no not at all okay we're good i i sent them
+
+0:54:41.8 --> 0:54:51.2
+an email okay sorry about that bsg was here and i had to hop on a a call for my for my full-time
+
+0:54:51.2 --> 0:54:59.8
+job sorry for making you wait for the day job yeah dick wins my day job it's a fun one it's a
+
+0:54:59.8 --> 0:55:07.1
+great it's a great uh line of work it seems i mean marty's in it seems like a heavy lift dude
+
+0:55:07.8 --> 0:55:12.3
+heavy lift a very heavy lift so can i get some network stats on urbit right now like how many
+
+0:55:12.3 --> 0:55:21.6
+people are using it can you tell how many people are downloading it around around 5 000 that's
+
+0:55:21.6 --> 0:55:31.3
+my estimate it's definitely rough um but we are now it's finally really ready to be used
+
+0:55:31.3 --> 0:55:41.4
+with anything that looks like a you know a normal user interface um i mean we've we've had a we've
+
+0:55:41.4 --> 0:55:47.1
+had a a user interface for a little while but before that it was really just command line
+
+0:55:47.1 --> 0:55:57.3
+um but now in january we're launching os1 which is basically it has all of the
+
+0:55:57.3 --> 0:56:06.4
+uh like first applications of urbit and in a package that works well together so this includes
+
+0:56:06.4 --> 0:56:16.4
+uh you know the weather app as i mentioned but also stuff like chat uh blogging um it will have
+
+0:56:16.4 --> 0:56:25.6
+uh let's see what else was there um bitcoin node too right uh no so the bitcoin node
+
+0:56:25.6 --> 0:56:34.2
+that's sort of a parallel project but it will probably be around for os2 uh which will have
+
+0:56:34.2 --> 0:56:41.7
+payments and that's actually just coming a few months later um so yeah the the bitcoin roadmap
+
+0:56:41.7 --> 0:56:51.0
+for erbit is develop a bitcoin node controller um so you can remote control uh you know a bitcoin
+
+0:56:51.0 --> 0:57:01.1
+node from your erbit uh using the json rpc api then we'll have a bitcoin wallet on erbit erbit
+
+0:57:01.1 --> 0:57:08.7
+has its own key store by the way it's called jail uh and it's think of it like a like a desktop
+
+0:57:08.7 --> 0:57:17.3
+wallet that's just built into the actual like uh kernel of urban uh and that can hold any private
+
+0:57:17.3 --> 0:57:25.2
+key yeah any any any type any any secret you want i mean love letter to your to your mistress
+
+0:57:26.7 --> 0:57:34.4
+mistress or whatever uh whatever whatever secret you want to store in there it will it will
+
+0:57:34.4 --> 0:57:45.1
+keep it secure uh and but then um so yeah bitcoin node controller then bitcoin wallet then
+
+0:57:45.1 --> 0:57:53.1
+uh probably something like an atomic swap so that you can trade bitcoin directly for an erbit
+
+0:57:53.1 --> 0:58:04.2
+address um and then you know i i'm a huge fan of btc pay server as you guys know uh so i'd love to
+
+0:58:04.2 --> 0:58:12.3
+see there be some type of erbit storefront where you can host a little micro store on erbit sell
+
+0:58:12.3 --> 0:58:21.8
+your thing um we're developing after the bitcoin node is done we'll do a lightning node api and
+
+0:58:21.8 --> 0:58:31.2
+then the ultimate project is not to just uh you know control these nodes remotely but to see if
+
+0:58:31.2 --> 0:58:40.7
+we can bring them actually into the erbit kernel themselves and so have have that would be a much
+
+0:58:40.7 --> 0:58:47.7
+larger project obviously because you'd have to you know write a bitcoin node in hoon um which
+
+0:58:47.7 --> 0:58:58.1
+is a huge undertaking uh so that will be a little while but that if if urbit works out and everyone's
+
+0:58:58.1 --> 0:59:05.1
+using it um you know we'll have perhaps people that that can't take on a task of that magnitude
+
+0:59:05.1 --> 0:59:12.9
+and then it it will be just super happy you'll have your your personal server will also just
+
+0:59:12.9 --> 0:59:22.0
+serve the bitcoin blockchain um and you know you can have your financial sovereignty thereof yeah
+
+0:59:22.7 --> 0:59:26.9
+so how does this differ from block stack models so you describing os1 just reminded me
+
+0:59:26.9 --> 0:59:32.2
+of block stack and their sort of web page when you first open up it has all the bricks of the
+
+0:59:32.2 --> 0:59:39.2
+docs that you can work on right they obviously have a token um right yeah so that's one large
+
+0:59:39.2 --> 0:59:46.7
+difference is yes block stack has a token erbit does not have a token um i mean some people would
+
+0:59:46.7 --> 0:59:54.0
+say oh but the the address is a token not really i mean it's a it's an address um
+
+0:59:55.1 --> 0:59:57.4
+this may be shocking to some bitcoiners
+
+0:59:57.7 --> 1:00:07.1
+But I personally believe that there are categories of digital property that are not Bitcoin, but that still are valid.
+
+1:00:07.6 --> 1:00:11.0
+Urbit addresses are one of those few.
+
+1:00:12.1 --> 1:00:12.7
+Gasp.
+
+1:00:13.1 --> 1:00:19.1
+But, you know, it's not trying to be money is the only thing I could say.
+
+1:00:19.1 --> 1:00:29.4
+is you know we're uh we're not looking to you know make it some well that's the thing that
+
+1:00:29.4 --> 1:00:34.9
+very monetized thing well exactly so how does urban not just turn some secondary market for
+
+1:00:34.9 --> 1:00:42.0
+this address space like there's people trying to bid it up sure uh well for one urban addresses
+
+1:00:42.0 --> 1:00:52.6
+are non-fungible so it's more like land if you will and then as urban addresses get used
+
+1:00:52.6 --> 1:01:01.7
+you know individual addresses will actually gather reputation so if you know if you bought
+
+1:01:01.7 --> 1:01:09.3
+an address from someone that just used that address to try to scam someone you know don't
+
+1:01:09.3 --> 1:01:14.6
+be surprised like you know if someone doesn't want to connect with you or if if that address got
+
+1:01:14.6 --> 1:01:21.6
+put on some blacklist so what happens when you exchange addresses like does the new owner of
+
+1:01:21.6 --> 1:01:27.5
+the address get to see everything the last owner of the address did with it uh no no it's just that
+
+1:01:27.5 --> 1:01:33.6
+uh you plug it into the erbit that's downloaded on your computer and then you create yes i a
+
+1:01:33.6 --> 1:01:39.7
+reputation based on that in your personal you know that's probably a question best put to erbit
+
+1:01:39.7 --> 1:01:49.4
+devs themselves but i would say my sense would be it's the the id system the or the address system
+
+1:01:49.4 --> 1:02:00.8
+is really just a uh a registry of who's currently living at what ip address um and so it's really
+
+1:02:00.8 --> 1:02:09.6
+just like oh if you if you move into a murderer's old house you know it's uh it's got a little taint
+
+1:02:09.6 --> 1:02:16.0
+it's got it's got it's definitely got a little taint but it's stench it's still uh it still has
+
+1:02:16.0 --> 1:02:22.8
+still works as a house yeah yeah uh so so that's the that's the story there it's like oh you bought
+
+1:02:22.8 --> 1:02:30.5
+oj's id yeah exactly but uh well like and then how it's like do you see
+
+1:02:32.9 --> 1:02:38.5
+like erbit being heavily driven by nims like uh yeah so obviously all the like nobody's gonna be
+
+1:02:38.5 --> 1:02:42.7
+able to put their full name in but like will people on other like in meat space identify
+
+1:02:42.7 --> 1:02:48.4
+themselves we already have but will that be common practice or will it be yeah i think so
+
+1:02:48.4 --> 1:02:55.6
+i think that i think that people this is my personal prediction i think that some people
+
+1:02:55.6 --> 1:03:03.5
+will have a they'll both be nims but one they will freely associate with their name
+
+1:03:03.5 --> 1:03:11.3
+so if you're a public figure you know you'll have uh you'll run your social media off of one orbit
+
+1:03:11.3 --> 1:03:31.2
+But then when you have things that you want to keep private and totally unassociated, it wouldn't be crazy to get a second URBIT that you use for your truly private financial history, that type of thing.
+
+1:03:31.4 --> 1:03:38.1
+Does the limitation of domain names in the four-bill range limit the amount of users over time?
+
+1:03:38.1 --> 1:03:45.8
+uh so yeah like i said there's there's four billion addresses currently approximately slightly
+
+1:03:45.8 --> 1:03:53.7
+more um and that's actually currently there's more urban addresses than there are people that
+
+1:03:53.7 --> 1:04:03.1
+even use the internet um but then also many people so for example a family could share
+
+1:04:03.1 --> 1:04:13.0
+same urban address um because it's not actually one it's it's not actually one uh device per
+
+1:04:13.0 --> 1:04:19.9
+address it's you can you can access the same address with you know thousands of devices so
+
+1:04:19.9 --> 1:04:26.8
+you know mom and dad might have an address and give all their kids uh
+
+1:04:28.2 --> 1:04:28.8
+whatever,
+
+1:04:29.1 --> 1:04:29.5
+smartphones,
+
+1:04:29.7 --> 1:04:29.9
+tablets,
+
+1:04:30.3 --> 1:04:35.6
+and those kids could network under that.
+
+1:04:35.7 --> 1:04:38.4
+I'm just saying it is those kids ruining their parents' reputation.
+
+1:04:39.2 --> 1:04:39.4
+Yeah.
+
+1:04:39.6 --> 1:04:39.7
+Well,
+
+1:04:40.9 --> 1:04:41.4
+perhaps,
+
+1:04:41.4 --> 1:04:46.2
+perhaps Erbit raises some interesting questions about responsible parenting
+
+1:04:46.2 --> 1:04:46.8
+in the,
+
+1:04:46.8 --> 1:04:48.3
+in the digital age.
+
+1:04:49.5 --> 1:04:51.2
+We can leave it at that,
+
+1:04:51.2 --> 1:04:52.6
+but it,
+
+1:04:54.8 --> 1:04:55.9
+it's in,
+
+1:04:56.0 --> 1:04:56.5
+in the future,
+
+1:04:56.5 --> 1:05:04.2
+it may it may be brought up yeah it's fascinating fascinating what what is the world going to be
+
+1:05:04.2 --> 1:05:09.1
+like you're going to punch a hole in the internet and then does this bring a real to an end to the
+
+1:05:09.1 --> 1:05:14.7
+hyper real i've been wanting to talk to you about the state of the hyper real well today yeah i think
+
+1:05:14.7 --> 1:05:22.7
+that perhaps there is a there is a somewhat of a state of hyper reality where yeah you have
+
+1:05:24.2 --> 1:05:30.7
+stuff like google cloud and oh look how computery this is but it's not really
+
+1:05:30.7 --> 1:05:39.3
+it's not really a computer that you actually can uh you know transport trans transplant or
+
+1:05:39.3 --> 1:05:44.6
+own in any real sense so yeah that would that would certainly be a hope uh
+
+1:05:44.6 --> 1:06:03.0
+And Urbit's design, if you've ever seen Urbit running, it's very minimalistic and very much inspired by the CEO of Talon, Galen, who was an architect and designer sort of by trade.
+
+1:06:03.0 --> 1:06:17.4
+So it definitely skews a lot of the window dressing of our current online systems.
+
+1:06:18.0 --> 1:06:25.9
+It doesn't try to be a fun house of tricks here and there.
+
+1:06:25.9 --> 1:06:31.6
+It's really just like a basic set of tools.
+
+1:06:33.8 --> 1:06:38.0
+And what's your ideal adoption scenario looking like?
+
+1:06:38.1 --> 1:06:44.4
+Do you see more people coming and experimenting with it after OS1?
+
+1:06:44.7 --> 1:06:49.3
+Do you think there will be a cascade as Bitcoin price rises
+
+1:06:49.3 --> 1:06:53.3
+and people get freaked out that they need to secure their keys
+
+1:06:53.3 --> 1:06:55.6
+on a computer that they have custody of?
+
+1:06:55.8 --> 1:06:57.8
+Yeah, so it's funny.
+
+1:06:57.9 --> 1:07:01.4
+We actually were talking about this the other day
+
+1:07:01.4 --> 1:07:12.1
+that we do think that the bitcoin price is actually one of the inputs for the equation
+
+1:07:12.1 --> 1:07:22.3
+of urban success so we definitely acknowledge that our fate is in in some ways linked to uh you
+
+1:07:22.3 --> 1:07:34.7
+know bitcoin itself uh because you know money is perhaps the most uh the most precious form of
+
+1:07:34.7 --> 1:07:40.9
+digital sovereignty uh you know it's your digital property how could you participate in
+
+1:07:40.9 --> 1:07:48.3
+you know public if you don't have you know secure property so this is this is definitely
+
+1:07:48.3 --> 1:07:56.6
+fundamental to our thinking on uh on what the the computing experience should be in the 21st century
+
+1:07:56.6 --> 1:08:04.3
+uh but yeah then there are other services as well uh you know the the social media ones the
+
+1:08:04.3 --> 1:08:13.1
+micro blogging uh having a group desktop so a secret uh ambition or not so secret ambition
+
+1:08:13.1 --> 1:08:22.6
+of erbit is to replace basically all productivity suites with just one thing um and erbit because
+
+1:08:22.6 --> 1:08:29.3
+it's open source it's basically very uh i don't want to use the word malleable since that has
+
+1:08:29.3 --> 1:08:39.4
+negative connotations like segwit but it's versatile it's versatile it is plastic in the
+
+1:08:39.4 --> 1:08:46.8
+ways you would want it to be plastic where if you want to make some interesting feature for your
+
+1:08:46.8 --> 1:08:55.5
+uh company say you have like some something that you want it should be very easy for you to uh
+
+1:08:55.5 --> 1:09:01.5
+for you to put an addition on just like sort of you know putting an addition on a house or
+
+1:09:01.5 --> 1:09:07.3
+renovating anything so you're saying like somebody who wants to develop a complex model
+
+1:09:07.3 --> 1:09:11.8
+model their business cash flow or whatever it needs to go to excel at a bunch of different
+
+1:09:11.8 --> 1:09:19.5
+things can use urbit yeah basically just any tool you want to build it should be very just easy
+
+1:09:20.3 --> 1:09:28.7
+to build that on urbit for urbit and use it in a secure fashion that is of you know owned in a
+
+1:09:28.7 --> 1:09:33.2
+in a secure way as well and who makes that possible right you're building all this in
+
+1:09:33.2 --> 1:09:45.1
+coon makes that possible knock the definition of erbit makes that possible uh and then
+
+1:09:45.1 --> 1:09:55.7
+when you take into account the peer-to-peer network of erbit it makes it it's it's an
+
+1:09:55.7 --> 1:10:02.6
+it's a thing that's inhospitable to third parties that would try to estrange you from that
+
+1:10:03.6 --> 1:10:11.2
+from that uh you know paradigm yeah they're trying to de-territorialize you don't let them
+
+1:10:12.9 --> 1:10:17.5
+what do you mean by that dive in oh well that's de leuze of course that's the
+
+1:10:17.5 --> 1:10:25.8
+that's the meme you started i know though is uh you know you want you want to you know keep things
+
+1:10:25.8 --> 1:10:38.4
+in uh keep things in a context that are coherent to you and uh instead you know we're we're all
+
+1:10:38.4 --> 1:10:45.4
+when we start using computers we're all whisked away into someone else's world and our our digital
+
+1:10:45.4 --> 1:10:52.6
+lives are taken out of context and put into g suite and put into slack and put into you know
+
+1:10:52.6 --> 1:11:01.1
+a myriad of applications um instead erbit and in each of those applications they have their own
+
+1:11:01.1 --> 1:11:09.0
+incentives for you know user behavior that that type of thing erbit does not try to program you
+
+1:11:09.0 --> 1:11:18.0
+you program erbit oh oh run with that line i mean that run with that line that's that's literally
+
+1:11:18.0 --> 1:11:21.7
+uh that's literally it i mean erbit
+
+1:11:23.3 --> 1:11:32.1
+when i say it's like a basic tool like just raw sort of compute uh that's that's what you would
+
+1:11:32.1 --> 1:11:41.4
+want from a computer that that serves you rather than serving some you know s&p 500 company which
+
+1:11:41.4 --> 1:11:48.7
+is trying to extract value from you. So a good, a good, a good anecdote is
+
+1:11:52.5 --> 1:12:00.3
+when you go to amazon.com, you're given hundreds of advertisements for things that companies are
+
+1:12:00.3 --> 1:12:07.7
+trying to sell you based on information that Google sold to Amazon that then sold to those
+
+1:12:07.7 --> 1:12:22.3
+companies, right? Imagine if you so desired, you had an AI that instead of giving away
+
+1:12:22.3 --> 1:12:26.6
+information about your preferences to those companies, what if you told this AI your
+
+1:12:26.6 --> 1:12:33.7
+preferences? What if you said, I like well-made shoes and your AI, your personal AI went out and
+
+1:12:33.7 --> 1:12:42.2
+said yes master i have found you the best pair of shoes uh and you could say oh thank you jeeves
+
+1:12:42.2 --> 1:12:47.9
+and it would be like your personal butler you know what i mean but the point is that it works
+
+1:12:47.9 --> 1:12:55.2
+on your behalf um and not and not the behalf of some mega corporation yeah it's not the
+
+1:12:55.2 --> 1:13:00.5
+mega corporation going hey we know this idiot likes shoes so we're gonna put them in front of
+
+1:13:00.5 --> 1:13:06.8
+saying hey i want some shoes put them in front of me please yeah absolutely okay it's it's not to
+
+1:13:06.8 --> 1:13:13.6
+it's not to say that we shouldn't be using computers it's to say let computers work for
+
+1:13:13.6 --> 1:13:20.6
+users let uh let them also be simple i'm a big fan of keep it simple stupid
+
+1:13:20.6 --> 1:13:29.0
+herb is definitely the keep it simple stupid computer uh it may be the pitch we got to get
+
+1:13:29.0 --> 1:13:36.0
+down to keep it simple stupid layers this has been workshopped as ad nauseum um this is
+
+1:13:36.0 --> 1:13:42.1
+workshopping right now the let's see what are the other ones like uh urbit it's an actual cloud
+
+1:13:42.1 --> 1:13:50.5
+computer dude that's a funny thing like a lot of people hear cloud computing and most people
+
+1:13:50.5 --> 1:13:55.7
+unfortunately honestly believe that a lot of this stuff is stored in space somewhere but it's
+
+1:13:55.7 --> 1:14:01.4
+actually on the ground in some warehouses on right hardware that's run by these corporations yeah
+
+1:14:01.4 --> 1:14:08.9
+it's there there is hardware that stores all of your emails out there and so but the the rub is
+
+1:14:08.9 --> 1:14:15.5
+that that hardware is actually not that expensive not hillary's the hardware is not that expensive
+
+1:14:15.5 --> 1:14:21.5
+so why can't why aren't you running your email server it's just the software it's too hard it's
+
+1:14:21.5 --> 1:14:29.2
+the software erbit is erbit is better simplifying the software better software all right um so yeah
+
+1:14:29.2 --> 1:14:36.6
+at this point i want to think you know i i should probably address something that bitcoiners if
+
+1:14:36.6 --> 1:14:45.4
+they've listened up to this point um are probably thinking about um which is if you know much about
+
+1:14:45.4 --> 1:14:52.1
+the erbit address space you know that its registry is currently on ethereum so i just want to give my
+
+1:14:52.1 --> 1:14:56.4
+assurances to bitcoiners that erbit is in no way
+
+1:14:56.7 --> 1:15:04.2
+wedded specifically to Ethereum. Using it was basically a pragmatic choice for a public key
+
+1:15:04.2 --> 1:15:18.6
+infrastructure or PKI in 2016. And it basically accomplished the bare minimum number of operations
+
+1:15:18.6 --> 1:15:25.6
+that were needed to actually coordinate the address space. So in the future, it doesn't
+
+1:15:25.6 --> 1:15:31.7
+have to stay on ethereum it can move to a self-hosted model uh it could move to like a
+
+1:15:31.7 --> 1:15:37.8
+side chain of bitcoin if all of the root nodes wanted to federate or something but the point is
+
+1:15:37.8 --> 1:15:45.6
+that uh i i take the ethereum the i take the aversion to ethereum's you know seriously because
+
+1:15:45.6 --> 1:15:52.1
+i think that the system does have uh many flaws i agree are you guys like susceptible to ethereum
+
+1:15:52.1 --> 1:16:02.4
+um uh like with it like is this if ethereum went into the lurch we could take we could basically
+
+1:16:02.4 --> 1:16:11.4
+d went into the lurch into the lurch like uh you know uh if ethereum starts uh if if shit starts
+
+1:16:11.4 --> 1:16:19.2
+you know pieces start falling off ethereum uh we could we could kill switch absolutely
+
+1:16:20.6 --> 1:16:21.8
+take our
+
+1:16:22.8 --> 1:16:24.2
+erbit address space
+
+1:16:24.2 --> 1:16:25.3
+off of ethereum
+
+1:16:25.3 --> 1:16:26.6
+like is this
+
+1:16:28.3 --> 1:16:30.1
+is this ice age affecting
+
+1:16:30.1 --> 1:16:31.0
+erbit right now
+
+1:16:31.8 --> 1:16:34.3
+oh I don't know what the ice age is
+
+1:16:34.3 --> 1:16:35.8
+like ethereum blocks are coming in slower
+
+1:16:35.8 --> 1:16:38.2
+because those idiots put in a difficulty bomb
+
+1:16:38.2 --> 1:16:39.0
+um
+
+1:16:40.4 --> 1:16:42.2
+I'm not sure the degree
+
+1:16:42.2 --> 1:16:44.1
+to which that's affected erbit
+
+1:16:44.1 --> 1:16:46.4
+I mean it seems to still be functioning
+
+1:16:46.4 --> 1:16:47.4
+fine
+
+1:16:47.4 --> 1:16:59.2
+but the bottom line is that uh there's many ways to uh there's many ways to host an address
+
+1:16:59.2 --> 1:17:07.6
+registry right uh one of them is as you know a token on ethereum there's there's many other
+
+1:17:07.6 --> 1:17:17.8
+ways that we could come up with but the the reason why uh it went that way was basically because
+
+1:17:17.8 --> 1:17:25.4
+erbit is such an ambitious project already you know reinventing so many aspects of you know a
+
+1:17:25.4 --> 1:17:34.2
+computer's kernel that if it it was sort of a distraction to say okay yeah let's also solve
+
+1:17:34.2 --> 1:17:39.0
+the byzantine generals problem like other people were already working on that coming to you know
+
+1:17:39.0 --> 1:17:48.7
+distributed consensus and so uh at the time ethereum was you know an mvp i think curtis
+
+1:17:48.7 --> 1:17:54.3
+and galen were like yeah uh ethereum is a dumpster fire i think they literally used that
+
+1:17:54.3 --> 1:18:02.9
+that term and so it's basically like an mvp um and so in the future when the the dust of the
+
+1:18:02.9 --> 1:18:11.1
+blockchain wars settle i'm sure there will be uh you know a good a good uh like long-term home
+
+1:18:11.1 --> 1:18:19.6
+for urbit i hope it finds that long-term home i'm liking my new home as niswid uh niswid hasler
+
+1:18:19.6 --> 1:18:24.7
+hassler yeah there you go niswid hasler i still need to connect with zod i have not done it since
+
+1:18:24.7 --> 1:18:32.7
+the breach was going on oh yes yes so the the network has been uh everything's uh everything's
+
+1:18:32.7 --> 1:18:41.1
+back up and running those breaches by the way are just uh there there will come a day um when those
+
+1:18:41.1 --> 1:18:47.1
+breaches no longer happen and breach is basically an upgrade yeah a breach is basically like a like
+
+1:18:47.1 --> 1:18:54.3
+a fork where the network just has to go off for a day and but we we will literally get to a point
+
+1:18:54.3 --> 1:19:01.4
+where we commit like there will never be another breach urbit has a kelvin versioning scheme
+
+1:19:01.4 --> 1:19:10.3
+um so in the future we will have uh a versioning scheme that counts down so every time
+
+1:19:10.3 --> 1:19:19.1
+we we upgrade erbit you shed a you shed a version and it tends towards ossification
+
+1:19:19.1 --> 1:19:26.3
+ossification and sort of extreme conservatism with the way the way the the system is upgraded
+
+1:19:26.3 --> 1:19:32.8
+it fascinating it's fascinating stuff are we calling you by your real name now have you doxed
+
+1:19:32.8 --> 1:19:41.7
+yourself uh i sort of i mean i'll i'll continue to go by christian okay um but that's uh
+
+1:19:43.5 --> 1:19:49.5
+that's you're about are you gonna drop bitcoin sign guy for for christian i know for bitcoin
+
+1:19:49.5 --> 1:19:53.4
+ambassador to erbit oh you're becoming the erbit guy you're not bitcoin sign guy anymore to some
+
+1:19:53.4 --> 1:19:58.3
+people you're just the erbic guy yeah man man maybe maybe i'm just like a are you killing yourself
+
+1:19:58.3 --> 1:20:08.3
+maybe i'm just uh i can just hear matt odell yelling like sell out no i i specifically i'll
+
+1:20:08.3 --> 1:20:18.2
+tell i'll tell you what like i specifically am interested in erbit because i am uh my patriotism
+
+1:20:18.2 --> 1:20:25.9
+because of my patriotism to bitcoin so if you and this is uh this is going all the way back to
+
+1:20:25.9 --> 1:20:35.7
+you know tim may and his original blueprint for crypto anarchy maybe you know his email signature
+
+1:20:35.7 --> 1:20:43.2
+that he you know had but it basically starts with encryption and then it goes digital money but then
+
+1:20:43.2 --> 1:20:52.8
+it doesn't stop there you know bitcoin is excellent and it works very well but it's barely
+
+1:20:52.8 --> 1:21:02.2
+uh you know halfway there on the on the road to uh you know crypto anarchy or just any anything
+
+1:21:02.2 --> 1:21:12.4
+that permits uh you know alternative non-state cybernetics so one one or two two points
+
+1:21:12.4 --> 1:21:21.9
+further down that email signature are digital pseudonyms and reputations reputations being
+
+1:21:21.9 --> 1:21:31.0
+built on top of digital pseudonyms and so that's that's what erbit addresses are and that's the
+
+1:21:31.0 --> 1:21:38.5
+the basis for my interest in the project is like what will be the best digital pseudonym that we
+
+1:21:38.5 --> 1:21:43.9
+could come up with it's not going to be website names obviously and it's not going to be civic
+
+1:21:43.9 --> 1:21:49.9
+tokens or anything what are you talking about or anything or anything rent seeking i don't think
+
+1:21:49.9 --> 1:21:59.4
+it will be block stack ids with their uh with their uh you know block stack token stacks and uh
+
+1:21:59.4 --> 1:22:08.8
+it won't be you know i know that there are people working on other decentralized id things i know
+
+1:22:08.8 --> 1:22:16.3
+that there's some people trying to sign sign in with lightning um trying to use bitcoin utxos
+
+1:22:16.3 --> 1:22:27.3
+but i think that the most viable option for decentralized ids is with a functional computer
+
+1:22:27.3 --> 1:22:32.0
+that actually exists on a network with a very tight specification.
+
+1:22:32.4 --> 1:22:39.8
+And so this is essentially what I think is crucial.
+
+1:22:40.8 --> 1:22:47.2
+Erbit and Bitcoin can basically marry sound digital money
+
+1:22:47.2 --> 1:22:50.6
+with sound digital reputation
+
+1:22:50.6 --> 1:22:55.9
+such that you can have markets that have non-state cybernetics.
+
+1:22:55.9 --> 1:23:10.2
+You can have, you know, information feedback about who the bad actors are without using, you know, the system and any apparatus of the state.
+
+1:23:10.3 --> 1:23:16.1
+And so this is what I find most inspiring about URBIT.
+
+1:23:16.7 --> 1:23:19.2
+I don't think anybody can claim that your intentions aren't pure.
+
+1:23:21.0 --> 1:23:22.1
+No, I agree, man.
+
+1:23:22.1 --> 1:23:26.1
+And like I said, like I was fascinated by Blockstack before they had the token.
+
+1:23:27.4 --> 1:23:32.6
+I was always fascinated when Andrew DeSantis was talking about that Dios stuff back in the day.
+
+1:23:33.6 --> 1:23:35.0
+Turned out to be nothing.
+
+1:23:35.5 --> 1:23:40.7
+But Urbit, to me, again, this is a subject I've been fascinated about for like four or five years now.
+
+1:23:40.8 --> 1:23:47.6
+And it seems like Urbit, to me at least, has the most viable path forward.
+
+1:23:48.6 --> 1:23:49.0
+Yes.
+
+1:23:49.6 --> 1:23:51.6
+The most realistic path forward, I would imagine.
+
+1:23:52.7 --> 1:24:00.1
+Well, we don't want any freaks to have to take our word for it.
+
+1:24:00.2 --> 1:24:10.9
+So my recommendation and offer, actually, is we have a surprise for all the freaks.
+
+1:24:10.9 --> 1:24:23.0
+uh i have um a large amount of uh erbit addresses um and if you would like we could give one to
+
+1:24:23.0 --> 1:24:32.1
+every freak basically for free let them tinker around with erbit kick the tires uh free sample
+
+1:24:32.1 --> 1:24:40.8
+try not buy um so if if you guys want to to try um i don't know if marty if marty will go for it
+
+1:24:40.8 --> 1:24:46.3
+we have we have plenty of uh address space to share hey i'm open to this if any of you frees
+
+1:24:46.3 --> 1:24:51.6
+out there just curious one experiment one experiment to tell people it's bad i'm fine
+
+1:24:51.6 --> 1:24:58.3
+with that whatever like any any any feedback is uh is appreciated especially since you know the
+
+1:24:58.3 --> 1:25:05.8
+we're we're still very much like ironing the kinks out so to increasing the the users that
+
+1:25:05.8 --> 1:25:10.3
+you provide us with good feature or with good feedback on how to improve
+
+1:25:10.3 --> 1:25:14.5
+orbit. Um, you can also get involved directly. Uh,
+
+1:25:14.7 --> 1:25:19.4
+I'm managing some people that are creating the Bitcoin, uh,
+
+1:25:20.0 --> 1:25:24.6
+capabilities of orbit now. And so if you want to get in on this and,
+
+1:25:24.8 --> 1:25:25.2
+you know,
+
+1:25:25.4 --> 1:25:30.2
+eventually build something like a peer to peer Bitcoin exchange on orbit or,
+
+1:25:30.4 --> 1:25:33.8
+uh, you know, a Bitcoin marketplace, like this is really,
+
+1:25:34.4 --> 1:25:41.6
+this is really the time to to start uh connecting all of these uh crypto anarchic primitives
+
+1:25:41.6 --> 1:25:46.9
+together into a really full featured system a gordian knot if you will
+
+1:25:49.0 --> 1:25:55.3
+you can you can cut the cut the knot um was that a bad was that your i mean you're a salesman was
+
+1:25:55.3 --> 1:26:01.9
+that a bad analogy there you're a sail sailor oh a sailor yeah um gordian knot what the only way
+
+1:26:01.9 --> 1:26:08.8
+to untie it is to cut it uh i mean perhaps you could say that perhaps you could say the gordian
+
+1:26:08.8 --> 1:26:21.1
+knot is uh you know the surveillance apparatuses of the state the only way to escape them is to
+
+1:26:21.1 --> 1:26:29.9
+just completely sever contact and develop an alternative system of cybernetics uh to you know
+
+1:26:29.9 --> 1:26:37.8
+kyc aml that will give you that call it the circular bitcoin economy you know a bitcoin
+
+1:26:37.8 --> 1:26:46.5
+economy that uh can be self-sustaining and self-regulating uh and so that's that's the
+
+1:26:46.5 --> 1:26:53.7
+hope is that with attestations from urban addresses to other urban addresses regarding
+
+1:26:54.5 --> 1:27:01.0
+previous bitcoin transactions between urban addresses you can actually develop a sound
+
+1:27:01.0 --> 1:27:08.0
+picture of you know who is trustworthy who do you want to uh who would you trust to send you know a
+
+1:27:08.0 --> 1:27:14.9
+bitcoin online um for services and you can once you can start solving these questions without
+
+1:27:14.9 --> 1:27:20.4
+resorting to okay well we're just going to collect their driver's license and uh you know send the
+
+1:27:20.4 --> 1:27:30.5
+cops after them if they if they aren't uh behaving you know this is uh this puts us much closer to
+
+1:27:30.5 --> 1:27:40.6
+i guess the the vision of uh you know crypto anarchy if you will no i agree and if i have
+
+1:27:40.6 --> 1:27:45.2
+any feedback for you is that i believe the pitch is getting better thank you believe it or not
+
+1:27:45.2 --> 1:27:48.8
+i'm hard on you throughout this interview because i want the pitch to be better
+
+1:27:48.8 --> 1:27:54.7
+because i do like i agree with you i think we do need to close the the loop of these cypherpunk
+
+1:27:54.7 --> 1:27:59.5
+tools and i know urba gets a lot of shit for being a quote-unquote shit coin i honestly do
+
+1:27:59.5 --> 1:28:05.9
+not believe urba's a shit coin um i don't i don't understand it fully enough to give it a full
+
+1:28:05.9 --> 1:28:12.6
+blessing your uh your uh driver's license definitely a shit coin passport shit coin
+
+1:28:13.3 --> 1:28:22.7
+car registration shit coin diploma shit coin uh yeah i know everything everything is a shit coin
+
+1:28:22.7 --> 1:28:26.5
+but i think but i think getting like for the message of the freaks out there especially
+
+1:28:26.5 --> 1:28:30.3
+a lot of you listening might be getting angry because we're talking about her because some
+
+1:28:30.3 --> 1:28:35.5
+people perceive that it's a shit coin you can't put blockers on absolutely absolutely so that
+
+1:28:35.5 --> 1:28:43.6
+that's why i say you know i it's for for you to judge whether this is a valid category of digital
+
+1:28:43.6 --> 1:28:52.5
+property i personally think it is i don't think that uh i i think that we truly do need this
+
+1:28:52.5 --> 1:29:03.7
+this type of thing um i i wouldn't want to you know run a non-kyc marketplace without you know
+
+1:29:03.7 --> 1:29:11.7
+some system that was robust in this way yeah well fascinating stuff thank you for coming by and
+
+1:29:11.7 --> 1:29:17.0
+explaining that to us thank you for having me it's a pleasure as always we're not done yet here
+
+1:29:17.0 --> 1:29:20.5
+what's going on outside of erbit that's interesting yeah outside of erbit what do you think of the
+
+1:29:20.5 --> 1:29:26.1
+state of the world right now it's snowing we got that snow squall here we've got that snow um are
+
+1:29:26.1 --> 1:29:31.3
+you worried about the state of the world are you optimistic well let's see we have i mean
+
+1:29:31.3 --> 1:29:38.1
+um it's impossible to really get off topic because we have the um the central bank
+
+1:29:38.1 --> 1:29:46.8
+digital currency spec that the ecb came out with where basically they say uh they have did you see
+
+1:29:46.8 --> 1:29:54.4
+the it's like the privacy bucks you get vouchers i haven't read it yet so so the way it works is uh
+
+1:29:54.4 --> 1:29:57.2
+the way it works is they have uh
+
+1:29:58.1 --> 1:30:08.5
+vouchers you have the central bank the ecb euro the digital euro and you it's kyc automatically
+
+1:30:08.5 --> 1:30:18.4
+unless you spend one of your anonymity vouchers on it so apparently like what the fuck so it's
+
+1:30:18.4 --> 1:30:27.9
+basically like them slipping the mask that like the that privacy comes from anywhere but the
+
+1:30:27.9 --> 1:30:38.0
+you know the grant of the government it also is sort of a tacit admission that the uh that
+
+1:30:38.0 --> 1:30:46.0
+there are more laws than can reasonably actually be enforced which you know we've sort of known on
+
+1:30:46.0 --> 1:30:53.4
+about like over legislation for a long time but it's it's sort of a very concrete admission of
+
+1:30:53.4 --> 1:31:03.7
+that and so you know this uh the the strictures are getting tighter we time is time is of the
+
+1:31:03.7 --> 1:31:10.1
+essence hurry up it really it really does feel like it is though yeah i mean fortunately so
+
+1:31:10.1 --> 1:31:17.0
+fortunately these the governments are inept and it will take them several years before these
+
+1:31:17.0 --> 1:31:25.5
+systems are in place but you know even in bitcoin time like several years is not long um i think
+
+1:31:25.5 --> 1:31:35.2
+the bitcoin and erbit will be definitely much farther along in like two three years but i mean
+
+1:31:35.2 --> 1:31:43.7
+it it's definitely shaping up to be the the conflict of a of a lifetime yeah like we were
+
+1:31:43.7 --> 1:31:49.9
+talking about what's going down in virginia right now oh yeah the boog kicking off well it's it's
+
+1:31:49.9 --> 1:31:57.2
+honestly scary like i uh so virginia in the last elections last month they went democrat and the
+
+1:31:57.2 --> 1:32:03.4
+governor's trying to instill strict gun control laws specifically against assault rifles and
+
+1:32:03.4 --> 1:32:08.6
+a bunch of the counties within virginia the local sheriff's departments are coming out
+
+1:32:08.6 --> 1:32:14.2
+against the law and saying that they're going to hire deputies and then the state is countering
+
+1:32:14.2 --> 1:32:19.2
+that with like if you don't abide by the law we'll send the national guard and into your township
+
+1:32:19.2 --> 1:32:27.4
+yeah it's fucked i mean the only reason the government would want to disarm you after 243
+
+1:32:27.4 --> 1:32:33.0
+years of you having the right to bear arms is because they intend to do something that you
+
+1:32:33.0 --> 1:32:39.3
+would shoot them for they're trying they're gonna try and take everybody's guns they definitely are
+
+1:32:39.3 --> 1:32:44.3
+so yeah that's is that a bad thing is it a bad thing that they're trying to take our yeah man
+
+1:32:44.3 --> 1:32:54.5
+i mean guns kill people bro uh i i think i've had it only in like the marxian terms like uh
+
+1:32:54.5 --> 1:33:01.7
+heightening of the contradictions it's only it's only bad if you don't want to force the issue
+
+1:33:02.6 --> 1:33:09.3
+um i mean apparently they're gonna fuck around and find out yeah i mean it seems like there
+
+1:33:09.3 --> 1:33:14.8
+might be like i mean i've only read a few articles and seen a couple youtube videos but like that
+
+1:33:14.8 --> 1:33:18.0
+i think it scares me the most the fact that sheriff's departments are coming out arming
+
+1:33:18.0 --> 1:33:26.3
+deputies within their townships yeah i mean wild wild stuff yeah uh i re-watched the uh the ken
+
+1:33:26.3 --> 1:33:36.6
+burns civil war documentary last night or it's a multi-part series but boy it's um it's uh
+
+1:33:36.6 --> 1:33:43.3
+sort of feeling like we're at this uh are there any uh any parallels to the civil war that we can
+
+1:33:43.3 --> 1:33:55.1
+see today i mean it's to to say that today is like 1861 is it may be a little forced but it
+
+1:33:55.1 --> 1:34:05.4
+does seem like it's like the 1861 of post politics where bitcoiners are basically saying well we
+
+1:34:05.4 --> 1:34:13.5
+don't even need your permission to to gather here you know we're just gonna do it um it doesn't
+
+1:34:13.5 --> 1:34:21.4
+even need to be the the secession does not happen anymore by you know official channels um so
+
+1:34:21.4 --> 1:34:37.9
+So I don't know. It's it's interesting to see how because the Second Amendment issues are all enforced along the axes of traditional politics and like, you know, county by county enforcement of gun laws.
+
+1:34:38.1 --> 1:34:50.8
+So it's it's sort of an analog of maybe what's happening in digital systems. But boy, I don't know.
+
+1:34:52.8 --> 1:34:56.0
+It might be popping off come this time next year.
+
+1:34:57.6 --> 1:34:59.1
+Give peace a chance, people.
+
+1:34:59.3 --> 1:35:00.3
+Give peace a chance.
+
+1:35:01.4 --> 1:35:03.5
+Don't try to forcibly take stuff from people.
+
+1:35:03.7 --> 1:35:05.3
+Don't forcibly take stuff.
+
+1:35:05.7 --> 1:35:11.4
+And obviously, you know, be willing to defend what is yours.
+
+1:35:11.7 --> 1:35:13.1
+That's what I'm most worried about.
+
+1:35:13.2 --> 1:35:16.7
+I don't think there's enough Americans who are ready to defend the ideals.
+
+1:35:17.0 --> 1:35:18.8
+I think we may.
+
+1:35:18.8 --> 1:35:27.3
+i think that it's hard to say has the character of america been suppressed since the civil war
+
+1:35:27.3 --> 1:35:33.6
+i mean it's a it's sort of like uh
+
+1:35:35.7 --> 1:35:41.8
+like have we reached peak peak nato peak peak centralization god damn hope so
+
+1:35:41.8 --> 1:35:48.5
+i mean it would seem that there's only that there's only disintegration from here yeah
+
+1:35:48.5 --> 1:35:53.4
+was there your first quote the first time you came on bitcoin has an acidic effect oh yeah
+
+1:35:53.4 --> 1:36:01.4
+to dissolve to dissolve large nation states and power structures yes i mean i i i do believe this
+
+1:36:01.4 --> 1:36:09.2
+i believe that erbit does this as well um we we didn't really get too far into it but
+
+1:36:09.2 --> 1:36:19.6
+one of the big points of erbit is you decide who you network with uh and the digital communities
+
+1:36:19.6 --> 1:36:31.1
+that you form are uh are basically entirely voluntary so nobody can force you to network
+
+1:36:31.1 --> 1:36:38.6
+with anyone else and uh nobody can nobody can keep you from leaving you know a networked
+
+1:36:38.6 --> 1:36:49.8
+relationship uh there's a good quote i think uh i think it was andrea castillo said the other day
+
+1:36:49.8 --> 1:36:59.3
+um on twitter and uh you know all the social media sites that have been having these free
+
+1:36:59.3 --> 1:37:08.5
+speech debates the issue that they're debating is not really free speech it's actually just that
+
+1:37:08.5 --> 1:37:15.8
+when you have one central platform for everyone to use it's very difficult to impose rules that
+
+1:37:15.8 --> 1:37:24.5
+suit everyone equally so urbit basically it's like we're at the end of a long car trip and
+
+1:37:24.5 --> 1:37:33.8
+the siblings are fighting in the back seat and we finally pull over at grandma's house
+
+1:37:33.8 --> 1:37:40.5
+and everyone can get out of the car and you know go get a breath of fresh air by themselves um
+
+1:37:41.9 --> 1:37:50.4
+and i'm i'm incredibly optimistic about what this could mean for you know the future of
+
+1:37:50.4 --> 1:37:57.5
+human relating uh whatever type of connections you want to make with people that you're no
+
+1:37:57.5 --> 1:38:04.1
+longer forced to be in such a such a tight confined space yeah and you were uh you were
+
+1:38:04.1 --> 1:38:10.1
+tweeting at jack to to put his open source twitter developers towards urbit he said jack's looking
+
+1:38:10.1 --> 1:38:14.7
+for urbit when he came out and he basically seems like he's identified the problem that you described
+
+1:38:14.7 --> 1:38:19.2
+earlier i mean yeah it's tough to be the the police of everybody on your network so he'd rather
+
+1:38:19.2 --> 1:38:24.7
+it seems like he'd rather not do that job absolutely i mean nassim it's nassim taleb's
+
+1:38:24.7 --> 1:38:34.0
+point is that you know local politics is is the best form of politics because when you get down
+
+1:38:34.0 --> 1:38:39.3
+to a local level that's when you share the most things and you have the most in common with the
+
+1:38:39.3 --> 1:38:48.3
+other people uh you share values you share uh whatever bonds of community there are um and that
+
+1:38:48.3 --> 1:38:56.3
+makes just uh i don't want to use the word governing but it makes just keeping the peace
+
+1:38:56.3 --> 1:39:04.9
+in those types of groups fundamentally easier yeah yeah not everybody will be forced to
+
+1:39:05.6 --> 1:39:10.9
+congregate in one central location to scream at each other they can they can speak in peace
+
+1:39:10.9 --> 1:39:18.5
+to the people they want to without having other people butt in yeah yeah well christian it's
+
+1:39:18.5 --> 1:39:23.1
+always a goddamn pleasure sorry for using lord's name in vain in front of you it's all right um
+
+1:39:24.3 --> 1:39:29.7
+you got any final notes any final notes final thoughts let's see um
+
+1:39:31.9 --> 1:39:38.5
+might might go see uncut gems it looks like adam sandler crushed it he might get an oscar
+
+1:39:38.5 --> 1:39:41.9
+really um i want to go see that with you i'm sorry i have to bail
+
+1:39:41.9 --> 1:39:48.3
+okay um i told you that didn't i no oh i thought this isn't this is marty flaking on me i texted
+
+1:39:48.3 --> 1:39:57.4
+you i texted you that i'm i'm kidding i'm kidding um i i i believe you um yeah it looks good though
+
+1:39:57.4 --> 1:40:07.6
+uh i am excited to see uh adam sandler flex flex the full range of his acting ability
+
+1:40:08.2 --> 1:40:14.9
+yeah he's uh he's not billy madison in this movie oh yeah what else we got um
+
+1:40:15.7 --> 1:40:23.2
+merry christmas yeah merry christmas we're six days away yeah oh shoot i need to get some gifts
+
+1:40:23.2 --> 1:40:27.4
+i better get on that dude i better get on that all right he's gonna go get on that
+
+1:40:27.4 --> 1:40:30.4
+peace and love freaks until next time
