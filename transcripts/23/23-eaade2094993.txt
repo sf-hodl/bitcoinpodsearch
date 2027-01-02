@@ -1,0 +1,2156 @@
+0:00:05.6 --> 0:00:10.3
+don't have enough time to sit down and read all the best Bitcoin articles well
+
+0:00:10.3 --> 0:00:14.8
+let us read them for you this is a crypto economy quick read
+
+0:00:28.6 --> 0:00:38.1
+welcome back to the crypto economy podcast got a quick read today from stop and decrypt if you're
+
+0:00:38.1 --> 0:00:44.3
+not following this individual on twitter i definitely suggest it um they got a lot of
+
+0:00:44.3 --> 0:00:51.9
+interesting stuff and they he just released uh so may 23rd so this was yesterday an article
+
+0:00:51.9 --> 0:01:01.4
+um i was planning on reading the one by jameson lopp that i think is four months five months old
+
+0:01:01.4 --> 0:01:10.5
+now about the difficulties of maintaining ethereum infrastructure but uh this one just came out which
+
+0:01:10.5 --> 0:01:14.5
+is essentially on the exact same topic and kind of hits it from a slightly different
+
+0:01:14.5 --> 0:01:21.6
+perspective, which I think is a really, really good breakdown here that I just finished reading.
+
+0:01:21.8 --> 0:01:32.6
+So it's titled, The Ethereum Blockchain Size Has Exceeded 1 Terabyte, and yes, it's an
+
+0:01:32.6 --> 0:01:32.9
+issue.
+
+0:01:34.3 --> 0:01:43.8
+One quick note, there are a lot of graphics, screenshots to Twitter posts and GitHub posts, as well as charts,
+
+0:01:44.0 --> 0:01:50.1
+and I will do my best to explain them quickly to give context to the conversation that follows.
+
+0:01:51.4 --> 0:01:54.1
+So without further ado, let's go ahead and jump in.
+
+0:01:55.4 --> 0:02:00.8
+Too long, didn't read? It has nothing to do with storage space limits.
+
+0:02:03.3 --> 0:02:14.1
+This is an indirect response to the following article by Afri Shodan, a developer for the Parity Ethereum client, written less than a year ago.
+
+0:02:14.6 --> 0:02:21.6
+It's titled, The Ethereum Blockchain Size Will Not Exceed 1TB Anytime Soon.
+
+0:02:22.8 --> 0:02:30.7
+I want to make it clear that I have respect for almost all of the developers in this space, and this is not intended to attack anyone.
+
+0:02:31.2 --> 0:02:34.9
+It's meant to elaborate on what the real concerns are
+
+0:02:34.9 --> 0:02:40.0
+and explain how the original article does nothing to address those real concerns.
+
+0:02:41.1 --> 0:02:46.5
+I would actually love to see something that does, because then we can throw it into Bitcoin.
+
+0:02:47.3 --> 0:02:55.8
+That being said, there are some developers who mislead, obscure, ignore, and attack via protocol confusion
+
+0:02:55.8 --> 0:02:59.2
+like what occurred with 2x and the replay protection drama.
+
+0:02:59.2 --> 0:03:06.4
+but most aren't like that you can't watch something like this or read something like this
+
+0:03:06.4 --> 0:03:14.1
+and hate these developers they're genuinely trying to fight the same fight as us and i believe afri
+
+0:03:14.1 --> 0:03:22.3
+is part of the latter group not the former so the two links there that he referenced were um
+
+0:03:22.3 --> 0:03:33.2
+First, a YouTube video of an Ethereum community conference with Ashley Tyson, Josh Stark, Robby Bent, and Sina Habibian.
+
+0:03:33.7 --> 0:03:35.3
+I hope I said that right.
+
+0:03:35.5 --> 0:03:42.8
+And then the other is a tweet by Ashley Tyson that says, quote,
+
+0:03:43.5 --> 0:03:50.3
+New York City Blockchain Week was the most egregious and depressing display of bullshit and charlatry I've ever seen.
+
+0:03:50.3 --> 0:04:02.5
+The worst of Wall Street and tech socialites wanting to gain relevance and power in a space designed to fundamentally dismantle the power dynamics they created, end quote.
+
+0:04:04.0 --> 0:04:12.6
+She's got a thread essentially underneath this, and this conversation goes on with Elizabeth Stark and a number of other things.
+
+0:04:13.2 --> 0:04:18.7
+So if you want to dig a little bit deeper into that, but that top tweet basically sums up the position.
+
+0:04:21.2 --> 0:04:25.7
+and gets the point across that Stop and Decrypt is trying to make here,
+
+0:04:25.9 --> 0:04:29.5
+is that these people are honest and they're trying to build something real.
+
+0:04:31.2 --> 0:04:36.5
+If you've read my other articles, you're going to see some small bits of that information repeated.
+
+0:04:36.8 --> 0:04:42.8
+Up until now, I wrote primarily about Bitcoin from a, quote, maximalist perspective, still am,
+
+0:04:43.0 --> 0:04:46.1
+and focused on conflicts within that community.
+
+0:04:46.9 --> 0:04:52.5
+What you may find interesting, if you only watch from the corner of your eye, is that the reason
+
+0:04:52.5 --> 0:04:59.4
+for, quote, conflict here is exactly the same. I'll even use proof of stake as further leverage
+
+0:04:59.4 --> 0:05:06.3
+for my argument without criticizing it. Edit. It seems like people are not reading the subtitle
+
+0:05:06.3 --> 0:05:13.2
+and misunderstanding something. This is not about archival nodes. This is about fully validating
+
+0:05:13.2 --> 0:05:18.4
+nodes. I don't care if you prune the history or skip the line to catch up with everyone else.
+
+0:05:18.6 --> 0:05:26.2
+This is about staying in sync after the fact. Light nodes are not nodes.
+
+0:05:27.7 --> 0:05:36.0
+Index. My argument. Ethereum's runaway data directory size is just the tip.
+
+0:05:36.0 --> 0:05:38.4
+My prediction
+
+0:05:38.4 --> 0:05:42.4
+It will all work until it doesn't
+
+0:05:43.7 --> 0:05:45.4
+My suggestion
+
+0:05:46.5 --> 0:05:47.4
+Transpose
+
+0:05:49.4 --> 0:05:50.7
+My argument
+
+0:05:50.7 --> 0:05:53.9
+Larger blocks centralize validators
+
+0:05:53.9 --> 0:06:01.4
+It's that simple. It's the central argument in the entire cryptocurrency community in regards to scaling.
+
+0:06:01.7 --> 0:06:05.9
+Not many people familiar with blockchain protocol actually deny this.
+
+0:06:06.0 --> 0:06:10.9
+The following is an excerpt from what I consider to be a very well put together explanation
+
+0:06:10.9 --> 0:06:18.1
+of various layer 2 scaling options, of which the only working one is already implemented
+
+0:06:18.1 --> 0:06:18.9
+on Bitcoin.
+
+0:06:19.9 --> 0:06:20.7
+Quote,
+
+0:06:21.8 --> 0:06:24.8
+The Scaling Challenges of Public Blockchains
+
+0:06:24.8 --> 0:06:29.8
+First, it's important to understand that scaling isn't a single specific problem.
+
+0:06:29.8 --> 0:06:35.7
+It refers to a collection of challenges that must be overcome to make Ethereum useful,
+
+0:06:36.0 --> 0:06:38.9
+to a global user base of billions of people.
+
+0:06:39.6 --> 0:06:44.3
+The most commonly discussed scaling challenge is transaction throughput.
+
+0:06:44.7 --> 0:06:49.5
+Currently, Ethereum can process roughly 15 transactions per second,
+
+0:06:49.8 --> 0:06:55.9
+while in comparison, Visa processes approximately 45,000 per second.
+
+0:06:56.6 --> 0:07:01.5
+In the last year, some applications like CryptoKitties or the occasional ICO
+
+0:07:01.5 --> 0:07:06.7
+have been popular enough to slow down the network and raise gas prices.
+
+0:07:07.3 --> 0:07:10.7
+The core limitation is that public blockchains like Ethereum
+
+0:07:10.7 --> 0:07:16.1
+require every transaction to be processed by every single node in the network.
+
+0:07:16.4 --> 0:07:19.9
+Every operation that takes place on the Ethereum blockchain,
+
+0:07:20.2 --> 0:07:22.4
+a payment, the birth of a crypto kitty,
+
+0:07:22.8 --> 0:07:25.3
+deployment of a new ERC-20 contract,
+
+0:07:25.5 --> 0:07:30.3
+must be performed by every single node in the network in parallel.
+
+0:07:30.3 --> 0:07:35.4
+This is by design. It's part of what makes public blockchains authoritative.
+
+0:07:36.6 --> 0:07:43.1
+Nodes don't have to rely on someone else to tell them what the current state of the blockchain is.
+
+0:07:43.3 --> 0:07:46.1
+They figure it out for themselves.
+
+0:07:46.7 --> 0:07:50.5
+This puts a fundamental limit on Ethereum's transaction throughput.
+
+0:07:50.9 --> 0:07:56.4
+It cannot be higher than what we are willing to require from an individual node.
+
+0:07:57.0 --> 0:07:58.1
+End quote.
+
+0:07:58.8 --> 0:08:05.7
+And that was from an article by Josh Stark, who was actually in the video referenced earlier of Ethereum Conference.
+
+0:08:05.9 --> 0:08:09.7
+He was one of the four speakers, and it is titled,
+
+0:08:10.0 --> 0:08:17.2
+Making Sense of Ethereum's Layer 2 Scaling Solutions, State Channels, Plasma, and Truebit.
+
+0:08:19.6 --> 0:08:22.5
+That article is written by Josh Stark.
+
+0:08:23.0 --> 0:08:24.4
+He gets it.
+
+0:08:24.4 --> 0:08:28.8
+His company even announced a project that's meant to mirror the Lightning network on Ethereum,
+
+0:08:29.1 --> 0:08:35.0
+which is oddly coincidental given that Elizabeth Stark's company is helping build Lightning.
+
+0:08:36.0 --> 0:08:41.4
+The problem? Putting everything about proof of stake completely to the side.
+
+0:08:41.7 --> 0:08:48.9
+The incentive structure of the base layer is completely broken because there is no cap on Ethereum's block size.
+
+0:08:49.0 --> 0:08:53.3
+And even if one was put in place, it would have to be reasonable.
+
+0:08:53.3 --> 0:08:59.5
+And then these dApps wouldn't even work because they're barely working now with no cap.
+
+0:08:59.9 --> 0:09:04.7
+It doesn't even matter what the cap is set at for this argument to hold because right
+
+0:09:04.7 --> 0:09:06.3
+now there is none in place.
+
+0:09:06.8 --> 0:09:08.4
+So let's backtrack a bit.
+
+0:09:08.7 --> 0:09:12.8
+I'm going to briefly define a blockchain and upset people.
+
+0:09:14.1 --> 0:09:16.4
+Here is what a blockchain provides.
+
+0:09:17.2 --> 0:09:20.0
+An immutable and decentralized ledger.
+
+0:09:20.6 --> 0:09:21.5
+That's it.
+
+0:09:22.5 --> 0:09:25.8
+Here's what a blockchain needs to keep these properties.
+
+0:09:26.8 --> 0:09:30.1
+A decentralized network with the following prerogatives.
+
+0:09:31.3 --> 0:09:34.0
+Distribute my ledger, or validate.
+
+0:09:34.7 --> 0:09:37.3
+Append my ledger, the work.
+
+0:09:38.1 --> 0:09:41.2
+And incentivize my needs, the token.
+
+0:09:42.2 --> 0:09:44.5
+Here is what kills a blockchain.
+
+0:09:45.2 --> 0:09:51.0
+Any feature built into the blockchain that detracts from the network's goals.
+
+0:09:52.1 --> 0:09:59.5
+A blockchain is just a tool for a network. It's actually a very specific tool that can only be
+
+0:09:59.5 --> 0:10:05.8
+used by a very specific kind of network, so much so that they require each other to exist
+
+0:10:05.8 --> 0:10:14.4
+and fall apart when they don't cooperate, given enough time. You can build on top of this network,
+
+0:10:14.6 --> 0:10:21.0
+but quite frankly, anything else built into the base layer or layer 1 that negatively affects
+
+0:10:21.0 --> 0:10:28.5
+the network's ability to do its job is going to bring the entire network to its knees given enough
+
+0:10:28.5 --> 0:10:37.1
+time here's an example of a layer one feature that doesn't affect the network multi-sig it does
+
+0:10:37.1 --> 0:10:43.1
+require the node to do a bit of extra work but it's marginal the important thing to note is
+
+0:10:43.1 --> 0:10:50.9
+hardware is not the bottleneck for these properly designed networks network latency is something
+
+0:10:50.9 --> 0:10:56.0
+as simple as paying to a multi-signature address won't tax the network any more than paying
+
+0:10:56.0 --> 0:11:01.3
+to a normal address does, because you're paying on a per-byte basis for every transaction.
+
+0:11:01.7 --> 0:11:05.9
+It's a blockchain feature that doesn't harm the network's ability to continue doing its
+
+0:11:05.9 --> 0:11:14.2
+job because the data being sent over the network is, one, paid for per byte, and two, regulated
+
+0:11:14.2 --> 0:11:24.0
+via the block size cap. Regulated, not quote artificially capped. The block size doesn't
+
+0:11:24.0 --> 0:11:32.7
+restrict transaction flow. It regulates the amount of broadcast to all data being sent over
+
+0:11:32.7 --> 0:11:39.4
+the network. And herein lies the problem. When we talk about the data directory size,
+
+0:11:39.4 --> 0:11:43.7
+is a direct reference to the size of the entire chain of blocks
+
+0:11:43.7 --> 0:11:45.7
+from the original Genesis block.
+
+0:11:46.0 --> 0:11:49.7
+But taking this at face value results in the standard responses.
+
+0:11:50.5 --> 0:11:54.2
+1. Disk space is cheap. Also see Moore's law.
+
+0:11:54.8 --> 0:11:57.8
+2. You can prune the blockchain if you need to anyway.
+
+0:11:58.4 --> 0:12:01.5
+3. You don't need to validate everything from the Genesis block.
+
+0:12:01.7 --> 0:12:05.7
+The last X amount of blocks is enough to trust the state of the network.
+
+0:12:07.0 --> 0:12:15.0
+what these completely ignore is the data per second a node must process you can read my
+
+0:12:15.0 --> 0:12:22.7
+entire article about moore's law if you want but i'll exert the important part below over in oz
+
+0:12:22.7 --> 0:12:28.4
+they tried to argue quote you don't need to run a node only miners should decide what code is run
+
+0:12:28.4 --> 0:12:34.9
+end quote it's borderline absurd but i won't have to worry about that here because proof of stake
+
+0:12:34.9 --> 0:12:40.1
+completely removes miners and puts everything on the nodes. They always were, but now there
+
+0:12:40.1 --> 0:12:47.3
+aren't miners to divert the argument. 1. Moore's Law is a measure of integrated circuit growth
+
+0:12:47.3 --> 0:12:52.9
+rates, which averages to 60% annually. It's not a measure of the average available bandwidth,
+
+0:12:53.3 --> 0:13:01.1
+which is more important. 2. Bandwidth growth rates are slower. Check out Nielsen's Law,
+
+0:13:01.1 --> 0:13:05.7
+starting with a one-to-one ratio no bottleneck between hardware and bandwidth
+
+0:13:05.7 --> 0:13:13.1
+at 50 growth annually 10 years of compound growth results in a one to two ratio this means
+
+0:13:13.1 --> 0:13:20.7
+bandwidth scales twice as slow in 10 years four times slower in 20 years eight times in 40 years
+
+0:13:20.7 --> 0:13:26.5
+and so on it actually compounds much worse than this but i'm keeping it simple and it still looks
+
+0:13:26.5 --> 0:13:34.4
+really bad. Three, network latency scales slower than bandwidth. This means that as the average
+
+0:13:34.4 --> 0:13:39.5
+bandwidth speeds increase among nodes on the network, block and data propagation speeds do
+
+0:13:39.5 --> 0:13:48.9
+not scale at the same rate. And four, larger blocks demand better data propagation or latency
+
+0:13:48.9 --> 0:13:55.3
+to counter node centralization. Strictly from an Ethereum perspective with a future network of
+
+0:13:55.3 --> 0:14:00.9
+just nodes after the switch to proof-of-stake, you'd generally want to ensure node centralization
+
+0:14:00.9 --> 0:14:06.6
+is not an issue. The bottleneck for Bitcoin's network is its block size, as it should be,
+
+0:14:06.7 --> 0:14:12.7
+because it ensures the growth rate of network demands never exceed the growth rate of external,
+
+0:14:12.8 --> 0:14:19.9
+and in some cases indeterminable, limitations like computational performance or network
+
+0:14:19.9 --> 0:14:25.7
+performance. Because of Ethereum's exponentially growing block size, the bottleneck is not
+
+0:14:25.7 --> 0:14:31.6
+regulated below these external factors, and as such results in a shrinking and more centralized
+
+0:14:31.6 --> 0:14:38.5
+network due to network demands that increasingly exceed the average user's hardware and bandwidth.
+
+0:14:40.1 --> 0:14:48.8
+So he's got a post here titled, it was a post by him, and it's titled 10 gigabytes in two days.
+
+0:14:48.8 --> 0:14:54.6
+As a Bitcoiner, serious question, what are the plans to address this exponential trend?
+
+0:14:54.8 --> 0:14:58.2
+You're about to gain 33% in less than a month.
+
+0:14:58.4 --> 0:14:59.5
+Please be nice.
+
+0:15:00.0 --> 0:15:02.8
+And then we've got Vitalik Buterin's response.
+
+0:15:04.0 --> 0:15:06.1
+That chart is highly misleading.
+
+0:15:06.4 --> 0:15:09.8
+300 gigabytes is the size of a full archive node,
+
+0:15:09.8 --> 0:15:14.2
+which stores the history, present state, and all historical states.
+
+0:15:14.5 --> 0:15:19.3
+The state itself is only 1 to 2 gigabytes, and the history is approximately 10.
+
+0:15:19.7 --> 0:15:23.9
+A pruned node would still store the full state and history,
+
+0:15:23.9 --> 0:15:28.4
+and so would be able to recompute any historical state if you really needed it.
+
+0:15:28.4 --> 0:15:35.3
+but it would only consume around 20 gigabytes if you only care about present state you can go much
+
+0:15:35.3 --> 0:15:42.6
+lower and sin xing responded don't think people worry about space as much as bandwidth
+
+0:15:42.6 --> 0:15:48.7
+what are bandwidth requirements real time for network security like minimum upload speeds for
+
+0:15:48.7 --> 0:15:54.5
+full nodes similar to this analysis and he's got a link on github and then another on twitter
+
+0:15:54.5 --> 0:15:57.1
+and user PrivePub
+
+0:15:57.1 --> 0:15:58.4
+responds,
+
+0:15:58.7 --> 0:16:01.2
+Could you respond to the argument that a pruned node
+
+0:16:01.2 --> 0:16:03.2
+is like an SPV node in Bitcoin
+
+0:16:03.2 --> 0:16:04.5
+and does not allow for
+
+0:16:04.5 --> 0:16:06.3
+true decentralization?
+
+0:16:06.8 --> 0:16:08.3
+And Vitalik finally writes,
+
+0:16:08.8 --> 0:16:10.9
+You're thinking of a Lite client, and even
+
+0:16:10.9 --> 0:16:13.2
+Ethereum Lite clients have much stronger
+
+0:16:13.2 --> 0:16:15.5
+properties than Bitcoin SPV nodes.
+
+0:16:15.8 --> 0:16:17.4
+Bitcoin SPV nodes
+
+0:16:17.4 --> 0:16:18.7
+can verify transactions.
+
+0:16:19.0 --> 0:16:21.4
+Ethereum Lite clients can verify
+
+0:16:21.4 --> 0:16:22.5
+present state.
+
+0:16:24.5 --> 0:16:27.9
+Bitcoin SPV clients aren't nodes.
+
+0:16:28.2 --> 0:16:32.6
+They don't propagate blocks or transactions around the network.
+
+0:16:32.8 --> 0:16:34.1
+They leech.
+
+0:16:34.3 --> 0:16:37.9
+And all that they leech are the block headers.
+
+0:16:39.4 --> 0:16:44.6
+Remember this, because it's going to get very important later in this article.
+
+0:16:45.5 --> 0:16:53.5
+You can put invalid transactions into a block and still create a valid block header.
+
+0:16:53.5 --> 0:17:02.1
+If the network is controlled by 10 full nodes, you only need half of them to ignore or approve
+
+0:17:02.1 --> 0:17:09.6
+the invalid transactions so long as the header is valid. This is why validating the transactions
+
+0:17:09.6 --> 0:17:16.8
+matters from a network perspective, and why you need a large decentralized network. It doesn't
+
+0:17:16.8 --> 0:17:21.1
+matter from my grandma's perspective, and that's fine, but we aren't talking about my grandma.
+
+0:17:21.1 --> 0:17:29.3
+We're talking about ensuring the network of working and actively participating nodes grows, not shrinks.
+
+0:17:30.0 --> 0:17:36.4
+This node was participating until it got cut off due to network demand growth.
+
+0:17:39.3 --> 0:17:42.6
+Crypto Ogre on Reddit says, quote,
+
+0:17:42.9 --> 0:17:46.5
+I don't know what's happened or if Geth now has system requirements.
+
+0:17:47.2 --> 0:17:56.0
+Previously, I was running Geth on Core i3 with 8GB of RAM and was able to do fast syncs in under 2 hours with cache of 1024.
+
+0:17:56.6 --> 0:18:00.3
+Once the attacks happened, I was unable to sync or run Geth.
+
+0:18:00.5 --> 0:18:14.3
+Now after the fork, Geth stops syncing at around 99% after maybe 6 hours and starts normal block imports, cannot catch up, and I continuously at 5 hours to 7 hours behind the chain.
+
+0:18:14.3 --> 0:18:25.1
+I'm going to test on cloud VM with SSD drives, but the only thing I can think of is geth requirements are now outside of my machine's capabilities, end quote.
+
+0:18:26.6 --> 0:18:34.1
+User imsunbird responds, this is also my problem. Client has been syncing for 1.5 days, still out of date.
+
+0:18:36.3 --> 0:18:39.2
+It's not uncommon, and it continues to happen.
+
+0:18:42.1 --> 0:18:48.0
+these are posts on github sonal rk commented on july 17th 2017
+
+0:18:49.0 --> 0:18:54.9
+what i could understand from this geth fast mode problem is that one you must use quad core
+
+0:18:54.9 --> 0:19:03.6
+processor with four gigs or more of ram two you must use ssd instead of hdd three your internet
+
+0:19:03.6 --> 0:19:09.6
+connection must be at least two megabytes per second or more and reliable. If all above are
+
+0:19:09.6 --> 0:19:15.0
+checked, then you should try Geth. Using Geth in full mode, you would most probably synced in a
+
+0:19:15.0 --> 0:19:20.8
+week or two max. In fast mode, it depends on your luck, but you are most probably synced in two to
+
+0:19:20.8 --> 0:19:31.4
+three days or never. Winsvega commented on January 4th of 2018, Geth 1.8, still having this issue.
+
+0:19:31.8 --> 0:19:34.1
+After Reboot, Geth shows this error.
+
+0:19:34.4 --> 0:19:36.7
+Warning, Ancestor Below Allowance.
+
+0:19:37.0 --> 0:19:39.6
+Warning, Synchronization Failed Dropping Pier.
+
+0:19:40.2 --> 0:19:43.2
+Now FastSync is dropping piers and not syncing.
+
+0:19:43.4 --> 0:19:46.6
+Approximately 100 blocks to finish, but it never gets synced.
+
+0:19:48.8 --> 0:19:52.4
+Cicillato310 commented on January 4th, 2018 as well.
+
+0:19:53.0 --> 0:19:55.3
+This is the nature of P2P networking.
+
+0:19:55.4 --> 0:19:58.0
+You are at the mercy of the piers and network condition.
+
+0:19:58.4 --> 0:20:00.6
+Usually, when you wait enough, it would work.
+
+0:20:01.4 --> 0:20:06.4
+Control-C and restart is fine too, which hopefully can get you a better peer.
+
+0:20:06.9 --> 0:20:11.3
+Another alternative is to find a good peer and add it manually.
+
+0:20:11.9 --> 0:20:17.2
+And this is on the github.com slash ethereum and go ethereum under the issues.
+
+0:20:19.2 --> 0:20:27.4
+Notice how the solution is to quote, find a good peer or upgrade your hardware.
+
+0:20:28.1 --> 0:20:30.7
+Good peers shouldn't be the bottleneck.
+
+0:20:31.2 --> 0:20:32.7
+Hardware shouldn't be either.
+
+0:20:33.0 --> 0:20:37.6
+When all of your peers are hosed up by so many others leeching from them
+
+0:20:37.6 --> 0:20:40.7
+because the good peers are the ones doing the real work,
+
+0:20:40.8 --> 0:20:43.9
+you create a network of masters and slaves
+
+0:20:43.9 --> 0:20:48.0
+that gradually tend towards only one master and all slaves.
+
+0:20:49.4 --> 0:20:50.0
+Parenthesis.
+
+0:20:50.9 --> 0:20:53.2
+If you don't agree with that statement,
+
+0:20:53.2 --> 0:20:57.6
+you need to make a case for how this trend will subside in the future
+
+0:20:57.6 --> 0:21:01.6
+because currently that's the direction this is going towards
+
+0:21:01.6 --> 0:21:05.7
+and it won't stop unless a cap is put in place.
+
+0:21:05.9 --> 0:21:10.4
+If your answer is sharding, I address that fairy dust at the end.
+
+0:21:10.8 --> 0:21:12.0
+Close parenthesis.
+
+0:21:13.0 --> 0:21:15.6
+It's the definition of centralizing.
+
+0:21:16.4 --> 0:21:19.7
+Unregulated blocks centralize networks.
+
+0:21:20.3 --> 0:21:24.8
+Large but capped blocks are only marginally better
+
+0:21:24.8 --> 0:21:28.6
+but set a precedent for an ever-increasing block size
+
+0:21:28.6 --> 0:21:32.6
+which is equally as bad because it sets a precedent of increasing the size
+
+0:21:32.6 --> 0:21:34.2
+quote in times of need
+
+0:21:34.2 --> 0:21:38.0
+which mirrors the results of unregulated block sizes.
+
+0:21:38.2 --> 0:21:42.3
+This is why we won't budge on the Bitcoin block size.
+
+0:21:42.8 --> 0:21:45.1
+I tweeted about it a few times
+
+0:21:45.1 --> 0:21:47.7
+but clearly I didn't think that was enough.
+
+0:21:48.0 --> 0:21:52.6
+My Twitter reach doesn't really extend much into the Ethereum space.
+
+0:21:54.1 --> 0:22:01.2
+he's got a twitter post of a chart that shows the linear growth of the bitcoin blockchain
+
+0:22:01.2 --> 0:22:10.8
+represented as a simple multiple 50x function then they's got another curve of the node which
+
+0:22:10.8 --> 0:22:16.5
+is forced to always upgrade and hardware's exponential growth of moore's law which is a
+
+0:22:16.5 --> 0:22:23.4
+simple function of x to the third exponent and then finally the demands of ethereum's network
+
+0:22:23.4 --> 0:22:33.5
+and soon to be bcash's which is two to the exponent x function which both the moore's law
+
+0:22:33.5 --> 0:22:39.3
+and the demands of the ethereum and or bcash network start out lower than bitcoin's linear
+
+0:22:39.3 --> 0:22:46.6
+growth but then they reach a point where they both start to curve up past it and the demands
+
+0:22:46.6 --> 0:22:55.6
+of the network eventually exceed the hardware and exponential growth of hardware technology
+
+0:22:55.6 --> 0:23:03.9
+and once it passes that point it accelerates out of control and his tweet need further
+
+0:23:03.9 --> 0:23:10.0
+clarification let's say the volume of data your geth node needs to process to stay synced is
+
+0:23:10.0 --> 0:23:20.7
+currently 100 quote units your rig can process 150 units tomorrow the network demands 101 units
+
+0:23:20.7 --> 0:23:27.5
+next month it's 125 units a backlog will eventually occur
+
+0:23:29.2 --> 0:23:36.3
+this chart is symbolic and not representative of any actual numbers it only serves to visually
+
+0:23:36.3 --> 0:23:43.2
+express the point i'm trying to make to clarify the green curve represents an aggregated average
+
+0:23:43.2 --> 0:23:48.9
+of the various demands of the ethereum network at some point your node will fall out of sync
+
+0:23:48.9 --> 0:23:54.8
+because of this or a block size cap will be put in place it could happen now or it could happen
+
+0:23:54.8 --> 0:24:01.9
+in 10 years or in 50, but your node will fall out of sync at some point at this rate. It will never
+
+0:24:01.9 --> 0:24:08.1
+happen in Bitcoin. You can deny it now all you want, but this article will be here for when that
+
+0:24:08.1 --> 0:24:15.6
+happens. And when it does, asinine dApps like CryptoKitties, Shrimp Farm, Pepe Farm, and whatever
+
+0:24:15.6 --> 0:24:21.4
+comes next will cease to function. This is exactly what happened to Ryan Charles' service,
+
+0:24:21.4 --> 0:24:28.1
+yours.org that he originally built on bitcoin the only difference being bitcoin already had
+
+0:24:28.1 --> 0:24:34.2
+the cap in place and ryan either didn't foresee this from a lack of understanding or for some
+
+0:24:34.2 --> 0:24:40.2
+reason he expected the block size to keep getting raised instead of reassessing he doubled down
+
+0:24:40.2 --> 0:24:47.2
+on bcash meanwhile yaws.org took his concept and implemented the same exact thing on top of
+
+0:24:47.2 --> 0:24:55.4
+Bitcoin's lightning network. My prediction, Ethereum will implement a block size cap
+
+0:24:55.4 --> 0:25:04.4
+and it will race Bcash to both of their deaths. And he's got a chart comparing the Ethereum and
+
+0:25:04.4 --> 0:25:11.6
+Bitcoin data directory size in full, which is the full blockchain. And Bitcoin obviously has
+
+0:25:11.6 --> 0:25:20.8
+are clear linear growth with the solid block size cap, and Ethereum towards November or December
+
+0:25:20.8 --> 0:25:34.2
+of 2017 sharply takes an uptick, and as of May 14, 2018, where it was roughly around 350 gigabytes
+
+0:25:34.2 --> 0:25:43.6
+just five months ago. It is now at 1.1 terabytes in size. And the projection, without any reason
+
+0:25:43.6 --> 0:25:49.8
+to think this is going to be capped or stopped in some way, is a steep incline into the future
+
+0:25:49.8 --> 0:25:55.9
+that in possibly just a couple of months could see one and a half, maybe even two terabytes
+
+0:25:55.9 --> 0:26:03.3
+towards the end of this year. This chart isn't even a prediction. This is me filling in the
+
+0:26:03.3 --> 0:26:12.0
+blanks in yellow on what was the last remaining graph that compared both chains data directories
+
+0:26:12.0 --> 0:26:19.4
+and then extrapolating from it here's what we know first bitcoin's future is predictable
+
+0:26:19.4 --> 0:26:27.2
+the blockchain growth and network demands will always be linear this is ideal next the amount
+
+0:26:27.2 --> 0:26:33.1
+of data an ethereum node is required to process per second is through the roof and climbing
+
+0:26:34.9 --> 0:26:42.0
+unideal next if ethereum on-chain demand freezes where it is now blockchain growth will continue
+
+0:26:42.0 --> 0:26:50.9
+the linear trend highlighted by that dotted line very bad next if ethereum on-chain demand
+
+0:26:50.9 --> 0:26:56.0
+continues to grow exponentially the amount of people complaining about their node going out
+
+0:26:56.0 --> 0:27:01.4
+of sync will reach a tipping point there's only one option when this occurs
+
+0:27:03.8 --> 0:27:09.6
+that graph above the owner stopped trying to maintain the node physical demands are an issue
+
+0:27:09.6 --> 0:27:15.5
+as well like time constraints in your personal life servicing requirements need to be low not
+
+0:27:15.5 --> 0:27:22.4
+high and not reasonable low do you know what i do to service my bitcoin and lightning node
+
+0:27:22.4 --> 0:27:28.9
+i leave my laptop on that's it if i have to reboot i shut down the services reboot and start them
+
+0:27:28.9 --> 0:27:34.2
+back up again. Day-to-day, I use my laptop for an assortment of other tasks, none of which inhibit
+
+0:27:34.2 --> 0:27:40.8
+its ability to run the node's software. With all due respect, if a change was implemented and
+
+0:27:40.8 --> 0:27:46.3
+forced on me that resulted in my node no longer being compatible with the network and unable to
+
+0:27:46.3 --> 0:27:52.7
+maintain a sync, I would flip out over the idiocy that allowed it if I was a misinformed individual.
+
+0:27:53.5 --> 0:27:57.7
+Fortunately, I'm not, and I signed up for a blockchain with foresight. Bitcoin.
+
+0:27:58.9 --> 0:28:04.0
+The problem. I don't think most of the people running Ethereum nodes are informed enough to
+
+0:28:04.0 --> 0:28:09.0
+know what they signed up for. I don't think they understand the fundamental incentive models and I
+
+0:28:09.0 --> 0:28:14.3
+don't think they fully realize where and why they break down with something as simple as not having
+
+0:28:14.3 --> 0:28:21.0
+a block size cap. Hopefully this article will succeed at teaching that. So what happens when
+
+0:28:21.0 --> 0:28:27.5
+that psychological tipping point is reached? Do people give up? How many nodes have to be lost for
+
+0:28:27.5 --> 0:28:35.8
+this to occur. The Explorer websites aren't even tracking this data anymore. Etherscan.io is no
+
+0:28:35.8 --> 0:28:44.2
+longer tracking full or fast sync directories. Etherscan.org says error not found. Etherscan
+
+0:28:44.2 --> 0:28:49.2
+also isn't letting you zoom out on the memory pool. The queue of transactions waiting to be
+
+0:28:49.2 --> 0:28:56.2
+included into blocks. The reason fees go up is because this queue builds up. You should be able
+
+0:28:56.2 --> 0:29:03.8
+to see this over time. Here's one that tracks Bitcoin's mempool side by side with the etherscan.io
+
+0:29:03.8 --> 0:29:10.2
+one. Both of these charts are monitoring the rough total pending transaction counts on these
+
+0:29:10.2 --> 0:29:16.6
+networks, and the scales are about the same, four to five days respectively. The difference? I can
+
+0:29:16.6 --> 0:29:23.9
+zoom out on the Bitcoin one and see the entire history. Why does this matter? Psychology matters
+
+0:29:23.9 --> 0:29:26.8
+when your network has no regulated upper boundaries.
+
+0:29:27.3 --> 0:29:29.9
+Here's what ours looks like zoomed out.
+
+0:29:31.3 --> 0:29:35.1
+The first chart shows the two mempools side by side
+
+0:29:35.1 --> 0:29:41.1
+and kind of makes it appear as if there's kind of standard fluctuations
+
+0:29:41.8 --> 0:29:44.8
+and if there's not a huge comparison between them.
+
+0:29:45.2 --> 0:29:52.8
+And then the second chart shows the enormous spikes that we've had in the past
+
+0:29:52.8 --> 0:30:00.2
+and how giant the mempool has been, and then as soon as we hit in February of 2018,
+
+0:30:00.8 --> 0:30:07.3
+how it has trickled down to a very small and stable number of transactions.
+
+0:30:07.9 --> 0:30:18.3
+Essentially showing the relationship that the block size regulates the cost of the transaction data
+
+0:30:18.3 --> 0:30:23.7
+and therefore keeps it manageable for the network,
+
+0:30:23.7 --> 0:30:30.6
+whereas Ethereum on the smaller scale, since you cannot see the larger trend,
+
+0:30:30.8 --> 0:30:38.4
+you don't really know if or how the network is regulating the amount of information being put
+
+0:30:38.4 --> 0:30:47.0
+into it, if at all. See what I mean? See how scale matters? What if I zoomed out on Ethereum's
+
+0:30:47.0 --> 0:30:53.2
+mempool and saw that it was at the top of an ever-growing mountain? I'm not saying that's
+
+0:30:53.2 --> 0:30:59.5
+where it is today, but I am saying that this information needs to stop being obscured.
+
+0:31:00.1 --> 0:31:08.3
+I'm also saying that if or when it ever is unobscured, it'll be too late, and nothing can be done about it anyway.
+
+0:31:08.9 --> 0:31:11.0
+It's already too late now.
+
+0:31:12.0 --> 0:31:16.2
+Let's take a look at block and transaction delay on Bitcoin's network.
+
+0:31:16.5 --> 0:31:18.1
+Below you'll see two charts.
+
+0:31:18.3 --> 0:31:22.2
+The first one is how long it takes for a block to spread across the network.
+
+0:31:22.5 --> 0:31:24.6
+The second is for a transaction.
+
+0:31:25.4 --> 0:31:29.9
+Transactions are processed by the nodes, all 115,000 of them,
+
+0:31:30.3 --> 0:31:36.1
+and held onto until a valid block is created by a miner and announced to the network.
+
+0:31:37.3 --> 0:31:45.0
+Block propagation times have dropped drastically because of very well-designed improvements to the software.
+
+0:31:45.6 --> 0:31:49.3
+Transactions are validated when they come in and kept in the mempool.
+
+0:31:49.3 --> 0:31:56.4
+When a new block is received, it's quickly cross-referenced with all the transactions that you already have stored,
+
+0:31:56.5 --> 0:32:00.6
+and very rarely includes many transactions that you haven't received yet.
+
+0:32:01.0 --> 0:32:07.2
+This allows your node to validate that block extremely fast and send it out to all your other peers.
+
+0:32:09.1 --> 0:32:13.9
+Transaction times, on the other hand, have slowly gone up, but seem to be stabilizing.
+
+0:32:14.4 --> 0:32:20.0
+They've been, quote, intentionally allowed to go up as a result of privacy improvements in the software.
+
+0:32:20.3 --> 0:32:24.1
+But that's a worthy trade-off because blocks are 10 minutes apart on average anyway,
+
+0:32:24.4 --> 0:32:27.0
+so a delay of 16 seconds is acceptable.
+
+0:32:27.4 --> 0:32:30.5
+I'd imagine that once blocks are consistently full,
+
+0:32:30.7 --> 0:32:34.7
+this growth will level off because transaction fees from the block size cap
+
+0:32:34.7 --> 0:32:38.2
+will self-regulate the incoming flow of transactions,
+
+0:32:38.6 --> 0:32:41.5
+assuming no other protocol changes are made.
+
+0:32:42.3 --> 0:32:48.4
+Keep in mind, none of this information is available for Ethereum.
+
+0:32:49.5 --> 0:32:55.3
+So the block propagation chart and transaction chart that he's referring to,
+
+0:32:55.6 --> 0:33:00.6
+they both are a three-year time span roughly from July of 2015 to today.
+
+0:33:01.3 --> 0:33:08.1
+And to reach 50% of the network, it was originally averaging 8 to 10 seconds.
+
+0:33:08.1 --> 0:33:11.7
+and then there's a slow decline as we move forward
+
+0:33:11.7 --> 0:33:17.9
+and it almost appears to be under one second now to reach 50% of the network
+
+0:33:17.9 --> 0:33:23.1
+whereas to reach 90% of the network it started at around 20 seconds
+
+0:33:23.1 --> 0:33:27.5
+and has fallen to maybe two, possibly three
+
+0:33:27.5 --> 0:33:32.5
+but is stabilizing very cleanly towards the very low end of time
+
+0:33:32.5 --> 0:33:36.4
+which is a staggering drop in this chart for block propagation.
+
+0:33:36.4 --> 0:33:49.3
+Then the transaction delay chart for reaching 50% of the network, it dipped a little bit in early 2016, but has been steadily increasing.
+
+0:33:49.6 --> 0:34:02.8
+It went from about 2 seconds to reach 50% of the network to maybe around 5, and then throughout 2017 after July to today, it seems to be stabilizing right around 5 seconds.
+
+0:34:02.8 --> 0:34:05.4
+and to reach 90% of the network.
+
+0:34:05.8 --> 0:34:11.3
+It started out in early 2016 as low as 6 seconds, 7 seconds
+
+0:34:11.3 --> 0:34:16.5
+and then has steadily increased into, again, July of 2017
+
+0:34:16.5 --> 0:34:21.2
+and then finally starts to stable off aside from a spike in December
+
+0:34:21.2 --> 0:34:26.0
+and is leveling at about 14 seconds to reach 90% of the network.
+
+0:34:27.9 --> 0:34:31.0
+Bitcoin is designed with this in mind.
+
+0:34:31.0 --> 0:34:35.1
+The transaction count queue goes up, but the blocks are regulated.
+
+0:34:35.4 --> 0:34:41.2
+People end up learning how to use this tool we call a blockchain the right way over time,
+
+0:34:41.4 --> 0:34:43.7
+and transaction flow stabilizes.
+
+0:34:44.0 --> 0:34:47.3
+With an unregulated tool, you end up with a bunch of people
+
+0:34:47.3 --> 0:34:52.2
+chaotically trying to use that tool all at once for some random feature,
+
+0:34:52.5 --> 0:34:58.5
+like CryptoKitties, that ends up grinding the entire thing to a halt until the backlog is processed.
+
+0:34:58.5 --> 0:35:03.8
+All of the Ethereum full nodes need to process every single one of these contracts.
+
+0:35:04.2 --> 0:35:11.5
+You might not need to, and they might tell you that you don't need to, but someone does need to.
+
+0:35:11.8 --> 0:35:14.1
+So how many of them are there?
+
+0:35:14.4 --> 0:35:16.4
+What do higher fees do?
+
+0:35:16.8 --> 0:35:21.5
+They deter stupid dApps like CryptoKitties at the base layer.
+
+0:35:21.5 --> 0:35:28.3
+There is absolutely zero need for them, and larger, more functional ideas will only experience
+
+0:35:28.3 --> 0:35:34.3
+the same thing, but much worse, because blockchains don't scale.
+
+0:35:36.1 --> 0:35:41.6
+These dApps are crippling your blockchain because it's unregulated.
+
+0:35:43.0 --> 0:35:49.3
+And then there's an image of CryptoKitties, PepeFarm, and then EtherPokemon.
+
+0:35:50.5 --> 0:35:56.9
+pepe farm and then ether pokemon but that was the promise though right that was the dream that was the entire premise of the
+
+0:35:56.9 --> 0:36:05.4
+ethereum blockchain bitcoin but better it's not clearly unregulated blocks don't result in
+
+0:36:05.4 --> 0:36:11.4
+infinite transactions but the real takeaway here is the network can't even physically handle the
+
+0:36:11.4 --> 0:36:17.6
+current amount there just aren't enough nodes capable of processing that information and
+
+0:36:17.6 --> 0:36:24.8
+relaying it in a timely fashion. Do you know how many Ethereum nodes there are? Do you really know?
+
+0:36:25.2 --> 0:36:32.2
+The Bitcoin network has about 115,000 nodes, of which about 12,000 are listening nodes.
+
+0:36:32.8 --> 0:36:40.3
+Almost all of them are participating nodes because that's regulated too. What a listening node is
+
+0:36:40.3 --> 0:36:45.9
+compared to a non-listening doesn't matter here because they are all participating in sending and
+
+0:36:45.9 --> 0:36:52.4
+receiving blocks to and from the peers they are connected to. The default is eight. The client
+
+0:36:52.4 --> 0:36:57.9
+won't even let you get more than eight unless you add them manually. This was intentionally put in
+
+0:36:57.9 --> 0:37:02.7
+place, and it's recommended you don't add more because it's unhealthy for the network.
+
+0:37:05.8 --> 0:37:10.5
+Quote, Bitcoin by default will not make more than eight outgoing connections, and
+
+0:37:10.5 --> 0:37:15.8
+dash max connections only controls how many incoming connections you allow.
+
+0:37:16.0 --> 0:37:20.9
+Feel free to set this higher, but it will take time before others connect to you in large numbers.
+
+0:37:21.6 --> 0:37:24.6
+Please don't change this as there is no need.
+
+0:37:25.0 --> 0:37:27.7
+Connectable peers on the network are a scarce resource.
+
+0:37:27.9 --> 0:37:34.3
+And essential to the decentralization, if people go try to connect to all of them like some sites do,
+
+0:37:34.6 --> 0:37:36.1
+will very quickly run out.
+
+0:37:36.1 --> 0:37:42.3
+In case you're a merchant or miner, you perhaps want to set up a few fixed connections to trusted others.
+
+0:37:42.6 --> 0:37:46.4
+See the dash add node command, line config option.
+
+0:37:46.7 --> 0:37:50.2
+But having more connections does not mean stronger verification.
+
+0:37:50.6 --> 0:37:53.1
+The reference client always verifies everything.
+
+0:37:53.4 --> 0:37:59.5
+Or even faster relaying, as you'll slow down by distributing new blocks and transactions to all of your peers.
+
+0:37:59.8 --> 0:38:03.8
+It is mostly a matter of providing a service to the network.
+
+0:38:04.1 --> 0:38:04.8
+End quote.
+
+0:38:04.8 --> 0:38:09.0
+And that was from Peter Wella on Bitcoin Stack Exchange.
+
+0:38:10.5 --> 0:38:12.1
+Remember this from earlier?
+
+0:38:13.5 --> 0:38:14.0
+Quote,
+
+0:38:14.8 --> 0:38:16.7
+This is the nature of P2P networking.
+
+0:38:16.7 --> 0:38:19.2
+You are at the mercy of the peers in network condition.
+
+0:38:19.5 --> 0:38:21.5
+Usually when you wait enough, it will work.
+
+0:38:21.8 --> 0:38:25.6
+Control C and restart is fine too, which hopefully can get you a better peer.
+
+0:38:25.9 --> 0:38:29.7
+Another alternative is to find a good peer and add it manually.
+
+0:38:30.3 --> 0:38:31.2
+End quote.
+
+0:38:32.3 --> 0:38:34.5
+That's not how you fix things.
+
+0:38:34.8 --> 0:38:40.4
+This is a prime example of why a chain that allows participants the freedom to be selfish
+
+0:38:40.4 --> 0:38:43.4
+via lack of regulation is bad.
+
+0:38:43.7 --> 0:38:47.5
+This only has one outcome, master and slave nodes,
+
+0:38:47.8 --> 0:38:51.3
+where the limited masters serve all the slave nodes.
+
+0:38:51.8 --> 0:38:53.4
+Sounds decentralized, right?
+
+0:38:53.7 --> 0:38:58.6
+Especially when the financial requirements to be one of those master nodes keeps going up.
+
+0:38:59.2 --> 0:39:02.1
+To be fair, and as an aside,
+
+0:39:02.1 --> 0:39:09.0
+This is the exact criticism the Lightning Network gets, but it's a completely different type of network.
+
+0:39:09.4 --> 0:39:13.1
+Blockchain networks are peer-to-peer broadcast networks.
+
+0:39:13.7 --> 0:39:18.9
+State channel networks like Lightning are peer-to-peer anycast networks.
+
+0:39:19.2 --> 0:39:22.1
+The way information is being sent is completely different.
+
+0:39:22.5 --> 0:39:25.5
+Your refrigerator has enough hardware to be a Lightning node.
+
+0:39:25.8 --> 0:39:31.2
+Lightning, quote, hub-and-spoke criticisms are with channel balance volumes.
+
+0:39:31.8 --> 0:39:35.0
+Hub and spoke is equivalent to the master and slave issues.
+
+0:39:35.2 --> 0:39:38.6
+But with channel balances, there is no bottleneck on the data.
+
+0:39:39.0 --> 0:39:44.7
+You just standardize the Lightning clients to open X amount of channels with X amount of funds in each.
+
+0:39:44.9 --> 0:39:50.3
+Then the network forms around that standard, completely avoiding hubs or spokes,
+
+0:39:50.4 --> 0:39:53.6
+just like the Bitcoin clients standardize eight peers.
+
+0:39:54.4 --> 0:39:58.5
+The Lightning network is new, so we don't know what that standard should be yet
+
+0:39:58.5 --> 0:40:01.5
+because we have almost zero data that we can measure.
+
+0:40:02.3 --> 0:40:03.7
+End lightning defense.
+
+0:40:05.2 --> 0:40:07.4
+Speaking of zero data we can measure,
+
+0:40:07.7 --> 0:40:12.3
+why are these the only charts for Ethereum node counts?
+
+0:40:12.7 --> 0:40:14.0
+Where's the history?
+
+0:40:14.3 --> 0:40:18.1
+How many of these nodes used fast or warp sync
+
+0:40:18.1 --> 0:40:20.7
+and never fully validated it all?
+
+0:40:21.0 --> 0:40:23.6
+You don't need to store it all because you can prune,
+
+0:40:23.6 --> 0:40:26.1
+but again, how many are fully validated?
+
+0:40:26.1 --> 0:40:30.3
+How many are just light clients syncing only the block headers?
+
+0:40:31.9 --> 0:40:35.4
+The graphics shown are from ethernodes.org
+
+0:40:35.4 --> 0:40:41.2
+and suggest that there are around 10,000 clients on the network,
+
+0:40:41.4 --> 0:40:47.8
+but again, as mentioned, do not delineate between fully validating or fast sync nodes.
+
+0:40:49.4 --> 0:40:54.9
+It's funny how propaganda sites like Trust Nodes pushing Bcash conspiracies
+
+0:40:54.9 --> 0:40:59.1
+publish pieces like the following one with bold-faced lies.
+
+0:40:59.3 --> 0:41:00.8
+Then it gets circulated around,
+
+0:41:00.9 --> 0:41:03.8
+and no one outside the flow of correct information questions it.
+
+0:41:06.2 --> 0:41:08.4
+Trust Nodes headline, quote,
+
+0:41:08.9 --> 0:41:13.4
+Ethereum now has three times more nodes than Bitcoin, end quote.
+
+0:41:15.2 --> 0:41:19.6
+There are 115,000 Bitcoin nodes,
+
+0:41:19.6 --> 0:41:22.2
+and they all fully validate.
+
+0:41:23.3 --> 0:41:24.8
+So what do you do now?
+
+0:41:24.9 --> 0:41:28.7
+What do you do as an individual who slowly comes to this realization?
+
+0:41:29.1 --> 0:41:32.6
+What do you do as an individual who has no idea what's going on?
+
+0:41:32.9 --> 0:41:38.5
+What happens to a network that is primarily made up of these individuals that slowly leave?
+
+0:41:39.3 --> 0:41:44.2
+Not literally, but as a participating node downgrading to a light node.
+
+0:41:44.9 --> 0:41:47.2
+How many participating nodes are left?
+
+0:41:47.6 --> 0:41:51.5
+How many nodes hold a full copy of the original genesis block?
+
+0:41:51.5 --> 0:41:58.4
+What happens when five data centers are serving the entire network of slaves, or light nodes, the chain?
+
+0:41:59.1 --> 0:42:04.8
+Who's validating those transactions when everyone is only syncing the block headers?
+
+0:42:05.4 --> 0:42:12.4
+You can sit there and repeat time and time again that the network only needs the recent state history to be secure all you want.
+
+0:42:12.4 --> 0:42:18.6
+But when your network is broken from the bottom up and most nodes can't even keep up with the last 1,000 blocks,
+
+0:42:18.6 --> 0:42:22.1
+how is that secure in any way?
+
+0:42:23.5 --> 0:42:25.7
+The takeaway from all of this
+
+0:42:25.7 --> 0:42:32.2
+1. Ethereum's block size growth is bad because of node processing requirements,
+
+0:42:32.2 --> 0:42:35.5
+not how much they need to store on a hard drive.
+
+0:42:36.2 --> 0:42:40.0
+2. To prevent complete collapse of the network,
+
+0:42:40.2 --> 0:42:43.8
+Ethereum will need to implement a reasonable block size cap.
+
+0:42:44.8 --> 0:42:51.1
+3. Implementing a block size cap will raise fees and in return prevent many dApps from
+
+0:42:51.1 --> 0:42:55.8
+functioning or severely slow down. Future dApps won't work.
+
+0:42:56.4 --> 0:43:02.7
+4. If dApps don't work, Ethereum's entire proposition for existing is moot.
+
+0:43:04.2 --> 0:43:06.6
+Where does Bcash fit in?
+
+0:43:08.4 --> 0:43:13.3
+1. Bcash just increased their block size from 8MB to 32MB.
+
+0:43:13.8 --> 0:43:19.2
+and is adding new opcodes soon to allow, quote, features like ICOs and Bcash birdies.
+
+0:43:20.2 --> 0:43:25.4
+Bcash has room to grow, coming from a completely under-stressed blockchain,
+
+0:43:25.7 --> 0:43:29.1
+while Ethereum is a completely over-stressed blockchain.
+
+0:43:30.0 --> 0:43:34.4
+Ethereum is dying, and Bcash is trying to be exactly like it,
+
+0:43:34.5 --> 0:43:38.9
+while ignoring all the warning signs we've been trying to bring to everyone's attention.
+
+0:43:39.7 --> 0:43:43.1
+They wanted bigger blocks and ICOs. They got it now.
+
+0:43:43.1 --> 0:44:00.1
+Both chains will become the same thing, centrally controlled blockchains that will slowly die, but given temporary life support by a gradual block size increases to continue supporting fraudulent utility tokens until the entire system breaks down when no one can run a node.
+
+0:44:01.3 --> 0:44:06.1
+My suggestion, stop using centralized blockchains.
+
+0:44:07.9 --> 0:44:13.0
+Just for reference there's an image here that's Vitalik at some sort of an
+
+0:44:13.0 --> 0:44:17.3
+Ethereum gathering and it's the one where he's holding up the Ethereum
+
+0:44:17.3 --> 0:44:23.9
+artwork the painting and it's been replaced with the growth of the
+
+0:44:23.9 --> 0:44:29.1
+blockchain chart that was posted up earlier but that's all we need for the
+
+0:44:29.1 --> 0:44:35.8
+reference. The only one in that room that runs a fully validating node is the
+
+0:44:35.8 --> 0:44:42.1
+one that's simultaneously holding up the painting and the Ethereum network. I've managed to make no
+
+0:44:42.1 --> 0:44:47.8
+mention of Vitalik this whole article so I can focus on the technicalities, but if this picture
+
+0:44:47.8 --> 0:44:53.2
+or the original doesn't represent the essence of the Ethereum space, then I don't know what does.
+
+0:44:53.5 --> 0:44:57.8
+I applaud Vitalik for calling out scammers like fake Satoshi,
+
+0:44:58.2 --> 0:45:04.0
+Yet, at the same time, he equally misrepresents the functionality claims of Ethereum.
+
+0:45:05.1 --> 0:45:07.9
+Oh, and that golden goose egg you call sharding?
+
+0:45:08.0 --> 0:45:09.4
+It's hocus-pocus.
+
+0:45:09.8 --> 0:45:10.7
+Fairy dust.
+
+0:45:11.0 --> 0:45:15.1
+It's the same node centralization issue with a veil thrown in front of it.
+
+0:45:15.3 --> 0:45:20.0
+It's effectively force feeding you the master and slave force-feeding you the master-enslave network I just warned you about,
+
+0:45:20.2 --> 0:45:23.6
+under the disguise of new scaling tech.
+
+0:45:24.5 --> 0:45:28.1
+Forgetting Vitalik's diagram he put out because it's meaningless,
+
+0:45:28.2 --> 0:45:31.8
+Let's try to simplify Ethereum's current network first.
+
+0:45:32.3 --> 0:45:39.4
+The diagram below essentially shows all the like clients in green and the quote good full nodes in red.
+
+0:45:39.6 --> 0:45:48.8
+Your fast or warp sync node may be red now until it can't or you give up on upgrading and maintaining and just use the like client feature.
+
+0:45:49.0 --> 0:45:51.0
+Then it joins the green group.
+
+0:45:51.2 --> 0:45:55.5
+As time moves forward, the green nodes increase while the red decrease.
+
+0:45:55.5 --> 0:45:59.2
+This is inevitable because it's what everybody is already doing.
+
+0:46:00.2 --> 0:46:03.1
+Do you run a full node or a like client?
+
+0:46:03.3 --> 0:46:05.3
+Do you run anything at all?
+
+0:46:05.6 --> 0:46:11.4
+Switching to using the like client is consistently recommended, quote, if syncing fails.
+
+0:46:11.8 --> 0:46:14.0
+That's not a fix.
+
+0:46:14.7 --> 0:46:17.0
+This chart is really generous.
+
+0:46:17.6 --> 0:46:21.7
+Many full nodes, the red, actually have bad peers and connections.
+
+0:46:22.2 --> 0:46:24.0
+They're not this well connected.
+
+0:46:24.9 --> 0:46:27.6
+Don't worry, though. Vitalik is here to save the day.
+
+0:46:27.8 --> 0:46:32.5
+He's turning nodes into SPV clients that only sync the block headers.
+
+0:46:33.1 --> 0:46:33.7
+Quote,
+
+0:46:34.4 --> 0:46:39.8
+The limit is basically that every node will have to verify the block headers of all the shards,
+
+0:46:39.8 --> 0:46:44.9
+and a node's capacity to do this is bounded above by their computational capabilities.
+
+0:46:45.8 --> 0:46:47.6
+Hence, quadratic sharding.
+
+0:46:47.6 --> 0:46:54.2
+If a node can process C things, then there's C shards for which the node can process block
+
+0:46:54.2 --> 0:46:59.7
+headers. Or if the node is verifying a single block, it could save up to C transactions.
+
+0:47:00.1 --> 0:47:04.3
+Here, C squared total capacity, or roughly. End quote.
+
+0:47:06.1 --> 0:47:11.8
+But what does that mean? Well, fortunately, I wasted a lot of time drawing this up too,
+
+0:47:11.9 --> 0:47:15.6
+so I can explain it visually. But first, let's start with words.
+
+0:47:16.2 --> 0:47:19.6
+In Bitcoin, you either fully validate or you don't.
+
+0:47:19.8 --> 0:47:23.4
+You're either a full node and do everything,
+
+0:47:23.8 --> 0:47:27.4
+you fully validate all transactions and blocks,
+
+0:47:27.7 --> 0:47:31.3
+or an SPV client that does nothing.
+
+0:47:31.4 --> 0:47:33.5
+It's just tethered to a full node,
+
+0:47:33.9 --> 0:47:36.7
+syncs just the block headers, and shares nothing.
+
+0:47:37.1 --> 0:47:39.2
+They are not part of the network.
+
+0:47:39.4 --> 0:47:41.3
+They shouldn't even be mentioned here,
+
+0:47:41.4 --> 0:47:43.2
+but I'm doing it to avoid confusion.
+
+0:47:44.1 --> 0:47:50.7
+Again, there are 115,000 Bitcoin full nodes that do everything.
+
+0:47:52.2 --> 0:47:57.0
+In Ethereum, there are full nodes that do everything.
+
+0:47:57.0 --> 0:48:00.4
+They fully validate all transactions and blocks.
+
+0:48:01.3 --> 0:48:05.8
+Nodes that try to do everything but can't sync up because of peer issues.
+
+0:48:05.8 --> 0:48:14.4
+So they skip the line and use warp or fast sync, and then, quote, fully validate new transactions and blocks.
+
+0:48:14.8 --> 0:48:19.6
+And then light nodes that are permanently syncing just the block headers.
+
+0:48:19.8 --> 0:48:25.6
+And I guess they are sharing the headers with other similar nodes, so let's call these SPV nodes.
+
+0:48:25.8 --> 0:48:27.6
+They don't exist in Bitcoin.
+
+0:48:27.9 --> 0:48:33.1
+Again, SPV clients in Bitcoin don't propagate information around, they are just nodes.
+
+0:48:34.3 --> 0:48:41.6
+that ethereum node count guarantee you those are mostly light nodes doing absolutely zero
+
+0:48:41.6 --> 0:48:49.5
+validation work checking headers is not validation you don't agree with that prove me wrong show me
+
+0:48:49.5 --> 0:48:55.4
+data they are effectively operating a secondary network of just sharing the block headers
+
+0:48:55.4 --> 0:49:02.5
+but fraudulently being included in the networked node count they don't benefit the main network at
+
+0:49:02.5 --> 0:49:12.2
+all and just leech. In new Ethereum with sharding, things change a bit. There are full nodes that do
+
+0:49:12.2 --> 0:49:18.6
+everything. They fully validate all transactions and blocks. Shard networks with full nodes that
+
+0:49:18.6 --> 0:49:25.4
+do everything within that shard and validate the headers of other shards. And then nodes that just
+
+0:49:25.4 --> 0:49:31.2
+sync, validate, and propagate the block headers of the different shards. Again, checking headers
+
+0:49:31.2 --> 0:49:36.4
+isn't validation. This is effectively a secondary network of non-nodes that are going to pretend
+
+0:49:36.4 --> 0:49:41.6
+they're real Ethereum nodes, and they're going to include it in the node count and continue
+
+0:49:41.6 --> 0:49:46.7
+tricking people into thinking this is a functioning decentralized network when it's not.
+
+0:49:47.8 --> 0:49:54.6
+Take a wild guess which kind of node you'll be running. Go ahead, I'm waiting. Nothing has
+
+0:49:54.6 --> 0:50:02.3
+changed for the fully validating nodes at all? Nothing. I went ahead and cheated a bit with the
+
+0:50:02.3 --> 0:50:07.9
+connections using copy-paste. I'm not wasting that much time doing this for the sake of accuracy.
+
+0:50:08.2 --> 0:50:14.1
+The blue networks are the shard networks. The red network is the same old Ethereum network made up
+
+0:50:14.1 --> 0:50:19.8
+of nodes that still need to process everything. The green quote nodes are just syncing the headers
+
+0:50:19.8 --> 0:50:21.0
+and sharing them around.
+
+0:50:22.7 --> 0:50:28.1
+The graphic that he has here to show the sort of network layout,
+
+0:50:28.7 --> 0:50:30.6
+I encourage you to go look at it,
+
+0:50:30.6 --> 0:50:32.8
+but it's not going to do it any justice at all
+
+0:50:32.8 --> 0:50:34.7
+if I attempt to explain it in audio.
+
+0:50:35.3 --> 0:50:37.2
+So if you want to see the relationship there,
+
+0:50:37.5 --> 0:50:39.3
+I encourage you to go to the full article
+
+0:50:39.3 --> 0:50:41.5
+and check it out on his Medium page.
+
+0:50:43.4 --> 0:50:44.8
+This isn't scaling.
+
+0:50:45.2 --> 0:50:47.2
+When your node can't stay in sync,
+
+0:50:47.4 --> 0:50:49.3
+it downgrades to a light client.
+
+0:50:49.9 --> 0:50:53.8
+Now, with sharding, it can downgrade to a, quote, shard node.
+
+0:50:54.3 --> 0:50:55.4
+None of this matters.
+
+0:50:55.4 --> 0:50:59.0
+You're still losing a full node every time one downgrades.
+
+0:50:59.3 --> 0:51:03.7
+What's even worse is they are calling all the green dots and nodes,
+
+0:51:03.8 --> 0:51:08.4
+even though they are only syncing the headers and trusting the red nodes to validate.
+
+0:51:09.4 --> 0:51:13.3
+How would you even know how many fully validating nodes there are in this setup?
+
+0:51:13.5 --> 0:51:18.3
+You can't even tell now because the only sites tracking it count the like clients and the total.
+
+0:51:18.3 --> 0:51:23.4
+How would you ever know that the full nodes centralize to, let's say, 10 data centers?
+
+0:51:23.6 --> 0:51:24.9
+You'll never know.
+
+0:51:25.4 --> 0:51:28.0
+You will never know.
+
+0:51:28.5 --> 0:51:32.7
+On the other hand, Bitcoin is built from the ground up to prevent this.
+
+0:51:33.4 --> 0:51:34.0
+Quote,
+
+0:51:35.4 --> 0:51:39.3
+Bitcoin incentivizes the crowdsourcing of millions of private detectives
+
+0:51:39.3 --> 0:51:44.7
+to investigate people suspected of trying to undermine Bitcoin or co-opt Bitcoin.
+
+0:51:45.2 --> 0:51:48.6
+You don't want to be an enemy of Bitcoin, end quote.
+
+0:51:48.8 --> 0:51:51.5
+And that's by Kevin Pham, a Twitter post.
+
+0:51:52.5 --> 0:51:54.4
+So what are you going to do?
+
+0:51:54.6 --> 0:51:56.1
+What should you do?
+
+0:51:56.4 --> 0:51:57.6
+Are you a developer?
+
+0:51:58.1 --> 0:52:02.7
+Take everything you've learned and start developing applications on top of a good blockchain,
+
+0:52:03.1 --> 0:52:04.2
+one that isn't broken.
+
+0:52:04.8 --> 0:52:05.9
+Are you a merchant?
+
+0:52:06.3 --> 0:52:10.3
+Start focusing on readying your services to support payment networks,
+
+0:52:10.6 --> 0:52:13.5
+ones that are built on top of a good blockchain.
+
+0:52:14.2 --> 0:52:15.6
+Are you an investor?
+
+0:52:16.0 --> 0:52:19.7
+Take everything you've invested and start investing in a good blockchain,
+
+0:52:20.1 --> 0:52:22.5
+one that isn't going to die in the coming years.
+
+0:52:23.0 --> 0:52:24.2
+Are you a gambler?
+
+0:52:24.9 --> 0:52:26.0
+Buy EOS.
+
+0:52:26.3 --> 0:52:29.6
+It's newer, just as shitty for all the same reasons I mentioned above,
+
+0:52:29.8 --> 0:52:31.0
+just no one knows it yet.
+
+0:52:31.6 --> 0:52:33.2
+Are you an idealist?
+
+0:52:33.4 --> 0:52:35.5
+This is definitely not the chain for you.
+
+0:52:35.8 --> 0:52:36.9
+Find one that is.
+
+0:52:38.2 --> 0:52:42.8
+If you're interested in running a Bitcoin node that will never go out of sync
+
+0:52:42.8 --> 0:52:45.3
+or demand that you update your hardware,
+
+0:52:45.6 --> 0:52:48.3
+check out this tutorial I put together.
+
+0:52:51.9 --> 0:52:55.9
+And that will conclude Stop and Decrypt's
+
+0:52:55.9 --> 0:53:01.8
+very thorough piece on the headaches
+
+0:53:01.8 --> 0:53:06.8
+and bottlenecks that the Ethereum network is running into.
+
+0:53:07.0 --> 0:53:10.2
+And it's interesting, I don't think I knew
+
+0:53:10.2 --> 0:53:17.8
+because he's right about there being such a lack of data on this topic.
+
+0:53:18.4 --> 0:53:22.3
+And I didn't realize that it was a case of these,
+
+0:53:23.2 --> 0:53:27.2
+I mean, some of these block explorers no longer running full nodes
+
+0:53:27.2 --> 0:53:30.5
+or just going offline and shutting down.
+
+0:53:31.2 --> 0:53:35.4
+I literally just assumed I wasn't able to find
+
+0:53:35.4 --> 0:53:37.8
+because there's so many block explorers for Bitcoin.
+
+0:53:38.3 --> 0:53:43.7
+I have a bookmark folder with probably 20 or so of them in there.
+
+0:53:45.8 --> 0:53:49.4
+So I just assumed that those were all out there for Ethereum,
+
+0:53:49.4 --> 0:53:52.8
+and I just didn't know where to look for the information.
+
+0:53:53.2 --> 0:53:57.2
+But according to Stop and Decrypt, it seems that the information is not even out there.
+
+0:53:57.3 --> 0:53:59.5
+You can't really find the data very well.
+
+0:54:00.8 --> 0:54:04.4
+And spinning up your own node to try to figure out some of the information
+
+0:54:04.4 --> 0:54:08.0
+is pretty hard in and of itself, it seems like.
+
+0:54:08.1 --> 0:54:09.6
+I mean, 1.1 terabytes.
+
+0:54:09.8 --> 0:54:10.8
+I had no idea.
+
+0:54:11.0 --> 0:54:13.8
+I actually read the article he references toward the beginning
+
+0:54:13.8 --> 0:54:19.4
+about Ethereum's block size will not be 1 terabyte anytime soon,
+
+0:54:20.1 --> 0:54:23.8
+which again was like seven months ago or something that it was posted.
+
+0:54:26.0 --> 0:54:29.2
+And his argument made sense,
+
+0:54:29.2 --> 0:54:32.6
+and it seemed like they were tapering for a little bit there,
+
+0:54:32.6 --> 0:54:38.7
+but then it just exploded from here and i i did not know until i saw stop and decrypt
+
+0:54:38.7 --> 0:54:44.2
+post this article that it had exceeded one terabyte and it is in fact 1.1 if you look at
+
+0:54:44.2 --> 0:54:53.8
+the geth database size so that's pretty scary that's a huge huge amount of growth and um someone
+
+0:54:53.8 --> 0:55:00.6
+posted god i wish i could find it now i'm gonna feel real stupid if i didn't save that somewhere
+
+0:55:00.6 --> 0:55:09.0
+but it showed that there were only that it was after like I want to say it was like 20 or 30
+
+0:55:09.0 --> 0:55:15.7
+nodes that everything below it in a list of IP addresses and nodes and where they were synced in
+
+0:55:15.7 --> 0:55:23.2
+the chain were not staying synced and I may be wrong on that specific number but it was it was
+
+0:55:23.2 --> 0:55:29.6
+a list like it was a visible list and it showed colors to show how close they were to the current
+
+0:55:29.6 --> 0:55:36.9
+block, the current block height in syncing, and it turned red relatively quickly from the green
+
+0:55:36.9 --> 0:55:43.5
+of everybody who was synced on the network. And so it couldn't have been a significant number if
+
+0:55:43.5 --> 0:55:48.5
+that data was correct. Unfortunately, I can't really vouch much for it because I don't have
+
+0:55:48.5 --> 0:55:56.4
+it on hand. I'm looking right now, but I don't seem to have it easily accessible. So if I find
+
+0:55:56.4 --> 0:56:03.2
+it, I'll try to add it to the Twitter post. And if anybody has any conflicting data or
+
+0:56:03.2 --> 0:56:10.8
+some article that details how this is supposed to be addressed, because this rate of growth,
+
+0:56:11.0 --> 0:56:17.9
+I mean, this pushes, I mean, in my mind, this makes it appear that Ethereum might not make
+
+0:56:17.9 --> 0:56:25.2
+it out of 2019 without a significant change to the underlying protocol. So, which may
+
+0:56:25.2 --> 0:56:30.9
+be as simple as a block size cap but you're all you're starting from 1.1 terabytes so you're
+
+0:56:30.9 --> 0:56:38.2
+starting at a really bad place to have to set the beginning standard i guess you could say i mean
+
+0:56:38.2 --> 0:56:44.3
+it's like you can roll back 500 gigs to make this whole thing easier to handle like i think the
+
+0:56:44.3 --> 0:56:51.5
+entire approach is really at risk here um which i always kind of felt like we were going to get to
+
+0:56:51.5 --> 0:56:57.4
+this point, even when I didn't understand it as clearly as I feel I do now. That's why
+
+0:56:59.0 --> 0:57:06.0
+some time back I invested a little bit in Stratus because I wondered if there still was
+
+0:57:06.0 --> 0:57:12.4
+viability to this type of smart contract model, but just not on the base chain, whereas they're
+
+0:57:12.4 --> 0:57:16.3
+trying to take a modular approach. So like CryptoKitties would be its own side chain.
+
+0:57:16.9 --> 0:57:20.3
+So disclaimer, you know, I've got a little investment in Stratus.
+
+0:57:20.4 --> 0:57:28.6
+So, you know, I would benefit if they took off, but I'm still not 100% confident in their actual approach.
+
+0:57:29.0 --> 0:57:35.3
+I'm still very heavily on the side of Bitcoin will solve this problem with layers.
+
+0:57:35.3 --> 0:57:45.6
+but I'm still also very interested in seeing Stratus take the kind of differing approach
+
+0:57:45.6 --> 0:57:49.1
+that Ethereum is taking just to see where it plays out
+
+0:57:49.1 --> 0:57:52.8
+and not to mention they're also doing a ton of work
+
+0:57:52.8 --> 0:57:58.4
+that is almost immediately compatible with the Bitcoin blockchain
+
+0:58:00.4 --> 0:58:02.3
+and will apply.
+
+0:58:02.4 --> 0:58:04.6
+I mean they're the ones working on the Tumblebit implementation
+
+0:58:04.6 --> 0:58:06.6
+which was my original interest in the project.
+
+0:58:07.0 --> 0:58:11.1
+So it will be interesting to see what they come out
+
+0:58:11.1 --> 0:58:14.1
+and how they'll take this type of information into account.
+
+0:58:14.1 --> 0:58:16.2
+And I know there's a lot of other smart contract platforms
+
+0:58:16.2 --> 0:58:18.2
+that are trying to do stuff similar.
+
+0:58:19.4 --> 0:58:24.1
+But my focus usually isn't on altcoins in particular,
+
+0:58:24.1 --> 0:58:26.6
+and that's why Stratus kind of caught my attention
+
+0:58:26.6 --> 0:58:28.3
+is because they're working on Bitcoin stuff too.
+
+0:58:28.6 --> 0:58:31.6
+So that's just a little aside about those guys,
+
+0:58:31.6 --> 0:58:38.7
+just because I think it's them as well as something like NEO or Cardano
+
+0:58:38.7 --> 0:58:44.4
+or those like that are attempting to compete with the Ethereum platform.
+
+0:58:45.2 --> 0:58:50.7
+And I don't know much about any of those, enough to kind of give any further details,
+
+0:58:51.4 --> 0:58:55.7
+but I do know Stratus relatively well just because it's something to keep up with
+
+0:58:55.7 --> 0:58:57.0
+when you have a couple bucks on the line.
+
+0:58:58.1 --> 0:59:04.2
+but regardless this development for ethereum is going to be a very very tough one to tackle
+
+0:59:04.2 --> 0:59:13.3
+um and i think it will be i think this will have shock waves throughout the entire altcoin
+
+0:59:13.3 --> 0:59:19.3
+industry for what happens with ethereum because it is almost the poster child for so many of
+
+0:59:19.3 --> 0:59:25.1
+these projects thinking that they are viable so if ethereum turns out to be not viable
+
+0:59:25.1 --> 0:59:29.4
+and trending towards an inevitable point, a tipping point,
+
+0:59:29.6 --> 0:59:32.8
+where it can no longer maintain its own network
+
+0:59:32.8 --> 0:59:35.7
+without just turning into a centralized service essentially,
+
+0:59:37.1 --> 0:59:42.8
+that's going to spell disaster for a ton of altcoins, maybe even Stratus.
+
+0:59:42.9 --> 0:59:46.2
+I'm not 100% sure how well it applies to their approach.
+
+0:59:46.9 --> 0:59:53.0
+So we could see, keep in mind that if this turns ugly with Ethereum,
+
+0:59:53.0 --> 0:59:57.2
+we could see a very painful altcoin winter coming forward.
+
+0:59:57.5 --> 1:00:04.2
+And something like an altcoin winter could very easily result in the price spike of Bitcoin
+
+1:00:04.2 --> 1:00:10.2
+because that capital flow may fall back into the safe bet in this space
+
+1:00:10.2 --> 1:00:17.5
+because it's easier to get out of all those altcoins and into Bitcoin than it is to get back to dollars.
+
+1:00:17.5 --> 1:00:25.6
+A lot of these like altcoin and token crypto exchanges, a lot of them don't even have dollar pairs these days.
+
+1:00:25.8 --> 1:00:28.0
+They're all based on either Bitcoin or Ethereum.
+
+1:00:28.6 --> 1:00:32.2
+So this will be interesting to see this go forward.
+
+1:00:32.2 --> 1:00:35.8
+And it really kind of sucks that we don't have much data to keep an eye on this.
+
+1:00:36.6 --> 1:00:41.9
+And that the data is possibly going to get harder and harder to sort through.
+
+1:00:41.9 --> 1:00:45.3
+and the avenues for getting it are going to be harder
+
+1:00:45.3 --> 1:00:48.5
+because the network is so overstressed right now.
+
+1:00:49.4 --> 1:00:52.5
+I guess my best advice here is Crayful Gang.
+
+1:00:52.7 --> 1:00:55.6
+Just be careful with your money.
+
+1:00:55.8 --> 1:01:01.4
+You don't want to get stuck in a network that cannot survive the coming year.
+
+1:01:01.6 --> 1:01:05.2
+There are going to be a lot of changes in this industry in the next year or two
+
+1:01:07.0 --> 1:01:09.1
+and you want to protect yourself.
+
+1:01:09.1 --> 1:01:12.3
+so with that we'll go ahead and close this here
+
+1:01:13.3 --> 1:01:16.7
+again that was an article by Stop and Decrypt
+
+1:01:16.7 --> 1:01:19.0
+you can find him at
+
+1:01:19.0 --> 1:01:22.1
+literally at Stop and Decrypt
+
+1:01:22.1 --> 1:01:25.1
+all spelled out on Twitter
+
+1:01:26.0 --> 1:01:28.4
+same for his Medium page
+
+1:01:28.4 --> 1:01:31.6
+he's got a lot of other great content and articles up there
+
+1:01:31.6 --> 1:01:35.1
+so I definitely suggest staying with him
+
+1:01:35.1 --> 1:01:37.8
+he's a very good resource for a lot of information
+
+1:01:38.8 --> 1:01:40.7
+Also follow me on Twitter
+
+1:01:40.7 --> 1:01:42.4
+at TheCryptoEconomy
+
+1:01:42.4 --> 1:01:43.6
+and Medium as well
+
+1:01:45.0 --> 1:01:47.0
+and subscribe to the podcast
+
+1:01:47.0 --> 1:01:49.0
+on iTunes and don't forget to share it
+
+1:01:49.0 --> 1:01:50.6
+with all of your crypto friends
+
+1:01:50.6 --> 1:01:53.2
+so they too can hear
+
+1:01:53.2 --> 1:01:55.4
+all the best Bitcoin articles
+
+1:01:55.4 --> 1:01:56.9
+This has been
+
+1:01:56.9 --> 1:01:58.0
+The Crypto Economy Podcast
+
+1:01:58.0 --> 1:01:59.8
+and I'll catch you guys next time
+
+1:01:59.8 --> 1:02:01.2
+Take it easy everybody

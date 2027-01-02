@@ -1,0 +1,917 @@
+0:00:09.3 --> 0:00:13.0
+don't have enough time to sit down and read all the best bitcoin articles
+
+0:00:13.0 --> 0:00:18.5
+well let us read them for you this is a crypto economy quick read
+
+0:00:41.7 --> 0:00:48.7
+all right everybody welcome to another crypto economy quick read we are hitting part two
+
+0:00:48.7 --> 0:00:56.6
+of our proof of stake uh discussion here we did a proof of stake design philosophy by
+
+0:00:56.6 --> 0:01:02.3
+Vitalik Buterin yesterday. If you have not listened to that one, I would go ahead and
+
+0:01:02.3 --> 0:01:07.5
+listen to that one before hitting this one because this one is Ter DeMeester's Critique
+
+0:01:07.5 --> 0:01:14.3
+of Buterin's A Proof-of-Stake Design Philosophy. So with that, go ahead and listen to that one
+
+0:01:14.3 --> 0:01:19.4
+first if you haven't. Otherwise, we're going to go ahead and just jump into this. Again,
+
+0:01:19.5 --> 0:01:25.9
+this is by Ter DeMeester, and it's titled A Critique of Buterin's A Proof-of-Stake Design
+
+0:01:28.1 --> 0:01:39.6
+In this article, I take issue with several of the claims made by Vitalik Buterin in his December 2016 article, A Proof-of-Stake Design Philosophy.
+
+0:01:40.1 --> 0:01:48.8
+My hope is that it sparks debate about Proof-of-Stake's high-level design and about the proposed future of the Ethereum protocol.
+
+0:01:50.6 --> 0:01:58.9
+1. Cost of attack should exceed cost of defense is illogical. This is a core building block for
+
+0:01:58.9 --> 0:02:04.4
+the argument that proof of stake is more efficient than proof of work, so it's important to review
+
+0:02:04.4 --> 0:02:10.3
+carefully. Vitalik starts this argument by claiming that cryptography allows users to
+
+0:02:10.3 --> 0:02:16.4
+defend their data in a much more effective way than a castle or island owner can self-defend
+
+0:02:16.4 --> 0:02:21.8
+in the physical world. While it is true that cryptography changes the game of wealth and
+
+0:02:21.8 --> 0:02:28.1
+information protection, often enabling a level playing field, this is comparing apples to
+
+0:02:28.1 --> 0:02:34.8
+oranges. Yes, it's true that a medieval knight cannot crack a Bitcoin wallet, but neither can
+
+0:02:34.8 --> 0:02:40.3
+a computer hacker effectively defend a castle. Cryptography is used in the real world, where
+
+0:02:40.3 --> 0:02:47.9
+private keys worth millions can be stolen with a $5 wrench attack. Moreover, cost of attack and
+
+0:02:47.9 --> 0:02:55.2
+cost of defense are not abstract and fixed, but rather relative and dynamic phenomena. They depend
+
+0:02:55.2 --> 0:03:00.8
+on the subjective value of the thing that one is attacking or defending, and on the conviction of
+
+0:03:00.8 --> 0:03:08.3
+the actors involved. Cost is a relative phenomenon. It only becomes meaningful once compared to
+
+0:03:08.3 --> 0:03:16.1
+foregone utility, to the opportunities the actor is willing to miss out on in order to pursue a
+
+0:03:16.1 --> 0:03:24.3
+particular goal. In the case of an attacker-defender scenario, cost is also dynamic. If I'm facing an
+
+0:03:24.3 --> 0:03:29.7
+attacker with high commitment and huge resources, my potential cost of defense will be very high,
+
+0:03:29.8 --> 0:03:37.1
+and vice versa. When discussing proof of work, Buterin claims that it goes against the cypherpunk
+
+0:03:37.1 --> 0:03:43.4
+spirit because in this system the quote cost of attack and cost of defense are at a one-to-one
+
+0:03:43.4 --> 0:03:50.0
+ratio. This statement is misleading because he's really only talking about what a 51% attacker
+
+0:03:50.0 --> 0:03:56.8
+could do to the very last blocks in the blockchain. Attacks on Bitcoin where one tries to reverse
+
+0:03:56.8 --> 0:04:03.3
+historical transactions which are more than a few days old are expensive in the extreme. Let's
+
+0:04:03.3 --> 0:04:10.0
+imagine that the person who paid 10,000 Bitcoin for a pizza in May 2010 is now an evil villain,
+
+0:04:10.5 --> 0:04:16.9
+Pizza Man, and he wants to reverse that regrettable transaction. To succeed, he would need to somehow
+
+0:04:16.9 --> 0:04:25.1
+infiltrate and control a full 100% of all Bitcoin mining rigs and mine for a period of over 200
+
+0:04:25.1 --> 0:04:34.6
+days, or a smaller 51% percentage for much longer, in order to roll back the chain far enough with
+
+0:04:34.6 --> 0:04:40.0
+valid proof of work. After the multi-billion dollar mining equipment acquisition costs,
+
+0:04:40.3 --> 0:04:45.6
+the cost of running the Bitcoin network for 200 days would be over $700 million,
+
+0:04:46.5 --> 0:04:54.7
+at 7.5 terawatt hours at 10 cent per kilowatt hour. Now the cost of defense against anything
+
+0:04:54.7 --> 0:05:00.8
+less than the pizza man attack is hard to compute because it suffices for competing Bitcoin miners
+
+0:05:00.8 --> 0:05:06.4
+to simply follow their economic self-interest and mine Bitcoins for their own account. The
+
+0:05:06.4 --> 0:05:13.0
+protection of the network against a myriad of possible attacks is a side effect. Given that
+
+0:05:13.0 --> 0:05:19.5
+knowledge, subjective value, and resources are spread unevenly in society, just like in nature,
+
+0:05:19.7 --> 0:05:24.4
+there will always be a tug-of-war between attackers and defenders, no matter which
+
+0:05:24.4 --> 0:05:30.2
+security mechanism one uses. To speak of a cost-defense ratio of one-to-one is quite
+
+0:05:30.2 --> 0:05:36.5
+meaningless in my opinion. To return to cryptocurrencies, one can try to design
+
+0:05:36.5 --> 0:05:42.0
+transaction clearing algorithms that are different from proof-of-work, but all you end up doing is
+
+0:05:42.0 --> 0:05:48.2
+obfuscating the work that attackers must do to exploit the system, and making it harder to define
+
+0:05:48.2 --> 0:05:54.7
+how much and which kind of work defenders need to do to keep the ledger honest and complete.
+
+0:05:55.0 --> 0:06:02.7
+Like Paul Zorik has stated, also echoed by Adam Back, quote, all proposed proof-of-work alternatives
+
+0:06:02.7 --> 0:06:11.8
+should be labeled obscured proof-of-work, end quote. Two, no, humans are not quite good
+
+0:06:11.8 --> 0:06:17.8
+it at consensus. Vitalik asserts that a 51% attacker who reverted the transaction ledger
+
+0:06:17.8 --> 0:06:23.4
+in his favor would have a very hard time convincing the community that his chain is
+
+0:06:23.4 --> 0:06:28.8
+legitimate. The crowd would unmask him and quickly reach consensus to restore justice.
+
+0:06:29.8 --> 0:06:36.4
+He continues, quote, these social considerations are what ultimately protect any blockchain in
+
+0:06:36.4 --> 0:06:44.8
+the long term, and cites the stone money on the island of Yap as an example. First of all, I don't
+
+0:06:44.8 --> 0:06:50.0
+think the stone money from Yap is a good example of the effectiveness of social consensus. We have
+
+0:06:50.0 --> 0:06:55.7
+virtually no information about the amount of fraud committed or prevented under the stone money
+
+0:06:55.7 --> 0:07:02.2
+system. Further, it is well known that moors, customs, rituals, and social pressure play a much
+
+0:07:02.2 --> 0:07:07.9
+larger role in tribal communities like on the tiny island of Yap, so it's not fair to assume
+
+0:07:07.9 --> 0:07:14.2
+that one can successfully operate a similar system of monetary coordination in society at large.
+
+0:07:14.9 --> 0:07:21.5
+And finally, the Yap social consensus ledger became victim of at least two successful attacks.
+
+0:07:21.8 --> 0:07:28.4
+The first was in 1874. The Irish-American captain David O'Keefe managed to use large
+
+0:07:28.4 --> 0:07:35.1
+amounts of cheaply produced stones as currency to gain power and wealth. The second documented
+
+0:07:35.1 --> 0:07:40.7
+attack on the Yap financial system happened when German traders confiscated the Yap stones and
+
+0:07:40.7 --> 0:07:48.4
+instituted harsh capital controls. So let's focus on Buterin's assertion that social consensus is
+
+0:07:48.4 --> 0:07:55.7
+a protection against resource-driven attacks. In my opinion, that is plain wrong. An actor with
+
+0:07:55.7 --> 0:08:02.4
+the assets to conduct such an operation can target his attack on very few individuals and can make it
+
+0:08:02.4 --> 0:08:08.9
+expensive for the community to undo the theft and restore justice. Or the attacker can strategically
+
+0:08:08.9 --> 0:08:15.0
+target a huge amount of users, making sure to only inflict a small amount of financial damage per
+
+0:08:15.0 --> 0:08:21.0
+user so that the cost per individual to rally against the attacker is higher than the loss
+
+0:08:21.0 --> 0:08:28.0
+incurred by the attack. Even in the rare case where people largely agree that a certain event
+
+0:08:28.0 --> 0:08:34.5
+is disruptive and undesirable, they often entirely disagree on how it should be dealt with.
+
+0:08:35.0 --> 0:08:39.9
+Markets are good at letting people pursue their personal goals in a voluntary way,
+
+0:08:39.9 --> 0:08:45.1
+but that's about it. If a subset of people or an individual doesn't like something,
+
+0:08:45.1 --> 0:08:51.0
+they can always exit. In the universe of cryptocurrency, that means they can hard fork
+
+0:08:51.0 --> 0:08:57.4
+and create their own new currency, or soft fork to impose more stringent rules upon themselves.
+
+0:08:59.5 --> 0:09:05.7
+All too often, the word consensus is used as a rhetorical tool to silence dissent.
+
+0:09:06.1 --> 0:09:12.2
+For example, again in a proof-of-stake design philosophy, Buterin makes the claim that if a
+
+0:09:12.2 --> 0:09:18.6
+collusion of validators take over a proof-of-stake chain, quote, the community can simply coordinate
+
+0:09:18.6 --> 0:09:25.6
+a hard fork and delete the offending validator's deposits, end quote. Given that the DAO bailout
+
+0:09:25.6 --> 0:09:32.8
+passed by supposed community consensus, even though less than 6% of Ether in circulation
+
+0:09:32.8 --> 0:09:39.4
+voted on the matter in a process of under two weeks, it seems risky to offend the wrong people
+
+0:09:39.4 --> 0:09:47.0
+in the Ethereum community. In sum, when faced with resource-driven attacks, real response
+
+0:09:47.0 --> 0:09:53.9
+consensus is nigh impossible to achieve. Long or short-term, political systems are not sufficiently
+
+0:09:53.9 --> 0:10:00.6
+reliable to prevent fraud and theft. In the pursuit of social scalability, we can encourage
+
+0:10:00.6 --> 0:10:07.2
+individual liberty and responsibility by using the tools of cryptography, engineering, and economic
+
+0:10:07.2 --> 0:10:16.2
+self-interest as sources of robustness, but what we cannot count on is the idealistic concept of
+
+0:10:16.2 --> 0:10:25.4
+social consensus. Three, unsubstantiated claim that proof of stake is more resilient than proof
+
+0:10:25.4 --> 0:10:34.5
+of work. Buterin states the following, quote, if desired, the cost of a 51% attack on proof of
+
+0:10:49.5 --> 0:10:58.3
+In other words, he implies that from a security point of view, proof of stake is much more robust than proof of work.
+
+0:10:59.0 --> 0:11:03.1
+In comparing proof of work with proof of stake, consider the following.
+
+0:11:05.7 --> 0:11:12.1
+Point. Cryptocurrency mining designs are solutions to the problem of trust in systems with imperfect
+
+0:11:12.1 --> 0:11:18.8
+knowledge and unknown adversaries. Proof of work has applications in early modern money
+
+0:11:18.8 --> 0:11:25.3
+and in nature, where the handicap principle evolutionarily evolved to let animals prove
+
+0:11:25.3 --> 0:11:32.3
+the honesty or reliability of their signal. To my knowledge, proof of stake has no equivalent
+
+0:11:32.3 --> 0:11:41.8
+applications in either human history or biology. Point. A proof-of-work 51% attacker can significantly
+
+0:11:41.8 --> 0:11:49.2
+slow down the network, but even a single attempt to revert historical transactions requires a huge
+
+0:11:49.2 --> 0:11:56.3
+and long-running expense. In other words, the production of ledger history is extremely
+
+0:11:56.3 --> 0:12:05.0
+expensive, and its disruption arguably even more so. Point. Contrary to a proof-of-work chain
+
+0:12:05.0 --> 0:12:11.5
+absent a 51% cartel, it's mathematically proven that it is impossible to determine
+
+0:12:11.5 --> 0:12:18.6
+the true transaction history in a proof-of-stake blockchain without an additional source of trust.
+
+0:12:18.8 --> 0:12:25.0
+If a source of trust is always needed, a potential Pandora's box of attack and centralization
+
+0:12:25.0 --> 0:12:31.5
+scenarios is opened. This is a seed of truth behind the joke that Ethereum plans to use
+
+0:12:31.5 --> 0:12:40.9
+proof of Vitalik. Point. In a naive proof of stake environment, an attacker can easily create
+
+0:12:40.9 --> 0:12:48.1
+many alternative histories of the ledger, making it cheap to try different strategies. This is
+
+0:12:48.1 --> 0:12:54.9
+known as the nothing at stake problem. Ethereum plans to solve this by destroying the bonded
+
+0:12:54.9 --> 0:13:02.9
+security deposit of malicious validators. Solid X's Bob McElrath makes the point that the strategy
+
+0:13:02.9 --> 0:13:09.1
+of economic punishment of attackers is moot if the punishment itself can be forked away.
+
+0:13:09.6 --> 0:13:15.7
+Another criticism of bonded proof of stake, as recently voiced by BitTorrent creator Bram Cohen,
+
+0:13:15.7 --> 0:13:22.5
+is the question how one prevents honest stakers from being tricked into interacting with the
+
+0:13:22.5 --> 0:13:28.0
+network in a way that triggers the punishment that's supposed to protect them. Think of it as
+
+0:13:28.0 --> 0:13:34.6
+the crypto equivalent of large-scale swatting. An alternative attack scenario suggested by
+
+0:13:34.6 --> 0:13:42.1
+Galois Capital's Kevin Zhao is one where the attacker tricks enough honest people onto his
+
+0:13:42.1 --> 0:13:49.2
+network that it becomes these honest people's interest to support the attacking chain as the
+
+0:13:49.2 --> 0:13:56.8
+true chain conclusion while it is commendable that buterin works to build his cryptocurrency
+
+0:13:56.8 --> 0:14:02.2
+design proposals from first principles i believe this write-up contains several flaws
+
+0:14:03.1 --> 0:14:09.2
+he's confused about cost defense trade-offs and makes unsubstantiated claims about work
+
+0:14:09.2 --> 0:14:15.8
+versus stake-based security. He fails to provide convincing logical or historical proof of the
+
+0:14:15.8 --> 0:14:22.5
+efficacy of social consensus, and he claims proof of stake is more resilient without providing proof
+
+0:14:22.5 --> 0:14:27.3
+or arguments, and without acknowledging the numerous objections that have been raised by
+
+0:14:27.3 --> 0:14:32.9
+people of substantial pedigree. Buterin's article does not convince me that proof of stake has a
+
+0:14:32.9 --> 0:14:39.7
+sound philosophical foundation nor that it's a viable standalone mechanism for securing public
+
+0:14:39.7 --> 0:14:51.0
+blockchains all right and that was the critique of buterin's a proof of stake design philosophy
+
+0:14:51.0 --> 0:14:58.9
+by ter demister all right so let's talk about some of this some of the points that they both
+
+0:14:58.9 --> 0:14:59.6
+brought up here.
+
+0:14:59.9 --> 0:15:17.6
+I'll go ahead and just preface this that I mostly agree with Ter, though I think some of his criticisms aren't quite how I would articulate them, I guess, maybe.
+
+0:15:18.3 --> 0:15:26.5
+The first point he makes is that the cost of attack should exceed the cost of defense and that this is illogical.
+
+0:15:26.5 --> 0:15:34.5
+and I honestly thought I was going to more agree with Vitalik on this but Tur actually had some
+
+0:15:34.5 --> 0:15:42.1
+really good points here but this is for a while this is kind of how I thought about cryptography
+
+0:15:42.1 --> 0:15:49.4
+in general but I think I had a different perspective on this because what both of them
+
+0:15:49.4 --> 0:15:57.5
+are talking about is the attack on the full blockchain and network as a whole. And when
+
+0:15:57.5 --> 0:16:05.3
+I thought about cryptography as being a means of defense in which the attacker, where the
+
+0:16:05.3 --> 0:16:12.6
+defense is lower cost than the attack, I think in trying to assess what was my difference
+
+0:16:12.6 --> 0:16:20.3
+between both of their viewpoints was that so much of that argument
+
+0:16:20.3 --> 0:16:25.8
+is dependent upon privacy and the granularity of the defense.
+
+0:16:26.4 --> 0:16:32.9
+So take the castle example, or actually I'll use a different analogy
+
+0:16:32.9 --> 0:16:36.7
+just as, let's say, a force field.
+
+0:16:36.9 --> 0:16:41.7
+Let's say you have a force field, and it's a big, giant force field
+
+0:16:41.7 --> 0:16:48.8
+that covers a whole city of like a million people and you know or you suspect that somewhere in that
+
+0:16:48.8 --> 0:16:57.2
+city is a person who has access to a million dollars and but you have to get through this
+
+0:16:57.2 --> 0:17:03.7
+force field to then be able to access these million people you only have to do that once
+
+0:17:03.7 --> 0:17:09.6
+and that cost of attack versus the reward of a million dollars
+
+0:17:09.6 --> 0:17:14.1
+may not be that great of a difference.
+
+0:17:14.8 --> 0:17:21.7
+However, if every individual of those million people
+
+0:17:21.7 --> 0:17:24.1
+has their own force field
+
+0:17:24.1 --> 0:17:28.1
+and you don't know which of those million people has the money,
+
+0:17:28.4 --> 0:17:32.3
+then you've got a far more difficult problem on your hands
+
+0:17:32.3 --> 0:17:39.4
+because because of the privacy and the granularity of the defense the fact that you can break it down
+
+0:17:39.4 --> 0:17:47.3
+to every individual in this community of people it becomes an incredibly difficult problem of
+
+0:17:47.3 --> 0:17:52.9
+sorting out where that million dollars is and even a five dollar wrench attack having to do it a
+
+0:17:52.9 --> 0:18:00.7
+million different times increases the social cost the overall cost the deployment everything just
+
+0:18:00.7 --> 0:18:07.2
+becomes a huge huge task of trying to figure out how to get that million dollars and that's kind
+
+0:18:07.2 --> 0:18:13.8
+of similar to the castle example is the castle might be holding 500 people and you know a number
+
+0:18:13.8 --> 0:18:19.2
+of them are wealthy you break into the castle all 500 of them are your subjects whereas cryptography
+
+0:18:19.2 --> 0:18:26.4
+all 500 of those people have separate individual defenses so that's how i had thought about it for
+
+0:18:26.4 --> 0:18:33.8
+a long time, but that doesn't actually apply. That's why I originally had thought I would
+
+0:18:33.8 --> 0:18:37.5
+agree with Vitalik on this, but I don't think that applies when you're talking about the
+
+0:18:37.5 --> 0:18:42.7
+entire blockchain and the entire network because we're specifically talking about attacking
+
+0:18:42.7 --> 0:18:51.4
+the castle here. We're talking about hitting the entire network and knowing through public
+
+0:18:51.4 --> 0:18:58.4
+addresses and balances exactly where you're trying to hit with your attack, which coins
+
+0:18:58.4 --> 0:19:03.0
+you're trying to steal or which transaction you're trying to undo, so on and so forth.
+
+0:19:04.7 --> 0:19:11.6
+So that was an interesting point by Turr. However, he does get a little bit too specific
+
+0:19:11.6 --> 0:19:18.1
+with the analogy, talking about how, well, a cryptographer or a hacker couldn't break
+
+0:19:18.1 --> 0:19:25.0
+into a castle and a knight can't break into you know so and so forth uh I think that was a little
+
+0:19:25.0 --> 0:19:35.0
+bit too specific maybe because I think Vitalik was just using that to illustrate the idea and
+
+0:19:35.0 --> 0:19:39.5
+as soon as you start digging into the analogy obviously it doesn't quite work but it does
+
+0:19:39.5 --> 0:19:46.1
+illustrate his concept that it's a whole hell of a lot easier to encrypt and put your password
+
+0:19:46.1 --> 0:19:49.3
+on some information than it is to build a castle.
+
+0:19:49.5 --> 0:19:52.2
+So I think that's kind of as deep as it needed to go.
+
+0:19:54.4 --> 0:19:56.2
+All right, so the next point,
+
+0:19:57.7 --> 0:20:01.1
+talking about Vitalik's claim that the cost of attack
+
+0:20:01.1 --> 0:20:04.1
+and defense in proof of work is a one-to-one ratio.
+
+0:20:04.6 --> 0:20:10.3
+And here I'm actually 100% in agreement with Ter.
+
+0:20:10.3 --> 0:20:21.0
+is i don't think that any direct comparison of cost here is is pretty much meaningless
+
+0:20:21.0 --> 0:20:26.9
+and to claim that it's a one-to-one ratio i think really misses the point because there's a lot of
+
+0:20:26.9 --> 0:20:33.5
+different like ter says it's very dynamic there's so many different ways to attack and different
+
+0:20:33.5 --> 0:20:38.8
+ways to compare because there are things you can do with a proof of stake attack that you can't do
+
+0:20:38.8 --> 0:20:46.4
+with a proof of work attack, and vice versa. So I'm in agreement there that I don't really
+
+0:20:48.3 --> 0:20:54.9
+follow Buterin's assessment of how the cost of defending and attacking is somehow a one-to-one
+
+0:20:54.9 --> 0:21:00.9
+ratio in proof of work, and that it's somehow different in proof of stake, or that there's
+
+0:21:00.9 --> 0:21:03.7
+any specific measurement that you can place on it, honestly, at all.
+
+0:21:05.8 --> 0:21:13.4
+okay so the next point is uh vitalik's uh claim that humans are good at consensus
+
+0:21:14.3 --> 0:21:21.1
+and that was the first point in honestly one of the only points in his entire uh proof of stake
+
+0:21:21.1 --> 0:21:27.8
+design philosophy article that i really was just immediately skeptical of everything that came
+
+0:21:27.8 --> 0:21:35.8
+after all the other stuff i think he had really good arguments this one not so much um i do not
+
+0:21:35.8 --> 0:21:41.9
+think again i'm with tur on this one i do not think humans are good at consensus um and particularly
+
+0:21:41.9 --> 0:21:46.6
+regarding like the blockchain and dealing with attackers and stuff i think it makes a whole lot
+
+0:21:46.6 --> 0:21:56.5
+of sense to use what we have historically to test our theories and so the dao actually demonstrates
+
+0:21:56.5 --> 0:22:00.9
+the opposite. In my mind, it demonstrates the opposite of what Vitalik claimed.
+
+0:22:01.6 --> 0:22:05.6
+They had, and what's interesting, I didn't actually know it was only 6%.
+
+0:22:05.6 --> 0:22:12.5
+Ter actually introduced that little element in his critique, that it was only 6% of the network
+
+0:22:12.5 --> 0:22:20.7
+that was voting to roll back the chain. But we have Ethereum Classic.
+
+0:22:20.7 --> 0:22:29.4
+that's specifically because they were not able to come to consensus on what the right chain was
+
+0:22:29.4 --> 0:22:36.8
+now most people and most of the values certainly followed ethereum and i think that's because most
+
+0:22:36.8 --> 0:22:46.4
+of the developers did but that does not constitute like a measurement or a subjective
+
+0:22:48.8 --> 0:22:52.6
+determination that one of these is the right chain and one of them isn't.
+
+0:22:52.9 --> 0:22:55.6
+Ethereum Classic kept the rules in place.
+
+0:22:56.4 --> 0:22:59.1
+Remember, the DAO wasn't really a hack.
+
+0:22:59.3 --> 0:23:02.8
+It was a fault of the contract itself.
+
+0:23:03.0 --> 0:23:11.4
+So essentially, Ethereum Classic decided that code is law, and Ethereum decided that, well,
+
+0:23:11.5 --> 0:23:13.4
+no social consensus is law.
+
+0:23:13.4 --> 0:23:28.7
+And the social consensus simply followed Vitalik and the dominant players who chose to fork and bail out the DAO and all of the users who were susceptible to that.
+
+0:23:28.9 --> 0:23:39.1
+And considering the vast number of people who clearly wanted their money back, they are clearly incentivized to take the bailout and move with the Ethereum chain.
+
+0:23:40.0 --> 0:23:46.3
+but if all they're doing is choosing to go with the developers and Vitalik over these other
+
+0:23:46.3 --> 0:23:54.0
+developers and other people then essentially what they're doing is just that's just a mechanism of
+
+0:23:54.0 --> 0:24:00.6
+trust they're just believing one narrative over a different one and but I think it should be obvious
+
+0:24:00.6 --> 0:24:08.0
+how difficult it is to trust any of the narratives on the social media and social consensus around
+
+0:24:08.0 --> 0:24:15.0
+these narratives i mean the sock puppets the advertising the the amount of skewed narrative
+
+0:24:15.0 --> 0:24:22.2
+and just straight out lies that people just soak up and latch on to and then the amount of incentive
+
+0:24:22.2 --> 0:24:28.8
+they have after having invested in one decision over the other to just buckle down and shut your
+
+0:24:28.8 --> 0:24:33.6
+eyes and stick your head in the sand and just believe without question the one that you already
+
+0:24:33.6 --> 0:24:42.3
+dedicated to, I think that's anything but easy and shows that certainly doesn't show that humans are
+
+0:24:42.3 --> 0:24:48.8
+good at consensus. I think another reason that it looks that way from Vitalik's perspective is
+
+0:24:48.8 --> 0:24:55.0
+because he's essentially on the winning side of consensus here. But do you think Roger shares his
+
+0:24:55.0 --> 0:25:03.4
+opinion? He seems extraordinarily pissed off that people don't know which what the real Bitcoin is
+
+0:25:03.4 --> 0:25:06.1
+because it's certainly not Segwit coin to him.
+
+0:25:07.0 --> 0:25:11.7
+From his perspective, social consensus is stupid and wrong,
+
+0:25:11.7 --> 0:25:15.4
+and he actually believes, he's said on multiple occasions,
+
+0:25:15.7 --> 0:25:17.5
+that the entire thing has been manufactured,
+
+0:25:17.5 --> 0:25:25.7
+that everybody following the core client is either a crap ton of sock puppets
+
+0:25:25.7 --> 0:25:27.9
+who've been bought out or a bunch of duped idiots.
+
+0:25:28.4 --> 0:25:33.0
+So, again, it's entirely based on perspective,
+
+0:25:33.0 --> 0:25:35.4
+of whether that consensus is good or not
+
+0:25:35.4 --> 0:25:37.3
+is whether or not it works in your favor.
+
+0:25:37.7 --> 0:25:40.0
+Vitalik won, so he's happy with consensus.
+
+0:25:40.3 --> 0:25:43.4
+Roger lost, so he's very unhappy with consensus.
+
+0:25:46.5 --> 0:25:52.2
+All right, so next point that Ter makes,
+
+0:25:52.4 --> 0:25:53.5
+which I didn't actually think about,
+
+0:25:53.8 --> 0:25:58.4
+is that proof of stake, the many chains attack.
+
+0:25:58.7 --> 0:26:00.0
+I thought that was really interesting
+
+0:26:00.0 --> 0:26:02.8
+because I never really thought about that dynamic,
+
+0:26:03.0 --> 0:26:07.8
+but anybody who has 51% of the network in staking or whatnot
+
+0:26:08.7 --> 0:26:11.7
+or does a staking attack on the network
+
+0:26:12.8 --> 0:26:16.9
+can make as many alternative chains as they want,
+
+0:26:16.9 --> 0:26:18.6
+whereas in proof of work,
+
+0:26:18.8 --> 0:26:23.3
+they have to build and dedicate to a single competing chain.
+
+0:26:23.3 --> 0:26:26.5
+They can't redo their mining power
+
+0:26:27.2 --> 0:26:31.4
+for 18 competing blockchains for Bitcoin.
+
+0:26:32.2 --> 0:26:37.8
+if they want to attack and roll back that 10 000 bitcoin pizza purchase then they have to dedicate
+
+0:26:37.8 --> 0:26:46.2
+and mine on that single chain for those 200 days so if that fails they're up that games the gig is
+
+0:26:46.2 --> 0:26:52.4
+up but in proof of stake you can do it 30 50 100 times you can just throw so many chains out there
+
+0:26:52.4 --> 0:26:57.3
+that everybody is just absolutely confused and have them all conflicting and then we're back
+
+0:26:57.3 --> 0:27:06.1
+to a situation where everyone has to trust, everyone has to trust. But lastly, I wanted to
+
+0:27:06.1 --> 0:27:16.2
+hit something that Ter said that I don't think he elaborated on hardly at all and was probably
+
+0:27:16.2 --> 0:27:22.2
+confusing because in my first, if you don't have any history around these concepts, I think it's
+
+0:27:22.2 --> 0:27:31.2
+going to be hard to take him at his word for the argument but it's when he said that proof of work
+
+0:27:31.2 --> 0:27:40.3
+has applications in early money and in nature and evolution and he just kind of stated that
+
+0:27:40.3 --> 0:27:46.1
+and he did actually link to a number of things which is good stuff I think it does a decent job
+
+0:27:46.1 --> 0:27:51.0
+of explaining it but I would have enjoyed it actually if he had gone into that a little bit
+
+0:27:51.0 --> 0:27:56.1
+because I think most people are not aware of this idea of the quote-unquote
+
+0:27:56.9 --> 0:28:00.8
+allegory to proof-of-work that's actually seen in nature.
+
+0:28:01.6 --> 0:28:09.1
+So the first thing he says is proof-of-work in modern money, or in early money.
+
+0:28:09.9 --> 0:28:17.0
+So this quote that he has linked to is a section from some write-up about the Yap Stone,
+
+0:28:17.0 --> 0:28:18.6
+so that's what this is in reference to.
+
+0:28:20.2 --> 0:28:24.0
+We know that size was at best only a rough approximation of worth
+
+0:28:24.0 --> 0:28:30.5
+and that stone values varied depending upon the cost or difficulty of bringing them to the island.
+
+0:28:30.5 --> 0:28:37.7
+For example, stones gotten at great peril, perhaps even loss of life, are valued most highly.
+
+0:28:38.5 --> 0:28:43.0
+Similarly, stones that were cut using shell tools and carried by canoes
+
+0:28:43.0 --> 0:28:46.0
+were more valuable than comparably sized stones
+
+0:28:47.2 --> 0:28:48.6
+It says,
+
+0:28:48.6 --> 0:28:56.9
+that were quarried with the aid of iron tools and transported by large western ships so that's a sign of the the culture in the community itself
+
+0:28:57.5 --> 0:29:03.5
+valuing it as a form of proof of work seeing it as more secure the harder it was to obtain
+
+0:29:04.7 --> 0:29:10.1
+now this is one that i love uh the other link he does is shelling out the origins of money this is
+
+0:29:10.1 --> 0:29:22.4
+nick zabo's um uh writing and it's talking about shells and ornamentation so uh this is a quote
+
+0:29:22.4 --> 0:29:28.2
+the origin of collecting and decorating is quite likely africa the original homeland of the
+
+0:29:28.2 --> 0:29:34.4
+anatomically modern subspecies collecting and making necklaces must have had an important
+
+0:29:34.4 --> 0:29:42.9
+selection benefit since it was costly. Manufacture of these shells took a great deal of both skill
+
+0:29:42.9 --> 0:29:49.6
+and time during an era when humans lived constantly on the brink of starvation.
+
+0:29:50.5 --> 0:29:54.7
+So again, that's actually partnered with the handicap
+
+0:29:57.0 --> 0:30:04.2
+principle or whatnot that we're about to jump into, but that it was a show of
+
+0:30:04.2 --> 0:30:11.7
+it was essentially a proof of work and showing that one had excesses that one could afford the
+
+0:30:11.7 --> 0:30:19.8
+cost and did the work at a time when work was incredibly valuable and the trade-off of making
+
+0:30:19.8 --> 0:30:28.0
+this ornamentation versus uh doing the work you needed to survive was a show of strength
+
+0:30:29.2 --> 0:30:35.4
+but the handicap principle he just links to wikipedia the handicap principle is a hypothesis
+
+0:30:35.4 --> 0:30:42.6
+originally proposed in 1975 by israeli biologist amats is a hobby to explain how evolution may
+
+0:30:42.6 --> 0:30:49.3
+lead to quote honest or reliable signaling between animals which have an obvious motivation to bluff
+
+0:30:49.3 --> 0:30:56.0
+or deceive each other and i'll skip down a little bit the central idea is that sexually selected
+
+0:30:56.0 --> 0:31:03.4
+traits function like conspicuous consumption, signaling the ability to afford to squander a
+
+0:31:03.4 --> 0:31:11.0
+resource. Receivers know that the signal indicates quality because inferior quality signalers cannot
+
+0:31:11.0 --> 0:31:19.4
+afford to produce such wastefully extravagant signals. And a great example, which if you know
+
+0:31:19.4 --> 0:31:25.4
+anything about the concept, it's almost universally used, is the peacock feathers. It's a giant
+
+0:31:25.4 --> 0:31:35.4
+hindrance and flying and safety hazard for the peacock that shows they are strong enough and
+
+0:31:36.2 --> 0:31:44.6
+can do the work or whatnot to survive with that handicap. It's, I will cut off my left foot and
+
+0:31:44.6 --> 0:31:53.7
+still beat you in a fight kind of declaration of nature so that's all i think a really interesting
+
+0:31:53.7 --> 0:32:00.8
+point because proof of work isn't isolated it is a it is an evolutionary it is something that does
+
+0:32:00.8 --> 0:32:06.3
+exist in nature and i think those are all allegorical to the proof of work concept
+
+0:32:08.0 --> 0:32:13.5
+but i think that's actually all the points i wanted to hit and what i wanted to add to it
+
+0:32:13.5 --> 0:32:20.2
+But again, I thought Vitalik had a lot of great points, and I'm not entirely dismissive of proof-of-stake.
+
+0:32:20.3 --> 0:32:27.1
+I think it's a really interesting security model that should definitely be explored,
+
+0:32:27.1 --> 0:32:30.4
+and I think Ethereum has a lot of really interesting things going on.
+
+0:32:31.2 --> 0:32:37.7
+But I don't think the argument was strong enough to accept outright the idea that proof-of-stake is better than proof-of-work.
+
+0:32:37.7 --> 0:33:07.4
+I'm not dismissing it, but proof-of-work still seems to provide a stronger incentive for longevity and honesty of individual actors because, like Ter mentioned, the foregone utility problem where you're giving up this massive reward by attacking the system rather than using your hardware to behave cooperatively and stay in consensus with the rest of the network.
+
+0:33:08.4 --> 0:33:20.9
+So in short, I really enjoyed Vitalik's article and I'm not going to stop looking into proof of stake and the different models that they come up with, but my money is still on proof of work.
+
+0:33:23.2 --> 0:33:26.6
+So that will end our Crypto Economy Quick Read.
+
+0:33:26.8 --> 0:33:28.9
+I hope you guys enjoyed that one.
+
+0:33:29.2 --> 0:33:35.2
+This was again a critique of Buterin's A Proof of Stake Design Philosophy and this will end part two.
+
+0:33:36.3 --> 0:33:38.8
+I'll be sure to link to Ter's Medium page
+
+0:33:38.8 --> 0:33:40.8
+as well as tag him in the post
+
+0:33:41.3 --> 0:33:43.1
+and don't forget to follow me on Twitter
+
+0:33:43.1 --> 0:33:44.3
+at The Crypto Economy
+
+0:33:45.4 --> 0:33:48.7
+and subscribe to the podcast on iTunes
+
+0:33:49.6 --> 0:33:51.7
+but that should do it for this episode
+
+0:33:51.7 --> 0:33:53.0
+of The Crypto Economy Podcast
+
+0:33:54.4 --> 0:33:55.7
+Thanks for joining us
+
+0:33:55.7 --> 0:33:57.4
+and I'll catch you guys next time
+
+0:33:57.4 --> 0:33:58.5
+Take it easy

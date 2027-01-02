@@ -1,0 +1,1670 @@
+0:00:05.6 --> 0:00:10.3
+don't have enough time to sit down and read all the best Bitcoin articles well
+
+0:00:10.3 --> 0:00:14.7
+let us read them for you this is a crypto economy quick read
+
+0:00:30.0 --> 0:00:33.2
+Welcome back to the Crypto Economy Podcast, everybody.
+
+0:00:35.2 --> 0:00:40.8
+I do want to hit, there's quite a bit going on in Ethereum right now,
+
+0:00:41.5 --> 0:00:47.6
+particularly with discussion about hard fork and, or proposed hard forks,
+
+0:00:48.4 --> 0:00:53.2
+and governance and all that stuff, so I do actually want to hit that pretty soon.
+
+0:00:53.6 --> 0:00:58.9
+But today, I have been trying to get to this one for quite some time now.
+
+0:00:58.9 --> 0:01:12.8
+This is from Unenumerated, the blog of Nick Szabo, and it is titled Money, Blockchains, and Social Scalability.
+
+0:01:13.0 --> 0:01:21.7
+And it's a little bit longer than most of the posts that I read, but it's absolutely excellent, and like I said, I've been trying to get to it for a while.
+
+0:01:21.9 --> 0:01:26.9
+So I definitely, definitely encourage you to listen to this one in full.
+
+0:01:26.9 --> 0:01:34.7
+It is going to be packed full of wonderful information and philosophy and economics and all that great stuff.
+
+0:01:35.0 --> 0:01:39.4
+If you're looking to learn, this is definitely the guy to learn it from.
+
+0:01:40.4 --> 0:01:46.6
+So again, this is Nick Szabo's Money, Blockchains, and Social Scalability.
+
+0:01:47.5 --> 0:01:53.6
+And just a note, this was actually posted on Thursday, February 9th of 2017.
+
+0:01:53.6 --> 0:01:59.2
+so it's a little over a year ago, so some of his price targets and references and stuff
+
+0:01:59.2 --> 0:02:00.3
+might seem a little outdated.
+
+0:02:00.7 --> 0:02:03.1
+But without further ado, let's go ahead and jump in.
+
+0:02:05.8 --> 0:02:06.3
+Introduction.
+
+0:02:09.3 --> 0:02:11.2
+Blockchains are all the rage.
+
+0:02:11.5 --> 0:02:16.8
+The oldest and biggest blockchain of them all is Bitcoin, which over its eight-year history
+
+0:02:16.8 --> 0:02:24.2
+so far starshipped in value from 10,000 Bitcoins per pizza before there were exchanges that priced
+
+0:02:24.2 --> 0:02:32.5
+Bitcoin in traditional currencies to over $1,000 per Bitcoin. As of this writing, Bitcoin has a
+
+0:02:32.5 --> 0:02:40.8
+market capitalization of over $16 billion. Running nonstop for eight years with almost no financial
+
+0:02:40.8 --> 0:02:47.4
+loss on the chain itself, it is now in important ways the most reliable and secure financial
+
+0:02:47.4 --> 0:02:49.2
+network in the world.
+
+0:02:50.6 --> 0:02:58.2
+The secret to Bitcoin's success is certainly not its computational efficiency or its scalability
+
+0:02:58.2 --> 0:02:59.9
+in the consumption of resources.
+
+0:03:00.4 --> 0:03:07.1
+Specialized Bitcoin hardware is designed by highly paid experts to perform only one particular
+
+0:03:07.1 --> 0:03:14.3
+function to repetitively solve a very specific and intentionally very expensive kind of
+
+0:03:14.3 --> 0:03:20.0
+computational puzzle. The puzzle is called a proof of work because the sole output of the
+
+0:03:20.0 --> 0:03:26.5
+computation is just a proof that the computer did a costly computation. Bitcoin's puzzle-solving
+
+0:03:26.5 --> 0:03:34.5
+hardware probably consumes in total over 500 megawatts of electricity. And that's not the
+
+0:03:34.5 --> 0:03:39.9
+only feature of Bitcoin that strikes an engineer or businessman who is focused on minimizing
+
+0:03:39.9 --> 0:03:47.0
+resource cost as highly quixotic. Rather than reduce its protocol messages to be as few as
+
+0:03:47.0 --> 0:03:53.8
+possible, each Bitcoin-running computer sprays the internet with a redundantly large number
+
+0:03:53.8 --> 0:04:00.7
+of inventory vector packets to make sure that all messages get accurately through
+
+0:04:00.7 --> 0:04:04.2
+to as many other Bitcoin computers as possible.
+
+0:04:04.5 --> 0:04:09.5
+As a result, the Bitcoin blockchain cannot process as many transactions per second
+
+0:04:09.5 --> 0:04:13.2
+as a traditional payment network, such as PayPal or Visa.
+
+0:04:13.7 --> 0:04:17.2
+Bitcoin offends the sensibilities of resource-conscious
+
+0:04:17.2 --> 0:04:22.4
+and performance-measure-maximizing engineers and businessmen alike.
+
+0:04:23.4 --> 0:04:28.9
+Instead, the secret to Bitcoin's success is that its prolific resource consumption
+
+0:04:28.9 --> 0:04:37.2
+and poor computational scalability is buying something even more valuable, social scalability.
+
+0:04:37.6 --> 0:04:44.3
+Social scalability is the ability of an institution, a relationship or shared endeavor in which
+
+0:04:44.3 --> 0:04:49.6
+multiple people repeatedly participate in featuring customs, rules, or other features
+
+0:04:49.6 --> 0:04:55.9
+which constrain or motivate participants' behaviors, to overcome shortcomings in human
+
+0:04:55.9 --> 0:05:02.1
+minds and in the motivating or constraining aspects of said institution that limit who
+
+0:05:02.1 --> 0:05:05.3
+or how many can successfully participate.
+
+0:05:06.5 --> 0:05:12.8
+Social scalability is about the ways and extents to which participants can think about and
+
+0:05:12.8 --> 0:05:19.4
+respond to institutions and fellow participants as the variety and numbers of participants
+
+0:05:19.4 --> 0:05:22.3
+in those institutions and relationships grow.
+
+0:05:23.0 --> 0:05:29.4
+It's about human limitations, not about technological limitations or physical resource constraints.
+
+0:05:29.8 --> 0:05:36.8
+There are separate engineering disciplines, such as computer science, for assessing the physical limitations of a technology itself,
+
+0:05:37.3 --> 0:05:44.9
+including the resource capacities needed for a technology to handle a greater number of users or a greater rate of use.
+
+0:05:44.9 --> 0:05:54.3
+Those engineering scalability disciplines are not, except by way of contrast with social scalability, the subject of this essay.
+
+0:05:55.7 --> 0:06:18.1
+Even though social scalability is about the cognitive limitations and behavior tendencies of minds, not about the physical resource limitations of machines, it makes eminent sense and indeed is often crucial to think and talk about the social scalability of a technology that facilitates an institution.
+
+0:06:18.1 --> 0:06:37.3
+The social scalability of an institutional technology depends on how that technology constrains or motivates participation in that institution, including protection of participants and the institution itself from harmful participation or attack.
+
+0:06:37.9 --> 0:06:47.9
+One way to estimate the social scalability of an institutional technology is by the number of people who can beneficially participate in the institution.
+
+0:06:48.1 --> 0:07:10.0
+Another way to estimate social scalability is by the extra benefits and harms an institution bestows or imposes on participants before, for cognitive or behavioral reasons, the expected costs and other harms of participating in an institution grow faster than its benefits.
+
+0:07:10.0 --> 0:07:23.6
+The cultural and jurisdictional diversity of people who can beneficially participate in an institution is also often important, especially in the global internet context.
+
+0:07:24.0 --> 0:07:32.3
+The more an institution depends on local laws, customs, or language, the less socially scalable it is.
+
+0:07:33.5 --> 0:07:46.9
+Without institutional and technological innovations of the past, participation in shared human endeavors would usually be limited to, at most, about 150 people, the famous Dunbar number.
+
+0:07:47.4 --> 0:07:53.7
+In the internet era, new innovations continue to scale our social capabilities.
+
+0:07:53.7 --> 0:08:09.7
+In this article, I will discuss how blockchains, and in particular public blockchains that implement cryptocurrencies, increase social scalability, even at a dreadful reduction in computational efficiency and scalability.
+
+0:08:12.7 --> 0:08:17.6
+Graphic neocortex size versus social group size.
+
+0:08:18.6 --> 0:08:23.1
+Cognitive capacity, here in the form of the relative size of a species' neocortex,
+
+0:08:23.6 --> 0:08:26.9
+set limits on how large primate groups can be.
+
+0:08:27.2 --> 0:08:32.9
+Maintaining animal or intimate human groups requires extensive emotional communications
+
+0:08:32.9 --> 0:08:37.8
+and investments in relationships, such as grooming in primates,
+
+0:08:38.0 --> 0:08:41.5
+and gossiping, humor, storytelling, and other conversations,
+
+0:08:41.8 --> 0:08:44.7
+songs, and play in traditional human groups.
+
+0:08:44.7 --> 0:08:59.1
+Overcoming human cognitive limits to who or how many people can participate in an institution, the famous Dunbar number of around 150 people, requires institutional and technological innovation.
+
+0:08:59.1 --> 0:09:18.4
+So he's actually linked to the source of this graph, but it's a scatterplot that compares the mean size of the group against the primate's neocortex size.
+
+0:09:18.4 --> 0:09:24.9
+and it shows a general and pretty obvious trend that the larger the size of the neocortex,
+
+0:09:25.3 --> 0:09:33.4
+the larger the group of relationships and social scalability that the species experiences.
+
+0:09:33.8 --> 0:09:39.4
+So definitely check that out if you want to read more about it, but we'll jump back into the article.
+
+0:09:42.1 --> 0:09:47.5
+Innovations in social scalability involve institutional and technological improvements
+
+0:09:47.5 --> 0:09:52.3
+that move function from mind to paper or mind to machine,
+
+0:09:52.8 --> 0:09:58.5
+lowering cognitive costs while increasing the value of information flowing between minds,
+
+0:09:58.9 --> 0:10:05.4
+reducing vulnerability, and or searching for and discovering new and mutually beneficial participants.
+
+0:10:06.2 --> 0:10:08.5
+Alfred North Whitehead said,
+
+0:10:08.7 --> 0:10:17.2
+It is a profoundly erroneous truism, repeated by all copybooks and by eminent people when they are making speeches,
+
+0:10:17.5 --> 0:10:21.1
+that we should cultivate the habit of thinking what we are doing.
+
+0:10:21.4 --> 0:10:24.3
+The precise opposite is the case.
+
+0:10:24.9 --> 0:10:28.8
+Civilization advances by extending the number of important operations
+
+0:10:28.8 --> 0:10:32.5
+which we can perform without thinking about them.
+
+0:10:34.0 --> 0:10:35.6
+Friedrich Hayek added,
+
+0:10:36.6 --> 0:10:40.4
+We make constant use of formulas, symbols, and rules
+
+0:10:40.4 --> 0:10:42.6
+whose meaning we do not understand,
+
+0:10:42.6 --> 0:10:45.4
+and through the use of which we avail ourselves
+
+0:10:45.4 --> 0:10:51.0
+the assistance of knowledge, which individually we do not possess. We have developed these
+
+0:10:51.0 --> 0:10:56.1
+practices and institutions by building upon habits and institutions which have proved
+
+0:10:56.1 --> 0:11:02.1
+successful in their own sphere, and which have in turn become the foundation of the
+
+0:11:02.1 --> 0:11:10.7
+civilization we have built up." A wide variety of innovations reduce our vulnerability to
+
+0:11:10.7 --> 0:11:17.3
+fellow participants intermediaries and outsiders and thereby lower our need to spend our scarce
+
+0:11:17.3 --> 0:11:23.3
+cognitive capacities worrying about how an increasingly large number of increasingly
+
+0:11:23.3 --> 0:11:30.5
+diverse people might behave another class of improvements motivates the accurate collection
+
+0:11:30.5 --> 0:11:36.0
+and transmission of valuable information between an increasing number and variety of participants
+
+0:11:36.0 --> 0:11:44.6
+Yet other advances enable a wider number or variety of mutually beneficial participants to discover each other.
+
+0:11:45.4 --> 0:12:01.5
+All these kinds of innovations have, over the course of human prehistory and history, improved social scalability, sometimes dramatically so, making our modern civilization with its vast global population feasible.
+
+0:12:02.2 --> 0:12:28.4
+Modern information technology, or IT, especially by making use of the historically recent discoveries of computer science, can often discover many more mutually beneficial matches, can improve motivations for information quality, and can reduce the need for trust within certain kinds of institutional transactions, with respect to an increasingly large number and variety of people,
+
+0:12:28.4 --> 0:12:34.5
+thereby further increasing social scalability in some very important ways.
+
+0:12:36.5 --> 0:12:42.3
+Information flows between minds, what I have called intersubjective protocols,
+
+0:12:43.0 --> 0:12:49.4
+include spoken and written words, customs and tradition, the contents of law,
+
+0:12:49.8 --> 0:12:54.5
+its rules, customs, and case precedents, a variety of other symbols,
+
+0:12:54.5 --> 0:13:00.5
+for example, star ratings common in online reputation systems, and market prices, among
+
+0:13:00.5 --> 0:13:07.5
+many others. Trust minimization is reducing the vulnerability of participants to each other's
+
+0:13:07.5 --> 0:13:14.2
+and to outsiders and intermediaries' potential for harmful behavior. Most institutions which
+
+0:13:14.2 --> 0:13:20.4
+have undergone a lengthy cultural evolution, such as law, which lowers vulnerability to violence,
+
+0:13:20.4 --> 0:13:27.6
+theft, and fraud, as well as technologies of security, reduce, on balance, and in more ways
+
+0:13:27.6 --> 0:13:34.5
+than the reverse, our vulnerabilities to and thus our needs to trust our fellow humans compared with
+
+0:13:34.5 --> 0:13:42.3
+our vulnerabilities before these institutions and technologies evolved. In most cases, an often
+
+0:13:42.3 --> 0:13:48.7
+trusted and sufficiently trustworthy institution, such as a market, depends on its participants
+
+0:13:48.7 --> 0:13:55.6
+trusting, usually implicitly, another sufficiently trustworthy institution, such as contract law.
+
+0:13:56.3 --> 0:14:03.6
+These trusted institutions, in turn, traditionally implement a variety of accounting, legal, security,
+
+0:14:03.6 --> 0:14:09.3
+or other controls that make them usually and sufficiently, at least for facilitating the
+
+0:14:09.3 --> 0:14:15.2
+functionality of their client institutions, trustworthy by minimizing vulnerability to
+
+0:14:15.2 --> 0:14:20.9
+their own participants, such as accountants, lawyers, regulators, and investigators.
+
+0:14:22.4 --> 0:14:29.4
+An innovation can only partially take away some kinds of vulnerability, i.e. reduce the need for
+
+0:14:29.4 --> 0:14:36.4
+or risk of trust in other people. There's no such thing as a fully trustless institution or technology.
+
+0:14:37.9 --> 0:14:45.0
+The non-existence of complete trustlessness is true even of our strongest security technology,
+
+0:14:45.2 --> 0:14:51.5
+encryption. Although some cryptographic protocols do guarantee certain specific data relationships
+
+0:14:51.5 --> 0:14:57.9
+with astronomically high probability against opponents with astronomically high computing
+
+0:14:57.9 --> 0:14:58.4
+power,
+
+0:14:58.8 --> 0:15:04.4
+they do not provide complete guarantees when accounting for all possible behaviors of all
+
+0:15:04.4 --> 0:15:11.0
+participants. For example, encryption can strongly protect an email from direct eavesdropping by
+
+0:15:11.0 --> 0:15:16.8
+third parties, but the sender still trusts the recipient to not forward or otherwise divulge
+
+0:15:16.8 --> 0:15:22.2
+the contents of that email, directly or indirectly, to any undesired third parties.
+
+0:15:22.2 --> 0:15:47.3
+As another example, in our strongest consensus protocols, harmful behavior by certain fractions of participants or intermediaries, well short of 100%, as measured by their computing power, stakeholding, or individuation and counting, can compromise the integrity of transactions or information flows between participants and thereby, on balance, harm the participants.
+
+0:15:47.3 --> 0:16:01.6
+The historically recent breakthroughs of computer science can reduce vulnerabilities, often dramatically so, but they are far from eliminating all kinds of vulnerabilities to the harmful behavior of any potential attacker.
+
+0:16:03.2 --> 0:16:08.8
+Matchmaking is facilitating the mutual discovery of mutually beneficial participants.
+
+0:16:09.3 --> 0:16:15.0
+Matchmaking is probably the kind of social scalability at which the internet has most excelled.
+
+0:16:15.0 --> 0:16:21.5
+social networks like usenet news facebook and twitter facilitate the mutual discovery of
+
+0:16:21.5 --> 0:16:27.7
+like-minded or otherwise mutually entertaining or mutually informing people and even future
+
+0:16:27.7 --> 0:16:34.3
+spouses after they have allowed people more likely to be of mutual benefit to discover each other
+
+0:16:34.3 --> 0:16:39.2
+social networks then facilitate relationships at various levels of personal investment
+
+0:16:39.2 --> 0:16:42.0
+from casual to frequent to obsessive.
+
+0:16:42.8 --> 0:16:47.6
+Christopher Allen, among others, has done some interesting and detailed analyses
+
+0:16:47.6 --> 0:16:52.2
+about group size and time spent mutually interacting in online games
+
+0:16:52.2 --> 0:16:54.1
+and associated social networks.
+
+0:16:55.3 --> 0:17:00.3
+eBay, Uber, Airbnb, and online financial exchanges
+
+0:17:00.3 --> 0:17:04.1
+have brought social scalability via often great improvements
+
+0:17:04.1 --> 0:17:06.2
+in commercial matchmaking,
+
+0:17:06.2 --> 0:17:14.0
+searching for, finding, bringing together, and facilitating the negotiation of mutually beneficial commercial or retail deals.
+
+0:17:14.6 --> 0:17:19.9
+These or related services also facilitate performances such as payment and shipping,
+
+0:17:19.9 --> 0:17:26.5
+as well as verification that other obligations undertaken by strangers in these deals have been performed
+
+0:17:26.5 --> 0:17:33.8
+and communications about the quality of such performance, as with star rating systems, Yelp reviews, and the like.
+
+0:17:35.1 --> 0:17:41.5
+whereas the main social scalability benefit of the internet has been matchmaking the predominant
+
+0:17:41.5 --> 0:17:48.7
+direct social scalability benefit of blockchains is trust minimization a blockchain can reduce
+
+0:17:48.7 --> 0:17:55.2
+vulnerability by locking in the integrity of some important performances such as the creation and
+
+0:17:55.2 --> 0:18:01.5
+payment of money and some important information flows and in the future may reduce the vulnerability
+
+0:18:01.5 --> 0:18:05.1
+of the integrity of some important matchmaking functions.
+
+0:18:05.7 --> 0:18:12.2
+Trust in the secret and arbitrarily mutable activities of a private computation can be
+
+0:18:12.2 --> 0:18:19.3
+replaced by verifiable confidence in the behavior of a generally immutable public computation.
+
+0:18:20.0 --> 0:18:25.6
+This essay will focus on such vulnerability reduction and its benefit in facilitating
+
+0:18:25.6 --> 0:18:31.6
+a standard performance beneficial to a wide variety of potential counterparties, namely
+
+0:18:31.6 --> 0:18:34.3
+trust-minimized money.
+
+0:18:35.8 --> 0:18:38.2
+Money and Markets
+
+0:18:39.4 --> 0:18:47.2
+Money and markets directly benefit the participants in each particular trade by the market matching
+
+0:18:47.2 --> 0:18:53.4
+a buyer with a mutually beneficial seller, and by a widely acceptable and standardized
+
+0:18:53.4 --> 0:18:54.9
+counterperformance.
+
+0:18:55.6 --> 0:19:03.2
+money. I use markets here in the sense Adam Smith used them, not as the specific place or service
+
+0:19:03.2 --> 0:19:07.6
+where buyers and sellers are brought together, although it might sometimes involve these,
+
+0:19:07.8 --> 0:19:14.3
+but rather the broad set of typically pairwise exchanges whereby the supply chain that makes a
+
+0:19:14.3 --> 0:19:21.3
+product is coordinated. Money in markets also incentivize creation of more accurate price
+
+0:19:21.3 --> 0:19:27.6
+signals that reduce negotiation costs and errors for participants in other similar exchanges.
+
+0:19:28.8 --> 0:19:34.8
+The potent combination of money and market thereby allowed a far higher number and variety
+
+0:19:34.8 --> 0:19:40.1
+of participants to coordinate their economic activities than previous exchange institutions,
+
+0:19:40.4 --> 0:19:44.9
+which more resembled bilateral monopolies than competitive markets.
+
+0:19:46.3 --> 0:19:51.9
+Markets and money involve matchmaking, bringing together buyer and seller,
+
+0:19:52.5 --> 0:19:59.1
+trust reduction, trusting in the self-interest rather than in the altruism of acquaintances and strangers,
+
+0:19:59.8 --> 0:20:06.4
+scalable performance via money, a widely acceptable and reusable medium for counter-performance,
+
+0:20:06.7 --> 0:20:10.7
+and quality information flow, market prices.
+
+0:20:10.7 --> 0:20:16.2
+The greatest early thinker about money and markets was Adam Smith
+
+0:20:16.2 --> 0:20:20.2
+At the dawn of the Industrial Revolution in Britain
+
+0:20:20.2 --> 0:20:23.6
+Smith observed in The Wealth of Nations
+
+0:20:23.6 --> 0:20:27.2
+how making even the most humble of products
+
+0:20:27.2 --> 0:20:29.6
+depended directly and indirectly
+
+0:20:29.6 --> 0:20:34.6
+on the work of large numbers of a wide variety of people
+
+0:20:35.6 --> 0:20:36.4
+Quote
+
+0:20:36.4 --> 0:20:43.5
+observe the accommodation of the most common artificer or day laborer in a civilized and
+
+0:20:43.5 --> 0:20:49.0
+thriving country and you will perceive that the number of people of whose industry a part
+
+0:20:49.0 --> 0:20:56.8
+though but a small part has been employed in procuring him this accommodation exceeds all
+
+0:20:56.8 --> 0:21:04.4
+computation the woolen coat for example which covers the day laborer as coarse and rough as it
+
+0:21:04.4 --> 0:21:11.0
+may appear is the produce of the joint labor of a great multitude of workmen. The shepherd,
+
+0:21:11.2 --> 0:21:17.8
+the sorter of the wool, the woolcomber or carter, the dyer, the scribbler, the spinner, the weaver,
+
+0:21:17.9 --> 0:21:24.4
+the fuller, the dresser, with many others, must all join their different arts in order to complete
+
+0:21:24.4 --> 0:21:30.8
+even this homely production. How many merchants and carriers besides must have been employed in
+
+0:21:30.8 --> 0:21:36.0
+transporting the materials from some of those workmen to others who often live in a very
+
+0:21:36.0 --> 0:21:41.7
+distant part of the country? How much commerce and navigation in particular, how many shipbuilders,
+
+0:21:41.8 --> 0:21:46.9
+sailors, sailmakers, rope makers must have been employed in order to bring together the different
+
+0:21:46.9 --> 0:21:52.3
+drugs made use of by the dyer, which often come from the remotest corners of the world?
+
+0:21:53.1 --> 0:21:59.6
+What a variety of labor, too, is necessary in order to produce the tools of the meanest of
+
+0:21:59.6 --> 0:22:06.1
+those workmen, to say nothing of such complicated machines as the ship of the sailor, the mill of
+
+0:22:06.1 --> 0:22:12.7
+the fuller, or even the loom of the weaver, let us consider only what a variety of labor is requisite
+
+0:22:12.7 --> 0:22:20.0
+in order to form that very simple machine, the shears with which the shepherd clips the wool,
+
+0:22:20.2 --> 0:22:25.9
+the miner, the builder of the furnace for smelting the ore, the feller of the timber,
+
+0:22:25.9 --> 0:22:32.0
+the burner of the charcoal to be made use of in the smelting house, the brickmaker, the bricklayer,
+
+0:22:32.2 --> 0:22:38.2
+the workmen who attend the furnace, the millwright, the forger, the smith, must all of them join their
+
+0:22:38.2 --> 0:22:46.1
+different arts in order to produce them. Were we to examine in the same manner all the different
+
+0:22:46.1 --> 0:22:52.8
+parts of his dress and household furniture, the coarse linen shirt which he wears nest his skin,
+
+0:22:52.8 --> 0:22:58.4
+the shoes which cover his feet, the bed which he lies on, and all the different parts which
+
+0:22:58.4 --> 0:23:04.1
+compose it, the kitchen grate at which he prepares his victuals, the coals which he makes use of for
+
+0:23:04.1 --> 0:23:09.6
+that purpose, dug from the bowels of the earth and brought to him, perhaps by a long sea and
+
+0:23:09.6 --> 0:23:15.3
+long land carriage, all the other utensils of his kitchen, all the furniture of his table,
+
+0:23:15.6 --> 0:23:20.8
+the knives and forks, the earthen or pewter plates upon which he serves up and divides his
+
+0:23:20.8 --> 0:23:26.8
+fictuals, the different hands employed in preparing his bread and his beer, the glass window which
+
+0:23:26.8 --> 0:23:32.6
+lets in the heat and the light and keeps out the wind and the rain, with all the knowledge and art
+
+0:23:32.6 --> 0:23:39.3
+requisite for preparing that beautiful and happy invention, without which these northern parts of
+
+0:23:39.3 --> 0:23:45.2
+the world could scarce have afforded a very comfortable habitation, together with the tools
+
+0:23:45.2 --> 0:23:50.8
+of all the different workmen employed in producing those different conveniences, if we examine,
+
+0:23:51.0 --> 0:23:56.9
+I say, all these things, and consider what a variety of labor is employed about each of them,
+
+0:23:57.1 --> 0:24:04.7
+we shall be sensible that without the assistance and cooperation of many thousands, the very meanest
+
+0:24:04.7 --> 0:24:11.0
+person in a civilized country could not be provided, even according to what we may falsely
+
+0:24:11.0 --> 0:24:18.3
+imagined the easy and simple manner in which he is commonly accommodated. End quote.
+
+0:24:19.6 --> 0:24:27.1
+And this was before the many successive waves of industrial revolution and globalization between
+
+0:24:27.1 --> 0:24:36.0
+1776 and now that refined, elaborated, and extended the division of labor many times more.
+
+0:24:36.0 --> 0:24:55.8
+Rather than trusting in the unlikely altruism of so many strangers, markets and money create many pairings of mutual benefit and thus motivate this large network of mutually oblivious people to act in our interests.
+
+0:24:55.8 --> 0:24:57.4
+Quote,
+
+0:24:58.3 --> 0:25:05.4
+In civilized society, man stands at all times in need of the cooperation and assistance
+
+0:25:08.0 --> 0:25:13.5
+whole life is scarce sufficient to gain the friendship of a few persons, in contrast to
+
+0:25:13.5 --> 0:25:20.4
+other animals, man has an almost constant occasion for the help of his brethren, and it is vain for
+
+0:25:25.8 --> 0:25:31.4
+him to expect it from their benevolence only. Exchange is the manner in which we obtain from another the far greater part of those good offices
+
+0:25:31.4 --> 0:25:33.4
+which we stand in need of.
+
+0:25:33.6 --> 0:25:38.8
+It is not from the benevolence of the butcher, the brewer, or the baker
+
+0:25:38.8 --> 0:25:45.5
+that we expect our dinner, but from their regard for their own interest."
+
+0:25:47.6 --> 0:25:52.2
+Smith goes on to describe how division of labor and thus labor productivity
+
+0:25:52.2 --> 0:25:56.4
+depends on the extent of the network of pairwise exchanges.
+
+0:25:57.0 --> 0:25:57.6
+Quote,
+
+0:25:58.3 --> 0:26:02.7
+As it is the power of exchanging that gives occasion to the division of labor,
+
+0:26:03.0 --> 0:26:08.6
+so the extent of this division must always be limited by the extent of that power,
+
+0:26:08.8 --> 0:26:11.2
+or in other words, by the extent of the market.
+
+0:26:11.4 --> 0:26:12.2
+End quote.
+
+0:26:12.8 --> 0:26:17.0
+As the exchange network around a country and around the globe grows,
+
+0:26:17.2 --> 0:26:20.6
+involving a greater number and variety of producers,
+
+0:26:20.6 --> 0:26:25.1
+so grows the division of labor and thereby labor productivity.
+
+0:26:26.8 --> 0:26:33.7
+Money facilitates social scalability by increasing the opportunities for this exchange
+
+0:26:33.7 --> 0:26:38.4
+by lowering coincidence problems, coincidence of wants in exchange,
+
+0:26:38.8 --> 0:26:42.4
+and coincidence of want and event in unilateral transfers.
+
+0:26:43.0 --> 0:26:48.7
+Via a widely acceptable and reusable form of wealth storage and transfer,
+
+0:26:48.7 --> 0:27:06.6
+Money greatly lowered transaction costs, making possible more exchanges of a greater variety of goods and services involving exchanges and other wealth transfer relationships with a much larger number and much wider variety of people.
+
+0:27:08.2 --> 0:27:26.5
+A wide variety of media from oral language itself, clay, paper, telegraph, radio, and computer networks have served to communicate offers, acceptances, and the resulting deals and prices, as well as performance monitoring and other business communications.
+
+0:27:26.5 --> 0:27:32.5
+One of the most knowledgeable observations of the price network produced by markets and money
+
+0:27:32.5 --> 0:27:38.2
+can be found in Friedrich Hayek's essay, The Use of Knowledge in Society.
+
+0:27:39.0 --> 0:27:39.7
+Quote,
+
+0:27:40.8 --> 0:27:46.2
+In a system in which the knowledge of the relevant facts is dispersed among many people,
+
+0:27:46.6 --> 0:27:50.9
+prices can act to coordinate the separate actions of different people.
+
+0:27:51.2 --> 0:27:55.5
+In any society in which many people collaborate, this planning,
+
+0:27:55.5 --> 0:28:01.6
+whoever does it, will in some measure have to be based on knowledge, which in the first instance
+
+0:28:01.6 --> 0:28:07.0
+is not given to the planner but to somebody else, which somehow will have to be conveyed to the
+
+0:28:07.0 --> 0:28:12.6
+planner. The various ways in which the knowledge on which people base their plans is communicated
+
+0:28:12.6 --> 0:28:19.2
+to them is the crucial problem for any theory explaining the economic process, and the problem
+
+0:28:19.2 --> 0:28:24.8
+of what is the best way of utilizing knowledge initially dispersed among all the people is at
+
+0:28:24.8 --> 0:28:31.5
+least one of the main problems of economic policy, or of designing an efficient economic
+
+0:28:31.5 --> 0:28:32.0
+system.
+
+0:28:32.8 --> 0:28:38.2
+The mere fact that there is one price for any commodity, or rather that local prices
+
+0:28:38.2 --> 0:28:43.8
+are connected in a manner determined by the cost of transport, etc., brings about the
+
+0:28:43.8 --> 0:28:50.4
+solution which, it is just conceptually possible, might have been arrived at by one single mind
+
+0:28:50.4 --> 0:28:56.5
+possessing all the information which is in fact dispersed among all the people involved in the
+
+0:28:56.5 --> 0:29:04.4
+process. The marvel is that in a case like that of a scarcity of one raw material, without an order
+
+0:29:04.4 --> 0:29:10.6
+being issued, without more than perhaps a handful of people knowing the cause, tens of thousands of
+
+0:29:10.6 --> 0:29:17.0
+people whose identity could not be ascertained by months of investigation, are made to use the
+
+0:29:17.0 --> 0:29:24.6
+material or its products more sparingly, i.e. they move in the right direction. The price system
+
+0:29:24.6 --> 0:29:31.0
+is just one of those formations which man has learned to use, though he is still very far from
+
+0:29:31.0 --> 0:29:36.9
+having learned to make the best use of it, after he had stumbled upon it without understanding it.
+
+0:29:37.6 --> 0:29:44.2
+Through it, not only a division of labor but also a coordinated utilization of resources
+
+0:29:44.2 --> 0:29:47.8
+based on an equally divided knowledge has become possible.
+
+0:29:48.0 --> 0:29:52.2
+A solution is produced by the interactions of people,
+
+0:29:52.5 --> 0:29:56.2
+each of whom possesses only partial knowledge.
+
+0:29:56.7 --> 0:29:57.6
+End quote.
+
+0:29:59.8 --> 0:30:03.2
+The Social Scalability of Network Security
+
+0:30:04.4 --> 0:30:08.1
+Where long ago we used clay and more recently paper,
+
+0:30:08.4 --> 0:30:12.6
+today programs and protocols running on computers and data networks
+
+0:30:12.6 --> 0:30:14.6
+implement most of our commercial dealings.
+
+0:30:14.7 --> 0:30:18.2
+While this has greatly improved matchmaking and information flow,
+
+0:30:18.5 --> 0:30:22.9
+it has come at the cost of an increase in vulnerability to harmful behavior.
+
+0:30:24.3 --> 0:30:28.2
+As networks grow, more people with fewer mutually understood habits of
+
+0:30:28.2 --> 0:30:31.2
+and constraints-on behavior are added.
+
+0:30:32.4 --> 0:30:35.6
+Security via route-trusting access control,
+
+0:30:35.8 --> 0:30:39.1
+designed for small and chummy offices like Bell Labs,
+
+0:30:39.3 --> 0:30:43.2
+where co-workers were well-known and income and expenditures well-controlled
+
+0:30:43.2 --> 0:30:47.5
+by paper procedures rather than performed on these office computers,
+
+0:30:47.8 --> 0:30:51.5
+breaks down as an efficient and effective security mechanism
+
+0:30:51.5 --> 0:30:56.1
+as organizations become larger, as organizational boundaries are crossed,
+
+0:30:56.1 --> 0:31:04.0
+and as more valuable and concentrated resources, such as money, are put on or activated via the computers.
+
+0:31:04.5 --> 0:31:12.2
+The more strangers one receives emails from, the more likely one is likely to get a phishing attack or a malware-laced attachment.
+
+0:31:14.1 --> 0:31:21.9
+Traditional computer security is not very socially scalable, as I describe in The Dawn of Trustworthy Computing.
+
+0:31:23.3 --> 0:31:33.8
+When we currently use a smartphone or a laptop on a cell network or the internet, the other end of these interactions typically run on other solo computers, such as web servers.
+
+0:31:34.5 --> 0:31:42.8
+Practically all of these machines have architectures that were designed to be controlled by a single person or a hierarchy of people who know and trust each other.
+
+0:31:42.8 --> 0:31:54.5
+From the point of view of a remote web or app user, these architectures are based on full trust in an unknown root administrator who can control everything that happens on the server.
+
+0:31:54.7 --> 0:31:59.4
+They can read, alter, delete, or block any data on that computer at will.
+
+0:31:59.6 --> 0:32:06.6
+Even data sent encrypted over a network is eventually unencrypted and ends up on a computer controlled in this total way.
+
+0:32:07.0 --> 0:32:09.5
+With current web services, we are fully trusting.
+
+0:32:09.5 --> 0:32:23.8
+In other words, we are fully vulnerable to the computer, or more specifically, the people who have access to that computer, both insiders and hackers, to faithfully execute our orders, secure our payments, and so on.
+
+0:32:24.3 --> 0:32:32.9
+If somebody on the other end wants to ignore or falsify what you've instructed the web server to do, no strong security is stopping them.
+
+0:32:33.1 --> 0:32:39.4
+Only fallible and expensive human institutions, which often stop at national borders.
+
+0:32:42.8 --> 0:32:48.7
+Many server computers are not valuable enough for insiders or outsiders to attack,
+
+0:32:48.9 --> 0:32:55.7
+but an increasing number of others contain valuable concentrations of resources, motivating attack.
+
+0:32:56.4 --> 0:33:00.2
+Centralized, root-trusting security scales poorly.
+
+0:33:00.9 --> 0:33:05.4
+As the resources controlled by computers become more valuable and more concentrated,
+
+0:33:05.4 --> 0:33:12.3
+traditional root trusting security becomes more like the call-a-cop security we are used to in
+
+0:33:12.3 --> 0:33:18.3
+the physical world. Fortunately, with blockchains, we can do much better for many of our most
+
+0:33:18.3 --> 0:33:27.9
+important computations. Blockchains and cryptocurrencies. Scalable markets and prices
+
+0:33:27.9 --> 0:33:35.2
+require scalable money. Scalable money requires scalable security, so that a great number and
+
+0:33:35.2 --> 0:33:40.9
+variety of people can use the currency without losing its integrity against forgery, inflation,
+
+0:33:41.2 --> 0:33:47.5
+and theft. An individual or group communicating under the name Satoshi Nakamoto brought Bitcoin
+
+0:33:47.5 --> 0:33:53.5
+to the internet in 2009. Satoshi's breakthrough with money was to provide social scalability
+
+0:33:53.5 --> 0:34:00.2
+via trust minimization, reducing vulnerability to counterparties and third parties alike.
+
+0:34:00.2 --> 0:34:14.2
+By substituting computationally expensive but automated security for computationally cheap but institutionally expensive traditional security, Satoshi gained a nice increase in social scalability.
+
+0:34:14.5 --> 0:34:21.0
+A set of partially trusted intermediaries replaces a single and fully trusted intermediary.
+
+0:34:21.8 --> 0:34:28.4
+When we can secure the most important functionality of a financial network by computer science
+
+0:34:28.4 --> 0:34:34.4
+rather than by the traditional accountants, regulators, investigators, police, and lawyers,
+
+0:34:34.6 --> 0:34:40.0
+we go from a system that is manual, local, and of inconsistent security
+
+0:34:40.0 --> 0:34:44.4
+to one that is automated, global, and much more secure.
+
+0:34:45.8 --> 0:34:50.1
+Cryptocurrencies, when implemented properly on public blockchains,
+
+0:34:50.1 --> 0:34:56.2
+can substitute an army of computers for a large number of traditional banking bureaucrats.
+
+0:34:56.4 --> 0:34:57.1
+Quote,
+
+0:34:57.6 --> 0:35:02.8
+These blockchain computers will allow us to put the most crucial parts of our online protocols
+
+0:35:02.8 --> 0:35:06.0
+on a far more reliable and secure footing
+
+0:35:06.0 --> 0:35:12.6
+and make possible fiduciary interactions that we previously dared not do on a global network.
+
+0:35:12.9 --> 0:35:13.6
+End quote.
+
+0:35:14.6 --> 0:35:19.7
+The characteristics most distinctively valuable in blockchain technology in general
+
+0:35:19.7 --> 0:35:27.5
+and bitcoin in particular for example independence from existing institutions for its basic operations
+
+0:35:27.5 --> 0:35:35.8
+and ability to operate seamlessly across borders come from high levels of security and reliability
+
+0:35:35.8 --> 0:35:41.6
+a blockchain can maintain without human intervention without that high security it's
+
+0:35:41.6 --> 0:35:48.1
+just a gratuitously wasteful distributed database technology still tied to the local bureaucrats
+
+0:35:48.1 --> 0:35:50.6
+it would have to depend upon for its integrity.
+
+0:35:52.3 --> 0:35:56.8
+And here he has a chart of computational efficiency,
+
+0:35:57.6 --> 0:35:59.7
+and it's per kilowatt hour,
+
+0:35:59.9 --> 0:36:07.5
+which shows the clear exponential increase of computation over time,
+
+0:36:07.5 --> 0:36:11.5
+and it looks like it's from 45 to 2010, roughly.
+
+0:36:11.9 --> 0:36:17.1
+And then in comparison, it has the human ability for computation
+
+0:36:17.1 --> 0:36:19.4
+and it's just a flat line on that chart.
+
+0:36:19.8 --> 0:36:21.7
+The text underneath reads,
+
+0:36:21.9 --> 0:36:23.8
+Since the mid-20th century,
+
+0:36:24.0 --> 0:36:25.6
+computing has increased in efficiency
+
+0:36:25.6 --> 0:36:27.3
+by many orders of magnitude,
+
+0:36:27.3 --> 0:36:29.8
+but humans are using the same brains.
+
+0:36:30.1 --> 0:36:32.4
+This has created plenty of possibility
+
+0:36:32.4 --> 0:36:34.2
+for overcoming human limitations
+
+0:36:34.2 --> 0:36:37.8
+and institutions based solely on human minds
+
+0:36:37.8 --> 0:36:40.1
+with computational capabilities,
+
+0:36:40.4 --> 0:36:41.8
+including in security,
+
+0:36:42.1 --> 0:36:43.4
+doing what they do best
+
+0:36:43.4 --> 0:36:46.3
+with human minds doing what they still do best.
+
+0:36:47.1 --> 0:36:53.5
+As a result, humans have no more raw mental ability to scale up our institutions than we
+
+0:36:53.5 --> 0:36:59.2
+ever have. But there's plenty of potential for improving social scalability by replacing
+
+0:36:59.2 --> 0:37:06.2
+some human functions with computational ones. An important note, this argument depends on the slope,
+
+0:37:06.4 --> 0:37:12.5
+not the absolute position of the human ability line. The absolute position shown above is
+
+0:37:12.5 --> 0:37:17.6
+arbitrary and depends on what human, quote, computation we are measuring.
+
+0:37:19.7 --> 0:37:21.4
+All right, and back to the article.
+
+0:37:23.0 --> 0:37:29.0
+A new centralized financial entity, a trusted third party without a, quote, human blockchain
+
+0:37:29.0 --> 0:37:34.5
+of the kind employed by traditional finance, is at high risk of becoming the next Mt.
+
+0:37:34.6 --> 0:37:35.0
+Gox.
+
+0:37:35.8 --> 0:37:41.0
+It is not going to become a trustworthy financial intermediary without that bureaucracy.
+
+0:37:41.8 --> 0:37:44.0
+Computers and networks are cheap.
+
+0:37:44.2 --> 0:37:48.4
+Scaling computational resources requires cheap additional resources.
+
+0:37:49.4 --> 0:37:56.7
+Scaling human traditional institutions in a reliable and secure manner requires increasing amounts of accountants,
+
+0:37:57.0 --> 0:38:05.4
+lawyers, regulators, and police, along with the increase in bureaucracy, risk, and stress that such institutions entail.
+
+0:38:05.7 --> 0:38:09.1
+Lawyers are costly. Regulation is to the moon.
+
+0:38:09.1 --> 0:38:14.7
+Computer science secures money far better than accountants, police, and lawyers.
+
+0:38:16.2 --> 0:38:21.9
+In computer science, there are fundamental security versus performance trade-offs.
+
+0:38:22.2 --> 0:38:28.6
+Bitcoin's automated integrity comes at high costs in its performance in resource usage.
+
+0:38:28.9 --> 0:38:34.9
+Nobody has discovered any way to greatly increase the computational scalability of the Bitcoin blockchain,
+
+0:38:34.9 --> 0:38:43.0
+for example, its transaction throughput, and demonstrated that this improvement does not compromise Bitcoin's security.
+
+0:38:44.2 --> 0:38:52.1
+It is probable that no such big but integrity-preserving performance improvement is possible for the Bitcoin blockchain.
+
+0:38:52.7 --> 0:38:55.4
+This may be one of these unavoidable trade-offs.
+
+0:38:55.6 --> 0:39:03.6
+Compared to existing financial IT, Satoshi made radical trade-offs in favor of security and against performance.
+
+0:39:04.1 --> 0:39:09.0
+The seemingly wasteful process of mining is the most obvious of these trade-offs, but
+
+0:39:09.0 --> 0:39:10.4
+Bitcoin also makes others.
+
+0:39:11.0 --> 0:39:15.0
+Among them is that it requires high redundancy in its messaging.
+
+0:39:15.6 --> 0:39:20.7
+Mathematically provable integrity would require full broadcast between all nodes.
+
+0:39:21.0 --> 0:39:26.2
+Bitcoin can achieve that, but to even get anywhere close to a good approximation of
+
+0:39:26.2 --> 0:39:29.4
+it requires a very high level of redundancy.
+
+0:39:29.4 --> 0:39:42.6
+So a 1MB block consumes far more resources than a 1MB webpage, because it has to be transmitted, processed, and stored with high redundancy for Bitcoin to achieve its automated integrity.
+
+0:39:42.6 --> 0:39:50.5
+these necessary trade-offs sacrificing performance in order to achieve the security necessary for
+
+0:39:50.5 --> 0:39:56.4
+independent seamlessly global and automated integrity mean that the bitcoin blockchain
+
+0:39:56.4 --> 0:40:03.3
+itself cannot possibly come anywhere near visa transaction per second numbers and maintain the
+
+0:40:03.3 --> 0:40:09.7
+automated integrity that creates its distinctive advantages versus these traditional financial
+
+0:40:09.7 --> 0:40:17.7
+systems. Instead, a less trust-minimized peripheral payment network, possibly Lightning,
+
+0:40:18.2 --> 0:40:23.6
+will be needed to bear a larger number of lower-value Bitcoin-denominated transactions
+
+0:40:23.6 --> 0:40:30.1
+than the Bitcoin blockchain is capable of, using the Bitcoin blockchain to periodically settle
+
+0:40:30.1 --> 0:40:35.9
+with one high-value transaction batches of peripheral network transactions.
+
+0:40:37.5 --> 0:40:45.3
+Bitcoin supports a lower rate transactions than Visa or PayPal, but due to its stronger
+
+0:40:45.3 --> 0:40:49.8
+automated security, these can be much more important transactions.
+
+0:40:50.2 --> 0:40:55.9
+Anybody with a decent internet connection and a smartphone who can pay $0.20 to $2 transaction
+
+0:40:55.9 --> 0:41:02.4
+fees, substantially lower than current remittance fees, can access Bitcoin anywhere on the globe.
+
+0:41:02.9 --> 0:41:08.6
+Lower value transactions with lower fees will need to be implemented on peripheral Bitcoin networks.
+
+0:41:09.6 --> 0:41:18.0
+When it comes to small b Bitcoin, the currency, there's nothing impossible about paying retail with Bitcoin the way you'd pay with a fiat currency.
+
+0:41:18.3 --> 0:41:20.7
+Bitcoin-denominated credit and debit cards.
+
+0:41:21.0 --> 0:41:26.6
+For example, with all the chargeback and transactions per second capabilities of a credit or debit card.
+
+0:41:26.6 --> 0:41:39.4
+And there are also clever ways to do peripheral Bitcoin retail payments in which small-value payments happen off-chain and are only periodically bulk-settled on the capital-B Bitcoin blockchain.
+
+0:41:39.8 --> 0:41:52.0
+That blockchain is going to evolve into a high-value settlement layer as Bitcoin use grows, and we will see peripheral networks being used for small-B Bitcoin retail transactions.
+
+0:41:52.0 --> 0:42:03.4
+When I designed Bitgold, I already knew ConsenSys did not scale to large transaction throughputs securely, so I designed it with a two-tier architecture.
+
+0:42:03.9 --> 0:42:19.2
+One, Bitgold itself, the settlement layer, and two, Chalmian Digital Cash, a peripheral payment network which would provide retail payments with high transactions per second performance and privacy through Chalmian blinding,
+
+0:42:19.2 --> 0:42:28.4
+but would, like Visa, be a trusted third party and thus require a human blockchain of accountants, etc., to operate with integrity.
+
+0:42:29.0 --> 0:42:33.2
+The peripheral payment network can involve only small-value transactions,
+
+0:42:33.6 --> 0:42:38.8
+thereby requiring much less of a human army to avoid the fate of Mt. Gox.
+
+0:42:40.4 --> 0:42:45.4
+Money requires social scalability in its design via security.
+
+0:42:45.9 --> 0:42:50.6
+For example, it should be very hard for any participant or intermediary to forge money
+
+0:42:50.6 --> 0:42:55.3
+to dilute the supply curve, leading to undue or unexpected inflation.
+
+0:42:56.2 --> 0:43:00.5
+Gold can have value anywhere in the world and is immune from hyperinflation
+
+0:43:00.5 --> 0:43:03.1
+because its value doesn't depend on a central authority.
+
+0:43:03.8 --> 0:43:07.6
+Bitcoin excels at both these factors and runs online,
+
+0:43:08.0 --> 0:43:12.5
+enabling somebody in Albania to use Bitcoin to pay somebody in Zimbabwe
+
+0:43:12.5 --> 0:43:19.4
+with minimal trust in or and no payment of quasi-monopoly profits to intermediaries
+
+0:43:19.4 --> 0:43:22.1
+and with minimum vulnerability to third parties.
+
+0:43:22.7 --> 0:43:27.1
+There are all sorts of definitions of blockchain out there,
+
+0:43:27.4 --> 0:43:33.2
+almost all of them just implicitly broad hand-waving amid the mountains of marketing hype.
+
+0:43:33.7 --> 0:43:37.6
+I suggest a clear definition that can be communicated to laypeople.
+
+0:43:38.2 --> 0:43:41.8
+It is a blockchain if it has blocks and it has chains.
+
+0:43:41.8 --> 0:43:51.1
+The chains should be Merkle trees or other cryptographic structures with a similar integrity functionality of post-unforgeable integrity.
+
+0:43:52.1 --> 0:44:07.3
+Also, the transactions and any other data whose integrity is protected via blockchain should be replicated in a way objectively tolerant to worst-case malicious problems and actors to as high a degree as possible.
+
+0:44:07.8 --> 0:44:13.2
+Typically, the system can behave as previously specified up to a fraction of a third to a
+
+0:44:13.2 --> 0:44:17.2
+half of the servers maliciously trying to subvert it to behave differently.
+
+0:44:18.7 --> 0:44:25.4
+Because of this fraction, and because of the hopefully very rare need to update software
+
+0:44:25.4 --> 0:44:31.6
+in a manner that renders prior blocks invalid, an even riskier situation called a hard fork,
+
+0:44:32.4 --> 0:44:38.0
+Blockchains also need a human governance layer that is vulnerable to fork politics.
+
+0:44:38.7 --> 0:44:54.2
+The most successful blockchain, Bitcoin, has maintained its immutable integrity by a decentralized decision-making among experts in the technology combined with a strong dogma of immutability,
+
+0:44:54.2 --> 0:44:59.4
+under which only the most important and rare bug fixes and design improvements
+
+0:44:59.8 --> 0:45:04.0
+that cannot be made any other way, justify a hard fork.
+
+0:45:04.6 --> 0:45:08.6
+Under this philosophy of governance, accounting or legal decisions,
+
+0:45:08.8 --> 0:45:11.9
+such as altering an account balance or undoing a transaction,
+
+0:45:12.5 --> 0:45:14.7
+never justify a hard fork,
+
+0:45:14.8 --> 0:45:20.8
+but should be accomplished by traditional governance outside of or on top of the system.
+
+0:45:21.7 --> 0:45:26.3
+Example, via a court injunction forcing a Bitcoin user to send a new transaction
+
+0:45:26.3 --> 0:45:32.6
+that effectively undoes the old one or confiscating the particular keys and thus holdings of a
+
+0:45:32.6 --> 0:45:41.8
+particular user. To say that data is post-unforgeable or immutable means that it can't be undetectably
+
+0:45:41.8 --> 0:45:48.7
+altered after being committed to the blockchain. Contrary to some hype, this doesn't guarantee
+
+0:45:48.7 --> 0:45:54.2
+anything about a datum's provenance or its truth or falsity before it was committed to the
+
+0:45:54.2 --> 0:46:00.4
+blockchain. That requires additional protocols, often including expensive traditional controls.
+
+0:46:01.1 --> 0:46:08.4
+Blockchains don't guarantee truth. They just preserve truth and lies from later alteration,
+
+0:46:08.7 --> 0:46:15.2
+allowing one to later securely analyze them and thus be more confident in uncovering the lies.
+
+0:46:15.7 --> 0:46:21.8
+Typical computers are computational etch-a-sketch, while blockchains are computational amber.
+
+0:46:21.8 --> 0:46:38.1
+Important data should be committed to blockchain amber as early as possible, ideally directly from and cryptographically signed by the device in which it was generated, to maximize the blockchain's benefit in securing its integrity.
+
+0:46:40.7 --> 0:46:49.2
+My own 1998 secure property title architecture had Merkle trees and replication of data tolerant
+
+0:46:49.2 --> 0:46:55.4
+against an objective fraction of arbitrarily faulty software or malicious actors, but not
+
+0:46:55.4 --> 0:47:01.1
+blocks. It demonstrated my theory that you could protect the integrity of globally shared data and
+
+0:47:01.1 --> 0:47:07.8
+transactions and use that ability to design a cryptocurrency, Bitgold. It did not have the
+
+0:47:07.8 --> 0:47:12.9
+more efficient and computationally scalable blocks in Ledger's system that Bitcoin does.
+
+0:47:13.2 --> 0:47:18.7
+Also, like today's private blockchains, secure property titles assumed and required
+
+0:47:18.7 --> 0:47:25.9
+securely distinguishable and countable nodes. Given the objective 51% hash rate attack limit
+
+0:47:25.9 --> 0:47:30.7
+to some important security goals of public blockchains like Ethereum and Bitcoin,
+
+0:47:30.9 --> 0:47:36.5
+we actually do care about the distinguishable identity of the most powerful miners
+
+0:47:36.5 --> 0:47:42.4
+to answer the question, can somebody convince and coordinate the 51%?
+
+0:47:43.8 --> 0:47:50.0
+Blockchain security is objectively limited, and blockchain governance is heavily influenced
+
+0:47:50.0 --> 0:47:56.8
+by the potential for a 51% attack. An attack, of course, does not have to be called an attack
+
+0:47:56.8 --> 0:48:03.6
+by the attackers. Instead, they might call it enlightened governance or democracy in action.
+
+0:48:04.2 --> 0:48:12.1
+Indeed, some kinds of software updates needed to fix bugs or otherwise improve the protocol require a soft fork.
+
+0:48:12.5 --> 0:48:21.0
+Some other kinds of software updates require hard forks, which in Bitcoin pose an even greater security and continuity risk than soft forks.
+
+0:48:21.8 --> 0:48:29.0
+Blockchains, although reducing trust far more than any other network protocols, are still far from trustless.
+
+0:48:29.8 --> 0:48:35.9
+Miners are partially trusted fiduciaries, and those who are not expert developers or computer scientists
+
+0:48:35.9 --> 0:48:41.9
+who have invested a great deal of time in learning the design principles and code base of a blockchain
+
+0:48:41.9 --> 0:48:46.6
+must place a great deal of faith in the expert developer community,
+
+0:48:46.9 --> 0:48:55.3
+much as non-specialists who want to understand the results of a specialized science do of the corresponding scientists.
+
+0:48:56.3 --> 0:49:02.4
+During a hard fork, exchanges can also be very influential by deciding which fork to
+
+0:49:02.4 --> 0:49:06.3
+support with their order books and trade simple continuity.
+
+0:49:07.6 --> 0:49:15.1
+Public blockchains thus mostly, but not entirely, dodge the identity is hard to bullet and take
+
+0:49:15.1 --> 0:49:20.7
+care of its remaining problem of identifying the most powerful miners at a higher, wet,
+
+0:49:20.7 --> 0:49:27.6
+social level, where it is probably more appropriate, rather than trying to securely map such an
+
+0:49:27.6 --> 0:49:35.4
+inherently wet, brain-based concept onto the protocol, as PKI, Public Key Infrastructure,
+
+0:49:35.8 --> 0:49:43.4
+rather awkwardly tries to do. So I think some of the quote private blockchains qualify as
+
+0:49:43.4 --> 0:49:49.3
+bona fide blockchains. Others should go under the broader rubric of distributed ledger or
+
+0:49:49.3 --> 0:49:56.9
+shared database or similar. They are all very different from and not nearly as socially scalable
+
+0:49:56.9 --> 0:50:04.7
+as public and permissionless blockchains like Bitcoin and Ethereum. All of the following are
+
+0:50:04.7 --> 0:50:11.6
+very similar in requiring a securely identified, distinguishable, and countable group of servers
+
+0:50:11.6 --> 0:50:17.9
+rather than the arbitrary anonymous membership of miners in public blockchains. In other words,
+
+0:50:17.9 --> 0:50:24.9
+They require some other, usually far less socially scalable solution to the Sybil or
+
+0:50:24.9 --> 0:50:26.8
+sock puppet attack problem.
+
+0:50:27.6 --> 0:50:34.6
+Private blockchains, the federated model of sidechains, alas, no one has figured out how
+
+0:50:34.6 --> 0:50:40.1
+to do sidechains with any lesser degree of required trust despite previous hopes or claims.
+
+0:50:40.9 --> 0:50:45.2
+Sidechains can also be private chains, and it's a nice fit because their architectures
+
+0:50:45.2 --> 0:50:53.7
+and external dependencies, for example on a PKI, are similar, multi-signature-based schemes
+
+0:50:53.7 --> 0:51:00.4
+even when done with blockchain-based smart contracts, and threshold-based oracle architectures
+
+0:51:00.4 --> 0:51:04.3
+for moving off-blockchain data onto blockchains.
+
+0:51:05.7 --> 0:51:11.3
+The dominant, but usually not very socially scalable, way to identify a group of servers
+
+0:51:11.3 --> 0:51:18.4
+is with a PKI based on trusted certificate authorities, CAs. To avoid the problem that
+
+0:51:18.4 --> 0:51:24.7
+merely trusted third parties are security holes, reliable CAs themselves must be expensive,
+
+0:51:25.2 --> 0:51:30.8
+labor-intensive bureaucracies that often do extensive background checks themselves or rely
+
+0:51:30.8 --> 0:51:37.4
+on others, for example, done in Bradstreet for businesses, to do so. I once led a team that
+
+0:51:37.4 --> 0:51:45.6
+designed and built such a CA. CAs also act as a gatekeeper, rendering these permissioned systems.
+
+0:51:46.1 --> 0:51:51.4
+CAs can become singular points of political control and failure. Quote,
+
+0:51:52.2 --> 0:51:57.7
+Public blockchains are automated, secure, and global, but identity is labor-intensive,
+
+0:51:57.9 --> 0:52:06.3
+insecure, and local. End quote. PKI-enabled private blockchains are nice for banks and
+
+0:52:06.3 --> 0:52:12.2
+some other large enterprises because they already have mature in-house PKIs that cover the employees,
+
+0:52:12.4 --> 0:52:20.1
+partners, and private servers needed to approve important transactions. Bank PKIs are relatively
+
+0:52:20.1 --> 0:52:27.6
+reliable. We also have semi-reliable CAs for web servers, but not generally speaking for web clients,
+
+0:52:27.9 --> 0:52:32.8
+even though people have been working on the problem of client certificates since the invention of the
+
+0:52:32.8 --> 0:52:38.7
+web. For example, advertisers would love to have a more secure alternative to phone numbers and
+
+0:52:38.7 --> 0:52:46.1
+cookies for tracking customer identities, yet it hasn't happened. PKI can work well for some
+
+0:52:46.1 --> 0:52:53.5
+important things and people, but it is not nearly so nice or so easy for lesser entities. Its social
+
+0:52:53.5 --> 0:52:59.8
+scalability is limited by the traditional wet identity bureaucracy on which it depends.
+
+0:53:01.4 --> 0:53:08.7
+we need more socially scalable ways to securely count nodes or to put it another way to have as
+
+0:53:08.7 --> 0:53:15.6
+much robustness against corruption as possible assess contributions to securing the integrity
+
+0:53:15.6 --> 0:53:22.2
+of a blockchain that is what proof of work and broadcast replication are about greatly
+
+0:53:22.2 --> 0:53:30.4
+sacrificing computational scalability in order to improve social scalability. That is Satoshi's
+
+0:53:30.4 --> 0:53:36.0
+brilliant trade-off. It is brilliant because humans are far more expensive than computers,
+
+0:53:36.2 --> 0:53:43.5
+and that gap widens further each year. And it is brilliant because it allows one to seamlessly and
+
+0:53:43.5 --> 0:53:49.9
+securely work across human trust boundaries, for example, national borders, in contrast to
+
+0:53:49.9 --> 0:53:53.5
+call-the-cop architectures like PayPal and Visa
+
+0:53:53.5 --> 0:53:57.0
+that continually depend on expensive, error-prone,
+
+0:53:57.1 --> 0:54:00.1
+and sometimes corruptible bureaucracies to function
+
+0:54:00.1 --> 0:54:02.6
+with a reasonable amount of integrity.
+
+0:54:04.5 --> 0:54:05.3
+Conclusion
+
+0:54:05.3 --> 0:54:12.1
+The rise of the Internet has seen the rise of a variety of online institutions,
+
+0:54:12.5 --> 0:54:17.4
+among them social networks, long-tail retail, for example Amazon,
+
+0:54:17.4 --> 0:54:26.8
+and a variety of services that allow small and dispersed buyers and sellers to find and do business with each other, eBay, Uber, Airbnb, etc.
+
+0:54:27.7 --> 0:54:32.0
+These are just the initial attempts to take advantage of our new abilities.
+
+0:54:32.7 --> 0:54:37.4
+Due to the massive improvements in information technology over recent decades,
+
+0:54:37.4 --> 0:54:43.1
+the number and variety of people who can successfully participate in an online institution
+
+0:54:43.1 --> 0:54:48.2
+is far less often restricted by the objective limits of computers and networks
+
+0:54:48.2 --> 0:54:52.3
+than it is by the limitations of mind and institution
+
+0:54:52.3 --> 0:54:57.5
+that have usually not yet been sufficiently redesigned or further evolved
+
+0:54:57.5 --> 0:55:00.8
+to take advantage of those technological improvements.
+
+0:55:02.2 --> 0:55:06.2
+These initial internet efforts have been very centralized.
+
+0:55:06.2 --> 0:55:29.5
+Blockchain technology which implements data integrity via computer science rather than via the call-the-cops has so far made possible trust-minimized money, cryptocurrencies, and will let us make progress in other financial areas as well as other areas where transactions can be based primarily on data available online.
+
+0:55:29.5 --> 0:55:36.7
+This is not to say that adapting our institutions to our new capabilities will be easy, or indeed
+
+0:55:36.7 --> 0:55:41.2
+in particular cases, anything short of difficult and improbable.
+
+0:55:42.3 --> 0:55:48.6
+Utopian schemes are very popular in the blockchain community, but they are not viable options.
+
+0:55:49.2 --> 0:55:55.0
+Reverse engineering our highly evolved traditional institutions, and even reviving in new form
+
+0:55:55.0 --> 0:56:00.8
+some old ones, will usually work better than designing from scratch, and then grand planning
+
+0:56:00.8 --> 0:56:07.6
+and game theory. One important strategy for doing so was demonstrated by Satoshi.
+
+0:56:08.3 --> 0:56:15.0
+Sacrifice computational efficiency and scalability. Consume more cheap computational resources
+
+0:56:15.0 --> 0:56:22.0
+in order to reduce and better leverage the great expense and human resources needed
+
+0:56:22.0 --> 0:56:24.9
+to maintain the relationships between strangers
+
+0:56:24.9 --> 0:56:27.2
+involved in modern institutions
+
+0:56:27.2 --> 0:56:31.5
+such as markets, large firms, and governments.
+
+0:56:37.6 --> 0:56:41.9
+And there we have it at 56 minutes.
+
+0:56:42.4 --> 0:56:42.6
+Wow.
+
+0:56:43.8 --> 0:56:44.5
+Whew!
+
+0:56:45.2 --> 0:56:46.5
+That was dense.
+
+0:56:47.5 --> 0:56:51.9
+But that was, again, Nick Szabo's.
+
+0:56:52.0 --> 0:57:02.6
+on his blog that's unenumerated.blogspot.com and I thought that was really great and really digs
+
+0:57:02.6 --> 0:57:13.9
+into the economics and theory behind scalability and the reason for Bitcoin's seemingly severe
+
+0:57:13.9 --> 0:57:22.4
+limitation, which is by its very design and its core theory on purpose to achieve a completely
+
+0:57:22.4 --> 0:57:30.9
+different goal. And I think that's super critical to understand, particularly when you're thinking
+
+0:57:30.9 --> 0:57:37.2
+about something like the block size debate or considering what will be successful with Bitcoin
+
+0:57:37.2 --> 0:57:47.1
+going forward and how to change or expand that protocol to additional use cases and additional
+
+0:57:47.1 --> 0:57:52.8
+features. So I thought that one was really good and I've been waiting to get to that one.
+
+0:57:53.4 --> 0:58:01.2
+He usually has, Zabo usually has some really long blog posts and so they're hard to kind of fit into
+
+0:58:01.2 --> 0:58:09.4
+everything but uh just really really great information in there with that we will close
+
+0:58:09.4 --> 0:58:15.5
+this episode um don't forget to check out the link i actually skipped i talked about i think
+
+0:58:15.5 --> 0:58:21.2
+like two or maybe three of the graphics uh but there were actually a couple of others and he
+
+0:58:21.2 --> 0:58:27.5
+linked to sources, other people he mentioned, and a number of other
+
+0:58:30.5 --> 0:58:35.3
+papers and essays like Friedrich Hayek's, his own, The Dawn of Trustworthy Computing,
+
+0:58:35.4 --> 0:58:40.1
+so on and so forth. So I would definitely go to his blog if you want to dig into any of this stuff
+
+0:58:40.1 --> 0:58:45.6
+deeper. This will be the second time I've been through this article, and I'll probably listen
+
+0:58:45.6 --> 0:58:52.7
+to it again because it's dense and I can probably benefit pretty highly from listening
+
+0:58:52.7 --> 0:58:54.2
+to it a handful of times.
+
+0:58:55.6 --> 0:58:59.7
+But don't forget to follow me on Twitter and Medium at The Crypto Economy.
+
+0:59:00.1 --> 0:59:06.3
+And of course, subscribe to the podcast on iTunes and please leave a review or any feedback
+
+0:59:06.3 --> 0:59:11.9
+and send me a message on Twitter if you found something cool that you'd like me to read.
+
+0:59:12.1 --> 0:59:14.7
+We've got some really good stuff coming for the rest of the week.
+
+0:59:14.7 --> 0:59:25.6
+And like I said, I want to hit some of the topics that are going on with Ethereum right now because there's some really interesting kind of back and forth going on and decisions being made about the future of that platform.
+
+0:59:26.0 --> 0:59:29.2
+So, yeah, that will close us today.
+
+0:59:29.9 --> 0:59:31.9
+And I will catch you guys tomorrow.
+
+0:59:32.8 --> 0:59:33.8
+Take it easy, guys.

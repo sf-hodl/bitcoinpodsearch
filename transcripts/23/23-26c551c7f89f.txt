@@ -1,0 +1,1088 @@
+0:00:09.3 --> 0:00:13.0
+don't have enough time to sit down and read all the best bitcoin articles
+
+0:00:13.0 --> 0:00:18.5
+well let us read them for you this is a crypto economy quick read
+
+0:00:41.8 --> 0:00:48.1
+all right guys welcome to another crypto economy quick read we got a really awesome one today this
+
+0:00:48.1 --> 0:00:56.2
+is from bitcoinmagazine.com and it's another one by aaron von wordham and this is titled
+
+0:00:56.2 --> 0:01:04.0
+the history of lightning from brainstorm to beta if you haven't done much uh you know video or
+
+0:01:04.0 --> 0:01:12.3
+podcast listening or uh done any reading about the lightning network this is definitely a must read
+
+0:01:12.3 --> 0:01:19.9
+or a must listen in our case um it's actually it's really extensive despite actually being
+
+0:01:19.9 --> 0:01:25.4
+a pretty short summary of a lot of the different elements some of it is passed over pretty quickly
+
+0:01:25.4 --> 0:01:32.7
+uh there's only so much you can do in a single article but Aaron does a wonderful job so let's
+
+0:01:32.7 --> 0:01:40.4
+go ahead and just jump into it this is the history of lightning from brainstorm to beta
+
+0:01:42.7 --> 0:01:50.9
+as of a couple of weeks ago the first lightning implementation lnd is officially in beta the
+
+0:01:50.9 --> 0:01:57.7
+second implementation eclair followed last week while the third see lightning is expected to do
+
+0:01:57.7 --> 0:02:04.3
+so soon as such the lightning network the long-awaited bitcoin overlay network for cheap
+
+0:02:04.3 --> 0:02:10.0
+and instant transactions is by many of its developers considered safe enough to use on
+
+0:02:10.0 --> 0:02:15.8
+bitcoin's main net a major milestone for the technology that has been years in the making
+
+0:02:16.5 --> 0:02:19.2
+This is the story so far.
+
+0:02:20.2 --> 0:02:21.8
+The First Musings
+
+0:02:21.8 --> 0:02:27.4
+The earliest origins of the Lightning Network can be traced back as far as Bitcoin itself.
+
+0:02:27.7 --> 0:02:32.1
+The first piece of the Lightning puzzle is a concept called payment channels.
+
+0:02:32.5 --> 0:02:39.3
+Payment channels are essentially Bitcoin balances between two Bitcoin users and only two users.
+
+0:02:39.5 --> 0:02:43.9
+The rest of the world does not need to know or care about their mutual balances.
+
+0:02:44.9 --> 0:02:51.1
+Importantly, these balances can be updated without requiring any on-chain Bitcoin transactions.
+
+0:02:51.6 --> 0:02:57.2
+Where the balance of one user increases, the balance of the other decreases by the same amount.
+
+0:02:57.5 --> 0:03:02.1
+In effect, this allows both participants to transact between each other
+
+0:03:02.1 --> 0:03:05.8
+without burdening the entire network with their transaction data.
+
+0:03:07.2 --> 0:03:11.1
+Once the users are done transacting, they can settle their payment channel
+
+0:03:11.1 --> 0:03:14.3
+by transmitting only one transaction to the network.
+
+0:03:14.8 --> 0:03:18.8
+That transaction pays out to each what they should receive
+
+0:03:18.8 --> 0:03:20.6
+based on their channel balances.
+
+0:03:21.3 --> 0:03:25.6
+To these users' benefit, this should also mean that the channel updates,
+
+0:03:25.7 --> 0:03:31.1
+or off-chain transactions, are cheaper because they don't require mining fees
+
+0:03:31.1 --> 0:03:34.9
+and are faster because they don't require blockchain confirmations.
+
+0:03:35.4 --> 0:03:40.3
+This general idea is arguably as old as the very first Bitcoin software
+
+0:03:40.3 --> 0:03:43.2
+released by Satoshi Nakamoto in 2009.
+
+0:03:43.7 --> 0:03:48.0
+Bitcoin 0.1 included a raw draft code
+
+0:03:48.0 --> 0:03:52.0
+that would let users update a transaction before it was confirmed.
+
+0:03:53.6 --> 0:03:56.2
+While this code was a rough draft,
+
+0:03:56.5 --> 0:04:00.5
+Satoshi Nakamoto went into more detail about how payment channels could work
+
+0:04:00.5 --> 0:04:04.7
+in private communication with then-Bitcoin J developer Mike Hearn.
+
+0:04:05.2 --> 0:04:07.7
+Several years later, in 2013,
+
+0:04:08.3 --> 0:04:12.4
+Hearn published Satoshi Nakamoto's explanation of payment channels
+
+0:04:12.4 --> 0:04:15.1
+on the Bitcoin development mailing list.
+
+0:04:15.3 --> 0:04:16.1
+Quote,
+
+0:04:16.9 --> 0:04:23.0
+An unrecorded open transaction can keep being replaced until in-lock time.
+
+0:04:23.3 --> 0:04:25.9
+It may contain payments by multiple parties.
+
+0:04:26.2 --> 0:04:28.7
+Each input owner signs their input.
+
+0:04:29.0 --> 0:04:33.3
+For a new version to be written, each must sign a higher sequence number.
+
+0:04:34.4 --> 0:04:36.0
+C is newer then.
+
+0:04:37.2 --> 0:04:43.3
+By signing, an input owner says, I agree to put my money in if everyone puts their money
+
+0:04:43.3 --> 0:04:45.2
+in and the outputs are this.
+
+0:04:46.2 --> 0:04:52.4
+There are other options in signature hash, such as SighashSingle, which means, I agree
+
+0:04:52.4 --> 0:04:59.0
+as long as this one output, i.e. mine, is what I want, I don't care what you do with
+
+0:04:59.0 --> 0:05:00.1
+the other outputs.
+
+0:05:00.1 --> 0:05:07.5
+If that's written with a high in-sequence number, the party can bow out of the negotiation
+
+0:05:07.5 --> 0:05:13.4
+except for that one stipulation, or sign SIG hash none and bow out completely.
+
+0:05:13.8 --> 0:05:19.6
+The parties could create a pre-agreed default option by creating a higher in-sequence number
+
+0:05:19.6 --> 0:05:27.7
+transaction using OP check multisig that requires a subset of parties to sign to complete the
+
+0:05:27.7 --> 0:05:34.6
+signature. The parties hold this transaction in reserve and, if need be, pass it around until it
+
+0:05:34.6 --> 0:05:41.8
+has enough signatures. One use of in-lock time is high-frequency trades between a set of parties.
+
+0:05:42.0 --> 0:05:47.7
+They can keep updating a transaction by unanimous agreement. The party giving money would be the
+
+0:05:47.7 --> 0:05:54.7
+first to sign the next version. If one party stops agreeing to changes, then the last state will be
+
+0:05:54.7 --> 0:06:02.2
+recorded at in-lock time. If desired, a default transaction can be prepared after each version
+
+0:06:02.2 --> 0:06:09.5
+so in minus one parties can push an unresponsive party out. Intermediate transactions do not need
+
+0:06:09.5 --> 0:06:15.9
+to be broadcast. Only the final outcome gets recorded by the network. Just before in-lock
+
+0:06:15.9 --> 0:06:22.2
+time, the parties and a few witness nodes broadcast the highest sequence transaction they saw.
+
+0:06:28.1 --> 0:06:32.9
+Although the general concept of payment channels has existed for as long as Bitcoin itself,
+
+0:06:33.3 --> 0:06:39.6
+Satoshi Nakamoto's design was not entirely secure. Most importantly, a user in a payment channel
+
+0:06:39.6 --> 0:06:45.2
+could collude with miners in order to claim more Bitcoin than the channel balance should
+
+0:06:45.2 --> 0:06:53.0
+let him. A solution to this problem was proposed for the first time in the summer of 2011 after
+
+0:06:53.0 --> 0:07:00.8
+Satoshi Nakamoto had left the Bitcoin project. Bitcoin Talk forum user Hashcoin outlined a
+
+0:07:00.8 --> 0:07:07.3
+two-tier payment channel that required users to exchange several partially signed multi-signature
+
+0:07:07.3 --> 0:07:14.4
+transactions and transactions with time locks that depended on one another to be valid.
+
+0:07:15.2 --> 0:07:20.0
+If one participant should disappear, the other could claim all the funds in the payment channel
+
+0:07:20.0 --> 0:07:27.0
+after some time had passed. A downside of this design, however, was that Hashcoin's channels
+
+0:07:27.0 --> 0:07:32.5
+could only work in one direction. Alice could pay Bob an arbitrary number of times,
+
+0:07:32.7 --> 0:07:39.7
+but Bob could not pay Alice through the same channel. An idea similar to Hashcoin's resurfaced
+
+0:07:39.7 --> 0:07:46.2
+in early 2013, and this time it escaped the theoretical realm. In April of that year,
+
+0:07:46.4 --> 0:07:52.2
+a payment channel concept was described by Jeremy Spillman on the Bitcoin development mailing list.
+
+0:07:52.4 --> 0:07:58.4
+He had even coded up a proof of concept. This design was in turn tweaked by Mike Hearn,
+
+0:07:59.3 --> 0:08:04.8
+after which future Bitcoin Core contributor, Blockstream co-founder, and ChainCode Labs
+
+0:08:04.8 --> 0:08:13.7
+developer Matt Corallo, turned the concept into working code for Bitcoin J by mid-2013.
+
+0:08:15.1 --> 0:08:23.6
+Another year later, in 2014, Alex Axelrod, now an engineer at Lightning Labs, was the first to
+
+0:08:23.6 --> 0:08:30.0
+propose a bidirectional payment channel. Alice could pay Bob an arbitrary number of times
+
+0:08:30.0 --> 0:08:36.4
+while using decreasing time locks, Bob could pay Alice within the same channel,
+
+0:08:36.7 --> 0:08:39.5
+albeit a limited number of times.
+
+0:08:39.8 --> 0:08:42.9
+As opposed to one-directional payment channels, however,
+
+0:08:43.1 --> 0:08:46.9
+this solution was never actually implemented in code.
+
+0:08:48.3 --> 0:08:51.6
+The First Payment Network Concepts
+
+0:08:53.0 --> 0:08:56.4
+Around the same time that the first payment channels were proposed,
+
+0:08:56.4 --> 0:09:01.4
+others, including, for example, Bitcoin Core developers Peter Todd and Gavin Andreessen,
+
+0:09:01.7 --> 0:09:07.9
+were thinking about off-chain payment networks. If Alice could pay Bob through an off-chain
+
+0:09:07.9 --> 0:09:15.1
+transaction and Bob could pay Carol through an off-chain transaction, then Alice should be able
+
+0:09:15.1 --> 0:09:24.7
+to pay Carol through Bob without requiring any on-chain transactions. Cornet Ploy, now a lightning
+
+0:09:24.7 --> 0:09:32.8
+developer at Dutch Bitcoin exchange BL3P, had also been working on a payment layer for Bitcoin,
+
+0:09:32.8 --> 0:09:37.7
+which he first proposed as a rough idea in 2011.
+
+0:09:39.6 --> 0:09:46.1
+With suggestions added by Bitcoin core developer and future Blockstream CTO Gregory Maxwell
+
+0:09:46.1 --> 0:09:54.7
+and Ripple inventor Ryan Fugger, among others, this idea evolved throughout the years into
+
+0:09:54.7 --> 0:10:01.1
+a merger of Bitcoin and the original Ripple technology, resulting in the system ploy called
+
+0:10:01.1 --> 0:10:07.3
+AmicoPay. Earlier drafts of AmicoPay did not utilize payment channels and therefore
+
+0:10:07.3 --> 0:10:14.2
+injected trust in the system, however. Should one user refuse to settle a balance with another user,
+
+0:10:14.5 --> 0:10:21.7
+the latter would have no recourse. An early payment network proposal that utilized payment
+
+0:10:21.7 --> 0:10:29.3
+channels was proposed by mathematician and future Bitcoin Embassy TLV co-founder Meany Rosenfeld
+
+0:10:29.3 --> 0:10:37.6
+in the summer of 2012. On the Bitcoin Talk Forum, Rosenfeld described a system in which Bob,
+
+0:10:37.8 --> 0:10:44.2
+from the above example, is replaced by a payment processor, with both Alice and Carol as its
+
+0:10:44.2 --> 0:10:50.1
+customers. The payment processor could, in turn, also have channels with other payment processors,
+
+0:10:50.1 --> 0:10:55.2
+with more customers, turning the payment channel network into a hub-and-spoke system.
+
+0:10:56.2 --> 0:11:00.8
+While such a system did introduce a little bit of trust in the payment processors,
+
+0:11:01.2 --> 0:11:04.7
+they could refuse to afford a payment and keep the money instead.
+
+0:11:05.0 --> 0:11:07.1
+This risk was considered small.
+
+0:11:07.4 --> 0:11:12.9
+The trick would only work for one payment before a customer would notice and stop using the channel.
+
+0:11:13.7 --> 0:11:17.7
+Additionally, bigger payments could be cut into smaller increments
+
+0:11:17.7 --> 0:11:24.4
+so that if one payment processor proved to be unreliable, only a small portion of the payment would be lost.
+
+0:11:25.2 --> 0:11:29.0
+This solution resurfaced a couple of times throughout the years.
+
+0:11:29.2 --> 0:11:36.0
+Bitcoin Core contributor Peter Todd, for example, published the concept to the Bitcoin development mailing list in 2014.
+
+0:11:36.6 --> 0:11:46.3
+Payment processor BitPay, meanwhile, published a white paper on similar inter-channel payments, Impulse, in early 2015.
+
+0:11:46.3 --> 0:11:56.2
+and a solution like this would actually be implemented by the Swedish startup StrawPay, called Strum, at around the same time.
+
+0:11:56.8 --> 0:12:00.7
+But none of these iterations ever took off in a meaningful way.
+
+0:12:01.3 --> 0:12:10.0
+A relatively early attempt at establishing a trustless payment channel network was made by Alex Axelrod.
+
+0:12:10.0 --> 0:12:25.2
+First described in a wiki draft in 2013 to be implemented as a proof of concept throughout 2014, Axelrod's solution went a long way toward solving the problem on a theoretical level.
+
+0:12:25.7 --> 0:12:30.1
+The main problem was that it would still be rather clunky in practice.
+
+0:12:30.4 --> 0:12:34.9
+If a payment were to fail anywhere along the route of a transaction, for example,
+
+0:12:35.2 --> 0:12:42.0
+a user would have no recourse but to wait until the funds were freed through the payment channel time locks,
+
+0:12:42.2 --> 0:12:44.0
+which could potentially take months.
+
+0:12:44.7 --> 0:12:52.5
+Meanwhile, by 2015, Ploy's AmicoPay had evolved to the point where it could potentially work trustlessly too.
+
+0:12:53.3 --> 0:12:59.8
+However, his design would have required relatively far-reaching changes to the Bitcoin protocol,
+
+0:13:00.0 --> 0:13:04.1
+to the point where rolling back certain types of transactions would be necessary.
+
+0:13:04.3 --> 0:13:10.3
+While technically possible, it was not obvious whether such changes to the Bitcoin protocol would be adopted.
+
+0:13:11.7 --> 0:13:16.3
+Later that same year, researchers from the Technical University in Zurich,
+
+0:13:16.3 --> 0:13:23.2
+Eith Zurich, Dr. Christian Decker, now at Blockstream, and Roger Wattenhofer, proposed
+
+0:13:23.2 --> 0:13:29.9
+yet another overlay network design in their white paper, a fast and scalable payment network
+
+0:13:29.9 --> 0:13:33.1
+with Bitcoin duplex micropayment channels.
+
+0:13:33.6 --> 0:13:40.0
+Their solution relied strongly on time locks as a sort of countdown ticker for payment
+
+0:13:40.0 --> 0:13:44.9
+channel validity, which was combined with a cryptographic trick called an invalidation
+
+0:13:44.9 --> 0:13:51.9
+tree for expired channel balances. Axelrod's solution, the later drafts of AmicoPay and
+
+0:13:51.9 --> 0:13:57.7
+duplex micropayment channels, DMCs, were all similar to the Lightning Network in some ways
+
+0:13:57.7 --> 0:14:03.9
+and could have worked in their own right by making different trade-offs. If the Lightning Network had
+
+0:14:03.9 --> 0:14:10.7
+not been invented, any of these solutions might have become the basis of Bitcoin's go-to scaling
+
+0:14:10.7 --> 0:14:19.7
+layer instead. But of course, the Lightning Network was invented. The Lightning Network.
+
+0:14:20.6 --> 0:14:26.5
+After years of payment channel and network design evolution, all the pieces of the puzzle
+
+0:14:26.5 --> 0:14:35.9
+finally fell together in early 2015. Thaddeus Taj Dreja, the CTO of smart contract trading
+
+0:14:35.9 --> 0:14:42.6
+platform Mirror, and Joseph Poon wrote a white paper titled, The Bitcoin Lightning Network,
+
+0:14:42.8 --> 0:14:50.0
+Scalable Off-Chain Instant Payments, first published in February of that year. It proved
+
+0:14:50.0 --> 0:14:56.4
+to be a game changer. The Lightning Network white paper, as this publication came to be referred to,
+
+0:14:56.8 --> 0:15:02.3
+proposed several solutions to realize a payment channel network completely trustlessly.
+
+0:15:02.7 --> 0:15:07.2
+No participants could cheat without risking all the money they put up in their channel,
+
+0:15:07.5 --> 0:15:13.2
+while middlemen forwarding transactions would be unable to steal even a tiny bit of it.
+
+0:15:13.7 --> 0:15:18.3
+Additionally, the solution required relatively few changes to the Bitcoin protocol
+
+0:15:18.3 --> 0:15:24.3
+and promised to be more flexible and user-friendly than the alternatives proposed so far.
+
+0:15:25.4 --> 0:15:30.9
+The key innovation described in the white paper are Pundraja channels.
+
+0:15:30.9 --> 0:15:40.4
+Like earlier payment channel designs, Pundraja channels depend on the exchange of partially signed and non-broadcasted transactions.
+
+0:15:40.7 --> 0:15:48.7
+But compared to previous payment channels, these new channels take an additional step involving the exchange of secret numbers,
+
+0:15:48.7 --> 0:15:52.8
+which allow payment channels to be updated in either direction.
+
+0:15:53.5 --> 0:16:02.7
+Alice can pay Bob an arbitrary number of times, and Bob can pay Alice, within the same channel, an equally arbitrary number of times.
+
+0:16:03.9 --> 0:16:09.7
+Additionally, the Lightning Network leverages hashed time-lock contracts, or HTLCs.
+
+0:16:09.8 --> 0:16:20.1
+This concept is usually attributed to Tier Noland and was originally designed for cross-blockchain transactions, for example, to exchange Bitcoin and Litecoin trustlessly.
+
+0:16:20.1 --> 0:16:26.2
+In the Lightning Network, this solution is instead used to link payments across payment channels.
+
+0:16:27.1 --> 0:16:35.1
+Poon and Dryja first presented their idea publicly at the San Francisco Bitcoin Dev Seminar in February of 2015.
+
+0:16:36.4 --> 0:16:40.5
+In the months thereafter, during the spring and summer of 2015,
+
+0:16:41.2 --> 0:16:46.1
+Bitcoin's scaling issue and the block size limit dispute turned into a public feud.
+
+0:16:46.1 --> 0:16:52.2
+In the midst of this crisis atmosphere, a series of two conferences was organized for
+
+0:16:52.2 --> 0:16:59.6
+late 2015, Scaling Bitcoin Montreal in September and Scaling Bitcoin Hong Kong in December.
+
+0:17:00.2 --> 0:17:06.0
+In Montreal, Poon and Dreja presented their proposal once again, then both Poon and Dreja
+
+0:17:06.0 --> 0:17:10.1
+gave a second, more in-depth presentation in Hong Kong as well.
+
+0:17:10.7 --> 0:17:16.1
+Right after this second edition of the conference in Hong Kong, Gregory Maxwell proposed a
+
+0:17:16.1 --> 0:17:21.6
+scaling roadmap on the Bitcoin development mailing list. This roadmap prominently included
+
+0:17:21.6 --> 0:17:26.3
+the Lightning Network. It gained support from the majority of Bitcoin's technical community
+
+0:17:26.3 --> 0:17:30.3
+and became the de facto roadmap for the Bitcoin Core project.
+
+0:17:31.0 --> 0:17:37.2
+If anticipation for the Lightning Network wasn't big enough already, it certainly was now.
+
+0:17:39.0 --> 0:17:40.5
+The Implementations
+
+0:17:42.1 --> 0:17:46.8
+The Lightning Network white paper is a long and complex document
+
+0:17:46.8 --> 0:17:49.1
+covering highly technical concepts.
+
+0:17:49.6 --> 0:17:54.7
+In 2015, few people had the time and skill to read through and understand it,
+
+0:17:54.9 --> 0:17:58.1
+but general understanding increased significantly
+
+0:17:58.1 --> 0:18:03.2
+when long-time Linux kernel developer Rusty Russell learned about the white paper.
+
+0:18:03.5 --> 0:18:07.4
+In a series of blog posts published in early 2015,
+
+0:18:08.0 --> 0:18:13.2
+Russell translated the proposal for a more general, but still quite technical, audience.
+
+0:18:14.6 --> 0:18:20.2
+Then in May of 2015, Russell was hired by blockchain development company Blockstream
+
+0:18:20.2 --> 0:18:26.7
+to develop an actual implementation of Lightning in the C programming language, C-Lightning.
+
+0:18:27.0 --> 0:18:30.5
+This major step toward implementation proved pivotal.
+
+0:18:30.9 --> 0:18:37.1
+A concept that had only been proposed a couple of months prior was now in the process of being realized.
+
+0:18:37.4 --> 0:18:42.6
+by a world-class developer russell was later joined by christian decker at blockstream
+
+0:18:42.6 --> 0:18:49.6
+while other developers including cornet ploy would over the next couple of years contribute
+
+0:18:49.6 --> 0:18:55.3
+to the open source project as well soon after russell started working on c lightning
+
+0:18:55.3 --> 0:18:59.4
+blockstream was no longer the only company to realize a lightning implementation
+
+0:19:00.1 --> 0:19:06.6
+by the summer of 2015 async a smaller bitcoin technology company that had originally planned
+
+0:19:06.6 --> 0:19:12.2
+to develop smart card-based hardware wallets, decided to try their hand at the promising
+
+0:19:12.2 --> 0:19:13.6
+technology as well.
+
+0:19:14.6 --> 0:19:19.9
+The Paris-based startup would later announce that it had developed its own implementation
+
+0:19:19.9 --> 0:19:24.7
+of the Lightning Protocol in the Scala programming language, named ECLARE.
+
+0:19:26.1 --> 0:19:30.3
+Another couple of months down the road, a third implementation was in the works.
+
+0:19:30.3 --> 0:19:46.9
+By January 2016, both of the Lightning Network white paper authors, Poon and Draja, together with Elizabeth Stark and Alalua Ashantakin, founded a whole new company to develop Lightning, Lightning Labs.
+
+0:19:47.5 --> 0:19:57.3
+Lightning Labs would spearhead development on LND, an implementation of Lightning in Google's Go programming language, also known as Golang.
+
+0:19:58.0 --> 0:20:05.1
+About one year after founding the company in early 2017, Dryja left Lightning Labs to
+
+0:20:05.1 --> 0:20:11.7
+instead join MIT Media Lab's Digital Currency Initiative, the same organization that employs
+
+0:20:11.7 --> 0:20:16.8
+Bitcoin Core lead developer Vladimir Vandellan and several other Bitcoin Core contributors.
+
+0:20:17.3 --> 0:20:22.5
+At MIT, Dryja continued to work on the Lightning implementation he bootstrapped at Lightning
+
+0:20:22.5 --> 0:20:24.7
+Labs, which he renamed Lit.
+
+0:20:24.7 --> 0:20:31.4
+LIT. Both LND and LIT exist today. LIT differentiates itself from LND and other
+
+0:20:31.4 --> 0:20:39.2
+implementations by being a wallet and a node wrapped into one. Today, it also supports multiple
+
+0:20:39.2 --> 0:20:47.0
+coins simultaneously through a configuration option. Additionally, blockchain company Bitfury,
+
+0:20:47.2 --> 0:20:53.4
+best known for its mining pool and mining hardware, forked the LND implementation to yet
+
+0:20:53.4 --> 0:20:59.4
+another version of the software. Unique to this fork is that it made trade-offs in the design
+
+0:20:59.4 --> 0:21:06.8
+so as not to require a malleability fix on the Bitcoin network. More on that later. Bitfury also
+
+0:21:06.8 --> 0:21:11.8
+made contributions in the realm of transaction routing, most notably in the form of a protocol
+
+0:21:11.8 --> 0:21:18.8
+called Flare. Development of the Bitfury fork of L&D appears to have stalled for now, however.
+
+0:21:19.9 --> 0:21:28.5
+Further, in 2016, major wallet provider Blockchain announced that it developed a simplified version of the Lightning network called Thunder.
+
+0:21:28.8 --> 0:21:34.2
+This implementation made relatively big trade-offs compared to typical Lightning implementations,
+
+0:21:34.4 --> 0:21:38.7
+most notably because it required trust in counterparties on the network.
+
+0:21:39.1 --> 0:21:46.2
+By making this trade-off, it was able to launch an alpha release of its implementation as early as spring of 2016,
+
+0:21:46.2 --> 0:21:49.2
+long before any other development team.
+
+0:21:49.6 --> 0:21:53.6
+While Thunder might also be made compatible with the Lightning Network in the future,
+
+0:21:54.0 --> 0:21:58.0
+development of this implementation appears to have stalled for now as well.
+
+0:21:59.1 --> 0:22:02.1
+In the days right after scaling Bitcoin Milan,
+
+0:22:02.3 --> 0:22:06.2
+the third edition of the conference organized in late 2016,
+
+0:22:07.0 --> 0:22:09.7
+contributors to most Lightning implementations gathered
+
+0:22:09.7 --> 0:22:13.5
+for what came to be referred to as the first Lightning Summit.
+
+0:22:13.5 --> 0:22:28.2
+Here, they discussed how to make all of the different implementations interoperable, resulting in a Lightning Network Protocol specification dubbed BOLT, an acronym for Basis of Lightning Technology.
+
+0:22:28.6 --> 0:22:37.7
+Where the Lightning Network white paper was a theoretical proposal, BOLT became the basis of the actual Lightning Network as we know it today.
+
+0:22:39.1 --> 0:22:41.0
+The Protocol Changes
+
+0:22:42.3 --> 0:22:47.9
+When the Lightning Network white paper was first published, the idea described was actually not
+
+0:22:47.9 --> 0:22:53.5
+compatible with the Bitcoin protocol, at least not securely. To enable the Lightning Network
+
+0:22:53.5 --> 0:23:00.3
+as described, Bitcoin required several protocol changes. The first of these were new time locks
+
+0:23:00.3 --> 0:23:05.5
+that would make payment channels resistant to Bitcoin's malleability bug. This problem was
+
+0:23:05.5 --> 0:23:10.0
+already in the process of being solved, even before the publication of the Lightning Network
+
+0:23:10.0 --> 0:23:16.9
+white paper, however, and was conclusively solved in 2015 when a new type of time lock designed and
+
+0:23:16.9 --> 0:23:24.5
+proposed by Peter Todd was implemented in the Bitcoin protocol. Check Lock Time Verify, CLTV.
+
+0:23:25.9 --> 0:23:31.9
+Later, Bitcoin Core developers realized that the Lightning Network would function even better with
+
+0:23:31.9 --> 0:23:38.7
+relative time locks. These allow users to lock Bitcoins up for a specific point of time after
+
+0:23:38.7 --> 0:23:44.2
+another transaction has been confirmed. In the context of Lightning, users can keep their
+
+0:23:44.2 --> 0:23:51.5
+payment channels open indefinitely, whereas CLTV time locks require them to close their channels
+
+0:23:51.5 --> 0:23:58.3
+periodically. A soft fork upgrade to realize relative time locks, called Check Sequence
+
+0:23:58.3 --> 0:24:04.2
+Verify, or CSV, was activated on the Bitcoin network by the summer of 2016.
+
+0:24:05.6 --> 0:24:11.6
+but the biggest protocol change the lightning network required at least assuming a decent
+
+0:24:11.6 --> 0:24:19.8
+user experience was a malleability fix for any bitcoin transaction at the time of the publication
+
+0:24:19.8 --> 0:24:26.3
+of the lightning network white paper malleability was considered a big challenge while a soft fork
+
+0:24:26.3 --> 0:24:31.9
+draft to fix it was in progress at the time developers weren't sure this could work and
+
+0:24:31.9 --> 0:24:38.3
+thought it might require a hard fork instead. Then, by late 2015, Bitcoin core contributors
+
+0:24:38.3 --> 0:24:44.9
+realized that Segregated Witness, or SegWit, a malleability fix that was part of Blockstream's
+
+0:24:44.9 --> 0:24:50.2
+Elements project, could be deployed on Bitcoin as a backwards compatible soft fork.
+
+0:24:51.4 --> 0:24:58.2
+After a long struggle, the Segregated Witness soft fork finally activated in the summer of 2017,
+
+0:24:59.0 --> 0:25:02.1
+paving the way for the Lightning Network on Bitcoin as well.
+
+0:25:03.9 --> 0:25:06.9
+For more information on the history of Segregated Witness,
+
+0:25:07.3 --> 0:25:09.5
+also see The Long Road to SegWit,
+
+0:25:09.6 --> 0:25:13.1
+how Bitcoin's biggest protocol upgrade became reality.
+
+0:25:14.7 --> 0:25:15.6
+The Alpha.
+
+0:25:16.8 --> 0:25:20.7
+Even while Segregated Witness had yet to be deployed on the Bitcoin protocol,
+
+0:25:20.9 --> 0:25:23.6
+and it was not completely certain that it ever would,
+
+0:25:24.1 --> 0:25:26.8
+development of the Lightning Network was well underway.
+
+0:25:27.5 --> 0:25:32.7
+This started on Testnet, the Bitcoin copy specifically designed for testing purposes.
+
+0:25:33.9 --> 0:25:42.3
+Or more accurately, in this case, the Lightning Network started on a dedicated version of Testnet, dubbed Segnet 4.
+
+0:25:42.6 --> 0:25:48.0
+It was the fourth SegWit-specific Testnet launched in May of 2016.
+
+0:25:49.2 --> 0:25:54.6
+Less than six months after the deployment of Segnet 4 in October of 2016,
+
+0:25:54.6 --> 0:26:00.4
+the Blockstream development team had advanced its C-Lightning prototype to the point where it was usable.
+
+0:26:00.6 --> 0:26:03.9
+In what was referred to as Lightning First Strike,
+
+0:26:04.5 --> 0:26:12.3
+Decker had bought a cat picture from Russell using testnet bitcoins over an early iteration of the Lightning Network.
+
+0:26:14.0 --> 0:26:21.3
+By January of 2017, the first Lightning implementation, LND, was released in alpha.
+
+0:26:21.9 --> 0:26:26.7
+With that, the Lightning Network itself had officially entered into its alpha stage.
+
+0:26:27.4 --> 0:26:32.9
+Developers from around the world were, for the first time, invited to experiment with the technology,
+
+0:26:33.2 --> 0:26:37.3
+while Lightning Labs would continue to help test and improve the code.
+
+0:26:38.0 --> 0:26:46.9
+This alpha phase, in turn, led to a growing number of developers building applications on top of LND and other Lightning implementations.
+
+0:26:48.1 --> 0:27:00.5
+These LAPs, as Lightning implementations have come to be called, range from desktop and mobile wallets, to micropayment blogging platforms, to gambling sites, to explorers, and much more
+
+0:27:00.5 --> 0:27:04.4
+Though in most cases, still designed for Bitcoin's testnet
+
+0:27:05.6 --> 0:27:15.2
+During the summer of 2017, Segregated Witness finally activated, and the groundwork for the Lightning Network on Bitcoin was completed
+
+0:27:15.2 --> 0:27:22.7
+From then, it took Blockstream about three months to announce its first transaction on Bitcoin's main net.
+
+0:27:22.9 --> 0:27:30.8
+A little later in November, Lightning Labs made its first Lightning transaction across blockchains, from Bitcoin to Litecoin.
+
+0:27:31.5 --> 0:27:42.7
+And in December, developer teams from Blockstream, Lightning Labs, and Async announced they had performed successful interoperability tests.
+
+0:27:43.8 --> 0:27:49.9
+Moreover, by the end of the year, others started to actually use the Lightning Network on Bitcoin's mainnet with real money
+
+0:27:49.9 --> 0:27:53.3
+In some cases, even against recommendations of its developers
+
+0:27:53.3 --> 0:27:56.1
+A growing number of Lightning channels were opened
+
+0:27:56.1 --> 0:28:00.4
+And by December, developer Alex Bosworth had paid his phone bill
+
+0:28:00.4 --> 0:28:04.2
+Through a Lightning channel he'd set up with payment processor BitRefill
+
+0:28:04.2 --> 0:28:08.6
+One of the first real money purchases over the Lightning Network ever
+
+0:28:10.1 --> 0:28:15.7
+another month later blockstream while the c lightning implementation was still in beta
+
+0:28:15.7 --> 0:28:21.8
+opened a web shop where real products could be bought with real bitcoins albeit with a clear
+
+0:28:21.8 --> 0:28:30.3
+warning of the risks involved and in february of 2018 in an almost poetic closure of lightning's
+
+0:28:30.3 --> 0:28:37.7
+alpha stage bitcoin's legendary laszlo hennicks of bitcoin pizza fame announced that he'd bought
+
+0:28:37.7 --> 0:28:41.1
+pizzas, of course, through the Lightning Network.
+
+0:28:42.3 --> 0:28:43.4
+The Beta
+
+0:28:43.4 --> 0:28:50.4
+After years of development and even more years of conceptualization, perhaps the biggest
+
+0:28:50.4 --> 0:28:53.4
+milestone of all was reached several weeks ago.
+
+0:28:53.9 --> 0:29:00.1
+Midway through March of 2018, Lightning Labs L&D was the first Lightning implementation
+
+0:29:00.1 --> 0:29:02.2
+to be released in beta.
+
+0:29:03.0 --> 0:29:07.7
+Announced simultaneously with a $2.5 million seed investment round,
+
+0:29:08.0 --> 0:29:12.0
+which included big-name investors like Twitter CEO Jack Dorsey,
+
+0:29:12.5 --> 0:29:16.5
+Lightning Labs deemed the Lightning implementation it had been spearheading
+
+0:29:16.5 --> 0:29:21.6
+ready for use on Bitcoin's main net, though primarily for technical users.
+
+0:29:22.3 --> 0:29:27.0
+This announcement was followed by a tweet from Async on March 28th,
+
+0:29:27.1 --> 0:29:30.2
+announcing that Eclair had also been released in beta
+
+0:29:30.2 --> 0:29:33.5
+and was thus deemed ready for mainnet use as well.
+
+0:29:34.1 --> 0:29:38.3
+The startup added that their Android Lightning wallet would be released the following week.
+
+0:29:38.5 --> 0:29:42.1
+At the time of publication of this article, that is this week.
+
+0:29:43.3 --> 0:29:47.4
+Blockstream's C-Lightning implementation has not yet been released in beta,
+
+0:29:47.7 --> 0:29:52.3
+though its development team indicated to Bitcoin Magazine that this may follow shortly too.
+
+0:29:52.8 --> 0:29:58.1
+Adding to a still-growing list, the blockchain development company did, however,
+
+0:29:58.1 --> 0:30:02.6
+introduce seven brand new labs in the last week of March,
+
+0:30:02.9 --> 0:30:05.9
+highlighting the company's progress on the lightning front.
+
+0:30:06.8 --> 0:30:10.2
+While people were already using lightning software even in alpha,
+
+0:30:10.5 --> 0:30:13.4
+the beta phase has only further stimulated this growth.
+
+0:30:13.7 --> 0:30:15.9
+At the time of publication of this article,
+
+0:30:16.2 --> 0:30:21.9
+well over a thousand lightning nodes have opened up almost 5,000 payment channels,
+
+0:30:22.1 --> 0:30:27.3
+holding over 10 Bitcoin, some $70,000 at the time of writing, in aggregate.
+
+0:30:28.2 --> 0:30:31.1
+Hundreds of new nodes are coming online every day,
+
+0:30:31.1 --> 0:30:34.6
+and even a Litecoin-specific Lightning network is taking shape,
+
+0:30:34.8 --> 0:30:38.6
+which could, in the future, be made interoperable with Bitcoins.
+
+0:30:40.8 --> 0:30:45.9
+Yet even with all this progress, it's still early days for the Lightning network.
+
+0:30:46.2 --> 0:30:50.4
+Most users of this network today are still very technical, often developers,
+
+0:30:50.8 --> 0:30:53.3
+and use cases are mostly experimental.
+
+0:30:53.6 --> 0:30:56.8
+While the beta software releases are major milestones,
+
+0:30:57.3 --> 0:31:00.9
+development and improvement of the network is an ongoing process.
+
+0:31:01.1 --> 0:31:07.4
+and much still needs to be done, while open questions on routing, privacy, and other risks
+
+0:31:07.4 --> 0:31:12.4
+remain. Most likely, only further adoption will answer them.
+
+0:31:16.4 --> 0:31:22.3
+Author's note. While doing research for this article, I came to realize that the full prehistory
+
+0:31:22.3 --> 0:31:28.0
+of the Lightning Network is even more extensive than I already knew it was. Outlining it into a
+
+0:31:28.0 --> 0:31:34.2
+single piece required cutting corners and leaving out details, which does not do justice to all the
+
+0:31:34.2 --> 0:31:41.8
+people, projects, and concepts that helped realize this technology. This article is an attempt at
+
+0:31:41.8 --> 0:31:48.0
+outlining the story so far, but it is best understood as a rough summary, not an exhaustive
+
+0:31:48.0 --> 0:31:54.6
+historic or technical account. Thanks to everyone who provided information and other input.
+
+0:31:59.6 --> 0:32:06.6
+All right, and that will do it for our article from Bitcoin Magazine by Aaron Von Wordham.
+
+0:32:06.9 --> 0:32:12.1
+And again, that was titled, The History of Lightning from Brainstorm to Beta.
+
+0:32:13.7 --> 0:32:17.1
+I thought this was an excellent breakdown of the history.
+
+0:32:17.1 --> 0:32:22.5
+It does fail to mention a handful of names that are really important in Lightning develop.
+
+0:32:22.5 --> 0:32:29.1
+I don't think Roast Beef was ever in that, and he is doing a lot of great work with Lightning.
+
+0:32:29.8 --> 0:32:32.6
+So I'll try to tag everybody I can think of.
+
+0:32:33.3 --> 0:32:39.3
+But this really does a wonderful job of breaking down the entire history
+
+0:32:39.3 --> 0:32:45.6
+and the sheer number of people in different teams who have brought this thing
+
+0:32:45.6 --> 0:32:54.3
+from essentially a single-directional, a unidirectional, temporary payment channel
+
+0:32:54.3 --> 0:33:02.9
+between just two parties and extended this concept through so many different iterations and projects
+
+0:33:02.9 --> 0:33:07.2
+into bi-directional, indefinite payment channels that are trustless
+
+0:33:07.2 --> 0:33:10.2
+and can be bridged into an entire network.
+
+0:33:10.2 --> 0:33:17.4
+I just it's just so fascinating to see all of the little pieces come together and if you are
+
+0:33:17.4 --> 0:33:23.2
+more technical and you kind of like particularly challenging yourself to read something that's
+
+0:33:23.2 --> 0:33:28.7
+really deep and you're probably only going to get about 30 percent of it do read the lightning
+
+0:33:28.7 --> 0:33:33.7
+network white paper I've read it like two and a half times now and I'm still picking up stuff
+
+0:33:33.7 --> 0:33:39.7
+every time I'm trying to piece all the things together and it's it's awesome the concepts in it
+
+0:33:39.7 --> 0:33:47.9
+are incredibly dense, so if you think it's a little bit too hard, I would recommend Rusty
+
+0:33:47.9 --> 0:33:56.6
+Russell's translation, so to speak. That's linked to in this article somewhere. I don't
+
+0:33:56.6 --> 0:34:02.2
+remember where, but I'll find that and try to put that in the post as well. His breakdown
+
+0:34:02.2 --> 0:34:08.0
+actually did start with Rusty Russell's translation of it before actually breaking into the Lightning
+
+0:34:08.0 --> 0:34:16.3
+network white paper but it's wonderful stuff and for all the fud and nonsense uh that you get about
+
+0:34:16.3 --> 0:34:21.7
+this this is a massive innovation and honestly from everything i've read this is like one of the only
+
+0:34:22.8 --> 0:34:28.6
+really interesting innovations of smart contracts like the ability to bridge because that's what
+
+0:34:28.6 --> 0:34:32.5
+that's what a payment channel is essentially and what all these little pieces have created is
+
+0:34:32.5 --> 0:34:40.2
+a smart contract. And I know that's just a kind of a nonsense buzzword, but it's able to bridge
+
+0:34:40.2 --> 0:34:46.6
+contracts into a network. And that's just, God, it's just fascinating. I absolutely love this
+
+0:34:46.6 --> 0:34:51.8
+stuff. But with that, I don't want to drag this one out any further. This will close today's
+
+0:34:51.8 --> 0:34:58.0
+Crypto Economy Quick Read. Don't forget to check out bitcoinmagazine.com and follow Aaron Von
+
+0:34:58.0 --> 0:35:03.0
+Wordham, as well as all the awesome people doing the Lightning Network development, Joseph
+
+0:35:03.0 --> 0:35:07.5
+Poon, Dryja, Elizabeth Stark, just everybody.
+
+0:35:07.8 --> 0:35:11.7
+I'll be sure to tag them all, or try to tag everybody.
+
+0:35:11.8 --> 0:35:12.4
+It's a long list.
+
+0:35:13.2 --> 0:35:20.6
+Don't forget to follow me at The Crypto Economy on Medium and, of course, Twitter, and subscribe
+
+0:35:20.6 --> 0:35:24.7
+and comment, rate, do all that great stuff for the podcast on iTunes.
+
+0:35:25.4 --> 0:35:28.6
+Please share this with your friends or people you know
+
+0:35:28.6 --> 0:35:30.6
+if you think they'll get something out of this.
+
+0:35:31.1 --> 0:35:34.1
+I'm hoping to expose more people to Bitcoin content
+
+0:35:34.1 --> 0:35:36.3
+because I know audio for a lot of people,
+
+0:35:36.6 --> 0:35:38.4
+definitely myself included,
+
+0:35:38.6 --> 0:35:41.6
+is just easier to consume in bulk
+
+0:35:41.6 --> 0:35:43.6
+than it is to sit down and read stuff.
+
+0:35:43.7 --> 0:35:45.6
+So that's what I'm hoping to do.
+
+0:35:46.4 --> 0:35:49.2
+Thanks everybody for listening and sharing
+
+0:35:49.2 --> 0:35:52.8
+and I will catch you guys next time on the Crypto Economy Podcast.
+
+0:35:53.2 --> 0:35:54.2
+Take it easy everybody.

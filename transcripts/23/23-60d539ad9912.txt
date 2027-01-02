@@ -1,0 +1,1157 @@
+0:00:05.6 --> 0:00:09.3
+don't have enough time to sit down and read all the best Bitcoin articles
+
+0:00:09.3 --> 0:00:14.8
+well let us read them for you this is a crypto economy quick read
+
+0:00:27.3 --> 0:00:34.3
+all right welcome back to the crypto economy podcast um the quick read today if you haven't
+
+0:00:34.3 --> 0:00:39.3
+listened to yesterday's um yesterday's was pretty much just a lead-in to what we were discussing
+
+0:00:39.3 --> 0:00:50.3
+today, which is, it's Jimmy Song's article, he mentioned it in the discussion panel at
+
+0:00:50.3 --> 0:00:58.3
+Consensus 2018, which yesterday's article refers to, and he has essentially made a Bitcoin
+
+0:00:58.3 --> 0:01:06.9
+maximalist bet with Joe Lubin that pretty much all these blockchain and token projects
+
+0:01:06.9 --> 0:01:13.3
+are useless and going to essentially fall away, or die, in five years or so.
+
+0:01:14.4 --> 0:01:20.7
+The details of the vet have not been worked out, but he mentioned an article of, he had
+
+0:01:20.7 --> 0:01:25.0
+just written one about this very topic, and that's what we're reading today.
+
+0:01:25.0 --> 0:01:33.0
+It is titled, Why Blockchain is Hard, and it's posted on his Medium, which is just at
+
+0:01:33.0 --> 0:01:34.0
+Jimmy Song.
+
+0:01:34.0 --> 0:01:44.0
+all right but let's go ahead and jump in the hype around blockchain is massive to hear the
+
+0:01:44.0 --> 0:01:52.9
+blockchain hype train tell it blockchain will now one solve income inequality two make all data
+
+0:01:52.9 --> 0:02:01.0
+secure forever three make everything much more efficient and trustless four save dying babies
+
+0:02:01.8 --> 0:02:05.7
+What the heck is a blockchain anyway, and can it really do all these things?
+
+0:02:05.9 --> 0:02:13.3
+Can blockchain bring something amazing to industries as diverse as healthcare, finance, supply chain management, and music rights?
+
+0:02:13.8 --> 0:02:17.1
+And doesn't being for Bitcoin mean that you're pro-blockchain?
+
+0:02:17.3 --> 0:02:21.8
+How can you be for Bitcoin, but say anything bad about the technology behind it?
+
+0:02:22.3 --> 0:02:30.1
+In this article, I seek to answer a lot of these questions by looking at what a blockchain is, and more importantly, what it's not.
+
+0:02:31.4 --> 0:02:37.7
+what is a blockchain to examine some of these claims we have to define what a blockchain is
+
+0:02:37.7 --> 0:02:43.5
+and herein lies a lot of the confusion many companies use the word blockchain to mean some
+
+0:02:43.5 --> 0:02:49.5
+sort of magical device by which all their data will never be wrong such a device of course does
+
+0:02:49.5 --> 0:02:56.9
+not exist at least when the real world is involved so what is a blockchain technically speaking a
+
+0:02:56.9 --> 0:03:03.0
+blockchain is a linked list of blocks and a block is a group of ordered transactions. If you didn't
+
+0:03:03.0 --> 0:03:07.7
+understand the last sentence, you can think of a blockchain as a subset of a database with a few
+
+0:03:07.7 --> 0:03:14.1
+additional properties. The main thing distinguishing a blockchain from a normal database is that there
+
+0:03:14.1 --> 0:03:21.4
+are specific rules about how to put data into the database. That is, it cannot conflict with some
+
+0:03:21.4 --> 0:03:27.6
+other data that's already in the database. It's consistent, it's append-only or immutable,
+
+0:03:27.8 --> 0:03:34.8
+and the data itself is locked to an owner, so it's ownable. It's replicable and available.
+
+0:03:35.5 --> 0:03:41.0
+Finally, everyone agrees on what the state of the things in the database are. It's canonical,
+
+0:03:41.4 --> 0:03:50.6
+without a central party decentralized. It is this last point that is really the holy grail
+
+0:03:50.6 --> 0:03:56.5
+of blockchain. Decentralization is very attractive because it implies there is no
+
+0:03:56.5 --> 0:04:02.4
+single point of failure. That is, no single authority will be able to take away your asset
+
+0:04:02.4 --> 0:04:09.9
+or change, quote, history to suit their needs. This immutable audit trail where you don't have
+
+0:04:09.9 --> 0:04:15.1
+to trust anyone is the benefit that everyone that's playing with this technology is looking
+
+0:04:15.1 --> 0:04:24.7
+for. This benefit, however, comes at a great cost. The cost of blockchains. The immutable
+
+0:04:24.7 --> 0:04:30.2
+audit trail uncontrolled by any single party is certainly useful, but there are many costs to
+
+0:04:30.2 --> 0:04:37.1
+create such a system. Let's examine some of the issues. Development is stricter and slower.
+
+0:04:37.9 --> 0:04:44.8
+Creating a provably consistent system is not an easy task. A small bug could corrupt the entire
+
+0:04:44.8 --> 0:04:50.6
+database or cause some databases to be different than other ones. Of course, a corrupted or split
+
+0:04:50.6 --> 0:04:57.5
+database no longer has any consistency guarantees. Furthermore, all such systems have to be designed
+
+0:04:57.5 --> 0:05:04.1
+from the outset to be consistent. There is no, quote, move fast and break things in a blockchain.
+
+0:05:04.4 --> 0:05:09.3
+If you break things, you lose consistency and the blockchain becomes corrupted and worthless.
+
+0:05:10.2 --> 0:05:14.2
+You may be thinking, why can't you just fix the database or start over and move on?
+
+0:05:14.5 --> 0:05:19.8
+Well, that'd be easy enough to do in a centralized system, but this is very difficult in a decentralized one.
+
+0:05:20.1 --> 0:05:26.1
+You need consensus, or the agreement of all players in the system, in order to change the database.
+
+0:05:26.6 --> 0:05:31.9
+The blockchain has to be a public resource that's not under the control of a single entity.
+
+0:05:32.6 --> 0:05:33.5
+Decentralized, remember?
+
+0:05:33.5 --> 0:05:40.4
+or the entire effort is a very expensive way to create a slow, centralized database.
+
+0:05:42.2 --> 0:05:45.2
+Incentive structures are difficult to design.
+
+0:05:46.4 --> 0:05:50.8
+Adding the right incentive structures and making sure that all actors in the system
+
+0:05:50.8 --> 0:05:55.8
+cannot abuse or corrupt the database is likewise a large consideration.
+
+0:05:56.2 --> 0:06:00.9
+A blockchain may be consistent, but that's not very useful if it's got a lot of frivolous,
+
+0:06:00.9 --> 0:06:05.3
+useless data in it because the cost of putting data into it are very low.
+
+0:06:06.1 --> 0:06:12.3
+Neither is a consistent blockchain useful if it has almost no data because the cost of putting
+
+0:06:12.3 --> 0:06:19.4
+data into it are very high. What gives the data finality? How can you ensure that the rewards
+
+0:06:19.4 --> 0:06:25.2
+are aligned with the network goals? Why do nodes keep or update the data and what makes them choose
+
+0:06:25.2 --> 0:06:30.4
+one piece of data over another when they are in conflict? These are all incentive questions that
+
+0:06:30.4 --> 0:06:35.6
+need good answers, and they need to be aligned, not just at the beginning, but at all points in
+
+0:06:35.6 --> 0:06:41.5
+the future as technology and companies change. Otherwise, the blockchain is not useful.
+
+0:06:42.5 --> 0:06:48.6
+Again, you may be wondering why you can't, quote, fix some broken incentive. Once again,
+
+0:06:48.7 --> 0:06:53.8
+this is easy in a centralized system, but in a decentralized one, you simply cannot change
+
+0:06:53.8 --> 0:07:00.5
+anything without consensus. There's no fixing anything unless there's agreement from everyone.
+
+0:07:02.2 --> 0:07:08.6
+Maintenance is very costly. A traditional centralized database only needs to be written
+
+0:07:08.6 --> 0:07:14.2
+to once. A blockchain needs to be written to thousands of times. A traditional centralized
+
+0:07:14.2 --> 0:07:20.1
+database needs to only check the data once. A blockchain needs to check the data thousands of
+
+0:07:20.1 --> 0:07:26.8
+times. A traditional centralized database needs to transmit the data for storage only once. A
+
+0:07:26.8 --> 0:07:33.0
+blockchain needs to transmit the data thousands of times. The costs of maintaining a blockchain
+
+0:07:33.0 --> 0:07:39.9
+are orders of magnitude higher, and the cost needs to be justified by utility. Most applications
+
+0:07:39.9 --> 0:07:45.9
+looking for some of the properties stated earlier, like consistency and reliability, can get such
+
+0:07:45.9 --> 0:07:51.0
+things for a whole lot cheaper, utilizing integrity checks, receipts, and backups.
+
+0:07:52.5 --> 0:07:59.9
+Users are sovereign. This can be really good, as companies don't like the liability of having
+
+0:07:59.9 --> 0:08:06.4
+user data in the first place. This can be bad, however, if the user is misbehaving.
+
+0:08:06.8 --> 0:08:11.4
+There's no way to kick out the user that's spamming your blockchain with frivolous data,
+
+0:08:11.4 --> 0:08:16.9
+or has figured out a way to profit in some fashion that causes other users lots of inconvenience.
+
+0:08:17.2 --> 0:08:23.9
+This is related to the above observation that incentive structures have to be designed really, really well
+
+0:08:23.9 --> 0:08:30.9
+and that a user that figures out an exploit is not likely to give that up, especially if there's profit for the user.
+
+0:08:31.7 --> 0:08:39.2
+You may be thinking that you can simply refuse service to malicious users, which would be very easy to do in a centralized service.
+
+0:08:39.8 --> 0:08:48.0
+However, unlike a centralized service, refusing service is difficult because no single entity has the authority to kick anyone out.
+
+0:08:48.3 --> 0:08:53.2
+The blockchain has to be impartial and enforce the rules defined by the software.
+
+0:08:53.6 --> 0:08:57.9
+If the rules are insufficient to deter bad behavior, you're out of luck.
+
+0:08:58.2 --> 0:09:01.2
+There is no, quote, spirit of the law here.
+
+0:09:01.3 --> 0:09:07.8
+You simply have to deal with malicious or misbehaving actors, possibly for a very long time.
+
+0:09:09.4 --> 0:09:11.7
+All upgrades are voluntary.
+
+0:09:12.7 --> 0:09:14.8
+A forced upgrade is not an option.
+
+0:09:15.1 --> 0:09:18.5
+The other players on the network have no obligation to change your software.
+
+0:09:19.1 --> 0:09:24.5
+If they did, such a system would be much easier, faster, and cheaper to build as a centralized system.
+
+0:09:24.9 --> 0:09:28.7
+The point of a blockchain is that it's not under the control of a single entity,
+
+0:09:28.7 --> 0:09:31.5
+and this is violated with a forced upgrade.
+
+0:09:32.4 --> 0:09:35.4
+Instead, all upgrades have to be backwards compatible.
+
+0:09:36.0 --> 0:09:43.7
+This is obviously quite difficult, especially if you want to add new features and even harder when thinking from a testing perspective.
+
+0:09:44.1 --> 0:09:49.7
+Each version of the software adds a lot to the test matrix and lengthens the time to release.
+
+0:09:50.4 --> 0:09:56.4
+Again, if this were a centralized system, this would be very easy to correct by no longer servicing older systems.
+
+0:09:56.6 --> 0:10:02.6
+You cannot do this, however, in a decentralized system as you cannot force anyone to do anything.
+
+0:10:05.4 --> 0:10:13.7
+scaling is really hard. Finally, scaling is at least several orders of magnitude harder than
+
+0:10:13.7 --> 0:10:19.3
+in a traditional centralized system. The reason is obvious. The same data has to live in hundreds
+
+0:10:19.3 --> 0:10:26.5
+or thousands of places than in a single place. The overhead of transmission, verification,
+
+0:10:26.5 --> 0:10:33.5
+and storage is enormous, as every single copy of the database must pay them instead of those
+
+0:10:33.5 --> 0:10:39.4
+costs being paid just once in a traditional centralized database. You can, of course,
+
+0:10:39.5 --> 0:10:44.4
+reduce the burden by reducing the number of nodes. But then at that point, why do you need
+
+0:10:44.4 --> 0:10:49.4
+a decentralized system at all? Why not just make a centralized database if scaling costs
+
+0:10:49.4 --> 0:10:57.8
+are the main concern? Centralization is a lot easier. If you notice a theme, it's that
+
+0:10:57.8 --> 0:11:03.6
+decentralized systems are very difficult to work with, expensive to maintain, hard to upgrade,
+
+0:11:03.8 --> 0:11:10.4
+and a pain to scale. A centralized database is much faster, less expensive, easier to maintain,
+
+0:11:10.7 --> 0:11:16.1
+and easier to upgrade than a blockchain. So why do people keep using the word blockchain as if
+
+0:11:16.1 --> 0:11:22.7
+it's some panacea for all their problems? First, a lot of these industries that are being sold on
+
+0:11:22.7 --> 0:11:30.8
+blockchain are really overdue for IT infrastructure upgrades. Healthcare has notoriously terrible
+
+0:11:30.8 --> 0:11:36.6
+software. Financial settlement is still running on software from the 70s. Supply chain management
+
+0:11:36.6 --> 0:11:42.1
+software is both difficult to use and hard to install. Most companies in these industries
+
+0:11:42.1 --> 0:11:47.2
+resist upgrading because of the risk involved. There are lots of infrastructure upgrades that
+
+0:11:47.2 --> 0:11:53.9
+cost hundreds of millions and end up being rolled back anyway. Blockchain is a way to sell these IT
+
+0:11:53.9 --> 0:12:01.6
+infrastructure upgrades and make them a bit more appetizing. Second, blockchain is a way to look
+
+0:12:01.6 --> 0:12:07.6
+like you're on the leading edge of technology. Like it or not, the word blockchain has taken on
+
+0:12:07.6 --> 0:12:12.9
+a life of its own. Very few people actually understand what it is, but want to appear hip,
+
+0:12:12.9 --> 0:12:15.9
+so use these words as a way to sound more intelligent.
+
+0:12:16.1 --> 0:12:22.4
+Just like cloud means somebody else's computer and AI means a tweaked algorithm,
+
+0:12:23.0 --> 0:12:27.2
+blockchain in this context means a slow, expensive database.
+
+0:12:28.1 --> 0:12:33.5
+Third, people really don't like government control of certain industries
+
+0:12:33.5 --> 0:12:37.9
+and want a different adjudication mechanism than the legal framework,
+
+0:12:37.9 --> 0:12:39.8
+which is often slow and expensive.
+
+0:12:39.8 --> 0:12:46.5
+To them, blockchain is really just a way to get rid of the heavy apparatus of government regulation
+
+0:12:46.5 --> 0:12:49.9
+This is overselling what blockchain can do
+
+0:12:49.9 --> 0:12:53.4
+Blockchain doesn't magically take away human conflict
+
+0:12:54.9 --> 0:12:58.8
+The result is a lot of people that are hyped up on the promises
+
+0:12:58.8 --> 0:13:02.6
+Without actually understanding the abilities or costs
+
+0:13:02.6 --> 0:13:09.2
+What's worse, the actual technical details and costs are abstracted away from a lot of VCs
+
+0:13:09.2 --> 0:13:14.1
+and executives in such a way as to obscure what a blockchain can and can't do.
+
+0:13:14.7 --> 0:13:19.2
+Everyone under them become afraid to say that the emperor has no clothes,
+
+0:13:19.2 --> 0:13:21.7
+and we have the situation that we have now.
+
+0:13:23.1 --> 0:13:25.3
+So what is blockchain good for?
+
+0:13:26.3 --> 0:13:31.5
+We've already established that a blockchain is very expensive relative to centralized databases,
+
+0:13:32.0 --> 0:13:36.0
+so the only reason you should be using a blockchain is to decentralize.
+
+0:13:36.0 --> 0:13:39.5
+That is, remove the single point of failure or control.
+
+0:13:40.2 --> 0:13:46.7
+This naturally means that the software or database must not change things around often, if at all.
+
+0:13:46.9 --> 0:13:52.5
+There should be little upside to upgrading and much downside to screwing up or changing the rules.
+
+0:13:53.0 --> 0:13:55.0
+Most industries are not like this.
+
+0:13:55.2 --> 0:14:00.7
+Most industries require new features or upgrades and the freedom to change and expand as necessary.
+
+0:14:01.3 --> 0:14:06.2
+Given that blockchains are hard to upgrade, hard to change, and hard to scale,
+
+0:14:06.5 --> 0:14:09.7
+most industries don't have much use for a blockchain.
+
+0:14:10.5 --> 0:14:13.8
+The one exception we've found is money.
+
+0:14:14.1 --> 0:14:18.5
+Unlike most industrial use cases, money is better if it doesn't change.
+
+0:14:19.1 --> 0:14:24.5
+Immutability and difficulty in changing the rules is a positive for money and not a detriment.
+
+0:14:24.9 --> 0:14:29.4
+This is why blockchain is the right tool for the job when it comes to Bitcoin.
+
+0:14:29.4 --> 0:14:40.4
+What's clear is that a lot of companies looking to use the blockchain are not really wanting a blockchain at all, but rather IT upgrades to their particular industry
+
+0:14:40.4 --> 0:14:47.5
+This is all well and good, but using the word blockchain to get there is dishonest and overselling its capability
+
+0:14:49.1 --> 0:14:49.6
+Conclusion
+
+0:14:50.8 --> 0:14:57.7
+blockchain is a popular term these days and unfortunately this quote blockchain not bitcoin
+
+0:14:57.7 --> 0:15:00.4
+meme won't die if
+
+0:15:00.4 --> 0:15:06.8
+If you are a centralized service, a blockchain doesn't get you anything that you can't do a thousand times cheaper with a centralized database.
+
+0:15:07.1 --> 0:15:15.0
+If you are a decentralized service, then you're probably fooling yourself and not thinking about the single points of failure that exist in your system.
+
+0:15:15.6 --> 0:15:20.2
+There wouldn't be a, quote, you at all in a decentralized service.
+
+0:15:21.5 --> 0:15:28.2
+Back in the early 2000s, there was a push by a lot of executives in the tech industry to use Java and XML.
+
+0:15:29.0 --> 0:15:33.0
+Despite these two things being tools and not actual products,
+
+0:15:33.5 --> 0:15:35.6
+many executives insisted on their use,
+
+0:15:35.7 --> 0:15:39.4
+no matter how poor the fit was to what their engineers were trying to achieve.
+
+0:15:40.1 --> 0:15:42.6
+Blockchain is very much like that.
+
+0:15:42.9 --> 0:15:45.1
+Focus on the problems you're solving,
+
+0:15:45.3 --> 0:15:48.1
+and the tools will make themselves readily apparent.
+
+0:15:48.5 --> 0:15:51.3
+Focus on tools that you want to use,
+
+0:15:51.4 --> 0:15:54.0
+and you'll end up making Rube Goldberg machines
+
+0:15:54.0 --> 0:15:56.3
+that don't do anything particularly well.
+
+0:15:57.0 --> 0:16:01.6
+Well, in a sense, current conceptions of blockchain are trying to do the impossible.
+
+0:16:01.9 --> 0:16:06.8
+They want the security of a decentralized system with the control of a centralized one.
+
+0:16:07.2 --> 0:16:13.2
+The desire is the best of both worlds, but what they end up getting is the worst of both worlds.
+
+0:16:13.5 --> 0:16:19.7
+You get the costs and the difficulty of a decentralized system with the failure modes of a centralized one.
+
+0:16:20.5 --> 0:16:25.4
+Blockchain is used way too much as a buzzword to sell a lot of useless snake oil.
+
+0:16:25.4 --> 0:16:30.8
+The faster we get rid of the hype, the better off long-term we'll all be.
+
+0:16:35.2 --> 0:16:39.7
+And that was Why Blockchains Are Hard by Jimmy Song.
+
+0:16:41.6 --> 0:16:50.5
+This was, as I stated before, this was the article that he referenced while in the panel at Consensus 2018.
+
+0:16:52.0 --> 0:16:54.3
+He has some really good points
+
+0:16:54.3 --> 0:16:58.0
+And I've kind of gone back and forth on this issue
+
+0:16:59.0 --> 0:17:02.0
+Mostly just out of a hopium I guess you could say
+
+0:17:02.0 --> 0:17:04.0
+Like I'm interested in the ideas
+
+0:17:04.0 --> 0:17:07.3
+And a lot of things being rolled out on these altcoins and tokens
+
+0:17:07.3 --> 0:17:09.9
+But if you ask me to put money on it
+
+0:17:09.9 --> 0:17:12.9
+I'd be putting it on Jimmy Song's position
+
+0:17:13.5 --> 0:17:18.1
+I have not seen anything solidly convincing
+
+0:17:18.1 --> 0:17:23.3
+as far as an additional use case for Bitcoin
+
+0:17:23.3 --> 0:17:27.7
+that doesn't involve or that wouldn't be better
+
+0:17:27.7 --> 0:17:29.7
+just using the Bitcoin blockchain
+
+0:17:29.7 --> 0:17:32.6
+or using a centralized service.
+
+0:17:35.0 --> 0:17:38.6
+An example that I'm pretty sure I've used on the podcast
+
+0:17:40.2 --> 0:17:43.8
+is that trying to recreate,
+
+0:17:43.8 --> 0:17:51.0
+like make a new token with a slightly different you know proof of work algorithm and tweaking
+
+0:17:51.0 --> 0:17:58.0
+all these little things just to just to have a platform to build different smart contracts on
+
+0:17:58.0 --> 0:18:07.0
+or maybe make them a little bit more versatile um is akin in my mind it's analogous to trying to
+
+0:18:07.0 --> 0:18:12.3
+design a new car and just doing like minor tweaks you know you just have like a new
+
+0:18:12.3 --> 0:18:22.6
+Kia Sorento or something, and instead of purposefully making it incompatible with all
+
+0:18:22.6 --> 0:18:27.6
+of the infrastructure that's already there, making it so you can't drive it on current roads,
+
+0:18:27.7 --> 0:18:32.1
+that you can't fill it at current gas stations, and you can't go to a current mechanic,
+
+0:18:32.3 --> 0:18:38.0
+that we have to start all this over. We have to all run up our own nodes for this, run up
+
+0:18:38.0 --> 0:18:45.8
+sorrento nodes and build new roads specifically for the sorrento and then build sorrento gas
+
+0:18:45.8 --> 0:18:54.4
+stations like it's a nightmare and forces incompatibility when if all you're looking for
+
+0:18:54.4 --> 0:19:01.0
+is the immutable immutability and decentralization if you're looking for the security that
+
+0:19:01.0 --> 0:19:08.1
+the decentralized blockchain can offer you well then why don't you just keep a private
+
+0:19:08.1 --> 0:19:15.7
+centralized blockchain which i don't dismiss the fact that that might be easier data management
+
+0:19:15.7 --> 0:19:23.0
+on the back end like if you're looking to like let's say health care records or um a supply
+
+0:19:23.0 --> 0:19:30.1
+chain or something like that company i don't with the with the state of it in some of these
+
+0:19:30.1 --> 0:19:36.7
+industries it could probably be a very good thing for them to have a blockchain but it doesn't make
+
+0:19:36.7 --> 0:19:44.1
+any sense for it to be an open or attempt at a decentralized blockchain so why if you're just
+
+0:19:44.1 --> 0:19:48.0
+trying to make it so that you can look up the information a little bit better why not just keep
+
+0:19:48.0 --> 0:19:55.1
+your own private blockchain and then put hashes of the blocks in the bitcoin blockchain you just
+
+0:19:55.1 --> 0:20:02.8
+in one transaction every 10 blocks or hell one a day and you've quote unquote settled and secured
+
+0:20:02.8 --> 0:20:08.1
+that information for the entire day and it doesn't have to be open it doesn't have to be a global
+
+0:20:08.1 --> 0:20:14.0
+open network for anybody to look at because you might not want that and you don't have to deal
+
+0:20:14.0 --> 0:20:22.4
+with ddos attacks or flooding the network with transactions or become a custodian of like you
+
+0:20:22.4 --> 0:20:27.5
+Hire a bunch of developers for your own transaction formats and to design your own smart contracts
+
+0:20:27.5 --> 0:20:31.9
+and make sure you've got all your economic incentives in line and manage the network
+
+0:20:31.9 --> 0:20:33.4
+and make sure nodes don't go down.
+
+0:20:33.6 --> 0:20:41.1
+It's like doing, it's literally, it's like trying to rebuild a gas station and roads and mechanics
+
+0:20:41.1 --> 0:20:50.1
+and teach a whole new class of mechanical engineering just to get somebody from point A to point B
+
+0:20:50.1 --> 0:20:53.0
+when all you need is a car that works on the roads
+
+0:20:53.0 --> 0:20:53.9
+that are already there.
+
+0:20:56.0 --> 0:20:59.8
+So I really kind of have to side pretty strongly
+
+0:20:59.8 --> 0:21:04.0
+with Jimmy Song here that if you really break it down
+
+0:21:04.0 --> 0:21:06.0
+and you really make me commit one way or the other,
+
+0:21:06.2 --> 0:21:07.4
+I'm a Bitcoin maximalist.
+
+0:21:08.1 --> 0:21:13.7
+And it's not because I'm religious for Bitcoin.
+
+0:21:13.7 --> 0:21:17.0
+Like if something else comes along and beats it
+
+0:21:17.0 --> 0:21:18.9
+or finds a use case,
+
+0:21:18.9 --> 0:21:22.0
+I'm actually all for it, I'm really excited about it
+
+0:21:22.0 --> 0:21:25.0
+That's why I stay on top of the industry
+
+0:21:25.0 --> 0:21:27.0
+And I want to learn about all this stuff
+
+0:21:27.0 --> 0:21:28.6
+And I still read about all this crap
+
+0:21:28.6 --> 0:21:32.0
+Even though I think a lot of it is in fact that, crap
+
+0:21:34.2 --> 0:21:37.2
+So I'm completely open to being wrong
+
+0:21:37.9 --> 0:21:38.4
+Absolutely
+
+0:21:39.4 --> 0:21:41.0
+But I just don't think I am
+
+0:21:41.0 --> 0:21:44.1
+I still have not seen anything convincing
+
+0:21:44.1 --> 0:21:47.0
+And Jimmy Song's got some really great points
+
+0:21:47.0 --> 0:21:48.6
+That kind of hit it home
+
+0:21:48.6 --> 0:21:57.2
+is that it's like an industry that's just desperately in need of IT infrastructure upgrades.
+
+0:21:57.5 --> 0:22:03.3
+And so blockchain is the way to finally sell it because they haven't done it for 30 or 40 years.
+
+0:22:03.3 --> 0:22:08.9
+And now they see this huge competitor in this thing that could be valuable.
+
+0:22:10.2 --> 0:22:13.5
+And so they're like, all right, well, what's the piece that's important?
+
+0:22:13.5 --> 0:22:23.4
+It's so reminiscent of Xerox trying to create their own TCP IP and their own protocols to make their own proprietary internet, which the government did.
+
+0:22:23.6 --> 0:22:31.9
+The government even tried to subsidize and push for a proprietary version that you literally had to rent use of.
+
+0:22:32.2 --> 0:22:35.4
+You had to pay royalty to use their protocol.
+
+0:22:35.8 --> 0:22:37.8
+I think IBM did that too.
+
+0:22:37.8 --> 0:22:45.2
+There were so many of those that were trying to do that very thing during the early days of the internet.
+
+0:22:45.4 --> 0:22:50.2
+This is not an old, this is not a new development.
+
+0:22:50.4 --> 0:22:56.8
+This is par for the course for new technology and going back for a very long time.
+
+0:22:59.0 --> 0:23:05.9
+But I do not dismiss the idea that a centralized blockchain isn't useful.
+
+0:23:07.8 --> 0:23:14.6
+Again, particularly if you can peg it or hash it into the Bitcoin blockchain
+
+0:23:14.6 --> 0:23:21.6
+and pair off of its security because then you gain that immutability
+
+0:23:21.6 --> 0:23:24.1
+and it costs you a transaction a day.
+
+0:23:26.4 --> 0:23:32.4
+And not only that, if you're looking up receipts or records for a supply chain
+
+0:23:32.4 --> 0:23:34.2
+or trying to figure out where things are going,
+
+0:23:34.2 --> 0:23:40.7
+you can give exclusive permission to access to your business partners which makes perfect sense
+
+0:23:40.7 --> 0:23:45.9
+because you only want your business partners to be involved anyway you're already partnering with
+
+0:23:45.9 --> 0:23:52.2
+them as a business so you give them a key to be able to access the chain or update the chain as
+
+0:23:52.2 --> 0:23:56.1
+they go like they're already on your accounting books like they're they're already doing business
+
+0:23:56.1 --> 0:24:06.0
+with you so just give them access for uh or give them a specific part ownership um to change the
+
+0:24:06.0 --> 0:24:12.2
+data on the private blockchain in association with whatever piece of the production line they're
+
+0:24:12.2 --> 0:24:19.0
+involved in i mean that seems pretty straightforward and if that is in fact a way for them to look up
+
+0:24:19.0 --> 0:24:28.0
+information and trace items and products all the way back to the beginning of their
+
+0:24:29.6 --> 0:24:38.4
+life cycle or production cycle, well, then great if that's useful, but why make it decentralized?
+
+0:24:39.8 --> 0:24:46.9
+If we agree the purpose of decentralization is its security, is that it's immutable,
+
+0:24:46.9 --> 0:24:51.4
+and trustless in that way,
+
+0:24:51.6 --> 0:24:53.7
+like whatever information is added to it
+
+0:24:53.7 --> 0:24:55.2
+cannot be altered later,
+
+0:24:56.2 --> 0:24:58.7
+if that's what you're going for,
+
+0:25:00.4 --> 0:25:03.1
+and let's say blockchain is useful,
+
+0:25:03.3 --> 0:25:04.2
+like I've said,
+
+0:25:04.3 --> 0:25:06.7
+for looking up information quickly
+
+0:25:06.7 --> 0:25:08.6
+or finding it in a database
+
+0:25:09.3 --> 0:25:11.9
+that is shared or updated
+
+0:25:11.9 --> 0:25:13.3
+among a group of people,
+
+0:25:14.5 --> 0:25:16.4
+whether it be business affiliates
+
+0:25:16.4 --> 0:25:19.0
+or community members or whatever.
+
+0:25:21.3 --> 0:25:24.4
+If that is the case and that's what you're going for,
+
+0:25:25.0 --> 0:25:27.9
+you can either A, run up your own nodes.
+
+0:25:28.2 --> 0:25:32.2
+You're going to have development slow down massively.
+
+0:25:32.9 --> 0:25:36.0
+Anytime that you upgrade or change something,
+
+0:25:36.0 --> 0:25:39.0
+it's going to be a monumental headache
+
+0:25:39.0 --> 0:25:43.1
+and you're going to open yourself up to having random people
+
+0:25:43.1 --> 0:25:45.1
+just running nodes on your network,
+
+0:25:45.1 --> 0:25:49.2
+needing to get their consensus,
+
+0:25:49.2 --> 0:25:51.6
+needing to have them decide
+
+0:25:51.6 --> 0:25:54.0
+whether or not you can upgrade the network
+
+0:25:54.0 --> 0:25:55.2
+that you're trying to use.
+
+0:25:56.1 --> 0:25:58.7
+You have to make sure incentive structures are right
+
+0:25:58.7 --> 0:26:00.6
+or you can just imbalance the thing
+
+0:26:00.6 --> 0:26:03.2
+and have it last for seven years
+
+0:26:03.2 --> 0:26:06.0
+until, let's say, the inflation rate or something.
+
+0:26:06.4 --> 0:26:08.5
+God forbid your economic model is wrong
+
+0:26:08.5 --> 0:26:09.9
+and then it collapses later
+
+0:26:09.9 --> 0:26:13.1
+or it becomes too big for anybody to actually manage
+
+0:26:13.1 --> 0:26:17.3
+and then you lose decentralization because it's just massive
+
+0:26:17.3 --> 0:26:19.2
+and now you're just the only one running a node.
+
+0:26:19.4 --> 0:26:22.5
+Well, what was the point of making it decentralized in the first place?
+
+0:26:22.9 --> 0:26:25.0
+Why not save yourself that headache?
+
+0:26:26.4 --> 0:26:32.3
+So you have to become an economist and maintenance is a nightmare
+
+0:26:33.4 --> 0:26:37.7
+and small, tiny little bugs that in maybe a private blockchain
+
+0:26:37.7 --> 0:26:42.0
+could be discovered and easily fixed
+
+0:26:42.0 --> 0:26:46.6
+or easily managed just on your own system.
+
+0:26:47.7 --> 0:26:49.4
+In the reverse scenario,
+
+0:26:49.5 --> 0:26:51.8
+when you're looking at a decentralized network,
+
+0:26:52.1 --> 0:26:55.6
+you're just, that tiny little bug can crash the entire system
+
+0:26:55.6 --> 0:26:57.6
+and anybody can take advantage of it.
+
+0:26:57.7 --> 0:26:59.1
+And again, you're limited.
+
+0:26:59.4 --> 0:27:01.8
+You have to have consensus from other people
+
+0:27:01.8 --> 0:27:03.6
+that have nothing to do with your business
+
+0:27:03.6 --> 0:27:06.9
+or your service that you're trying to provide
+
+0:27:06.9 --> 0:27:17.9
+needing their consensus to fix the bug um and like so all of this and there's still other
+
+0:27:17.9 --> 0:27:26.3
+stuff i mean scaling there's so many other problems so a massive cost a massive cost for
+
+0:27:26.3 --> 0:27:31.2
+all of this and all you're trying to get is immutability and the security of a decentralized
+
+0:27:31.2 --> 0:27:39.9
+blockchain, just hash it into a Bitcoin block. It costs you one transaction fee. Even if the
+
+0:27:39.9 --> 0:27:49.9
+fee's $300, that is a tiny cost in comparison to what we just went over. So that's kind of how I
+
+0:27:49.9 --> 0:27:58.4
+see it. Again, I'm very open to being wrong, and I'm still interested in what these projects are
+
+0:27:58.4 --> 0:28:06.0
+doing and i am not a bitcoin cultist i just don't see a solid
+
+0:28:07.9 --> 0:28:15.5
+design or engineering reason to recreate this thing over and over and over again to continue
+
+0:28:15.5 --> 0:28:21.6
+to sacrifice the security sacrifice the decentralization just an attempt to create a
+
+0:28:21.6 --> 0:28:27.5
+new token that could just as easily be a smart contract on a far more robust platform
+
+0:28:30.0 --> 0:28:35.6
+and simultaneously result in no overhead.
+
+0:28:36.4 --> 0:28:41.0
+You don't have to manage TCP IP or develop code for HTTP.
+
+0:28:41.5 --> 0:28:42.6
+You just run a website.
+
+0:28:45.8 --> 0:28:48.2
+So, yeah, that's what I got on that.
+
+0:28:48.8 --> 0:28:53.4
+I will read, Jimmy Song also actually had a tweet thread
+
+0:28:53.4 --> 0:28:55.6
+that he posted out because of this
+
+0:28:56.4 --> 0:29:03.5
+because it seems like he wants to clear up the details specifically about the bet,
+
+0:29:04.1 --> 0:29:13.7
+which is really important because it could very easily be a subjective opinion
+
+0:29:13.7 --> 0:29:19.7
+over whether or not there are five large blockchain companies
+
+0:29:19.7 --> 0:29:22.4
+and whether or not those blockchains are decentralized.
+
+0:29:23.2 --> 0:29:27.0
+there's a number of blockchains out there that claim they're decentralized and the community
+
+0:29:27.0 --> 0:29:30.9
+says they're decentralized but then when they want to hard fork and make a change
+
+0:29:30.9 --> 0:29:35.0
+they just update the software and they hard fork and everybody just
+
+0:29:35.0 --> 0:29:39.1
+follows and the other stuff just falls away or there's like six
+
+0:29:39.1 --> 0:29:41.8
+nodes that's not that's not decentralized you know
+
+0:29:42.7 --> 0:29:46.6
+so anyway his tweet thread I'll just go ahead and start this here
+
+0:29:48.6 --> 0:29:50.8
+again this is a thread by Jimmy Song
+
+0:29:51.5 --> 0:29:54.2
+So some thoughts on what went on today.
+
+0:29:54.5 --> 0:29:57.1
+First, as much as I complain about these conferences,
+
+0:29:57.4 --> 0:30:00.2
+it's really great to see people that I haven't seen in a while.
+
+0:30:00.5 --> 0:30:04.8
+The beauty of a big conference like this is that you can go hang out with people you want to hang out with.
+
+0:30:05.6 --> 0:30:09.6
+I really wish consensus was a bit better organized, though,
+
+0:30:09.8 --> 0:30:12.5
+as the wait in line was just absolutely insane.
+
+0:30:12.8 --> 0:30:16.1
+So many people ended up waiting for over an hour to get their badge.
+
+0:30:16.2 --> 0:30:18.1
+They desperately needed more staff.
+
+0:30:18.9 --> 0:30:24.1
+I enjoyed my interviews with Coindesk and Cheddar, but I'm sure the big one was the one on stage.
+
+0:30:24.4 --> 0:30:29.4
+I've spoken at conferences before, but the reaction to this one was pretty dramatic and more than I expected.
+
+0:30:30.8 --> 0:30:38.0
+The thing I said that got everything started was just the frustration with vague decks that have very little technical detail.
+
+0:30:38.6 --> 0:30:45.0
+Granted, you have a general audience, but come on, you have to provide a bit more detail than, quote, we'll fix everything.
+
+0:30:45.8 --> 0:30:48.0
+What I said wasn't anything special.
+
+0:30:48.0 --> 0:30:51.5
+I verbalized what probably a large amount of people in the audience were thinking,
+
+0:30:51.6 --> 0:30:54.5
+and much of the reaction in the room was indicating that they, too,
+
+0:30:54.8 --> 0:30:57.0
+didn't get anything of substance from the presentation.
+
+0:30:57.9 --> 0:30:59.8
+But because so many people are new,
+
+0:31:00.0 --> 0:31:03.5
+or because they're not confident in their assessment of what was just shown,
+
+0:31:03.8 --> 0:31:05.2
+they think they're missing something,
+
+0:31:05.4 --> 0:31:08.8
+and so they politely clap and ignore the nagging doubts in their mind.
+
+0:31:09.6 --> 0:31:13.9
+Giving voice to something that you know is true often results in shock and laughter.
+
+0:31:13.9 --> 0:31:18.9
+That's what I saw. The entire crowd has been eating non-stop stories about how everything
+
+0:31:18.9 --> 0:31:23.3
+was going to change for the better because of the new tech, usually sponsored by a panelist.
+
+0:31:24.4 --> 0:31:28.7
+Anyway, I definitely wore the black hat today to voice my doubts about this tech.
+
+0:31:28.9 --> 0:31:34.2
+I want to thank Ethereum Joseph and Amber Baldette for being good sports about this.
+
+0:31:34.3 --> 0:31:39.2
+That's Joe Lubin, who was on stage with him. I've already seen two articles on our panel,
+
+0:31:39.2 --> 0:31:40.7
+and I'm sure there will be more.
+
+0:31:41.1 --> 0:31:44.4
+Regarding my bet with Joe, I'll have to think about this,
+
+0:31:44.5 --> 0:31:46.6
+but the thing he said right before he said,
+
+0:31:46.8 --> 0:31:49.6
+quote, I'll bet you any amount of Bitcoin that you're wrong,
+
+0:31:49.8 --> 0:31:53.5
+is, quote, assuming we can come up with a good standard,
+
+0:31:53.7 --> 0:31:54.7
+or something like that.
+
+0:31:55.2 --> 0:31:58.5
+He realizes, just as I do, that there's no easy way to measure
+
+0:31:58.5 --> 0:32:01.0
+if a blockchain project actually has users,
+
+0:32:01.4 --> 0:32:04.2
+especially a measurement that's not easily gameable.
+
+0:32:04.7 --> 0:32:07.2
+Any suggestions on a good objective metric
+
+0:32:07.2 --> 0:32:13.0
+that fairly measures whether a non-money blockchain project gets traction would be great.
+
+0:32:13.3 --> 0:32:17.2
+In the meantime, I had a great time, and regardless of how the bet goes,
+
+0:32:17.4 --> 0:32:20.7
+I would love to do a panel in 2023 with Joe Lubin.
+
+0:32:23.2 --> 0:32:24.8
+So, there you have it.
+
+0:32:24.8 --> 0:32:30.9
+That's the full-on introduction to the panel discussion and the bet,
+
+0:32:30.9 --> 0:32:46.0
+And then his article on blockchain and why he is A, a Bitcoin maximalist, and B, very, very skeptical of all these other blockchain-is-going-to-solve-everything is going to solve everything issues or projects.
+
+0:32:47.3 --> 0:32:49.2
+And I'm kind of right there with him.
+
+0:32:49.8 --> 0:32:52.8
+I'm far more open, I think, than he is about it.
+
+0:32:52.9 --> 0:32:54.9
+And I want to get excited.
+
+0:32:56.0 --> 0:33:03.3
+but it's also really really good to temper that excitement with some with some tough love i guess
+
+0:33:03.3 --> 0:33:11.5
+you could say with that i think we can go ahead and end this episode don't forget to follow me
+
+0:33:11.5 --> 0:33:17.2
+on twitter if you want to keep up with these and uh keep hearing all the great content that's out
+
+0:33:17.2 --> 0:33:23.3
+there in the crypto economy space uh on twitter i am at the crypto economy and medium as well
+
+0:33:23.3 --> 0:33:27.9
+and of course subscribe to the podcast on iTunes as well
+
+0:33:27.9 --> 0:33:31.9
+and share it with all your friends in the crypto space
+
+0:33:32.9 --> 0:33:35.5
+you've been listening to the Crypto Economy Podcast
+
+0:33:35.5 --> 0:33:37.6
+and I will catch you guys next time
+
+0:33:37.6 --> 0:33:38.9
+take it easy

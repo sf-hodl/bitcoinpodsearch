@@ -1,0 +1,1169 @@
+0:00:05.6 --> 0:00:09.3
+don't have enough time to sit down and read all the best Bitcoin articles
+
+0:00:09.3 --> 0:00:14.8
+well let us read them for you this is a crypto economy quick read
+
+0:00:28.1 --> 0:00:35.2
+all right guys welcome back to another crypto economy quick read um i'm gonna do something a
+
+0:00:35.2 --> 0:00:41.3
+little bit different uh with this episode and i i swear like i will get to the ethereum stuff
+
+0:00:41.3 --> 0:00:43.3
+because there's a whole lot going on there.
+
+0:00:43.7 --> 0:00:48.3
+I'm actually having a bit of a hard time trying to find an article that sums it all up.
+
+0:00:48.3 --> 0:00:55.0
+So I've been arguing with myself about should I just do two articles back-to-back in one episode to cover everything
+
+0:00:55.0 --> 0:01:00.3
+because there's Casper is basically available for public, I think, now.
+
+0:01:01.7 --> 0:01:03.9
+And there's a bunch of governance issues.
+
+0:01:03.9 --> 0:01:06.8
+They're talking about the inflation tale, everything.
+
+0:01:07.0 --> 0:01:08.8
+So there's a bunch of big stuff going on.
+
+0:01:08.8 --> 0:01:15.6
+In fact, if you have any suggestions or you see a Medium post or something that hits that topic incredibly thoroughly,
+
+0:01:16.3 --> 0:01:18.6
+ooh, I would love it. Please send it to me.
+
+0:01:18.9 --> 0:01:21.5
+But today we're not going to hit that yet.
+
+0:01:22.2 --> 0:01:25.8
+I'm going to flesh that out a little bit before I find the best option.
+
+0:01:27.2 --> 0:01:36.7
+Today, since Nick Szabo's blog post yesterday, very long but incredibly just full of information,
+
+0:01:36.7 --> 0:01:43.2
+is specifically talking about the trade-off that Bitcoin makes
+
+0:01:43.2 --> 0:01:50.2
+to the huge cost and loss of computational efficiency
+
+0:01:50.2 --> 0:01:56.2
+specifically to create a system of censorship resistance and independence,
+
+0:01:57.3 --> 0:02:02.8
+a decentralized system with no third parties and no trusted gatekeepers.
+
+0:02:04.3 --> 0:02:12.0
+that is obviously very relevant to the bitcoin and bcash debate and i don't mean any insult or
+
+0:02:12.0 --> 0:02:18.9
+anything with bcash in audio it just saying bitcoin and then bitcoin cash in the same
+
+0:02:18.9 --> 0:02:24.1
+sentences over and over again is a too many syllables and b confusing so i'm going to call
+
+0:02:24.1 --> 0:02:30.4
+it bcash i'm sorry extended olive branch i'm not trying to call you an idiot with that this is a
+
+0:02:30.4 --> 0:02:40.0
+Twitter thread by Giacomo Zucco, who does in fact call Bcashers stupid. And so I don't, he's
+
+0:02:40.0 --> 0:02:47.7
+absolutely unapologetic, but he's got some really great points. And I think even if you're a big
+
+0:02:47.7 --> 0:02:54.4
+blocker or you're a Bcash supporter, take a deep breath. I know it's going to trigger you and you
+
+0:02:54.4 --> 0:03:00.1
+probably are already antsed up because of what I've said. And I don't, again, I don't mean any
+
+0:03:00.1 --> 0:03:06.2
+offense. I don't care what project succeeds. I am totally on board with the intent. Well,
+
+0:03:06.3 --> 0:03:13.4
+the spoken intent of the Bcash project. And I just think they've made terrible engineering
+
+0:03:13.4 --> 0:03:20.5
+decisions toward that goal. But Giacomo Zucco comes in. This is a thread that started with
+
+0:03:20.5 --> 0:03:27.0
+Vin Armani, and it was all about Craig Wright's getting patents on a ton of different blockchain
+
+0:03:27.0 --> 0:03:30.7
+and quote-unquote Bitcoin-related technology.
+
+0:03:32.5 --> 0:03:36.4
+And Giacomo basically insults a couple of people
+
+0:03:36.4 --> 0:03:38.7
+and says, oh, you're pro-government kind of thing.
+
+0:03:38.9 --> 0:03:40.5
+And there's a little bit of back and forth.
+
+0:03:40.7 --> 0:03:43.4
+Then Chris Passia comes in and says,
+
+0:03:44.3 --> 0:03:46.9
+very disappointing to see this behavior from you.
+
+0:03:47.1 --> 0:03:51.2
+The vast majority of us working on BCH are indeed old-school anarchists.
+
+0:03:51.7 --> 0:03:54.4
+We all vehemently oppose patents,
+
+0:03:54.4 --> 0:03:59.1
+and we're putting in the hard work necessary to make sure BCH stays decentralized.
+
+0:03:59.5 --> 0:04:03.1
+And your response is basically to accuse all of us of lying
+
+0:04:03.1 --> 0:04:08.2
+and not actually believing what we've said that we've believed in for years now.
+
+0:04:09.0 --> 0:04:12.2
+And Giacomo responded, no, that's not unfair.
+
+0:04:12.2 --> 0:04:15.6
+I don't accuse all of you of being liars, only the leaders.
+
+0:04:15.8 --> 0:04:17.4
+Many of you are just stupid.
+
+0:04:18.1 --> 0:04:23.8
+Now, I've said he is unapologetic, but he's got some excellent points
+
+0:04:23.8 --> 0:04:26.7
+that I think really hit home this argument,
+
+0:04:27.0 --> 0:04:31.9
+and he does call people or ideas stupid numerous times.
+
+0:04:33.4 --> 0:04:35.3
+Just listen to his argument.
+
+0:04:35.3 --> 0:04:37.0
+He is not somebody to be dismissed,
+
+0:04:37.1 --> 0:04:39.6
+and you should not question his motives.
+
+0:04:39.7 --> 0:04:41.0
+He's not bought by the banks.
+
+0:04:41.3 --> 0:04:45.1
+Giacomo is one of the most committed people,
+
+0:04:45.3 --> 0:04:47.3
+but he's also very opinionated.
+
+0:04:47.5 --> 0:04:51.4
+So let's go ahead and dig into his thread,
+
+0:04:51.4 --> 0:04:53.9
+And it starts with, Chris Passier responding,
+
+0:04:54.5 --> 0:04:59.4
+I'd be happy to have a discussion about what specifically you think makes me stupid.
+
+0:05:00.3 --> 0:05:02.6
+And the thread follows from there.
+
+0:05:05.5 --> 0:05:07.3
+Okay, here I am.
+
+0:05:07.6 --> 0:05:09.6
+I'll write down some bullet points.
+
+0:05:09.8 --> 0:05:12.0
+This isn't a rebuttal of your article.
+
+0:05:12.0 --> 0:05:14.3
+No time for that, at least not now.
+
+0:05:14.4 --> 0:05:18.9
+It's just my own list of arguments about what specifically I think makes you
+
+0:05:18.9 --> 0:05:23.2
+and every other B-cacher who isn't intentionally malicious, stupid.
+
+0:05:24.6 --> 0:05:29.6
+1. Bitcoin is one of the greatest financial opportunities in human history.
+
+0:05:29.6 --> 0:05:34.7
+If anyone is interested in wealth and misses it or f***s up with it, qualifies as stupid.
+
+0:05:35.0 --> 0:05:38.7
+I get from your other tweets that you're not interested in wealth.
+
+0:05:38.9 --> 0:05:43.4
+I am, so at least this point doesn't really concern you.
+
+0:05:44.1 --> 0:05:50.3
+2. Bitcoin is one of the greatest opportunities for the advancement of personal freedom in human history.
+
+0:05:50.5 --> 0:05:56.0
+I think whoever qualifies as a, quote, libertarian in the Anglo-Saxon free market tradition,
+
+0:05:56.3 --> 0:06:01.9
+I guess this is the case for you, and misses it, f***s up with it, qualifies as stupid.
+
+0:06:03.0 --> 0:06:08.2
+3. When I say misses it, f***s up with it, as I did in 1 and 2,
+
+0:06:08.2 --> 0:06:16.7
+I mean in a crescendo of stupidity, privately dismissing it, publicly dismissing it, advising
+
+0:06:16.7 --> 0:06:23.0
+others to do the same, publicly and actively attacking it, going down in history as an
+
+0:06:23.0 --> 0:06:26.2
+enemy of Bitcoin, the zenith of stupidity.
+
+0:06:27.4 --> 0:06:28.2
+4.
+
+0:06:28.5 --> 0:06:30.6
+Bitcoin is a complex topic.
+
+0:06:30.7 --> 0:06:36.6
+I don't think who don't understand it fully qualifies as stupid just for that, but who,
+
+0:06:36.6 --> 0:06:41.9
+without understanding it, and voices very strong controversial opinions about it,
+
+0:06:42.1 --> 0:06:47.6
+taking extreme stances under the effect of his own cognitive dissonance, does qualify.
+
+0:06:49.2 --> 0:06:57.8
+5. Since Bitcoin is complex, reference number 4, I don't think everybody should or could come to
+
+0:06:57.8 --> 0:07:04.1
+understand it deeply, subtle trade-offs included, but I think everybody who isn't stupid can easily
+
+0:07:04.1 --> 0:07:11.1
+use basic heuristics to distinguish and compare other people's expertise, skills, integrity,
+
+0:07:11.1 --> 0:07:11.9
+and honesty.
+
+0:07:13.2 --> 0:07:19.8
+Thus, even without discussing his ability to master this complex topic directly, whoever
+
+0:07:19.8 --> 0:07:26.1
+systematically, continuously, and exclusively conflates experts with solid arguments, with
+
+0:07:26.1 --> 0:07:33.1
+obvious blatant scammers, fraudsters, conmen, manipulators, and compromised or bad, fully
+
+0:07:33.1 --> 0:07:41.3
+qualifies as stupid. Six, slight change of topic. It will make sense later on. I think I understand
+
+0:07:41.3 --> 0:07:48.7
+Bitcoin enough to say it's very likely an unrepeatable experiment. Altcoins, even if they
+
+0:07:48.7 --> 0:07:54.8
+weren't the scammy, clumsy, useless, inferior Bitcoin clones they all are, are inherently stupid
+
+0:07:54.8 --> 0:08:03.3
+because. First, their success would undermine the only thing that makes the digital gold scarcity
+
+0:08:03.3 --> 0:08:11.4
+value proposition possible, a focal point around the original issuance. Second, they can't replicate
+
+0:08:11.4 --> 0:08:18.4
+Bitcoin's immaculate conception, quote-unquote. They're compromised since day zero by definition.
+
+0:08:19.2 --> 0:08:30.4
+So I think that, while the Bitcoin experiment could very well still fail, even if I think and hope with all my heart that it will succeed, altcoins couldn't possibly win.
+
+0:08:30.6 --> 0:08:37.8
+I think it's very stupid to bet on the altcoin takeover, or even worse, on the multi-coin coexistence scenarios.
+
+0:08:39.4 --> 0:08:42.1
+7. Another slight change of topic.
+
+0:08:42.1 --> 0:09:01.1
+It's obvious to me that there is a fundamental problem with a global state network designed in such a way that it will forever require every single node to get and process every single past and present state change.
+
+0:09:01.5 --> 0:09:04.5
+I think only a stupid person would disagree.
+
+0:09:05.2 --> 0:09:09.5
+Luckily, I don't think Bitcoin as a whole is doomed to be such a system,
+
+0:09:09.8 --> 0:09:12.4
+even if we could say it has been for a while.
+
+0:09:12.8 --> 0:09:18.3
+There are several techniques, some already imagined by Satoshi and even by his predecessors,
+
+0:09:18.5 --> 0:09:21.6
+that could at least mitigate this obvious inherent problem.
+
+0:09:23.3 --> 0:09:26.4
+These are each bullet points, so we'll just go one by one.
+
+0:09:27.0 --> 0:09:31.9
+So first, trusted third parties for little or fast transactions
+
+0:09:31.9 --> 0:09:36.8
+where counterparty risk is minimized away and then on-chain settlement, proposed by Finney.
+
+0:09:37.8 --> 0:09:43.4
+Trustless in-sequence-based payment channels and on-chain settlement, proposed by Satoshi.
+
+0:09:44.6 --> 0:09:51.5
+Few big master nodes enabling trustless SPV via fraud proofs, proposed by Satoshi.
+
+0:09:52.3 --> 0:09:57.0
+Trustless sharding, nodes get or verify only some relevant information,
+
+0:09:57.0 --> 0:10:02.4
+ignoring other parts of the global state, proposed by Todd, Maxwell, and others.
+
+0:10:03.6 --> 0:10:07.8
+Trustless pruning, nodes get or verify only recent information,
+
+0:10:08.0 --> 0:10:12.8
+discarding all the old information eventually, another one by Todd, Maxwell, and others.
+
+0:10:13.6 --> 0:10:18.5
+But unfortunately, not all these theoretical techniques turn out to work in practice.
+
+0:10:19.0 --> 0:10:22.6
+First, trusted third parties turned out to be a systemic risk.
+
+0:10:23.4 --> 0:10:28.1
+In-sequence channels' idea was broken, and we had to wait years for it to be fixed,
+
+0:10:28.4 --> 0:10:33.0
+Segwit and Lightning channels, and then improved, Lightning trustless onion routing.
+
+0:10:34.4 --> 0:10:40.0
+Satoshi's fraud proofs turned out to be unfeasible, making SPV basically trust-based,
+
+0:10:40.2 --> 0:10:44.3
+and the few big masternodes model easy to censor or attack.
+
+0:10:45.3 --> 0:10:51.8
+Trustless sharding, aka sidechains, while being sold as a buzzword by Ethereum scammers,
+
+0:10:51.8 --> 0:10:54.2
+is still a difficult, unproved topic.
+
+0:10:55.5 --> 0:10:58.5
+Trustless pruning turned out to be unfeasible as well,
+
+0:10:58.6 --> 0:11:02.9
+leaving syncing nodes with the need to get and verify all the past information
+
+0:11:02.9 --> 0:11:06.6
+and to discard it only after sync to save space.
+
+0:11:06.8 --> 0:11:10.8
+It takes a stupid person to think that difficult problems are magically solved
+
+0:11:10.8 --> 0:11:12.5
+just by some smart idea.
+
+0:11:13.5 --> 0:11:17.9
+8. I think I know Bitcoin enough to say that
+
+0:11:17.9 --> 0:11:21.3
+as long as the aforementioned fundamental problem, number 7,
+
+0:11:21.3 --> 0:11:27.2
+still exists, thus excluding future advancement and current off-chain second layers finally in
+
+0:11:27.2 --> 0:11:33.1
+production, there's a difficult trade-off between easy validation and easy transactions.
+
+0:11:34.1 --> 0:11:40.9
+A hypothetical blockchain with 200 kilobyte blocks every four hours would be cheap and fast
+
+0:11:40.9 --> 0:11:46.6
+to validate. We'd run full nodes on our mobiles. Orphan rate would be low and mining would be
+
+0:11:46.6 --> 0:11:52.5
+decentralized. But only a few use cases, big slow settlements would fit on-chain,
+
+0:11:52.8 --> 0:11:59.8
+forcing everything else off-chain. A hypothetical blockchain with 10 gigabyte blocks every two
+
+0:11:59.8 --> 0:12:06.9
+seconds would be trivially cheap and fast to use directly for every use case, including the most
+
+0:12:06.9 --> 0:12:12.8
+stupid ones. But it would be too expensive and slow to validate for anybody, centralizing Bitcoin
+
+0:12:12.8 --> 0:12:21.3
+completely. There's a spectrum in between. 9. While I can accept different opinions about this
+
+0:12:21.3 --> 0:12:28.1
+without necessarily considering stupid who would make the opposite point, I think there's solid
+
+0:12:28.1 --> 0:12:35.6
+arguments hinting at the fact that Bitcoin as is could be too much shifted into the easy-to-transact
+
+0:12:35.6 --> 0:12:43.1
+extreme of that spectrum. Number eight, just empirically, a lot of people are transacting
+
+0:12:43.1 --> 0:12:48.2
+on-chain, even for very stupid use cases where you don't need censorship resistance at all,
+
+0:12:48.4 --> 0:12:54.0
+while very few people run validating nodes, most relying on centralized third parties that could
+
+0:12:54.0 --> 0:13:01.7
+be easily compromised, corrupted, or censored. Ten, while maybe debatable, the above argument
+
+0:13:01.7 --> 0:13:07.8
+for Bitcoin being as is, actually too much transaction friendly as opposed to validation
+
+0:13:07.8 --> 0:13:13.6
+friendly, should be already pretty concerning in the current context that we should or could
+
+0:13:13.6 --> 0:13:19.0
+consider a best case scenario. Like internet infrastructure is not likely to be partitioned
+
+0:13:19.0 --> 0:13:25.7
+in the next months because of global wars, hopefully. Bitcoin mining isn't yet illegal in
+
+0:13:25.7 --> 0:13:32.3
+China, and Bitcoin users can sink even without using Tor because Bitcoin is not yet fought so
+
+0:13:32.3 --> 0:13:39.4
+hard by governments, etc. But Bitcoin should be able to survive and remain censorship resistant
+
+0:13:39.4 --> 0:13:46.0
+in the worst case scenario. The same could be said about orphan rate and mining centralization,
+
+0:13:46.3 --> 0:13:53.4
+arguably too high since years in an overall good case scenario. What could it become in the worst
+
+0:13:53.4 --> 0:14:01.0
+case one. Eleven, even if my assessment about the position of Bitcoin as is in that trade-off,
+
+0:14:01.2 --> 0:14:06.9
+number nine, was wrong, I really think it isn't, I guess it takes a special kind of stupid to
+
+0:14:06.9 --> 0:14:12.6
+ignore the fact that the different failure modes at the two extremes are actually not symmetrical
+
+0:14:12.6 --> 0:14:20.2
+at all. While in the quote crippled extreme, there will always be use cases that will pay
+
+0:14:20.2 --> 0:14:26.5
+or weight enough to be mined, but by definition, there are no ways to survive government censorship
+
+0:14:26.5 --> 0:14:34.3
+in the quote centralized extreme. Given Bitcoin's goals, it's very stupid not to be conservative
+
+0:14:34.3 --> 0:14:40.9
+about this. 12. Regardless of the kind of update or change that we're talking about,
+
+0:14:41.1 --> 0:14:46.9
+even if it was super safe from a validation cost mining centralization point of view,
+
+0:14:46.9 --> 0:14:55.4
+every possible change of rules, good or bad, is in itself an attack surface that could be used
+
+0:14:55.4 --> 0:14:57.9
+to corrupt or attack the project.
+
+0:14:58.4 --> 0:15:03.2
+This would be true also for changes that I personally approve, like Segwit.
+
+0:15:03.3 --> 0:15:10.7
+I elaborated further about this very topic in my old Split article, but it seems to have been taken down by Crypto Insider.
+
+0:15:11.1 --> 0:15:13.0
+I don't know why. Ping Crypto Insider.
+
+0:15:14.4 --> 0:15:21.5
+13. Arguments against contentious on-chain scale increases, numbers 9, 10, 11, and 12,
+
+0:15:21.8 --> 0:15:27.2
+are reinforced by the fact that while for things as fungibility and decentralization,
+
+0:15:27.5 --> 0:15:34.4
+it's a race against time. For throughput increases, there is all the time in the world.
+
+0:15:34.6 --> 0:15:42.0
+There's no rush by definition. Many said that we should rush to avoid that altcoins will take over,
+
+0:15:42.0 --> 0:15:47.0
+But this is just logical nonsense. Either my argument about altcoins, referencing number six,
+
+0:15:47.2 --> 0:15:53.8
+is true or it's false. If it's true, then altcoins cannot take over because they can't possibly
+
+0:15:53.8 --> 0:15:59.9
+deliver what Bitcoin can deliver. If it's false, well then fine. What's the problem in getting
+
+0:15:59.9 --> 0:16:04.1
+financial freedom with one or more altcoins? Especially if we're here for the ideological
+
+0:16:04.1 --> 0:16:10.0
+goal, referencing number two, and not for the financial one, referencing number one. But even
+
+0:16:10.0 --> 0:16:17.0
+in that case, we can just dump some Bitcoin to buy the winner alts. Win-win. If that argument
+
+0:16:17.0 --> 0:16:22.1
+is false, there's no need to change Bitcoin in a contentious or dangerous way. We can just wait
+
+0:16:22.1 --> 0:16:29.3
+for the quote, better altcoins. Lol. On the other hand, if that argument is true and we do compromise
+
+0:16:29.3 --> 0:16:38.3
+Bitcoin's security, even just a little, we screwed up our only chance. 14. Even if I was wrong about
+
+0:16:38.3 --> 0:16:43.2
+the current state of Bitcoin in number nine? The simple fact that there isn't or cannot be
+
+0:16:43.2 --> 0:16:50.4
+any rush, reference number 13, makes obvious the choice to prioritize, study, development,
+
+0:16:50.5 --> 0:16:57.5
+and adoption of long-term sustainable solutions off-chain instead of kicking the can down the
+
+0:16:57.5 --> 0:17:03.9
+road. 15. Now I'd like to get back to a more general topic. I honestly think it's a clear
+
+0:17:03.9 --> 0:17:10.2
+sign of stupidity to fall for the old, typical, standard, obvious trick of populist conspiracy
+
+0:17:10.2 --> 0:17:15.5
+theories. These theories are all very similar, and they all basically go like this.
+
+0:17:16.7 --> 0:17:22.0
+Quote, the world would be perfect. Everything would come for free, without any scarcity,
+
+0:17:22.2 --> 0:17:29.1
+any sacrifice, or any trade-offs, if not for an evil minority who creates artificial scarcity
+
+0:17:29.1 --> 0:17:35.6
+and trade-offs. All to get some power over us with extremely complex and not well-defined
+
+0:17:37.5 --> 0:17:42.4
+machinations." I think only stupid people fall for this kind of cheap rhetoric, but don't get
+
+0:17:42.4 --> 0:17:47.1
+me wrong, that's a lot of people. Most persons are more stupid than the average person, and the
+
+0:17:47.1 --> 0:17:52.4
+average person is indeed very stupid. That's why populist myths are widely used by politicians.
+
+0:17:53.2 --> 0:17:58.0
+16. While populist conspiracy theories are stupid in and of themselves,
+
+0:17:58.7 --> 0:18:06.8
+the particular one used in the Bitcoin scalability circus is an astonishingly idiotic variation around the basic plot.
+
+0:18:07.0 --> 0:18:11.4
+I really think only very stupid people could fall for something like this.
+
+0:18:11.6 --> 0:18:12.9
+Reference number 5.
+
+0:18:13.8 --> 0:18:18.8
+In this case, the explanation of the conspiracy is more cumbersome than usual.
+
+0:18:18.8 --> 0:18:25.1
+To begin with, basically all the cypherpunks that pioneered the discovery of Bitcoin, Adam
+
+0:18:25.1 --> 0:18:33.7
+Back, Nick Zaba, Peter Todd, Hal Finney, inexplicably do agree on the existence of the quote artificial
+
+0:18:33.7 --> 0:18:35.7
+trade-off in scarcity.
+
+0:18:36.3 --> 0:18:36.8
+Weird.
+
+0:18:37.3 --> 0:18:43.5
+Then some of those pioneers are even recruited by the usual conspiracy villains, Bilderberg,
+
+0:18:43.7 --> 0:18:48.8
+Rothschild, whatever, to create a company, Blockstream, committed to destroy Bitcoin,
+
+0:18:48.8 --> 0:18:54.4
+Bitcoin through conservation and promotion of the, quote, artificial, fake limitations and
+
+0:18:54.4 --> 0:19:01.2
+trade-offs. Wow, much evil. There isn't a very clear explanation of the exact motivation behind
+
+0:19:01.2 --> 0:19:06.6
+the Bilderberg-Rothschild-whatever-evil plan. Probably they're just afraid of Bitcoin since
+
+0:19:06.6 --> 0:19:12.1
+they, quote, control all the banks. Duh. Don't tell anybody, but I think they may even be Jews.
+
+0:19:12.4 --> 0:19:18.4
+Spooky. Since dumb conspiracy theories don't have to be consistent, this goal is confused with
+
+0:19:18.4 --> 0:19:25.3
+another one, also very typical. Profit! So evil! Apparently Blockstream, quote, will make money with
+
+0:19:25.3 --> 0:19:29.8
+commercial sidechains because people will use the Lightning Network due to small blocks, end quote.
+
+0:19:30.5 --> 0:19:36.1
+Okay, Lightning isn't really a commercial sidechain, but an open, permissionless layer
+
+0:19:36.1 --> 0:19:43.3
+on top of Bitcoin, characterized by negligible to inexistent fees, developed by many independent
+
+0:19:43.3 --> 0:19:48.6
+companies and developers, and run by thousands of independent competing parties. But who cares,
+
+0:19:48.7 --> 0:19:56.5
+right? 17. On logical ground only, we can already say this particular flavor of populist conspiracy
+
+0:19:56.5 --> 0:20:02.3
+theory, referencing number 16, is so stupid that only very stupid people would fall for it. But
+
+0:20:02.3 --> 0:20:08.8
+it's also based on many factual lies, all actually very easy to debunk. I.e., the number of Bitcoin
+
+0:20:08.8 --> 0:20:14.6
+core developers employed by Blockstream, the number of Bitcoin core developers not employed
+
+0:20:14.6 --> 0:20:19.7
+by Blockstream, Lightning network developers employed by Blockstream, and the number of
+
+0:20:19.7 --> 0:20:26.2
+Lightning network developers not employed by Blockstream, and so on. There are also a lot of
+
+0:20:26.2 --> 0:20:32.5
+economical, political misconceptions about, quote, censorship, for example, typically used to promote
+
+0:20:32.5 --> 0:20:38.5
+this idiotic conspiracy theory. I tried to list some of them in my talk. Only very stupid people
+
+0:20:38.5 --> 0:20:45.4
+would believe this stuff. 18. Simple heuristics aren't just useful to be skeptical about
+
+0:20:45.4 --> 0:20:52.0
+nonsensical conspiracy theories, but also and especially to beware clear, obvious, blatant
+
+0:20:52.0 --> 0:20:59.3
+fraudsters and liars. So the big block field is now mostly led, sponsored, and pushed by Craig S.
+
+0:20:59.6 --> 0:21:07.5
+Wright, Jihan Wu, and Roger Ver. The first is a confirmed con artist who tried to impersonate
+
+0:21:07.5 --> 0:21:14.9
+satoshi nakamoto with false delirious claims fake digital signatures fake predated blog posts and
+
+0:21:14.9 --> 0:21:22.7
+pgp keys every single con attempt was publicly debunked purpose visibility but also patent
+
+0:21:22.7 --> 0:21:28.9
+trolling versus bitcoin the second is an asic monopolist i actually hope not for long connected
+
+0:21:28.9 --> 0:21:33.9
+with the chinese government who's playing since years an obvious monopoly troll game against
+
+0:21:33.9 --> 0:21:40.2
+Bitcoin, completed with kill switches, backdoors, and covert optimizations built on stuff sold to
+
+0:21:40.2 --> 0:21:46.4
+other people. The third is a pathological narcissistic liar who was caught lying about
+
+0:21:46.4 --> 0:21:51.7
+not using sock puppets, and who spent the last month spreading fake news in FUD vs. Bitcoin and
+
+0:21:51.7 --> 0:21:56.2
+using his online channels to defraud newbies, selling them Bcash while they were looking for
+
+0:21:56.2 --> 0:22:01.9
+Bitcoin. There's actually other embarrassing minor characters in that pathetic circus,
+
+0:22:01.9 --> 0:22:07.2
+one more ethically questionable than the next, from the quote bamboozled disgraced former
+
+0:22:07.2 --> 0:22:12.6
+developer Gavin Andreessen who supported the Craig Wright fraud, to academic plagiarism hero
+
+0:22:12.6 --> 0:22:18.6
+Eamon Gunserrer, etc. Only someone extremely stupid would think this kind of brigade could
+
+0:22:18.6 --> 0:22:24.1
+really replace Bitcoin as the new private censorship resistant global sustainable digital
+
+0:22:24.1 --> 0:22:29.1
+gold standard. To think that Bitcoin could be replaced by an altcoin for whatever reason is
+
+0:22:29.1 --> 0:22:35.5
+generally stupid. Even if Bitcoin was really doomed by some convoluted conspiracy, reference
+
+0:22:35.5 --> 0:22:43.0
+number 16, any attempt to replace it would fail, reference number 6. But even if one really went
+
+0:22:43.0 --> 0:22:50.5
+down this road, literally any other altcoin, maybe BigFastBlock's Litecoin, would have more
+
+0:22:50.5 --> 0:22:58.2
+chances than the embarrassing scam Bcash. 19. For all these reasons, I think you're either stupid
+
+0:22:58.2 --> 0:23:04.1
+or malicious i hope you don't take this as a personal offense i don't think stupidity is
+
+0:23:04.1 --> 0:23:10.2
+genetic i think it's mostly a choice some kind of intellectual dishonesty or laziness
+
+0:23:10.2 --> 0:23:13.8
+people can stop being stupid you should
+
+0:23:17.7 --> 0:23:23.0
+so that will close the thread if i told you he was unapologetic and opinionated
+
+0:23:23.0 --> 0:23:43.0
+Now you know that that is absolutely the truth, but he had some really great points in there, and he clearly has a very low opinion of absolutely respectfully Craig S. Wright is a complete fraudster.
+
+0:23:43.0 --> 0:23:44.6
+He's absolutely a scammer.
+
+0:23:45.2 --> 0:23:51.0
+Every single attempt to impersonate Satoshi Nakamoto was absolutely trashed by anybody
+
+0:23:51.0 --> 0:23:53.5
+who can assess this information by themselves.
+
+0:23:54.0 --> 0:23:55.3
+Craig Wright is a fraud.
+
+0:23:55.6 --> 0:24:01.0
+Anybody who props him up or thinks that he is a good promoter of Bcash and he is a good
+
+0:24:01.0 --> 0:24:05.5
+person to have around that project, that's the stupidest decision in the world, in my
+
+0:24:05.5 --> 0:24:05.8
+mind.
+
+0:24:06.0 --> 0:24:09.0
+That is absolutely the dumbest thing that they could do.
+
+0:24:09.7 --> 0:24:31.3
+So that is literally my number one thing is that if you cannot assess whether or not Craig Wright was a fraud or lying about all of his claims, then how could I possibly think that you understood the nuances between Bitcoin and Bcash and the big block and scalability arguments?
+
+0:24:31.8 --> 0:24:37.4
+i mean it's not even like it's not even like we if then armani had an episode about it or
+
+0:24:37.4 --> 0:24:43.9
+talked about it in his episode do you think he's satoshi and he acted like it was this oh well we
+
+0:24:43.9 --> 0:24:52.0
+just we don't really know you know we like and i'll just give satoshi his privacy so like he
+
+0:24:52.0 --> 0:24:58.1
+really really tiptoed around the issue as if as if it was just this confusing thing that we don't
+
+0:24:58.1 --> 0:25:05.2
+know and that's not true every way that he publicly tried to prove that he was satoshi
+
+0:25:05.2 --> 0:25:14.6
+was a lie was a deliberate like fraud like it wasn't he took information that was supposed to
+
+0:25:14.6 --> 0:25:19.9
+be and made it look like it was satoshi's his key the backdated blog post everything
+
+0:25:19.9 --> 0:25:27.7
+and it was all fraudulent so it's not like like if somebody was actually satoshi if i was actually
+
+0:25:27.7 --> 0:25:33.8
+trying to prove I was Satoshi, why would I go through the headache of trying to create a fake
+
+0:25:34.4 --> 0:25:40.4
+PGP key and backdate it and do all this stuff to make it look like I'm Satoshi rather than,
+
+0:25:40.7 --> 0:25:45.8
+like, why wouldn't I just say I can't publicly prove it? Why try to prove it with a lie?
+
+0:25:46.8 --> 0:25:51.2
+So that's the absolute first thing that just makes me want to run away from the project,
+
+0:25:51.2 --> 0:25:57.0
+is that for all the people who support or give him a pass, of all people,
+
+0:25:57.5 --> 0:26:04.6
+if they can't read the articles that, like, thoroughly break down the PGP
+
+0:26:04.6 --> 0:26:11.4
+and all the proof of Satoshi nonsense and assess who is telling the truth in those scenarios,
+
+0:26:11.4 --> 0:26:20.2
+then how could I possibly trust them in a nuanced trade-off discussion regarding Bitcoin?
+
+0:26:20.2 --> 0:26:30.7
+particularly particularly when their claim is that the trade-off doesn't exist that is ridiculous
+
+0:26:31.7 --> 0:26:37.7
+and i'm not even joking and like i'm not even exaggerating like roger many of these people
+
+0:26:37.7 --> 0:26:42.9
+have said this on multiple occasions that there is no trade-off it's completely artificial
+
+0:26:42.9 --> 0:26:50.6
+and considering the fact that the very design all bitcoin invented was the trade-off
+
+0:26:50.6 --> 0:26:58.6
+that's literally what it was that's its whole design without the trade-off for massive
+
+0:26:58.6 --> 0:27:06.4
+computational redundancy and inefficiency in order to gain security and decentralization
+
+0:27:06.4 --> 0:27:14.2
+it doesn't exist it doesn't exist not only is it clearly there it is the design that's what
+
+0:27:14.2 --> 0:27:19.8
+bitcoin invented is the trade-off for computational efficiency for the security and censorship
+
+0:27:19.8 --> 0:27:28.1
+resistance so the next thing i want to hit is the altcoin arguments that was part six um which he
+
+0:27:28.1 --> 0:27:35.2
+says uh first their success of any altcoins completely ruins the digital gold value proposition
+
+0:27:35.2 --> 0:27:42.2
+and that's true sound money is all about the fact that we can achieve digital scarcity so as it's
+
+0:27:42.2 --> 0:27:48.6
+i think of it very similarly to having social networks is yeah we might have a couple of social
+
+0:27:48.6 --> 0:27:55.7
+networks but the there's no value in creating a new facebook every time we want to get a new
+
+0:27:55.7 --> 0:28:01.0
+group of people together because the value in it is the fact that we're all using facebook so if
+
+0:28:01.0 --> 0:28:08.0
+using a decentralized means of communicating and social network it it only makes sense that we have
+
+0:28:08.0 --> 0:28:13.5
+one social network so that the network encompasses all the people and i don't mean that in the sense
+
+0:28:13.5 --> 0:28:18.2
+that it's good to have a big giant centralized facebook i think that's bad but if you're not
+
+0:28:18.2 --> 0:28:24.4
+connected to the network there's no value in the network and then also that they can't replicate
+
+0:28:24.4 --> 0:28:30.4
+bitcoin's immaculate conception as he referred to it um by definition at day zero they're
+
+0:28:30.4 --> 0:28:37.0
+compromised and that's absolutely true in my opinion too um every one of these has very explicit
+
+0:28:37.9 --> 0:28:45.9
+and like i mean they have websites with these this is our team kind of thing and i don't see
+
+0:28:45.9 --> 0:28:50.9
+i think altcoins will still there's definitely an argument that altcoins might be you know
+
+0:28:50.9 --> 0:28:55.6
+starbucks points or you know whatever like all these other different options we have tokens
+
+0:28:55.6 --> 0:29:01.9
+all over the world, security, stocks, futures contracts, all this stuff. I think it can be,
+
+0:29:02.0 --> 0:29:09.0
+in a sense, tokenized. And maybe they will be altcoins, maybe they'll be
+
+0:29:09.8 --> 0:29:16.2
+sidechain coins or smart contracts on another system like Bitcoin or Ethereum. But regardless,
+
+0:29:17.1 --> 0:29:24.6
+is the underlying decentralization, like the reserve, the gold of the system,
+
+0:29:24.6 --> 0:29:29.5
+is going to be the one that's most independent and most censorship-resistant
+
+0:29:29.5 --> 0:29:35.6
+because it's the only one that can truly prove the property right of money.
+
+0:29:37.9 --> 0:29:41.2
+But then his second point with that is,
+
+0:29:41.4 --> 0:29:45.2
+even though he thinks Bitcoin will succeed,
+
+0:29:45.4 --> 0:29:48.0
+or at least he hopes with all of his heart that it will succeed,
+
+0:29:49.0 --> 0:29:53.6
+if it is true that altcoins could possibly win, who cares?
+
+0:29:54.6 --> 0:29:55.7
+Who cares?
+
+0:29:56.2 --> 0:29:57.5
+That's awesome.
+
+0:29:57.9 --> 0:29:59.7
+That would be the greatest thing ever.
+
+0:29:59.9 --> 0:30:05.2
+If altcoins succeeded because Bitcoin had something wrong, then great.
+
+0:30:05.4 --> 0:30:09.2
+Invest in that altcoin if you think it will succeed where Bitcoin has failed.
+
+0:30:10.0 --> 0:30:19.1
+But thinking that's a good excuse to break or make a massive tradeoff with Bitcoin,
+
+0:30:19.1 --> 0:30:26.4
+the one that's absolutely focused on security and censorship resistant above anything and everything else.
+
+0:30:27.0 --> 0:30:33.0
+Like, no, we have thousands of altcoins that we can try the big blocker test with.
+
+0:30:33.4 --> 0:30:38.3
+We have so many altcoins that are promoting millions of transactions per second.
+
+0:30:38.6 --> 0:30:39.7
+We don't need that.
+
+0:30:39.9 --> 0:30:41.6
+We have that a thousand different ways.
+
+0:30:43.0 --> 0:30:48.2
+Bitcoin is the only one right now that I have seen from everything that I have studied.
+
+0:30:48.2 --> 0:31:03.0
+Bitcoin is the only one that holds the decentralization and security as absolutely unequivocally paramount, literally rocket ship levels above any other change or desire in the system and network.
+
+0:31:03.0 --> 0:31:21.2
+And I think that is why my investment is there because that's what I want to see in sound money is that the monetary policy and the inability to fall victim to centralized or political discussion is absolutely unequivocally paramount.
+
+0:31:21.7 --> 0:31:29.9
+It is the most important feature of this entire system is the need, the lack of the need to trust some dude somewhere.
+
+0:31:31.8 --> 0:31:39.2
+so if altcoins can pull that off better go to town but there's no reason to break bitcoin apart
+
+0:31:39.2 --> 0:31:45.3
+because you think they're doing it wrong we've got thousands of options just invest in the altcoin
+
+0:31:46.8 --> 0:31:52.1
+his arguments that the ability to just kind of drum up a political debate and then split
+
+0:31:52.1 --> 0:32:02.2
+bitcoin um i think that was number uh yeah number 12 um even if it's a split that we approve of like
+
+0:32:02.2 --> 0:32:08.0
+let's say segwit came in as a hard fork like again i feel that same way that immediately becomes an
+
+0:32:08.0 --> 0:32:13.3
+attack vector because it's like oh well as long as we can get a big loud group of people behind it
+
+0:32:13.3 --> 0:32:18.3
+well we'll just split it so i think that's ill-advised from the get-go and i think that
+
+0:32:18.3 --> 0:32:23.8
+was the entire discussion there were so many people claiming that oh well we tried to compromise
+
+0:32:23.8 --> 0:32:29.6
+down from 8 megabytes to 2 eight megabytes to two megabytes and then we were going to add segwit and they didn't
+
+0:32:29.6 --> 0:32:35.7
+compromise at all well no the whole argument was about soft forks versus hard forks do we get it
+
+0:32:35.7 --> 0:32:42.6
+by breaking consensus when it's contentious or do we let the system sustain itself and only move
+
+0:32:42.6 --> 0:32:49.4
+with the lowest common denominator for what we can all agree on and that is a fundamental part
+
+0:32:49.4 --> 0:32:58.6
+of this entire game so I agree with him on that point as well and his whole thread numbers 15 and
+
+0:32:58.6 --> 0:33:06.7
+16 about how ridiculous the populist conspiracy theory is I totally agree with that one I think
+
+0:33:06.7 --> 0:33:15.2
+the fact that the biggest conversation piece um like what is endless and i guess it's maybe it's
+
+0:33:15.2 --> 0:33:20.1
+just because roger ver can't talk about anything else and he's the one that's basically pioneering
+
+0:33:20.1 --> 0:33:30.0
+this whole uh debate is that the banks have taken over and they invented lightning it just
+
+0:33:30.0 --> 0:33:38.0
+it's so silly um it's contradictory in three or four different ways and
+
+0:33:39.1 --> 0:33:47.3
+I just I mean he Giacomo did a great job of breaking it down it's just silly and I go into
+
+0:33:47.3 --> 0:33:56.1
+thorough detail with uh like number 10 or 11 in my post about lightning FUD that's don't count
+
+0:33:56.1 --> 0:34:01.0
+your FUD before lightning strikes, as to why I think it's absolutely absurd to think that
+
+0:34:01.0 --> 0:34:06.6
+the banks have hindered Bitcoin so that they can invent lightning and then control the
+
+0:34:06.6 --> 0:34:07.3
+whole network.
+
+0:34:08.6 --> 0:34:11.9
+If you want to hear that, please go back and listen to the episode.
+
+0:34:12.0 --> 0:34:17.3
+I think it was like episode 49 or 50 or something right around there, but it's don't count your
+
+0:34:17.3 --> 0:34:20.0
+FUD before lightning strikes because it's just ridiculous.
+
+0:34:22.4 --> 0:34:25.8
+Hopefully I didn't make anybody too angry with this post.
+
+0:34:26.1 --> 0:34:31.3
+I'm sure there are some big blockers out there or some noobs who have yet to come down on either side
+
+0:34:31.3 --> 0:34:37.2
+or think they've found a side and, you know, just haven't done a ton of reading or digging into it.
+
+0:34:38.8 --> 0:34:43.6
+Often I think that a lot of people just will pick one side
+
+0:34:43.6 --> 0:34:54.5
+and then just slowly become more heavily invested in basically broadcasting that opinion to people
+
+0:34:54.5 --> 0:35:00.1
+and then they just kind of become stubborn and they never actually dig into it either way they
+
+0:35:00.1 --> 0:35:08.2
+never truly assess okay well let's say the other is right and then try to prove that argument all
+
+0:35:08.2 --> 0:35:12.0
+right well now let's say it's wrong and try to prove that argument and then assess them both
+
+0:35:12.0 --> 0:35:18.9
+which I mean I know I am obviously guilty of that exact same thing probably a million times in my
+
+0:35:18.9 --> 0:35:26.0
+life. But particularly around Bitcoin, I want to know, I want to really know what's going on. I
+
+0:35:26.0 --> 0:35:31.9
+don't like being in the dark because this is math. This is theory and this is logic. You can get to
+
+0:35:31.9 --> 0:35:39.6
+the truth of this. And I'm not afraid of hearing an insulting argument if I think they've got
+
+0:35:39.6 --> 0:35:46.1
+really good points. And I've probably read, I mean, I was actually a big blocker at the beginning of
+
+0:35:46.1 --> 0:35:51.7
+this i was kind of excited about bitcoin unlimited right at the beginning um and i mean it's the most
+
+0:35:51.7 --> 0:35:57.7
+obvious position to hold like there's there's nothing simpler than oh well let's just make
+
+0:35:57.7 --> 0:36:02.3
+the blocks bigger and we'll have more transactions and what sucks is that that's kind of where they
+
+0:36:02.3 --> 0:36:08.8
+ended the argument they didn't even go any deeper they just immediately leave from that presumption
+
+0:36:08.8 --> 0:36:15.8
+which i think is wrong um and move directly into conspiracy theory and that's not everybody that's
+
+0:36:15.8 --> 0:36:24.2
+It's not the entire big blocker camp, but it's a shocking number of the Bcash supporters, unfortunately.
+
+0:36:25.3 --> 0:36:33.6
+So hopefully, if you had not come down one way or the other, that gave you some insight into the whole debate.
+
+0:36:34.6 --> 0:36:42.9
+And if you are a big blocker, I am sorry if this got you triggered or if, you know, maybe you didn't even care.
+
+0:36:43.6 --> 0:36:46.7
+But regardless, this is how I feel about it.
+
+0:36:46.8 --> 0:36:52.0
+I think Giacomo's thread was excellent and detailed out some really good points
+
+0:36:52.0 --> 0:36:56.7
+that I think would be very foolish if there are some Bcash supporters out there
+
+0:36:56.7 --> 0:37:00.3
+to not thoroughly take into account what he is saying.
+
+0:37:01.2 --> 0:37:05.7
+But again, that was Giacomo Zucco's epic Twitter thread,
+
+0:37:08.0 --> 0:37:09.5
+basically detailing out
+
+0:37:09.5 --> 0:37:11.0
+all the leaders as frauds
+
+0:37:11.0 --> 0:37:12.9
+and the supporters of Bcash
+
+0:37:13.7 --> 0:37:14.4
+stupids
+
+0:37:17.1 --> 0:37:19.4
+with that we will close
+
+0:37:19.4 --> 0:37:21.4
+this Crypto Economy
+
+0:37:21.4 --> 0:37:22.6
+podcast episode
+
+0:37:23.5 --> 0:37:25.4
+if you are enraged
+
+0:37:25.4 --> 0:37:27.3
+by his thread and or any
+
+0:37:27.3 --> 0:37:29.2
+of my comments please
+
+0:37:29.2 --> 0:37:31.2
+I love to debate this stuff
+
+0:37:31.2 --> 0:37:33.4
+and so find me
+
+0:37:33.4 --> 0:37:35.1
+on Twitter at The Crypto Economy
+
+0:37:35.1 --> 0:37:36.8
+or Medium at The Crypto Economy
+
+0:37:36.8 --> 0:37:40.6
+and drop all your rage onto my Twitter feed.
+
+0:37:40.6 --> 0:37:42.1
+I would love to hear it all.
+
+0:37:42.6 --> 0:37:46.2
+And also subscribe to the podcast on iTunes
+
+0:37:46.2 --> 0:37:47.6
+and or leave some feedback.
+
+0:37:48.0 --> 0:37:49.7
+But until next time, guys,
+
+0:37:50.0 --> 0:37:51.8
+this has been A Crypto Economy Quick Read.
+
+0:37:52.1 --> 0:37:53.3
+Take it easy, everybody.

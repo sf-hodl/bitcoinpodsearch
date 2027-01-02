@@ -1,0 +1,1217 @@
+0:00:05.6 --> 0:00:09.3
+don't have enough time to sit down and read all the best bitcoin articles
+
+0:00:09.3 --> 0:00:14.8
+well let us read them for you this is a crypto economy quick read
+
+0:00:28.0 --> 0:00:35.5
+all right guys welcome back to the crypto economy podcast i got a really juicy one today
+
+0:00:35.5 --> 0:00:41.6
+uh in fact i'm really surprised i did not know about this earlier i heard about this a couple
+
+0:00:41.6 --> 0:00:47.2
+of days ago but apparently it happened way back in april or at least the whole thing started to
+
+0:00:47.2 --> 0:00:56.5
+unfold back then but this is a article by daniel goldman um it's on medium it's a medium publication
+
+0:00:56.5 --> 0:01:03.1
+the abacus crypto journal um which i actually don't know uh this one and i'm gonna kind of
+
+0:01:03.1 --> 0:01:09.3
+dig through and kind of see what other articles they have but this one by goldman is titled
+
+0:01:09.3 --> 0:01:12.9
+The Verge Hack Explained
+
+0:01:12.9 --> 0:01:17.6
+So if you didn't know that the cryptocurrency Verge
+
+0:01:17.6 --> 0:01:21.8
+which is a quote unquote privacy coin
+
+0:01:23.8 --> 0:01:25.2
+had been
+
+0:01:25.2 --> 0:01:29.5
+very seriously compromised recently
+
+0:01:29.5 --> 0:01:33.9
+you're about to learn all about it. So again this one is titled
+
+0:01:33.9 --> 0:01:36.9
+The Verge Hack Explained
+
+0:01:36.9 --> 0:01:42.2
+Time Warps, Mining Exploits, Denial of Service, and More
+
+0:01:46.3 --> 0:01:51.2
+Cryptocurrency enthusiasts are keen on telling ordinary civilians
+
+0:01:51.2 --> 0:01:57.5
+how safe and secure the blockchain protocols powering their favorite coins are.
+
+0:01:58.4 --> 0:02:05.1
+Indeed, major cryptocurrencies like Bitcoin and Ethereum have maintained their security quite well,
+
+0:02:05.1 --> 0:02:23.0
+Better, arguably, than any other digital asset or payment system in history, which is pretty remarkable considering that they are unbacked digital money free from any single party's control with an effective multi-billion dollar bounty on their proverbial heads.
+
+0:02:24.0 --> 0:02:32.4
+Many, however, will go a step further and declare said cryptocurrencies to be literally, quote, unhackable.
+
+0:02:33.2 --> 0:02:40.8
+This is, at the very least, a tactical error, since the proliferation of the unhackable meme
+
+0:02:40.8 --> 0:02:50.4
+forces the enthusiast into some awkward positions when and if certain events unfold, like, say, a hack.
+
+0:02:51.1 --> 0:02:57.5
+In such an event, it seems that, if nothing else, an explanation is in order.
+
+0:02:59.1 --> 0:03:09.5
+Last month, an as-of-yet unidentified attacker was able to severely compromise Verge, a relatively small, privacy-focused cryptocurrency.
+
+0:03:10.0 --> 0:03:20.7
+The mystery hacker managed to dominate the network on three occasions for intervals of several hours at a time over the course of April 4th to 6th,
+
+0:03:20.7 --> 0:03:28.3
+6th, preventing any other user from making any payments. Worse, in that interval, they were able
+
+0:03:28.3 --> 0:03:36.8
+to generate what is effectively counterfeit Verge at a rate of 1,560 Verge coins, roughly $80,
+
+0:03:37.4 --> 0:03:43.9
+per second, minting what amounted to over a million dollars worth of the currency.
+
+0:03:44.7 --> 0:03:46.2
+No need to beat around the bush.
+
+0:03:46.5 --> 0:03:48.4
+This was a disaster.
+
+0:03:48.7 --> 0:03:51.2
+The thing was hacked to high heaven.
+
+0:03:51.6 --> 0:03:53.1
+But who's to blame?
+
+0:03:53.7 --> 0:03:57.0
+Is this a case of human error on the part of the Verge developers?
+
+0:03:57.4 --> 0:04:01.5
+An undermining of crypto fundamentals or something in between?
+
+0:04:02.1 --> 0:04:06.0
+Could such a thing happen again, perhaps to larger currencies?
+
+0:04:06.3 --> 0:04:09.3
+And if so, what could be done to prevent it?
+
+0:04:10.5 --> 0:04:14.9
+With these sorts of breaches, many details inevitably remain murky.
+
+0:04:15.1 --> 0:04:19.8
+However, in this case, the fundamental exploits can be fairly clearly understood.
+
+0:04:20.6 --> 0:04:21.4
+Onward.
+
+0:04:23.5 --> 0:04:29.3
+Timestamp spoofing, or honest mistakes versus dangerous lies.
+
+0:04:30.4 --> 0:04:36.0
+The root of the exploit is something that would appear prima facie to be a bug,
+
+0:04:36.1 --> 0:04:38.5
+but is actually a deliberate feature.
+
+0:04:38.5 --> 0:04:46.7
+the ability to create quote inaccurate timestamps. In blockchain protocols individual transactions
+
+0:04:46.7 --> 0:04:53.6
+usually payments from one party to another are grouped together into a single block which is
+
+0:04:53.6 --> 0:05:02.3
+then confirmed as a whole. Every block comes with a timestamp of its creation date. Even when a
+
+0:05:02.3 --> 0:05:08.7
+blockchain protocol is functioning properly, the ordering of these timestamps may sometimes be
+
+0:05:08.7 --> 0:05:18.2
+out of sequence. For example, block 100 may have a timestamp that actually comes after block 101.
+
+0:05:19.8 --> 0:05:26.4
+This is because in decentralized networks that obstinately refuse to grant any special authority
+
+0:05:26.4 --> 0:05:33.5
+to third parties, accurately enforcing time synchronization is no simple matter. Given
+
+0:05:33.5 --> 0:05:39.0
+the unpredictable variance in the time it takes for data to propagate through the peer-to-peer
+
+0:05:39.0 --> 0:05:46.1
+network, it's entirely possible for block times to appear out of order, even when all
+
+0:05:46.1 --> 0:05:52.0
+parties are being perfectly honest. In other words, it's only fair to allow some degree
+
+0:05:52.0 --> 0:05:59.6
+of flexibility. In the case of Verge, before the hack anyway, the protocol allowed nodes to
+
+0:05:59.6 --> 0:06:09.0
+disagree about the current time by a window of at most two hours. The entry point for the hacker
+
+0:06:09.0 --> 0:06:14.9
+was to start spoofing timestamps, submitting blocks that appear to be from the past but are
+
+0:06:14.9 --> 0:06:20.5
+still within the allotted two-hour window, and thus eligible for acceptance by the other nodes.
+
+0:06:21.2 --> 0:06:26.6
+Why this would ultimately matter for network security has to do with the nature of proof-of-work mining.
+
+0:06:28.5 --> 0:06:34.4
+Mining difficulty, or gates only work when they're raised.
+
+0:06:35.6 --> 0:06:45.4
+Keeping the Verge network decentralized requires ensuring that fairly small-scale devices, MacBooks, say, can participate in running the network's software.
+
+0:06:45.8 --> 0:06:50.0
+This, in turn, means limiting the volume of payment activity on the network.
+
+0:06:50.5 --> 0:06:57.3
+i.e. setting a clear target block time, and in turn a limit on the network's transactions per second.
+
+0:06:57.6 --> 0:07:01.8
+For Verge, the target is one block per 30 seconds.
+
+0:07:02.2 --> 0:07:08.4
+Now, one might well ask, given that the network is decentralized, how could this be enforced?
+
+0:07:09.1 --> 0:07:12.9
+What's stopping parties from submitting blocks at a much faster rate?
+
+0:07:13.5 --> 0:07:19.2
+This is no trivial problem, given that an accepted block earns its submitter a block reward.
+
+0:07:19.2 --> 0:07:27.4
+board. It's in the submitter's incentive to confirm blocks as fast as possible. The answer,
+
+0:07:27.6 --> 0:07:32.9
+in short, is proof-of-work mining. For a block to be considered valid by the network, it must
+
+0:07:32.9 --> 0:07:40.1
+contain a solution to a cryptographically difficult computational problem derived directly from the
+
+0:07:40.1 --> 0:07:45.7
+data in the block itself. The nature of this problem is such that the difficulty can be
+
+0:07:45.7 --> 0:07:51.8
+freely adjusted. The target block time for Verge is one block every 30 seconds, and the difficulty
+
+0:07:51.8 --> 0:07:58.7
+of mining blocks is constantly being adjusted based on the current rate of block confirmations.
+
+0:07:59.0 --> 0:08:04.4
+So if more people decide to devote more mining power to generating Verge blocks,
+
+0:08:04.6 --> 0:08:12.6
+and more blocks get mined faster, the protocol increases mining difficulty and block submission
+
+0:08:12.6 --> 0:08:21.9
+is throttled. Conversely, as mining power lowers and block time increases, mining is made easier.
+
+0:08:22.5 --> 0:08:29.7
+Thus, when properly functioning, even as messy real-world factors change, like economic fluctuations,
+
+0:08:30.2 --> 0:08:36.7
+market prices of crypto, energy markets, empires rising and falling, etc., the Verge network is
+
+0:08:36.7 --> 0:08:43.1
+perpetually reacting and guiding the network to our target block rate equilibrium.
+
+0:08:44.5 --> 0:08:49.2
+The algorithm that Verge uses to calculate the current difficulty is known as
+
+0:08:49.2 --> 0:08:57.6
+dark gravity wave. It involves taking a weighted average of the rate of block confirmations
+
+0:08:57.6 --> 0:09:04.6
+over a moving two-hour window. It's a bit complex, and the details don't really matter here.
+
+0:09:04.6 --> 0:09:11.4
+What matters is this. Mining difficulty is a function of recent block frequency.
+
+0:09:11.9 --> 0:09:18.7
+And running calculations on block frequency naturally involves looking at blocks' timestamps.
+
+0:09:19.7 --> 0:09:26.4
+And hence the problem. If enough faulty timestamps are getting created, all bets are off.
+
+0:09:26.8 --> 0:09:28.4
+And this is what the hacker did.
+
+0:09:29.0 --> 0:09:32.7
+Examining the blockchain data reveals that throughout the duration of the hacks,
+
+0:09:33.0 --> 0:09:39.4
+every other block was submitted with a timestamp roughly one hour before the present time,
+
+0:09:40.2 --> 0:09:43.6
+tragically confusing the protocol's mining adjustment algorithm.
+
+0:09:43.8 --> 0:09:47.0
+If the protocol were sentient and fluent in English,
+
+0:09:47.2 --> 0:09:48.9
+it would be saying something like,
+
+0:09:49.1 --> 0:09:52.2
+Oh no, not enough blocks have been submitted recently.
+
+0:09:52.5 --> 0:09:54.8
+Mining must be too difficult. Let's make it easier.
+
+0:09:55.6 --> 0:10:02.3
+Since timestamps were continuously being spoofed, the protocol continuously lowered the difficulty
+
+0:10:02.3 --> 0:10:05.5
+until mining got laughably easy.
+
+0:10:05.8 --> 0:10:12.4
+To give a general idea, the average difficulty in the hours before the initial attack was
+
+0:10:12.4 --> 0:10:19.4
+1,393,093.39131.
+
+0:10:19.4 --> 0:10:37.8
+While during the attack, it got as low as 0.00024414, a decrease in difficulty of over 99.99999999%.
+
+0:10:37.8 --> 0:10:47.6
+Lower difficulty in submitting a block means more blocks get submitted, in this case, roughly a block every second.
+
+0:10:48.6 --> 0:10:53.7
+The cleverness of this attack is in how it circumvents the barrier of mining difficulty
+
+0:10:53.7 --> 0:10:56.4
+instead of attempting to burst through it.
+
+0:10:56.5 --> 0:11:02.2
+If the security provided by mining power is a gate surrounding the network,
+
+0:11:02.5 --> 0:11:08.1
+a gate that's far too strong to break through and too high to climb over,
+
+0:11:08.4 --> 0:11:12.1
+this hack gets past it by finding a way to lower it
+
+0:11:12.1 --> 0:11:16.1
+so close to the ground that it can just be stepped over.
+
+0:11:17.6 --> 0:11:21.6
+If it isn't already obvious, this is in and of itself bad news.
+
+0:11:21.8 --> 0:11:26.9
+A violation of the intended protocol this blatant is simply not a good look.
+
+0:11:27.4 --> 0:11:33.2
+Additionally, the drastically increased block submission rate means lots of more newly mined
+
+0:11:33.2 --> 0:11:37.5
+verge than the protocol had allotted, which is bound to bother you if you're the sort
+
+0:11:37.5 --> 0:11:43.0
+of economist who has a thing for sound money with predictably high stock-to-flow ratio.
+
+0:11:44.0 --> 0:11:47.1
+However, lowering the difficulty is only half the story.
+
+0:11:47.6 --> 0:11:50.4
+In isolation, it wouldn't actually give the attacker any advantage.
+
+0:11:50.7 --> 0:11:56.3
+With the difficulty drastically lowered, mining blocks does become easier for the attacker,
+
+0:11:56.3 --> 0:11:59.3
+but it also becomes easier for everyone else.
+
+0:11:59.7 --> 0:12:02.4
+Miners are still competing against each other, just like before.
+
+0:12:03.4 --> 0:12:09.0
+What we would expect to see is that although, yes, blocks get mined faster,
+
+0:12:09.4 --> 0:12:15.7
+the identities of the successful miners should be just as distributed and democratic as before.
+
+0:12:15.7 --> 0:12:22.0
+Or put another way, no matter the difficulty, a single attacker would still need 51% of
+
+0:12:22.0 --> 0:12:27.0
+the mining power to dominate the network, which is just as hard as it was to do before
+
+0:12:27.0 --> 0:12:27.7
+the attack.
+
+0:12:28.8 --> 0:12:36.2
+However, this hacker did indeed take over the entire network and was able to do so with
+
+0:12:36.2 --> 0:12:38.8
+far less than 51% of the hash rate.
+
+0:12:39.1 --> 0:12:44.7
+What enabled them to do this is the second component of this exploit, which has to do
+
+0:12:44.7 --> 0:12:48.4
+with Verge's use of multiple mining algorithms.
+
+0:12:50.0 --> 0:12:55.6
+Verge mining, or when five algorithms aren't better than one.
+
+0:12:57.5 --> 0:13:03.0
+Generally, blocks in proof-of-work-based cryptocurrencies are mined by a single algorithm,
+
+0:13:03.3 --> 0:13:05.6
+the most common being SHA-256.
+
+0:13:06.0 --> 0:13:11.1
+Verge, however, allows miners to use any of five different algorithms.
+
+0:13:11.1 --> 0:13:21.7
+For those dying to know, the algorithms Verge uses are Script, X17, Lyra2Rev2, Miragrossel, and Blake2S.
+
+0:13:22.3 --> 0:13:28.0
+The rationale for using multiple mining algos is something like this.
+
+0:13:28.8 --> 0:13:36.4
+Some critics of Bitcoin argue that over time, the Bitcoin mining industry has gotten too specialized and centralized.
+
+0:13:37.2 --> 0:13:41.3
+Most mining of the currency, for example, is performed by Bitcoin ASICs,
+
+0:13:41.5 --> 0:13:45.0
+devices created for the sole purpose of mining the currency.
+
+0:13:45.3 --> 0:13:48.7
+And much of Bitcoin mining is performed by a few mining pools,
+
+0:13:49.4 --> 0:13:55.5
+groups of miners that amalgamate their resources together and share the rewards proportionally.
+
+0:13:56.5 --> 0:14:01.7
+These trends towards different types of, quote, centralization, they say,
+
+0:14:01.7 --> 0:14:07.2
+are antithetical to the fundamental value proposition of permissionless cryptocurrencies.
+
+0:14:08.3 --> 0:14:14.8
+Having a coin use multiple mining algorithms purports to be a bulwark against these trends.
+
+0:14:15.2 --> 0:14:19.8
+The argument goes that controlling five different algorithms in terms of hardware,
+
+0:14:20.1 --> 0:14:25.4
+industry, and resource management is bound to be harder than controlling just one,
+
+0:14:25.6 --> 0:14:31.3
+pushing the verge mining economy in the more distributed, decentralized direction.
+
+0:14:33.0 --> 0:14:40.2
+so here's the deal the only way for this to properly function and quote properly functioning
+
+0:14:40.2 --> 0:14:46.0
+in this case includes maintaining 30 second block times keeping all five algorithms economically
+
+0:14:46.0 --> 0:14:52.2
+sound for miners and preventing one of the five algorithms from dominating which would render the
+
+0:14:52.2 --> 0:15:01.2
+whole experiment pointless is to have each algorithm have its own difficulty parameter
+
+0:15:01.2 --> 0:15:01.8
+that
+
+0:15:01.8 --> 0:15:05.6
+that gets adjusted independent of the other four.
+
+0:15:05.9 --> 0:15:11.8
+Which is to say, Scripps mining difficulty is adjusted to hit 30 second block equilibrium,
+
+0:15:12.2 --> 0:15:15.6
+as is X17's, and so on.
+
+0:15:16.3 --> 0:15:24.0
+What this means is that our timestamp forger didn't actually lower the difficulty of mining for the whole network.
+
+0:15:24.6 --> 0:15:29.0
+He only lowered it for those mining with one of the five algorithms.
+
+0:15:29.7 --> 0:15:31.5
+Script, it turns out.
+
+0:15:32.2 --> 0:15:38.2
+So while the script miners now all enjoy comically easy mining difficulty,
+
+0:15:38.5 --> 0:15:45.0
+the miners utilizing the other four algorithms are stuck having to work just as hard as before,
+
+0:15:45.3 --> 0:15:50.8
+rendering all of their hash power effectively useless for securing the network.
+
+0:15:51.6 --> 0:15:56.3
+Crucially, this meant that the attacker only had to mine with the script algorithm
+
+0:15:56.3 --> 0:16:00.4
+and only had to compete against the others doing the same.
+
+0:16:01.0 --> 0:16:05.5
+Thus, required hash power for our attacker to dominate
+
+0:16:05.5 --> 0:16:09.5
+goes from over 50% dominating the whole network
+
+0:16:09.5 --> 0:16:14.2
+to just over 10% dominating the other script miners.
+
+0:16:15.8 --> 0:16:19.4
+Now at this point, things do get a bit speculative,
+
+0:16:19.4 --> 0:16:23.9
+but it would appear that the situation was a lot worse than even that.
+
+0:16:24.5 --> 0:16:29.4
+The quote 10% estimate stems from the fact that given the nature of mining difficulty adjustment,
+
+0:16:29.7 --> 0:16:35.2
+roughly the same amount of economic resources should be applied to each of the five mining algorithms.
+
+0:16:35.9 --> 0:16:43.2
+Reality, however, often has a way of stubbornly refusing to conform to the axioms of free market economics.
+
+0:16:43.7 --> 0:16:47.4
+According to discussions within the community, various factors,
+
+0:16:47.6 --> 0:16:51.1
+the existence of script ASICs that had yet to be deployed,
+
+0:16:51.1 --> 0:16:56.1
+the spare resources available for rent via nice hash, etc.,
+
+0:16:56.1 --> 0:16:58.9
+meant that script would, at the time of the attack,
+
+0:16:59.2 --> 0:17:03.3
+have been far cheaper to dominate than any of the other four algorithms.
+
+0:17:03.9 --> 0:17:10.4
+One can safely assume that required hash rate ultimately comes to far less than 10%.
+
+0:17:10.4 --> 0:17:16.9
+Some back-of-the-napkin estimates on Reddit place it as low as 0.4%.
+
+0:17:17.8 --> 0:17:25.6
+So, in sum, timestamp spoofing made it possible to drastically lower mining difficulty.
+
+0:17:26.1 --> 0:17:35.1
+Verge's use of five algorithms meant that one could lower the difficulty of just one of them, thus making it far easier to override the whole network.
+
+0:17:35.4 --> 0:17:43.1
+The economic-industrial status of this one particular mining algorithm made it even easier to dominate still.
+
+0:17:43.1 --> 0:17:49.7
+And finally, the drastically decreased block times ensuing from the low difficulty
+
+0:17:49.7 --> 0:17:55.0
+made the attack roughly 30 times more profitable than it would otherwise be.
+
+0:17:56.6 --> 0:17:58.2
+Lessons Learned
+
+0:17:58.2 --> 0:18:01.8
+What can be gleaned from all of this?
+
+0:18:02.0 --> 0:18:06.4
+The short-term aftermath of the hack was predictably messy and confusing.
+
+0:18:06.8 --> 0:18:11.3
+After a rough few days, the core developers deployed some quick bug fixes,
+
+0:18:11.3 --> 0:18:14.6
+which may or may not have had mistakes embedded in them
+
+0:18:14.6 --> 0:18:17.6
+and the network eventually underwent a hard fork
+
+0:18:17.6 --> 0:18:20.9
+which may or may not have initially been an accident.
+
+0:18:21.4 --> 0:18:23.9
+As for the response in the world at large,
+
+0:18:24.1 --> 0:18:28.2
+in the week following the hack, the price of Verge increased by 30%
+
+0:18:28.2 --> 0:18:31.6
+and in the following week it was announced that Verge would be accepted
+
+0:18:31.6 --> 0:18:34.2
+as subscription payment for Pornhub.com.
+
+0:18:34.9 --> 0:18:40.3
+Exactly how the largest protocol level hack of a cryptocurrency in recent memory
+
+0:18:40.3 --> 0:18:44.4
+could precede said cryptocurrency increasing in price
+
+0:18:44.4 --> 0:18:50.1
+and then announcing a partnership with the most trafficked porn site on the internet
+
+0:18:50.1 --> 0:18:53.2
+is a question I'm forced to leave open-ended.
+
+0:18:53.6 --> 0:18:58.8
+My personal pet theory is that it has something to do with the fact that the world makes no sense
+
+0:18:58.8 --> 0:19:03.0
+and human beings are all completely out of their goddamn minds.
+
+0:19:03.2 --> 0:19:04.5
+But I digress.
+
+0:19:05.1 --> 0:19:10.2
+In the grander scheme of things, there may indeed be some useful takeaways here.
+
+0:19:10.9 --> 0:19:15.3
+First off, the trick of using timestamps to artificially lower difficulty
+
+0:19:15.3 --> 0:19:19.4
+is one that has actually been known about long enough to get its own name,
+
+0:19:19.7 --> 0:19:21.9
+the Time Warp exploit.
+
+0:19:22.6 --> 0:19:26.8
+One can find discussions of the attack vector on Bitcoin forums from years ago.
+
+0:19:27.1 --> 0:19:31.1
+In some sense, what made the attack work in Verge is their use of the newer,
+
+0:19:31.5 --> 0:19:35.8
+fancier, dark gravity wave difficulty adjusting algorithm
+
+0:19:35.8 --> 0:19:39.4
+in which difficulty is tweaked with every new block,
+
+0:19:39.4 --> 0:19:45.7
+as opposed to, say, Bitcoin, where difficulty is tweaked only every 2016 blocks.
+
+0:19:46.7 --> 0:19:50.1
+With adjusting difficulty being so spaced out,
+
+0:19:50.6 --> 0:19:54.8
+discrete increments may at first glance seem like an odd design decision.
+
+0:19:55.1 --> 0:19:59.3
+This hack makes it clear that it's actually a security precaution.
+
+0:19:59.7 --> 0:20:03.5
+Should there be some way to slightly lower mining difficulty,
+
+0:20:03.7 --> 0:20:08.0
+in Bitcoin, the assailant can only do so once every two weeks,
+
+0:20:08.0 --> 0:20:14.8
+rendering the results negligible, compared to Verge, where they can do so once every 30 seconds.
+
+0:20:16.1 --> 0:20:24.5
+Interestingly, one of the purported benefits of dark gravity wave is specifically that it's supposed to be immune to the time warp exploit.
+
+0:20:24.8 --> 0:20:32.9
+Given how decisively such a claim has now been disproven, other currencies using it ought to be, at minimum, a bit nervous.
+
+0:20:32.9 --> 0:20:49.9
+As for the use of five mining algorithms, while from a distance this appears to be a worthy experiment in economically encouraging decentralization, it again introduces new complexities which inevitably increase the likelihood of unforeseen vulnerabilities emerging.
+
+0:20:49.9 --> 0:20:59.3
+In both cases, this hack presents a strong argument for tending towards sticking to things proven to work
+
+0:20:59.3 --> 0:21:08.2
+and to be wary of overcomplicating things and thereby introducing unnecessary risks when people's financial assets are involved,
+
+0:21:08.4 --> 0:21:12.4
+which I suppose means two points for Team Bitcoin.
+
+0:21:13.3 --> 0:21:16.0
+There's a larger point to be made here.
+
+0:21:16.8 --> 0:21:23.7
+Software developers, as much as we're loathe to admit it, are, in the final analysis, only human.
+
+0:21:24.1 --> 0:21:29.6
+Even when underlying security principles seem perfectly sound, there's always room for error.
+
+0:21:30.3 --> 0:21:34.5
+Unexpected attack vectors emerge, trade-offs get poorly estimated,
+
+0:21:34.7 --> 0:21:38.4
+and then, of course, they'll always be good old-fashioned bugs.
+
+0:21:39.0 --> 0:21:42.6
+That software doesn't always work the way we want it to,
+
+0:21:42.6 --> 0:21:46.1
+and that such malfunctions can lead to the loss of funds
+
+0:21:46.1 --> 0:21:49.6
+shouldn't be particularly shocking to anyone in 2018.
+
+0:21:49.9 --> 0:21:53.4
+But when that software is, in fact, money,
+
+0:21:53.7 --> 0:21:56.8
+it's worth an extra layer of precaution.
+
+0:21:58.2 --> 0:22:00.8
+Given that most of us don't have the spare time
+
+0:22:00.8 --> 0:22:04.7
+to conduct a thorough code review of every project we invest in,
+
+0:22:04.9 --> 0:22:08.9
+the best guards against disaster are to put more trust in things
+
+0:22:08.9 --> 0:22:12.0
+with a proven track record of working properly.
+
+0:22:12.6 --> 0:22:16.5
+and whose development ethos veers on the conservative side.
+
+0:22:16.8 --> 0:22:20.2
+And should you want to stake some funds in more experimental,
+
+0:22:20.4 --> 0:22:23.9
+move-fast-and-break-things-and-raise-money-style projects,
+
+0:22:24.2 --> 0:22:27.3
+at least be aware of the risks involved.
+
+0:22:27.6 --> 0:22:31.6
+Most importantly, pressure from the community for due diligence
+
+0:22:31.6 --> 0:22:36.3
+in trying to mitigate future disasters is ultimately the best defense.
+
+0:22:37.6 --> 0:22:40.7
+I believe it was George Santayana who said,
+
+0:22:40.7 --> 0:22:48.9
+Quote, those who fail to learn from the security holes of the past are doomed to re-implement them. End quote.
+
+0:22:49.5 --> 0:22:58.5
+Words to heed by, lest we unexpectedly find ourselves on the verge of doing the time warp again.
+
+0:23:01.6 --> 0:23:03.6
+Update May 22nd.
+
+0:23:03.6 --> 0:23:07.1
+It seems we are indeed doing the time warp again.
+
+0:23:07.3 --> 0:23:12.4
+The same vulnerability is being exploited again as we speak.
+
+0:23:12.6 --> 0:23:18.5
+The word is that this time the hackers used two mining algorithms instead of one.
+
+0:23:19.1 --> 0:23:20.1
+Stay tuned.
+
+0:23:23.5 --> 0:23:25.2
+All right, and there you have it.
+
+0:23:25.4 --> 0:23:30.7
+I thought that was a wonderful breakdown of the Verge hack.
+
+0:23:31.2 --> 0:23:36.7
+and I had just not known at all that this hack had been exploited back in April
+
+0:23:36.7 --> 0:23:41.2
+because I had only heard about it, I guess it was yesterday, yeah, the 22nd.
+
+0:23:42.3 --> 0:23:47.9
+So that's pretty crazy and I really, really appreciate this breakdown
+
+0:23:47.9 --> 0:23:50.6
+because I could not find another good example of it.
+
+0:23:50.6 --> 0:23:53.2
+I mean, there's some Twitter posts and stuff about it,
+
+0:23:53.2 --> 0:23:58.2
+but this is one of the best full breakdowns of what happened
+
+0:23:58.2 --> 0:24:03.7
+And I learned a lot in this one, and I really, really enjoyed it.
+
+0:24:03.9 --> 0:24:17.0
+So this is yet another, I guess you could say, support or backing of the concept that this is not a straightforward game.
+
+0:24:17.0 --> 0:24:22.9
+There are so many nuances to the security features, and these are open networks.
+
+0:24:22.9 --> 0:24:32.4
+Like this is essentially a – this was a breakdown of the entire protocol regulation of itself.
+
+0:24:32.8 --> 0:24:44.5
+I mean there's supposed to be a set issuance schedule and this is simply – essentially just said, well, nope, we're going to take the next three weeks worth of inflation and we're going to pack it into the next two hours.
+
+0:24:44.8 --> 0:24:52.8
+Like that's a terrible violation of the supposed consensus rules of the network.
+
+0:24:52.9 --> 0:24:57.1
+And I honestly can't believe that I did not know about this until yesterday
+
+0:24:57.1 --> 0:25:00.6
+And somehow completely missed this back in April
+
+0:25:03.2 --> 0:25:06.7
+So the fact that this has happened multiple times now
+
+0:25:06.7 --> 0:25:09.9
+And it's after they already supposedly hard forked to fix it
+
+0:25:09.9 --> 0:25:12.3
+That's not a good sign
+
+0:25:13.1 --> 0:25:14.6
+It's really bad
+
+0:25:14.6 --> 0:25:21.6
+And honestly I mean Goldman is much more knowledgeable on the entire thing
+
+0:25:21.6 --> 0:25:28.5
+than i am of the verge and everything i mean i kind of i vaguely knew a lot of these details
+
+0:25:28.5 --> 0:25:35.7
+about verge but when i first saw verge it just seemed like a weak application of already existing
+
+0:25:35.7 --> 0:25:44.7
+technology posing as totally new stuff i mean the the they called themselves a privacy token
+
+0:25:45.3 --> 0:25:50.9
+but as far as i can see and i had a conversation i asked one of the developers in i think their
+
+0:25:50.9 --> 0:25:57.1
+slack at the time maybe they was telegram i can't remember um but uh i asked one of them is is there
+
+0:25:57.1 --> 0:26:04.1
+any obfuscation in the actual blockchain and he got he got defensive and he said no no it's you
+
+0:26:04.1 --> 0:26:10.2
+can't you don't want to do that because you need to be able to prove your payment and uh that would
+
+0:26:10.2 --> 0:26:19.2
+be bad so we make it just so that the the person itself is obscured because they put tor and ipfs
+
+0:26:19.2 --> 0:26:26.0
+integration into the wallet itself and the propagation and all i could think with everything
+
+0:26:26.0 --> 0:26:30.5
+that they were claiming was this huge benefit to privacy all i could think was like you could just
+
+0:26:30.5 --> 0:26:37.1
+make a bitcoin wallet that does all of that same stuff and it would be for all intents and purposes
+
+0:26:37.1 --> 0:26:42.0
+absolutely no different than if you did it with verge it's still a completely open blockchain
+
+0:26:42.0 --> 0:26:43.8
+There's no obfuscation. There's no mixing.
+
+0:26:44.8 --> 0:26:50.6
+It's literally just the wallet default hides your IP address,
+
+0:26:50.6 --> 0:26:56.1
+and that seems really weak, and there's not really anything innovative there.
+
+0:26:56.2 --> 0:27:00.1
+So I already took issue with that even back then,
+
+0:27:01.6 --> 0:27:06.0
+but I at least kind of thought, okay, well, maybe the mining algorithm things,
+
+0:27:06.6 --> 0:27:08.6
+maybe there's some benefit to that,
+
+0:27:08.6 --> 0:27:12.7
+or it could actually lead to more decentralization,
+
+0:27:12.7 --> 0:27:15.2
+but clearly the exact opposite is true.
+
+0:27:15.3 --> 0:27:17.6
+So the one caveat I essentially gave them was that,
+
+0:27:17.9 --> 0:27:19.4
+okay, well, maybe you've got something here.
+
+0:27:19.7 --> 0:27:23.1
+Turns out to be their biggest vulnerability and their biggest problem,
+
+0:27:23.6 --> 0:27:29.2
+which they seem to not know how to fix and may very well just keep happening.
+
+0:27:29.5 --> 0:27:33.5
+So like he said, we'll keep watching this one unfold.
+
+0:27:34.3 --> 0:27:49.5
+Now, being a big fan of the Austrian theory of economics, I did take a bit of an issue, and I wouldn't bring it up except it just kind of made me cringe, with a single line in this article.
+
+0:27:49.5 --> 0:28:14.2
+And that line was referring to the claim that because there are five algorithms that are separated over the network, that supposedly this meant that the resources spent on all five algorithms was supposed to be even out.
+
+0:28:14.2 --> 0:28:22.2
+and then the quote was the comment that made me go really was reality however often has a way of
+
+0:28:22.2 --> 0:28:30.2
+stubbornly refusing to conform to the axioms of free market economics and I don't know if he meant
+
+0:28:30.2 --> 0:28:38.1
+to use the word axioms or if he meant to say it in this way but it felt like a jab at Austrian
+
+0:28:38.1 --> 0:28:44.4
+School Economics, and so maybe this is a little silly, but I really want to break this down.
+
+0:28:44.9 --> 0:28:49.2
+So first, let's start with a disclaimer. Like I said, I'm an Austrian School
+
+0:28:50.9 --> 0:28:57.7
+fanboy, so I have a little bit of tribal blood that I'm team free market. So, you know, anything
+
+0:28:57.7 --> 0:29:03.4
+that I'm saying here is probably a little overdone with the statement, but the statement is so wrong
+
+0:29:03.4 --> 0:29:05.2
+that I just want to address it.
+
+0:29:07.2 --> 0:29:11.9
+So maybe this is a misapplication of the word axiom,
+
+0:29:12.1 --> 0:29:16.3
+but an axiom is just a truism.
+
+0:29:16.5 --> 0:29:22.1
+It's a basic deducible truism of economic reality.
+
+0:29:23.2 --> 0:29:25.9
+It's essentially like saying gravity exists
+
+0:29:25.9 --> 0:29:29.4
+or it's saying you can't have your cake and eat it too
+
+0:29:29.4 --> 0:29:31.8
+because if you eat your cake, the cake is gone.
+
+0:29:31.9 --> 0:29:33.2
+That's an axiom.
+
+0:29:33.8 --> 0:29:41.0
+and to say that this doesn't align with, quote, free market axioms, like an axiom is not a
+
+0:29:41.0 --> 0:29:47.4
+statement of what the economy might look like at any given time. It's just, it's a deduced
+
+0:29:47.4 --> 0:29:54.6
+undeniable truth. So it's analogous to saying like air pressures and temperatures will always
+
+0:29:54.6 --> 0:29:59.6
+balance out, but then, you know, somebody points at a storm and says, well, it looks like reality
+
+0:29:59.6 --> 0:30:05.4
+doesn't adhere to the natural weather axioms. Well, the storm itself is the result of trying
+
+0:30:05.4 --> 0:30:06.3
+to balance out
+
+0:30:06.6 --> 0:30:13.5
+those axioms. So the statement is a bit of a straw man. It's making up the idea that there
+
+0:30:13.5 --> 0:30:22.0
+are these axioms which are free market only, or that, God forbid, Verge developers are some
+
+0:30:22.0 --> 0:30:28.5
+pioneers of free market economics. But if economic axioms don't line up with reality,
+
+0:30:28.8 --> 0:30:33.0
+then they're just wrong. It's not free market economics. It's just bad economics.
+
+0:30:34.5 --> 0:30:41.2
+axioms are just tools for observation like they're they're they're not declarations on a particular
+
+0:30:41.2 --> 0:30:46.4
+outcome so and it would be like saying if i throw something into the air gravity will bring it back
+
+0:30:46.4 --> 0:30:51.7
+down that's not a claim that everything in the air is going to fall it's just an undeniable
+
+0:30:51.7 --> 0:30:57.6
+characteristic of gravity so if it doesn't fall back down if i if i throw a ball in the air and
+
+0:30:57.6 --> 0:31:03.8
+it doesn't come back down. It's not violating physical axioms. We should simply be looking
+
+0:31:03.8 --> 0:31:08.6
+for a reason that the ball didn't fall. And it's the axiom by which we should go,
+
+0:31:08.8 --> 0:31:14.8
+where the fuck is the ball? Because otherwise, if we had no axiom to, if we had no default truth
+
+0:31:14.8 --> 0:31:19.1
+to compare it to, there would be nothing interesting going on. The ball falling or the
+
+0:31:19.1 --> 0:31:24.2
+ball flying would be irrelevant. It's like, who cares? There's no axiom that should make it do
+
+0:31:24.2 --> 0:31:30.0
+one or the other. Instead, we should be wondering, did the ball sprout wings in an engine? Was there
+
+0:31:30.0 --> 0:31:34.7
+a strong updraft that took it higher? Did a bird snatch it out of the middle of the sky?
+
+0:31:35.3 --> 0:31:41.6
+But without that economic axiom, or excuse me, that physical axiom, the gravity axiom,
+
+0:31:42.7 --> 0:31:48.8
+we would have no reason to investigate further. And that's exactly what we're doing here. That's
+
+0:31:48.8 --> 0:31:53.6
+exactly what this entire article is, is he's taking economic axioms and trying to figure out
+
+0:31:53.6 --> 0:31:59.8
+what happened in Verge. Why did somebody attack? Which what we see is actually just a misapplication
+
+0:31:59.8 --> 0:32:09.3
+of economic axioms. It's like the apex of petri dish economics is that let's say we're taking
+
+0:32:09.3 --> 0:32:15.2
+the claim that all five algorithms should have equal resources. That might be true in a perfectly
+
+0:32:15.2 --> 0:32:22.1
+controlled and isolated environment if there are no external factors. But clearly Verge is not a
+
+0:32:22.1 --> 0:32:27.7
+cryptocurrency in an isolated environment. It merely shows that the Verge developers
+
+0:32:27.7 --> 0:32:34.9
+had no idea how to properly take those economic axioms into account. So because one of those
+
+0:32:34.9 --> 0:32:41.9
+algorithms had much more efficient hardware and was particularly vulnerable thanks to
+
+0:32:41.9 --> 0:32:48.2
+externalities to other parts of the market or other crypto markets that specialized in that
+
+0:32:48.2 --> 0:32:57.5
+specific algorithm the attacker was able to utilize the fastest means on the most vulnerable
+
+0:32:57.5 --> 0:33:05.3
+algorithm to create new verge so it actually demonstrates a couple of economic axioms that
+
+0:33:05.3 --> 0:33:11.5
+the attacker was a rational actor trying to maximize their gain based on specific information
+
+0:33:11.5 --> 0:33:18.2
+at their disposal, that not everyone had the exact same subset of information, and they took
+
+0:33:18.2 --> 0:33:23.4
+the path of least resistance to get there. They didn't use the less vulnerable algorithms and
+
+0:33:23.4 --> 0:33:30.5
+try to attack it. He used the most vulnerable algorithm. So that's how we use economic axioms
+
+0:33:30.5 --> 0:33:37.4
+to explain why the attacker did anything in the first place. Verge has nothing to do, and the
+
+0:33:37.4 --> 0:33:41.2
+the claim that these five algorithms are going to balance out perfectly
+
+0:33:41.2 --> 0:33:45.3
+has absolutely zero to do with free market economic axioms.
+
+0:33:45.5 --> 0:33:49.4
+They're a consequence of bad design, poor application,
+
+0:33:49.4 --> 0:33:55.4
+and complete misunderstanding of how those axioms are going to affect their protocol.
+
+0:33:55.9 --> 0:33:58.6
+So I just wanted to say that.
+
+0:33:58.8 --> 0:34:02.1
+That kind of rubbed me the wrong way because it was such an ignorant statement,
+
+0:34:02.1 --> 0:34:05.3
+and the whole rest of the article was so good
+
+0:34:05.3 --> 0:34:09.1
+that it just, it hurt me particularly bad.
+
+0:34:09.3 --> 0:34:13.0
+I was like, come on man, come on man, you're smart,
+
+0:34:13.2 --> 0:34:15.0
+you clearly know what you're talking about,
+
+0:34:15.5 --> 0:34:17.2
+leave it alone if you don't know anything about economics.
+
+0:34:18.6 --> 0:34:20.9
+It'd be the equivalent of me writing an article
+
+0:34:20.9 --> 0:34:23.7
+detailing and thoroughly explaining the circumstances
+
+0:34:23.7 --> 0:34:26.9
+or actions that led to some engine failure
+
+0:34:26.9 --> 0:34:30.8
+and a plane crash, but then really quick
+
+0:34:30.8 --> 0:34:33.3
+throwing in a jab that reality doesn't seem to align
+
+0:34:33.3 --> 0:34:38.6
+with those silly fluid dynamic axioms like the shitty plane design is a result of dumb physicists
+
+0:34:38.6 --> 0:34:45.1
+and not engineers it's not exactly the most intelligent criticism but you know whatever
+
+0:34:45.1 --> 0:34:51.9
+it was a single statement maybe I'm reading way way too much into it but uh maybe in the future
+
+0:34:51.9 --> 0:35:00.9
+we don't use the word free market economic axioms to describe bad developers but uh yeah the rest
+
+0:35:00.9 --> 0:35:06.2
+said this was absolutely great and that's the only point that i disagree with him on and maybe
+
+0:35:06.2 --> 0:35:12.0
+that required much much less explanation and it wasn't even meant that way but that's kind of the
+
+0:35:12.0 --> 0:35:18.0
+way it sounded and it's the way i took it so i figured i'd address it just for fun um again that
+
+0:35:18.0 --> 0:35:25.9
+one was by goldman daniel goldman the guy is clearly very knowledgeable and has a couple
+
+0:35:25.9 --> 0:35:30.4
+other good articles on the abacus crypto journal and i'm hoping i can find more work from him
+
+0:35:31.5 --> 0:35:32.5
+in other places.
+
+0:35:32.7 --> 0:35:33.6
+We've got other stories here.
+
+0:35:33.7 --> 0:35:34.9
+Let's see how much he's got here.
+
+0:35:37.3 --> 0:35:37.7
+Latest.
+
+0:35:37.8 --> 0:35:41.0
+It looks like most of it's on the Crypto Abacus Journal.
+
+0:35:41.6 --> 0:35:43.4
+But I will link to both of them.
+
+0:35:43.6 --> 0:35:45.5
+So please check them out
+
+0:35:45.5 --> 0:35:47.4
+and follow Daniel Goldman
+
+0:35:47.4 --> 0:35:49.9
+as well as the Abacus Crypto Journal
+
+0:35:49.9 --> 0:35:52.3
+if you find other things that you're interested in.
+
+0:35:52.5 --> 0:35:54.4
+But I'm definitely going to keep an eye on it
+
+0:35:54.4 --> 0:35:56.6
+because I really, really like this article.
+
+0:35:58.1 --> 0:35:59.4
+Minor criticism aside.
+
+0:36:00.7 --> 0:36:06.6
+And it was really informative, and it's really good to have somebody that you feel like you can rely on
+
+0:36:06.6 --> 0:36:09.4
+to explain some of the technical stuff that's going on.
+
+0:36:09.6 --> 0:36:13.0
+Because, honestly, it's hard to get this information any other way.
+
+0:36:13.1 --> 0:36:15.0
+You're always having to trust other people.
+
+0:36:15.4 --> 0:36:16.7
+And that was a really good article.
+
+0:36:16.9 --> 0:36:19.4
+So I appreciate that, Daniel Goldman.
+
+0:36:20.7 --> 0:36:26.6
+And don't forget to follow me on Twitter, at The Crypto Economy, and Medium as well, at The Crypto Economy.
+
+0:36:27.5 --> 0:36:30.9
+and, of course, subscribe to the podcast on iTunes.
+
+0:36:31.7 --> 0:36:34.7
+I've been having a little bit of a problem in the last couple days.
+
+0:36:34.7 --> 0:36:38.9
+It doesn't look like my iTunes episodes are propagating,
+
+0:36:38.9 --> 0:36:42.2
+so I sent a message to the iTunes crew,
+
+0:36:42.8 --> 0:36:44.7
+and hopefully that will get sorted out,
+
+0:36:44.7 --> 0:36:46.4
+but it's not showing up in my feeds.
+
+0:36:46.9 --> 0:36:49.4
+It's showing up in my account, but not in my feeds.
+
+0:36:49.5 --> 0:36:51.7
+So if you are having any problem with that
+
+0:36:51.7 --> 0:36:53.2
+and you don't seem to be getting the episodes,
+
+0:36:53.3 --> 0:36:54.9
+well, I guess if you don't hear this one, you won't know.
+
+0:36:54.9 --> 0:36:58.5
+but send me a message if you think you're having a problem still
+
+0:36:58.5 --> 0:37:00.2
+just so that I can make sure it's addressed.
+
+0:37:01.0 --> 0:37:02.9
+But yeah, subscribe to the podcast on iTunes
+
+0:37:02.9 --> 0:37:05.7
+and don't forget to share it with all your friends in crypto
+
+0:37:06.2 --> 0:37:10.7
+so they too can hear all the best articles in the crypto economy.
+
+0:37:11.3 --> 0:37:13.8
+All right, guys, thanks for listening and take it easy.

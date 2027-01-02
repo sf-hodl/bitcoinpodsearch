@@ -1,0 +1,878 @@
+0:00:05.6 --> 0:00:09.3
+don't have enough time to sit down and read all the best bitcoin articles
+
+0:00:09.3 --> 0:00:14.8
+well let us read them for you this is a crypto economy quick read
+
+0:00:27.4 --> 0:00:36.0
+all right guys welcome back to another crypto economy quick read i um we did episodes what is
+
+0:00:36.0 --> 0:00:47.3
+it 62 and 63 yeah 62 was about the channel factories and then 63 was about atomic swaps
+
+0:00:47.3 --> 0:00:52.9
+and those are both uh just digging a little bit deeper into references made in this article
+
+0:00:52.9 --> 0:00:58.4
+which we will be reading today another one by aaron von wordham and it is titled the future
+
+0:00:58.4 --> 0:01:05.4
+of bitcoin what lightning could look like and obviously it was posted on bitcoinmagazine.com
+
+0:01:05.4 --> 0:01:07.9
+But we will go ahead and jump in.
+
+0:01:10.3 --> 0:01:17.2
+After years of conceptualization and development, the first Lightning implementations are now in beta.
+
+0:01:17.5 --> 0:01:21.2
+As a result, more nodes are appearing online every day.
+
+0:01:21.3 --> 0:01:27.9
+A growing number of users are opening channels with one another, and some merchants even started to accept Lightning payments.
+
+0:01:28.2 --> 0:01:31.6
+But of course, these are still the very early days of the Lightning network.
+
+0:01:31.6 --> 0:01:36.8
+While the main implementations are usable and some wallets and other applications are
+
+0:01:36.8 --> 0:01:41.7
+available, Bitcoin's overlay payment network is projected to improve over the next few
+
+0:01:41.7 --> 0:01:47.9
+years in areas ranging from network architecture to security and usability and more.
+
+0:01:48.7 --> 0:01:53.8
+These are some of the more important Lightning projects currently in development.
+
+0:01:54.9 --> 0:01:57.1
+Dual Funded Channels
+
+0:01:57.9 --> 0:02:01.8
+The Lightning Network consists of a series of payment channels.
+
+0:02:02.0 --> 0:02:08.2
+Each payment channel exists between two users, allowing funds to be sent back and forth between them.
+
+0:02:08.6 --> 0:02:14.6
+However, in this early stage of development, payment channels can only be funded by one of the two parties.
+
+0:02:14.9 --> 0:02:24.0
+The funding party must first make a transaction to his counterparty, only then can that counterparty return a payment within the same payment channel.
+
+0:02:24.6 --> 0:02:29.4
+The Lightning Network white paper, however, proposed dual-funded channels,
+
+0:02:29.6 --> 0:02:36.4
+for which a specification proposal has now also been made by Async, the company behind Eclair.
+
+0:02:36.9 --> 0:02:43.2
+As the name suggests, dual-funded channels will let both users partly fund a payment channel
+
+0:02:43.2 --> 0:02:45.2
+by each depositing some Bitcoin.
+
+0:02:45.4 --> 0:02:48.6
+This should bring more flexibility to the Lightning user experience,
+
+0:02:48.6 --> 0:02:55.3
+experience, as users can immediately send as well as receive payment after having opened a channel.
+
+0:02:56.9 --> 0:03:05.1
+Submarine swaps. In order to make a Lightning payment, users must deposit funds in a Lightning
+
+0:03:05.1 --> 0:03:10.8
+channel. Once in a channel, these funds cannot be sent to regular on-chain Bitcoin addresses
+
+0:03:10.8 --> 0:03:16.5
+unless the channel is first closed. This means that Bitcoin in a Lightning channel is somewhat
+
+0:03:16.5 --> 0:03:22.8
+separated from Bitcoin in a regular wallet, not unlike how money in a checking account is somewhat
+
+0:03:22.8 --> 0:03:27.9
+separated from money in a savings account. But there are solutions to make switching between
+
+0:03:27.9 --> 0:03:36.1
+Lightning and on-chain payments more seamless. One solution is submarine swaps, developed by
+
+0:03:36.1 --> 0:03:43.4
+Alex Bosworth, but conceptualized by Lightning Labs CTO, Alaualua Asuntikin, even before that.
+
+0:03:43.9 --> 0:03:49.9
+submarine swaps essentially let users send lightning payments to a middleman on the
+
+0:03:49.9 --> 0:03:54.5
+lightning network that middleman will send a corresponding amount of bitcoin to a regular
+
+0:03:54.5 --> 0:04:00.4
+on-chain bitcoin address it also works the other way around users can send regular on-chain
+
+0:04:00.4 --> 0:04:05.5
+payments to the middleman and that middleman will then send a corresponding amount of bitcoin to a
+
+0:04:05.5 --> 0:04:11.7
+receiving lightning node on the lightning network importantly with submarine swaps this conversion
+
+0:04:11.7 --> 0:04:17.8
+is done atomically using a trick that is already embedded in the Lightning network. The Lightning
+
+0:04:17.8 --> 0:04:22.9
+payment and the on-chain payment can effectively be linked to each other. This makes it impossible
+
+0:04:22.9 --> 0:04:29.0
+for the middleman to steal funds by not forwarding the payment. In agreement with the users, he could
+
+0:04:29.0 --> 0:04:35.9
+charge a small fee for his service. Splicing. Another solution to make the Lightning user
+
+0:04:35.9 --> 0:04:42.5
+experience more seamless is called splicing. In essence, splicing would let a user top up funds
+
+0:04:42.5 --> 0:04:48.4
+in an existing lightning channel or drain funds from it, potentially while keeping the channel
+
+0:04:48.4 --> 0:04:54.2
+open. The idea is simple. Any lightning channel starts with an opening transaction, which ensures
+
+0:04:54.2 --> 0:05:00.0
+that both users consent to moving the funds in the channel. The rest of the lightning channel
+
+0:05:00.0 --> 0:05:05.8
+consists of a series of subsequent transactions exchanged between the users, which aren't usually
+
+0:05:05.8 --> 0:05:12.7
+broadcast to the bitcoin network the funds in the opening transaction don't move until the channel
+
+0:05:12.7 --> 0:05:21.6
+is closed when splicing in users take the opening transaction to instead send funds to a replacement
+
+0:05:21.6 --> 0:05:28.0
+opening transaction which includes more bitcoin from one or both users since this new opening
+
+0:05:28.0 --> 0:05:33.9
+transaction confirms on the blockchain the channel is topped up until the new opening transaction is
+
+0:05:33.9 --> 0:05:38.5
+confirmed, the two users can simply update both the old and the new channel
+
+0:05:38.5 --> 0:05:45.6
+at the same time to avoid any channel downtime. Conversely, when they splice
+
+0:05:45.6 --> 0:05:49.7
+out, users take the opening transaction to send funds to a regular on-chain
+
+0:05:49.7 --> 0:05:54.7
+address and potentially keep some of it in the channel using the same trick. This
+
+0:05:54.7 --> 0:05:59.6
+way users can make on-chain transactions straight out of a lightning channel.
+
+0:06:03.6 --> 0:06:08.9
+Each time a new payment is made, lightning channels between users are updated to reflect
+
+0:06:08.9 --> 0:06:14.3
+their mutual balances. The trick used to accomplish this currently involves a penalty
+
+0:06:14.3 --> 0:06:20.2
+for users who try to cheat by broadcasting an older balance, presumably because that older
+
+0:06:20.2 --> 0:06:25.6
+balance would pay them more. Cheating users can lose all the funds they have in a channel.
+
+0:06:26.2 --> 0:06:31.7
+The problem is that the broadcasting of old balances is not always a cheating attempt.
+
+0:06:32.0 --> 0:06:37.2
+There are a number of scenarios in which users can accidentally broadcast an older balance,
+
+0:06:37.4 --> 0:06:40.9
+for example because of a software bug or a backup gone wrong.
+
+0:06:41.2 --> 0:06:45.8
+In such scenarios, a complete loss of channel funds is quite a heavy punishment.
+
+0:06:46.9 --> 0:06:54.5
+First published on April 30th of 2018, L2 is the newest proposal featured in this article,
+
+0:06:54.5 --> 0:07:00.2
+developed by Blockstream's C-Lightning development team, Dr. Christian Decker and Rusty Russell,
+
+0:07:00.4 --> 0:07:02.3
+and Lightning Labs of Sunsican.
+
+0:07:03.2 --> 0:07:07.8
+L2 updates a channel by building a chain of time-locked transactions,
+
+0:07:08.1 --> 0:07:14.0
+where each transaction spends funds from the previous one to reflect the latest channel balance.
+
+0:07:14.3 --> 0:07:20.3
+If one user broadcasts an older transaction, representing an older channel balance,
+
+0:07:20.3 --> 0:07:27.4
+her counterparty has some time to broadcast the latest transaction, representing the latest channel balance.
+
+0:07:28.3 --> 0:07:33.8
+A solution like this could work today, but it isn't practical in cases of failure.
+
+0:07:34.0 --> 0:07:40.3
+It would require that the entire chain of transactions be broadcast and recorded on the Bitcoin blockchain,
+
+0:07:40.8 --> 0:07:43.5
+more or less defeating the purpose of the Lightning Network.
+
+0:07:44.3 --> 0:07:50.2
+Decker therefore proposed a soft fork change to the Bitcoin protocol to introduce a type
+
+0:07:50.2 --> 0:07:52.8
+of hierarchy in these types of transactions.
+
+0:07:53.2 --> 0:08:01.2
+Any newer transaction can override any older transaction without requiring that all transactions
+
+0:08:01.2 --> 0:08:03.5
+in the entire chain be broadcast.
+
+0:08:04.3 --> 0:08:09.9
+If this soft fork is adopted and activated on the Bitcoin network, Lightning users could
+
+0:08:09.9 --> 0:08:16.0
+create channels in both the current style and by using l2 depending on what they prefer
+
+0:08:18.2 --> 0:08:24.9
+compact client-side block filtering while the lightning network is a second layer protocol
+
+0:08:24.9 --> 0:08:30.6
+the bitcoin blockchain itself is still relevant for lightning users for security purposes
+
+0:08:30.6 --> 0:08:36.5
+specifically lightning users must keep an eye on the blockchain to see if specific transactions
+
+0:08:36.5 --> 0:08:43.5
+are included. This can be resource intensive, in particular for mobile users. A solution for this
+
+0:08:43.5 --> 0:08:50.7
+is called Simplified Payment Verification, or SPV, and was described in the Bitcoin white paper.
+
+0:08:51.4 --> 0:08:57.8
+Current SPV wallets use a trick called bloom filters to find out whether any relevant
+
+0:08:57.8 --> 0:09:04.4
+transactions happened. Unfortunately, bloom filters are rather privacy unfriendly, as wallets
+
+0:09:04.4 --> 0:09:09.6
+essentially reveal all of their addresses to nodes on the Bitcoin network. They also have
+
+0:09:09.6 --> 0:09:15.1
+some scaling and usability issues, as each individual SPV wallet takes up resources
+
+0:09:15.1 --> 0:09:21.5
+from at least one full Bitcoin node. To tackle these issues, Lightning Labs,
+
+0:09:21.6 --> 0:09:27.6
+Ashuntikin, and Alex Axelrod, along with Coinbase developer Jim Posen, designed a new solution
+
+0:09:27.6 --> 0:09:34.8
+called Compact Client-Side Block Filtering, which they are implementing in the Neutrino wallet.
+
+0:09:35.7 --> 0:09:42.2
+Compact Client-Side Block Filtering essentially inverts the trick that current SPV wallets use.
+
+0:09:42.4 --> 0:09:49.0
+Instead of wallets requesting transactions relevant to them by creating and sending out a bloom filter to full nodes,
+
+0:09:49.3 --> 0:09:53.1
+full nodes create a filter for all Neutrino wallets.
+
+0:09:53.1 --> 0:09:58.9
+The Neutrino wallet then uses this filter to establish that the relevant transaction did not happen,
+
+0:09:59.1 --> 0:10:02.8
+which is really all the users need to know to be sure they're not being cheated.
+
+0:10:03.2 --> 0:10:07.3
+If the filter produces a match, Neutrino fetches the relevant block
+
+0:10:07.3 --> 0:10:12.8
+to see if the match really concerns the exact transaction instead of a false positive.
+
+0:10:13.5 --> 0:10:17.4
+Interestingly, while this trick was designed with the Lightning experience in mind,
+
+0:10:17.6 --> 0:10:21.3
+it could be utilized to benefit regular light wallets as well.
+
+0:10:24.8 --> 0:10:30.8
+Watchtowers. To avoid being cheated, Lightning users must keep track of potential on-chain
+
+0:10:30.8 --> 0:10:37.2
+transactions that could be relevant to them. While compact client-side block filtering should
+
+0:10:37.2 --> 0:10:43.4
+make things much easier, users do need to check in once in a while to make sure they're not being
+
+0:10:43.4 --> 0:10:50.2
+cheated. If they forget to check, it creates a security risk. Watchtowers are a potential
+
+0:10:50.2 --> 0:10:55.5
+solution that can be traced back to the Lightning Network whitepaper and has since been improved by
+
+0:10:55.5 --> 0:11:01.3
+Lightning Network whitepaper co-author and lit developer Taj Dryja and others. As the name
+
+0:11:01.3 --> 0:11:08.2
+suggests, watchtowers could let users outsource blockchain monitoring to third parties. Current
+
+0:11:08.2 --> 0:11:14.7
+watchtower designs are not set in stone but would roughly work like this. Whenever users update a
+
+0:11:14.7 --> 0:11:20.2
+channel, they send a small data packet to a watchtower. The first part of this package is a
+
+0:11:20.2 --> 0:11:24.9
+hint of a transaction that they should look out for, as if it were a piece of a puzzle.
+
+0:11:25.7 --> 0:11:31.3
+This hint alone doesn't reveal anything about the content of the transaction that the watchtower
+
+0:11:31.3 --> 0:11:38.5
+must look out for, so users don't give up any privacy in this sense. However, if the relevant
+
+0:11:38.5 --> 0:11:44.0
+transaction shows up in the Bitcoin blockchain, the watchtower can use the hint to recognize it.
+
+0:11:44.0 --> 0:11:53.6
+Then, with the transaction data on the blockchain itself, the watchtower can use the second part of the package they've received to reconstruct the penalty transaction.
+
+0:11:53.9 --> 0:12:03.7
+This penalty transaction sends all funds in the channel to the user that is being cheated, or in the case of L2, it just broadcasts the correct channel balance.
+
+0:12:05.2 --> 0:12:12.3
+The penalty transaction can also be designed to let the watchtower claim part of the funds
+
+0:12:12.3 --> 0:12:15.5
+as a reward, as an incentive to do its job.
+
+0:12:16.1 --> 0:12:20.0
+Users can outsource channel monitoring to multiple watchtowers.
+
+0:12:20.2 --> 0:12:25.4
+Even if one fails, another might not, limiting the risk for Lightning users to the point
+
+0:12:25.4 --> 0:12:27.3
+where it's arguably negligible.
+
+0:12:29.6 --> 0:12:31.6
+Atomic Multipath Payments
+
+0:12:33.1 --> 0:12:39.8
+what makes the lightning network a network is that the payment channels between users are
+
+0:12:39.8 --> 0:12:45.9
+interconnected users can pay across payment channels through peers on the network that
+
+0:12:45.9 --> 0:12:52.5
+act as quote middlemen to users they don't have a direct channel open with however right now
+
+0:12:52.5 --> 0:12:59.8
+a single payment must be routed over a single route if one user wants to pay 5 mil of btc to
+
+0:12:59.8 --> 0:13:06.3
+another, not only must he have 5 MBTC in a single channel, all the middlemen in the route
+
+0:13:06.3 --> 0:13:10.6
+must also have 5 MBTC ready in a channel to forward.
+
+0:13:11.0 --> 0:13:15.0
+The bigger a payment is, the smaller the odds of this being the case.
+
+0:13:16.1 --> 0:13:21.7
+Atomic multipath payments, or AMPs, could go a long way of solving this limitation.
+
+0:13:22.4 --> 0:13:28.1
+First proposed by Lightning Labs Asuntikin and Connor Frommnacht, the idea is simple.
+
+0:13:28.7 --> 0:13:32.3
+Larger payments can be cut up into smaller pieces,
+
+0:13:32.6 --> 0:13:37.6
+all of which have their own route from the payer to the payee through different middlemen.
+
+0:13:38.1 --> 0:13:43.0
+A challenge to realize this solution is that Lightning payments can fail,
+
+0:13:43.0 --> 0:13:46.7
+which would in this case mean that a payment is made partially.
+
+0:13:47.3 --> 0:13:52.0
+Partial payments can easily be a bigger problem than no payment at all, however.
+
+0:13:52.2 --> 0:13:54.7
+A merchant won't be satisfied with a partial payment,
+
+0:13:54.7 --> 0:13:58.1
+while a customer won't be happy spending any money for nothing.
+
+0:13:59.4 --> 0:14:05.9
+The solution to this problem is that AMPs use an extension to the hash time lock contracts,
+
+0:14:06.0 --> 0:14:11.9
+which are already used along lightning routes, and involve passing secret data along a network.
+
+0:14:12.6 --> 0:14:16.8
+Using a trick similar to the one used by deterministic wallets,
+
+0:14:17.0 --> 0:14:20.3
+which generate multiple Bitcoin addresses from a single seed,
+
+0:14:20.3 --> 0:14:26.5
+The smaller pieces of a larger payment can only be redeemed by the payee if all of them are.
+
+0:14:26.7 --> 0:14:32.0
+If some secret data doesn't make it through the route whole, the entire payment fails.
+
+0:14:33.6 --> 0:14:34.9
+Atomic swaps.
+
+0:14:36.1 --> 0:14:39.8
+The Lightning Network is designed as a scaling layer for Bitcoin.
+
+0:14:40.1 --> 0:14:44.4
+But since many altcoins are software forks of Bitcoin's codebase,
+
+0:14:44.7 --> 0:14:49.7
+it's often not difficult to create similar scaling layers for these altcoins.
+
+0:14:50.3 --> 0:14:56.9
+Already, a small Litecoin lightning network exists, and more lightning networks are likely to follow.
+
+0:14:58.0 --> 0:14:58.8
+Interestingly,
+
+0:14:59.2 --> 0:15:03.6
+These networks don't need to remain separated in the future.
+
+0:15:04.1 --> 0:15:09.2
+Using a fundamental building block of the Lightning Network called Atomic Swaps,
+
+0:15:09.9 --> 0:15:15.7
+first proposed by Tier Nolan and realized on Lightning by Lightning Labs from NET,
+
+0:15:16.3 --> 0:15:20.1
+payment channels can be linked across different blockchains.
+
+0:15:20.6 --> 0:15:23.6
+In other words, a user can send Bitcoin,
+
+0:15:24.1 --> 0:15:27.7
+and as long as a node on the network is willing to make the exchange,
+
+0:15:27.7 --> 0:15:34.8
+another user can receive the payment as Litecoin. Of course, this also means that
+
+0:15:34.8 --> 0:15:39.6
+users can send such payments to themselves. They can send Bitcoin and
+
+0:15:39.6 --> 0:15:44.2
+receive Litecoin. In effect, the Lightning Network could establish a
+
+0:15:44.2 --> 0:15:50.8
+network of trustless cryptocurrency exchanges. For more information on this
+
+0:15:50.8 --> 0:15:55.5
+topic, see Atomic Swaps, how the Lightning Network extends to altcoins.
+
+0:15:57.8 --> 0:16:04.2
+channel factories the main benefit of the lightning network is arguably its potential
+
+0:16:04.2 --> 0:16:10.8
+to vastly increase the upper limit of bitcoin transactions without burdening the bitcoin
+
+0:16:10.8 --> 0:16:17.9
+network as long as two users both have funds in their channel they can pay each other a virtually
+
+0:16:17.9 --> 0:16:25.5
+unlimited number of times while only requiring two on-chain transactions one to open a payment
+
+0:16:25.5 --> 0:16:31.7
+channel and one to close it. Still, two transactions per payment channel could add up if
+
+0:16:31.7 --> 0:16:39.2
+Bitcoin and Lightning Network gain more adoption over time. A proposal by ETH Zurich researchers
+
+0:16:39.2 --> 0:16:45.1
+Christian Decker, also of Blockstream, Roger Wattenhofer, and Conrad Burchard called channel
+
+0:16:45.1 --> 0:16:50.8
+factories could further decrease the average number of on-chain transactions required per
+
+0:16:50.8 --> 0:16:57.9
+payment channel, perhaps significantly. Loosely based on an earlier lightning-like proposal by
+
+0:16:57.9 --> 0:17:03.9
+Decker and Wattenhofer from 2015, channel factories are a type of payment channel that
+
+0:17:03.9 --> 0:17:10.2
+can exist among many users. Meanwhile, like any payment channel, a channel factory only ever
+
+0:17:10.2 --> 0:17:16.0
+requires two on-chain transactions. And if Schnorr signatures are implemented on Bitcoin,
+
+0:17:16.0 --> 0:17:22.0
+these transactions could be quite compact, even if it involves many users.
+
+0:17:22.6 --> 0:17:28.7
+The channel factories can, in turn, act sort of like sub-channels for the Lightning Network.
+
+0:17:29.0 --> 0:17:35.5
+Participants within a channel factory can open and close a virtually unlimited number of Lightning channels
+
+0:17:35.5 --> 0:17:40.4
+with each other without requiring any additional on-chain transactions.
+
+0:17:40.4 --> 0:17:51.1
+By doing so, they could, in theory, bring the number of required on-chain transactions for the Lightning Network down by a magnitude.
+
+0:17:52.2 --> 0:18:00.0
+For more information on this topic, see, this new scaling layer could make payment channels 10 times more effective.
+
+0:18:02.5 --> 0:18:10.0
+And those references that were made were the articles that we read in episode 62 about atomic swaps.
+
+0:18:10.4 --> 0:18:15.6
+Or no, actually, that was 62 was on the channel factories and 63 was about atomic swaps.
+
+0:18:16.3 --> 0:18:20.6
+So if you have not listened to those yet, I encourage you to go back and listen to them.
+
+0:18:20.7 --> 0:18:28.0
+They're very good and give more detail than this article hits about those two topics specifically.
+
+0:18:28.6 --> 0:18:30.5
+But I thought this was awesome.
+
+0:18:30.7 --> 0:18:36.4
+Clearly, there is a ton of work going into this and developing.
+
+0:18:36.4 --> 0:18:44.0
+it's kind of amazing how many things you can build with the same two or three lego pieces of a smart
+
+0:18:44.0 --> 0:18:53.2
+contract that you can rely on and are secure and uh that simple concept of taking a hash time lock
+
+0:18:53.2 --> 0:19:01.0
+contract and as soon as the first coin is redeemed from someone in the payment or someone is in the
+
+0:19:01.0 --> 0:19:05.2
+channel or route or sequence of routes in the
+
+0:19:05.2 --> 0:19:09.4
+context of AMP's multi-path payments, the fact that
+
+0:19:09.4 --> 0:19:13.4
+you're releasing that piece of information that makes all of these other transactions
+
+0:19:14.1 --> 0:19:16.3
+immediately valid and go through is
+
+0:19:16.3 --> 0:19:20.8
+what you can build with is just kind of amazing. That was
+
+0:19:20.8 --> 0:19:24.6
+nine different improvements in total
+
+0:19:24.6 --> 0:19:29.1
+of changes and or new functionality coming to the Lightning Network
+
+0:19:29.1 --> 0:19:34.0
+to make it more streamlined and eventually there's going to be services and developers
+
+0:19:34.0 --> 0:19:42.9
+that really wrap and package this up into a simple interface and it's going to be amazing
+
+0:19:42.9 --> 0:19:49.0
+what the possibilities are. I think we'll first see services come out that essentially do a lot
+
+0:19:49.0 --> 0:19:54.9
+of this management on the back end for like light wallets which will be interesting to see as we
+
+0:19:54.9 --> 0:20:00.8
+move from the current Lite wallet setup to something more akin to Lightning wallets or
+
+0:20:00.8 --> 0:20:07.2
+any sort of really second layer protocol that obviously Lightning Network seems to have the
+
+0:20:07.2 --> 0:20:13.8
+upper hand here. I know Raiden is coming to Ethereum, but I have not seen any big news on
+
+0:20:13.8 --> 0:20:21.2
+that one recently. I did have a couple little points I wanted to hit. One is Aaron uses the
+
+0:20:21.2 --> 0:20:28.6
+term middlemen a number of times particularly regarding the submarine swaps section and it
+
+0:20:28.6 --> 0:20:33.6
+kind of sounded like he does actually address it and explain it after the two paragraphs of
+
+0:20:33.6 --> 0:20:39.4
+explanation but it kind of sounded like we're throwing trusted third parties back into this
+
+0:20:39.4 --> 0:20:46.8
+but understand it's no more middlemen than any any particular note on a route in a lightning
+
+0:20:46.8 --> 0:20:54.9
+channel. And as he explained, there's not really any trust involved. With the hash time lock
+
+0:20:54.9 --> 0:21:04.6
+contracts, when the payout happens on the blockchain, it releases the key or the secret
+
+0:21:04.6 --> 0:21:10.9
+data needed to unlock the HTLC payment on the Lightning network and or vice versa. I'm not even
+
+0:21:10.9 --> 0:21:16.8
+sure which comes first, or if that's dependent on the direction. But essentially, as soon as
+
+0:21:16.8 --> 0:21:25.7
+one payment goes through, you can be sure to redeem the other payment. So in some sense of
+
+0:21:25.7 --> 0:21:30.4
+it, they are middlemen, but just know that they are not trusted middlemen. You're not really
+
+0:21:30.4 --> 0:21:36.6
+worrying, or you don't have to care which node on the network is fulfilling the submarine swap.
+
+0:21:38.3 --> 0:21:43.9
+so and another point that I wanted to hit just because it's a it's kind of a common
+
+0:21:45.2 --> 0:21:51.8
+criticism that you'll hear is that users will have to pay for watchtowers and this will be
+
+0:21:51.8 --> 0:21:58.4
+like this terrible fee and and also have to trust watchtowers and all these different ways
+
+0:21:58.4 --> 0:22:08.3
+and so I wanted to make a key point was first is the hint given to the watchtowers as he noted
+
+0:22:08.3 --> 0:22:15.1
+do not does not reveal any information about the transaction it doesn't give them any of the deeper
+
+0:22:15.1 --> 0:22:22.8
+like amounts inputs outputs for the transaction when it is broadcast to the blockchain then they
+
+0:22:22.8 --> 0:22:28.1
+could see it so during a dispute you essentially would lose privacy over what transaction was
+
+0:22:28.1 --> 0:22:34.7
+being disputed and that is simply so that the watchtower can step in and confirm the honest
+
+0:22:34.7 --> 0:22:42.2
+player getting the coins and now in addition in regard to the fees is I've heard a lot of people
+
+0:22:42.2 --> 0:22:46.3
+claims like oh watchtowers you're going to require fees all the time and it's going to be such a
+
+0:22:46.3 --> 0:22:52.6
+headache and there's going to be fees everywhere all of these to me all of these like little
+
+0:22:52.6 --> 0:23:00.9
+microservices that are referred to seem to be something that would have very negligible fees.
+
+0:23:01.4 --> 0:23:10.4
+Clearly, the routing fees today in particular are just unbelievably tiny, and maybe that will
+
+0:23:10.4 --> 0:23:16.9
+increase, but it seems to be consistently like one, two Satoshi every time when I see people
+
+0:23:16.9 --> 0:23:24.6
+post about this information. And with the watchtowers is you may not even ever have to pay
+
+0:23:24.6 --> 0:23:32.1
+a fee unless there's a dispute because, and this doesn't seem obvious at first. This isn't kind of
+
+0:23:32.1 --> 0:23:36.8
+the first thing that you would think of. At first you would think, okay, so I'm paying a watchtower
+
+0:23:36.8 --> 0:23:43.6
+like a subscription fee, what, to watch for my transactions? But it's interesting that, and I'll
+
+0:23:43.6 --> 0:23:49.8
+actually say this quote from the article that quote the penalty transaction can also be designed
+
+0:23:49.8 --> 0:23:58.2
+to let the watchtower claim part of the funds as a reward as an incentive to do its job end quote so
+
+0:23:59.1 --> 0:24:05.0
+uh what's interesting there is that watchtowers could actually be competing for free to try to
+
+0:24:05.0 --> 0:24:16.5
+grab as many of these transaction hints so that they can be the one to settle the dispute
+
+0:24:16.5 --> 0:24:22.5
+because you've organized it in such a way that, and again, this is the penalty transaction,
+
+0:24:22.7 --> 0:24:28.4
+so this would be the other users, the cheating users, funds that you're paying the watchtower
+
+0:24:28.4 --> 0:24:29.9
+with, not your own.
+
+0:24:29.9 --> 0:24:46.6
+So it's not costing you anything. They are competing to be the arbiters for any disputes that do come up because you're letting the cheater pay for the watchtower service, and that is only in the case of an actual dispute.
+
+0:24:46.6 --> 0:25:01.3
+So I thought that was a really interesting and not obvious at first glance use of the rebuilding or designing the penalty transaction or branch in the commitment for Lightning.
+
+0:25:02.4 --> 0:25:09.2
+And the last thing I wanted to hit was Atomic Multipath Payments, or AMPs for short.
+
+0:25:10.0 --> 0:25:25.2
+This one, I think, is going to be a really, really big deal for making the whole Lightning process and wallet interface simple.
+
+0:25:25.2 --> 0:25:29.2
+and to be able to send larger payments
+
+0:25:29.2 --> 0:25:33.4
+I think is going to be a really important piece of that
+
+0:25:33.4 --> 0:25:36.9
+mostly because I think reliability will come from
+
+0:25:36.9 --> 0:25:42.4
+and robustness as it grows will come from having more channels
+
+0:25:42.4 --> 0:25:48.4
+rather than specifically having a few channels with larger balances.
+
+0:25:49.6 --> 0:25:53.3
+So kind of in comparison, rather than thinking that Lightning Network
+
+0:25:53.3 --> 0:26:00.2
+would be able to grow in payment size by having the same two channels open that you might have
+
+0:26:00.2 --> 0:26:07.5
+early on with just much larger balances in the channel, but maybe instead having eight or nine
+
+0:26:07.5 --> 0:26:13.9
+channels open with a number of different nodes, maybe eight or nine nodes, and having still a
+
+0:26:13.9 --> 0:26:21.3
+moderate to smaller balance in each channel, but be able to use five, six at any time very quickly
+
+0:26:21.3 --> 0:26:28.2
+and seamlessly to make multi-path payments for any larger purchase that you might do at a grocery
+
+0:26:28.2 --> 0:26:36.5
+store shopping or something similar to that. So I think all these are huge developments and I'm
+
+0:26:36.5 --> 0:26:41.5
+really excited to see all these play out. And from everything I've heard and for the little bit that
+
+0:26:41.5 --> 0:26:47.5
+I've been playing around with it myself, the advancements and the reliability of payments
+
+0:26:47.5 --> 0:26:53.6
+has really improved massively over the short time span of the network's existence so far.
+
+0:26:54.2 --> 0:27:01.1
+There were a number of times where I had just a lot of headache trying to get the nodes to respond,
+
+0:27:01.1 --> 0:27:03.2
+and I think it was partly also that it was testnet,
+
+0:27:03.3 --> 0:27:08.6
+so most people were just kind of jumping on, playing with stuff for a couple of hours,
+
+0:27:08.6 --> 0:27:11.3
+opening some channels, and then dropping offline.
+
+0:27:11.4 --> 0:27:14.8
+So by its nature, nobody was really serious about it.
+
+0:27:15.0 --> 0:27:16.8
+It was a testnet.
+
+0:27:16.8 --> 0:27:27.7
+So it's really awesome to see such quick improvement as well as so many new things coming to Lightning Network in the next couple of months.
+
+0:27:28.0 --> 0:27:31.4
+So as always, we will keep a close eye on it.
+
+0:27:32.3 --> 0:27:38.1
+And lastly, I want to give a big shout out to BitcoinMagazine.com.
+
+0:27:38.7 --> 0:27:41.5
+These guys have been around for a really long time.
+
+0:27:41.5 --> 0:27:51.2
+I can't even remember. I was very happy to have a copy of the very first Bitcoin magazine issue.
+
+0:27:51.7 --> 0:27:56.3
+And I still think I have like the first like six or seven unopened.
+
+0:27:56.9 --> 0:28:00.1
+And they have been an awesome source of news.
+
+0:28:00.2 --> 0:28:04.7
+And particularly back then, you couldn't find, it was Reddit or nothing.
+
+0:28:05.2 --> 0:28:09.4
+Like there were no real publications in the Bitcoin space.
+
+0:28:09.4 --> 0:28:12.4
+and Bitcoin Magazine quickly stood out
+
+0:28:12.4 --> 0:28:15.1
+as a very reliable source
+
+0:28:15.1 --> 0:28:16.9
+that always did their homework
+
+0:28:16.9 --> 0:28:20.5
+and always focused on the tech
+
+0:28:20.5 --> 0:28:24.0
+and important developments going on
+
+0:28:24.0 --> 0:28:25.3
+rather than a lot of the fluff
+
+0:28:25.3 --> 0:28:29.0
+and kind of nonsense hype that is in this industry.
+
+0:28:29.2 --> 0:28:31.5
+So a big thank you to those guys
+
+0:28:32.6 --> 0:28:34.4
+for sticking around
+
+0:28:34.4 --> 0:28:37.2
+and being such a reliable source of information
+
+0:28:37.2 --> 0:28:44.3
+And with that, also thank you Aaron Von Wordem because his ability to explain some of this
+
+0:28:44.3 --> 0:28:47.6
+more technical stuff is the whole reason that I have come this far.
+
+0:28:47.8 --> 0:28:53.0
+I've been reading him for a very long time and I love having someone that I can just
+
+0:28:53.0 --> 0:28:57.9
+see the article and know that I'm going to get really good, dense information about what's
+
+0:28:57.9 --> 0:28:58.4
+going on.
+
+0:28:58.9 --> 0:29:05.0
+So with that, don't forget to follow both of them at Bitcoin Magazine and I will tag Aaron
+
+0:29:05.0 --> 0:29:12.3
+in the post. And follow me on Twitter at The Crypto Economy and Medium at The Crypto Economy
+
+0:29:12.3 --> 0:29:19.4
+as well. Subscribe to the podcast on iTunes. And I will catch you guys next time. Don't forget to
+
+0:29:19.4 --> 0:29:24.1
+share it with all your friends. This has been a Crypto Economy Quick Read. Take it easy, guys.

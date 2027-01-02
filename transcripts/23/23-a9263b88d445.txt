@@ -1,0 +1,1040 @@
+0:00:05.6 --> 0:00:09.3
+don't have enough time to sit down and read all the best Bitcoin articles
+
+0:00:09.3 --> 0:00:14.7
+well let us read them for you this is a Crypto Economy Quick Read
+
+0:00:26.9 --> 0:00:34.9
+all right guys welcome back to another crypto economy quick read if you listen to the previous
+
+0:00:34.9 --> 0:00:40.5
+episode about peter wella uh the core dev who's responsible essentially for segwit
+
+0:00:41.9 --> 0:00:44.7
+you'll know that that's what I wanted to hit today
+
+0:00:44.7 --> 0:00:46.5
+is some background
+
+0:00:47.4 --> 0:00:49.5
+this one hits a lot of the history
+
+0:00:49.5 --> 0:00:52.5
+as well as a decent foundation of
+
+0:00:52.5 --> 0:00:55.0
+why it was created in the first place
+
+0:00:55.0 --> 0:00:57.2
+and how it evolved during the process
+
+0:00:58.0 --> 0:00:59.3
+it is titled
+
+0:00:59.3 --> 0:01:01.7
+The Long Road to Segwit
+
+0:01:01.7 --> 0:01:05.9
+How Bitcoin's Biggest Protocol Upgrade Became Reality
+
+0:01:05.9 --> 0:01:09.7
+and it is written by none other than Aaron Von Wordem
+
+0:01:09.7 --> 0:01:20.7
+and was posted on BitcoinMagazine.com on August 23rd of 2017, the day Segwit was activated.
+
+0:01:21.5 --> 0:01:23.8
+So let's go ahead and jump into it.
+
+0:01:27.1 --> 0:01:31.2
+Segregated Witness, or Segwit, has activated on Bitcoin.
+
+0:01:31.6 --> 0:01:37.3
+As of today, all Segwit-ready nodes on the Bitcoin network are enforcing the new rules,
+
+0:01:37.3 --> 0:01:41.1
+marking Bitcoin's biggest protocol upgrade to date.
+
+0:01:42.0 --> 0:01:46.4
+But activation did not come easy, and it did not come fast.
+
+0:01:46.7 --> 0:01:50.4
+This is a look back at the long road to Segwit.
+
+0:01:52.4 --> 0:01:53.5
+The problem.
+
+0:01:54.8 --> 0:01:57.6
+Bitcoin transactions consist of two main parts.
+
+0:01:57.8 --> 0:02:03.1
+One part is the base transaction data that covers which Bitcoins are being moved
+
+0:02:03.1 --> 0:02:07.1
+and where they are being moved to, as well as some other data.
+
+0:02:07.3 --> 0:02:10.0
+The second part is called the witness.
+
+0:02:10.2 --> 0:02:16.0
+This contains a bit of code with cryptographic signature data, which proves that the owner
+
+0:02:16.0 --> 0:02:19.3
+of a Bitcoin really did want to spend the Bitcoin.
+
+0:02:20.3 --> 0:02:24.4
+It's this signature data that brings a slight complication with it.
+
+0:02:24.6 --> 0:02:31.7
+In what is referred to as the malleability bug, Bitcoin signatures can be slightly altered
+
+0:02:31.7 --> 0:02:39.0
+by anyone, even after these signatures are created and without invalidating the signatures.
+
+0:02:40.1 --> 0:02:45.6
+This, in turn, means that the appearance of the whole transaction, and more specifically
+
+0:02:45.6 --> 0:02:52.0
+the transaction identifier, can be altered by those relaying transactions over the Bitcoin
+
+0:02:52.0 --> 0:02:56.0
+network or by miners that include transactions in blocks.
+
+0:02:57.2 --> 0:03:00.1
+This doesn't need to be a big problem in itself.
+
+0:03:00.7 --> 0:03:06.8
+Transactions are still valid and will move the Bitcoins from the same place to the same place under all the same conditions.
+
+0:03:07.2 --> 0:03:14.5
+However, it does complicate creating newer transactions depending on unconfirmed transactions.
+
+0:03:14.9 --> 0:03:20.0
+New transactions need to know the transaction identifier that they rely on.
+
+0:03:20.2 --> 0:03:29.1
+This in turn makes it significantly harder to build certain second-layer protocols on top of Bitcoin, like bidirectional payment channels.
+
+0:03:30.3 --> 0:03:31.4
+The idea.
+
+0:03:33.5 --> 0:03:42.5
+The general idea to solve the malleability bug by quote separating signature data from other transaction data stems back several years.
+
+0:03:43.3 --> 0:03:58.0
+As far back as 2012, the likes of Bitcoin Core contributors Russell O'Connor, Matt Corallo, Luke Dasher, and Gregory Maxwell, as well as Bitcoin Talk moderator Thamos, discussed the issue on IRC Bitcoin development channels.
+
+0:03:58.4 --> 0:04:02.6
+But at that time, they didn't see a tenable way of pulling it off on the Bitcoin network.
+
+0:04:03.9 --> 0:04:08.6
+A year later, in August of 2013, the issue resurfaced,
+
+0:04:08.6 --> 0:04:14.4
+as Bitcoin Core contributors Peter Todd and Gregory Maxwell were having similar discussions on IRC.
+
+0:04:15.3 --> 0:04:19.5
+But now the two were making progress with their ideas to counter malleability.
+
+0:04:20.3 --> 0:04:20.9
+Quote,
+
+0:04:21.3 --> 0:04:26.4
+I'm talking about making the entirety of the script sig largely separate, Maxwell wrote.
+
+0:04:26.4 --> 0:04:33.2
+quote, I'd even suggest using as transaction ID the transaction without the script SIGs, end quote.
+
+0:04:34.0 --> 0:04:38.7
+Another month later, Maxwell and this time well-known cryptographer Dr. Adam Back
+
+0:04:38.7 --> 0:04:42.0
+were discussing the malleability issue on IRC once again.
+
+0:04:42.4 --> 0:04:46.8
+Now Back suggested computing the transaction ID by omitting the signature.
+
+0:04:47.0 --> 0:04:52.8
+Though Maxwell commented, quote, getting the SIG out of the TX ID could help,
+
+0:04:52.8 --> 0:04:58.6
+but that would be a very deep, hard-forking change, and it's actually tricky to make secure, end quote.
+
+0:04:59.6 --> 0:05:00.9
+The sidechain
+
+0:05:02.4 --> 0:05:09.9
+In August of 2014, blockchain technology company Blockstream was founded by the same Adam Back and Gregory Maxwell,
+
+0:05:10.2 --> 0:05:17.3
+as well as entrepreneur and investor Austin Hill and several Bitcoin Core developers, including Dr. Peter Wella.
+
+0:05:17.3 --> 0:05:24.0
+The company was set to focus on sidechains, alternative blockchains that can effectively be pegged to Bitcoin.
+
+0:05:24.9 --> 0:05:32.4
+By early 2015, Blockstream engineers decided to implement a new feature in the company's prototype sidechain elements,
+
+0:05:32.7 --> 0:05:35.4
+which was publicly announced in June of that year.
+
+0:05:36.0 --> 0:05:41.3
+This feature would conclusively solve the malleability issue on the sidechain
+
+0:05:41.3 --> 0:05:47.2
+by separating base transaction data from witness data into different data structures.
+
+0:05:47.3 --> 0:05:51.7
+The name of this new feature was, of course, Segregated Witness.
+
+0:05:56.8 --> 0:06:04.3
+It had been looming for some time, technically since October 2010, more concretely since
+
+0:06:04.3 --> 0:06:12.7
+February of 2013, and finally publicly, bursting onto the scene by the spring of 2015, the
+
+0:06:12.7 --> 0:06:20.8
+block size limit dispute. Former Bitcoin Core lead developer Gavin Andresen and Bitcoin J developer
+
+0:06:20.8 --> 0:06:27.0
+Mike Hearn in particular believed that Bitcoin's 1MB block size limit should be increased with a
+
+0:06:27.0 --> 0:06:33.1
+hard fork, an incompatible protocol change that would require almost the entire Bitcoin ecosystem
+
+0:06:33.1 --> 0:06:39.9
+to upgrade. No easy task, even more so because there was no community-wide consensus for this
+
+0:06:39.9 --> 0:06:47.4
+change. Regardless, by the summer of 2015, Andreessen and Hearn announced that they will
+
+0:06:47.4 --> 0:06:54.3
+move forward with their plans using the alternative Bitcoin XT software client. The controversial
+
+0:06:54.3 --> 0:06:59.1
+nature of the effort put the Bitcoin development community and industry in somewhat of a state
+
+0:06:59.1 --> 0:07:05.6
+of emergency. In an attempt to resolve the divide and potentially help figure out a resolution to
+
+0:07:05.6 --> 0:07:11.4
+the block size dispute, two conferences or workshops were quickly organized in the latter
+
+0:07:11.4 --> 0:07:20.5
+half of 2015. Scaling Bitcoin Montreal and Scaling Bitcoin Hong Kong. One of the most promising
+
+0:07:20.5 --> 0:07:26.8
+scaling proposals presented in Montreal was the Lightning Network, a sophisticated second-layer
+
+0:07:26.8 --> 0:07:32.3
+scaling solution that was detailed in a white paper published by Joseph Poon and Thaddeus
+
+0:07:32.3 --> 0:07:39.0
+Strygia only months earlier. The only problem? This solution would require a malleability fix.
+
+0:07:41.0 --> 0:07:42.6
+The Soft Fork
+
+0:07:45.2 --> 0:07:51.0
+At this point in time, developers were still not sure if and how the malleability bug could be
+
+0:07:51.0 --> 0:07:56.6
+fixed. Most still thought segregated witness could not be implemented on Bitcoin's main chain
+
+0:07:56.6 --> 0:08:02.8
+without a hard fork. But not Bitcoin Core contributor and Bitcoin Nots maintainer Luke
+
+0:08:02.8 --> 0:08:09.4
+Dasher. In October of 2015, right between the two scaling Bitcoin conferences, Bitcoin Core
+
+0:08:09.4 --> 0:08:16.5
+contributors Eric Lombroso, Peter Wella, Vladimir Von Delon, and Luke Dasher discussed a potential
+
+0:08:16.5 --> 0:08:23.7
+new model for soft forks on IRC. During this chat, Dasher pointed out that the proposed mechanism
+
+0:08:23.7 --> 0:08:27.8
+wouldn't work for all potential soft forks, like a Segwit soft fork.
+
+0:08:28.8 --> 0:08:31.3
+Interestingly, what Dasher considered obvious,
+
+0:08:31.6 --> 0:08:34.1
+the option to deploy Segwit as a soft fork,
+
+0:08:34.3 --> 0:08:36.6
+had not even been considered by others at all,
+
+0:08:36.6 --> 0:08:40.9
+and even Dasher didn't seem to realize the implications of this possibility at first.
+
+0:08:41.7 --> 0:08:43.8
+To deploy Segwit as a soft fork,
+
+0:08:44.0 --> 0:08:47.2
+witness data had to be placed in a new part of a Bitcoin block,
+
+0:08:47.4 --> 0:08:50.1
+and the anchor for all of this witness data,
+
+0:08:50.1 --> 0:08:56.0
+the Merkle route, had to be moved to a somewhat unconventional part of a Bitcoin block,
+
+0:08:56.3 --> 0:09:03.2
+the Coinbase transaction that rewards miners' new coins. While unconventional, the Bitcoin
+
+0:09:03.2 --> 0:09:08.3
+core contributors would, over the days and the weeks that followed, also come to realize that
+
+0:09:08.3 --> 0:09:13.9
+this method opened up an interesting bonus. By creating a new part of a Bitcoin block for the
+
+0:09:13.9 --> 0:09:20.2
+witness data, Bitcoin's block size could be increased in such a way that non-upgraded nodes
+
+0:09:20.2 --> 0:09:26.3
+wouldn't notice. This could actually increase Bitcoin's block size without increasing Bitcoin's
+
+0:09:26.3 --> 0:09:33.3
+existing block size limit. Mere weeks before the second Bitcoin scaling workshop, several Bitcoin
+
+0:09:33.3 --> 0:09:38.3
+core contributors thought that they may finally have found at least a temporary solution for the
+
+0:09:38.3 --> 0:09:44.1
+block-size-limit dispute. Segregated Witness would effectively increase the limit in a backward
+
+0:09:44.1 --> 0:09:50.2
+compatible manner, while at the same time fixing the long-standing malleability bug, thereby
+
+0:09:50.2 --> 0:09:57.1
+enabling more advanced scaling solutions like the Lightning Network. A win-win-win solution,
+
+0:09:57.3 --> 0:10:05.8
+or so they thought. The presentation. Segregated Witness as a soft fork was first presented by
+
+0:10:05.8 --> 0:10:11.5
+Peter Wella in December of 2015, at the second edition of the Scaling Bitcoin Workshops in
+
+0:10:11.5 --> 0:10:17.0
+Hong Kong. Many first heard about the proposal there, and it initially seemed to be welcomed
+
+0:10:17.0 --> 0:10:23.0
+with enthusiasm. Shortly after this second edition of Scaling Bitcoin had ended, Gregory
+
+0:10:23.0 --> 0:10:28.8
+Maxwell proposed what has become known as the Scaling Roadmap, which featured Segwit as a
+
+0:10:28.8 --> 0:10:33.9
+centerpiece. This roadmap was quickly endorsed by the Bitcoin Core development team, as well as
+
+0:10:33.9 --> 0:10:42.6
+other developers and users in the broader Bitcoin ecosystem. The critique. But despite initial
+
+0:10:42.6 --> 0:10:48.8
+excitement, segregated witness had its critics too. Concerns about the proposed protocol upgrade
+
+0:10:48.8 --> 0:10:55.0
+verified. Jeff Garzik, the former Bitcoin core contributor who had soon after found his own
+
+0:10:55.0 --> 0:11:00.4
+development company, Block, did not consider Segwit a sufficient short-term scaling solution.
+
+0:11:01.1 --> 0:11:06.3
+Bitcoin XT lead developer Mike Hearn, meanwhile, was not convinced by the proposal at all.
+
+0:11:06.5 --> 0:11:12.5
+He dismissed the solution as an accounting trick and completely quit Bitcoin development shortly thereafter.
+
+0:11:13.6 --> 0:11:24.6
+Jonathan Tooman, developer of alternative software client Bitcoin Classic, argued that the proposal was ugly and awkward, suggesting it would be better implemented as a hard fork.
+
+0:11:25.2 --> 0:11:30.6
+Even Bitcoin Core contributor Peter Todd has his concerns, in particular related to mining.
+
+0:11:31.4 --> 0:11:38.9
+Most of these issues were deemed either solvable, unconvincing, or worth the trade-off by the Bitcoin Core development team at large, however.
+
+0:11:39.4 --> 0:11:41.9
+Development of the soft fork upgrade commenced.
+
+0:11:43.0 --> 0:11:44.0
+The Development
+
+0:11:45.0 --> 0:11:49.0
+Even though a version of Segregated Witness was already implemented on Elements,
+
+0:11:49.2 --> 0:11:53.0
+the code for the Bitcoin main chain version mostly had yet to be written,
+
+0:11:53.0 --> 0:11:56.3
+not only because it needed to be implemented as a soft fork,
+
+0:11:56.5 --> 0:12:02.5
+but also because Segwit for Bitcoin would enjoy a range of new features not present in elements.
+
+0:12:03.6 --> 0:12:08.2
+For example, the witness discount necessary to increase the block size,
+
+0:12:08.4 --> 0:12:11.5
+new capability for the peer-to-peer network, and more.
+
+0:12:12.3 --> 0:12:17.3
+The Concrete Bitcoin Improvement Proposal for Segwit, BIP-141,
+
+0:12:17.3 --> 0:12:23.7
+was authored by Peter Wella, CypherX CEO Eric Lombroso, and independent Bitcoin Core contributor
+
+0:12:23.7 --> 0:12:30.7
+Dr. Johnson Lau. By early January of 2016, in the midst of a heated scaling debate,
+
+0:12:31.2 --> 0:12:35.0
+these and other Bitcoin Core contributors launched an initial dedicated test network
+
+0:12:35.0 --> 0:12:42.0
+for the protocol upgrade, which was dubbed SegNet. Another two weeks later, this test net was taken
+
+0:12:42.0 --> 0:12:46.5
+in public for the wider Bitcoin development community to experiment with, and by March,
+
+0:12:46.8 --> 0:12:50.5
+Segnet was upgraded to support test versions of the Lightning Network.
+
+0:12:51.8 --> 0:12:56.2
+Development continued for months to come, taking in feedback from Bitcoin's development
+
+0:12:56.2 --> 0:13:01.4
+community, fixing bugs, improving the codebase accordingly, and launching several more iterations
+
+0:13:01.4 --> 0:13:02.1
+of Segnet.
+
+0:13:04.2 --> 0:13:08.4
+Meanwhile, Bitcoin core contributors also reached out to the broader Bitcoin industry,
+
+0:13:08.4 --> 0:13:14.6
+which over time led to a consistently growing list of companies and projects committing to supporting Segregated Witness.
+
+0:13:15.2 --> 0:13:22.5
+By June, the Segregated Witness code counted 4,743 lines of code, including test code,
+
+0:13:22.8 --> 0:13:28.7
+and proposed removing or modifying 554 existing lines of Bitcoin Core code.
+
+0:13:29.2 --> 0:13:31.5
+After more review from several contributors,
+
+0:13:31.9 --> 0:13:39.0
+Bitcoin Core lead maintainer Vladimir Von Delon merged it into Bitcoin Core's master branch by the end of that month.
+
+0:13:40.8 --> 0:13:41.9
+The Meetings
+
+0:13:43.8 --> 0:13:49.8
+At the same time that Segwit was being developed, block size tensions in the Bitcoin community were once again heating up,
+
+0:13:50.1 --> 0:13:52.4
+this time spearheaded by Bitcoin Classic.
+
+0:13:52.7 --> 0:13:59.8
+A number of Bitcoin companies and miners appeared determined to hard fork in order to increase the block size limit to 2 megabytes.
+
+0:14:00.5 --> 0:14:07.1
+In what is perhaps best described as an emergency meeting, once again in Hong Kong, several
+
+0:14:07.1 --> 0:14:11.8
+Bitcoin Core contributors, mining pool operators, and other Bitcoin industry members met to
+
+0:14:11.8 --> 0:14:13.1
+discuss the scaling issue.
+
+0:14:13.9 --> 0:14:19.1
+The meeting led to an agreement that came to be known as the Bitcoin Roundtable Consensus,
+
+0:14:19.5 --> 0:14:21.3
+or the Hong Kong Agreement.
+
+0:14:22.3 --> 0:14:27.1
+The Bitcoin Core contributors present at the meeting agreed to work on a block-size-limit
+
+0:14:27.1 --> 0:14:33.4
+increase hard fork to be proposed to the Bitcoin Core development team and wider Bitcoin community.
+
+0:14:33.8 --> 0:14:39.1
+The miners, in turn, agreed to run a segment release in production by the time such a hard
+
+0:14:39.1 --> 0:14:44.4
+fork would be released in a version of Bitcoin Core. The crisis seemed to have been averted,
+
+0:14:45.0 --> 0:14:49.0
+even though it quickly became clear that not everyone was happy about the agreement.
+
+0:14:50.3 --> 0:14:55.7
+Several months later, an even bigger group of Bitcoin Core contributors and mining pool operators
+
+0:14:55.7 --> 0:14:57.1
+met in California.
+
+0:14:57.5 --> 0:15:04.3
+The Bitcoin Core contributors present at this meeting left convinced that Segregated Witness would be activated by the miners.
+
+0:15:05.2 --> 0:15:06.4
+The Release
+
+0:15:07.5 --> 0:15:12.5
+About six months behind on the initial schedule, the release was originally set for April.
+
+0:15:13.0 --> 0:15:21.7
+Segregated Witness was officially introduced October of 2016 in Bitcoin Core version 0.13.1.
+
+0:15:21.7 --> 0:15:28.7
+The protocol upgrade was also implemented in several other Bitcoin implementations like BitcoinNOTs and Bcoin.
+
+0:15:29.8 --> 0:15:44.8
+Using an activation method called VersionBits, BIP9, designed to minimize network disruption, 95% of miners by hash power had to signal support for SegWit to activate on the Bitcoin network.
+
+0:15:46.0 --> 0:15:49.1
+This minor signaling was to start on November 15th.
+
+0:15:49.3 --> 0:15:54.8
+Meanwhile, users were encouraged to upgrade their clients, which over time it seemed many did.
+
+0:15:56.2 --> 0:16:01.6
+Based on the meetings with mining pool operators, as well as a general conviction that Segwit would be a boon for Bitcoin,
+
+0:16:02.0 --> 0:16:05.6
+many expected that the software would be activated rather quickly.
+
+0:16:06.8 --> 0:16:07.8
+The politics.
+
+0:16:09.8 --> 0:16:11.3
+But that's not what happened.
+
+0:16:11.3 --> 0:16:18.3
+As it turned out, several attendees of the Hong Kong Roundtable Consensus disagreed over what they had actually signed on to.
+
+0:16:19.6 --> 0:16:26.3
+Bitmain co-CEO Jihan Wu in particular indicated he would only be willing to activate Segwit
+
+0:16:26.3 --> 0:16:33.0
+if the Bitcoin Core development team also implemented a hard fork to increase the block size limit in their code base.
+
+0:16:33.4 --> 0:16:40.8
+Other mining pools, including F2Pool, HowBTC, and Bitcoin.com, didn't signal support for the soft fork either.
+
+0:16:41.7 --> 0:16:45.8
+Moreover, a new Chinese mining pool emerged, via BTC.
+
+0:16:46.3 --> 0:16:53.4
+With close ties to Bitmain, via BTC alone garnered enough hash power to single-handedly block SegWit activation,
+
+0:16:53.8 --> 0:17:00.4
+and its operator, Hypo Yang, positioned himself as a staunch critic of the proposed protocol upgrade.
+
+0:17:00.8 --> 0:17:03.5
+SegWit activation seemed far away.
+
+0:17:04.9 --> 0:17:06.5
+The UASF
+
+0:17:08.1 --> 0:17:17.5
+In February 2017, a little over three months after the official release of Segwit, a new opportunity presented itself.
+
+0:17:18.1 --> 0:17:35.7
+The pseudonymous developer Shaolin Fry, who had previously contributed to Litecoin, dropped a new proposal in the Bitcoin development mailing list and the popular bitcointalk.org forum, a user-activated soft fork, or UASF.
+
+0:17:36.5 --> 0:17:40.9
+Shaolin Fry argued in his email that the hash power activation mechanism
+
+0:17:40.9 --> 0:17:45.0
+that had become the standard for softworks was never intended to be a vote.
+
+0:17:45.4 --> 0:17:46.0
+Quote,
+
+0:17:58.8 --> 0:18:04.9
+Shaolin Fry proposed an alternative, a user-activated softwork, UASF,
+
+0:18:04.9 --> 0:18:10.2
+Instead of hash power activation, a user-activated soft fork would have a, quote,
+
+0:18:10.7 --> 0:18:17.2
+flag day activation where nodes begin enforcement at a predetermined time in the future, end quote.
+
+0:18:18.1 --> 0:18:23.3
+As long as such a user-activated soft fork is enforced by an economic majority,
+
+0:18:23.5 --> 0:18:28.3
+this should compel a majority of miners to follow or activate the soft fork.
+
+0:18:29.9 --> 0:18:32.9
+The idea immediately generated buzz
+
+0:18:32.9 --> 0:18:35.2
+throughout Bitcoin forums and social media
+
+0:18:35.2 --> 0:18:39.0
+and when former BTCC chief operating officer
+
+0:18:39.0 --> 0:18:42.1
+and outspoken Segwit proponent Samson Mao
+
+0:18:42.1 --> 0:18:46.6
+set up a bounty fund for the development of a UASF software implementation
+
+0:18:46.6 --> 0:18:49.7
+it seemed like the proposal could become a reality
+
+0:18:53.3 --> 0:18:56.9
+In the first week of April 2017
+
+0:18:57.6 --> 0:19:01.9
+Gregory Maxwell dropped what was widely considered a bombshell revelation
+
+0:19:01.9 --> 0:19:04.2
+on the Bitcoin development mailing list.
+
+0:19:05.1 --> 0:19:10.0
+Maxwell claimed to have reverse-engineered a specialized ASIC mining chip
+
+0:19:10.0 --> 0:19:13.7
+and found that it included patented ASIC boost technology.
+
+0:19:14.6 --> 0:19:18.4
+What's more, Maxwell revealed that covert use of the technology
+
+0:19:18.4 --> 0:19:22.3
+would be incompatible with a soft-forked version of Segwit.
+
+0:19:22.6 --> 0:19:23.2
+Quote,
+
+0:19:23.2 --> 0:19:31.9
+An incompatibility would go a long way to explain some of the more inexplicable behavior from some parties in the mining ecosystem, he noted.
+
+0:19:32.7 --> 0:19:37.5
+While no specific ASIC manufacturer was mentioned in Maxwell's email,
+
+0:19:38.0 --> 0:19:42.9
+Bitmain acknowledged that it had implemented the patented technology in their mining chips,
+
+0:19:43.1 --> 0:19:46.6
+though it denied having used it on Bitcoin's main net.
+
+0:19:47.4 --> 0:19:55.7
+Either way, for some users, the revelation added to the desire to have the segregated witness soft fork activated on the Bitcoin network.
+
+0:19:55.9 --> 0:20:04.8
+And as hash power activation seemed even less likely now, a user-activated soft fork was increasingly looking like the solution to accomplish that.
+
+0:20:06.2 --> 0:20:09.1
+The BIP-148 Proposal
+
+0:20:10.2 --> 0:20:14.4
+Shortly after proposing the general idea of user-activated software,
+
+0:20:14.9 --> 0:20:21.9
+Shaolin Fry and about a dozen other members of the Bitcoin community opened a UASF channel on the Bitcoin Core community Slack.
+
+0:20:22.3 --> 0:20:26.8
+The channel became a central point of discussion and organization for the initiative.
+
+0:20:27.1 --> 0:20:36.0
+A flag date was picked initially for October 1st, then later moved to August 1st to better account for potentially low hash power support.
+
+0:20:36.8 --> 0:20:42.4
+Shaolin Frye authored a concrete Bitcoin improvement proposal, BIP-148.
+
+0:20:43.5 --> 0:20:49.2
+OpenDime founder Rodolfo Novak also established an informational website to promote the idea.
+
+0:20:49.8 --> 0:20:55.5
+The initial plan was to get exchanges and other businesses on board with the user-activated soft fork.
+
+0:20:55.8 --> 0:21:03.3
+If these companies would support the proposal and enforce the soft fork, it would go a long way in realizing a desired economic majority.
+
+0:21:03.3 --> 0:21:08.8
+But the UASF did not gain the level of traction some of its proponents had hoped for.
+
+0:21:09.0 --> 0:21:19.8
+While a number of companies and some developers seemed on board with BIP-148, no major exchanges or businesses declared support, and even some spoke out against the initiative.
+
+0:21:20.9 --> 0:21:30.6
+And by mid-April, Gregory Maxwell, on the Bitcoin development mailing list, stated that he believed BIP-148 to be a bad idea as well.
+
+0:21:30.6 --> 0:21:38.1
+Coming from one of the most respected and influential Bitcoin Core contributors, his rejection of the initiative had an impact.
+
+0:21:38.4 --> 0:21:42.6
+This version of UASF appeared to be losing all momentum.
+
+0:21:44.1 --> 0:21:53.7
+Instead, some began work on an alternative user-activated soft fork, BIP-149, the altcoins.
+
+0:21:55.6 --> 0:21:58.5
+Many altcoins are based on Bitcoin's code base.
+
+0:21:58.5 --> 0:22:05.4
+This means that the SegWit code, while developed for Bitcoin, is largely compatible with these alternative cryptocurrencies.
+
+0:22:06.1 --> 0:22:10.1
+Unsurprisingly, therefore, several altcoins decided to implement SegWit.
+
+0:22:10.2 --> 0:22:19.0
+The first to activate segregated witness was Groselcoin as early as January 2017, but other coins were struggling.
+
+0:22:20.3 --> 0:22:25.4
+Litecoin, Vertcoin, and Viacoin all seem to have been caught in Bitcoin's political game.
+
+0:22:25.9 --> 0:22:29.6
+These coins relied on the same miners as Bitcoin, to a large extent,
+
+0:22:29.8 --> 0:22:32.4
+and most were not signaling support for the upgrade.
+
+0:22:33.3 --> 0:22:37.7
+This was allegedly due to technical issues or other stated reasons,
+
+0:22:38.0 --> 0:22:40.7
+but as Viacoin lead developer Romano noted,
+
+0:22:40.9 --> 0:22:46.5
+It seems more likely they want to refrain from activating segregated witness on all coins
+
+0:22:46.5 --> 0:22:50.8
+because that would give them even less reason to hold off activation on Bitcoin.
+
+0:22:50.8 --> 0:22:58.7
+end quote. By April of 2017, this attitude led Litecoin creator Charlie Lee to advocate for a
+
+0:22:58.7 --> 0:23:05.3
+user-activated soft fork on HisCoin. His initiative was eagerly picked up among Litecoin users. It
+
+0:23:05.3 --> 0:23:10.1
+didn't take long for Litecoin miners, Lee, and other members of the Litecoin ecosystem to arrange
+
+0:23:10.1 --> 0:23:16.2
+an online meeting, the result of which was the Litecoin Global Roundtable Resolution. In exchange
+
+0:23:16.2 --> 0:23:22.1
+for some commitments by Lee, miners agreed to activate Segwit. Shaolin Frye and others considered
+
+0:23:22.1 --> 0:23:28.3
+the user-activated softwork effort a success. Quote, if you support Segwit on Litecoin,
+
+0:23:28.5 --> 0:23:32.6
+talk to your wallets and exchanges about supporting user-activated softwork.
+
+0:23:33.2 --> 0:23:41.5
+See this link for more info. Charlie Lee, April 9th, 2017. Within a week after Segwit activation
+
+0:23:41.5 --> 0:23:48.5
+on Litecoin, an unknown person made a bold move. He or she sent $1 million worth of the
+
+0:23:48.5 --> 0:23:54.5
+cryptocurrency to a Segwit-protected address, challenging anyone to steal the funds if they
+
+0:23:54.5 --> 0:24:01.2
+could. To this date, the bounty remains untouched, further strengthening confidence in the technology.
+
+0:24:02.4 --> 0:24:08.8
+The New York Agreement. Meanwhile, the block size debate raged on. Another software client
+
+0:24:08.8 --> 0:24:14.5
+to increase Bitcoin's block size limit per hard fork, Bitcoin Unlimited gained traction among
+
+0:24:14.5 --> 0:24:20.2
+Bitcoin's mining community. Endorsed by Bitmain's Woo in particular, the project appeared to be
+
+0:24:20.2 --> 0:24:25.5
+heading toward a potential and controversial hard fork. This looming threat and the possibility of
+
+0:24:25.5 --> 0:24:32.7
+a split in Bitcoin's blockchain was reason for DCG founder and CEO Barry Silbert to organize a
+
+0:24:32.7 --> 0:24:38.9
+meeting ahead of the Consensus 2017 conference in New York. Initially announced on a private
+
+0:24:38.9 --> 0:24:43.8
+email list for Bitcoin entrepreneurs and other prominent industry members, the meeting would
+
+0:24:43.8 --> 0:24:50.3
+bring together a significant chunk of the Bitcoin industry, including miners, though notably no
+
+0:24:50.3 --> 0:24:55.9
+Bitcoin core contributors. The outcome of that meeting is typically referred to as the New York
+
+0:24:55.9 --> 0:25:01.4
+Agreement. Participants agreed on what they deemed to be a compromise between those who wanted to
+
+0:25:01.4 --> 0:25:08.1
+increase Bitcoin's block size with a hard fork and those who preferred SegWit. Based on an idea
+
+0:25:08.1 --> 0:25:14.0
+originally proposed by Rootstock founder Sergio Damian Lerner, SegWit would be activated under
+
+0:25:14.0 --> 0:25:20.8
+specific conditions, while there would also be a hard fork to double Bitcoin's base block size limit.
+
+0:25:22.5 --> 0:25:28.0
+But while it's suffice to say not everyone in the Bitcoin ecosystem supported the agreement,
+
+0:25:28.7 --> 0:25:31.6
+one specific problem stood out in particular.
+
+0:25:31.8 --> 0:25:35.3
+The conditions for SegWit activation were largely incompatible
+
+0:25:35.3 --> 0:25:37.7
+with those proposed by the Bitcoin Core development team,
+
+0:25:37.9 --> 0:25:42.0
+for which the code was already widely adopted by Bitcoin users.
+
+0:25:46.8 --> 0:25:52.5
+While the BIP-148 user-activated soft fork seemed to have lost a lot of steam
+
+0:25:52.5 --> 0:25:54.5
+in favor of BIP-149,
+
+0:25:54.5 --> 0:25:59.1
+not everyone had given up on the first user-activated soft fork proposal completely.
+
+0:26:00.1 --> 0:26:04.9
+Shaolin Fry had proposed the concept under the assumption that it would be backed by an economic majority
+
+0:26:04.9 --> 0:26:08.8
+and thought it should be aborted before the flag day otherwise.
+
+0:26:09.2 --> 0:26:13.3
+But a group of users on the UASF Slack channel had a different idea.
+
+0:26:13.7 --> 0:26:18.4
+Some of them, including Bitcoin Core and Bitcoin Knot's developer Luke Dasher,
+
+0:26:18.4 --> 0:26:25.0
+were contemplating activating the soft fork regardless of what the rest of the Bitcoin ecosystem would do.
+
+0:26:25.3 --> 0:26:31.1
+Even if they were a minority, and even if they'd effectively spin themselves off into a new altcoin,
+
+0:26:31.4 --> 0:26:33.4
+they would move forward with the upgrade.
+
+0:26:34.1 --> 0:26:40.4
+Around mid-May, Alphonse Pace linked this determination to a game-theoretical concept
+
+0:26:40.4 --> 0:26:45.3
+described by statistician and author Nassim Nicholas Taleb, the quote,
+
+0:26:48.0 --> 0:26:57.0
+In short, this idea presupposes that even an economic minority should be able to compel miners to activate the segregated witness soft fork.
+
+0:26:57.3 --> 0:27:03.6
+They would unnecessarily lose a chunk of their, quote, customer base or Bitcoin users otherwise.
+
+0:27:04.8 --> 0:27:11.6
+Seemingly fueled by the ASIC boost scandal, the Segwit activation on Litecoin and discontent regarding the New York agreement,
+
+0:27:11.6 --> 0:27:14.3
+and this time backed by game theory,
+
+0:27:14.9 --> 0:27:17.7
+BIP-148's support started to snowball
+
+0:27:17.7 --> 0:27:22.8
+into somewhat of a viral phenomenon on social media and message boards once again.
+
+0:27:23.5 --> 0:27:27.6
+Several more articles discussed the growing potential of the UASF
+
+0:27:27.6 --> 0:27:32.5
+and much debate on social media, YouTube channels, and other discussion platforms followed.
+
+0:27:32.7 --> 0:27:36.7
+Meanwhile, Elec Lombroso also threw his weight behind the effort
+
+0:27:36.7 --> 0:27:40.9
+and UASF hats distributed by Samson Mao became all the rage.
+
+0:27:41.4 --> 0:27:49.0
+Inspired by the codename for an upcoming Electrum Wallet release, August 1st was dubbed Bitcoin Independence Day.
+
+0:27:50.0 --> 0:28:01.9
+The only problem? Activation methods for BIP-148 and the New York Agreement were as incompatible as the New York Agreement was with the activation methods proposed by the Bitcoin Core development team.
+
+0:28:03.1 --> 0:28:04.1
+The Kludge
+
+0:28:04.1 --> 0:28:08.9
+It was Bitmain warranty engineer James Hilliard who came to the rescue.
+
+0:28:09.4 --> 0:28:14.9
+Hilliard proposed a slightly complex but clever solution that would make everything compatible.
+
+0:28:15.4 --> 0:28:19.1
+Segregated witness activation as proposed by the Bitcoin Core development team,
+
+0:28:19.3 --> 0:28:25.6
+the BIP-148 user-activated soft fork, and the New York Agreement activation mechanism.
+
+0:28:25.8 --> 0:28:31.7
+His BIP-91 could keep Bitcoin whole, at least throughout SegWit activation.
+
+0:28:32.9 --> 0:28:37.5
+As long as a majority of miners would activate BIP-91 before August 1st,
+
+0:28:37.5 --> 0:28:40.4
+All Bitcoin nodes should remain part of the same network.
+
+0:28:40.6 --> 0:28:45.4
+It was a relatively small time window, since the solution was only proposed by late May,
+
+0:28:45.6 --> 0:28:49.0
+but Jeff Garzik, the main developer attached to the New York agreement,
+
+0:28:49.5 --> 0:28:55.6
+adopted the proposal and planned to release the software client resulting from that agreement weeks before August 1st.
+
+0:28:55.8 --> 0:28:56.6
+It was doable.
+
+0:28:57.9 --> 0:28:59.1
+The Activation
+
+0:29:00.2 --> 0:29:06.9
+By mid-July, Bitcoin miners had missed their window to activate SegWit through the method proposed by the Bitcoin Core development team.
+
+0:29:06.9 --> 0:29:10.0
+in time to be compatible with BIP-148.
+
+0:29:10.3 --> 0:29:13.8
+As a result, markets seemed to get nervous about a potential split
+
+0:29:13.8 --> 0:29:17.9
+between a BIP-148 chain and non-148 chain.
+
+0:29:18.1 --> 0:29:24.5
+In the span of only a week, Bitcoin's exchange rate tumbled from around $2,500 to $1,900,
+
+0:29:25.1 --> 0:29:27.5
+the lowest it had been in well over a month.
+
+0:29:27.7 --> 0:29:30.0
+Possibly startled by these market movements,
+
+0:29:30.1 --> 0:29:34.3
+Bitcoin's mining community started to rapidly signal support for BIP-91,
+
+0:29:34.3 --> 0:29:37.7
+even ahead of the schedule set forth by the New York Agreement.
+
+0:29:37.9 --> 0:29:44.6
+And on July 20th, 10 days before BIP-148's August 1st Flag Day for Activation,
+
+0:29:45.0 --> 0:29:47.0
+BIP-91 locked in.
+
+0:29:47.4 --> 0:29:49.7
+It activated a little over two days later.
+
+0:29:50.8 --> 0:29:56.9
+With BIP-91 locked in, it was only a matter of time before segregated witness itself would lock in.
+
+0:29:57.0 --> 0:29:59.5
+This ultimately happened on August 9th,
+
+0:29:59.7 --> 0:30:03.3
+the point of no return having been reached on August 8th.
+
+0:30:04.3 --> 0:30:08.7
+Bitcoin would officially get Segwit after another two-week grace period.
+
+0:30:09.4 --> 0:30:10.5
+The adoption.
+
+0:30:11.4 --> 0:30:16.8
+The final step for segregated witness is, of course, actual user adoption.
+
+0:30:17.2 --> 0:30:21.2
+Since Segwit has only just activated at the time of publication of this article,
+
+0:30:21.4 --> 0:30:25.8
+it's impossible to know how quickly and how much the upgrade will actually be used.
+
+0:30:26.1 --> 0:30:28.5
+Some critics, perhaps most notably Garzik,
+
+0:30:28.9 --> 0:30:32.5
+predict that widespread adoption could take up to a year or even longer.
+
+0:30:33.3 --> 0:30:40.5
+Others, including a number of wallet and library developers, think they can utilize the feature within weeks, or they are prepared already.
+
+0:30:40.9 --> 0:30:48.6
+And other technologies that depend on the upgrade, such as the Lightning Network, but also Merkleized Abstract Syntax Trees, or MAST,
+
+0:30:48.9 --> 0:31:00.6
+atomic swaps, faster transaction signing for hardware wallets, the more efficient Snore signature algorithm, and Tumblebit in payment processor mode are in various stages of development as well.
+
+0:31:00.6 --> 0:31:09.2
+It's been a long road, but anyone who wants to use segregated witness should now be able to do so, starting today.
+
+0:31:12.1 --> 0:31:16.7
+All right, and that will conclude the long road to Segwit.
+
+0:31:17.4 --> 0:31:23.2
+Again, that was another great article by Aaron Von Wordem on BitcoinMagazine.com.
+
+0:31:23.9 --> 0:31:30.9
+I had a hard time deciding between this article and the other one, which was just on BitcoinCore.org,
+
+0:31:30.9 --> 0:31:43.3
+BitcoinCore.org, which is literally just a technical breakdown of all the benefits and kind of the differentiations between non-Segwit and Segwit networks.
+
+0:31:44.1 --> 0:31:47.4
+So I definitely urge you, I'll link to that in the post.
+
+0:31:47.5 --> 0:31:58.2
+And if you're interested in that, I'm not going to read it because it is quite a bit longer and it's a lot drier than Aaron's article here that deals with a lot more of the history.
+
+0:31:58.2 --> 0:32:00.4
+but I'll link to it if you want to
+
+0:32:00.4 --> 0:32:01.8
+kind of dig in
+
+0:32:01.8 --> 0:32:04.4
+it's definitely a good read and I highly
+
+0:32:04.4 --> 0:32:06.2
+recommend it but again
+
+0:32:06.8 --> 0:32:08.0
+that should end
+
+0:32:08.0 --> 0:32:10.4
+our quick read for today don't forget to
+
+0:32:10.4 --> 0:32:12.4
+follow me on twitter at the crypto economy
+
+0:32:12.4 --> 0:32:14.3
+and medium as well
+
+0:32:14.8 --> 0:32:16.4
+also subscribe to the
+
+0:32:16.4 --> 0:32:18.4
+podcast on iTunes and don't forget
+
+0:32:18.4 --> 0:32:20.4
+to share it this has been
+
+0:32:20.4 --> 0:32:22.3
+a crypto economy quick read I will catch
+
+0:32:22.3 --> 0:32:24.3
+you guys tomorrow take it easy

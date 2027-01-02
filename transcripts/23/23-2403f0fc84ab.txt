@@ -1,0 +1,1463 @@
+0:00:09.4 --> 0:00:13.1
+don't have enough time to sit down and read all the best bitcoin articles
+
+0:00:13.1 --> 0:00:18.6
+well let us read them for you this is a crypto economy quick read
+
+0:00:40.6 --> 0:00:49.0
+all right guys welcome to another crypto economy podcast i'm very sorry to have missed the weekend
+
+0:00:49.0 --> 0:00:58.5
+and uh yesterday as well with uh any episodes i got i had a long birthday weekend for my sister-in-law
+
+0:00:59.5 --> 0:01:04.8
+and I had spent a couple of days trying to get together all of my notes for this episode.
+
+0:01:05.2 --> 0:01:12.1
+And yesterday I was trying to clarify some things and I wanted to kind of hit all of the points in my notes
+
+0:01:12.1 --> 0:01:18.0
+so that I sounded coherent and I had something to follow and I didn't just blabber on for 30 minutes.
+
+0:01:19.7 --> 0:01:24.0
+And, you know, after a couple hours it just turned into like a 24-minute article.
+
+0:01:24.4 --> 0:01:26.0
+And I was like, well, damn it.
+
+0:01:26.0 --> 0:01:32.1
+So I went ahead and just edited it and cleaned it up a lot and actually turned it into an article
+
+0:01:33.0 --> 0:01:38.4
+and did all the not fun stuff, and now I am just going to read it as a quick read.
+
+0:01:40.1 --> 0:01:42.9
+So this is my article titled,
+
+0:01:43.6 --> 0:01:46.7
+Don't Count Your FUD Before the Lightning Strikes.
+
+0:01:47.7 --> 0:01:50.5
+Fifteen Claims Against Lightning Answered.
+
+0:01:52.1 --> 0:01:54.7
+And without further ado, we'll go ahead and jump into it.
+
+0:01:56.5 --> 0:02:06.1
+I will start this off by stating that even though the majority of the claims I'm addressing are, in fact, nonsense, this is not a puff piece for the Lightning Network.
+
+0:02:06.3 --> 0:02:14.1
+It definitely has a long way to go before being a fully realized network and, more importantly, an easily utilized product.
+
+0:02:14.6 --> 0:02:23.7
+It will take a lot more development from many teams and innovative, risk-taking businesses in order to find ways to translate the technology to the average user,
+
+0:02:24.2 --> 0:02:30.3
+much like routers had to simplify the use and connection to the internet down to a Wi-Fi name and password.
+
+0:02:31.4 --> 0:02:37.6
+I have had my own moments of excitement and moments of great frustration while using the Lightning Network software.
+
+0:02:37.9 --> 0:02:42.8
+I'm not going to tell you Lightning is perfect and that it will put Visa out of business in the next two weeks.
+
+0:02:43.6 --> 0:02:51.4
+However, there is a significant amount of utter nonsense being repeated by people who would know how wrong their statements actually are
+
+0:02:51.4 --> 0:02:54.3
+with only an elementary understanding of the protocol.
+
+0:02:55.5 --> 0:02:57.5
+That's what this article is for,
+
+0:02:57.8 --> 0:03:01.9
+to address in detail what the real challenges of the Lightning Network are
+
+0:03:01.9 --> 0:03:05.9
+and to cut down the mountain of crap that many ignorant people want to stand on
+
+0:03:05.9 --> 0:03:07.7
+to look down at everyone else.
+
+0:03:10.1 --> 0:03:11.9
+An elementary understanding.
+
+0:03:12.9 --> 0:03:14.7
+If you haven't listened to them yet
+
+0:03:14.7 --> 0:03:18.0
+and would like a far more advanced understanding of the Lightning Network
+
+0:03:18.0 --> 0:03:19.7
+than this article can provide,
+
+0:03:19.7 --> 0:03:25.9
+I urge you to go back to parts 1 through 3 of Understanding the Lightning Network, written by Aaron Von Wordem.
+
+0:03:26.1 --> 0:03:35.0
+I have also made audio versions of these, as well as added a summary, some commentary, and made a few clarifications in three corresponding podcast episodes.
+
+0:03:35.2 --> 0:03:38.7
+But for our purposes today, we will start with just a basic overview.
+
+0:03:40.4 --> 0:03:46.2
+the lightning network is a means of taking advantage of the cryptographic scripts built
+
+0:03:46.2 --> 0:03:53.3
+into the bitcoin network in order to establish a new bitcoin payments layer a network on top of
+
+0:03:53.3 --> 0:03:59.5
+a network if you will one of the first pieces is called a payment channel to create a channel two
+
+0:03:59.5 --> 0:04:05.5
+parties must first put their coins into a mutually owned address it's called a multi-sig address
+
+0:04:05.5 --> 0:04:11.4
+which is confirmed on-chain and is used to prove reserves and allows for valid signing
+
+0:04:11.4 --> 0:04:15.1
+of the smart contract that they will build for Lightning.
+
+0:04:15.8 --> 0:04:21.8
+Think of this contract like a bar tab, except that both parties, me and the bar, have to prove
+
+0:04:21.8 --> 0:04:27.3
+collateral and the contract can be immediately taken to a judge and enforced in the case of any
+
+0:04:27.3 --> 0:04:32.5
+dispute. In this case, the judge is the Bitcoin blockchain. But like a bar tab,
+
+0:04:32.5 --> 0:04:36.1
+there's no need to broadcast a transaction every time I buy a beer.
+
+0:04:36.4 --> 0:04:40.2
+Instead, we update the contract between me and the bartender.
+
+0:04:40.9 --> 0:04:43.8
+A bar tab is anything but secure, however,
+
+0:04:44.2 --> 0:04:47.4
+so the Lightning Network introduces an array of security features
+
+0:04:47.4 --> 0:04:52.0
+that removes the need for me and the bartender to trust or even know each other.
+
+0:04:53.3 --> 0:04:56.4
+The first of these security measures is a time delay
+
+0:04:56.4 --> 0:04:59.4
+in the case of a one-sided close of the tab.
+
+0:05:00.0 --> 0:05:10.0
+If the bar tries to close my tab without me, I have time to take a more recent version of the tab, if of course I have one, to the judge, the Bitcoin network.
+
+0:05:10.5 --> 0:05:18.9
+Every time I make a purchase of beer, the bartender and I rewrite this time delay to represent the updated balance.
+
+0:05:19.8 --> 0:05:27.8
+The second security measure is in the form of a secret lock and key that both myself and the bartender have.
+
+0:05:28.6 --> 0:05:33.3
+Each update of the tab is locked with a new secret key from each of us.
+
+0:05:33.5 --> 0:05:41.0
+But the update can't take place unless we exchange the secret keys used on the previous tab.
+
+0:05:41.4 --> 0:05:49.4
+So when I purchase my first beer, I put the lock of my first secret key on it, as does the bartender with his.
+
+0:05:49.4 --> 0:05:57.8
+When I buy my second beer, we both lock it with new secret keys and exchange our first keys with each other.
+
+0:05:58.1 --> 0:06:05.4
+This secures it in a way that if the bartender or myself tries to take an old bar tab balance to the judge,
+
+0:06:05.6 --> 0:06:13.3
+i.e. we broadcast an old transaction, the other party simply presents the secret key that was used on it
+
+0:06:13.3 --> 0:06:17.5
+and is then able to return all of the funds to their address.
+
+0:06:18.7 --> 0:06:25.0
+So if either party attempts to cheat the other out of a mutually signed update, they risk
+
+0:06:25.0 --> 0:06:28.5
+being punished with the loss of the entire balance of the tab.
+
+0:06:30.1 --> 0:06:34.7
+This is all accomplished because the Lightning contract has three different routes available
+
+0:06:34.7 --> 0:06:35.2
+within it.
+
+0:06:35.6 --> 0:06:41.7
+Together, the combined scripts provide a proof of reserve by the signing of valid on-chain
+
+0:06:41.7 --> 0:06:48.3
+Bitcoin balances, a form of insurance by pre-establishing a refund route and window
+
+0:06:48.3 --> 0:06:55.6
+of time for dispute, and punishment against dishonesty by exchanging secret keys to outdated
+
+0:06:55.6 --> 0:07:02.4
+states of the tab. This is all well and good, but only allows for transacting between two parties.
+
+0:07:02.8 --> 0:07:08.8
+The secret power of lightning is the ability to bridge tabs together. In the case that we have
+
+0:07:08.8 --> 0:07:15.0
+seen before, I can pay Carol because we both have a lightning tab with the bartender. This is
+
+0:07:15.0 --> 0:07:20.3
+accomplished with a similarly constructed contractual arrangement. Let's say I'm routing
+
+0:07:20.3 --> 0:07:26.9
+a coin to Carol through my tab to the bar and then from the bar to Carol. The coin to be routed
+
+0:07:26.9 --> 0:07:32.9
+is essentially put in escrow on my bar tab and then a corresponding coin is escrowed between
+
+0:07:32.9 --> 0:07:40.7
+the bartender and Carol. The lock placed on the coin in both bar tabs is owned by Carol and can
+
+0:07:40.7 --> 0:07:47.9
+only be unlocked with her secret key. When both tabs have a coin safely locked in escrow, Carol
+
+0:07:47.9 --> 0:07:54.2
+gives the bartender her secret key, unlocking the coin in her tab, and then the bartender uses that
+
+0:07:54.2 --> 0:08:00.8
+same key to unlock the coin on my tab. If I try to abandon the agreement beforehand without the
+
+0:08:00.8 --> 0:08:06.2
+bartender's approval, I hit a similar lock time as before, giving the bartender time to show
+
+0:08:06.2 --> 0:08:12.6
+Carol's key to the judge. This would prove he already sent a coin forward to Carol on my behalf
+
+0:08:12.6 --> 0:08:18.5
+and therefore I owe him a coin. In addition, Carol cannot take the coin from the bartender
+
+0:08:18.5 --> 0:08:24.4
+without publicly presenting the secret key used to lock it up. This ensures that the bartender
+
+0:08:24.4 --> 0:08:32.3
+can always use it after she claims the coin to enforce my agreement. Since both coins are locked
+
+0:08:32.3 --> 0:08:37.2
+in escrow before the payment can be made, the bartender never has to worry about being left
+
+0:08:37.2 --> 0:08:42.5
+holding the bag, and Carol and myself can ensure the payment will either go through completely
+
+0:08:42.5 --> 0:08:49.1
+or not at all. This is the basic methodology of the Lightning Network smart contract,
+
+0:08:49.1 --> 0:08:54.4
+and it can be extended across a global network of nodes and channels
+
+0:08:54.4 --> 0:08:59.3
+to facilitate possibly millions of off-chain contractual payments
+
+0:08:59.3 --> 0:09:03.1
+with the comparatively tiny burden on the Bitcoin blockchain.
+
+0:09:03.9 --> 0:09:08.3
+A few additions to this overview are that the payments are onion-routed,
+
+0:09:08.6 --> 0:09:11.1
+a form of encryption used in the Tor network.
+
+0:09:11.2 --> 0:09:16.9
+This means that each person in the route has data that only decrypts to reveal the next hop,
+
+0:09:16.9 --> 0:09:20.7
+leaving the remainder of the route encrypted and therefore private.
+
+0:09:21.2 --> 0:09:25.3
+So the bartender cannot know for certain that the payment originated with me
+
+0:09:25.3 --> 0:09:27.9
+as I may have a channel open with Michael
+
+0:09:27.9 --> 0:09:31.1
+and he also doesn't know that it stops with Carol
+
+0:09:31.1 --> 0:09:33.8
+as she may have another channel with Starbucks.
+
+0:09:34.9 --> 0:09:38.4
+From the bartender's perspective, I could have been paying Carol
+
+0:09:38.4 --> 0:09:41.9
+but it would look no different if Michael had been paying Starbucks.
+
+0:09:42.4 --> 0:09:45.3
+The bartender is unconcerned with this knowledge anyway.
+
+0:09:45.3 --> 0:09:51.2
+He just wants to ensure his balances are safe and gets paid a tiny fee to route the payment for others,
+
+0:09:51.3 --> 0:09:57.9
+whether it's from me to Carol or from someone else's payment through both of our tabs to reach an entirely different destination.
+
+0:09:59.1 --> 0:10:04.7
+For now, that's as far as we need to go in order to answer most of the claims around Lightning Network.
+
+0:10:05.1 --> 0:10:10.5
+So let's now take them one by one and see what truth, if any, they hold.
+
+0:10:12.7 --> 0:10:16.7
+Number 1. Lightning is too complicated for the average user.
+
+0:10:18.0 --> 0:10:23.8
+Lightning is absolutely in its development and bootstrapping phase. The software is in beta,
+
+0:10:24.0 --> 0:10:28.6
+after all. It is certainly hard to utilize for anyone who doesn't understand what's occurring
+
+0:10:28.6 --> 0:10:33.9
+behind the scenes. The Lightning network would likely not be successful if a user has to
+
+0:10:33.9 --> 0:10:39.4
+understand what a channel is or who they should open it with and so on. The protocol is very
+
+0:10:39.4 --> 0:10:46.1
+complex and will only be successfully realized if most people don't need to know how or why it
+
+0:10:46.1 --> 0:10:53.1
+works. With that being said, can you explain each step in a TCP IP handshake? Can you tell me all
+
+0:10:53.1 --> 0:10:58.0
+the different ways broadband signals are encoded to expand the amount of data packed into a digital
+
+0:10:58.0 --> 0:11:03.3
+transmission? Do you know how your router determines a connection to Google? Which servers
+
+0:11:03.3 --> 0:11:09.0
+should be used to get there? Which ports to use? Etc. Do you even know your public IP address right
+
+0:11:09.0 --> 0:11:13.2
+now without having to look it up? When the internet was first being realized, you couldn't
+
+0:11:13.2 --> 0:11:18.6
+utilize it without a lot of this knowledge. These are age-old challenges of protocols that never go
+
+0:11:18.6 --> 0:11:25.6
+away. Bitcoin was equally complicated 7-8 years ago and didn't even have a decent GUI. You can't
+
+0:11:25.6 --> 0:11:29.7
+just skip this stage of development. There's nothing about this engineering challenge that
+
+0:11:29.7 --> 0:11:36.7
+suggests it can't be hidden behind an easy-to-use software interface. To the contrary, we have plenty
+
+0:11:36.7 --> 0:11:40.5
+of routing and network software that already accomplishes very similar goals.
+
+0:11:40.9 --> 0:11:45.5
+I see this as merely a matter of time and continued exploration of the protocol.
+
+0:11:46.0 --> 0:11:51.0
+This claim, just as it was used against Bitcoin for years, always sounds like grasping for
+
+0:11:51.0 --> 0:11:52.2
+straws in my opinion.
+
+0:11:55.8 --> 0:11:56.8
+Number 2.
+
+0:11:57.2 --> 0:12:01.0
+Lightning requires two transactions when no route is available.
+
+0:12:02.7 --> 0:12:06.5
+Many people mistakenly think you must close a channel if it doesn't immediately present
+
+0:12:06.5 --> 0:12:11.9
+you with an available route to where you want to spend funds. In truth, it makes far more sense to
+
+0:12:11.9 --> 0:12:18.1
+leave the channel open and add another channel to a different node. The more channels, the better
+
+0:12:18.1 --> 0:12:23.1
+the network will work. After a few additional channels, you may now have a route through your
+
+0:12:23.1 --> 0:12:28.7
+new peers back to the original channel that was giving you trouble. Second, this problem becomes
+
+0:12:28.7 --> 0:12:33.5
+less and less prevalent as more channels and nodes appear on the network. This is likely to be a
+
+0:12:33.5 --> 0:12:38.8
+common problem early on and far less of a concern after a year of more of adding infrastructure
+
+0:12:40.2 --> 0:12:44.5
+lastly thanks to batching and a number of other bitcoin improvements the closing of
+
+0:12:44.5 --> 0:12:47.9
+one channel can actually be in the same transaction as the opening of another
+
+0:12:48.4 --> 0:12:52.9
+so even if the sentiment that you always had to close a channel with few routes
+
+0:12:52.9 --> 0:12:57.7
+was true it can still be accomplished with a single transaction not two
+
+0:12:59.6 --> 0:13:04.8
+Number three, if Bob doesn't use a Lightning wallet, Alice can't send him a payment.
+
+0:13:06.6 --> 0:13:10.8
+If Bob doesn't use a Bitcoin wallet, Alice can't send him Bitcoin.
+
+0:13:11.5 --> 0:13:16.7
+Well, this happens to be true of practically any network, and really has little to do with Lightning in particular.
+
+0:13:17.4 --> 0:13:24.5
+Interestingly enough, thanks to HTLC payments, there are already services and payment methods being created by developers.
+
+0:13:25.0 --> 0:13:26.8
+For example, Alex Bosworth.
+
+0:13:27.0 --> 0:13:30.4
+You can check out his interview on the Noted podcast for more details.
+
+0:13:30.8 --> 0:13:34.1
+It allows someone to make a trustless payment on your behalf
+
+0:13:34.1 --> 0:13:37.5
+if you are using Lightning to someone who is not using it.
+
+0:13:37.9 --> 0:13:39.9
+Similarly, they are able to do this in reverse.
+
+0:13:40.2 --> 0:13:42.9
+So while this is true in a basic sense today,
+
+0:13:43.5 --> 0:13:47.2
+there are already avenues where this is solved in a trustless manner.
+
+0:13:47.5 --> 0:13:51.4
+Not to mention the same can be applied for altcoins and competing blockchains
+
+0:13:51.4 --> 0:13:53.9
+to make cross-chain payment invoices.
+
+0:13:54.5 --> 0:13:59.1
+It'll be interesting when you can pay a Bitcoin invoice by sending Litecoin or Ethereum to an
+
+0:13:59.1 --> 0:14:04.5
+HTLC payment fulfilled by a random node on the Lightning network without any concern that the
+
+0:14:04.5 --> 0:14:09.3
+payment won't arrive. So despite this criticism having little to do with Lightning itself,
+
+0:14:10.0 --> 0:14:15.2
+more a reality of any network adoption, for example you can't be Facebook friends with
+
+0:14:15.2 --> 0:14:18.7
+somebody on Twitter and you can't send an email to somebody's physical mailbox,
+
+0:14:19.0 --> 0:14:23.8
+we may actually be able to negate this limitation with continued development and adoption.
+
+0:14:25.6 --> 0:14:30.2
+Number four, lightning forces us to lock up our money.
+
+0:14:32.4 --> 0:14:37.8
+This is an often heard claim that completely misses the point and like many lightning complaints,
+
+0:14:38.0 --> 0:14:41.4
+leverages negative language to make it sound like something that it isn't.
+
+0:14:41.6 --> 0:14:44.0
+We will hit the IOU claim later.
+
+0:14:44.4 --> 0:14:49.7
+It's analogous to complaining that to use roads, you have to lock yourself in a car,
+
+0:14:49.9 --> 0:14:51.8
+and therefore who would ever want to do that?
+
+0:14:52.4 --> 0:14:57.1
+Or maybe that to use the internet, you have to lock your computer with a single IP address.
+
+0:14:57.9 --> 0:15:01.9
+It's not locking your money unless you do it to a node that doesn't have any other routes.
+
+0:15:02.1 --> 0:15:08.5
+same as if you connected to an ISP with no other connections, or exited onto a road that goes to a dead end.
+
+0:15:09.0 --> 0:15:12.8
+During these situations on Lightning, you can simply mutually close the channel,
+
+0:15:13.0 --> 0:15:16.5
+or in the case of a node disappearing, you may have to wait for the time lock. With a fully fledged
+
+0:15:17.0 --> 0:15:21.0
+But with a fully-fledged Lightning network and a plethora of reliable nodes,
+
+0:15:21.3 --> 0:15:26.1
+locking your coins is akin to establishing and locking a route onto the internet.
+
+0:15:26.4 --> 0:15:31.7
+It's much less a lock than it is a doorway, as you will be able to spend your locked coins,
+
+0:15:32.1 --> 0:15:35.6
+at practically any location that also has a connection to the Lightning network.
+
+0:15:36.5 --> 0:15:40.8
+During a time when nodes are going offline, this can indeed be a real hassle.
+
+0:15:41.0 --> 0:15:44.2
+I wrote an article on yaws.org about this very issue,
+
+0:15:44.3 --> 0:15:46.2
+but these are extremely early days,
+
+0:15:46.2 --> 0:15:50.0
+and we haven't even seen the first release of a major app on the Lightning network.
+
+0:15:50.8 --> 0:15:54.3
+So to complain about reliability problems at this stage,
+
+0:15:54.3 --> 0:15:57.0
+as if they negate the entire technology itself,
+
+0:15:57.2 --> 0:16:01.4
+is similar to claiming that the difficulty of connecting with a 56k modem
+
+0:16:01.4 --> 0:16:03.7
+and establishing your own email server
+
+0:16:03.7 --> 0:16:06.2
+is the reason the internet will never be useful.
+
+0:16:08.4 --> 0:16:13.4
+Number five, others must offer liquidity to receive payments.
+
+0:16:14.4 --> 0:16:17.3
+In order to receive payments on the Lightning Network,
+
+0:16:17.5 --> 0:16:20.9
+a channel needs capital owned by a different node on the network
+
+0:16:20.9 --> 0:16:22.9
+to be placed within your channel.
+
+0:16:23.9 --> 0:16:26.5
+Or in other words, they need to upfront money
+
+0:16:26.5 --> 0:16:28.7
+that may be sent to you in the future.
+
+0:16:29.4 --> 0:16:33.6
+So with an online store, I would need to connect to nodes that offered to maybe
+
+0:16:33.6 --> 0:16:40.2
+match my channel capacity or better. As nodes can basically publish small amounts of information,
+
+0:16:40.5 --> 0:16:45.2
+establishing fees, channel routes, and likely many other elements as development progresses,
+
+0:16:45.5 --> 0:16:48.3
+this seems like a rather mundane problem in the long term.
+
+0:16:49.0 --> 0:16:53.4
+In addition, there are actually a few clever tricks to doing this on your own if you just
+
+0:16:53.4 --> 0:16:58.4
+think about it for a minute. Remember I mentioned earlier about Alex Bosworth's trick using
+
+0:16:58.4 --> 0:17:04.6
+HTLCs to make a trustless on-chain payment from a Lightning payment? Let's apply this simple tool.
+
+0:17:06.2 --> 0:17:13.1
+First, I open a basic channel with all the coins allocated to me. Then I use this HTLC trick to pay
+
+0:17:13.1 --> 0:17:19.7
+the full Lightning balance into the network that comes back to me as an on-chain payment to another
+
+0:17:19.7 --> 0:17:25.7
+address that I own. Boom! Channel is now fully balanced toward the other node and I just received
+
+0:17:25.7 --> 0:17:27.6
+an on-chain payment to a different address.
+
+0:17:28.0 --> 0:17:31.8
+Now I can receive payments for the full amount that I placed inside the channel.
+
+0:17:32.6 --> 0:17:37.4
+To add to this, any money that I spend within open channels becomes money I can receive
+
+0:17:37.4 --> 0:17:38.2
+as payments later.
+
+0:17:38.6 --> 0:17:43.9
+But basically using the HTLC trick will essentially clear the channel for receiving any future
+
+0:17:43.9 --> 0:17:44.3
+payments.
+
+0:17:44.6 --> 0:17:49.0
+I can simply do this periodically if my store is selling tons of items.
+
+0:17:49.3 --> 0:17:53.7
+There may be better solutions at a later date, or it could simply become one of the realities
+
+0:17:53.7 --> 0:17:55.1
+of using the Lightning software.
+
+0:17:55.5 --> 0:17:57.0
+Either way, in my view,
+
+0:17:57.3 --> 0:17:59.6
+this is just an interesting engineering challenge.
+
+0:18:01.1 --> 0:18:04.0
+Number six, you must be online
+
+0:18:04.0 --> 0:18:05.8
+to receive Lightning payments.
+
+0:18:06.9 --> 0:18:07.8
+This is true.
+
+0:18:08.2 --> 0:18:10.7
+There may be a clever solution to this down the road,
+
+0:18:10.9 --> 0:18:12.7
+but currently the only, quote, fix
+
+0:18:12.7 --> 0:18:15.6
+is the one already discussed using HTLCs
+
+0:18:15.6 --> 0:18:17.2
+to pay someone else on Lightning
+
+0:18:17.2 --> 0:18:20.2
+who then broadcasts a normal transaction on your behalf.
+
+0:18:20.6 --> 0:18:23.4
+This would, however, come with a normal transaction fee,
+
+0:18:23.7 --> 0:18:25.4
+making it only a partial solution.
+
+0:18:25.7 --> 0:18:29.9
+The limitation here is just a reality of the smart contract's security profile.
+
+0:18:30.3 --> 0:18:34.6
+However, there are many services and applications that can't be utilized on the internet
+
+0:18:34.6 --> 0:18:37.7
+unless you are online, you know, like credit cards.
+
+0:18:37.8 --> 0:18:39.7
+So this isn't really the end of the world,
+
+0:18:39.7 --> 0:18:43.0
+but it is certainly something to consider if you have an online store.
+
+0:18:45.1 --> 0:18:49.4
+Number seven, you need a channel with Starbucks to buy from Starbucks.
+
+0:18:51.8 --> 0:18:57.7
+i think we have technically covered this one multiple ways but why not the very idea that
+
+0:18:57.7 --> 0:19:01.4
+makes lightning an interesting technology is that channels are routed as a network
+
+0:19:01.4 --> 0:19:05.5
+in exactly the same way that i don't need a direct broadband connection to google
+
+0:19:05.5 --> 0:19:11.1
+in california in order to visit their site i don't need a channel with starbucks in order
+
+0:19:11.1 --> 0:19:17.3
+to buy from them my internet routes can take seven to fifteen hops sometimes to reach their
+
+0:19:17.3 --> 0:19:21.5
+destination. I just checked and I'm currently using nine hops to write this
+
+0:19:21.5 --> 0:19:26.4
+article on medium.com. Lightning does the same thing with payment channels. In its
+
+0:19:26.4 --> 0:19:30.3
+early iterations finding routes may be difficult due to how early the software
+
+0:19:30.3 --> 0:19:34.0
+is in development and due to the fact that the network itself is still in its
+
+0:19:34.0 --> 0:19:37.7
+bootstrapping phase. But this is essentially the same problems experienced
+
+0:19:37.7 --> 0:19:41.3
+with the internet when there were few broadband lines and few available
+
+0:19:41.3 --> 0:19:45.3
+servers. There's a little logical reason to assume that this will always be the
+
+0:19:45.3 --> 0:19:53.7
+case and the claim that we need direct channels is obviously baseless. Number eight lightning is an
+
+0:19:53.7 --> 0:20:00.8
+altcoin. Believe it or not I think there is an altcoin called lightning and also another called
+
+0:20:00.8 --> 0:20:06.5
+bitcoin lightning so I can't truthfully say that quote lightning is not an altcoin but I can tell
+
+0:20:06.5 --> 0:20:11.3
+you without a shadow of a doubt that the lightning network built on top of bitcoin referring here to
+
+0:20:11.3 --> 0:20:17.8
+see Lightning, Eclair, L&D, and other clients, is not an altcoin in any form. Lightning Network,
+
+0:20:17.9 --> 0:20:23.0
+as we have thoroughly demonstrated with Aaron Von Wurdom's articles and reiterated with multiple
+
+0:20:23.0 --> 0:20:29.3
+explanations, is Bitcoin locked into a smart contract and exchanged as valid, half-signed
+
+0:20:29.3 --> 0:20:36.3
+sub-transactions, or a transaction constructed from an on-chain input. When you put funds into
+
+0:20:36.3 --> 0:20:41.9
+escrow to buy something on OpenBazaar or sell on local Bitcoins, do you think of them as suddenly
+
+0:20:41.9 --> 0:20:48.3
+becoming an altcoin? Can you spend more Bitcoin inside that escrow than actually exist? Of course
+
+0:20:48.3 --> 0:20:52.5
+not, because it's real Bitcoin put into a real script that will execute as a real and valid
+
+0:20:52.5 --> 0:20:57.6
+transaction on the Bitcoin network. A Bitcoin transaction includes the hash of all the data
+
+0:20:57.6 --> 0:21:02.3
+within the input transaction, and there's no way to make a valid one that alters the balance of
+
+0:21:02.3 --> 0:21:09.1
+those input addresses. Lightning is built entirely of Bitcoin scripts, so if anyone wanted to prove
+
+0:21:09.1 --> 0:21:14.2
+that Lightning is an altcoin that can create fake Bitcoins, they could simply demonstrate which of
+
+0:21:14.2 --> 0:21:19.6
+the handful of Bitcoin scripts can be executed with a fake balance of Bitcoins. Spoiler alert,
+
+0:21:19.9 --> 0:21:28.7
+it's none of them. Number nine, Lightning is centralized. This one can only be loosely
+
+0:21:28.7 --> 0:21:33.6
+addressed by explaining how the network is established. The developers don't build the
+
+0:21:33.6 --> 0:21:38.8
+network here, they simply engineer the protocol. The users and node operators build the network
+
+0:21:38.8 --> 0:21:44.8
+and set up the channels independently. It is probable that the network may have some degree
+
+0:21:44.8 --> 0:21:51.0
+of a hub-and-spoke-like architecture around popular services, not much unlike the ISP and
+
+0:21:51.0 --> 0:21:56.9
+server-based internet infrastructure, but with one enormous caveat. The model of the internet today
+
+0:21:56.9 --> 0:22:00.8
+is hub-and-spoke because it is built upon physical hardware.
+
+0:22:01.1 --> 0:22:03.4
+To route around your ISP,
+
+0:22:03.7 --> 0:22:06.0
+you literally have to spend millions of dollars
+
+0:22:06.0 --> 0:22:09.5
+to run fiber-optic cable to a different geographical location.
+
+0:22:09.8 --> 0:22:12.9
+The hardware that builds the internet is not censorship-resistant,
+
+0:22:12.9 --> 0:22:16.1
+and it is extraordinarily time-consuming and expensive,
+
+0:22:16.3 --> 0:22:17.8
+sometimes impossibly so,
+
+0:22:18.0 --> 0:22:22.2
+to build alternative routes around some centralized points of control.
+
+0:22:22.5 --> 0:22:26.3
+Imagine trying to avoid the fiber lines laid across the Atlantic Ocean.
+
+0:22:27.0 --> 0:22:48.0
+The Lightning Network, by contrast, has an infrastructure built entirely from easily deployed, low-cost, and censorship-resistant Bitcoin transactions, meaning routing around any centralized point of failure that has failed to provide a service or becomes unreliable requires nothing more than a single transaction and a 10-minute confirmation time.
+
+0:22:48.5 --> 0:22:54.3
+If we could ever achieve such a monumental shift for establishing lines within the current internet infrastructure,
+
+0:22:54.6 --> 0:22:59.0
+it would be hailed as the breakthrough that freed the internet from centralized institutions.
+
+0:22:59.4 --> 0:23:03.8
+Apparently to some, however, that same reality in the Lightning Network is representative of
+
+0:23:03.8 --> 0:23:05.7
+all the banks are taking over again.
+
+0:23:07.6 --> 0:23:13.1
+Luckily, even with this basic knowledge, we actually have a network today that we can explore.
+
+0:23:13.1 --> 0:23:21.7
+And even at this early stage, Lightning shows itself to be an incredibly decentralized network with many available routes and nodes.
+
+0:23:21.9 --> 0:23:33.5
+This claim now has to be made in the face of Lightning explorers like the one above that tees at the potential this technology has to secure a future of decentralized and trustless payments.
+
+0:23:36.0 --> 0:23:39.5
+Number 10. Lightning is an IOU.
+
+0:23:40.8 --> 0:23:48.4
+This is another example of language used to leverage a preconceived negative association without presenting any useful information.
+
+0:23:48.7 --> 0:23:51.8
+I could just as easily call a car a four-wheeled bike.
+
+0:23:53.7 --> 0:24:01.0
+So why is calling in an IOU a negative term in the first place, and do the issues of an IOU apply to Lightning?
+
+0:24:02.8 --> 0:24:07.1
+Accepting this declaration at face value generally creates feelings of,
+
+0:24:07.1 --> 0:24:09.3
+oh gross, I'll never use such a thing.
+
+0:24:09.7 --> 0:24:15.0
+The reason is because a traditional IOU is often an empty promise with no guarantee.
+
+0:24:15.4 --> 0:24:17.7
+It screams of the current banking system.
+
+0:24:17.9 --> 0:24:19.7
+They tell me they will pay me back,
+
+0:24:19.8 --> 0:24:24.6
+but I have no idea if they can and no way to enforce that promise if they fail to keep it.
+
+0:24:24.8 --> 0:24:27.6
+I am wholly at the bank's mercy and competence.
+
+0:24:28.0 --> 0:24:33.4
+In short, we would never want to build the new financial system on the same weak promises
+
+0:24:33.4 --> 0:24:39.1
+that have undermined the legacy system and drowned it in debts that are impossible to pay back.
+
+0:24:39.7 --> 0:24:48.8
+Also in the IOU case, whatever funds, if any, that back the IOU are entirely under someone else's custodial control.
+
+0:24:49.1 --> 0:24:53.8
+As we've learned in the three Crypto Economy episodes on understanding the Lightning Network,
+
+0:24:54.0 --> 0:24:56.1
+this is clearly not the case on Lightning.
+
+0:24:56.9 --> 0:25:01.3
+Instead, each party holds a valid, signed commitment transaction
+
+0:25:01.3 --> 0:25:04.6
+that allows them to retrieve their coins whenever necessary.
+
+0:25:05.4 --> 0:25:10.0
+So if we take a close look at all the pieces involved in the commitment transaction,
+
+0:25:10.3 --> 0:25:16.5
+but still insist on using the IOU language, here's my best description of Lightning.
+
+0:25:17.4 --> 0:25:25.6
+It is a mutually agreed upon Bitcoin smart contract that can be updated only with the express consent of both parties.
+
+0:25:25.6 --> 0:25:44.7
+It has confirmed on-chain proof of reserves, it has a wait time for withdrawal if only one party is present, it has a built-in insurance policy in the case of dispute, and it has a punishment clause for any party that initiates an attempt to rescind the updated and signed version of the contract.
+
+0:25:45.6 --> 0:25:52.1
+This is not exactly an agreement that I would simplify to a label as unenlightened as an IOU.
+
+0:25:52.8 --> 0:25:54.9
+Which brings us to our next point.
+
+0:26:03.2 --> 0:26:09.3
+Number 11. Lightning is built so banks can control Bitcoin. I want to hit this idea hard, because I think it can be considered highly unlikely by an
+
+0:26:09.3 --> 0:26:12.7
+evaluation of any one of these elements individually.
+
+0:26:13.9 --> 0:26:16.7
+First, the topology of the current Lightning Network.
+
+0:26:17.7 --> 0:26:21.8
+Second, the current methods that banks use to make money and direct finances.
+
+0:26:22.9 --> 0:26:27.6
+Third, the current methods that Visa and other payment networks use to stay profitable
+
+0:26:28.3 --> 0:26:34.6
+And fourth, an elementary understanding of the scripting and security measures built into the Lightning Protocol
+
+0:26:36.0 --> 0:26:43.5
+However, assessing this claim against all of these elements together, in my opinion, makes it patently absurd
+
+0:26:44.0 --> 0:26:48.2
+The very first thing to ask, if this is an attempt for the banks to take over
+
+0:26:48.2 --> 0:26:53.5
+is why aren't they trying to get a head start on these supernodes I keep hearing about?
+
+0:26:53.9 --> 0:26:57.6
+If this really is their mission, where are they on the Lightning Network?
+
+0:26:58.0 --> 0:27:01.3
+I've not heard of a single legacy bank anywhere in the world
+
+0:27:01.3 --> 0:27:03.7
+even opening cryptocurrency accounts yet,
+
+0:27:03.9 --> 0:27:06.5
+much less spinning up Lightning supernodes.
+
+0:27:06.9 --> 0:27:08.5
+So seriously, where are they?
+
+0:27:08.8 --> 0:27:12.5
+Why are they letting thousands of others establish themselves before making their move?
+
+0:27:13.9 --> 0:27:19.4
+aside from that what would they possibly gain by creating the lightning smart contract the whole
+
+0:27:19.4 --> 0:27:24.5
+reason banks enjoy enormous power is because they have custodial control of everyone's funds
+
+0:27:24.5 --> 0:27:30.5
+and customers have no way to enforce the agreement with the bank banks can loan your money out without
+
+0:27:30.5 --> 0:27:36.7
+your knowledge banks have the politically granted authority to actually issue new money against your
+
+0:27:36.7 --> 0:27:41.6
+balance and then collect interest on it they aren't even legally obligated to pay you back
+
+0:27:41.6 --> 0:27:45.9
+anymore in the case of the bank going under. According to new laws passed both in the U.S.
+
+0:27:46.1 --> 0:27:52.3
+and across the E.U. during the 2008 financial crisis, all customers are now, quote, creditors
+
+0:27:52.3 --> 0:27:58.5
+to the banks, and therefore our deposits can be used to pay off the bank's liabilities.
+
+0:27:59.5 --> 0:28:05.7
+The Lightning Network strips all of this power away from them. Even worse, it needlessly opens
+
+0:28:05.7 --> 0:28:10.0
+them up to an ocean of competition that is already 1,500 nodes ahead of the game.
+
+0:28:10.7 --> 0:28:19.5
+What do they gain from open sourcing the software for some new cryptocurrency payment system that they had intended to have monopoly control over?
+
+0:28:20.8 --> 0:28:28.0
+The Lightning Protocol fully neuters them from any kind of fractional reserve, which we will address in full shortly.
+
+0:28:28.2 --> 0:28:33.2
+It gives the customer a secure way to extract funds without the bank's approval.
+
+0:28:33.2 --> 0:28:40.0
+it allows the customer to punish the bank if they attempt any unapproved control of their deposits
+
+0:28:40.0 --> 0:28:43.8
+it completely eliminates the idea of overdraft fees
+
+0:28:43.8 --> 0:28:47.7
+it wipes out the idea of international or wire transfer fees
+
+0:28:47.7 --> 0:28:54.7
+it forces the banks to put up real on-chain collateral in order to maintain channels with customers and businesses
+
+0:28:54.7 --> 0:28:58.7
+and it destroys their ability to loan out any money in customer accounts
+
+0:28:58.7 --> 0:29:05.0
+I genuinely cannot imagine a business plan more destructive to the banks in Visa than the Lightning Network.
+
+0:29:05.2 --> 0:29:10.7
+It eliminates practically 99% of the revenue generation model that banks currently use.
+
+0:29:10.9 --> 0:29:15.9
+Any employee that brought this to their superior would get fired or laughed out of the room.
+
+0:29:16.9 --> 0:29:23.7
+Second, what reason would they think they needed to build something like this in order to dominate the cryptocurrency industry?
+
+0:29:24.1 --> 0:29:27.0
+Especially if the goal was forcing off-chain payments.
+
+0:29:27.6 --> 0:29:30.5
+Why do they need anything else besides the addition of crypto accounts
+
+0:29:30.5 --> 0:29:33.0
+so they can utilize the same payment infrastructure
+
+0:29:33.0 --> 0:29:36.7
+and prevent them from having to make enormous structural changes to their businesses?
+
+0:29:37.0 --> 0:29:40.3
+It's not as if they have reason to believe this wouldn't work.
+
+0:29:40.6 --> 0:29:41.5
+Look at Coinbase.
+
+0:29:41.8 --> 0:29:44.0
+They're the largest Bitcoin service in the world
+
+0:29:44.0 --> 0:29:46.7
+with probably 12 or 13 million customer accounts now.
+
+0:29:47.2 --> 0:29:51.0
+They certainly didn't have to create an elaborate smart contract layer
+
+0:29:51.0 --> 0:29:53.9
+or give up custodial control for their market dominance.
+
+0:29:54.7 --> 0:30:02.2
+So despite Coinbase's success, I'm supposed to believe that a handful of powerful banks have gotten together
+
+0:30:02.4 --> 0:30:07.8
+and decided that the only way to dominate the Bitcoin industry is to do all of the following.
+
+0:30:08.3 --> 0:30:15.4
+First, they must rebuild the entire global payment infrastructure on an entirely novel software protocol.
+
+0:30:16.0 --> 0:30:23.2
+Second, they must open source this payment software, allowing competition from anyone with Bitcoin and a Raspberry Pi.
+
+0:30:23.9 --> 0:30:29.1
+Third, they must remove their advantage of having any custodial control of customer funds.
+
+0:30:30.3 --> 0:30:36.0
+Fourth, this new network must undermine the licenses and regulatory privileges that they
+
+0:30:36.0 --> 0:30:41.2
+already have as established financial services. Let's just throw in encrypted routing for fun.
+
+0:30:42.2 --> 0:30:46.8
+Fifth, they must abandon every major revenue-generating method of the current
+
+0:30:46.8 --> 0:30:53.8
+modern banking model. And sixth, they must delay their entry into the industry for four or five
+
+0:30:53.8 --> 0:30:58.5
+years while they develop a complicated and theoretical cryptographic smart
+
+0:30:58.5 --> 0:31:03.8
+contract network. And they have willingly made the commitment to all of these
+
+0:31:03.8 --> 0:31:09.7
+changes just to squeeze out a few cent fee per transaction? This is their plan
+
+0:31:09.7 --> 0:31:17.8
+to monopolize the Bitcoin ecosystem? Call me skeptical. Food for thought. Vin
+
+0:31:17.8 --> 0:31:21.2
+Armani recently said in an episode of his show that the Lightning Network
+
+0:31:21.2 --> 0:31:27.8
+allows banks to create fake coins, but he also said lightning unfairly benefits the banks because
+
+0:31:27.8 --> 0:31:33.3
+channels need large amounts of capital to back them. So which is it? Do they need capital to
+
+0:31:33.3 --> 0:31:38.8
+back the channels, or can they just create fake lightning coins? Seems a bit of a contradiction,
+
+0:31:39.0 --> 0:31:46.9
+doesn't it? Number 12. Lightning will just become fractional reserve. In a recent episode of his
+
+0:31:46.9 --> 0:31:51.8
+podcast, Vin Armani, after explaining what channels were and that large institutions would
+
+0:31:51.8 --> 0:31:57.5
+never need or want to close them, proceeded to extrapolate that this somehow negated all of the
+
+0:31:57.5 --> 0:32:04.0
+reserve checks, escrow script, on-chain validation, hashing of balances, and HTLCs for routing payments
+
+0:32:04.0 --> 0:32:08.8
+within the Lightning Protocol. In other words, he said the banks would suddenly gain the magical
+
+0:32:08.8 --> 0:32:15.1
+crypto power of re-implementing fractional reserve. This would be almost identical to saying
+
+0:32:15.1 --> 0:32:18.6
+that Bitcoin held in escrow for one day is still secure Bitcoin,
+
+0:32:18.8 --> 0:32:21.8
+but if held there for 100 days, who knows?
+
+0:32:22.2 --> 0:32:25.3
+The reason I think that this is immediately inferred
+
+0:32:25.3 --> 0:32:27.7
+from a weak understanding of the Lightning Network's specifics
+
+0:32:27.7 --> 0:32:32.2
+is that the words off-chain immediately induce the idea
+
+0:32:32.2 --> 0:32:35.6
+that all the data isn't being validated, which is simply not true.
+
+0:32:36.7 --> 0:32:40.1
+Of course, it is true that banks could make their own layer,
+
+0:32:40.2 --> 0:32:42.8
+and they could call it Lightning too, I guess.
+
+0:32:42.8 --> 0:32:46.1
+I mean, Bcash is the real Bitcoin after all, am I right?
+
+0:32:46.4 --> 0:32:51.1
+And maybe this layer will allow them to make additional fake coins that didn't exist.
+
+0:32:51.3 --> 0:32:53.2
+But when was this ever not true?
+
+0:32:53.6 --> 0:33:00.6
+Anyone, the banks included, could also fork Bitcoin to be centralized, remove mining, and make themselves trusted nodes.
+
+0:33:01.5 --> 0:33:04.8
+Neither would be compatible with either Lightning or Bitcoin.
+
+0:33:05.1 --> 0:33:08.6
+The Lightning network is a very specific scripting protocol.
+
+0:33:08.6 --> 0:33:14.0
+None of the Bitcoin scripts it uses allows the escrow or signing of fake Bitcoin balances.
+
+0:33:15.1 --> 0:33:19.8
+And another important piece is that even if such a thing were somehow the case,
+
+0:33:20.0 --> 0:33:23.6
+the only thing anyone needs to care about are their local channels.
+
+0:33:24.4 --> 0:33:27.1
+Let's say you had a channel with this evil bank.
+
+0:33:27.4 --> 0:33:35.1
+To update that lightning channel, it is you who is writing the commitment transaction that secures your withdrawal from the channel,
+
+0:33:35.6 --> 0:33:37.8
+signing it, and then giving it to the bank.
+
+0:33:37.8 --> 0:33:43.6
+If you somehow wrote the commitment to screw yourself out of coins, you only have yourself to blame.
+
+0:33:45.4 --> 0:33:49.2
+Number 13. Lightning will allow censorship.
+
+0:33:50.3 --> 0:33:55.5
+If a bank was trying to prevent spending from a certain Bitcoin address, i.e. blacklisting,
+
+0:33:55.7 --> 0:33:58.2
+they would simply not accept payment from that address.
+
+0:33:59.0 --> 0:34:02.6
+Simultaneously, they wouldn't allow you to open a channel with them from that address either.
+
+0:34:03.2 --> 0:34:07.2
+A rather simple way to get around this is to open a channel with a different person,
+
+0:34:07.2 --> 0:34:12.8
+who may also be connected to the bank, if you needed the bank's route at all, that is.
+
+0:34:13.2 --> 0:34:19.3
+The way this claim is stated makes it seem like we are all going to be forced to make channels with this bank
+
+0:34:19.3 --> 0:34:22.2
+and then they decide who can and cannot spend money.
+
+0:34:22.8 --> 0:34:27.2
+I don't quite get why either the bank or the customer would open a channel
+
+0:34:27.2 --> 0:34:30.8
+if the bank isn't going to allow them to spend anything, but whatever.
+
+0:34:31.5 --> 0:34:36.8
+Seeing as Lightning transactions are onion-routed, if you don't open a channel directly with said bank,
+
+0:34:37.2 --> 0:34:42.5
+They don't know for certain where transactions are coming from or going to outside their immediate channels.
+
+0:34:43.0 --> 0:34:48.7
+In my opinion, the Lightning Network makes censorship of Bitcoin addresses actually more difficult, not less.
+
+0:34:49.0 --> 0:34:50.9
+Think of it from the point of view of Starbucks.
+
+0:34:51.3 --> 0:34:57.4
+Let's say they can't legally accept payments from address A, but they can accept payments from my address B.
+
+0:34:57.8 --> 0:34:59.5
+I open a channel with Starbucks.
+
+0:35:00.0 --> 0:35:02.5
+In addition, I also have a channel with my VPN.
+
+0:35:03.0 --> 0:35:06.3
+Then address A also has a channel with that VPN.
+
+0:35:06.9 --> 0:35:13.5
+The owner of address A can use this route, and likely many others, to spend money at Starbucks, and they will be none the wiser.
+
+0:35:14.7 --> 0:35:19.6
+Another consideration is that there's a difference between routing on the internet versus on Lightning.
+
+0:35:20.1 --> 0:35:27.6
+An internet packet is handed closer to its destination as each server receives it, determining the path one step at a time.
+
+0:35:28.1 --> 0:35:33.7
+In Lightning, however, the original sender determines the full route before beginning the payment.
+
+0:35:34.4 --> 0:35:40.7
+This means that any chosen or available route is entirely determined by the person who sends the payment,
+
+0:35:41.4 --> 0:35:46.9
+and again, thanks to onion routing, isn't even known in full by the nodes along the way.
+
+0:35:47.3 --> 0:35:53.1
+By this measure, it is entirely up to the user to choose whatever route gets the payment they are using the fastest
+
+0:35:53.1 --> 0:35:58.7
+or most private and trustworthy nodes, if such a concern even matters in the first place.
+
+0:35:59.8 --> 0:36:09.2
+number 14 lightning will destroy privacy or force kyc aml bitcoin payments are broadcast to the
+
+0:36:09.2 --> 0:36:14.1
+entire global network and the originating addresses the balances the transaction amount
+
+0:36:14.1 --> 0:36:20.2
+and the destination are 100 public lightning payments are only transmitted over the specific
+
+0:36:20.2 --> 0:36:26.4
+route used to reach their destination and are encrypted using the onion routing standard
+
+0:36:26.4 --> 0:36:30.8
+making the origin and destination very difficult to determine, if at all.
+
+0:36:31.3 --> 0:36:34.9
+With Lightning, the person you have a channel with may be able to,
+
+0:36:35.1 --> 0:36:37.7
+but likely can't determine where the payment went.
+
+0:36:38.1 --> 0:36:40.4
+With a normal Bitcoin transaction, however,
+
+0:36:40.8 --> 0:36:44.7
+anyone can see the payment and it is publicly available forever into the future.
+
+0:36:45.4 --> 0:36:49.8
+I just can't see any merit to the claim that this is bad for privacy.
+
+0:36:51.4 --> 0:36:55.5
+And number 15, Lightning will require trusted watchtowers.
+
+0:36:56.4 --> 0:37:11.4
+A watchtower is an idea to have random nodes across the network watch for competing transactions, possibly for a small fee, so that if a user goes offline, they don't have to worry about their channel partner broadcasting an old state in their absence.
+
+0:37:12.2 --> 0:37:15.8
+The watchtower can enforce the valid state on your behalf.
+
+0:37:16.2 --> 0:37:22.3
+It isn't true that you need to trust them with giving away the transaction balances or any specific privacy information.
+
+0:37:22.5 --> 0:37:26.2
+They're actually able to do this with knowing only the transaction ID,
+
+0:37:26.5 --> 0:37:29.9
+thanks to the malleability fix implemented with the SegWit soft fork.
+
+0:37:30.8 --> 0:37:35.4
+Oddly enough, this claim would be true that you have to trust watchtowers
+
+0:37:35.4 --> 0:37:40.7
+if Lightning were adapted to a network like Bcash that doesn't yet have a malleability fix.
+
+0:37:40.7 --> 0:37:44.3
+As I understand it, they have a few proposals, but nothing has been implemented.
+
+0:37:44.6 --> 0:37:48.8
+Which is ironic, as this criticism is often touted by Bcash supporters.
+
+0:37:49.8 --> 0:37:54.8
+Some Bcash proponents, like Roger Ver, claim Lightning will work better on their network,
+
+0:37:55.0 --> 0:38:00.6
+despite the reality that this claim isn't a problem on Bitcoin, but would be a problem on Bcash.
+
+0:38:01.0 --> 0:38:05.4
+In addition, no one appears to be rewriting the Lightning protocol to work on the Bcash network.
+
+0:38:06.1 --> 0:38:10.7
+Due to the lack of SegWit, much of the work will have to be redone just to be compatible.
+
+0:38:11.2 --> 0:38:16.7
+It is also important to note that you could use one of your own devices as a watchtower if you so choose.
+
+0:38:17.0 --> 0:38:19.3
+Let's say your computer and home router go offline.
+
+0:38:19.5 --> 0:38:25.2
+You can have your smartphone act as your tower to close the channel over cellular in case of any problems.
+
+0:38:27.5 --> 0:38:27.9
+Conclusion
+
+0:38:29.5 --> 0:38:38.7
+The core idea behind layered scaling solutions is that the Bitcoin's security, decentralization, and immutability are paramount.
+
+0:38:38.8 --> 0:38:52.5
+So trying to clog the network with minor purchases only limits its ability to do its job properly and threatens to reduce the number of people auditing the system, which is the very means used to create that security to begin with.
+
+0:38:52.5 --> 0:38:58.9
+The layered approach acknowledges this supreme security as more of an independent digital court
+
+0:38:58.9 --> 0:39:03.5
+that can be used to enforce contracts built on top of that platform
+
+0:39:04.4 --> 0:39:10.8
+thereby freeing the judge, the Bitcoin network, from the endlessly tedious and resource-hogging task
+
+0:39:10.8 --> 0:39:16.5
+of signing, stamping, and indefinitely storing every single coffee receipt across the globe
+
+0:39:17.6 --> 0:39:23.4
+Instead, we can create smart contracts that establish beyond any reasonable doubt
+
+0:39:23.4 --> 0:39:29.4
+What the Bitcoin court would enforce when we eventually present the contract to be executed
+
+0:39:29.4 --> 0:39:36.9
+This allows us to transact tens of thousands or even millions of times without burdening the Bitcoin system
+
+0:39:36.9 --> 0:39:40.9
+And the Bitcoin court can largely be used for what it's best at
+
+0:39:40.9 --> 0:39:45.0
+Trustlessly settling disputes and proving true ownership
+
+0:39:45.6 --> 0:39:49.9
+That is what the Lightning Network does, and this is only the beginning.
+
+0:39:51.3 --> 0:39:56.0
+Unfortunately, creating a new system and challenging people's preconceived notions of Bitcoin
+
+0:39:56.0 --> 0:40:00.4
+will undoubtedly be met with fierce opposition, as it should be.
+
+0:40:01.1 --> 0:40:06.6
+But there is way more FUD out there than can be fully addressed, which is always a basic truism.
+
+0:40:06.8 --> 0:40:13.4
+It takes a lot less energy to make up an ignorant criticism or lie than it does to truly understand and refute them.
+
+0:40:14.0 --> 0:40:21.0
+I hope this article at least gives a more proper image of the reality of this new technology and its true potential.
+
+0:40:22.0 --> 0:40:27.7
+The only real defense against the endless waves of bullshit is to inform and educate yourself.
+
+0:40:28.0 --> 0:40:32.6
+A good way to do that is to listen to the Crypto Economy podcast, among others.
+
+0:40:33.0 --> 0:40:41.6
+If you haven't done so, don't forget to listen to the three-part audio series reading Aaron Von Wurdom's Understanding the Lightning Network.
+
+0:40:41.6 --> 0:40:44.0
+and you're sure to be equipped with the tools
+
+0:40:44.0 --> 0:40:45.7
+to put anyone back in their seat
+
+0:40:45.7 --> 0:40:47.6
+the next time someone tells you
+
+0:40:47.6 --> 0:40:50.0
+lightning coins were made so banks
+
+0:40:50.0 --> 0:40:51.1
+could take over bitcoin
+
+0:40:52.2 --> 0:40:54.2
+until then, keep reading
+
+0:40:54.2 --> 0:40:55.3
+keep learning
+
+0:40:55.3 --> 0:40:56.6
+and keep listening
+
+0:40:59.3 --> 0:41:01.4
+and that will conclude my article
+
+0:41:01.4 --> 0:41:02.9
+and today's episode
+
+0:41:02.9 --> 0:41:06.0
+don't count your FUD before the lightning strikes
+
+0:41:07.0 --> 0:41:08.0
+I hope you guys
+
+0:41:08.0 --> 0:41:09.1
+have enjoyed this one
+
+0:41:09.1 --> 0:41:11.0
+there's a lot of work putting all that together
+
+0:41:12.2 --> 0:41:14.8
+and again sorry for the delay on the episode
+
+0:41:14.8 --> 0:41:18.9
+but we will be back to our regularly scheduled programming
+
+0:41:18.9 --> 0:41:20.7
+for the rest of the week
+
+0:41:20.7 --> 0:41:24.2
+so don't forget to follow me on Twitter
+
+0:41:24.2 --> 0:41:25.2
+at The Crypto Economy
+
+0:41:25.2 --> 0:41:29.0
+and check out if you're only listening to this
+
+0:41:29.0 --> 0:41:31.4
+I added plenty of links to everything mentioned
+
+0:41:31.4 --> 0:41:33.7
+in the actual Medium article
+
+0:41:35.2 --> 0:41:37.1
+and so follow me up there
+
+0:41:37.1 --> 0:41:40.8
+and don't forget to retweet and subscribe to the podcast on iTunes
+
+0:41:41.7 --> 0:41:43.0
+but aside from that
+
+0:41:43.0 --> 0:41:45.3
+hope you guys enjoyed it and I'll catch you guys
+
+0:41:45.3 --> 0:41:47.3
+next time. Take it easy
