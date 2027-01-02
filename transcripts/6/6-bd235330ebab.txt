@@ -344,7 +344,7 @@ you could do the same thing. The only issue is with a one more channel, because 
 more capital committed to one more channel, the grief is more, basically. So if you have a five
 
 0:08:49.9 --> 0:08:58.5
-BTC channel and then someone sends those 480 sets and 480 distinct payments and you can't use your
+BTC channel and then someone sends those 480 sats and 480 distinct payments and you can't use your
 
 0:08:58.5 --> 0:09:06.0
 five BTC for two weeks, that's more painful than this would only be a 0.1 BTC. It's way
@@ -1589,7 +1589,7 @@ I think Monday, where I show what the transaction looks like.
 So if you have a channel and you have 400 HEC,
 
 0:37:46.3 --> 0:37:56.2
-see 483 small-ish HCLCs on them. I don't say one set, but let's say 10,000 sets. This
+see 483 small-ish HCLCs on them. I don't say one set, but let's say 10,000 sats. This
 
 0:37:56.2 --> 0:38:00.7
 transaction, it becomes huge, and also the fee on the transaction becomes huge. It could
@@ -1634,7 +1634,7 @@ the message we're laying, We just we don't do this with lighting, but we just ta
 um out of band channel for that but those nodes still need to pay each other so it's more like
 
 0:39:12.6 --> 0:39:21.6
-prepaid so one node pays the other nodes uh 10k sets to relay 10k messages and then uh a counter
+prepaid so one node pays the other nodes uh 10k sats to relay 10k messages and then uh a counter
 
 0:39:21.6 --> 0:39:27.3
 starts ticking and maybe if messages blow uh flow in both ways the the balance will go back to the
