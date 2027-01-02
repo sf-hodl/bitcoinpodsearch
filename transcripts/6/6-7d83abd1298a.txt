@@ -1,0 +1,2108 @@
+0:00:01.3 --> 0:00:07.2
+What is up, freaks? It's your boy Marty Bent here to introduce this week's episode of Tales from the Crypt.
+
+0:00:07.2 --> 0:00:10.9
+We sat down with Janine from the Block Digest podcast.
+
+0:00:11.6 --> 0:00:17.8
+She's an incredible privacy researcher and advocate for Bitcoin and privacy in general.
+
+0:00:18.2 --> 0:00:21.0
+If you guys haven't checked out Block Digest, go check out that podcast.
+
+0:00:21.0 --> 0:00:25.5
+They do an incredible job of diving into everything that's going on in Bitcoin,
+
+0:00:25.5 --> 0:00:29.6
+and they have a keen focus on privacy and OPSEC.
+
+0:00:30.0 --> 0:00:33.0
+This week's episode of Tales from the Crypt is brought to you by the Cash App.
+
+0:00:33.0 --> 0:00:34.2
+You freaks already know all about them.
+
+0:00:34.6 --> 0:00:38.6
+If you're in the U.S. or anywhere in the world where Cash App is available,
+
+0:00:38.9 --> 0:00:41.9
+you listen to this podcast, and if you have not downloaded it yet,
+
+0:00:41.9 --> 0:00:43.3
+what the hell are you waiting for?
+
+0:00:44.5 --> 0:00:45.3
+You got to do it.
+
+0:00:45.6 --> 0:00:48.1
+Use the code STACKINGSATS after you download it.
+
+0:00:48.2 --> 0:00:50.9
+That's S-T-A-C-K-I-N-G-S-A-T-S.
+
+0:00:51.1 --> 0:00:54.0
+You're going to get $5, and $5 is going to go to Al's Lacrosse.
+
+0:00:54.5 --> 0:00:56.8
+Charity very near and dear to our heart, and then on top of that,
+
+0:00:57.2 --> 0:00:59.8
+you're going to be able to take that $5 and stack stats with it.
+
+0:00:59.8 --> 0:01:04.0
+You can buy Bitcoin, sell Bitcoin, receive Bitcoin, send Bitcoin from the app.
+
+0:01:04.2 --> 0:01:05.7
+On top of that, they have their boost program.
+
+0:01:07.1 --> 0:01:08.9
+You get a specialized debit card.
+
+0:01:09.1 --> 0:01:10.5
+It's accepted anywhere Visa is.
+
+0:01:10.6 --> 0:01:15.0
+You put your signature on it, and then they have a boost that you can enable.
+
+0:01:15.2 --> 0:01:18.9
+And once you enable them and you go shop at these merchant partners, you save some money.
+
+0:01:19.0 --> 0:01:24.8
+Actually, this week I noticed they opened up a $1 off MTA boost for us New Yorkers.
+
+0:01:24.8 --> 0:01:25.6
+That was pretty cool to see.
+
+0:01:26.1 --> 0:01:34.3
+So take your subway fare from $275 to $175 using the MTA boost if you're in New York City.
+
+0:01:35.2 --> 0:01:41.7
+Again, use the code stacking sats to get five dollars send five dollars to owls STACKINGSATS to get $5, send $5 to Al's, go to your local app store, download it today.
+
+0:01:42.0 --> 0:01:44.6
+This episode is also brought to you by Casa.
+
+0:01:45.7 --> 0:01:47.9
+Freaks, how confident are you in your key security?
+
+0:01:48.2 --> 0:01:53.9
+Our friends at Casa have drummed up one of the smartest and most secure ways to hodl your Bitcoin.
+
+0:01:53.9 --> 0:01:57.2
+No KYC, no altcoins, no percentage fees on your Bitcoin.
+
+0:01:57.5 --> 0:01:59.7
+No one's standing between you and your keys.
+
+0:02:00.4 --> 0:02:03.0
+They've got an incredible team there, including Jameson Lopp.
+
+0:02:03.3 --> 0:02:04.7
+Jeremy Welch is the founder.
+
+0:02:05.0 --> 0:02:11.4
+And if you guys use the promo code TFTC, you're going to get up to $250 off your CASA membership.
+
+0:02:12.8 --> 0:02:18.0
+Or you can also hit their team up directly, membership at team.casa.
+
+0:02:18.2 --> 0:02:22.1
+Again, if you want to email them directly, that's membership at team.casa.
+
+0:02:22.1 --> 0:02:26.7
+uh they'll give you a free demo and you can even put them to the test uh with your hardest
+
+0:02:26.7 --> 0:02:31.6
+offset questions um so they have multiple packages all memberships come with a full set of hardware
+
+0:02:31.6 --> 0:02:37.1
+wallets for your multi-sig plus the the cost of node which uh you can plug and play and then
+
+0:02:37.1 --> 0:02:41.8
+they've also got faraday cage bags excuse me and other early access stuff that they're going to
+
+0:02:41.8 --> 0:02:48.3
+give you uh with this package deal so for serious hodlers diamond and platinum memberships net you
+
+0:02:48.3 --> 0:02:54.7
+24 7 vip service dedicated a dedicated client advisor and custom onboarding and opsec plan
+
+0:02:54.7 --> 0:03:01.0
+and today actually today they just announced a team key sharing so if you're running a business
+
+0:03:01.0 --> 0:03:07.0
+and you have a team and you want to make it so you need a certain amount of people to sign off
+
+0:03:07.0 --> 0:03:15.1
+on moving bitcoin uh this is now available via costa's product suite um so again use the code
+
+0:03:15.1 --> 0:03:24.0
+tftc to get up to 250 dollars off um and then go to keys.casa to check out their website i hope
+
+0:03:24.0 --> 0:03:32.3
+you guys enjoy this episode with janine again she's incredibly uh smart and uh i don't want to
+
+0:03:32.3 --> 0:03:40.6
+say she's uh an incredible adversarial thinker uh you're going to learn how to use maps outside
+
+0:03:40.6 --> 0:03:47.5
+of google maps and how to basically survive in the digital age without interacting with any of
+
+0:03:47.5 --> 0:04:06.7
+these big tech companies i hope you guys enjoyed i know i certainly did what is up freaks welcome
+
+0:04:06.7 --> 0:04:10.4
+back to Tales from the Crypt. It's your boy Marty Bent here sitting next to Matt O'Dell
+
+0:04:10.4 --> 0:04:14.8
+and we're looking at a computer screen as we have one of the very few remote guests
+
+0:04:14.8 --> 0:04:18.2
+that we have on Tales from the Crypt. I'd like to introduce you freaks to
+
+0:04:19.4 --> 0:04:22.7
+privacy researcher, co-host of the Block Digest podcast
+
+0:04:23.3 --> 0:04:26.7
+and overall interesting bitcoiner Janine. Janine, welcome to the podcast.
+
+0:04:28.7 --> 0:04:30.8
+Hello, guten tag. Guten tag.
+
+0:04:32.1 --> 0:04:34.2
+How's traveling Siberia treating you right now?
+
+0:04:36.8 --> 0:04:48.3
+Well, the Zoom part of Siberia is, you know, not my favorite place, but I definitely enjoy going on other people's podcasts.
+
+0:04:48.3 --> 0:04:48.9
+I've only done it.
+
+0:04:49.0 --> 0:04:51.8
+This is my second time now, so I'm okay with it.
+
+0:04:52.0 --> 0:04:59.4
+Yeah, this is why we brought you on to help point out where we're going wrong in our privacy journey, particularly in Bitcoin.
+
+0:04:59.4 --> 0:05:05.0
+But Zoom, as we all know, they had that terrible, they were rooted basically and able to spy on everybody.
+
+0:05:05.0 --> 0:05:10.4
+it's apparently been patched but that is the software that we're using to record this episode
+
+0:05:10.4 --> 0:05:17.1
+right now thank you for uh for uh infecting your computer with the software to join this podcast
+
+0:05:17.6 --> 0:05:22.8
+sorry i had to subject you to it yeah well luckily i can nuke my browser after this
+
+0:05:25.2 --> 0:05:29.1
+um yeah so before we get into like the nitty-gritty of like block digest and what you guys are doing
+
+0:05:29.1 --> 0:05:34.1
+there is uh the way we usually start out this podcast to get to know you a little bit more
+
+0:05:34.1 --> 0:05:37.6
+is, like, how did you become a privacy researcher, number one,
+
+0:05:37.7 --> 0:05:40.6
+and then what about Bitcoin piqued your interest in particular?
+
+0:05:43.4 --> 0:05:47.6
+So, I mean, I wasn't a privacy researcher initially.
+
+0:05:48.4 --> 0:05:51.9
+I actually did work primarily as a transcriptionist
+
+0:05:51.9 --> 0:05:56.3
+and a researcher in general, like, whatever I was basically told to research
+
+0:05:56.3 --> 0:05:59.9
+up until 2015, and then I decided...
+
+0:05:59.9 --> 0:06:02.3
+I mean, I've wanted to become a journalist for a while,
+
+0:06:02.3 --> 0:06:08.1
+but i kind of oscillated between that and becoming a park ranger which is a whole nother story
+
+0:06:08.1 --> 0:06:16.8
+um but i've never so far worked for any media organization because the uh let's say the style
+
+0:06:16.8 --> 0:06:21.9
+and the editorial policies of most traditional news media uh don't really fit with what i do
+
+0:06:21.9 --> 0:06:30.7
+um so then i started researching bitcoin in late 2014 um i'd actually first heard about it through
+
+0:06:30.7 --> 0:06:36.4
+the Cypherpunks book that was published in 2012, but I didn't really have a strong interest in
+
+0:06:36.4 --> 0:06:41.7
+money at the time. So I kind of glazed over it when I first read it. And then I read it again,
+
+0:06:41.7 --> 0:06:47.2
+I was like, that's, that's more, a lot more interesting. Because I've been interested in
+
+0:06:47.2 --> 0:06:52.8
+whistleblowing for a really long time. And then I realized how important it is to have censorship
+
+0:06:52.8 --> 0:06:58.5
+resistant money. If you're doing journalism, and especially if you're doing any kind of whistleblowing
+
+0:06:58.5 --> 0:07:04.3
+on a corporation or a state so what about uh what about these topics in particular
+
+0:07:04.3 --> 0:07:11.8
+like draws you to them the privacy and and helping whistleblowers and basically uncovering
+
+0:07:13.0 --> 0:07:22.8
+state malpractice if you will um i actually i actually don't really know because to be honest
+
+0:07:22.8 --> 0:07:29.1
+I grew up in the middle of nowhere and I didn't actually have anyone around me who influenced me
+
+0:07:29.1 --> 0:07:37.2
+in that direction. Um, I didn't grow up in a particularly computer science focused group of
+
+0:07:37.2 --> 0:07:43.9
+people. Um, I just, I think it's kind of just a product really, my interest is kind of a product
+
+0:07:43.9 --> 0:07:52.0
+of the time where I became attached to this field because when I was hearing about, um, especially
+
+0:07:52.0 --> 0:07:57.3
+stuff with wiki leaks and all of that i that was just something that i felt really passionate about
+
+0:07:57.3 --> 0:08:02.9
+and i felt like these were passionate people who were trying to right wrongs in the world and so
+
+0:08:02.9 --> 0:08:08.5
+it inspired me and then i wanted to kind of follow along in that same field and hope that i could
+
+0:08:08.5 --> 0:08:14.9
+live up to it and maybe do better at some point in the future you know bitcoin seems like a very
+
+0:08:14.9 --> 0:08:21.4
+fitting topic for this interest is since you've sort of uh been exposed to bitcoin and been
+
+0:08:21.4 --> 0:08:25.5
+learning more about it and reporting more on it or doing more research into it?
+
+0:08:25.8 --> 0:08:27.4
+Has your worldview sort of changed at all?
+
+0:08:30.1 --> 0:08:36.9
+I think so, because like I said, I wasn't really, I didn't really understand the importance
+
+0:08:36.9 --> 0:08:44.1
+of money or rather my only view of the importance of money was that, you know, people care too
+
+0:08:44.1 --> 0:08:44.9
+much about it.
+
+0:08:45.1 --> 0:08:45.9
+We should get rid of it.
+
+0:08:46.0 --> 0:08:47.1
+Bankers are bad, blah, blah, blah.
+
+0:08:47.1 --> 0:09:04.1
+And I actually, I was severely distrustful of banks even before I got involved in Bitcoin because the first time that I opened a bank account when I was old enough, I actually, I told the bank, like, I'm not giving you more than $200 because I don't trust you to hold my money.
+
+0:09:04.2 --> 0:09:05.7
+I was like, my money is right here.
+
+0:09:05.8 --> 0:09:07.3
+I don't know why I need to give it to you.
+
+0:09:07.3 --> 0:09:13.6
+and my suspicion was proven completely right because I don't remember exactly when but I used
+
+0:09:13.6 --> 0:09:21.0
+it I used a debit card the new debit card either the day of or a couple days later after I just
+
+0:09:21.0 --> 0:09:25.8
+got it and it didn't work and I was like what the hell so I go back to the bank and they're like oh
+
+0:09:25.8 --> 0:09:29.6
+it's okay it's just because it's a new card you know that happens sometimes it's like but that
+
+0:09:29.6 --> 0:09:33.7
+that how do you stop it from being a new card if you can't use it
+
+0:09:35.1 --> 0:09:40.6
+so yeah that just kind of cemented my view where I just I didn't trust banks because I mean I think
+
+0:09:40.6 --> 0:09:48.0
+a lot of us I mean I remember times where you know they're just especially with all the financial
+
+0:09:48.0 --> 0:09:54.2
+crises there was just times where you know there wasn't I distinctly remember a time when there
+
+0:09:54.2 --> 0:09:59.6
+just wasn't food like there wasn't money to buy food and so we had to basically do with what was
+
+0:09:59.6 --> 0:10:07.0
+ever you know left in the pantry and i hated the idea growing up that you know i would have to live
+
+0:10:07.0 --> 0:10:14.1
+my life subject to you know someone else basically taking my money away and so i think a lot of the
+
+0:10:14.1 --> 0:10:20.6
+early you know desire to go into something like bitcoin was there but i just i didn't realize it
+
+0:10:20.6 --> 0:10:27.5
+until a few years ago damn no an innate visceral distrust of banks it's something i get behind
+
+0:10:27.5 --> 0:10:38.0
+No, it's something similar feelings towards banks as well, but it feels like we're just forced to work within that system.
+
+0:10:38.1 --> 0:10:52.1
+Bitcoin presents this new opportunity to create a system parallel to this, but is there anything in the way the Bitcoin industry has sort of built itself up in the first decade that worries you, that we're sort of replicating the system we're trying to run away from?
+
+0:10:52.1 --> 0:10:58.9
+Or do you think Bitcoin's assurances as a network are such that it is somewhat impossible to replicate that?
+
+0:11:00.9 --> 0:11:12.4
+I mean, I definitely think that in terms of onboarding people who don't understand the values of the system and they're just getting in because they think they can get rich off of it.
+
+0:11:12.4 --> 0:11:19.4
+like in a way the easy user interfaces were kind of a curse because that meant a bunch of people
+
+0:11:19.4 --> 0:11:24.2
+could come into the system and sure the price went up and that's great for you know everyone
+
+0:11:24.2 --> 0:11:30.7
+including the people who actually care about the values but um that that exposed a large portion
+
+0:11:30.7 --> 0:11:36.6
+of the economy to the types like bank-like institutions that i was trying to get away from
+
+0:11:36.6 --> 0:11:42.3
+uh which i mean we can talk about one of those going forward which is uh coinbase because that
+
+0:11:42.3 --> 0:11:48.8
+has a lot to do with the research that i've done regarding privacy and bitcoin so yeah let's jump
+
+0:11:48.8 --> 0:11:52.8
+into it what uh what are your thoughts on coinbase are they a good custodian uh would
+
+0:11:52.8 --> 0:11:59.0
+you recommend using them and if somebody uh if somebody has had to use coinbase in the past and
+
+0:11:59.0 --> 0:12:05.9
+they need to uh uh rid themselves of the of the stink that comes with the utxos from coinbase
+
+0:12:05.9 --> 0:12:15.2
+how would they go about that? So, I mean, I know a lot of people who have, I mean, I don't know a
+
+0:12:15.2 --> 0:12:19.5
+lot of people anymore who still use Coinbase. I know a few, but I know a lot of people who at
+
+0:12:19.5 --> 0:12:25.9
+one point or another have used Coinbase. I have personally never used Coinbase. I've actually
+
+0:12:25.9 --> 0:12:33.7
+never used any exchange, like KYC exchange. All of the exchanges I've done have been person to
+
+0:12:33.7 --> 0:12:42.9
+person or over some decentralized exchange or something like that. And so, yeah, the idea of
+
+0:12:42.9 --> 0:12:50.3
+using Coinbase is kind of like it's against everything that I stand for. I mean, a reason
+
+0:12:50.3 --> 0:12:56.2
+in particular, if you saw with the whole Delete Coinbase campaign that happened earlier this year
+
+0:12:56.2 --> 0:13:02.2
+was that a few people, including me, were raising awareness about the fact that in February Coinbase
+
+0:13:02.2 --> 0:13:07.7
+had acquired a blockchain surveillance company called neutrino um which by the way the reason
+
+0:13:07.7 --> 0:13:12.7
+i say blockchain surveillance and not blockchain analytics has to do with like i i feel like
+
+0:13:12.7 --> 0:13:18.3
+there's an important difference between surveillance and analytics um even though in a lot of ways
+
+0:13:18.3 --> 0:13:23.7
+they're similar and i think it has to do with intent consent and transparency which is what
+
+0:13:23.7 --> 0:13:28.1
+that those were the three things that i pointed out when i did a presentation about this recently
+
+0:13:28.1 --> 0:13:37.3
+and um so as far as what was public uh neutrino was staffed um entirely by former upper management
+
+0:13:37.3 --> 0:13:43.1
+and engineers from a company called hacking team which was an italian offensive hacking firm that
+
+0:13:43.1 --> 0:13:50.4
+had taken advantage of various lax human rights and privacy laws in various uh countries especially
+
+0:13:50.4 --> 0:13:55.8
+authoritarian countries um the united states europe like a lot of countries and they basically
+
+0:13:55.8 --> 0:14:02.3
+spied on and compromised a whole bunch of people, including journalists and activists who are often
+
+0:14:02.3 --> 0:14:10.4
+the primary targets of such activity, including citizen journalists in Morocco, one of which I
+
+0:14:10.4 --> 0:14:16.9
+actually spoke to during this campaign, and also a human rights advocate in the United Arab Emirates
+
+0:14:16.9 --> 0:14:23.8
+who is actually still serving a 10-year prison sentence as a result of being targeted with their
+
+0:14:23.8 --> 0:14:31.8
+software and so oh and so they weren't directly involved in neutrino but the the kill team that
+
+0:14:31.8 --> 0:14:38.3
+brutally murdered uh jamal khashoggi last year was actually led by a man who uh was trained by
+
+0:14:38.3 --> 0:14:44.6
+hacking team several years prior um probably because they wanted to use their strategies if
+
+0:14:44.6 --> 0:14:50.2
+not their tools to surveil him up until his death and this was actually hacking team wasn't mentioned
+
+0:14:50.2 --> 0:14:51.2
+specifically but
+
+0:14:51.4 --> 0:15:16.2
+This man was confirmed in a UN investigation and there's public records through leaked emails that he was involved with hacking team. So yeah, that's basically a whole bunch of things that like red flags that I find that unacceptable and I could never use a business like that personally or get involved with a business like that who has those kinds of connections.
+
+0:15:16.2 --> 0:15:20.5
+I actually talked more about this in an episode of Bottom Shelf Bitcoin.
+
+0:15:20.8 --> 0:15:22.3
+I think it was episode 43.
+
+0:15:22.6 --> 0:15:25.8
+So if you want to hear more about that, that's there.
+
+0:15:26.2 --> 0:15:33.8
+They tried to brush it off, too, and say that it was like a negligence in their due diligence process or something like that.
+
+0:15:35.5 --> 0:15:40.7
+Yeah, they did, which, well, initially they said, no, we were aware of it.
+
+0:15:41.0 --> 0:15:45.6
+Like their initial response a few days after everything blew up was that they were aware of it.
+
+0:15:46.3 --> 0:15:56.2
+But they made a decision, you know, based on the calculation that they needed to, they needed to have some kind of blockchain analytics company and they were dealing with regulations.
+
+0:15:56.2 --> 0:16:01.8
+It was all this PR stuff to like, not talk about the legitimate concerns that people had.
+
+0:16:02.5 --> 0:16:14.2
+And then later on, Brian Armstrong, in a personal statement, claimed that this was a gap in their due diligence, which makes no sense.
+
+0:16:14.2 --> 0:16:22.6
+Because, I mean, one, if they didn't know that these guys came from Hacking Team, they are full of shit.
+
+0:16:22.6 --> 0:16:30.8
+Because you can literally Google, or not Google, but DuckDuckGo, any of their names, and they will come up as being from Hacking Team.
+
+0:16:31.1 --> 0:16:36.4
+So, like, you didn't even do the due diligence of, you know, an internet search.
+
+0:16:36.4 --> 0:16:39.0
+That's pretty bad, whatever your process is.
+
+0:16:39.0 --> 0:17:01.4
+But and then if they did know, that just means that they made some kind of calculation that, you know, the values of user privacy or even just, you know, not hiring people who have, I don't know, gotten journalists and human rights advocates imprisoned for, you know, potentially several years.
+
+0:17:01.6 --> 0:17:02.9
+We're cut up in the pieces.
+
+0:17:03.2 --> 0:17:08.8
+That just seems like something I, yeah, I mean, that's just something I wouldn't want to be involved with.
+
+0:17:08.8 --> 0:17:17.9
+And it's also, I mean, it's a public image issue because obviously, like people like me found out about it and we made a stink about it.
+
+0:17:18.0 --> 0:17:20.9
+And I don't feel bad about it whatsoever.
+
+0:17:21.6 --> 0:17:21.7
+Yeah.
+
+0:17:21.8 --> 0:17:27.7
+I mean, if I recall correctly, they even had the nerve to say it was like a pro privacy move.
+
+0:17:28.5 --> 0:17:32.4
+They were like, oh, we don't want to outsource our chain analytics.
+
+0:17:33.8 --> 0:17:34.3
+Yeah.
+
+0:17:34.6 --> 0:17:34.9
+Yeah.
+
+0:17:35.2 --> 0:17:37.6
+Which it's like, come on, guys.
+
+0:17:37.6 --> 0:17:44.0
+that's it's like if if if you know they're going to outsource your data basically that's what's
+
+0:17:44.0 --> 0:17:49.4
+going to happen if you know i don't see any reason why you trust these people and actually i mean
+
+0:17:49.4 --> 0:17:54.4
+i guess they moved into a london office that's owned by coinbase i don't know if that still
+
+0:17:54.4 --> 0:17:59.4
+ended up holding because they brian armstrong then claimed that he would transition the hacking
+
+0:17:59.4 --> 0:18:04.4
+team people out of the company who knows whether that actually happened or not uh because they
+
+0:18:04.4 --> 0:18:09.4
+don't actually believe in transparency we never got a follow-up on that right they never said
+
+0:18:09.4 --> 0:18:13.6
+anything yeah so they could have just created a shell company and they could be working for that
+
+0:18:13.6 --> 0:18:19.5
+company something like that delete coinbase yeah i mean that's that's like it's funny because
+
+0:18:19.5 --> 0:18:24.9
+they're not they're not the only group of people from hacking team to do that the ceo i i don't
+
+0:18:24.9 --> 0:18:31.1
+remember the name of the company i think it was like gray something but he moved into i can't well
+
+0:18:31.1 --> 0:18:43.6
+I can't remember the details, but I remember the CEO did something similar where he he was acquired with hacking team or hacking team staff or resources or whatever were acquired by a different company that basically does the same stuff.
+
+0:18:44.0 --> 0:18:56.7
+So they're all kind of just trying to snake their way out of their own public relations crisis because, you know, all of the information that came about or came out about them years ago basically destroyed their business.
+
+0:18:56.7 --> 0:19:03.0
+and they've been you know trying to you know slowly move away from that but i i think you
+
+0:19:03.0 --> 0:19:08.6
+know these people haven't shown any remorse and if someone doesn't show remorse i believe that
+
+0:19:08.6 --> 0:19:14.1
+they should still feel the consequences if you know it's not imposed on them yeah i didn't want
+
+0:19:14.1 --> 0:19:17.7
+this to turn into a coinbase bashing podcast but it seems like it's going to do that like not only
+
+0:19:17.7 --> 0:19:22.9
+did they not have any remorse but one they don't have any remorse too like i don't even think brian
+
+0:19:22.9 --> 0:19:27.5
+armstrong particularly gets what bitcoin is for he like openly admitted that he's trying to create
+
+0:19:27.5 --> 0:19:31.0
+the best payments network in the world which is not really what bitcoin is trying to do
+
+0:19:31.6 --> 0:19:37.3
+and then three like there's so many fuck-ups that one of these stalwart companies of the
+
+0:19:37.3 --> 0:19:42.0
+industry quote-unquote stalwart companies of the industry can have like over its
+
+0:19:43.0 --> 0:19:48.8
+over its existence before people have to walk away with their dollars so they had like the
+
+0:19:48.8 --> 0:19:57.4
+ninja launch of bcash took them a year and a half to to to uh get access to ethereum classic to
+
+0:19:57.4 --> 0:20:03.9
+to ethereum holders and it's just i think yeah the the elite coinbase movement was the
+
+0:20:03.9 --> 0:20:08.7
+the last straw on the camel's back of terrible decisions throughout coinbase's career
+
+0:20:10.0 --> 0:20:18.3
+yeah and i mean to kind of uh transition kind of statement is um the one thing i can say is that
+
+0:20:18.3 --> 0:20:25.0
+even if I wanted to use Coinbase, I actually can't right now because Coinbase only, and this is the
+
+0:20:25.0 --> 0:20:29.8
+problem with a lot of KYC exchanges, is that because they only accept certain kinds of
+
+0:20:29.8 --> 0:20:36.6
+identification, that means that you can actually be a, you know, quote, documented person and still
+
+0:20:36.6 --> 0:20:43.3
+not be able to use them. Because for example, I only have a passport as an ID and Coinbase doesn't
+
+0:20:43.3 --> 0:20:49.9
+accept passports as a form of identification so i literally can't use coinbase unless i were to go
+
+0:20:49.9 --> 0:20:55.7
+out and get some kind of state driver's license for a state that i don't even live in or something
+
+0:20:55.7 --> 0:21:01.3
+like that like that like that's insane to me that's actually harder to open a coinbase account
+
+0:21:01.3 --> 0:21:06.7
+than to get a bank account so the whole their whole marketing thing about you know we're trying
+
+0:21:06.7 --> 0:21:10.4
+to create an open financial system it's like you've already failed because you're harder to
+
+0:21:10.4 --> 0:21:18.7
+open than a bank account uh now it is uh it is funny they are but they are for for some reason
+
+0:21:18.7 --> 0:21:23.7
+they are still the go-to exchange for for new entrance which like i was at a conference a
+
+0:21:23.7 --> 0:21:27.8
+couple weeks ago and some dude walked up to me with the coinbase app open on his phone he's like
+
+0:21:27.8 --> 0:21:32.8
+which bitcoin do i buy and i was like delete coinbase and download download the cash app you
+
+0:21:32.8 --> 0:21:40.2
+yeah um yeah the the real question is if you had like which coin would you actually be able to
+
+0:21:40.2 --> 0:21:45.2
+use effectively in the economy if you had it but of course that's a more complicated question that
+
+0:21:45.2 --> 0:21:51.2
+they can't answer so yeah that's the that's the drawback of having good user interfaces for
+
+0:21:51.2 --> 0:21:56.1
+services that don't actually reflect the values that we want to see in the system yeah so i guess
+
+0:21:56.1 --> 0:22:00.3
+this is a good segue and so i have a ton of questions on my mind right now i think where
+
+0:22:00.3 --> 0:22:04.4
+we could start because you were talking about surveillance versus analytics so like surveillance
+
+0:22:04.4 --> 0:22:09.5
+like a chain analysis uh i think i'm comfortable saying you would argue is surveillance but
+
+0:22:09.5 --> 0:22:14.6
+something like uh lorenz oxt.me is probably more analytics coin metrics probably more analytics
+
+0:22:14.6 --> 0:22:21.0
+with the stuff open yeah um like how do you what are you looking for in a quote-unquote
+
+0:22:21.0 --> 0:22:28.4
+analytics service that's doing it ethically quote-unquote and um how do we uh how do we get
+
+0:22:28.4 --> 0:22:36.4
+delete coinbase like um social movements going when we do find the provider is uh maybe acting
+
+0:22:36.4 --> 0:22:42.6
+unethically and then from a buying bitcoin perspective you said that uh that you've never
+
+0:22:42.6 --> 0:22:47.0
+bought on a kyc exchange i think it's fascinating but if we're being honest most people do buy
+
+0:22:47.0 --> 0:22:54.7
+via kyc and in your opinion if they are forced to buy via kyc exchange which should they use
+
+0:22:54.7 --> 0:23:01.4
+if any um and how can we make it easier to uh get bitcoin without kyc exchanges
+
+0:23:02.9 --> 0:23:10.6
+i know that was a loaded question loaded question i'm sorry about yeah it's okay so to clarify um
+
+0:23:10.6 --> 0:23:17.0
+and this was if anyone wants to see more about this i did a talk um called bitcoin privacy on
+
+0:23:17.0 --> 0:23:22.8
+and off chain at the blockchain training conference in denver and i have slides
+
+0:23:22.8 --> 0:23:28.4
+available for everything on my website but the point that i made during that presentation about
+
+0:23:29.1 --> 0:23:34.2
+analysis versus surveillance is that um i have these three differences which are intent consent
+
+0:23:34.2 --> 0:23:40.3
+and transparency and i say that you know a very simple definition of blockchain analysis is that
+
+0:23:40.3 --> 0:23:44.4
+it's the process of inspecting identifying clustering modeling and visually representing
+
+0:23:44.4 --> 0:23:49.1
+data on the blockchain so if you're doing any kind of analysis you're you're doing one or
+
+0:23:49.1 --> 0:23:56.0
+more of those things. And so for us to call, you know, what are considered blockchain analysis
+
+0:23:56.0 --> 0:24:01.2
+companies, I mean, there's a wide variety of them, and they do different things, and they have
+
+0:24:01.2 --> 0:24:08.0
+different intents. And so that's why I have intent as being one of the key differences, because
+
+0:24:08.0 --> 0:24:14.3
+with blockchain surveillance, which I separate, is that there's this intent to perform the analysis
+
+0:24:14.3 --> 0:24:19.8
+for the purpose of de-anonymization for either intelligence or law enforcement purposes,
+
+0:24:20.0 --> 0:24:28.2
+or maybe, you know, I mean, debatable whether you could classify, you know, dirty tactics
+
+0:24:28.2 --> 0:24:31.9
+to, you know, one up your competitors, if that's surveillance or analysis.
+
+0:24:32.2 --> 0:24:37.3
+But basically, there's, I draw the line definitely at law enforcement, where there's some kind
+
+0:24:37.3 --> 0:24:39.5
+of intelligence or law enforcement purpose.
+
+0:24:40.1 --> 0:24:45.0
+and of course because this data is you know it's on the blockchain the blockchain is available to
+
+0:24:45.0 --> 0:24:51.1
+anyone who's part of the network or even not if it's an old copy there's no warrant required
+
+0:24:51.1 --> 0:24:56.7
+obviously so you're parsing this data that you know you're not you're not having to go out and
+
+0:24:56.7 --> 0:25:01.0
+get consent from the user who made the transaction or anything which I don't know if you necessarily
+
+0:25:01.0 --> 0:25:08.2
+should but the point is that you know it's it's surveillance it's warrantless surveillance whether
+
+0:25:08.2 --> 0:25:13.3
+that's justified or not and also it involves aggregating personally identifying information
+
+0:25:13.3 --> 0:25:19.6
+that was also often not provided either with consent or with informed consent and the difference
+
+0:25:19.6 --> 0:25:26.1
+is that most users don't know the consequences of providing this personally identifying information
+
+0:25:26.1 --> 0:25:32.4
+to these various third parties so they can't make a good decision about whether that risk is worth
+
+0:25:32.4 --> 0:25:39.9
+it when they're buying you know shitcoin 420 that is supposed to go to the moon and also a lot of
+
+0:25:39.9 --> 0:25:45.6
+the time blockchain surveillance software is not transparent the results are not transparent
+
+0:25:45.6 --> 0:25:50.7
+anywhere they're not published and the code itself is often not publicly available except
+
+0:25:50.7 --> 0:25:56.6
+in rare circumstances where they may offer demo software but that's the key difference like things
+
+0:25:56.6 --> 0:26:03.3
+like oxt that is all you know all open source code it's available to anyone and it comes with
+
+0:26:03.3 --> 0:26:10.4
+the explicit purpose of helping everyone you know be more aware of the privacy consequences of how
+
+0:26:10.4 --> 0:26:15.7
+they're transact how they're transacting yeah we're lucky to have actors like laurent in this
+
+0:26:15.7 --> 0:26:21.5
+space and you know and what you guys are doing at block digest um to help highlight this stuff
+
+0:26:23.1 --> 0:26:28.4
+do you think we are kind of at blame that it's even possible in the first place
+
+0:26:31.0 --> 0:26:36.1
+is it possible in oh is bitcoin to blame for it being possible to do analysis
+
+0:26:36.1 --> 0:26:45.8
+yeah like is should we like i hate chain analysis companies as much as the next person but
+
+0:26:46.3 --> 0:26:51.5
+But isn't the solution that it shouldn't be possible for them to do it in the first place?
+
+0:26:54.0 --> 0:27:01.1
+I mean, that's kind of, I think the question is more, could we have done any better with
+
+0:27:01.1 --> 0:27:03.4
+the tools that were available to us at the time?
+
+0:27:03.5 --> 0:27:07.2
+And even if we could have done better, would those consequences have been worth it?
+
+0:27:07.4 --> 0:27:13.0
+For example, there's, you know, obviously there's so-called privacy-focused blockchains
+
+0:27:13.0 --> 0:27:14.1
+like Zcash and Monero.
+
+0:27:14.1 --> 0:27:21.4
+um zcash debatable because it's basically bitcoin with a small number of their user base using um
+
+0:27:21.4 --> 0:27:27.0
+shielded transactions which you know that's debatable about whether that even has a sufficient
+
+0:27:27.0 --> 0:27:34.5
+anonymity set to do anything uh monero i mean that's that's from my perspective that's really
+
+0:27:34.5 --> 0:27:40.6
+only the only one that can really call itself a privacy coin but obviously that choice to
+
+0:27:40.6 --> 0:27:46.4
+to hide everything to shield everything that still comes with consequences in terms of
+
+0:27:46.4 --> 0:27:53.4
+decentralization and um things like that so there's always going to be consequences but whether
+
+0:27:53.4 --> 0:28:01.6
+whether bitcoin can make the you know the right series of upgrades that still keeps that balance
+
+0:28:01.6 --> 0:28:08.1
+but i mean i definitely think we should get more privacy improvements in bitcoin i just don't know
+
+0:28:08.1 --> 0:28:14.4
+what the right balance is in terms of still keeping the system decentralized and um open
+
+0:28:15.8 --> 0:28:19.7
+do you think if we get something like shinor enabled then we're able to do
+
+0:28:19.7 --> 0:28:25.9
+p to ep transactions more easily or just coin joins these more easily that'll be a sufficient
+
+0:28:25.9 --> 0:28:34.7
+amount or definitely a step towards the ideal correct yeah i mean i'm i'm definitely um because
+
+0:28:34.7 --> 0:28:38.4
+especially one of the things I mentioned is because I don't know if you guys know this,
+
+0:28:38.6 --> 0:28:43.2
+but Chainalysis, it's kind of weird to say their name because you want to say Chainalysis,
+
+0:28:43.4 --> 0:28:47.2
+but Chainalysis actually holds webinars regularly.
+
+0:28:47.7 --> 0:28:52.8
+And it's kind of funny because Nopara, who's the, or well, he was the lead developer.
+
+0:28:52.9 --> 0:28:56.3
+I think he since stepped down as CTO and now he has a research role.
+
+0:28:56.6 --> 0:29:01.9
+But at the time, lead developer of Wasabi, which does coin joins,
+
+0:29:01.9 --> 0:29:08.8
+He actually makes a point of attending those webinars and reporting back on Block Digest about what they said.
+
+0:29:09.5 --> 0:29:17.3
+And so it's basically and sometimes they talk about like Wasabi and Coinjoins and what can they do about it or are they effective?
+
+0:29:17.9 --> 0:29:23.6
+So it's quite funny because he's he's learning about his, quote, enemy in their own territory.
+
+0:29:23.6 --> 0:29:31.3
+And they are obviously not learning very much about him in that way, because, I mean, you know,
+
+0:29:31.3 --> 0:29:37.7
+whatever Nopara does doesn't have any effect on whether coin joins work. But one of the things
+
+0:29:37.7 --> 0:29:44.8
+that they said that I remember is someone asked them during the Q&A, can you track Bitcoin going
+
+0:29:44.8 --> 0:29:46.8
+into and out of coin joins?
+
+0:29:47.4 --> 0:29:55.2
+And the researcher from Chainalysis said that they could track Bitcoin generally going into Coinjoins, but not going out.
+
+0:29:55.8 --> 0:30:08.7
+So already with Coinjoins, we have a pretty, like, not perfect, but a rather effective tool for really screwing up their, you know, ability to perform analysis in any effective way.
+
+0:30:08.9 --> 0:30:12.1
+So it's going to just get even worse.
+
+0:30:12.1 --> 0:30:24.2
+I mean, it's always an arms race, but I predict that it's going to get worse on their end in terms of what they're able to actually understand about what's going on on the blockchain.
+
+0:30:25.4 --> 0:30:34.2
+If these updates come out as predicted and they all work and there's no issues and they enable more updates that improve privacy.
+
+0:30:34.4 --> 0:30:40.0
+So at the moment, I'm pretty optimistic about what we're able to do.
+
+0:30:40.0 --> 0:30:46.4
+whether people will adopt those updates is obviously that's that's a whole other question
+
+0:30:46.4 --> 0:30:54.0
+you know what section of the economy will actually be capable of um you know knowing how to use these
+
+0:30:54.0 --> 0:30:59.4
+tools and whether they'll even be usable enough for most people to take advantage of them yeah
+
+0:30:59.4 --> 0:31:03.4
+i guess that's the question like that's so that's my biggest worry for bitcoin is just apathy at
+
+0:31:03.4 --> 0:31:08.6
+the end of the day so you're again going back to the kyc exchange versus getting it uh getting
+
+0:31:08.6 --> 0:31:16.9
+bitcoin on a p2p market do you think it's more of a ux hurdle or an education hurdle so obviously
+
+0:31:16.9 --> 0:31:22.0
+it's easy to go to the cash app and just buy bitcoin there obviously you got a kyc bisque
+
+0:31:22.0 --> 0:31:28.1
+or hodl hodl it's another story it's a little bit more uh involved yeah meeting people and
+
+0:31:28.1 --> 0:31:34.2
+people meeting people in person um wiring strangers money and stuff like that do you think it's
+
+0:31:34.2 --> 0:31:39.3
+a UX problem or do we just have to educate people on why they should want to acquire Bitcoin in that
+
+0:31:39.3 --> 0:31:47.9
+fashion? I definitely think it's more heavy on the education because you can make a really nice
+
+0:31:47.9 --> 0:31:55.8
+user interface but if users don't understand why they need to use a particular tool they're just
+
+0:31:55.8 --> 0:32:00.8
+going to still keep using the easy route and even if it's super easy to implement you know one of
+
+0:32:00.8 --> 0:32:04.9
+these privacy features they still may not use it because they don't understand what advantage it
+
+0:32:04.9 --> 0:32:11.9
+gives them or you know why not using it as a problem so i think it's it's also like it's very
+
+0:32:11.9 --> 0:32:18.1
+heavily on the need that we need to communicate the value of why this is necessary even if it's
+
+0:32:18.1 --> 0:32:24.1
+not personally necessary for any one individual like they don't live in a country where they feel
+
+0:32:24.1 --> 0:32:29.6
+like you know their their money is going to be taken from them or they're going to be you know
+
+0:32:29.6 --> 0:32:36.3
+surveilled and imprisoned as a result of whatever they're doing they should still use those features
+
+0:32:36.3 --> 0:32:41.7
+because the more people they're using them the greater the benefit there is to everyone um
+
+0:32:41.7 --> 0:32:51.6
+especially the people who actually need them yeah um it's uh that's one thing we try to do here i
+
+0:32:51.6 --> 0:32:58.2
+mean full disclosure we're sponsored by kyc exchange uh and kyc loan provider here but and
+
+0:32:58.2 --> 0:33:01.2
+And it's one, and that's somebody who's trying to educate people about Bitcoin.
+
+0:33:01.5 --> 0:33:06.2
+It's, it is a weird, because obviously as humans, they usually go the easier route and
+
+0:33:06.2 --> 0:33:12.6
+it is hard, um, to, to help people develop new practices and new tendencies.
+
+0:33:13.1 --> 0:33:18.6
+Um, so that like, as, as somebody who's attempting to educate, like it's, it's, it's, uh, always
+
+0:33:18.6 --> 0:33:22.8
+something I'm, I'm interested to hear other people's perspectives on because do you think
+
+0:33:22.8 --> 0:33:29.1
+there is a right way though to buy kyc and then uh cover your tracks uh and do you think that is a
+
+0:33:29.1 --> 0:33:34.0
+good maybe a good course of direction to get into bitcoin is maybe you buy on a kyc exchange
+
+0:33:34.0 --> 0:33:38.0
+you learn more about bitcoin you come to understand the value prop of actually holding
+
+0:33:38.0 --> 0:33:43.3
+your keys and then move it off um do you see that being a flow into self-sovereignty or
+
+0:33:43.3 --> 0:33:50.6
+do you think that's a bad course to take uh well i mean in terms of self-sovereignty i mean
+
+0:33:50.6 --> 0:34:16.8
+And as long as you reach that point, I guess you've succeeded in terms of privacy, it's a bit more difficult because, you know, sometimes there are circumstances where once you've made that disclosure, once you've made that leak, I mean, you're essentially leaking sensitive information to someone and then, you know, crossing your fingers to make sure that they don't do the same in a way that you don't know or expect.
+
+0:34:18.5 --> 0:34:24.7
+um yeah that some of those mistakes can't be recovered from and obviously like you know
+
+0:34:24.7 --> 0:34:28.4
+certain people they have the money and the resources that they can fix that problem in
+
+0:34:28.4 --> 0:34:35.1
+various ways by you know changing their identity moving to some other place uh you know they can
+
+0:34:35.1 --> 0:34:43.4
+do various things to make up for that but the average person can't um so it all depends on
+
+0:34:43.4 --> 0:34:50.0
+whether you think that risk, I mean, like some of these services, you know, they'll go down and
+
+0:34:50.0 --> 0:34:55.9
+everyone will forget about them. And maybe there will never be any problem because they don't even
+
+0:34:55.9 --> 0:35:00.4
+back up any of the data for that service. And so it just kind of disappears somewhere
+
+0:35:00.4 --> 0:35:09.6
+into a landfill like Bitcoin keys often do. But in other cases that can stick around for years.
+
+0:35:09.6 --> 0:35:13.3
+And if the service becomes really popular and really big, they'll just keep it.
+
+0:35:13.5 --> 0:35:17.4
+And, you know, the privacy policies that no one reads say that they can keep it.
+
+0:35:18.7 --> 0:35:24.5
+And so, you know, you never you never know where your data is going to flow once you've let it out.
+
+0:35:25.2 --> 0:35:28.0
+So it just depends on the risk that you're willing to take.
+
+0:35:28.2 --> 0:35:30.6
+But, yeah.
+
+0:35:31.6 --> 0:35:38.5
+Yeah, I mean, I think one of the main issues with Bitcoin privacy is that the blockchain is forever.
+
+0:35:38.5 --> 0:35:48.0
+and a lot of our errors are going to be forever so not only is it important to advocate
+
+0:35:49.4 --> 0:35:56.7
+good practices you know being privacy conscious like here at tftc we've been pushing coin joins
+
+0:35:56.7 --> 0:36:02.6
+very strong because we need more liquidity and we need more people to realize why it's important
+
+0:36:02.6 --> 0:36:17.7
+But all they have to do is make one mistake and it just all gets, you know, for the most part gets exposed and they might not even realize there's so much nuance there that it's going to take a lot of education.
+
+0:36:18.6 --> 0:36:32.2
+Yes, I guess that's a good segue into what are the most common mistakes you think people make like outside of the blockchain, actually, like whether it be searching block explorers or sending addresses via email.
+
+0:36:32.6 --> 0:36:36.4
+that that bitcoiners commonly make that they could they could easily avoid
+
+0:36:38.3 --> 0:36:45.4
+yeah so i would um i mean we can go into like off blockchain mistakes and then maybe some
+
+0:36:45.4 --> 0:36:52.0
+opsec things which are kind of related but um they're not they're not always common mistakes
+
+0:36:52.0 --> 0:36:58.7
+but the number one thing that i think people do on chain that damages their privacy which satoshi
+
+0:36:58.7 --> 0:37:03.6
+warned about in the privacy section of the bitcoin white paper is that they reuse addresses
+
+0:37:03.6 --> 0:37:11.1
+and that just makes it really easy to cluster coins together um so that's like an on-chain
+
+0:37:11.1 --> 0:37:19.2
+mistake and then um using kyc services another thing um i and i do like there's there maybe a
+
+0:37:19.2 --> 0:37:22.8
+few years like that's why you know i'm not surprised that a bunch of people that i know
+
+0:37:22.8 --> 0:37:28.3
+have used coinbase at one point or another because you know several years ago it was like
+
+0:37:28.3 --> 0:37:34.3
+Mt. Gox, Coinbase, and not very much else. And that was the only option. But these days, like
+
+0:37:34.3 --> 0:37:41.8
+in the past year or two, there are so many options available, like not all equally usable or available
+
+0:37:41.8 --> 0:37:47.6
+to everyone, but there are a number of options. And I think it's entirely possible to do what I
+
+0:37:47.6 --> 0:37:56.3
+did and not use custodial KYC services. And I actually have a term called KYC Lite, which is
+
+0:37:56.3 --> 0:38:00.4
+that there's some services which ask for your name or phone number
+
+0:38:00.4 --> 0:38:04.4
+or something like that, but they're all easily spoofable pieces of data.
+
+0:38:06.1 --> 0:38:10.9
+So you can fake the data and put whatever you want in there
+
+0:38:10.9 --> 0:38:13.0
+and they don't really care because they don't verify it.
+
+0:38:14.6 --> 0:38:16.1
+So that's another thing.
+
+0:38:16.2 --> 0:38:20.3
+It's like just try to find as many services as possible
+
+0:38:20.3 --> 0:38:26.2
+in each area like merchant services, exchanges, things like that.
+
+0:38:26.3 --> 0:38:32.0
+just like, I think most of it is just people aren't aware of what's out there. Um, and so
+
+0:38:32.0 --> 0:38:38.0
+that's why I, I included a lot of examples in my presentation that I did last month, because I
+
+0:38:38.0 --> 0:38:44.6
+think just some people aren't aware of what's out there. Um, another common thing that people, uh,
+
+0:38:44.8 --> 0:38:52.0
+do the damages, their privacy is that they don't, they think that as long as they do things right
+
+0:38:52.0 --> 0:38:59.4
+with in terms of Bitcoin like the wallet that they choose to use and things like that or how
+
+0:38:59.4 --> 0:39:05.2
+they transact that they think that that's kind of all they have to do but I think there's a number
+
+0:39:05.2 --> 0:39:13.0
+of like basic browser hygiene type things that people also need to do outside of what they do
+
+0:39:13.0 --> 0:39:20.9
+with Bitcoin that can still damage their privacy in Bitcoin. For example you may you know if even
+
+0:39:20.9 --> 0:39:26.9
+Even if you never use a KYC wallet or exchange, you can still end up, you know, loading up
+
+0:39:26.9 --> 0:39:32.0
+Google Chrome without a VPN or Tor and type in the name of a blockchain explorer.
+
+0:39:32.3 --> 0:39:37.4
+And then you enter one or several of your addresses into that explorer to check your
+
+0:39:37.4 --> 0:39:37.8
+balance.
+
+0:39:38.1 --> 0:39:42.6
+And you've basically now not only told that block explorer what your approximate location
+
+0:39:42.6 --> 0:39:45.3
+is based on, you know, your IP address.
+
+0:39:45.3 --> 0:39:56.4
+And also if they're using any kind of browser fingerprinting, which Coinbase does, a lot of services do, they know a lot of things about the kind of device you're using as well.
+
+0:39:56.5 --> 0:40:01.2
+And you've also now correlated all of those addresses to that IP address.
+
+0:40:01.4 --> 0:40:07.8
+And so they can reasonably assume that you could control all those addresses and they belong to you.
+
+0:40:07.9 --> 0:40:14.8
+So you could do everything right in terms of the wallet and the blockchain, but then there's other behaviors that could compromise you outside of that.
+
+0:40:15.3 --> 0:40:22.2
+Um, and I can go into like OPSEC things that are related to that, but I think, um, can
+
+0:40:22.2 --> 0:40:23.4
+also be compromising.
+
+0:40:23.7 --> 0:40:24.0
+Yeah.
+
+0:40:24.3 --> 0:40:24.4
+Yeah.
+
+0:40:24.6 --> 0:40:25.3
+Let's jump into it.
+
+0:40:26.8 --> 0:40:32.7
+Um, so one of the biggest things for me, and this surprises many people, but I don't use
+
+0:40:32.7 --> 0:40:37.8
+smartphones and I think people should avoid using smartphones as much as possible if they
+
+0:40:37.8 --> 0:40:43.3
+can, uh, just because, uh, I don't know if you've seen it, but, um, Edward Snowden actually
+
+0:40:43.3 --> 0:40:49.9
+tweeted recently a whole thread about like all of the things you have to do to make your smartphone
+
+0:40:49.9 --> 0:40:56.6
+reasonably secure and private to use and even at the end of that he said like you know even after
+
+0:40:56.6 --> 0:41:00.7
+all you've even after you've done all this you know it would you would just be better off not
+
+0:41:00.7 --> 0:41:07.2
+using a phone um so i think you know as much as you can avoid using smartphones just because
+
+0:41:07.2 --> 0:41:13.4
+they're, they're, they're not good in terms of privacy. But if you have to, you should use them
+
+0:41:13.4 --> 0:41:18.0
+as little as possible. You should, you know, buy SIM cards with cash. Don't link the phone to
+
+0:41:18.0 --> 0:41:27.0
+accounts with your real name. Don't use biometric authentication at all. Use a, yeah, so I had to
+
+0:41:27.0 --> 0:41:32.7
+use a smartphone for a brief period of time for work. But what I did is I ended up weaning everyone
+
+0:41:32.7 --> 0:41:40.0
+that i was working with off of any applications that required a phone and so then i eventually
+
+0:41:40.0 --> 0:41:45.2
+didn't have to use a phone um for example chat apps like signal and telegram all require phone
+
+0:41:45.2 --> 0:41:51.6
+numbers and uh you've probably seen it but there's a big problem with um cryptocurrency people
+
+0:41:51.6 --> 0:41:57.7
+getting sim swapped and that's basically because telecom companies are absolutely
+
+0:41:57.7 --> 0:42:04.0
+do shit at security. I mean, they're shit at security, but I think it was Nick Zabo who pointed
+
+0:42:04.0 --> 0:42:08.3
+out that, you know, we, maybe we shouldn't necessarily blame them for that because they
+
+0:42:08.3 --> 0:42:13.5
+weren't designed for the purposes that they're being used for now. But I don't know. I don't
+
+0:42:13.5 --> 0:42:20.3
+really, I'm not going to give them that much credit. So yeah, smartphones, big vulnerability,
+
+0:42:20.5 --> 0:42:27.5
+try not to use them. Also, I mean, you've probably noticed, but big one for me is try not to
+
+0:42:27.5 --> 0:42:33.6
+share pictures of yourself online, if you can avoid it, especially ones that reveal your location.
+
+0:42:34.8 --> 0:42:39.6
+For many people in Bitcoin, it's kind of too late for this part of the advice, because
+
+0:42:40.6 --> 0:42:45.3
+all of you are probably going to need a face change surgery in a few years to fix this.
+
+0:42:46.2 --> 0:42:52.3
+And I don't think, I think it's still possible that you can attend, like some people think that
+
+0:42:52.3 --> 0:42:59.6
+you if you have this rule you can't attend meetups and conferences but you kind of all you really
+
+0:42:59.6 --> 0:43:07.9
+need to do is develop an awareness of cameras in the area and you also need to um you also need
+
+0:43:07.9 --> 0:43:13.9
+to start advocating for consensual photography policies in these spaces which shouldn't be that
+
+0:43:13.9 --> 0:43:20.9
+hard because i think there are i think there are a lot of people who are photosensitive and they
+
+0:43:20.9 --> 0:43:26.9
+would not push back against that policy um especially you know the chaos communication
+
+0:43:26.9 --> 0:43:31.3
+congress which is like one of the most popular hacker conferences they've had a no photo
+
+0:43:31.3 --> 0:43:39.7
+no video policy without asking first um for as long as i can remember and so it's not even a new
+
+0:43:39.7 --> 0:43:45.6
+thing and i was actually able to be a speaker at the conference i went to in denver um without
+
+0:43:45.6 --> 0:43:50.5
+being photographed or video recorded uh while also wearing a mask and a wig as a backup
+
+0:43:50.5 --> 0:43:58.2
+so it's i i think i think it's entirely doable that you know we just when you know we're taking
+
+0:43:58.2 --> 0:44:02.8
+a selfie or a crowd shot we just think you know maybe there's someone in the audience who doesn't
+
+0:44:02.8 --> 0:44:07.8
+want their face on the internet and i think i've done a pretty good job so far because no one knows
+
+0:44:07.8 --> 0:44:13.7
+that i look like unless uh unless they've met me so um i do get recognized for my voice though
+
+0:44:13.7 --> 0:44:18.9
+that's a problem and apparently you can generate reasonably accurate renderings of people's faces
+
+0:44:18.9 --> 0:44:25.6
+based on their voice so what i think i got i didn't know that you can really yeah it's it's
+
+0:44:25.6 --> 0:44:31.4
+pretty scary um i'm not looking forward to getting voice change surgery how's that even possible uh
+
+0:44:31.4 --> 0:44:35.8
+can they just like i do sonar to read the vibrations that would come off your voice or
+
+0:44:35.8 --> 0:44:44.6
+something what yeah i think it's something like because voices are they're relatively unique it's
+
+0:44:44.6 --> 0:44:49.7
+something about you know the I don't know I don't know exactly the the details of how they do it
+
+0:44:49.7 --> 0:44:55.0
+but I guess voices are somewhat unique enough and rather specific in terms of
+
+0:44:55.3 --> 0:44:59.9
+ethnicity and things like that or at least they give a lot of clues about that that they can
+
+0:44:59.9 --> 0:45:06.9
+paint a reasonable picture of what you look like um i don't know how quite how accurate it is but
+
+0:45:07.5 --> 0:45:12.1
+um yeah that's that's a thing that apparently we have to worry about as well that's pretty crazy
+
+0:45:12.1 --> 0:45:15.6
+actually surprisingly probably surprisingly to a lot of you freaks out there the bitcoin
+
+0:45:15.6 --> 0:45:19.8
+community here in new york is actually pretty pretty good with that no picture policy i think
+
+0:45:19.8 --> 0:45:25.8
+We just ran an event, a cold card event last night here, and Matt here ran it, and no picture policy.
+
+0:45:26.2 --> 0:45:30.3
+policy was uh it It blows my mind that's not more common in this space.
+
+0:45:31.9 --> 0:45:32.7
+It's ridiculous.
+
+0:45:32.8 --> 0:45:33.8
+We have to push for that more.
+
+0:45:35.6 --> 0:45:44.1
+Yeah, and another big one is, I mean, I'm constantly surprised by how many Bitcoiners will just, I mean, the Lambos are one thing.
+
+0:45:44.1 --> 0:45:49.4
+that's like that's like extreme example but i'm surprised by the number of bitcoiners who are just
+
+0:45:49.4 --> 0:45:55.8
+walking freely around with all kinds of crypto memorabilia on them um especially ones that like
+
+0:45:55.8 --> 0:46:04.2
+have the bitcoin symbol or say bitcoin um because personally when i'm out in normie society i don't
+
+0:46:04.2 --> 0:46:11.3
+display bitcoin stuff because i mean one i don't want to be followed home by some creepy dude or
+
+0:46:11.3 --> 0:46:16.8
+gal who thinks that I'm crypto rich and thinks they can get money off me but I also don't want
+
+0:46:16.8 --> 0:46:21.0
+to be questioned at airports and I don't even really want to show up on city surveillance
+
+0:46:21.0 --> 0:46:25.7
+footage as being someone who's interested in Bitcoin and here's where I'm going all the time
+
+0:46:26.6 --> 0:46:31.5
+so I just don't want to make it easy for people so when I'm going to conferences or meetups I
+
+0:46:31.5 --> 0:46:39.4
+either cover up whatever memorabilia I may have or I change at the venue and I don't wear it
+
+0:46:39.4 --> 0:46:44.5
+anywhere else so that's a big thing for me as well that's one of the things we uh made sure of
+
+0:46:44.5 --> 0:46:50.9
+with with our own Murch it doesn't say bitcoin anywhere uh it doesn't even say tftc anywhere
+
+0:46:52.1 --> 0:46:59.9
+trying to keep it discreet no it is yeah is this a is this a uh depressing living we have to live
+
+0:46:59.9 --> 0:47:04.5
+in privacy are you optimistic about the future of privacy do you think we will build systems that
+
+0:47:04.5 --> 0:47:10.8
+are more inherently private and uh we'll we'll make a lot of this this easier uh we'll make
+
+0:47:10.8 --> 0:47:16.7
+keep we'll make privacy easier do you think this iteration of the internet uh where we have
+
+0:47:16.7 --> 0:47:21.8
+huge corporations as data silos will be something of the past at some point in the future
+
+0:47:24.1 --> 0:47:29.0
+um i definitely i definitely don't think that like in the next few years we're going to be able
+
+0:47:29.0 --> 0:47:37.3
+to turn that wave around towards the complete opposite of what I want to see but I definitely
+
+0:47:37.3 --> 0:47:43.3
+plan to be at the front line of people who are resisting those type of changes like for example
+
+0:47:43.3 --> 0:47:49.5
+there's been a number of times where I am told that I'm required to give a phone number and I'm
+
+0:47:49.5 --> 0:47:57.6
+like but I don't have one and then they're like oh okay like they just deal with it and if if it
+
+0:47:57.6 --> 0:48:02.4
+ever comes up where i have to give that and there's no other option it's just like i'm not
+
+0:48:02.4 --> 0:48:10.1
+using your service so i'll i'm going to be trying as hard as i can to avoid things that i know are
+
+0:48:10.1 --> 0:48:15.8
+leading in that type of direction um and that's just not that's not only with bitcoin stuff it's
+
+0:48:15.8 --> 0:48:25.1
+like social media in general like i'm i'm probably not even up to my own standard with that but i i
+
+0:48:25.1 --> 0:48:32.8
+try to, as much as possible, use services in a way that, or at least if I'm compromising myself
+
+0:48:32.8 --> 0:48:40.2
+by using things like Twitter, I try to do it with the purpose that I'm putting out research and
+
+0:48:40.2 --> 0:48:46.0
+information for how people can improve their privacy, at least, you know, in terms of a
+
+0:48:46.0 --> 0:48:51.7
+balance that that's more of a benefit than whatever cost I'm suffering. Yeah, no, I really
+
+0:48:51.7 --> 0:48:56.5
+hope you do keep out keep on putting that content out on twitter it is invaluable and the work that
+
+0:48:56.5 --> 0:49:03.6
+you guys do at block digest is as well but um is it is it a hard life to live uh trying to be as
+
+0:49:03.6 --> 0:49:14.0
+private as as you are um i mean it can be difficult sometimes but because i i hello janine i mean
+
+0:49:14.8 --> 0:49:21.0
+oh yeah i'm sorry can you hear me you still got me yeah i'm sorry we broke up there yeah the
+
+0:49:21.0 --> 0:49:26.9
+question i had is like is it a hard life to live trying to be this private uh do you find uh do
+
+0:49:26.9 --> 0:49:35.6
+you have to put in a lot more effort uh to to go about your daily your daily life um i i mean
+
+0:49:35.6 --> 0:49:41.0
+some of it i wouldn't say so i mean there are some things that are definitely more difficult like
+
+0:49:41.0 --> 0:49:49.6
+uh i mean i for example don't use like google maps to navigate so when i'm traveling yeah i
+
+0:49:49.6 --> 0:49:55.5
+I don't, I don't use Google, like the, the only time I've used Google maps is if I'm, if, if I'm
+
+0:49:55.5 --> 0:50:01.3
+looking up the location of something and I just can't find it on any other mapping service, like
+
+0:50:01.3 --> 0:50:05.7
+especially the ones that I use that I feel better about using. So I don't use Google maps to
+
+0:50:05.7 --> 0:50:11.1
+navigate. Um, obviously I can't because I don't use a smartphone when I'm walking around, so I
+
+0:50:11.1 --> 0:50:16.4
+can't use it for that. So I've just gotten in the habit of, you know, if I'm going to go to a place,
+
+0:50:16.4 --> 0:50:44.0
+And I literally, you know, I take out a piece of paper, and I make a map, or I write down the directions, and it doesn't actually take that long. And it's just something I've gotten used to. And actually, there's been a number of occasions where people using Google Maps around me, they've gotten lost, and they don't know where to go, because the map is like, updating and changing the route, because you've now moved, or it doesn't get your GPS location. And so they get lost. And I'm like, I have my paper, we can go now.
+
+0:50:44.0 --> 0:50:52.9
+um so i i've just gotten used to it by this point um because i've become accustomed to not using
+
+0:50:52.9 --> 0:50:59.9
+certain things that you know they may make life easier in the moment but they come with a huge
+
+0:50:59.9 --> 0:51:06.4
+privacy cost that not everyone is aware of at the time um and may take a while for them to realize
+
+0:51:06.4 --> 0:51:11.7
+it so i wouldn't say it's particularly difficult it's actually relatively easy to live without a
+
+0:51:11.7 --> 0:51:17.0
+smartphone um and people are surprised by that because they think it's like something that's at
+
+0:51:17.0 --> 0:51:22.9
+the center of their life um but i found it relatively easy to do something like that in
+
+0:51:22.9 --> 0:51:28.8
+particular i can get down with it's also kind of fun yeah it's also kind of fun like when people
+
+0:51:28.8 --> 0:51:34.2
+don't know who i am or they don't like there's a lot of people they don't know what continent i'm on
+
+0:51:34.8 --> 0:51:39.6
+um most of the times i just find that fun because it's like i can it's like a game like you're
+
+0:51:39.6 --> 0:51:45.0
+trying to find me and i'm trying to you know come up with things to you know confuse people
+
+0:51:46.0 --> 0:51:50.8
+i i can treat it like a game where in the world is janine where in the world is carmen san diego
+
+0:51:50.8 --> 0:51:55.2
+i can get down with bringing back cartography as uh yeah as a thing
+
+0:51:56.9 --> 0:52:00.0
+yeah what is your favorite uh google maps altern
+
+0:52:03.1 --> 0:52:09.2
+um so it's mainly open street maps because that's the one that's the most comprehensive
+
+0:52:09.2 --> 0:52:15.8
+um compared to google maps and it also has the functionality of like estimating how long it
+
+0:52:15.8 --> 0:52:20.5
+takes to go a certain distance and things like that it's not perfect but it's the closest one
+
+0:52:20.5 --> 0:52:27.0
+that i found that's open maps open street open street maps yes okay cool i'll have to check that
+
+0:52:27.0 --> 0:52:34.7
+out and it's it's a particularly cool project too because um they they have so much in terms
+
+0:52:34.7 --> 0:52:38.9
+of like the development community going on and in terms of actually building the maps and you
+
+0:52:38.9 --> 0:52:44.6
+can actually create local versions of open street maps too um on your device so you don't need to
+
+0:52:44.6 --> 0:52:49.3
+have internet or anything that's pretty sweet so just to bring the part of the map that you need
+
+0:52:49.3 --> 0:52:57.5
+for your day and go about it yep interesting yep um sweet so i guess we'll wrap up here let's talk
+
+0:52:57.5 --> 0:53:03.3
+about block digest a little bit it's uh we got you shinobi aka brian trolls crypto rick and
+
+0:53:03.3 --> 0:53:08.2
+no para how did you guys how did this motley crew get together how did block digest start
+
+0:53:08.2 --> 0:53:13.7
+and what is like your mission with the show because if you freaks out there have not listened
+
+0:53:13.7 --> 0:53:19.3
+uh to block digest yet uh you're missing out it's an incredible show on youtube that uh janine
+
+0:53:19.3 --> 0:53:29.4
+and in the cast that just uh listed off host weekly correct once a week yeah um it's changed
+
+0:53:29.4 --> 0:53:35.7
+up a lot um over the because we've been doing it since uh august 2017 so we're now at we're past
+
+0:53:35.7 --> 0:53:41.3
+the two-year mark and when we initially started it we were actually doing it daily but the episodes
+
+0:53:41.3 --> 0:53:47.6
+were a lot shorter um and then we were switching to like i think it was three times a week two
+
+0:53:47.6 --> 0:53:53.8
+times a week once you know the schedules changed a lot just because um we're all doing a bunch of
+
+0:53:53.8 --> 0:54:00.3
+things and our schedules change during the year and um so we're not strict on any schedule right
+
+0:54:00.3 --> 0:54:07.2
+now. But we're also branching out into different types of videos besides the main show. But for a
+
+0:54:07.2 --> 0:54:13.2
+little background on how it started, basically, I used to be at another YouTube channel called
+
+0:54:13.2 --> 0:54:22.2
+World Crypto Network, but to a much more limited extent many years ago. And basically, my partner
+
+0:54:22.2 --> 0:54:27.1
+and I, because he was also there, we had some content quality and money disagreements with
+
+0:54:27.1 --> 0:54:33.2
+the other hosts and it became very clear that we weren't uh appreciated there so we left in august
+
+0:54:33.2 --> 0:54:41.6
+2017 and basically there was a few people who they were also interested in doing uh they were
+
+0:54:41.6 --> 0:54:47.0
+interested in doing a show but fixing the things that we were concerned about and originally i
+
+0:54:47.0 --> 0:54:52.9
+wasn't actually supposed to be a co-host on block digest i was just a background person who was
+
+0:54:52.9 --> 0:55:00.6
+making the video descriptions and things like that, you know, technical support. But I decided
+
+0:55:00.6 --> 0:55:06.9
+that maybe I should practice public speaking. And so in September, the next month, I decided to
+
+0:55:06.9 --> 0:55:12.1
+actually start speaking on the show. And going back to those episodes, I don't sound so great.
+
+0:55:12.6 --> 0:55:19.2
+But I definitely feel it's worth it in terms of building that skill, if it ever becomes of any
+
+0:55:19.2 --> 0:55:26.9
+real use to me, and I think it has. So I think we're now on season seven, and we have almost
+
+0:55:26.9 --> 0:55:33.0
+200 episodes, and we still have quite a small audience. I think we only have like 2,500
+
+0:55:33.0 --> 0:55:40.2
+subscribers on the YouTube channel. We also have, I think we're using another, well, we're setting
+
+0:55:40.2 --> 0:55:48.1
+up an iTunes as well, but we're averaging, you know, 500 viewers somewhere around there per
+
+0:55:48.1 --> 0:55:54.1
+episode but i feel like a lot of the right people and a lot of the people who share values are
+
+0:55:54.1 --> 0:56:00.7
+watching even if it's not a great number so i care more about that um than getting tons of views
+
+0:56:00.7 --> 0:56:06.3
+yeah i mean your audience is highly engaged and i mean i'm one of them i i love the show
+
+0:56:07.1 --> 0:56:12.8
+so uh definitely keep up the great work no i do as well and i think yeah it's some example like
+
+0:56:12.8 --> 0:56:16.2
+you guys when you went through the user activated soft fork that's actually one thing
+
+0:56:16.2 --> 0:56:18.6
+we tried to off the top of our head
+
+0:56:18.6 --> 0:56:20.6
+go through that whole saga of the New York
+
+0:56:20.6 --> 0:56:22.6
+agreement and sort of the
+
+0:56:22.6 --> 0:56:24.6
+timeline of how
+
+0:56:24.6 --> 0:56:26.6
+Segwit got adopted and how user
+
+0:56:26.6 --> 0:56:27.9
+accuracy and soft fork
+
+0:56:28.7 --> 0:56:30.2
+unfolded and we couldn't
+
+0:56:30.6 --> 0:56:32.8
+even post it because our dates were all off
+
+0:56:32.8 --> 0:56:34.6
+and you guys covering that
+
+0:56:34.6 --> 0:56:36.6
+was an incredible
+
+0:56:36.6 --> 0:56:38.1
+45 minute video if you guys want to
+
+0:56:38.1 --> 0:56:40.0
+it might have been longer than that actually
+
+0:56:40.0 --> 0:56:42.0
+that one was Shinobi only
+
+0:56:42.0 --> 0:56:43.1
+that was Shinobi only
+
+0:56:43.1 --> 0:56:45.3
+that was shy 256
+
+0:56:45.3 --> 0:56:54.1
+yeah yeah yeah so yeah originally when we started we just had the normal block digest show and that
+
+0:56:54.1 --> 0:57:02.8
+the length of that has changed a lot uh but we also um for like the past almost two years or so
+
+0:57:02.8 --> 0:57:08.5
+we also have a special edition series which is where we interview people um and then shinobi and
+
+0:57:08.5 --> 0:57:15.6
+I have recorded a shorter, more in development video series called ZK Snacks, which actually
+
+0:57:16.2 --> 0:57:24.2
+Nopara and his co-founders that were developing Wasabi took that name and used it for the company
+
+0:57:24.2 --> 0:57:31.1
+that was making Wasabi. So that was pretty cool. And Shinobi recently also has his own series,
+
+0:57:31.1 --> 0:57:39.9
+like you said, Shai 256. And you said shy um shy 256 and um I think it was last year or so before NoPara was really a regular
+
+0:57:39.9 --> 0:57:46.0
+co-host or around the time he joined. We also published a series called Cypherpunks 101 Privacy
+
+0:57:46.0 --> 0:57:52.1
+and Bitcoin, which is a series of interviews specifically. And that was made by Deja Jean.
+
+0:57:52.4 --> 0:57:58.4
+And that was interviewing people like Adam Gibson and Chris Belker, Julia Fante,
+
+0:57:59.0 --> 0:58:04.6
+fonti um and ethan heilman and people like that who are focusing on privacy upgrades to bitcoin
+
+0:58:06.1 --> 0:58:13.3
+yeah again if you freaks have not checked out black digest yet go do it um janine thank you
+
+0:58:13.3 --> 0:58:19.6
+for joining us um we're about an hour in here before we wrap it up i guess do you have any
+
+0:58:19.6 --> 0:58:24.8
+parting notes anything you want to hit on before we wrap up here any any advice you want to give
+
+0:58:24.8 --> 0:58:29.0
+out or or topics that are on the top of your mind that you think we should oh let's talk about
+
+0:58:29.0 --> 0:58:34.9
+we did not even get to this the the lightning network uh uh talk that you that you want to
+
+0:58:34.9 --> 0:58:44.3
+give in berlin um oh yeah so not yeah not completely solid yet but a proposal that i
+
+0:58:44.3 --> 0:58:53.1
+made to a conference uh for a talk was um because a lot of my research in journalism uh well that's
+
+0:58:53.1 --> 0:58:56.9
+the thing is I do more writing about how to improve journalism than I've probably written
+
+0:58:56.9 --> 0:59:02.4
+as a journalist. Uh, and one of the models for journalism that I've been working on is called
+
+0:59:02.4 --> 0:59:08.6
+revision controlled journalism, um, which it'll take me a bit to explain, but you can also find
+
+0:59:08.6 --> 0:59:17.5
+that on my website and also it's pinned on my Twitter. Um, but basically I want to create more
+
+0:59:17.5 --> 0:59:22.8
+open source censorship resistant journalism. And when I say open source, I mean both in terms of
+
+0:59:22.8 --> 0:59:27.8
+the software that is used for journalistic activity. I want it to be open source as much
+
+0:59:27.8 --> 0:59:35.6
+as possible, but I also want the sources that are used behind stories to be more easily verifiable
+
+0:59:35.6 --> 0:59:41.7
+and transparent in terms of how they're presented in stories, because I think that's really
+
+0:59:41.7 --> 0:59:48.1
+important. I mean, it's important for code as well. You should be able to verify code for
+
+0:59:48.1 --> 0:59:54.7
+yourself so why shouldn't you be able to verify the facts uh behind what composes a journalistic
+
+0:59:54.7 --> 0:59:57.6
+story and it's kind of based on um
+
+0:59:57.6 --> 1:00:13.5
+Julian Assange's idea of scientific journalism, which is that you should be able to test the assertions made in a piece, like you should be able to test the assertions in a scientific study that, you know, publishes an experiment.
+
+1:00:13.5 --> 1:00:24.2
+um so it's kind of based on that and um so the talk that i want to give is how applications of
+
+1:00:24.2 --> 1:00:31.0
+blockchain tech to journalism that i've seen over the past several years have really failed or have
+
+1:00:31.0 --> 1:00:37.4
+significant problems with them that i don't feel good about but i have a really good feeling about
+
+1:00:37.4 --> 1:00:44.6
+what Lightning can do in terms of, you know, making it possible to do much easier micropayments
+
+1:00:45.5 --> 1:00:51.9
+for a reader base, but also in terms of censorship resistance and privacy in terms of funding
+
+1:00:51.9 --> 1:00:56.7
+sustainable journalism. Are you telling me that Steemit isn't the end-all be-all of
+
+1:00:57.5 --> 1:01:03.9
+journalism on the blockchain? Yeah, well, it was quite funny because
+
+1:01:03.9 --> 1:01:10.4
+uh one of the projects that i'm planning to criticize is civil media which was a consensus
+
+1:01:10.4 --> 1:01:18.0
+spoke for a while i don't know if it still is oops sorry that is a doorbell ringing one second
+
+1:01:18.0 --> 1:01:24.0
+it's all good um one of the yeah if you can edit that out i don't know but uh we like projects i
+
+1:01:24.0 --> 1:01:33.5
+plan to okay one of the projects i plan to uh criticize is uh civil media which is uh it was
+
+1:01:33.5 --> 1:01:41.2
+or is a spoke of consensus um in the ethereum space and their idea for building censorship
+
+1:01:41.2 --> 1:01:47.1
+resistant journalism using a blockchain was basically to put like basically put everything
+
+1:01:47.1 --> 1:01:54.2
+on the ethereum blockchain like the text even the formatting of the article and like yeah you're
+
+1:01:54.2 --> 1:02:02.0
+gonna have a bloating problem and uh and uh so when i mentioned uh it wasn't someone at civil
+
+1:02:02.0 --> 1:02:07.1
+but it was one of their media partners I mentioned some of these concerns to her and her and I said
+
+1:02:07.1 --> 1:02:12.3
+you know you're basically doing what Steemit is doing um and she was like she said something like
+
+1:02:12.3 --> 1:02:19.7
+Steemit no one knows what Steemit is and it's like yeah do you know why because because they
+
+1:02:19.7 --> 1:02:27.1
+tried basically what you're doing and it's not working out so yeah that's that's what I hope I
+
+1:02:27.1 --> 1:02:32.4
+i mean if i if i don't end up doing it at the upcoming conference i plan to do it at some point
+
+1:02:32.4 --> 1:02:36.7
+because i think it's important to talk about and it's it it'll basically be what i'm currently
+
+1:02:36.7 --> 1:02:42.8
+working on yeah we can't have any more dan laramers or joe lubins running around uh profiting from
+
+1:02:42.8 --> 1:02:48.8
+these terrible journalistic endeavors on the blockchain i mean i think with civil didn't they
+
+1:02:49.5 --> 1:02:55.2
+sell their pre-mined bags to like journalists i think they were paying their journalists in
+
+1:02:55.2 --> 1:03:05.0
+the civil yeah i'm pretty sure yeah it was it was yeah base i mean yeah they basically had i mean
+
+1:03:05.0 --> 1:03:12.6
+their their first like attempt to do a crowdfund failed not only because consensus um funnily
+
+1:03:12.6 --> 1:03:19.2
+enough had been the primary donor and i think controlled 90 or some absurd percentage of the
+
+1:03:19.2 --> 1:03:31.0
+tokens in the token sale. But then also there was a lot of disagreement between the civil people
+
+1:03:31.0 --> 1:03:38.5
+and various, I think they were also paying various partner organizations about what format they would
+
+1:03:38.5 --> 1:03:46.0
+be paid in. And there was obviously a lot of them who said, you know, we need fiat. This token is
+
+1:03:46.0 --> 1:03:51.8
+not going to pay our bills like we need to eat and pay rent and uh so there was a you know some
+
+1:03:51.8 --> 1:03:58.4
+kind of disagreement about that but i mean that to me that was completely predictable because an
+
+1:03:58.4 --> 1:04:04.3
+organization that didn't even take the time to consider the fundamental risks of the model they
+
+1:04:04.3 --> 1:04:10.1
+were building like very obvious risk to me as a person who's not actually that technical i'm not
+
+1:04:10.1 --> 1:04:16.1
+a developer um and i was able to see these red flags coming from a mile away um you know if an
+
+1:04:16.1 --> 1:04:22.0
+organization can't take the time to figure that out then it doesn't surprise me when they have
+
+1:04:22.0 --> 1:04:28.2
+those kinds of management issues yeah it's crazy what kind of ideas people try to throw in a
+
+1:04:28.2 --> 1:04:35.7
+blockchain in 2016 through 18 hopefully we learn these lessons though um i like to think people
+
+1:04:35.7 --> 1:04:41.3
+are learning their lessons and that's something we try to do at tftc is try to we build like a
+
+1:04:41.3 --> 1:04:45.4
+small prototype for for microtransactions because that's something i actually wrote about last week
+
+1:04:45.4 --> 1:04:51.6
+pretty passionate about as well as like if i can easily just pay a lightning invoice to read
+
+1:04:51.6 --> 1:04:57.0
+a content paywall content behind a paywall i think that is a no-brainer it would make a lot of sense
+
+1:04:57.0 --> 1:05:02.7
+yeah i think there there actually is one that has existed for about a year and i can't remember the
+
+1:05:02.7 --> 1:05:09.7
+name of it right now but there's someone did build they built a lightning um application
+
+1:05:09.7 --> 1:05:15.4
+y'alls right yeah y'alls yes y'alls that's what it is y'alls dot i think it was y'alls.org or
+
+1:05:15.4 --> 1:05:21.0
+something a great a great troll the greatest troll company name of all time trolling yours
+
+1:05:21.0 --> 1:05:29.1
+by ryan x charles yeah x bitcoiner yeah and i think yeah yeah i i mean i think that's that's
+
+1:05:29.1 --> 1:05:38.0
+I don't think it's been adopted too much, but I think that was a good, like, test run of, you know, it clearly works.
+
+1:05:38.0 --> 1:05:47.9
+It's just a matter of, you know, you have to get enough people to adopt Lightning and you have to get enough people who are also willing to pay for journalism, which is a bit of a problem for various reasons.
+
+1:05:47.9 --> 1:05:55.1
+um but yeah so a combination i i basically want to build or get someone to help me build a
+
+1:05:55.1 --> 1:06:03.2
+combination of y'alls and libra patron which is the bitcoin alternative to patreon uh that i think
+
+1:06:03.2 --> 1:06:09.4
+is an application actually directly within the btc pay server suite as far as i know correct
+
+1:06:09.4 --> 1:06:14.6
+yeah yeah it's pretty crazy we can do a btc pay um i don't think we're using the libra function
+
+1:06:14.6 --> 1:06:21.2
+but we do have we do have um like people can donate via bdc pay directly on our website um
+
+1:06:21.2 --> 1:06:29.2
+yeah no but it feels like it it's almost there i mean on that note yes i've been recently thinking
+
+1:06:29.2 --> 1:06:36.4
+that lightning is the single biggest privacy improvement that we've seen recently i mean
+
+1:06:36.4 --> 1:06:39.7
+besides segwin enabling it in the first place would you agree with that
+
+1:06:42.0 --> 1:06:48.6
+um i think in terms of the effect that it's had and the fact that it's actually gotten pretty
+
+1:06:48.6 --> 1:06:57.0
+good adoption so far um i would say it definitely is whether it i mean i definitely it's a massive
+
+1:06:57.0 --> 1:07:03.6
+improvement um but i think there's also a lot of privacy features and tools that exist that people
+
+1:07:03.6 --> 1:07:09.3
+they're either not aware of it or they don't know how to use it um like samurai wallet has
+
+1:07:09.3 --> 1:07:15.2
+a lot of features implemented that um you know they've been around for a while and they're pretty
+
+1:07:15.2 --> 1:07:22.4
+much the only wallet that has added it so whether whether lightning is the most effective tool out
+
+1:07:22.4 --> 1:07:27.7
+there i mean it probably is i think it is but i also think there's a lot of existing tools that
+
+1:07:27.7 --> 1:07:31.7
+people could use to improve their privacy that they're just not aware of because the wallets
+
+1:07:31.7 --> 1:07:39.7
+aren't adding them yeah i mean i think with the samurai in particular with the with the dojo
+
+1:07:40.5 --> 1:07:47.3
+noddle that's coming out where people can just buy the device link it with their phone and then
+
+1:07:47.3 --> 1:07:52.4
+have all the tools just easily there at their fingertips it might be that full stack that
+
+1:07:52.4 --> 1:08:02.4
+really helps push the needle yeah and the so the the last thing i would add is uh because i mentioned
+
+1:08:02.4 --> 1:08:09.2
+btc pay server and i think it would be it would be really funny because um that project i believe
+
+1:08:09.2 --> 1:08:16.0
+was basically inspired by uh bit pay you know implementing some things that people were not
+
+1:08:16.0 --> 1:08:21.4
+happy about and then nicholas dorier saying you know i'll make you obsolete and actually about a
+
+1:08:21.4 --> 1:08:28.2
+week ago i um when coinbase announced that they would be moving into the office coinbase i said
+
+1:08:28.2 --> 1:08:34.1
+no coindesk sorry coindesk was moving into their parent company office uh digital currency group
+
+1:08:34.1 --> 1:08:40.8
+and so i tweeted at them you know i'll make you obsolete in terms of journalism so that's i've
+
+1:08:40.8 --> 1:08:46.8
+now said i've i've now i've now putting pressure on myself to uh actually carry that out i don't
+
+1:08:46.8 --> 1:08:52.5
+know if it'll happen within a year like i think it did with btc pay server but yeah it's a lot
+
+1:08:52.5 --> 1:09:00.8
+of pressure to put on yourself to follow up that nicholas dorian yeah it is um janine this has been
+
+1:09:00.8 --> 1:09:07.2
+a massive pleasure for me thank you so much for joining us um i think we learned a lot again again
+
+1:09:07.2 --> 1:09:14.7
+this is something is too uh as an i'll speak for myself as an individual who's not as privacy
+
+1:09:14.7 --> 1:09:18.8
+consciousness that probably should be uh these are very good conversations to have and i really
+
+1:09:18.8 --> 1:09:23.4
+appreciate you sort of coming here and educating us about how how dumb we are on the internet
+
+1:09:26.2 --> 1:09:30.8
+yeah i really i really enjoyed this i i should probably go on other podcasts more often
+
+1:09:30.8 --> 1:09:35.6
+you should you're very smart and you've got a great point of view i i'm happy that the freaks
+
+1:09:35.6 --> 1:09:39.7
+are going to hear it um on that note where can we find out more about you where can the freaks
+
+1:09:39.7 --> 1:09:48.6
+who'll find you uh well i'm one of those people that um uses a variety of apps some of which are
+
+1:09:48.6 --> 1:09:57.8
+not usable by the average person uh but the i mean i have emails at protonmail2tonota those
+
+1:09:57.8 --> 1:10:03.4
+are my public emails i also obviously have twitter that's the main that's like my only
+
+1:10:03.4 --> 1:10:11.6
+really public facing profile outside of my website um so i would say non-sensitive stuff twitter
+
+1:10:11.6 --> 1:10:19.9
+sensitive stuff email uh if you don't want to use one of the uh og encryption applications you can
+
+1:10:19.9 --> 1:10:27.2
+use the normie one like keybase don't take the stellar and uh that's basically it yeah well don't
+
+1:10:27.2 --> 1:10:30.3
+take the seller maybe donate it to the tour project and they'll auto dump it for you
+
+1:10:31.5 --> 1:10:38.6
+um yeah yeah i guess that was um that's what we told people i haven't done it yet i haven't
+
+1:10:38.6 --> 1:10:44.5
+touched my stellar on keybase yet matt has been done i donated mine to tour and shinobi uh cut
+
+1:10:44.5 --> 1:10:53.2
+me deep on my twitter what'd he say yeah he called me out he called me out he's like subtweeted me
+
+1:10:53.2 --> 1:10:59.1
+and then i liked the tweet and then he called me out directed he was like i see you liking this
+
+1:10:59.1 --> 1:11:07.3
+man i know what you did yeah that's that's that's shinobi we need to get shinobi on here too i would
+
+1:11:07.3 --> 1:11:12.8
+love to talk to him oh yeah and obviously if you want to hear me yeah obviously also if you want
+
+1:11:12.8 --> 1:11:18.9
+to hear me shit talk once a week uh that's block digest yeah we'll share um we'll share all these
+
+1:11:18.9 --> 1:11:23.8
+links in the show notes um janine i hope you enjoy the rest of your friday and the rest of your
+
+1:11:23.8 --> 1:11:32.7
+weekend um thanks for joining us uh good to be here uh goodbye from siberia well good luck on
+
+1:11:32.7 --> 1:11:37.2
+your journeys through siberia peace and love freaks bye

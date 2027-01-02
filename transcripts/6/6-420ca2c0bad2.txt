@@ -1,0 +1,2249 @@
+0:00:00.7 --> 0:00:07.8
+What is up, freaks? Welcome back to Tales from the Crypt. It's your boy Marty Bent here, coming to you from Charleston, South Carolina.
+
+0:00:08.1 --> 0:00:13.2
+Matt and I are away from each other yet again. We had a couple weeks there. Were we together? A couple or just one?
+
+0:00:13.7 --> 0:00:22.2
+I think two. Well, we had one with the new mics at least. And next week we'll be reunited again.
+
+0:00:23.2 --> 0:00:31.0
+we will be reunited we'll be back on the good mics um yeah big week big list this week uh let's
+
+0:00:31.0 --> 0:00:34.2
+jump right into it this week's episode of rabbit hole recaps brought to you by the cash app
+
+0:00:34.7 --> 0:00:38.3
+you'll know all about them use the code stacking sats when you download the cash app you're going
+
+0:00:38.3 --> 0:00:42.9
+to get five dollars five dollars going to get alice across and you get all of their uh the
+
+0:00:42.9 --> 0:00:47.1
+beauty of the cash app you get to buy and sell bitcoin you get the stack sats you can send sats
+
+0:00:47.1 --> 0:00:50.9
+from the app to your personal wallet from a personal wallet to the app and then you get
+
+0:00:50.9 --> 0:00:56.4
+their boost program uh you get a specialized boost card it's accepted anywhere visa is accepted
+
+0:00:56.4 --> 0:01:02.0
+uh you go use it at partner merchants and you save money use the code stacking sats get that
+
+0:01:02.0 --> 0:01:08.2
+five dollars download the cash app today this episode's also alto this episode's alto this
+
+0:01:08.2 --> 0:01:13.5
+episode's also brought to you by unchained capital we talk a lot about multi-sig security
+
+0:01:13.5 --> 0:01:18.3
+and unchained offers multi-sig vaults for both individuals and businesses unchained collaborative
+
+0:01:18.3 --> 0:01:23.3
+custody model is a great way to improve security create redundancy and reduce risk of single
+
+0:01:23.3 --> 0:01:28.3
+points of failure while also retaining your sovereignty and control unchained also offers
+
+0:01:28.3 --> 0:01:34.0
+an integrity and integrated i can't speak today freaks unchained also offers an integrated lending
+
+0:01:34.0 --> 0:01:38.2
+platform with its multi-sig vaults if you need liquidity but don't want to sell your bitcoin
+
+0:01:38.2 --> 0:01:43.5
+they offer easy access to loans using bitcoin as collateral collateral is always stored uh on chain
+
+0:01:43.5 --> 0:01:47.5
+and is dedicated in a dedicated multi-sig address with the option for you to hold a key so you
+
+0:01:47.5 --> 0:01:51.5
+always have control and your bitcoin is never rehypothecated you always have at least some
+
+0:01:51.5 --> 0:01:57.2
+level of control on top of this there are beast bitcoiners working on supporting multiple open
+
+0:01:57.2 --> 0:02:01.7
+source projects if you haven't already make sure you go check out these projects there's four of
+
+0:02:01.7 --> 0:02:08.0
+them right now slip 39 is one smart custody one word is another hermit and caravan check them out
+
+0:02:08.0 --> 0:02:14.7
+go to unchained-capital.com that's unchained-capital.com halfway there freaks this episode
+
+0:02:14.7 --> 0:02:17.0
+It's also brought to you by BoldBitcoin.com.
+
+0:02:17.1 --> 0:02:21.1
+You Canadian freaks out there, if you're looking to stack sats, BoldBitcoin is there for you.
+
+0:02:21.2 --> 0:02:23.1
+And it's got a beast team as well.
+
+0:02:24.7 --> 0:02:29.4
+You can set it up with the many different wiring systems in Canada.
+
+0:02:29.6 --> 0:02:32.5
+They're going to coin join your coins for you, so they're working on your privacy.
+
+0:02:32.8 --> 0:02:36.1
+And then on top of that, there will never be any shit coins on bull bitcoin they're a bitcoin BoldBitcoin.
+
+0:02:36.3 --> 0:02:41.6
+They're a Bitcoin-only company focused on building out infrastructure so that Bitcoiners can take over the world.
+
+0:02:42.4 --> 0:02:47.0
+If you are not in Canada and you cannot use BullBitcoin to stack sats in your native country,
+
+0:02:47.0 --> 0:02:48.1
+do not fret.
+
+0:02:48.2 --> 0:02:53.5
+You can go to BitcoinOutlet.com and get some of their Swick swag.
+
+0:02:54.0 --> 0:02:54.6
+Their six swag okay bull bitcoin.com SICK swag.
+
+0:02:55.1 --> 0:02:56.8
+Okay, BullBitcoin.com if you're in Canada.
+
+0:02:56.8 --> 0:02:57.6
+Go check them out.
+
+0:02:57.8 --> 0:03:00.4
+If you're out of Canada, BitcoinOutlet.com.
+
+0:03:01.1 --> 0:03:03.1
+Last but not least, we've got our friends at Casa.
+
+0:03:04.1 --> 0:03:06.1
+You probably have heard all about them this week.
+
+0:03:06.1 --> 0:03:09.1
+They dropped their Casa Note 2, which is a big upgrade.
+
+0:03:09.1 --> 0:03:12.6
+I believe it's a Raspberry Pi 4 with one terabyte ssd um it's got four gigabyte bytes 1 terabyte SSD.
+
+0:03:14.0 --> 0:03:15.9
+It's got 4 gigabytes of RAM.
+
+0:03:16.0 --> 0:03:16.5
+Is that correct, Matt?
+
+0:03:16.8 --> 0:03:19.8
+We're going to talk about this in the episode, but yes, it looks pretty dope.
+
+0:03:21.0 --> 0:03:21.4
+Yes.
+
+0:03:21.7 --> 0:03:25.5
+Well, beyond the node, how confident are you in your key security?
+
+0:03:25.7 --> 0:03:26.8
+What keeps you up at night?
+
+0:03:26.9 --> 0:03:30.7
+Our friends at Casa have drummed out one of the smartest and most secure ways to hodl your Bitcoin.
+
+0:03:30.9 --> 0:03:33.6
+No KYC, no altcoins, no fees on your Bitcoin.
+
+0:03:33.8 --> 0:03:35.3
+No one's standing between you and your keys.
+
+0:03:35.3 --> 0:03:41.5
+uh so get that peace of mind for your stash with the world's one of the world's most secure
+
+0:03:41.5 --> 0:03:47.5
+multi-sigs use the promo code tftc to get up to 250 off your casa membership or hit their team up
+
+0:03:47.5 --> 0:03:53.0
+directly at membership at team.casa for a free demo or put them to the test with your hardest
+
+0:03:53.0 --> 0:03:57.4
+offset questions as well you can ask them whatever you want so if you want to email them membership
+
+0:03:57.4 --> 0:04:03.7
+at team.casa if you want to check out their website keys.casa slash keymaster if you want
+
+0:04:03.7 --> 0:04:08.1
+to check out their multi-sig stuff matt what the hell's going on in brooklyn what am i missing
+
+0:04:08.1 --> 0:04:12.9
+today is it raining still congrats on that ad read well done it's never it's never easy in the
+
+0:04:12.9 --> 0:04:20.2
+morning um two things to rip off that ad read uh the the first thing is you know a lot of people
+
+0:04:20.2 --> 0:04:26.5
+say it's hard to be a bitcoin only company but meanwhile we found four fucking awesome bitcoin
+
+0:04:26.5 --> 0:04:32.2
+only companies to sponsor this podcast so it's it's not that difficult guys um the second thing
+
+0:04:32.2 --> 0:04:41.7
+is you had a you misspoke and you said all to instead of also um i forgot alto yeah i forgot
+
+0:04:41.7 --> 0:04:47.5
+to bring them up but alto.financial is coming out really soon and that looks pretty promising so i
+
+0:04:48.0 --> 0:04:52.1
+it rung a bell when you said yeah we'll let's start out with that that actually did ring a
+
+0:04:52.1 --> 0:04:57.9
+bell in my head too i think subconsciously i've had alto financial on my mind uh alex last name
+
+0:04:57.9 --> 0:05:05.5
+leishman right um i'm not sure he runs ssf bitcoin devs right yeah i met him in riga last year really
+
+0:05:05.5 --> 0:05:12.5
+good dude um so this is a one-stop uh bitcoin shop for your higher end bitcoiner if you will
+
+0:05:12.5 --> 0:05:16.6
+like somebody wants to buy more bitcoin and custody it in one spot with like a white glove
+
+0:05:16.6 --> 0:05:23.4
+service is that correct but they also support self-custody yes it's like what coinbase used
+
+0:05:23.4 --> 0:05:29.3
+to be it's going to be like bitcoin it seems like it's going to be bitcoin only reoccurring buys so
+
+0:05:29.3 --> 0:05:35.0
+you can easily stack sats lightning network support self-custody or they can custody for you
+
+0:05:36.3 --> 0:05:39.1
+yeah and these guys are on twitter too so if you want to check them out
+
+0:05:39.1 --> 0:05:44.6
+at alto financial on twitter yeah that's alto.financial is their website anyway they're
+
+0:05:44.6 --> 0:05:50.2
+coming soon and you can join their uh like waiting list so just something to keep an eye on
+
+0:05:51.3 --> 0:05:59.0
+yeah totally um what else do we got here again we got a packed list a lot going on this week
+
+0:05:59.0 --> 0:06:03.1
+dude let's start let's give them the price let's give it what's what's the current price
+
+0:06:04.0 --> 0:06:11.7
+current price according to the tftc.io ticker is waiting for a refresh waiting for a refresh
+
+0:06:11.7 --> 0:06:17.2
+refreshed it is currently eight thousand five hundred forty dollars and forty eight cents a
+
+0:06:17.2 --> 0:06:23.5
+little bump yesterday right yeah we got a nice little pump the current block height is five
+
+0:06:23.5 --> 0:06:29.7
+hundred ninety eight thousand seven hundred sixty four bang bang getting closer only a thousand
+
+0:06:30.6 --> 0:06:35.6
+all right here comes some marty math a thousand two hundred and thirty six blocks until we get
+
+0:06:35.6 --> 0:06:42.7
+to block 200 or excuse me 600 000 it's coming it's coming quick boys but hey we got some lady
+
+0:06:42.7 --> 0:06:49.0
+listeners too it's coming quick freaks yeah boys is more of a metaphor uh so uh you recorded with
+
+0:06:49.0 --> 0:06:57.6
+safe yesterday for real vision huh i did that was an experience it was fun uh yeah so after i
+
+0:06:57.6 --> 0:07:03.1
+interviewed ral a few weeks ago we had uh we chatted for a while after our conversation a
+
+0:07:03.1 --> 0:07:08.5
+recorded conversation and he made me abreast of the fact that real vision is doing a gold
+
+0:07:08.5 --> 0:07:15.1
+verse bitcoin what will save you uh series and uh asked if i knew anybody that would be good for
+
+0:07:15.7 --> 0:07:20.5
+uh the series and obviously safe was the first person to come to my mind and they didn't have
+
+0:07:20.5 --> 0:07:25.2
+him book yet and i said yo i can reach out to safe and we can talk about the differences between
+
+0:07:25.2 --> 0:07:30.4
+the gold standard and the bitcoin standard and ral was very receptive to that and invited us to
+
+0:07:31.0 --> 0:07:35.9
+can and invited me to conduct an interview with safe on his uh platform so i was very gracious
+
+0:07:35.9 --> 0:07:39.6
+for that um safe and i had an incredible conversation i think that's going to be some
+
+0:07:39.6 --> 0:07:46.4
+great uh fodder for the traditional finance world a great introduction to bitcoin uh for them and
+
+0:07:46.4 --> 0:07:51.7
+then on top of that i also recorded an episode for tftc with safe that will be up next week
+
+0:07:51.7 --> 0:07:56.5
+uh it wasn't too much overlap with our real vision real vision conversation more talking about
+
+0:07:56.5 --> 0:08:03.2
+his new website his course um his thoughts on academia and a bunch of other things awesome
+
+0:08:03.2 --> 0:08:04.8
+I've only heard good things about the course.
+
+0:08:05.4 --> 0:08:09.6
+I mean, it's just fucking badass that you recorded for Real Vision.
+
+0:08:09.7 --> 0:08:13.6
+I've been a subscriber since they started, and it's kind of unreal.
+
+0:08:13.8 --> 0:08:16.4
+Yeah, that was – I mean, it was unreal for me.
+
+0:08:16.5 --> 0:08:17.0
+I'm the same.
+
+0:08:17.1 --> 0:08:20.8
+I've been a subscriber for a while now too and just a huge fan of their content.
+
+0:08:21.1 --> 0:08:30.1
+And I think for financial-focused content in today's day and age, they are at the top of my list.
+
+0:08:30.1 --> 0:08:35.6
+just the the long form conversations are the best type of content to have right and you get
+
+0:08:35.6 --> 0:08:43.7
+five minute blurbs on cnbc you can't really dive into topics and get really good uh you can't get
+
+0:08:43.7 --> 0:08:48.7
+a really good lay of the land yeah i mean i think the i love the idea of the yearly subscription
+
+0:08:48.7 --> 0:08:53.0
+too you know i just feel like it aligns the incentives really well it's like here you know
+
+0:08:53.0 --> 0:08:59.2
+you're paying for the content you're the customer um we're going to do everything to to help you
+
+0:08:59.2 --> 0:09:06.8
+understand things better yeah and it's only 180 a year so that's like 50 cents a day less than that
+
+0:09:06.8 --> 0:09:12.6
+so if you're looking to get into it and you have 180 bucks to spare if you want some quality
+
+0:09:13.8 --> 0:09:18.8
+financial journalism or coverage i would check out real vision and then yeah if you guys are
+
+0:09:18.8 --> 0:09:24.0
+real vision subscribers uh safe and my interview is safe should be out either next week or the
+
+0:09:24.0 --> 0:09:28.8
+week after i imagine that would be one of the first release because we did a pretty thorough
+
+0:09:28.8 --> 0:09:33.1
+coverage of the gold standard and the bitcoin standard i'm gonna be like a proud mom watching
+
+0:09:33.1 --> 0:09:40.0
+you on video i'm gonna be a nervous wreck i probably have my fat face i wish like cleanly
+
+0:09:40.0 --> 0:09:45.0
+shaven we got stuck in the rain before we started uh recording so i was like a little wet and like
+
+0:09:45.0 --> 0:09:54.6
+frazzled but i love it yeah no it was a lot of fun though so on to bitcoin news you saw on the
+
+0:09:54.6 --> 0:09:58.5
+bitcoin news well before we even get to bitcoin i think like the biggest story of this week is
+
+0:09:58.5 --> 0:10:03.2
+like the china stuff like china and the nba and all that stuff i want to talk about that now i
+
+0:10:03.2 --> 0:10:07.5
+wanted to i figured we start on a positive note there's actually been a lot of big bitcoin
+
+0:10:07.5 --> 0:10:13.8
+developments so we stay happy we stay happy then we go to like why we're actually fighting this
+
+0:10:13.8 --> 0:10:20.2
+fight i like that let's do that okay so let's start with the cold card update um we love the
+
+0:10:20.2 --> 0:10:27.8
+cold card here at tftc we have the guide up on our our youtube channel um the the biggest issue
+
+0:10:27.8 --> 0:10:34.6
+with the cold card up until this point uh like really the only glaring issue was that uh it was
+
+0:10:35.7 --> 0:10:42.9
+you couldn't verify receiving addresses on the cold card screen uh if you use the sd card to
+
+0:10:42.9 --> 0:10:49.6
+shuttle your transactions with psbt partially signed bitcoin transactions now you can so and
+
+0:10:49.6 --> 0:10:53.4
+that's important because if your computer is compromised that you're using to view the receive
+
+0:10:53.4 --> 0:10:59.4
+address then the receive address can be changed but if you view it on the device um you know it's
+
+0:10:59.4 --> 0:11:04.5
+you're viewing it offline you know through this secure element on the cold card uh so that's
+
+0:11:04.5 --> 0:11:11.1
+really fucking dope uh and that was made possible by at hodl wave uh so shout out to him because
+
+0:11:11.1 --> 0:11:15.6
+it's a really it's a really slick implementation you could either view it on the screen or you can
+
+0:11:16.2 --> 0:11:21.8
+load it on load the addresses into a txt file on the sd card and view it on your computer
+
+0:11:23.8 --> 0:11:30.6
+yeah it's uh again shout out to how to wave uh they announced that he made this pr like a couple
+
+0:11:30.6 --> 0:11:35.7
+weeks ago right so this is a pretty quick turnaround yeah it's fucking fantastic yeah
+
+0:11:35.7 --> 0:11:54.2
+And so like a few minor changes for very specific multi-sig situations that also come with this update and improves error message that is shown when depth of your XPub of multi-sig cosigner conflicts with path details provided in PSBT or USB show address.
+
+0:11:54.5 --> 0:12:02.3
+And then when you don't know the derivation pass for a multi-sig wallet or when all do not share common path prefix, it's not going to show anything.
+
+0:12:02.3 --> 0:12:04.7
+So it will lead to less confusion, hopefully.
+
+0:12:04.7 --> 0:12:28.5
+One of the cool things about this implementation is, so depending on, you know, what software you're using your cold card with, it uses like different derivation paths. So the way the user friendly way that cold card handles that for the address explorer is when you first go to open it, it asks you which address is the first address that was shown.
+
+0:12:29.3 --> 0:12:33.0
+so like not only are you confirming that address you're using that address to
+
+0:12:33.0 --> 0:12:36.3
+to basically state the derivation path which i thought was pretty fucking slick
+
+0:12:38.0 --> 0:12:45.2
+yeah it's pretty creative um and then more good more big bitcoin news or good bitcoin news i
+
+0:12:45.2 --> 0:12:48.1
+don't know how big it is but i thought it was pretty big i wrote about it this morning in the
+
+0:12:48.1 --> 0:12:55.1
+bent uh you have the there's a new zap android app update available right now with some really
+
+0:12:55.1 --> 0:13:02.5
+cool features but they're also um releasing a desktop update later this week uh first off the
+
+0:13:02.5 --> 0:13:07.3
+android update comes with full channel management invoice expiry option setting improved qr code
+
+0:13:07.3 --> 0:13:14.2
+scanning italian translation for all you italian freaks out there bug fixes uh so the android app
+
+0:13:14.2 --> 0:13:20.1
+is getting better and then zach announced zach i can't speak today jack announced yesterday that
+
+0:13:20.1 --> 0:13:26.2
+Zap will, the desktop app will allow you to sign and verify messages from the app,
+
+0:13:26.3 --> 0:13:29.4
+which is pretty cool and may be a quote-unquote primitive
+
+0:13:29.4 --> 0:13:33.9
+for identity and reputation systems on the Lightning network.
+
+0:13:34.4 --> 0:13:36.6
+It's obviously not fully fleshed out yet,
+
+0:13:36.6 --> 0:13:39.7
+but you can see how this may be a building block
+
+0:13:39.7 --> 0:13:45.0
+towards building a reputation-like market between Lightning nodes.
+
+0:13:45.2 --> 0:13:50.0
+Yeah, basically every Lightning node is a public key, private key.
+
+0:13:50.1 --> 0:13:57.1
+uh pair so you can sign messages with that with those keys to to prove that you own the node
+
+0:13:57.1 --> 0:14:04.8
+um so we can tie reputation to individual nodes uh it's it's very intriguing i'm excited about
+
+0:14:04.8 --> 0:14:09.4
+the prospects of this uh especially i mean people should be running their nodes through tour
+
+0:14:09.4 --> 0:14:16.6
+um so it doesn't tie you to an ip address at the same time the the zap android app update
+
+0:14:16.6 --> 0:14:21.8
+I know you don't have an Android phone so you're not as excited as I am but it
+
+0:14:21.8 --> 0:14:27.0
+finally brings us up to feature parity with the the iOS app so like for the
+
+0:14:27.0 --> 0:14:30.5
+longest time the zap Android app you couldn't you couldn't even manage
+
+0:14:30.5 --> 0:14:35.3
+channels you couldn't add channels you couldn't remove channels it was just
+
+0:14:35.3 --> 0:14:41.1
+like a watch a watch or wallet you can just like view it was like so this is
+
+0:14:41.1 --> 0:14:48.3
+this is really big uh for us android users welcome to the club we're glad to have you
+
+0:14:48.3 --> 0:14:55.2
+this is like uh it's a lot of fun out zap was the first time ios people had a app superiority
+
+0:14:55.2 --> 0:14:59.6
+over android bitcoin users so glad to see that getting minimized
+
+0:15:00.2 --> 0:15:06.8
+Again, I was using my Zap iOS app this morning, checking our channel.
+
+0:15:06.9 --> 0:15:13.2
+Someone opened up a channel with us, thinking about reciprocating it and following all the invoices we're getting.
+
+0:15:13.3 --> 0:15:16.6
+Again, I believe we talked about this with American HODL on Monday.
+
+0:15:17.5 --> 0:15:25.7
+But it is crazy seeing how many lightning transactions people are using over on-chain transactions for our contribute page.
+
+0:15:25.7 --> 0:15:30.7
+Like even the $50, $45, the $50 shout out contributions,
+
+0:15:31.0 --> 0:15:33.3
+like people buying us bottle of whiskey for $45.
+
+0:15:33.8 --> 0:15:36.5
+Most of them are paying in lightning now, which is pretty crazy to see.
+
+0:15:36.7 --> 0:15:36.9
+Yeah.
+
+0:15:37.0 --> 0:15:38.4
+I just, I, I,
+
+0:15:39.6 --> 0:15:44.8
+I much prefer the flow of a lightning payment than a traditional on-chain
+
+0:15:44.8 --> 0:15:45.6
+Bitcoin transaction.
+
+0:15:45.6 --> 0:15:48.0
+So whenever possible, I prefer to pay that way.
+
+0:15:49.9 --> 0:15:50.4
+Yeah.
+
+0:15:50.8 --> 0:15:55.5
+And again, that's the lightning network is still in its nation stages.
+
+0:15:55.7 --> 0:16:02.7
+it's almost what 24 months old um yeah it's still very young super young two-year birthday
+
+0:16:02.7 --> 0:16:10.6
+and again like yeah it had it has bugs and it's a little finicky at times but it does seem to be
+
+0:16:10.6 --> 0:16:19.5
+improving pretty constantly um over time and and teams like zap are are doing incredible things
+
+0:16:19.5 --> 0:16:21.8
+to just push the envelope, push the ball forward.
+
+0:16:22.8 --> 0:16:26.3
+And for the amount of shit that the Lightning Network gets
+
+0:16:26.3 --> 0:16:28.6
+from a lot of people, you wouldn't know
+
+0:16:28.6 --> 0:16:31.0
+by the developments that are happening on it.
+
+0:16:32.7 --> 0:16:35.3
+Yeah, I mean, it's beaten all my expectations so far.
+
+0:16:35.7 --> 0:16:38.0
+So, constantly surprised.
+
+0:16:39.4 --> 0:16:43.8
+Yeah, and then staying in line with the privacy tip here,
+
+0:16:43.8 --> 0:16:53.4
+uh really cool um tool that i found earlier this week uh did the guys from samurai build this or
+
+0:16:53.4 --> 0:16:59.4
+did somebody just take oxt.me and build this uh no the samurai guys built this kycp.org it's been
+
+0:16:59.4 --> 0:17:04.5
+out for a couple months a month and a half two months but they just updated it and improved it
+
+0:17:04.5 --> 0:17:12.7
+made it even better yeah and it's uh basically an explorer where you can use to uh basically audit
+
+0:17:12.7 --> 0:17:19.9
+your UTXO privacy and do a chain analysis on your own UTXOs, essentially, to see how
+
+0:17:20.8 --> 0:17:27.4
+linked your UTXOs are in the blockchain and the degree of anonymity you may have at any
+
+0:17:27.4 --> 0:17:28.0
+given point in time.
+
+0:17:29.6 --> 0:17:30.5
+Yeah, exactly.
+
+0:17:30.7 --> 0:17:32.8
+So I thought the name was clever, too.
+
+0:17:33.7 --> 0:17:35.8
+Know Your Coin Privacy, KYCP.
+
+0:17:36.4 --> 0:17:40.5
+So it's a play on KYC and it's a nice acronym.
+
+0:17:41.2 --> 0:17:42.9
+And the other thing, just to keep in mind,
+
+0:17:42.9 --> 0:17:46.2
+is if you are doing it to view your transactions,
+
+0:17:46.2 --> 0:17:49.7
+you should at least use a VPN, if not Tor.
+
+0:17:49.9 --> 0:17:52.0
+And if you use Tor, you can keep switching identities,
+
+0:17:52.0 --> 0:17:55.3
+which is a good idea if you're going to look up multiple transactions,
+
+0:17:56.9 --> 0:17:59.9
+just in case any kind of logging is going on or anything like that.
+
+0:18:01.0 --> 0:18:02.5
+Yeah, and luckily for you, Freaks,
+
+0:18:02.6 --> 0:18:06.8
+the team at Samurai has checked all the boxes,
+
+0:18:06.8 --> 0:18:11.2
+and they have that warning right by the bar
+
+0:18:11.2 --> 0:18:13.3
+which you would put your transaction ID in.
+
+0:18:13.5 --> 0:18:15.2
+So they're trying to make you aware
+
+0:18:15.2 --> 0:18:16.4
+that you should use Tor VPN,
+
+0:18:16.7 --> 0:18:18.7
+switch identity frequently for your privacy.
+
+0:18:19.0 --> 0:18:21.7
+It is a bit of a hassle, but it's worth it, right?
+
+0:18:21.9 --> 0:18:22.3
+Exactly.
+
+0:18:22.3 --> 0:18:23.6
+And it kind of reminds me
+
+0:18:23.6 --> 0:18:25.8
+of what we were talking to Janine about.
+
+0:18:27.9 --> 0:18:29.8
+It's great to see more tools
+
+0:18:29.8 --> 0:18:32.5
+that allow us to analyze the chain.
+
+0:18:33.6 --> 0:18:35.2
+What she said, chain analysis
+
+0:18:35.2 --> 0:18:36.8
+versus chain surveillance
+
+0:18:36.8 --> 0:18:37.5
+or what was it?
+
+0:18:37.9 --> 0:18:41.3
+Chain analytics versus chain surveillance?
+
+0:18:41.6 --> 0:18:42.6
+Yeah, maybe that's what it was.
+
+0:18:42.9 --> 0:18:43.8
+She made a distinction
+
+0:18:43.8 --> 0:18:46.4
+and that's what tools like this provide us.
+
+0:18:46.7 --> 0:18:48.0
+So I think it's really important
+
+0:18:48.0 --> 0:18:49.5
+for people to be able to actually
+
+0:18:49.5 --> 0:18:50.7
+look at their transactions
+
+0:18:51.7 --> 0:18:53.6
+and see what kind of information
+
+0:18:53.6 --> 0:18:54.2
+they're leaking,
+
+0:18:54.4 --> 0:18:56.0
+how they're connected to each other
+
+0:18:56.0 --> 0:18:58.0
+and it'll make all Bitcoin users
+
+0:18:59.6 --> 0:19:00.8
+better Bitcoin users.
+
+0:19:02.8 --> 0:19:03.3
+Yeah.
+
+0:19:03.9 --> 0:19:05.0
+So go check that out.
+
+0:19:05.0 --> 0:19:11.8
+k-y-c-p.org shout out to the samurai team for putting that together it's a really cool resource
+
+0:19:12.4 --> 0:19:17.8
+check out your privacy check out your utxos this next tool i'm pretty excited about um
+
+0:19:18.5 --> 0:19:24.2
+i met this guy at bit devs i think he was i think he might have been chain code residency
+
+0:19:24.2 --> 0:19:33.2
+uh his his twitter tag is at zero x b one zero c and he just came out with a new tool
+
+0:19:34.2 --> 0:19:35.7
+mempool.observer
+
+0:19:37.8 --> 0:19:39.6
+it's really fucking badass
+
+0:19:39.6 --> 0:19:41.6
+it basically it's monitoring all
+
+0:19:41.6 --> 0:19:43.4
+transactions and showing you
+
+0:19:43.4 --> 0:19:45.2
+the time
+
+0:19:46.0 --> 0:19:48.4
+it gets broadcasted
+
+0:19:48.4 --> 0:19:49.6
+to the nodes and
+
+0:19:49.6 --> 0:19:50.6
+the fee rate
+
+0:19:52.8 --> 0:19:54.2
+yeah it's a pretty cool
+
+0:19:54.2 --> 0:19:54.9
+visualization
+
+0:19:54.9 --> 0:19:58.0
+the best mempool visualizer
+
+0:19:58.0 --> 0:20:00.2
+I've seen to date at least it's got a very
+
+0:20:01.4 --> 0:20:02.2
+very
+
+0:20:02.2 --> 0:20:09.7
+granular filtering too if you want to filter between segwit spends replaced by fee transactions
+
+0:20:09.7 --> 0:20:16.9
+multi-sig transactions bip 69 whatever it may be you can sort of filter that out and just
+
+0:20:17.5 --> 0:20:25.4
+scrolling across the chart just seeing seeing where like the average fees fall based on how
+
+0:20:25.4 --> 0:20:30.6
+red the chart is and being able to to look at individual transactions is really cool so yeah
+
+0:20:30.6 --> 0:20:40.3
+shout out to zero x b one zero c on twitter and uh beat b10c.me if you want to go check out his
+
+0:20:40.3 --> 0:20:46.8
+website and then uh you can also see we should yeah go on should also shout out the name of the
+
+0:20:46.8 --> 0:20:52.9
+website it's mempool.observer yeah i think i did earlier but either way um i it's also interesting
+
+0:20:52.9 --> 0:20:58.2
+when you look at it you can see that there's certain wallets and services that use hard-coded
+
+0:20:58.2 --> 0:21:05.9
+fees because there's like, uh, thick lines on, on round numbers. I see it on, uh, 30 sats per
+
+0:21:05.9 --> 0:21:13.7
+byte, 80, 70, 20, uh, which is interesting. Like round number, if you're using, if your
+
+0:21:13.7 --> 0:21:19.3
+wallet or service is actually using a fee estimator, it should not really ever, uh,
+
+0:21:19.7 --> 0:21:25.3
+hit round numbers like that. Yeah, no, that is funny. Uh, you can see that pretty,
+
+0:21:25.3 --> 0:21:31.3
+pretty clearly too um on the chart yeah so go check it out mempool.observer
+
+0:21:32.9 --> 0:21:38.8
+um do you think these visualizations help with understanding how to transact better do you think
+
+0:21:38.8 --> 0:21:43.0
+this will lead to better transacting on the network is this a site that you would go check
+
+0:21:43.0 --> 0:21:48.8
+before transacting yeah i think so i think um you know people are visual people right so seeing you
+
+0:21:48.8 --> 0:21:54.4
+know readouts in a command line don't really do it justice uh but actually seeing the data
+
+0:21:54.4 --> 0:22:01.1
+nicely visually presented uh makes it very clear for people uh where they stand how they're using
+
+0:22:01.1 --> 0:22:04.6
+the network how other people are using the network you know he has another tool there
+
+0:22:04.6 --> 0:22:11.8
+um that lets you actually you know see view the current mempool or view his current mempool because
+
+0:22:11.8 --> 0:22:15.6
+everyone technically has a different mem a slightly different mempool um and you could
+
+0:22:15.6 --> 0:22:21.3
+actually put in your transaction and you can see where you rank among the the fee rates of other
+
+0:22:21.3 --> 0:22:26.2
+people live what they're paying and what what they're you know of transactions that are in the
+
+0:22:26.2 --> 0:22:33.6
+mempool so stuff like that i mean will make us all uh more efficient bitcoin users right and especially
+
+0:22:35.0 --> 0:22:40.2
+especially when wallets support the easy ability to boost transaction fees and stuff like that
+
+0:22:40.2 --> 0:22:44.2
+people feel more comfortable paying low fees because it won't be the end of the world they
+
+0:22:44.2 --> 0:22:53.0
+can easily just boost it after the fact yeah um so dope tools being created dope stuff coming out
+
+0:22:53.0 --> 0:22:57.4
+and we're not even done we're not even halfway through the dopeness of this week in bitcoin
+
+0:22:57.4 --> 0:23:03.4
+uh hardware and software developments we got two new nodes on the market as well so noddle
+
+0:23:03.4 --> 0:23:12.4
+uh the noddle and samurai collab has finally hit the market um so their their new red provably
+
+0:23:12.4 --> 0:23:19.5
+faster uh node is uh is out um a little bit of consternation with the price point it's 849
+
+0:23:19.5 --> 0:23:26.0
+but as matt will tell you it is probably justified due to the hardware so if you want to jump into
+
+0:23:26.0 --> 0:23:32.3
+the hardware specs i can explain i'm super excited about both these nodes uh we've got the casa node
+
+0:23:32.3 --> 0:23:39.7
+2 and we have the noddle samurai addiction i can safely recommend both of them uh very very happy
+
+0:23:39.7 --> 0:23:44.5
+They both have major spec bumps compared to their previous models.
+
+0:23:45.2 --> 0:23:56.4
+The Samurai Noddle is going to have Dojo fully out of the box, which is the way Samurai interacts with the full node.
+
+0:23:56.4 --> 0:23:58.3
+So you're able to just run.
+
+0:23:58.5 --> 0:24:00.4
+You're just able to plug in your Noddle.
+
+0:24:01.1 --> 0:24:02.1
+Dojo's running.
+
+0:24:02.1 --> 0:24:05.8
+You can pair it to your phone with Samurai app on it.
+
+0:24:05.8 --> 0:24:10.0
+and you'll be able to just do mobile mixing on the fly from your phone super easy.
+
+0:24:10.2 --> 0:24:15.8
+So they're giving you a full stack there that's just really easy to use but powerful.
+
+0:24:16.0 --> 0:24:21.3
+And as with previous Nautilus, you get all the other features they have,
+
+0:24:21.4 --> 0:24:27.3
+such as Electromex support, you get Lightning support, you get BTC Pay support.
+
+0:24:27.4 --> 0:24:34.3
+And what's really cool about the Nautilus is they went with a RockPi chip CPU.
+
+0:24:34.3 --> 0:24:41.4
+so it's a six core cpu that's neither they used to use a rock 64 the casa is using a raspberry pi
+
+0:24:41.4 --> 0:24:45.6
+this is a different chip even though it's called a rock pi so it's a little bit confusing but it's
+
+0:24:45.6 --> 0:24:51.3
+six cores four gigs of ram and what's really fucking cool i think is that it has two one
+
+0:24:51.3 --> 0:24:58.9
+terabyte ssds on it so so it's they're running in a in a in a raid uh formation so so they're
+
+0:24:58.9 --> 0:25:03.6
+constantly backing up each other you do an update or something one of the drives fails you have all
+
+0:25:03.6 --> 0:25:09.6
+your channels you have everything is already backed up in the device um you know if there's
+
+0:25:09.6 --> 0:25:14.8
+some other kind of unforeseen error or something like that you you got that redundant drive so i
+
+0:25:14.8 --> 0:25:20.9
+think that's fucking huge um the casa note 2 they've upgraded from the ras pi 3 to the ras pi 4
+
+0:25:20.9 --> 0:25:27.2
+which is way more powerful um and they switched from that spinning disc that they had a regular
+
+0:25:27.2 --> 0:25:31.6
+hard drive on the last one to a full one terabyte ssd so this thing's going to be a powerhouse
+
+0:25:31.6 --> 0:25:36.8
+compared to the previous casa node and the price points are both very good price points you have
+
+0:25:36.8 --> 0:25:43.3
+the 850 for the noddle which is like more for a power user and then with the casa i think it's a
+
+0:25:43.3 --> 0:25:49.4
+400 uh after this like pre-order phase it's going to be 400 and if you have a subscription
+
+0:25:50.0 --> 0:25:55.5
+uh you get it included if you have one of their key master uh subscriptions and all current
+
+0:25:55.5 --> 0:26:00.5
+subscribers uh to the to the higher plans uh to the platinum and diamond plans are going to get
+
+0:26:00.5 --> 0:26:06.7
+this this new casa node for free shipped to them which is really badass and they also included btc
+
+0:26:06.7 --> 0:26:13.4
+pay support which is fucking dope so on both sides we have nodes that are full stack experiences
+
+0:26:13.4 --> 0:26:19.1
+where you're able to plug in the node you know you're just a regular user you plug in the node
+
+0:26:19.1 --> 0:26:24.3
+at home it syncs and then you're able to pair it up with the individual apps whether that's a samurai
+
+0:26:24.3 --> 0:26:30.7
+app or whether that's the sats app on casa um and and and receive and send transactions to your own
+
+0:26:30.7 --> 0:26:37.4
+node which is pretty fucking badass i think no it's incredibly badass and again uh that seems
+
+0:26:37.4 --> 0:26:42.6
+to be the theme this week is slow and steady progress uh in bitcoin on both the software and
+
+0:26:42.6 --> 0:26:49.8
+hardware uh sides so yeah both these nodes i like the redundancy of the the two drives that the
+
+0:26:49.8 --> 0:26:55.0
+nodal uh samurai collab has that redundancy is huge for for businesses and stuff like that and
+
+0:26:55.0 --> 0:27:03.8
+then casa yeah um upgrading and integrating btc pay it's just the the explosion of functionality
+
+0:27:03.8 --> 0:27:09.3
+and ability that you can utility that you can leverage off these devices is is growing
+
+0:27:09.3 --> 0:27:14.5
+exponentially in my mind and that's the crazy thing like once you freaks out there don't run
+
+0:27:14.5 --> 0:27:18.4
+full nodes yet or haven't run full nodes it doesn't even need to be a dedicated hardware
+
+0:27:18.4 --> 0:27:25.5
+device that's the most calming thing uh in the bitcoin world for me over the last six months
+
+0:27:25.5 --> 0:27:29.8
+is just seeing how once you have this stuff set up like we've been running our node and our btc
+
+0:27:29.8 --> 0:27:36.0
+pay server for our site pretty much non-stop without any hiccups other than like one update
+
+0:27:36.0 --> 0:27:41.6
+one or two updates i believe um that we had to do pretty quickly but other than that just it's
+
+0:27:41.6 --> 0:27:45.8
+been set it and forget it which has been incredible yeah and i mean our noddle is one of the largest
+
+0:27:45.8 --> 0:27:52.8
+routing nodes on the network and that's been running since january-ish i think uh without
+
+0:27:52.8 --> 0:28:00.1
+a problem through tor i mean people are are rightfully concerned that routing nodes on
+
+0:28:00.1 --> 0:28:06.3
+on the lightning network might become more centralized um but i think things like both
+
+0:28:06.3 --> 0:28:11.7
+these nodes are are powerful enough to run a high performance routing node through tor anonymously
+
+0:28:11.7 --> 0:28:17.1
+so i don't i don't really think it'll be that much of an issue because because we will have
+
+0:28:17.1 --> 0:28:21.0
+that we'll have the capability that that any normal person whether they're running it on
+
+0:28:21.0 --> 0:28:25.4
+their own hardware or whether they're running it on one of these purpose-built nodes can can
+
+0:28:25.4 --> 0:28:28.9
+have a high performance lightning node and help and help routing on the network
+
+0:28:31.4 --> 0:28:36.6
+yeah it's um slowly but surely freaks it's happening we're gonna wake up one day and
+
+0:28:36.6 --> 0:28:42.1
+uh bitcoin's just gonna have taken over the world and that's again i talked about this before on the
+
+0:28:42.1 --> 0:28:46.8
+podcast but i think a lot of the the alt coiners and the people trying to build the defi world are
+
+0:28:46.8 --> 0:28:54.7
+really approaching the the uh the space in the wrong way a lot of people think a lot of money
+
+0:28:54.7 --> 0:28:57.8
+and innovation is going to be made from protocols but i really think it's just going to be
+
+0:28:58.5 --> 0:29:04.7
+a big push to form fit uh existing businesses and business models with bitcoin functionality
+
+0:29:04.7 --> 0:29:10.4
+and things like these nodes and btc pay server really make that a lot easier um and i think that
+
+0:29:10.4 --> 0:29:14.1
+where maybe where a lot of the money to be made in the future is especially if you
+
+0:29:14.8 --> 0:29:17.9
+um aren't technical and building on these protocols you can certainly
+
+0:29:17.9 --> 0:29:20.7
+learn how to leverage these systems and help other people
+
+0:29:21.5 --> 0:29:24.5
+again form fit their businesses to be bitcoin compatible
+
+0:29:28.3 --> 0:29:35.4
+and then the all right good news keeps rolling async which is a startup behind uh the eclair
+
+0:29:35.4 --> 0:29:40.8
+wallet which is a lightning wallet a different implementation than lnd uh they just got an
+
+0:29:40.8 --> 0:29:46.8
+eight million dollar raise um who was part of that raise yeah the third largest implementation
+
+0:29:46.8 --> 0:29:52.7
+of lightning you know you have lnd you have c lightning by blockstream and then you have async
+
+0:29:52.7 --> 0:29:59.7
+uh and their implementation is a mobile mobile first implementation and uh they use it to run
+
+0:29:59.7 --> 0:30:00.6
+their their
+
+0:30:00.6 --> 0:30:06.2
+their mobile wallet eclair which is a great mobile wallet i think it runs it runs a full
+
+0:30:06.2 --> 0:30:12.1
+lightning note on your phone i think it's android only right now but i'm not positive on that um
+
+0:30:12.6 --> 0:30:18.4
+but either way they raised eight million dollars in their series a which is huge and i seeing
+
+0:30:18.4 --> 0:30:25.5
+seeing raises like that for for integral bitcoin companies is always always a good sign yeah shout
+
+0:30:25.5 --> 0:30:31.5
+out to the async team uh congrats on your raise and uh looking forward to seeing what you guys
+
+0:30:31.5 --> 0:30:38.0
+do with that money what you build and what we can play with um this is the story's got mad
+
+0:30:38.0 --> 0:30:45.7
+odell all over it tour removes 800 about 800 old relays about 5200 updated notes uh so they
+
+0:30:45.7 --> 0:30:51.9
+removed about 800 old relay nodes and about 5200 updated nodes remain correct i'm assuming this is
+
+0:30:51.9 --> 0:30:56.8
+good story so it's about 13 and a half percent of the the old relays have been removed uh the
+
+0:30:56.8 --> 0:31:03.7
+majority of them were middle relays which go in between uh different tor relays and then a few of
+
+0:31:03.7 --> 0:31:11.9
+them uh were actually exit relays which uh allow you to connect to the wider internet um yeah i
+
+0:31:11.9 --> 0:31:19.2
+mean i don't know if it's it's good news in that in that the old the old tor software was you know
+
+0:31:19.2 --> 0:31:23.6
+had a bunch of issues in it so they want to remove it for you know privacy and security reasons
+
+0:31:23.6 --> 0:31:31.3
+um i thought it was particularly interesting because you know you have this large distributed
+
+0:31:31.3 --> 0:31:38.2
+project that needs to update and they've discovered that a lot of people running nodes
+
+0:31:38.2 --> 0:31:42.6
+are just you know they're running it on some server somewhere and they forget about it and
+
+0:31:42.6 --> 0:31:48.3
+they don't update it and they don't pay attention to any um you know they they they try to reach
+
+0:31:48.3 --> 0:31:53.3
+out to as many node operators as possible telling them to upgrade originally it was like 1300 were
+
+0:31:53.3 --> 0:31:58.8
+too old uh and now it was only 800 when they actually they haven't actually even done the
+
+0:31:58.8 --> 0:32:06.5
+update yet they blacklisted them from their like semi-centralized name servers uh so like that
+
+0:32:06.5 --> 0:32:10.6
+that's always been a complaint that a lot of people have had with tor is that there are some
+
+0:32:10.6 --> 0:32:17.4
+aspects there that are are pretty centralized and you're kind of relying on tor to act in good faith
+
+0:32:17.4 --> 0:32:22.0
+but i just you know i i from a bitcoiners perspective i thought it was interesting
+
+0:32:22.0 --> 0:32:26.6
+uh in tech how they're handling this upgrade where they blacklist the old nodes that are
+
+0:32:26.6 --> 0:32:31.9
+going to be incompatible and then um hopefully that'll encourage some of those people to update
+
+0:32:31.9 --> 0:32:36.8
+and then in a month or so they're going to actually push the update that will
+
+0:32:36.8 --> 0:32:42.8
+um like hard code the you know that won't be compatible with the with the older with the
+
+0:32:42.8 --> 0:32:50.4
+older nodes anyway i mean around 87 percent of the nodes being updated up to date seems like a
+
+0:32:50.4 --> 0:32:54.6
+pretty pretty strong network no no i agree absolutely agree i think it's definitely you
+
+0:32:54.6 --> 0:33:00.0
+know overall it's positive news um and it's a good time to remind you guys that uh if you feel
+
+0:33:00.0 --> 0:33:05.1
+so inclined you should run a tor relay uh as long as it's a middle relay you shouldn't have any
+
+0:33:05.1 --> 0:33:12.2
+issues uh legally speaking uh the exit relays have a lot more issues uh because some countries
+
+0:33:12.2 --> 0:33:17.1
+will hold you liable for what comes out of your exit relay even though it wasn't your traffic
+
+0:33:17.1 --> 0:33:24.3
+so go run a tour relay guys uh it helps bitcoin and it helps it helps uh free speech around
+
+0:33:24.3 --> 0:33:31.6
+around the world do your part do your part um here's where we take a
+
+0:33:32.5 --> 0:33:38.8
+a negative turn in this week's episode um here's where we get to civil liberties and civil rights
+
+0:33:38.8 --> 0:33:43.1
+and the right to free speech and freedom of association and movement.
+
+0:33:43.4 --> 0:33:44.8
+We're going to start with Adobe.
+
+0:33:45.3 --> 0:33:49.6
+So Adobe and other software providers have cut off Venezuelan users
+
+0:33:49.6 --> 0:33:51.9
+from cloud services due to U.S. sanctions.
+
+0:33:52.2 --> 0:33:59.4
+So we see corporate America being forced by the long dick of the U.S. government
+
+0:33:59.4 --> 0:34:04.1
+to cut off Venezuelans from designing services,
+
+0:34:04.1 --> 0:34:06.5
+which is pretty ridiculous in my mind.
+
+0:34:06.7 --> 0:34:08.5
+Yeah, I mean, and this is particularly fucked up
+
+0:34:08.5 --> 0:34:13.0
+because Adobe and others don't offer offline physical versions
+
+0:34:13.0 --> 0:34:14.8
+of their software anymore, right?
+
+0:34:14.9 --> 0:34:17.7
+They pushed everyone into these subscription cloud models.
+
+0:34:18.8 --> 0:34:22.1
+And now we're seeing the negative effects of that
+
+0:34:22.1 --> 0:34:23.3
+because at the end of the day,
+
+0:34:23.4 --> 0:34:25.6
+the cloud is just someone else's computer
+
+0:34:25.6 --> 0:34:26.7
+and they can block you off.
+
+0:34:26.8 --> 0:34:30.1
+So now all these people, all these Venezuelans
+
+0:34:30.1 --> 0:34:33.4
+who have done nothing wrong are losing,
+
+0:34:33.7 --> 0:34:36.8
+you know, if their work isn't involved
+
+0:34:36.8 --> 0:34:38.2
+with using Adobe and stuff like that,
+
+0:34:38.2 --> 0:34:44.0
+all their saved work like they have to get it all off the platform within 20 uh by october 28th
+
+0:34:44.0 --> 0:34:52.4
+um so short warning and they don't really have good alternatives so um it's you know this sucks
+
+0:34:52.4 --> 0:34:57.6
+to see this is why this is why open source is important this is why distributed networks are
+
+0:34:57.6 --> 0:35:03.6
+important um because at any moment the these services can be turned off from you and uh
+
+0:35:03.6 --> 0:35:05.5
+That's not something we should be okay with.
+
+0:35:06.8 --> 0:35:13.7
+Yeah, and just throwing salt on the wound of the Venezuelan situation here.
+
+0:35:14.4 --> 0:35:20.9
+I would imagine that some of the smarter individuals within Venezuela
+
+0:35:20.9 --> 0:35:24.4
+that have held off or stayed in Venezuela
+
+0:35:24.4 --> 0:35:28.0
+in a hope to rebuild the country and stuff like that,
+
+0:35:28.1 --> 0:35:31.8
+a lot of them may be designers and workers
+
+0:35:31.8 --> 0:35:36.6
+that are working for people abroad using these softwares for their livelihood
+
+0:35:38.1 --> 0:35:43.7
+and just to have Adobe straight up cut off those people from the ability to make money
+
+0:35:43.7 --> 0:35:47.4
+given their current situation just seems like poor for it.
+
+0:35:47.5 --> 0:35:51.7
+But also we should probably note that Adobe, their hand was probably forced in this situation.
+
+0:35:51.9 --> 0:35:52.8
+There's nothing they can do.
+
+0:35:53.4 --> 0:35:54.9
+The government probably stepped in here.
+
+0:35:55.0 --> 0:35:56.4
+Yeah, it's U.S. sanctions.
+
+0:35:56.8 --> 0:35:57.4
+They had no choice.
+
+0:35:57.6 --> 0:35:58.3
+They're a U.S. company.
+
+0:35:59.8 --> 0:36:03.0
+The solution here, though, is that we shouldn't be in a situation
+
+0:36:03.0 --> 0:36:05.9
+where American companies have the ability to shut you out
+
+0:36:06.5 --> 0:36:09.8
+because they will inevitably, if there's a centralized authority,
+
+0:36:09.9 --> 0:36:12.2
+they will inevitably have to shut you out.
+
+0:36:13.6 --> 0:36:14.0
+Yes.
+
+0:36:14.7 --> 0:36:20.0
+Yes, this is becoming more and more apparent by the week
+
+0:36:21.2 --> 0:36:23.6
+as the world seems to be going crazy, dude.
+
+0:36:23.6 --> 0:36:29.9
+um so again the next topic is the the fact that multiple corporations this week have bent the knee
+
+0:36:29.9 --> 0:36:38.8
+uh to china let's just list off some names right now so vans espn nba uh blizzard was another um
+
+0:36:38.8 --> 0:36:46.5
+so you have four huge corporations there espn even went so far as to post like an image of china with
+
+0:36:46.5 --> 0:36:51.6
+the the south china sea uh dotted line like showing that that's their territory which is
+
+0:36:51.6 --> 0:36:56.9
+very controversial it's technically not their territory uh right now still supposed to be like
+
+0:36:56.9 --> 0:37:02.4
+international waters but you have all these u.s corporations the nba in particular is kicking
+
+0:37:02.4 --> 0:37:09.0
+people out of games for holding up signs that say google uger which is the the muslim minority that
+
+0:37:09.0 --> 0:37:15.5
+is being euthanized or excuse me it's being sent to concentration camps and some of them are being
+
+0:37:15.5 --> 0:37:20.1
+euthanized as well and sterilized and their organs are being sold to the highest bidder
+
+0:37:20.6 --> 0:37:22.4
+in countries like Saudi Arabia.
+
+0:37:23.6 --> 0:37:25.7
+And you have corporations like the NBA
+
+0:37:25.7 --> 0:37:29.2
+kicking American citizens out of stadiums
+
+0:37:29.2 --> 0:37:32.8
+for exercising the right to free speech
+
+0:37:32.8 --> 0:37:34.9
+to say, hey, we stand with Hong Kong.
+
+0:37:35.0 --> 0:37:35.6
+In America.
+
+0:37:35.9 --> 0:37:36.4
+We do not accept.
+
+0:37:36.7 --> 0:37:39.2
+Yes, in America, in Washington, D.C., in the capital.
+
+0:37:39.2 --> 0:37:40.0
+In Philly, too.
+
+0:37:40.6 --> 0:37:41.8
+Fucked up shit, man.
+
+0:37:43.1 --> 0:37:43.5
+Right?
+
+0:37:43.9 --> 0:37:47.3
+You said ESPN, but ESPN's parent company is Disney.
+
+0:37:47.3 --> 0:37:49.4
+It's important that people realize
+
+0:37:49.4 --> 0:37:50.8
+as Disney's involved here.
+
+0:37:51.8 --> 0:37:52.9
+That's very important.
+
+0:37:53.0 --> 0:37:53.7
+Disney's involved,
+
+0:37:53.9 --> 0:37:54.2
+and there's like,
+
+0:37:54.4 --> 0:37:55.8
+especially with the movies,
+
+0:37:55.9 --> 0:37:57.4
+Disney's so involved,
+
+0:37:57.5 --> 0:37:59.2
+and China's invested so much money
+
+0:37:59.2 --> 0:38:00.6
+in Disney and all these,
+
+0:38:01.6 --> 0:38:03.1
+in Hollywood, basically,
+
+0:38:03.2 --> 0:38:04.8
+that you cannot say bad things
+
+0:38:04.8 --> 0:38:06.0
+about China in movies anymore.
+
+0:38:06.2 --> 0:38:08.2
+It is blasphemous
+
+0:38:08.2 --> 0:38:10.8
+to the investors of Disney and Hollywood.
+
+0:38:10.8 --> 0:38:13.2
+In Disney's recent movie,
+
+0:38:13.4 --> 0:38:14.2
+Doctor Strange,
+
+0:38:14.5 --> 0:38:16.6
+there's a Tibetan monk in it,
+
+0:38:16.7 --> 0:38:19.0
+and they changed it into a white woman
+
+0:38:19.0 --> 0:38:27.3
+because china disapproved yeah so you american freaks out there listen up like we have a country
+
+0:38:27.3 --> 0:38:35.0
+it's basically infiltrated our or the corporate level of has infiltrated corporations excuse me
+
+0:38:35.0 --> 0:38:42.1
+within our country and now they are uh exerting their policy on these companies and making sure
+
+0:38:42.1 --> 0:38:48.4
+that these companies uh sort of fall in line with china's way of thinking which i think is is not
+
+0:38:49.2 --> 0:38:54.4
+not a good thing at all especially considering the human rights violations that china is
+
+0:38:55.4 --> 0:39:01.5
+egregiously uh guilty of did you see the south park episode i have not i've been waiting to
+
+0:39:01.5 --> 0:39:06.3
+watch it did you watch those guys fucking killed it as usual fucking right on point everyone should
+
+0:39:06.3 --> 0:39:11.2
+watch it uh they made it available free but and it's not behind like a subscription wall or
+
+0:39:11.2 --> 0:39:16.3
+anything it's they're not checking ip addresses so people in china can view it with vpn and whatnot
+
+0:39:16.3 --> 0:39:23.0
+which i i thought was pretty badass um look at the end of the day these companies are acting
+
+0:39:23.0 --> 0:39:30.0
+um from a profit motive as they should uh they're you know they're being greedy as is expected and
+
+0:39:30.0 --> 0:39:36.9
+they they want access to this huge market which is china's uh billion people um what is our
+
+0:39:36.9 --> 0:39:43.4
+solution here our solution here is is to be aware as consumers be aware as citizens um you should
+
+0:39:43.4 --> 0:39:47.8
+be boycotting their products you should be supporting free open source software you should
+
+0:39:47.8 --> 0:39:53.9
+be supporting distributed networks where this is impossible in the first place um and and yeah and
+
+0:39:53.9 --> 0:40:05.1
+let's let's make their let's let's make their influence uh less relevant well we'd love to say
+
+0:40:05.1 --> 0:40:11.9
+that right but these these companies disney vans blizzard the mba are like cornerstone companies
+
+0:40:11.9 --> 0:40:17.4
+in this country are people really going to stop going like but i don't know i don't know if boycott
+
+0:40:17.4 --> 0:40:22.6
+is going to happen i do think the uh the public is forcing the hand of these corporations to pick
+
+0:40:22.6 --> 0:40:28.4
+a side though so you have blizzard came out and they basically uh there was a player i believe
+
+0:40:28.4 --> 0:40:32.7
+on a live stream that held up a sign that said free hong kong or something like that immediately
+
+0:40:34.0 --> 0:40:40.0
+yeah and then they not only did they kick him out of the league uh and they confiscated all of his
+
+0:40:40.0 --> 0:40:45.6
+pay all of his prize winnings that he got this year but they fired the two guys who were giving
+
+0:40:45.6 --> 0:40:50.8
+the interview like the sportscasters who were giving the interview um and right now you know
+
+0:40:50.8 --> 0:40:57.0
+you don't fuck with gamers man blizzard has a huge fucking pr problem on their hand uh people
+
+0:40:57.0 --> 0:41:03.0
+are uninstalling the game people are protesting in all these different ways um so i mean i do
+
+0:41:03.0 --> 0:41:11.1
+think protest works uh i i as i i think we both support free markets you know so if you support
+
+0:41:11.1 --> 0:41:17.6
+free markets like regulation doesn't solve this is what i'm saying like a lot of people are saying
+
+0:41:17.6 --> 0:41:23.0
+you know let's stop these companies from from bending the knee to china through you know let's
+
+0:41:23.0 --> 0:41:28.1
+have politicians stop them and i i wholeheartedly disagree with that like i don't think regulation
+
+0:41:28.1 --> 0:41:36.6
+solves anything here i do as well yeah no no i think but i do think yeah public maybe i'll take
+
+0:41:36.6 --> 0:41:41.1
+that back maybe protests will work because you see uh specifically with blizzard their situation
+
+0:41:41.1 --> 0:41:48.0
+you had epic games the creators is that epic the creators of uh fortnite yeah yeah they came out
+
+0:41:48.0 --> 0:41:52.0
+we're like hey you guys can talk about whatever you want on our platform and so you have that
+
+0:41:52.0 --> 0:41:57.2
+sort of yeah all the competing ones did pretty much they all jumped on they done the chance to
+
+0:41:57.2 --> 0:42:04.4
+and that's why competition is important um i mean nba has a major fucking issue on their hands here
+
+0:42:04.4 --> 0:42:08.9
+because it seems like they're we're gonna hit a situation you know the season hasn't even started
+
+0:42:08.9 --> 0:42:14.7
+yet and it seems like we're gonna hit a situation here um where people are just every random nba
+
+0:42:14.7 --> 0:42:24.8
+game there's gonna be signs about it now and uh so it should be interesting the nba the nba has
+
+0:42:24.8 --> 0:42:33.6
+been making a huge push into China ever like since Yao Ming like AI is big over in china uh hardens big houston rockets in general is huge i'm talking about like old
+
+0:42:33.6 --> 0:42:38.8
+nba old nba players ago stefan marbury is like huge yeah like statues in china yeah he was like
+
+0:42:38.8 --> 0:42:44.3
+a nobody here and then he went there and he's fucking making bank yeah but apparently the
+
+0:42:44.3 --> 0:42:48.9
+chinese are just as angry at the nba as the americans are at the nba too because they feel
+
+0:42:48.9 --> 0:42:57.5
+like the nba is not being loyal to them uh where the hell was i going with this oh oh where i was
+
+0:42:57.5 --> 0:43:02.0
+going with this is so like if the chinese are mad at the nba as well and they pull out investments
+
+0:43:02.0 --> 0:43:07.3
+there's rumors that the salary cap in two years can be cut by like 15 so like all these huge
+
+0:43:07.3 --> 0:43:12.8
+contracts that are being signed right now with projections of revenue growth and salary cap
+
+0:43:12.8 --> 0:43:17.7
+rising over the next few years could be severely impacted by this this instance well i mean all
+
+0:43:17.7 --> 0:43:22.5
+their growth is in china right now they're even like this preseason they not only do they invite
+
+0:43:22.5 --> 0:43:28.2
+chinese teams to play in america that's what that philly game was that's what that dc game was but
+
+0:43:28.2 --> 0:43:35.1
+we have nba teams going to uh china to play um so it really couldn't have been worse timing for
+
+0:43:35.1 --> 0:43:43.5
+them in that respect and it should be interesting to watch it play out yeah so donald trump donnie
+
+0:43:43.5 --> 0:43:48.8
+It's meeting with the Chinese officials tomorrow for another round of trade talks.
+
+0:43:48.9 --> 0:43:49.7
+We'll see how that goes.
+
+0:43:49.9 --> 0:43:53.1
+I'm not holding my breath for world peace, but we'll see.
+
+0:43:55.2 --> 0:43:58.6
+So we talked about this, I think, two weeks ago,
+
+0:43:58.6 --> 0:44:02.9
+but the Hong Kong Free Press had their BitPay account blocked.
+
+0:44:03.8 --> 0:44:08.3
+And I think I mentioned there that BitPay was like the new PayPal
+
+0:44:08.3 --> 0:44:11.9
+in that every time they pull one of these shenanigans
+
+0:44:11.9 --> 0:44:16.3
+where they freeze people's funds or block people from using the platform,
+
+0:44:16.5 --> 0:44:17.6
+which in this case, this is what they did.
+
+0:44:17.7 --> 0:44:22.0
+They actually took their funds that they had already received as donations.
+
+0:44:22.1 --> 0:44:25.4
+It becomes an advertisement for Bitcoin and for BTC Pay.
+
+0:44:25.6 --> 0:44:28.4
+So Hong Kong Free Press has switched to BTC Pay.
+
+0:44:28.5 --> 0:44:34.9
+It's live now, self-hosted, and there's no centralized company there
+
+0:44:34.9 --> 0:44:37.4
+that can block them from receiving these Bitcoin donations.
+
+0:44:39.4 --> 0:44:46.4
+yeah shout out to the hong kong free press for a quick uh cucking of bit pay and getting on the
+
+0:44:46.4 --> 0:44:53.0
+right right team and downloading btc pay server again this is like you said the uh the slip up
+
+0:44:53.0 --> 0:44:58.4
+of the bit pays of the world the pay pals of the world just acutely highlights the need for bitcoin
+
+0:44:58.4 --> 0:44:59.9
+and the power of bitcoin
+
+0:45:00.1 --> 0:45:06.8
+Like I was saying earlier, we set up our BTC pay server six months ago, and we've just been receiving anonymous donations without a hitch.
+
+0:45:07.0 --> 0:45:07.8
+No problem.
+
+0:45:08.0 --> 0:45:11.7
+And I would also like to say, like, consider donating to Hong Kong Free Press.
+
+0:45:11.9 --> 0:45:12.5
+I have donated.
+
+0:45:13.9 --> 0:45:28.0
+Someone on Twitter mentioned that he donates using uh bottle pay uh BottlePay to, like, any journalist on the ground he sees who's recording and posting good video content from the protests, support protests over there.
+
+0:45:28.0 --> 0:45:32.8
+and also consider opening a channel to their to their node so they have liquidity we already did
+
+0:45:32.8 --> 0:45:39.7
+it with the tftc node and and you should consider doing it as well help out people we're all in
+
+0:45:39.7 --> 0:45:48.5
+this together decentralized finance defy defy defy i've said for a while the only thing that's
+
+0:45:48.5 --> 0:45:58.8
+defy in this space is bitcoin that's true i mean the ability to provide some random stranger on
+
+0:45:58.8 --> 0:46:03.6
+the internet with liquidity and the ability to send and receive sats sounds like decentralized
+
+0:46:03.6 --> 0:46:10.8
+finance to me i mean the key part of the defy acronym is that is an acronym the the key part
+
+0:46:10.8 --> 0:46:15.4
+of defy is the d you know you need the decentralization otherwise it's it's fucking
+
+0:46:15.4 --> 0:46:21.1
+just finance and uh you know i think bitcoin is could be more decentralized it's still not
+
+0:46:21.1 --> 0:46:27.4
+decentralized enough in my opinion but it's uh by far the most decentralized so there you go
+
+0:46:28.6 --> 0:46:38.6
+yes and we fight for we fight for decentralization because the world is going crazy and uh
+
+0:46:39.5 --> 0:46:47.4
+we have to fight against Orwellian despotic laws in the modern age,
+
+0:46:47.6 --> 0:46:49.8
+one of which is starting to unfold.
+
+0:46:49.8 --> 0:46:54.0
+You have the combination of state and corporations, again,
+
+0:46:54.2 --> 0:46:56.3
+this time with Amazon and police stations
+
+0:46:56.3 --> 0:46:58.2
+and their ring surveillance service.
+
+0:46:58.3 --> 0:47:01.4
+So we talked about that probably about a month ago now at this point,
+
+0:47:01.4 --> 0:47:05.6
+but it seems that 400 police departments have signed up for this.
+
+0:47:05.8 --> 0:47:06.9
+More than 400 now.
+
+0:47:07.4 --> 0:47:08.4
+More than 400.
+
+0:47:08.6 --> 0:47:14.9
+and so there is a petition on fight for the future is it a petition or just a letter it's
+
+0:47:14.9 --> 0:47:19.9
+an open letter to yeah local state and federal officials basically saying this is probably not
+
+0:47:19.9 --> 0:47:24.4
+a good idea yeah i mean they're basically creating these mini surveillance networks
+
+0:47:24.4 --> 0:47:32.1
+in residential neighborhoods powered by the ring doorbell cameras and the and because you have this
+
+0:47:32.1 --> 0:47:36.6
+partnership between amazon and the police departments amazon is basically shilling it
+
+0:47:36.6 --> 0:47:40.7
+to the police departments and they're like you can have this awesome surveillance network and it
+
+0:47:40.7 --> 0:47:45.3
+won't cost you that much and then the police departments are going out and basically advertising
+
+0:47:45.3 --> 0:47:51.6
+ring uh for the residents i mean for amazon to the residents uh saying i'll make your community
+
+0:47:51.6 --> 0:47:57.7
+safer and here's a discount code uh and you end up in this really sticky situation where
+
+0:47:57.7 --> 0:48:02.4
+residents that aren't doing it even though they're not forced to their neighbors look at them like
+
+0:48:02.4 --> 0:48:06.8
+why, you know, why don't you want our neighborhood to be safe? Why are you the pariah in the
+
+0:48:06.8 --> 0:48:12.6
+neighborhood? So we're slowly seeing the surveillance state creep forward, especially
+
+0:48:12.6 --> 0:48:19.9
+in situations here where our constitution, you know, might not allow this type of surveillance
+
+0:48:19.9 --> 0:48:24.1
+network to get rolled out very easily. But because it's a private company doing it, because it's
+
+0:48:24.1 --> 0:48:29.8
+technically private individuals installing the cameras, they're able to roll it out super quick.
+
+0:48:29.8 --> 0:48:41.2
+And as we've seen with these earlier stories that we covered today, is that these corporations, they're centralized actors, and at a switch, they can be flipped to work against the people.
+
+0:48:41.5 --> 0:48:43.3
+So we've got to be very concerned.
+
+0:48:43.5 --> 0:48:44.9
+Don't install these cameras.
+
+0:48:46.2 --> 0:48:47.4
+Exercise your rights.
+
+0:48:47.6 --> 0:48:50.9
+Tell your local politicians you want nothing to do with this fucking shit.
+
+0:48:51.3 --> 0:48:56.1
+And support organizations that are trying to fight this in courts and try and stop it.
+
+0:48:56.1 --> 0:49:11.0
+In addition to this, we also see the city of Miami today is voting on a 30-year contract for cameras, both regular cameras, license plate reader cameras, and flood sensors on all the light poles in Miami City.
+
+0:49:11.6 --> 0:49:16.5
+And they want to give this 30-year contract as a grant to a company for free.
+
+0:49:17.2 --> 0:49:22.6
+And that company, in return, gets full rights to all the data that they collect.
+
+0:49:23.7 --> 0:49:24.3
+What?
+
+0:49:24.3 --> 0:49:29.8
+Yeah, it's really, really fucked up, and it'll probably pass today uh, in Miami. Uh, in Miami.
+
+0:49:30.1 --> 0:49:36.7
+So just another thing to keep in mind here as corporations partner with our government
+
+0:49:36.7 --> 0:49:40.7
+to infringe on our rights and surveil us all the fucking time.
+
+0:49:44.1 --> 0:49:46.2
+Are you optimistic that we can get away from this?
+
+0:49:46.4 --> 0:49:47.1
+Is it inevitable?
+
+0:49:47.6 --> 0:49:51.5
+How many of your family members have rings or friends?
+
+0:49:51.5 --> 0:49:57.3
+like i know so many people that have the ring system really i guess yeah i guess i don't have
+
+0:49:57.3 --> 0:50:04.9
+i don't have many like friends my age who have like houses everyone you know there's a lot of
+
+0:50:04.9 --> 0:50:09.6
+people in apartments uh and i guess ring is more of something you would install in your house
+
+0:50:11.2 --> 0:50:17.8
+yeah yeah i guess philly i'm missing out living up in new york a lot of a lot of people our age
+
+0:50:17.8 --> 0:50:22.6
+in philly have already bought houses and yeah i know a ton of people that have them and it is
+
+0:50:22.6 --> 0:50:27.1
+convenient like you can see when people are walking up to your door and you can talk to them
+
+0:50:27.1 --> 0:50:32.4
+and say hey get the fuck away from my door you're not supposed to be here but uh as we've seen with
+
+0:50:33.3 --> 0:50:39.8
+not even just uh outward home surveillance systems more particularly with uh with baby
+
+0:50:39.8 --> 0:50:45.3
+monitors and stuff this stuff has been hacked many times before you have live streams of baby
+
+0:50:45.3 --> 0:50:53.4
+monitors available on the dark net um so these systems are inherently not secure it's been proven
+
+0:50:53.4 --> 0:50:58.9
+throughout time and then again couple that with the fact that all that data and information may
+
+0:50:58.9 --> 0:51:06.4
+be used against you in the future uh via the state is something to be aware of yeah i mean i
+
+0:51:07.4 --> 0:51:13.5
+it's it's not promising i don't want to i want to be like a i do want to be an optimist about this
+
+0:51:13.5 --> 0:51:22.9
+stuff um i i think through more education through uh this data being used against us and being used
+
+0:51:22.9 --> 0:51:27.5
+against people around the world that people will wake up and that we will have you know
+
+0:51:28.4 --> 0:51:35.1
+more options that are open and privacy preserving uh going forward so people can get some of these
+
+0:51:35.1 --> 0:51:41.5
+features at least um without completely destroying their privacy and their sovereignty
+
+0:51:45.6 --> 0:51:49.8
+i'm worried matt i'm worried this week in particular dude it just seems like everything's
+
+0:51:49.8 --> 0:51:55.9
+going fucking nuts right now feels like the shit is tearing at the seams are we just reading too
+
+0:51:55.9 --> 0:52:01.8
+much news are we just reading too much twitter should we walk away i uh i try and i try and
+
+0:52:01.8 --> 0:52:08.3
+you know at least with certain current events and stuff like that i try and take a step back
+
+0:52:08.3 --> 0:52:17.6
+because you know fear does sell uh and and bitcoin gives me hope so i right now i'm optimistic and
+
+0:52:17.6 --> 0:52:24.4
+you know we know so many smart people that care about this shit and that are passionate and i i
+
+0:52:24.4 --> 0:52:29.6
+have faith i mean because look we lose this fight we're fucked so you know you gotta you gotta fight
+
+0:52:29.6 --> 0:52:36.7
+and you gotta you gotta be hopeful what does the world look like if china surveillance states just
+
+0:52:37.9 --> 0:52:42.5
+exported to the whole world because that's the slow slippery slope that we're on right now like
+
+0:52:42.5 --> 0:52:50.3
+these ring these ring bells these amazon rings in the future could be used to to not allow you
+
+0:52:50.3 --> 0:52:54.9
+into a house party because your social credit score is pretty bad even known to uh to puke
+
+0:52:54.9 --> 0:53:00.4
+at a party in the past so this ring doorbell is going to let you in well that's pretty scary um
+
+0:53:00.4 --> 0:53:06.1
+when you go down that route i i mean like and you'll see stuff like uh i think marriott just
+
+0:53:06.1 --> 0:53:11.2
+fired an employee because he like liked a tweet that was the chinese government disagreed with
+
+0:53:11.2 --> 0:53:16.9
+um so you'll see like a lot of self-censorship you'll see people move into more private circles
+
+0:53:16.9 --> 0:53:22.9
+where they discuss things uh where they're afraid to talk in public uh you know public discourse
+
+0:53:22.9 --> 0:53:29.4
+will take a hit mass incarcerations even though we already have one of the i think we have the
+
+0:53:29.4 --> 0:53:34.4
+biggest prison population in the world that'll go up you know not good things and and this is why
+
+0:53:34.4 --> 0:53:40.3
+we bitcoin this is why you know we support free and open source software and yeah and it'll always
+
+0:53:40.3 --> 0:53:44.1
+be a fight you know i think there's a lot of progress is being made at the same exact time
+
+0:53:44.1 --> 0:53:50.0
+right so it's important to focus on the positives yes as you tweeted a couple hours ago there are
+
+0:53:50.0 --> 0:53:54.1
+few things more powerful than free speech and sound money that's what we're fighting for here
+
+0:53:54.1 --> 0:54:03.0
+freaks damn right um we're gonna end it on we're gonna end it on a happy note bitcoin 2020 last
+
+0:54:03.0 --> 0:54:07.6
+day last day to get 50 i think tomorrow's the last day and you only get it's a hundred dollars
+
+0:54:07.6 --> 0:54:14.6
+if you pay with 30 fiat and it's it's 50 if you pay with bitcoin get that 50 off fucking deal
+
+0:54:14.6 --> 0:54:19.3
+spend some step spend some sats and replenish and that's the way you should do it this isn't
+
+0:54:19.8 --> 0:54:25.0
+this is not an advertisement they didn't pay for this shit uh me and marty went last year we'll
+
+0:54:25.0 --> 0:54:30.4
+we will be there again this year uh they announced zabo is going to be nick nick is going to be a
+
+0:54:30.4 --> 0:54:35.2
+keynote speaker which is fucking huge um and i think they're going to be throwing like last
+
+0:54:35.2 --> 0:54:40.2
+conference was fantastic and i think they're going to be throwing a really great one this year
+
+0:54:40.2 --> 0:54:46.8
+probably better than the last one they're targeting 4 000 people um you know 50 is an absolute steal
+
+0:54:46.8 --> 0:54:54.2
+for a conference of this quality i hope to see more conferences offer uh accessible ticket prices
+
+0:54:54.2 --> 0:55:01.8
+like this going forward because i think we need more of that i agree i agree um so go check that
+
+0:55:01.8 --> 0:55:10.1
+out i don't have the website right in front of it's bitcoin 2020 bitcoin 2020 conference.com
+
+0:55:10.1 --> 0:55:16.1
+yep yep bitcoin 2020 conference.com if you want to go buy those tickets those are all the topics
+
+0:55:16.1 --> 0:55:19.8
+we have you have anything you want to rip on rip on riff on why can't i speak today what's going on
+
+0:55:19.8 --> 0:55:26.4
+we wanted to give a shout out to that guy who does bitcoin walking yes we do do you know thank
+
+0:55:26.4 --> 0:55:33.6
+you for reminding me yeah i have the like the forgotten topics list open right now what uh
+
+0:55:33.6 --> 0:55:39.4
+what else is on there um well i wanted to talk about taxi medallions and new york city rent regs
+
+0:55:39.4 --> 0:55:45.7
+uh just real quickly but let's give this guy a shout out yeah yeah before we do that i pulled
+
+0:55:45.7 --> 0:55:50.8
+up as uh so at bitcoin walking on twitter bruce stewart i thought he was i thought he was just
+
+0:55:50.8 --> 0:55:57.1
+some anon bot account trolling people but he's been taking selfies recently he's just a nice man
+
+0:55:57.1 --> 0:56:01.8
+who likes to take long walks and listen to bitcoin podcasts in australia so i want to give a shout
+
+0:56:01.8 --> 0:56:06.9
+out to bruce thank you for listening i hope we're good uh good walking companions with you i love it
+
+0:56:06.9 --> 0:56:13.4
+i love that our our podcasts are helping making people more healthy you know it's uh it's good
+
+0:56:13.4 --> 0:56:14.8
+He's not the first person who said that.
+
+0:56:15.6 --> 0:56:21.1
+He's not the first person who said Bitcoin podcast have increased his exercise.
+
+0:56:21.3 --> 0:56:22.1
+There's many people.
+
+0:56:22.3 --> 0:56:22.8
+Fuck yes.
+
+0:56:23.3 --> 0:56:26.9
+To all you freaks listening in the gym, cheers to you.
+
+0:56:28.0 --> 0:56:29.0
+Get one more rep out.
+
+0:56:29.1 --> 0:56:30.0
+You got one more rep in you.
+
+0:56:30.2 --> 0:56:30.6
+You got it.
+
+0:56:30.6 --> 0:56:31.3
+Don't be a little bitch.
+
+0:56:31.7 --> 0:56:36.5
+So when are we going to release the TFTC workout companion?
+
+0:56:36.9 --> 0:56:40.8
+Or are we just like yell Bitcoin memes and encouragement to them?
+
+0:56:43.3 --> 0:56:45.9
+uh when we when we completely sell out we'll get to that
+
+0:56:45.9 --> 0:56:52.1
+i do not look forward to it um so anyway i wanted to talk about taxi medallions and new
+
+0:56:52.1 --> 0:56:56.0
+york city rent regs i've been meaning to talk about it for a while and i keep forgetting
+
+0:56:57.7 --> 0:57:03.8
+both new york city buildings and new york city taxi medallions were considered top tier store
+
+0:57:03.8 --> 0:57:10.5
+value candidates um in the last few years uh with the medallions they were actually relying
+
+0:57:10.5 --> 0:57:16.4
+on the government enforced monopoly basically the new york city government said that there could
+
+0:57:16.4 --> 0:57:21.5
+only be so many yellow cabs on the road and you needed this taxi medallion to be one of them
+
+0:57:21.5 --> 0:57:27.3
+so they hit like an all-time high of like 1.1 million dollars right before uber came in
+
+0:57:27.9 --> 0:57:32.6
+and now they're they've just completely plummeted no one wants to buy them why the
+
+0:57:32.6 --> 0:57:36.5
+fuck would you buy them you could just drive for uber uh so now they're selling like in
+
+0:57:36.5 --> 0:57:42.4
+foreclosure auctions and shit like that for 120k um and then at the same time you have new york
+
+0:57:42.4 --> 0:57:49.2
+city real estate which is uh some of the most premier real estate in the world uh and is used
+
+0:57:49.2 --> 0:57:54.7
+as a store of value by by people worldwide whether they're americans whether they're new yorkers
+
+0:57:54.7 --> 0:57:58.3
+whether they're russians whether they're chinese all around the world people use new york city
+
+0:57:58.3 --> 0:58:05.7
+real estate um as a store of value uh they just passed two new laws uh that have completely
+
+0:58:05.7 --> 0:58:12.6
+destroyed the market here has slashed valuations and just liquidity has dried up because no one
+
+0:58:12.6 --> 0:58:17.9
+wants to buy and those two laws is one is the transfer tax an increase to the existing transfer
+
+0:58:17.9 --> 0:58:25.1
+tax so if you do sales over a million dollars that includes condos and buildings you get charged a
+
+0:58:25.1 --> 0:58:32.2
+higher tax rate so that you know obviously put a damper on sales and then they change the rent
+
+0:58:32.2 --> 0:58:38.3
+regulations. Uh, so they, they make it very hard for you to evict tenants. Uh, they make it very
+
+0:58:38.3 --> 0:58:42.5
+hard for you to raise rents. Uh, it makes it very hard for you to put improvements into your
+
+0:58:42.5 --> 0:58:48.3
+building and get an increased rent out of it. So the incentives are all fucked up and it creates
+
+0:58:48.3 --> 0:58:55.8
+this regulatory environment where people aren't sure, uh, what's going to be happening in a year,
+
+0:58:55.9 --> 0:59:00.0
+what's going to be happening in two years, you know, regardless of this whole macro landscape
+
+0:59:00.0 --> 0:59:03.0
+that seems like a complete clusterfuck in terms of the economy,
+
+0:59:03.3 --> 0:59:06.4
+they now have this additional uncertainty of the local regulations.
+
+0:59:06.8 --> 0:59:11.4
+And we see that on even a more extreme level in places like Hong Kong,
+
+0:59:11.5 --> 0:59:13.3
+where people have like $100 million buildings,
+
+0:59:14.3 --> 0:59:18.3
+that their valuations and the liquidity there just got slashed overnight
+
+0:59:18.3 --> 0:59:20.3
+as these protests continue.
+
+0:59:20.7 --> 0:59:24.1
+So it's just something to keep in mind here that, you know,
+
+0:59:24.2 --> 0:59:27.2
+when you rely on your government to protect your store of value,
+
+0:59:27.6 --> 0:59:29.3
+that shit can change in a heartbeat.
+
+0:59:29.8 --> 0:59:34.0
+And this is why Bitcoin is strictly superior as a store of value.
+
+0:59:35.7 --> 0:59:37.9
+Yeah, the government's never going to be able to tell you
+
+0:59:41.0 --> 0:59:42.9
+that you should do something with your Bitcoin.
+
+0:59:43.1 --> 0:59:44.4
+They'll never be able to take it from you.
+
+0:59:44.5 --> 0:59:46.4
+They can try to tell you to do something with it,
+
+0:59:46.5 --> 0:59:49.4
+but they'll never be able to change the protocol to such a way
+
+0:59:49.4 --> 0:59:52.4
+that bastardizes the assurances that you have today.
+
+0:59:53.0 --> 0:59:55.8
+Hopefully those assurances will be set in stone into perpetuity.
+
+0:59:57.7 --> 0:59:58.7
+That's a great rip, dude.
+
+0:59:59.5 --> 1:00:05.6
+Yeah, I've enjoyed it as usual, and I look forward to seeing you in person again soon.
+
+1:00:05.8 --> 1:00:06.5
+Good luck out there.
+
+1:00:06.7 --> 1:00:12.0
+I'm excited for your interview with Jared.
+
+1:00:13.3 --> 1:00:14.1
+Yes, Jared.
+
+1:00:14.5 --> 1:00:15.1
+Yeah, continue.
+
+1:00:15.4 --> 1:00:16.2
+Jared Dillian.
+
+1:00:16.4 --> 1:00:24.9
+Yeah, Jared Dillian taking a trip up to Myrtle Beach tonight to sit down and record with Jared Dillian,
+
+1:00:24.9 --> 1:00:27.7
+who's the author of the Daily Dirt Map,
+
+1:00:27.9 --> 1:00:31.0
+which is a financial markets and macro newsletter
+
+1:00:31.0 --> 1:00:33.4
+that goes out to a lot of traders and fund managers.
+
+1:00:34.4 --> 1:00:38.2
+Jared has been slowly but surely becoming more interested in Bitcoin
+
+1:00:38.2 --> 1:00:41.5
+and more recently he's been gone as far as to say
+
+1:00:41.5 --> 1:00:43.2
+that if you don't own Bitcoin, you're an idiot.
+
+1:00:43.4 --> 1:00:45.7
+I don't think he said that exactly, but basically paraphrasing that.
+
+1:00:46.4 --> 1:00:48.4
+So yeah, I'm going to go have a conversation with him tonight.
+
+1:00:48.7 --> 1:00:50.4
+Hopefully it'll be a good one.
+
+1:00:50.7 --> 1:00:52.8
+Yeah, I mean, his newsletter is fucking fantastic.
+
+1:00:52.8 --> 1:01:00.0
+uh and it's uh it's it's been an absolute pleasure watching him uh turn into a bitcoiner
+
+1:01:00.0 --> 1:01:04.0
+so i'm really excited to listen to the conversation i think it should be pretty insightful
+
+1:01:05.1 --> 1:01:09.6
+yeah i feel like he's a caterpillar in a cocoon right now and i'm gonna go have this conversation
+
+1:01:09.6 --> 1:01:17.1
+help him bloom into a beautiful butterfly and just just become a a shameless bitcoin uh chill
+
+1:01:17.1 --> 1:01:17.7
+I love it.
+
+1:01:17.8 --> 1:01:18.2
+I love it.
+
+1:01:19.7 --> 1:01:20.6
+All right, freaks.
+
+1:01:21.0 --> 1:01:22.0
+That's all we got this week.
+
+1:01:22.3 --> 1:01:27.0
+Shout out to our sponsors, Cash App, Unchained, BullBitcoin, Casa.
+
+1:01:27.2 --> 1:01:28.4
+Shout out to you, freaks, for listening.
+
+1:01:28.9 --> 1:01:30.7
+Special shout out to Bruce Stewart for walking.
+
+1:01:30.9 --> 1:01:31.4
+Keep it up, bro.
+
+1:01:31.7 --> 1:01:32.7
+Stay humble, stack sets.
+
+1:01:34.2 --> 1:01:35.0
+Peace and love, freaks.
+
+1:01:35.6 --> 1:01:35.9
+Take care.
