@@ -1,0 +1,4091 @@
+0:00:00.6 --> 0:00:04.6
+Well, hey there, freaks. It's your boy, Marty, here to introduce this week's sponsor. You
+
+0:00:04.6 --> 0:00:08.2
+already know all about them. This week's episode of Tales from the Crypt is brought to you
+
+0:00:08.2 --> 0:00:13.6
+by the Cash App, the number one app in the finance store, excuse me, in the finance section
+
+0:00:13.6 --> 0:00:18.9
+of the app store for the last two years. The first P2P payments app has let you freaks
+
+0:00:18.9 --> 0:00:25.2
+buy Bitcoin. And now they're also letting you withdraw and deposit Bitcoin on their
+
+0:00:25.2 --> 0:00:30.7
+app on top of that they're they're rolling out back 32 uh compatibility so if you're looking
+
+0:00:30.7 --> 0:00:37.6
+to send straight to wasabi or to another uh back 32 address uh you can do that it's starting to
+
+0:00:37.6 --> 0:00:42.7
+happen for for users i imagine it'll be rolled out for everybody eventually on top of that they
+
+0:00:42.7 --> 0:00:48.6
+have their boost program uh which allows you to customize a debit card uh when you load up your
+
+0:00:48.6 --> 0:00:54.7
+cash app your debit card is associated with cash back deals at merchants like whole foods any local
+
+0:00:54.7 --> 0:01:01.3
+coffee shop uh i believe i saw doordash on there uh popeyes is on there a bunch of others are
+
+0:01:01.3 --> 0:01:07.9
+always adding uh and of course you can always use that savings to stack sats uh and while you're
+
+0:01:07.9 --> 0:01:12.1
+stacking sats you should spread the word and tell your friends that have not downloaded cash app yet
+
+0:01:12.1 --> 0:01:17.9
+to use the promo code stacking sats and they'll get five dollars upon download then square is
+
+0:01:17.9 --> 0:01:23.1
+going to give five dollars to owls lacrosse a charity uh very near and dear to our heart here
+
+0:01:23.1 --> 0:01:29.8
+at tftc i hope you guys enjoy this episode of tales from the crypt with ben hunt from epsilon
+
+0:01:29.8 --> 0:01:35.5
+theory uh and james o'burn from chain code joined us temporarily or he was there the whole time but
+
+0:01:35.5 --> 0:01:40.2
+he hops on the recording temporarily uh after the hour mark this was a great conversation
+
+0:01:40.2 --> 0:01:48.3
+very humbling uh very thought-provoking and i think uh this is a very interesting one that
+
+0:01:48.3 --> 0:02:04.3
+you guys are gonna love so enjoy what is up freaks welcome back to tales from the crypt
+
+0:02:04.3 --> 0:02:08.2
+it's your boy marty bent coming from the most beautiful studio we've ever seen we're looking
+
+0:02:08.2 --> 0:02:14.3
+at downtown manhattan from midtown we're uh in chain code labs offices right now they're gracious
+
+0:02:14.3 --> 0:02:19.9
+enough to let me and my guest join them today in a conference room. I'm very excited for this
+
+0:02:19.9 --> 0:02:23.5
+conversation. Let's jump right into it. I'm sitting down with the creator of Epsilon Theory,
+
+0:02:23.6 --> 0:02:28.6
+a newsletter and site that views markets through the lens of game theory and history. I'd like to
+
+0:02:28.6 --> 0:02:32.8
+introduce you freaks to Ben Hunt. Ben, welcome to the podcast. Thank you, Marty. It's great to be
+
+0:02:32.8 --> 0:02:37.5
+here. It really is. Well, thank you for coming. I'm flattered that you would agree to come sit
+
+0:02:37.5 --> 0:02:42.1
+down with me. I'm flattered that you invited me. Are you kidding? This is super. This is super for
+
+0:02:42.1 --> 0:02:48.7
+me because uh as a writer um i i really admire your writing in particular it's uh you have an
+
+0:02:48.7 --> 0:02:53.9
+incredible way of drawing parallels between nature and markets and and other things as well thank you
+
+0:02:53.9 --> 0:02:59.1
+um and yeah so you've been talking more and more about bitcoin and cryptocurrency
+
+0:02:59.8 --> 0:03:05.1
+uh last few months in particular in my observation and uh just sort of want to jump into your
+
+0:03:05.1 --> 0:03:09.2
+thoughts on the space um i know we have an announcement to make at the end of the episode
+
+0:03:09.2 --> 0:03:13.3
+we'll talk about that as well but yeah so today the conversation i'm sort of
+
+0:03:13.7 --> 0:03:16.3
+looking to jump into is i want to map out the metagame with you
+
+0:03:16.3 --> 0:03:20.0
+sure talk about too clever by half are bitcoiners too clever by half who are
+
+0:03:20.0 --> 0:03:24.1
+the raccoons in the space and uh what is the battle we have against
+
+0:03:24.1 --> 0:03:28.2
+the state and can it be won just little stuff like that yeah little
+
+0:03:28.2 --> 0:03:30.7
+stuff fantastic well no thanks again for having
+
+0:03:30.7 --> 0:03:35.4
+me marty and you know i i've you know my i've done a lot of
+
+0:03:35.4 --> 0:03:42.2
+things in my, you know, a series of careers, right? My wife, kids, I can't keep a job, and I guess
+
+0:03:42.2 --> 0:03:52.4
+that's kind of true. You know, I started as a, you know, a professor of political science of all
+
+0:03:53.0 --> 0:04:01.4
+oxymorons, you know, way back in the day. And my passion, though, and so just step back a second,
+
+0:04:01.4 --> 0:04:08.5
+you know political science is this bastard child of history and economics right and so I was very
+
+0:04:08.5 --> 0:04:13.6
+much on what I call the science side of political science when I was in grad school and when I
+
+0:04:13.6 --> 0:04:21.8
+started teaching very much on that economics and econometric side of the great academic divide in
+
+0:04:21.8 --> 0:04:29.9
+that discipline and as I've gotten older I'm 55 now right just to date myself a little bit and
+
+0:04:29.9 --> 0:04:36.5
+And I've done different things in the actual world, started a couple of software companies,
+
+0:04:37.5 --> 0:04:46.2
+then got into the investing world, I've come to appreciate the history side of the equation
+
+0:04:46.2 --> 0:04:48.9
+that I started off with a long time ago.
+
+0:04:49.6 --> 0:04:57.4
+And it's that history side, particularly recent history and the history of science, the history
+
+0:04:57.4 --> 0:05:07.1
+of technology and the way that that is co-opted and, frankly, more often than not, used against
+
+0:05:07.1 --> 0:05:15.6
+us over, you know, really any period of time, you know, that's what has really gotten me
+
+0:05:15.6 --> 0:05:22.7
+interested in my latest career incarnation, you know, writing about markets and politics
+
+0:05:22.7 --> 0:05:28.0
+to really focus on, I'll call it the Bitcoin community,
+
+0:05:28.3 --> 0:05:38.7
+and whether it's the coding, the elegant code that's embedded in this flavor of cryptocurrency
+
+0:05:38.7 --> 0:05:41.9
+or the social movement around it.
+
+0:05:41.9 --> 0:05:56.3
+So I come at this both from a perspective of, and I don't mean to be, you know, this isn't supposed to be condescending, it's like kind of one of you, right?
+
+0:05:56.4 --> 0:05:58.2
+So I am a coder, right?
+
+0:05:58.3 --> 0:06:01.2
+And this was how I started my career.
+
+0:06:02.3 --> 0:06:04.5
+and I have
+
+0:06:05.5 --> 0:06:07.0
+lived through
+
+0:06:08.3 --> 0:06:11.6
+first hand experiences of seeing these
+
+0:06:11.6 --> 0:06:14.6
+both social movements and technology movements
+
+0:06:14.6 --> 0:06:16.8
+I'll say subverted
+
+0:06:16.8 --> 0:06:19.5
+and so what I'm
+
+0:06:21.7 --> 0:06:23.6
+writing about these topics
+
+0:06:23.6 --> 0:06:26.9
+why I'm so glad to be on your podcast
+
+0:06:26.9 --> 0:06:29.8
+is to get a chance to talk about this
+
+0:06:29.8 --> 0:06:48.3
+Not, again, to be condescending or to pat anybody on the head, but say in my experience, both lived experience and the jobs I've had, I think these are the pitfalls to watch for as this community moves forward.
+
+0:06:48.3 --> 0:06:53.2
+yes and it's um it's been incredible to see you dive deeper into it because
+
+0:06:53.2 --> 0:07:00.4
+specifically with your articles too clever by half in which you talk about uh your your property
+
+0:07:00.4 --> 0:07:08.4
+and it's set up with uh electric fence for your dogs and the coyotes are almost they're leaving
+
+0:07:08.4 --> 0:07:17.5
+their scat around the uh the borders and uh yeah yeah so look i'm i'm i i met my wife here in
+
+0:07:17.5 --> 0:07:23.5
+manhattan right and so i was i was teaching at nyu at the time uh and we were you know we had our
+
+0:07:23.5 --> 0:07:31.5
+first baby in a the studio apartment in the uh the the faculty ghetto down there at uh um you know
+
+0:07:31.5 --> 0:07:39.5
+the washington square village and it was it was literally for the three of us it was a 250 foot
+
+0:07:39.5 --> 0:07:47.8
+250 square foot studio right so my wife's from Texas I'm from Alabama that
+
+0:07:47.8 --> 0:07:53.1
+we're not we're not urban people by nature right so we started looking for
+
+0:07:53.1 --> 0:08:00.0
+ways to to to get out of the city right and we've got four kids now and and and
+
+0:08:00.0 --> 0:08:06.6
+we ended up really kind of out in the woods in in Fairfield County Connecticut
+
+0:08:06.6 --> 0:08:14.6
+And, look, I mean, when I say out in the woods, you know, it is Fairfield County, Connecticut, right?
+
+0:08:14.8 --> 0:08:21.6
+So, I mean, it's not the Jodes or, you know, when I talk about my farm, right, yeah.
+
+0:08:21.9 --> 0:08:29.7
+So, you know, if I have a bad day on the farm, meaning that I, you know, can't get my tractor running that day,
+
+0:08:29.7 --> 0:08:43.6
+I can drown my sorrows with an artisanal mezcal and an amuse-bouche at the local farm-to-plate cafe just down the street.
+
+0:08:43.7 --> 0:08:49.8
+So I don't want to overplay this, right, like that I'm working the fields here.
+
+0:08:50.2 --> 0:08:58.0
+But we have made a decision to try to move not to the suburbs, but I'll call it the exurbs, right?
+
+0:08:58.0 --> 0:09:07.6
+And where we can have animals that my daughters take care of, I take care of the bees and I drive the tractor, right?
+
+0:09:07.7 --> 0:09:08.7
+Those are my jobs.
+
+0:09:08.9 --> 0:09:18.3
+But all the other animals we have, the chickens, the sheep, the goats, the horses, that's all on my kids.
+
+0:09:18.3 --> 0:09:33.1
+And it really does allow us to, I'll say, instill these lessons that I think are so important as part of anyone's education.
+
+0:09:33.3 --> 0:09:37.3
+And part of my education was also learning about these animals.
+
+0:09:37.3 --> 0:09:44.5
+and in particular to the point of your the the article your the note you're you're referring to
+
+0:09:44.5 --> 0:09:51.7
+it was the the coyotes that live out in the woods around our farm and we do have this enormous
+
+0:09:53.4 --> 0:10:00.2
+electric fence you know the the invisible fence for our dogs it covers about five acres so it's
+
+0:10:00.2 --> 0:10:06.5
+it's the best life you can imagine for the dogs right but the the truth is is that domesticated
+
+0:10:06.5 --> 0:10:16.5
+dogs are nowhere near as smart as the the wild coyotes and so you know my my dogs I'm convinced
+
+0:10:16.5 --> 0:10:24.0
+don't even know that the coyotes are there the coyotes though they they know where the electric
+
+0:10:24.0 --> 0:10:32.5
+fence boundary is every bit as well as as my dogs do without having to have suffered any sort of
+
+0:10:32.5 --> 0:10:37.9
+shock or beeping noise or whatever the you know approach to the to the fence does for for the
+
+0:10:37.9 --> 0:10:43.9
+dogs they know it through smell they know it through behavior and for the coyotes is a constant
+
+0:10:43.9 --> 0:10:50.1
+game of of territorial aggression against the dogs again my dogs don't even know that this
+
+0:10:50.1 --> 0:10:55.4
+thing's going on right it's like pinky in the brain was the example i used in the note
+
+0:10:55.4 --> 0:11:02.0
+where the the coyotes are they want to rule the world right but but but you know my dogs they
+
+0:11:02.0 --> 0:11:05.3
+They're just, you know, they don't know anything going on.
+
+0:11:05.5 --> 0:11:08.8
+And you can tell that the coyotes know the demarcation line
+
+0:11:08.8 --> 0:11:13.2
+because occasionally they'll leave their scat just over the line, you know,
+
+0:11:13.3 --> 0:11:16.0
+as a provocation to the dogs.
+
+0:11:16.2 --> 0:11:17.3
+My dogs don't care.
+
+0:11:17.6 --> 0:11:18.3
+They don't care.
+
+0:11:18.5 --> 0:11:22.6
+And to me that illustrates so much of what you see about coyotes,
+
+0:11:22.6 --> 0:11:26.8
+which is that they are incredibly smart animals, right?
+
+0:11:26.8 --> 0:11:31.8
+And that's why I call, and I think of myself as a coyote, right?
+
+0:11:31.8 --> 0:11:36.2
+And so many of the people in this Bitcoin community are coyotes.
+
+0:11:36.4 --> 0:11:38.3
+They're smart, right?
+
+0:11:38.5 --> 0:11:50.2
+And if there's an immediate game to be played, like, okay, I'm going to do some territory game with this puppy dog over here, they're going to win.
+
+0:11:50.4 --> 0:11:51.3
+They're going to win.
+
+0:11:51.5 --> 0:11:58.2
+The problem for coyotes, though, is that they are often not seeing the larger game that they are immersed in.
+
+0:11:59.0 --> 0:12:05.5
+so what happens a lot in our community is that people will move out from the city out to the
+
+0:12:05.5 --> 0:12:11.5
+woods because they want to be close to nature but then when they and it's usually their you know
+
+0:12:11.5 --> 0:12:18.2
+small child and i i get this when they actually confront nature a coyote is walking you know
+
+0:12:18.2 --> 0:12:25.2
+along the the the outskirts of their of their property you know they freak out they freak out
+
+0:12:25.2 --> 0:12:33.8
+nature is something to be observed and something to be safe but when nature has you know red fangs
+
+0:12:33.8 --> 0:12:39.5
+and claws you know then that that's like no no that that's not what i meant by nature right so
+
+0:12:39.5 --> 0:12:46.6
+so what what what always happens in these these circumstances is that the homeowner will try to
+
+0:12:46.6 --> 0:12:54.7
+scare away the the coyote and the the prescribed course of action is to get an old coffee can
+
+0:12:54.7 --> 0:12:59.1
+and fill it with coins and shake it vigorously at the coyote.
+
+0:12:59.4 --> 0:13:00.7
+That'll scare it off, right?
+
+0:13:01.7 --> 0:13:04.2
+Nonsense, total nonsense, right?
+
+0:13:04.5 --> 0:13:07.5
+So the coyote, and we've had this experience,
+
+0:13:07.7 --> 0:13:09.0
+my wife had this experience.
+
+0:13:09.7 --> 0:13:13.0
+The coyote and the pack, and there'll be,
+
+0:13:13.1 --> 0:13:16.8
+I think this was a female, looked up at my wife,
+
+0:13:17.0 --> 0:13:21.9
+this weird biped with some clanking noise
+
+0:13:21.9 --> 0:13:23.7
+coming off the end of one of her paws,
+
+0:13:23.7 --> 0:13:25.3
+and looked up and said,
+
+0:13:25.7 --> 0:13:27.0
+are you, what, are you kidding?
+
+0:13:27.4 --> 0:13:30.2
+You know, that's, this is supposed to be a threat?
+
+0:13:30.4 --> 0:13:31.3
+Are you joking?
+
+0:13:31.7 --> 0:13:33.5
+And the Coyotes left,
+
+0:13:34.2 --> 0:13:36.5
+but not because they were scared, right?
+
+0:13:36.6 --> 0:13:38.9
+They won the game.
+
+0:13:39.1 --> 0:13:40.7
+They exercised their dominance.
+
+0:13:41.0 --> 0:13:44.2
+Basically, the Coyote basically stared down my wife
+
+0:13:44.2 --> 0:13:46.1
+and you could almost, you know,
+
+0:13:46.8 --> 0:13:50.2
+you know, SMFH, right?
+
+0:13:50.4 --> 0:13:52.0
+You know, just kind of sauntered off,
+
+0:13:52.0 --> 0:13:58.4
+saying you know i'm leaving because you bore me you know not because you're scaring me and
+
+0:13:59.4 --> 0:14:04.8
+the problem with that is is that the the human also realizes they lost that game
+
+0:14:04.8 --> 0:14:11.9
+of dominance and the next step is not to shake that coffee can full of coins but it's to call
+
+0:14:11.9 --> 0:14:17.6
+the animal control officer of the town and and i know the animal control officers of the towns
+
+0:14:17.6 --> 0:14:24.4
+around us and they're without exception they're really good people the last thing in the world
+
+0:14:24.4 --> 0:14:32.9
+they want to do is to to to kill a coyote but that's their job when the townspeople with their
+
+0:14:32.9 --> 0:14:39.7
+pitchforks and you know their domesticated visions of nature say nope the coyote's got to go
+
+0:14:39.7 --> 0:14:47.0
+and and that to me is i've seen that process play out
+
+0:14:49.3 --> 0:14:58.1
+you know twice in my lifetime now when it comes to what i'll call coyotes in the financial world
+
+0:14:58.1 --> 0:14:59.0
+what
+
+0:14:59.0 --> 0:15:00.4
+What examples in particular?
+
+0:15:00.6 --> 0:15:07.5
+Well, the best example is around mortgage-backed securities, right?
+
+0:15:07.6 --> 0:15:23.0
+So the proximate cause of the great financial crisis of 2008, early part of 2009, was the popping of a bubble in mortgage-backed securities.
+
+0:15:23.0 --> 0:15:35.0
+It was a $10 trillion asset class comprised of what are called non-agency mortgage-backed securities.
+
+0:15:35.3 --> 0:15:42.2
+So the agencies are Fannie Mae, right, but Fannie Mae is the big one,
+
+0:15:42.4 --> 0:15:47.9
+meaning that an agency mortgage is also called a conforming mortgage, right?
+
+0:15:47.9 --> 0:15:51.6
+So you get a loan from Fannie Mae.
+
+0:15:51.7 --> 0:15:53.2
+It's for a small amount.
+
+0:15:53.6 --> 0:15:57.1
+You've got very standardized requirements.
+
+0:15:57.1 --> 0:16:02.4
+You've got to put down 20% or get mortgage insurance if you put down less than that.
+
+0:16:02.5 --> 0:16:05.2
+But it's got very set rules to it.
+
+0:16:06.0 --> 0:16:13.0
+But what happened, the innovation that occurred in this country and then spread out to other countries,
+
+0:16:13.0 --> 0:16:18.7
+but, like, Ireland is a good example, but it's particularly found in the United States,
+
+0:16:19.4 --> 0:16:25.3
+was that banks realized, you know, maybe we can kind of lighten up the rules a little bit.
+
+0:16:26.1 --> 0:16:34.2
+So this got into the category of what we would call the alt-A loans, often called liar loans, right,
+
+0:16:34.3 --> 0:16:40.8
+which is basically, you know, just tell us how much money you make and what you qualify for.
+
+0:16:40.8 --> 0:16:53.8
+And the reason this worked, right, was the invention of a very clever piece of math, right, called the Gaussian copula.
+
+0:16:53.8 --> 0:17:12.8
+And it's used in portfolio construction, and it's basically used as the proof that you can slice up these pools of mortgages.
+
+0:17:12.8 --> 0:17:28.3
+And if you slice them up in the proper way, I'll describe that in a second, then the actual risk of failure in your slice of that pool of mortgages is actually pretty small, right?
+
+0:17:28.3 --> 0:17:43.7
+Or at least that we can price it effectively such that the return you get from owning a particular slice of that pool of mortgages reflects the fairly minimal risk that you're taking on.
+
+0:17:45.0 --> 0:17:48.6
+So this allowed then banks to do two things.
+
+0:17:48.8 --> 0:17:57.4
+One, it allowed them to lend out money to make mortgages that weren't conforming, that didn't have to go through Fannie Mae,
+
+0:17:57.4 --> 0:17:59.0
+that didn't have to go through the agencies.
+
+0:18:00.1 --> 0:18:02.3
+But then that's not enough, right?
+
+0:18:02.4 --> 0:18:04.4
+Because if a bank just makes the loan,
+
+0:18:04.4 --> 0:18:07.1
+then it's on the bank's balance sheet, right?
+
+0:18:07.2 --> 0:18:09.3
+What then the bank has to do
+
+0:18:09.3 --> 0:18:10.9
+is you have to pool them together
+
+0:18:10.9 --> 0:18:13.5
+and then sell those loans
+
+0:18:13.5 --> 0:18:16.9
+to the big institutional investors, right?
+
+0:18:17.1 --> 0:18:20.1
+And so that's what we mean by a mortgage-backed security.
+
+0:18:20.6 --> 0:18:24.9
+So the securitization of these loans
+
+0:18:25.5 --> 0:18:28.8
+became that $10 trillion asset class.
+
+0:18:29.0 --> 0:18:32.7
+And would you say particularly the tranching of the securities too?
+
+0:18:32.8 --> 0:18:39.4
+That's right, because you've got different buyers for these pool, these securities, right?
+
+0:18:39.4 --> 0:18:42.8
+You've got an insurance company, let's say, might want to have,
+
+0:18:42.8 --> 0:18:49.6
+oh, I want the safest possible tranche or cut of this, the AAA rated tranche of this.
+
+0:18:49.6 --> 0:18:56.9
+right um and i'm willing to take less of a you know coupon or interest rate for that but but i
+
+0:18:56.9 --> 0:19:02.8
+want the safest and other people have different risk appetites and the more risk you have the
+
+0:19:02.8 --> 0:19:09.5
+more uh interest it pays right yeah but but but here's the problem it goes back to that piece of
+
+0:19:09.5 --> 0:19:16.6
+math right the gaussian copula it wasn't that the math was wrong right the math is right the math is
+
+0:19:16.6 --> 0:19:24.3
+exactly right behaviorally though it was applied in a way that had one fundamental assumption
+
+0:19:24.3 --> 0:19:31.6
+and that fundamental assumption was that it was impossible to have a nationwide decline
+
+0:19:31.6 --> 0:19:38.2
+in home prices in the united states right now now that assumption you would never know it it's not
+
+0:19:38.2 --> 0:19:44.2
+like the all caps boilerplate that you get at the in small print at the bottom of a contract
+
+0:19:44.2 --> 0:20:13.7
+Right. It's embedded in the construction of the securities around this. And you have to speak the language of math, right, and have the experience of how it's being applied by the banks who are doing this to say, oh, wait, so this entire edifice, $10 trillion worth of stuff, is like, I like to call it like an inverted pyramid,
+
+0:20:13.7 --> 0:20:21.0
+an upside down pyramid where the point of the pyramid rests on this one assumption that you
+
+0:20:21.0 --> 0:20:27.2
+cannot have a nationwide decline in home prices and if that assumption is violated it all comes
+
+0:20:27.2 --> 0:20:33.2
+undone it all comes undone and that's exactly what happened that's exactly what happened how
+
+0:20:33.2 --> 0:20:36.8
+do you think why do you think that assumption slipped in there is just because the environment
+
+0:20:36.8 --> 0:20:44.6
+that the fed was that that assumption was there because that assumption was absolutely correct
+
+0:20:44.6 --> 0:20:50.6
+in the last 70 years right you you would have to go back to the great depression
+
+0:20:50.6 --> 0:20:57.6
+and even then even then is it's it's it's hard to really know because you we really didn't keep the
+
+0:20:57.6 --> 0:21:04.0
+sort of records right but since we started keeping records of this stuff really after world war ii
+
+0:21:04.0 --> 0:21:24.3
+And you see this throughout the investment world, that we believe that there are these permanent, essentially, laws of market behavior based not on a perfect knowledge of the history of finance, but based on, oh, we started measuring this stuff in the 1950s.
+
+0:21:24.3 --> 0:21:29.6
+So if it's been this way since the 1950s, then it must be true forever and ever, amen.
+
+0:21:30.3 --> 0:21:32.0
+So that's why it was there.
+
+0:21:32.0 --> 0:21:33.8
+It wasn't that, again, it was wrong.
+
+0:21:34.1 --> 0:21:43.2
+It was that it was this embedded belief simply because that's the way it's been for the last few decades.
+
+0:21:43.6 --> 0:21:50.6
+And, again, you see this happen all the time throughout the world of money, right,
+
+0:21:50.7 --> 0:21:59.4
+that we assume something is like a natural law of behavior only because we've measured it for some period of time.
+
+0:21:59.9 --> 0:22:03.1
+It's as if it doesn't exist or behavior didn't exist
+
+0:22:03.1 --> 0:22:05.4
+before you were able actually to measure it.
+
+0:22:05.8 --> 0:22:10.0
+And it's part of this, again, I'll call it the over-scientificization
+
+0:22:10.7 --> 0:22:18.2
+of investments that really took root after World War II in the 1950s.
+
+0:22:18.6 --> 0:22:21.4
+And it's the sort of thing that is now,
+
+0:22:22.1 --> 0:22:26.8
+it's become what I like to call the zeitgeist or the water in which we swim.
+
+0:22:26.8 --> 0:22:32.8
+we don't even know that we're doing it because it just it's it's it's what we've always known
+
+0:22:32.8 --> 0:22:38.7
+so it's it's imperceptible to us yeah no that's um a huge theme on this podcast in particular is
+
+0:22:38.7 --> 0:22:44.1
+the fact that we're born in potentially uh a historical time that will be looked back as an
+
+0:22:44.1 --> 0:22:50.8
+anomaly in monetary history in particular um and well but see here's here's what's not an anomaly
+
+0:22:50.8 --> 0:22:58.0
+here's what is constant and eternal and that is fear and greed right fear and greed are the
+
+0:22:58.0 --> 0:23:05.3
+eternal truths of anything to do with money right that and power right the the the state because
+
+0:23:05.3 --> 0:23:12.4
+because here's the here's the punch line of this story about the the financial market and the
+
+0:23:12.4 --> 0:23:20.3
+collapse of mortgage-backed securities in in 2008 and 2009 the punch line is that most of the coyotes
+
+0:23:20.3 --> 0:23:28.1
+i knew who were involved in that they got taken out and shot they got taken out and shot so bear
+
+0:23:28.1 --> 0:23:33.6
+stearns in particular bear stearns was the first one right so so so bear stearns which frankly
+
+0:23:33.6 --> 0:23:41.6
+you know what they were involved in the the i'll call it the the the fund side the investing side
+
+0:23:41.6 --> 0:23:47.3
+they they weren't really a mortgage originator what they weren't like wells fargo right so wells
+
+0:23:47.3 --> 0:23:53.6
+Fargo would make the loans, and then they would securitize them. They would turn them into these
+
+0:23:53.6 --> 0:23:59.2
+pools of mortgages, and they'd sell them off. Bear Stearns was involved in the selling back and
+
+0:23:59.2 --> 0:24:05.7
+forth, and they ran a couple of funds that invested in these things. But Bear Stearns was
+
+0:24:05.7 --> 0:24:15.0
+essentially an investment bank made up of coyotes. Smart guys, right? Any investment bank, and I'll
+
+0:24:15.0 --> 0:24:19.6
+talk about who what a raccoon is in a second any investment bank is going to have a few raccoons
+
+0:24:19.6 --> 0:24:25.5
+scattered around but but but but basically bear stearns was a group of coyotes kind of think of
+
+0:24:25.5 --> 0:24:35.2
+as like cowboys right and they got in the in in march of 2008 well april of 2008 late march early
+
+0:24:35.2 --> 0:24:43.0
+april of 2008 bear stearns was taken out into the street and shot in the head as an example for
+
+0:24:43.0 --> 0:24:51.2
+everyone uh the the the narrative at the time was that bear stearns was essentially a rogue actor
+
+0:24:51.2 --> 0:24:59.2
+that in the the phrase that the catchphrase after bear stearns was eliminated and you know sold for
+
+0:24:59.2 --> 0:25:04.9
+parts to to jp morgan literally sold for parts right so the the bear stearns office building
+
+0:25:04.9 --> 0:25:10.1
+which is like two blocks from us here right on the other side of grand central that was the crown
+
+0:25:10.1 --> 0:25:17.5
+jewel when when when J.P. Morgan when J.P. Morgan quote-unquote bought you know for a for a song
+
+0:25:17.5 --> 0:25:23.0
+Bear Stearns the building they bought which is now J.P. Morgan's main building right over here
+
+0:25:23.0 --> 0:25:29.4
+was worth far more than than than what you know Jamie Dimon and J.P. Morgan paid but the but the
+
+0:25:29.4 --> 0:25:34.8
+this it was they were they were the the sacrificial lamb right and and the mantra at the time was
+
+0:25:34.8 --> 0:25:40.7
+systemic risk is off the table. Of course, the systemic risk was there from the nationwide
+
+0:25:40.7 --> 0:25:46.8
+decline in home prices, from the puncturing of this bubble, the collapse of that upside
+
+0:25:46.8 --> 0:25:53.8
+down $10 trillion pyramid. But the effort is always made to do a few show trials and
+
+0:25:53.8 --> 0:26:00.5
+executions of clever coyotes. And that's the first step in government trying to get
+
+0:26:00.5 --> 0:26:02.3
+control over
+
+0:26:02.3 --> 0:26:04.6
+a technology, in this case
+
+0:26:04.6 --> 0:26:06.4
+Gaussian copulas and
+
+0:26:06.4 --> 0:26:08.0
+mortgage-backed securitization,
+
+0:26:08.2 --> 0:26:09.6
+that threatens to
+
+0:26:11.0 --> 0:26:12.3
+not dismantle,
+
+0:26:12.4 --> 0:26:14.4
+but threatens the stability
+
+0:26:14.4 --> 0:26:15.7
+of a political order,
+
+0:26:16.0 --> 0:26:17.9
+as the Great Recession clearly did.
+
+0:26:19.0 --> 0:26:20.5
+Later they had to have more
+
+0:26:20.5 --> 0:26:22.6
+coyotes taken out in the street
+
+0:26:22.6 --> 0:26:24.3
+and shot, so you had to have Lehman taken
+
+0:26:24.3 --> 0:26:25.3
+out in the street and shot.
+
+0:26:26.2 --> 0:26:28.2
+Believe me, there were
+
+0:26:28.2 --> 0:26:30.4
+again, raccoons
+
+0:26:30.4 --> 0:26:32.2
+people who are not
+
+0:26:33.6 --> 0:26:34.5
+I would say
+
+0:26:34.5 --> 0:26:36.5
+well meaning like most coyotes
+
+0:26:36.5 --> 0:26:38.5
+are but we're
+
+0:26:38.5 --> 0:26:40.4
+really just and we could talk
+
+0:26:40.4 --> 0:26:42.4
+about some of those people right particularly
+
+0:26:42.4 --> 0:26:44.1
+at the helm of Lehman
+
+0:26:44.1 --> 0:26:46.3
+but the
+
+0:26:46.3 --> 0:26:48.5
+crushing of Lehman Brothers
+
+0:26:48.5 --> 0:26:50.4
+and then the bailing out of other
+
+0:26:50.4 --> 0:26:50.9
+firms
+
+0:26:52.2 --> 0:26:54.6
+like Goldman Sachs like Morgan Stanley
+
+0:26:54.6 --> 0:26:56.3
+it's all part
+
+0:26:56.3 --> 0:26:58.5
+and process of both the
+
+0:26:59.6 --> 0:27:05.8
+co-opting of coyotes it's all part of coyote control you've got to take some out in the
+
+0:27:05.8 --> 0:27:11.5
+street and shoot them in the head you've got to relocate others you've got to domesticate others
+
+0:27:11.5 --> 0:27:19.0
+into puppy dogs right but but that is what happens and and if you are one of those coyotes who
+
+0:27:20.1 --> 0:27:26.6
+as most coyotes are where we're independent where we we want to do our own thing you're likely to
+
+0:27:26.6 --> 0:27:34.1
+get shot in the head and you won't see it coming but it'll happen and the the survivors and this
+
+0:27:34.1 --> 0:27:40.0
+is true for for so many of the i call it the the hooksters and the con men around mortgage-backed
+
+0:27:40.0 --> 0:27:46.0
+securities people i call raccoons another farm animal you know i respect the coyotes i can't
+
+0:27:46.0 --> 0:27:54.4
+stand raccoons the raccoons are not shot in the head by the government right the the state really
+
+0:27:54.4 --> 0:28:00.3
+doesn't care about raccoons because they're not that clever right right what the state cares about
+
+0:28:00.3 --> 0:28:10.7
+is coyote control uh and and the they honest to god i think intentionally allow a number of raccoons
+
+0:28:10.7 --> 0:28:18.5
+to to to to stick around right right so they don't they don't really care about that you saw that in
+
+0:28:18.5 --> 0:28:24.1
+in the the mortgage-backed security collapse honest to god you see some of the same raccoons
+
+0:28:25.5 --> 0:28:30.1
+who were hawking mortgage funds
+
+0:28:30.1 --> 0:28:31.8
+and then come back,
+
+0:28:32.5 --> 0:28:35.4
+who were there trying to take people's money
+
+0:28:35.4 --> 0:28:37.2
+around mortgage-backed securities,
+
+0:28:37.4 --> 0:28:39.2
+they're here in the crypto world too.
+
+0:28:39.8 --> 0:28:41.6
+It's the same guys.
+
+0:28:41.8 --> 0:28:43.0
+And yes, they're always guys.
+
+0:28:43.2 --> 0:28:45.1
+I have a couple on the top of my mind
+
+0:28:45.1 --> 0:28:46.0
+that I'm thinking of right now.
+
+0:28:46.2 --> 0:28:48.9
+Yeah, and it's so important, I think,
+
+0:28:49.0 --> 0:28:53.5
+for any community like the Bitcoin,
+
+0:28:53.5 --> 0:29:01.1
+in the crypto community to to to recognize that there there are raccoons so and to you know to
+
+0:29:01.1 --> 0:29:08.8
+speak out yeah so i'm not uh sure how abreast you are of the the the intricacies of so you have like
+
+0:29:08.8 --> 0:29:15.1
+the overarching overarching quote-unquote crypto landscape and then uh i would say let's just
+
+0:29:15.1 --> 0:29:19.8
+de-alienate and bifurcate by two you have uh quote-unquote crypto and then you have bitcoiners
+
+0:29:19.8 --> 0:29:24.0
+i would argue is that you say that's fair there's probably some room in between too but bitcoiners
+
+0:29:24.0 --> 0:29:29.9
+i would say are recognize this crypto funds in particular is something that um don't make sense
+
+0:29:29.9 --> 0:29:34.9
+to me you have a perverse incentive to do thing invest in things like icos and things that may
+
+0:29:34.9 --> 0:29:41.4
+not have value at the end of the day and it it is um there is definitely a divide in the overarching
+
+0:29:41.4 --> 0:29:48.0
+community that sort of separates it into bitcoin versus crypto so this is a good topic for conversation because like i said of conversation
+
+0:29:48.0 --> 0:29:57.1
+So I want to push back on that a little bit, because I'll say from my perspective, from not being in the, you know, the internal
+
+0:29:57.9 --> 0:30:07.1
+wars in in the community when when i when i look at it from a a and i am a sympathetic outsider
+
+0:30:07.1 --> 0:30:11.7
+right i am sympathetic to what i would characterize as the positive energy
+
+0:30:12.7 --> 0:30:21.0
+i'm sympathetic of of the of the larger crypto community i i am sympathetic to coyotes right
+
+0:30:21.0 --> 0:30:22.1
+Very, very sympathetic.
+
+0:30:22.5 --> 0:30:24.1
+I despise raccoons.
+
+0:30:25.2 --> 0:30:30.3
+And my feeling about crypto and Bitcoin
+
+0:30:30.3 --> 0:30:35.4
+has been colored by the fact that as an outsider,
+
+0:30:36.4 --> 0:30:44.9
+I see the raccoons who have glommed on to Bitcoin.
+
+0:30:45.3 --> 0:30:48.5
+I hear you on the whole ICO thing.
+
+0:30:48.5 --> 0:31:01.2
+And this gets actually at the underlying thread of my concern is too weak of a word.
+
+0:31:02.5 --> 0:31:04.1
+Anyway, let me back up one more second.
+
+0:31:04.2 --> 0:31:05.6
+So I'm a big comic book fan.
+
+0:31:06.2 --> 0:31:15.5
+And one of my favorite characters is one of the Inhumans.
+
+0:31:15.5 --> 0:31:21.7
+right so this is you know black bolt and you know medusa and they've been around for forever and
+
+0:31:21.7 --> 0:31:28.6
+they were kind of in the uh really in the link with the fantastic four uh that that's where the
+
+0:31:28.6 --> 0:31:34.6
+inhumans you first saw them and and the like but there there is one of the inhumans so the inhumans
+
+0:31:34.6 --> 0:31:41.2
+are that they they're exposed to this chemical and you've got this this you know gene that when
+
+0:31:41.2 --> 0:31:48.1
+you're exposed to this chemical gas it releases some power right so so so every each member of
+
+0:31:48.1 --> 0:31:55.5
+the inhumans has a power and they can be weird powers you know or they can be a single you know
+
+0:31:55.5 --> 0:32:05.2
+amazing power right so the inhuman that i always uh i think it's the most powerful and and and i
+
+0:32:05.2 --> 0:32:12.2
+always had the most interest in was uh his name was karnak right so so so karnak's power is to
+
+0:32:12.2 --> 0:32:17.9
+see the flaw in all things right that's his that's his great that's his superpower what's his
+
+0:32:17.9 --> 0:32:23.5
+superpower he can see the flaw in all things and and and i will tell you that that i think
+
+0:32:23.5 --> 0:32:32.3
+the flaw in bitcoin and i've been out there talking about this is is is the same flaw
+
+0:32:32.3 --> 0:32:36.9
+that you see with coin offerings
+
+0:32:36.9 --> 0:32:40.1
+and altcoins and the like.
+
+0:32:40.8 --> 0:32:45.3
+It is the contesting with the state
+
+0:32:45.3 --> 0:32:47.5
+for control over money.
+
+0:32:48.1 --> 0:32:54.5
+I know why it's there.
+
+0:32:54.7 --> 0:32:56.9
+Because here's the other thing about coyotes.
+
+0:32:57.2 --> 0:32:58.1
+We're smart.
+
+0:32:58.6 --> 0:33:00.6
+We're problem solvers.
+
+0:33:00.6 --> 0:33:03.0
+we're game players
+
+0:33:03.0 --> 0:33:05.0
+we're also all
+
+0:33:05.0 --> 0:33:06.9
+a little on the make
+
+0:33:06.9 --> 0:33:08.6
+we are
+
+0:33:08.6 --> 0:33:10.2
+I want to make money
+
+0:33:10.2 --> 0:33:13.2
+I don't mind saying anyone that
+
+0:33:13.2 --> 0:33:15.3
+and every coyote
+
+0:33:15.3 --> 0:33:17.2
+I've ever met has that same feeling
+
+0:33:17.2 --> 0:33:18.6
+so I get it
+
+0:33:18.6 --> 0:33:20.2
+you've got this clever
+
+0:33:20.2 --> 0:33:23.5
+and again I'm not being disparaging when I say clever
+
+0:33:23.5 --> 0:33:25.2
+to me this is high praise
+
+0:33:25.2 --> 0:33:27.2
+I call bitcoin art
+
+0:33:27.2 --> 0:33:28.7
+it's
+
+0:33:28.7 --> 0:33:35.8
+it's it's it's elegant art i would agree and and and here is the opportunity oh you know it's not
+
+0:33:35.8 --> 0:33:46.4
+just cool it can be money and i can make money with it right and and when you start dealing in
+
+0:33:46.4 --> 0:33:55.1
+the business of money right you are going to a attract every raccoon in a thousand mile radius
+
+0:33:55.1 --> 0:33:58.7
+They are going to come running at you, right?
+
+0:33:58.9 --> 0:34:04.6
+And you're also going to attract the state, the government.
+
+0:34:05.9 --> 0:34:13.4
+And the wheels of government grind slow, but they grind exceedingly well.
+
+0:34:14.0 --> 0:34:22.6
+There may not be as many clever coyotes in government, but they will outlast you, right?
+
+0:34:22.6 --> 0:34:24.7
+They are the animal control officer.
+
+0:34:25.4 --> 0:34:34.8
+And so I hear you on the divide between Bitcoin and other coins.
+
+0:34:35.1 --> 0:34:35.8
+I hear you.
+
+0:34:38.2 --> 0:34:48.6
+But from an outsider, I see enormous cleverness in some of the alternative coins and the problems they are trying to solve.
+
+0:34:50.2 --> 0:34:57.4
+and they share with bitcoin i think the fatal flaw that they are expressing these clever solutions
+
+0:34:57.4 --> 0:35:06.5
+in the form of money so you so you think bitcoiners almost abrupt confrontation with the state and
+
+0:35:06.5 --> 0:35:13.1
+its control over money is our the biggest flaw of the system um and what so what would it like
+
+0:35:13.1 --> 0:35:19.5
+an alternative be to uh attacking this problem this way because a big quote that goes around
+
+0:35:19.5 --> 0:35:24.4
+the bitcoiner circles is hayeks we're never going to fix money until we find a sly roundabout way
+
+0:35:24.4 --> 0:35:29.3
+to take it from the hands of the government and bitcoiners would be uh i'm a strong believer in
+
+0:35:29.3 --> 0:35:36.6
+that bitcoin is the first opportunity that we see in a while to do that and um if done correctly
+
+0:35:36.6 --> 0:35:39.0
+could be done successfully as well.
+
+0:35:39.4 --> 0:35:45.6
+Well, I would say that there are,
+
+0:35:45.9 --> 0:35:48.6
+first, I'll back up a second, right?
+
+0:35:48.8 --> 0:35:52.3
+So when I say that I am sympathetic
+
+0:35:53.0 --> 0:36:00.0
+to the goals of self-sovereignty and autonomy,
+
+0:36:00.4 --> 0:36:03.1
+particularly an autonomy of mind,
+
+0:36:03.9 --> 0:36:07.1
+Saying I'm sympathetic to that doesn't do it justice, right?
+
+0:36:07.2 --> 0:36:08.5
+That is what I'm all about.
+
+0:36:08.8 --> 0:36:09.9
+It's visceral in you.
+
+0:36:10.6 --> 0:36:11.7
+That's right, right?
+
+0:36:12.1 --> 0:36:21.5
+But I do want to focus on that notion of an autonomy of mind, right, of my identity, right?
+
+0:36:21.6 --> 0:36:31.9
+Now, is money and the medium of exchange for my commercial transactions in the world, is that part of my identity?
+
+0:36:31.9 --> 0:36:44.1
+identity sure sure it is it's it's not a big part of my identity though right it's really not when
+
+0:36:44.1 --> 0:36:52.9
+when i when i think about what my my my autonomy of mind means it is my independence to think what
+
+0:36:52.9 --> 0:37:00.9
+i want to think to say what i want to say to say it to who i want to say it to uh to not to not just
+
+0:37:00.9 --> 0:37:08.0
+to be censored directly and i and i love the fact that that that that bitcoin is a censorship
+
+0:37:08.0 --> 0:37:17.3
+resistant technology right and it is frankly my my biggest gripe not in gripe is too weak a word
+
+0:37:18.1 --> 0:37:26.5
+it's it's it's the the trojan horse that that that libra and and and its kin you know provide
+
+0:37:26.5 --> 0:37:28.2
+They're not censorship resistant.
+
+0:37:28.2 --> 0:37:30.8
+They are censorship embracing, right?
+
+0:37:31.4 --> 0:37:38.4
+To me, this is a means of, again, the state co-opting the clever coyotes, right?
+
+0:37:38.7 --> 0:37:40.5
+But hear me out on this.
+
+0:37:40.6 --> 0:37:48.5
+I think that when I think about what are the important problems of distributed trust to solve,
+
+0:37:48.7 --> 0:37:56.5
+because those are the, if there's a common thread amongst the problems that Bitcoin and all kinds are trying to solve,
+
+0:37:56.5 --> 0:37:59.5
+solve are problems of distributed trust, right?
+
+0:38:01.2 --> 0:38:06.6
+There are so many problems of distributed trust that I want to solve that have nothing
+
+0:38:06.6 --> 0:38:14.1
+to do with money, right, that have to do with taking back my data, right, from everything
+
+0:38:14.1 --> 0:38:19.9
+from where I travel, right, who I speak to, you know, what I speak about.
+
+0:38:19.9 --> 0:38:38.1
+Because right now we're in a world where it's not just the censorship of the corporations or the state, it's the self-censorship that I find to be the most pernicious and widespread aspect.
+
+0:38:38.1 --> 0:38:55.3
+We censor ourselves because in the same way we talked about how we can't imagine a world where we're not measuring something and that that's the end all and be all of what we see in financial world, it's the same way in our individual world.
+
+0:38:55.3 --> 0:39:17.7
+We can't imagine a world, right, where we don't cheer, where the zeitgeist is not for what I like to call kind of yay capitalism, right, or, you know, well, of course we have, you know, thousands of soldiers in Afghanistan, right?
+
+0:39:17.7 --> 0:39:19.5
+You know, when have we not had that, right?
+
+0:39:19.6 --> 0:39:22.9
+It's just, we take this as, again,
+
+0:39:22.9 --> 0:39:24.5
+the water in which we swim,
+
+0:39:25.2 --> 0:39:30.1
+and I want to use these distributed
+
+0:39:30.1 --> 0:39:32.3
+trust-solving technologies
+
+0:39:32.3 --> 0:39:40.1
+to find a way to weave together humans
+
+0:39:40.1 --> 0:39:42.0
+in what I like to call packs
+
+0:39:42.0 --> 0:39:45.3
+so that we can have these conversations
+
+0:39:45.3 --> 0:39:48.3
+so that we don't self-censor ourselves.
+
+0:39:50.4 --> 0:39:55.2
+When I think about what is possible in this world,
+
+0:39:55.7 --> 0:40:00.5
+because I am still a believer in the small L liberal virtues
+
+0:40:00.5 --> 0:40:05.1
+of freedom and liberty, right?
+
+0:40:05.1 --> 0:40:07.5
+And the freedom to express ourselves and create these things.
+
+0:40:07.7 --> 0:40:13.0
+When I see what's possible in these grassroots, uncensored,
+
+0:40:13.0 --> 0:40:18.5
+and un-self-censored movements like maker fairs, right?
+
+0:40:18.7 --> 0:40:21.6
+Where you get kids and you know, anyone kind of anyone coming out there
+
+0:40:21.6 --> 0:40:23.3
+and just building shit, right?
+
+0:40:24.5 --> 0:40:29.6
+That, right, that's the engine for a healthy society.
+
+0:40:30.0 --> 0:40:34.3
+And that's where I want to see these technologies applied
+
+0:40:34.3 --> 0:40:40.1
+rather than on the creation of money.
+
+0:40:41.8 --> 0:40:46.8
+what uh so i would argue that money would be the first thing that you need to be distributed
+
+0:40:46.8 --> 0:40:53.4
+if you're going to so if you're talking like a course of action to get um to the future that
+
+0:40:53.4 --> 0:40:57.5
+you're describing where you're distributed you're holding your own data and actually all this stuff
+
+0:40:57.5 --> 0:41:02.8
+going on in parallel like uh people are working on private data servers that you control and stuff
+
+0:41:02.8 --> 0:41:09.0
+like that and can uh basically release data on your behalf or when you when you please and they're
+
+0:41:09.0 --> 0:41:12.5
+not pulling it from you it's a push system like bitcoin you're pushing your data out it's not
+
+0:41:12.5 --> 0:41:18.7
+being pulled from you um but i like and a lot of bitcoiners would argue too you need to take
+
+0:41:18.7 --> 0:41:25.8
+control of money to to help almost defund the the expansion of these let's focus on surveillance tech
+
+0:41:25.8 --> 0:41:32.6
+and then yeah um and so that's a big so so what all coyotes tell themselves is that they can do
+
+0:41:32.6 --> 0:41:42.1
+well by doing good okay right so so and this isn't just for bitcoin right everywhere i go in
+
+0:41:43.0 --> 0:41:52.0
+finance and investing the the the and it's not necessarily a lie right but it's not the whole
+
+0:41:52.0 --> 0:41:59.0
+truth right we we tell ourselves oh yeah this is going to be accomplishing this good thing and
+
+0:41:59.6 --> 0:42:03.7
+And look, as an extra bonus, there's a pot of gold here for me.
+
+0:42:04.1 --> 0:42:06.5
+I'm going to do well by doing good.
+
+0:42:08.7 --> 0:42:16.1
+And the big good that I hear, and again, don't just sympathize with,
+
+0:42:16.4 --> 0:42:22.5
+I believe in the positive energy of this community is the notion of,
+
+0:42:22.5 --> 0:42:31.4
+of, I'll call it, resistance against the seeping control
+
+0:42:32.2 --> 0:42:35.5
+over our, not just our transactions,
+
+0:42:35.7 --> 0:42:37.8
+but literally our minds, right,
+
+0:42:37.9 --> 0:42:41.0
+that governments and corporations have.
+
+0:42:42.1 --> 0:42:43.7
+I get that, right?
+
+0:42:44.1 --> 0:42:47.1
+And I think that there is possible to have a revolution.
+
+0:42:48.4 --> 0:42:51.3
+But let me give you the story.
+
+0:42:51.4 --> 0:42:52.3
+It's my favorite story.
+
+0:42:52.5 --> 0:43:00.0
+about about revolution and and i say this it's it's a bible story and i'm telling you this i'm
+
+0:43:00.0 --> 0:43:06.3
+not religious at all not at all right um bible's still a good book i'm just not i'm just not but
+
+0:43:06.3 --> 0:43:13.0
+but you want to read about resistance right so so so so read the new testament right so that that
+
+0:43:13.0 --> 0:43:21.9
+is a book of resistance right and and so this revolutionary this guy you know jesus christ
+
+0:43:21.9 --> 0:43:29.8
+right he was there and and the and the narrative was okay he's he's going to overthrow the king
+
+0:43:30.6 --> 0:43:37.0
+right so so he's there to to do the revolution and and so you know these
+
+0:43:38.2 --> 0:43:45.0
+i don't know the counterpart of this would be be to be today right but but the the these bankers
+
+0:43:45.0 --> 0:43:50.2
+come to him the pharisees come to him and and they say they basically asked jesus a question about
+
+0:43:50.2 --> 0:43:56.1
+about taxes right they they hand him a gold coin and say hey you know i i hear you're gonna you
+
+0:43:56.1 --> 0:44:00.4
+know overthrow the government you know what what should we do about you know maybe we just shouldn't
+
+0:44:00.4 --> 0:44:08.3
+pay our taxes right and and so jesus sees the trap right so so he sees you know the meta game
+
+0:44:08.3 --> 0:44:14.8
+here is to overthrow right but if you play that the game that's right there in front of you if you
+
+0:44:14.8 --> 0:44:22.4
+say yeah hell yeah you know you know stop paying your taxes right you know forget that right then
+
+0:44:23.6 --> 0:44:28.3
+you're you're going to be and this is what always happens right some of you are going to be taken
+
+0:44:28.3 --> 0:44:33.0
+down the street and shot in the head others of you are going to be co-opted with some sort of bail
+
+0:44:33.0 --> 0:44:39.1
+out right and and the whole thing is just going to end up empowering the state it's going to become
+
+0:44:39.1 --> 0:44:45.3
+a state religion and a state revolution right and so jesus said is of course render unto caesar
+
+0:44:45.3 --> 0:44:50.3
+that which is caesar render unto god that which is god's because what what jesus was saying and
+
+0:44:50.3 --> 0:44:54.8
+again i'm not saying this as a religious story because i'm not right what he's saying is that
+
+0:44:54.8 --> 0:44:57.8
+the revolution doesn't come from
+
+0:44:58.5 --> 0:45:05.9
+storming the treasury and refusing to pay your taxes right you can go that route if you want to
+
+0:45:05.9 --> 0:45:13.7
+but he's saying the real revolution comes in your heart and my heart and that other guy's heart over
+
+0:45:13.7 --> 0:45:23.8
+there that's where the revolution is and that was true 2 000 years ago it is true today the way we
+
+0:45:23.8 --> 0:45:33.1
+make a revolution, right, is not to take up arms against a warring state. The way we make a
+
+0:45:33.1 --> 0:45:43.8
+revolution is bird by bird, person by person, group by group, pack by pack, family by family,
+
+0:45:43.8 --> 0:45:55.5
+child by child and you work on yourself you work in your community and and that's that is how these
+
+0:45:55.5 --> 0:46:01.1
+things start it's it's very frustrating to hear that message because this is the work not of a
+
+0:46:01.1 --> 0:46:08.9
+few years this is the work of a few lifetimes right this change isn't going to happen in my
+
+0:46:08.9 --> 0:46:17.2
+lifetime and i'm okay with that because this is how one makes lasting change and it's the only
+
+0:46:17.2 --> 0:46:25.2
+thing that ever has no and i i would agree that's um bitcoin in particular i talk about this on the
+
+0:46:25.2 --> 0:46:29.6
+podcast a lot like i have like a seven generation mindset when you think of it like what can you do
+
+0:46:29.6 --> 0:46:35.1
+today to make the seventh generation ahead of you better off and i think bitcoin i think we're
+
+0:46:35.1 --> 0:46:39.9
+about revolution i think it's a necessary maybe not bitcoin in particular but we need a revolution
+
+0:46:39.9 --> 0:46:44.0
+of some sorts to take back the power of the individual because again we were born in this
+
+0:46:44.0 --> 0:46:47.4
+anomaly we were born at an inflection point right with the internet the onset of the internet and
+
+0:46:47.4 --> 0:46:53.7
+the exchange of information and values and uh the last big inflection point before the internet was
+
+0:46:53.7 --> 0:47:00.4
+probably the printing press 500 years ago and and so we um and i can argue the industrial revolution
+
+0:47:00.4 --> 0:47:03.9
+stuff like that but in terms of information sharing the the printing press was probably
+
+0:47:03.9 --> 0:47:10.6
+the last big one. And just trying to react to being born in this inflection point and sort of
+
+0:47:10.6 --> 0:47:17.2
+applying anarchism of the industrial age to the digital age. We're sort of finding out in the
+
+0:47:17.2 --> 0:47:22.2
+first iteration of the internet, the first 30, 40 years of the internet, maybe it's not architected
+
+0:47:22.2 --> 0:47:26.6
+correctly and it may be necessary to have a revolution to take back our power before
+
+0:47:26.6 --> 0:47:33.3
+the whole Chinese surveillance state is sort of exported to the rest of the world.
+
+0:47:33.9 --> 0:47:38.1
+Well, I'll tell you, Marty, I think there are absolutely ways to use,
+
+0:47:38.2 --> 0:47:43.0
+and I'll call it more just distributed ledger technology.
+
+0:47:43.3 --> 0:47:47.8
+The notion of these technologies to solve distributed trust questions,
+
+0:47:48.3 --> 0:47:55.0
+I think, are absolutely at the heart of where we should all be working,
+
+0:47:55.0 --> 0:47:58.7
+again, to preserve what I'm going to call the small L liberal virtues.
+
+0:48:01.8 --> 0:48:27.0
+What I would tell you now from this most recent career and a lifetime of studying this stuff when it comes to the world of financial innovation is that outside of finance, I'm with you a thousand percent on the power, both for good and for bad.
+
+0:48:27.0 --> 0:48:28.3
+and so let's make it for good
+
+0:48:28.3 --> 0:48:30.0
+of technological innovation.
+
+0:48:31.6 --> 0:48:34.1
+When it comes to the business of money,
+
+0:48:36.2 --> 0:48:39.9
+there are only two innovations, right?
+
+0:48:40.1 --> 0:48:42.7
+There are new ways of securitizing something
+
+0:48:44.6 --> 0:48:47.7
+and I know people get upset about this,
+
+0:48:47.8 --> 0:48:48.5
+but it's true.
+
+0:48:48.6 --> 0:48:52.3
+So Bitcoin as money is a securitization of code.
+
+0:48:53.5 --> 0:48:54.9
+I'm going to make that argument
+
+0:48:54.9 --> 0:48:56.4
+and we can all argue about it
+
+0:48:56.4 --> 0:48:58.0
+and everybody can look at me weird,
+
+0:48:58.1 --> 0:48:59.8
+but I'm going to stick with that, right?
+
+0:49:00.4 --> 0:49:01.2
+Hang on a second.
+
+0:49:01.6 --> 0:49:06.7
+The other innovation in finance
+
+0:49:06.7 --> 0:49:09.1
+is a new way to lever something,
+
+0:49:09.3 --> 0:49:11.3
+a new way to borrow money on something, right?
+
+0:49:11.4 --> 0:49:13.3
+So it's securitization and it's leverage.
+
+0:49:15.0 --> 0:49:19.8
+There's nothing new in the financial world, right?
+
+0:49:19.8 --> 0:49:22.5
+It really is the eternals of fear and greed,
+
+0:49:23.4 --> 0:49:24.9
+state control over money,
+
+0:49:24.9 --> 0:49:28.2
+and new ways of securitizing something
+
+0:49:28.2 --> 0:49:29.6
+or new ways of leveraging something.
+
+0:49:30.5 --> 0:49:33.7
+So that's why I want to take the money part,
+
+0:49:34.0 --> 0:49:35.0
+the finance part,
+
+0:49:35.2 --> 0:49:38.3
+out of these elegant technologies
+
+0:49:38.3 --> 0:49:40.4
+to solve problems of distributed trust.
+
+0:49:40.6 --> 0:49:42.8
+Because so long as it is embedded
+
+0:49:42.8 --> 0:49:45.9
+within questions of money and finance,
+
+0:49:46.8 --> 0:49:49.1
+it's going to be fear and greed,
+
+0:49:49.3 --> 0:49:51.3
+it's going to be raccoons as far as the eye can see,
+
+0:49:51.3 --> 0:49:58.9
+and it's going to be whoever caesar's men are at the time right up your ass all the time
+
+0:49:59.8 --> 0:50:08.3
+and and there there are such important i just important existential issues for our own autonomy
+
+0:50:08.3 --> 0:50:11.8
+and the autonomy of our children that need to be solved you know you mentioned about the
+
+0:50:11.8 --> 0:50:21.1
+surveillance state in ways of finding censorship resistant self-censorship resistant means
+
+0:50:21.1 --> 0:50:24.5
+of expressing ourselves and knowing our identity
+
+0:50:24.5 --> 0:50:25.8
+and expressing our autonomy
+
+0:50:25.8 --> 0:50:28.5
+that have nothing to do with money.
+
+0:50:28.9 --> 0:50:33.7
+And that's why I'm so Karnak-like, right?
+
+0:50:33.8 --> 0:50:37.0
+When I say that the flaw here is the insistence
+
+0:50:37.0 --> 0:50:39.4
+that it has to be focused on money.
+
+0:50:40.5 --> 0:50:42.5
+Well, what would you say to the fact
+
+0:50:42.5 --> 0:50:44.8
+that money may be needed to create the incentive
+
+0:50:44.8 --> 0:50:46.3
+to create these distributed systems?
+
+0:50:46.4 --> 0:50:48.0
+Because Bitcoin, the token, is the incentive
+
+0:50:48.0 --> 0:50:51.5
+that makes a distributed system work in this case.
+
+0:50:52.1 --> 0:50:57.2
+So I'd point you to other, I'll call them distributed networks.
+
+0:50:57.6 --> 0:50:59.3
+So my best example would be like Wikipedia.
+
+0:51:00.9 --> 0:51:06.9
+So to me, Wikipedia, which works,
+
+0:51:07.1 --> 0:51:09.4
+which has to solve a distributed trust problem.
+
+0:51:09.5 --> 0:51:11.0
+How do you edit?
+
+0:51:11.2 --> 0:51:14.8
+How do you keep adding to the wiki here?
+
+0:51:14.8 --> 0:51:30.7
+I think Wikipedia has done more to advance humanity, frankly, and an autonomy of mind and spirit than I'm hard-pressed to think of anything that comes close.
+
+0:51:31.0 --> 0:51:33.3
+Hard-pressed to think of anything that comes close, right?
+
+0:51:34.6 --> 0:51:37.5
+Wikipedia is not based on a coin, right?
+
+0:51:37.5 --> 0:51:45.0
+The incentive structure for adding to, for using it, and the like, is not based on a coin.
+
+0:51:45.5 --> 0:51:46.9
+Theoretically, it could be shut down.
+
+0:51:47.0 --> 0:51:52.0
+It's not distributed in the sense that there's different nodes creating that information.
+
+0:51:53.0 --> 0:51:54.2
+I'm with you, right?
+
+0:51:54.9 --> 0:52:07.0
+But one of the reasons why you have to, I believe, why you have to have so much precautions over like a 50% plus one hack or something like that is because you are dealing with money.
+
+0:52:10.3 --> 0:52:25.6
+That's why I think that I'll call it kind of, not that anyone wants weak security, right, in forms of kind of distribution and sharing of nodes so that it becomes resistant.
+
+0:52:25.6 --> 0:52:32.6
+But so much of the protections you have to build in to the Bitcoin infrastructure are because it's about money.
+
+0:52:32.8 --> 0:52:34.0
+And people want to steal money.
+
+0:52:34.8 --> 0:52:43.3
+Somebody wants to steal, you know, a wiki article about, you know, the Justinian reforms?
+
+0:52:43.5 --> 0:52:44.7
+I don't think so, right?
+
+0:52:45.7 --> 0:52:53.6
+Your point about incentives is exactly right, but in the sense that incentives also work both ways, right?
+
+0:52:53.7 --> 0:52:56.7
+They're incentives to break and to steal, right?
+
+0:52:56.7 --> 0:53:02.5
+They're incentives for the raccoons that get immersed in something that are not there if it's extracted from money.
+
+0:53:02.5 --> 0:53:08.5
+so so all i'm saying is that is that we have
+
+0:53:10.3 --> 0:53:21.1
+such a again existential need for our children for ourselves to to to build these forms of
+
+0:53:21.1 --> 0:53:27.3
+resistance in things that frankly are much more important to my autonomy and identity
+
+0:53:27.3 --> 0:53:28.9
+than money and transactions.
+
+0:53:29.7 --> 0:53:32.4
+But because we go down a path of,
+
+0:53:33.0 --> 0:53:34.2
+like all coyotes do,
+
+0:53:34.3 --> 0:53:35.5
+oh, hey, I can make a lot of money here.
+
+0:53:36.7 --> 0:53:38.9
+We get immersed in this world of money.
+
+0:53:39.1 --> 0:53:40.7
+And then we tell ourselves,
+
+0:53:40.9 --> 0:53:41.8
+oh, no, no, it's going to be okay.
+
+0:53:41.8 --> 0:53:43.1
+We're actually doing good
+
+0:53:43.7 --> 0:53:45.2
+by making money with this.
+
+0:53:45.8 --> 0:53:47.8
+And what I'm saying is you've got to separate it.
+
+0:53:48.1 --> 0:53:50.6
+It's a hard thing to say, right?
+
+0:53:50.6 --> 0:53:52.2
+And I know it doesn't make anybody happy.
+
+0:53:53.2 --> 0:53:56.5
+But it has been true for
+
+0:53:56.5 --> 0:53:58.7
+not just 2,000 years
+
+0:53:59.3 --> 0:54:00.4
+you know, but for
+
+0:54:00.9 --> 0:54:01.4
+forever
+
+0:54:02.5 --> 0:54:03.4
+that to
+
+0:54:04.7 --> 0:54:06.4
+achieve real revolution
+
+0:54:07.2 --> 0:54:08.9
+right, it can't
+
+0:54:08.9 --> 0:54:10.8
+come when it's embedded in money
+
+0:54:13.2 --> 0:54:14.8
+I'm sorry, I feel sorry
+
+0:54:14.8 --> 0:54:15.7
+when I say this stuff
+
+0:54:16.3 --> 0:54:17.8
+I'm just trying to think here
+
+0:54:17.8 --> 0:54:20.7
+trying to extract money away from Bitcoin
+
+0:54:20.7 --> 0:54:22.3
+James O'Byrne is
+
+0:54:22.3 --> 0:54:24.7
+in the studio with us and I'm looking at him
+
+0:54:25.7 --> 0:54:26.9
+to bounce stuff off
+
+0:54:26.9 --> 0:54:29.1
+so if we abstract money away from Bitcoin
+
+0:54:29.1 --> 0:54:31.2
+at the end of the day it's just a distributed system
+
+0:54:31.2 --> 0:54:32.7
+that lets you know what happened when
+
+0:54:34.1 --> 0:54:35.6
+and it works
+
+0:54:35.6 --> 0:54:37.0
+at doing that
+
+0:54:38.0 --> 0:54:39.1
+it's beautiful
+
+0:54:40.1 --> 0:54:41.0
+it's so
+
+0:54:41.0 --> 0:54:41.7
+like I say
+
+0:54:43.0 --> 0:54:43.6
+elegant
+
+0:54:45.0 --> 0:54:46.3
+that I'm just
+
+0:54:46.3 --> 0:54:48.0
+I'm in awe of it
+
+0:54:48.0 --> 0:54:50.8
+and I love
+
+0:54:50.8 --> 0:54:53.1
+this has been the change in my
+
+0:54:53.1 --> 0:54:59.7
+personal I'll call it evolution around around Bitcoin in particular and in crypto more generally
+
+0:54:59.7 --> 0:55:09.4
+is that I've come to appreciate that creative positive energy that exists here because these
+
+0:55:09.4 --> 0:55:17.0
+these are people most of whom are you know younger than I am right and and they really want to change
+
+0:55:17.0 --> 0:55:24.1
+the freaking world so let's change the freaking world and and and all i am saying is that if you
+
+0:55:24.1 --> 0:55:35.1
+insist on doing it through a means of money um you are going to be thwarted you are you just are
+
+0:55:35.1 --> 0:55:40.7
+so let's get into that how is the state going to co-op bitcoin like you think so you talk about
+
+0:55:40.7 --> 0:55:46.9
+the nudging state right so they don't do it with a a jack boot right i mean you could right i mean
+
+0:55:46.9 --> 0:55:49.9
+I mean, I guess if you're in the case of China, you can, right?
+
+0:55:50.0 --> 0:55:54.5
+And so, okay, we can't get at the code, so we're going to, you know, shut down exchanges, right?
+
+0:55:54.5 --> 0:55:58.3
+So we're going to make it impossible to, if you stay, you know, physically in our country,
+
+0:55:58.3 --> 0:56:02.6
+we're going to make it impossible for you to do anything with it.
+
+0:56:02.7 --> 0:56:06.7
+It's just going to sit there, and no, we can't touch it, and it's safe, and it's yours, right?
+
+0:56:06.8 --> 0:56:08.3
+But go ahead.
+
+0:56:08.5 --> 0:56:10.5
+It's like burying a gold bar in your backyard.
+
+0:56:10.7 --> 0:56:11.2
+All right, go ahead.
+
+0:56:11.4 --> 0:56:12.0
+Knock yourself out.
+
+0:56:14.3 --> 0:56:15.4
+So that's one way, right?
+
+0:56:15.4 --> 0:56:17.6
+But I say the far more effective way,
+
+0:56:17.7 --> 0:56:21.2
+and it's the way that I see happening right now,
+
+0:56:21.5 --> 0:56:24.7
+is not with the jackboot, right?
+
+0:56:24.8 --> 0:56:29.5
+Not with the overtly authoritarian control.
+
+0:56:29.7 --> 0:56:32.2
+But again, it's the control over narrative,
+
+0:56:32.2 --> 0:56:37.1
+and it's the ability to literally force people
+
+0:56:37.1 --> 0:56:38.6
+to self-censor themselves,
+
+0:56:38.8 --> 0:56:40.3
+to create a narrative,
+
+0:56:40.6 --> 0:56:41.6
+and we all know it's coming,
+
+0:56:41.8 --> 0:56:42.7
+we all know it's coming,
+
+0:56:42.7 --> 0:56:51.0
+that oh you you you're a proponent of bitcoin you well i mean you support white supremacist
+
+0:56:51.0 --> 0:56:55.5
+that's what all the people are saying when when so have you have you stopped supporting isis
+
+0:56:55.5 --> 0:57:00.6
+you know when did you stop beating your wife right because we all know right we all know
+
+0:57:00.6 --> 0:57:08.4
+that drug lords and terrorists that they're the users of of these coins you know that right oh
+
+0:57:08.4 --> 0:57:11.1
+Oh, I know that, but they also use the U.S. dollar as well.
+
+0:57:11.7 --> 0:57:14.7
+Oh, of course they do, but that's not the story, right?
+
+0:57:14.7 --> 0:57:15.9
+Those aren't the show trials.
+
+0:57:15.9 --> 0:57:17.4
+Well, so that's the battle.
+
+0:57:17.5 --> 0:57:18.3
+That's your story.
+
+0:57:18.3 --> 0:57:23.0
+That's the battles that Bitcoiners against the nudging state are in right now.
+
+0:57:23.1 --> 0:57:25.4
+And I would argue Bitcoiners are better at framing the narrative.
+
+0:57:27.3 --> 0:57:29.7
+You're in your echo chamber when you say that.
+
+0:57:29.8 --> 0:57:30.1
+That's true.
+
+0:57:30.2 --> 0:57:31.9
+You're in your echo chamber when you say that.
+
+0:57:32.2 --> 0:57:36.0
+And, again, it's bullshit, right?
+
+0:57:36.0 --> 0:57:37.8
+It is a bullshit narrative.
+
+0:57:38.4 --> 0:57:46.4
+right and what is in particular oh that that that that bitcoin and crypto in particular are are like
+
+0:57:46.4 --> 0:57:53.7
+a you know the tool right that they they they are criminal because it's it's oh it's it can be used
+
+0:57:53.7 --> 0:57:59.8
+to your point so can cash right so but also to the point that's why governments want to get rid of
+
+0:57:59.8 --> 0:58:06.1
+paper currency as well oh yes but see and this is where it's going this is why i see libra as this
+
+0:58:06.1 --> 0:58:11.1
+trojan horse i call it the spanish prisoner con in the in the note i wrote which is that
+
+0:58:11.1 --> 0:58:17.9
+the alternative that's going to be presented the stick is the narrative oh if you're for crypto you
+
+0:58:17.9 --> 0:58:23.2
+you must be for terrorists right you must be a terrorist supporters that's the stick the carrot
+
+0:58:23.2 --> 0:58:31.2
+is oh look over here here's uh here's here's an electronic you know cryptocurrency quote unquote
+
+0:58:31.2 --> 0:58:41.4
+quote that is in partnership with government right it it it'll feel like oh i'm you know i'm
+
+0:58:41.4 --> 0:58:49.7
+mod i'm you know using you know crypto when it's when it's just a an electronic form of fiat
+
+0:58:49.7 --> 0:58:54.0
+currency yeah but you still can't so one of my favorite stories that i like to tell people when
+
+0:58:54.0 --> 0:58:59.1
+explaining bitcoin to help them get an understanding is my wife works here in midtown and she works
+
+0:58:59.1 --> 0:59:02.4
+with a bunch of Venezuelans actually she's in advertising and a lot of her co-workers are
+
+0:59:02.4 --> 0:59:08.0
+Venezuelan and uh one of her co-workers in particular uh her dad was back in Caracas and
+
+0:59:08.6 --> 0:59:13.6
+fell ill with cancer and they couldn't get money so like in a world where Libra takes over and
+
+0:59:13.6 --> 0:59:18.5
+wanted to send money from Manhattan to Caracas probably wouldn't be able to do that with Libra
+
+0:59:18.5 --> 0:59:23.3
+but she did it with Bitcoin she wasn't able to PayPal or send money down there so she bought
+
+0:59:23.3 --> 0:59:28.7
+some Bitcoin sent it to a personal wallet and then sent it to her family in Venezuela and so
+
+0:59:28.7 --> 0:59:36.2
+So what I see in that is like the market routing around these sanctions and sort of the nudging state trying to clamp down on this.
+
+0:59:36.3 --> 0:59:37.9
+And do you see that use case?
+
+0:59:38.2 --> 0:59:39.3
+So, Marty, here's what's happening.
+
+0:59:39.5 --> 0:59:40.2
+Here's what's happening.
+
+0:59:40.4 --> 0:59:46.6
+And again, I'm just I'm just telling you this as a as a sympathetic outsider looking at this.
+
+0:59:46.9 --> 0:59:47.0
+Right.
+
+0:59:47.2 --> 0:59:51.8
+You are being put in the same position that I'll use this phrase.
+
+0:59:52.1 --> 0:59:54.3
+Gold bugs have been put in for the last 50 years.
+
+0:59:54.5 --> 0:59:55.0
+Right.
+
+0:59:55.2 --> 0:59:57.3
+This is you are being given a role.
+
+0:59:57.3 --> 0:59:58.4
+you were being
+
+0:59:58.4 --> 0:59:59.8
+it's like
+
+0:59:59.8 --> 1:00:00.7
+it's like the
+
+1:00:00.7 --> 1:00:01.7
+it's
+
+1:00:01.7 --> 1:00:07.3
+It's like the United States government is the casting director for a play, right?
+
+1:00:07.5 --> 1:00:12.0
+And they're saying, oh, Mr. Bitcoin, we've heard a lot about you,
+
+1:00:12.0 --> 1:00:16.7
+and we'd love to have you come in and read for a role in the play we're producing.
+
+1:00:16.7 --> 1:00:17.8
+It's a long-running play.
+
+1:00:18.0 --> 1:00:19.0
+You're going to love it.
+
+1:00:19.1 --> 1:00:20.2
+You'll be on stage.
+
+1:00:20.6 --> 1:00:22.1
+Wouldn't you like to read for this role?
+
+1:00:22.4 --> 1:00:23.0
+You'll be one of them.
+
+1:00:23.1 --> 1:00:24.7
+And you'll say, well, of course I'll read for the role.
+
+1:00:25.0 --> 1:00:30.2
+You're reading for the role that gold has played for the last 60 years, right?
+
+1:00:30.2 --> 1:00:36.7
+This quote-unquote store of value, right, which is outside of the fiat system.
+
+1:00:37.0 --> 1:00:41.0
+And I am telling you right now, that is a miserable place to live.
+
+1:00:41.3 --> 1:00:41.8
+Oh, believe me.
+
+1:00:41.8 --> 1:00:46.7
+I don't want to turn into the gold bugs of the digital age, even though it's easy to see how that can happen.
+
+1:00:46.8 --> 1:00:47.0
+Right?
+
+1:00:47.2 --> 1:00:51.5
+Because, you know, I'm old enough to remember when.
+
+1:00:51.6 --> 1:00:57.1
+I'm old enough to remember when, right, the notion of Bitcoin was, oh, I'm going to buy my, you know,
+
+1:00:57.7 --> 1:01:04.5
+cold brew coffee at you know starbucks or whatever you know frou-frou place i bought my cold brew
+
+1:01:04.5 --> 1:01:08.8
+coffee from here in manhattan this morning with with bitcoin and i know i said oh we can't do
+
+1:01:08.8 --> 1:01:13.9
+bitcoin we'll do bch or we'll do whatever right but but that old narrative around bitcoin that's
+
+1:01:13.9 --> 1:01:20.0
+gone right so now the narrative around bitcoin is oh it's digital gold it's a store of value
+
+1:01:20.0 --> 1:01:25.7
+tell me you don't hear that everywhere you go right and and it's right it's correct but what
+
+1:01:25.7 --> 1:01:32.8
+i am telling you is you are being and and i've got this is intentional pigeonholed pigeonholed
+
+1:01:32.8 --> 1:01:39.6
+is way too kind right you are being ghettoized you in in the original meaning the true and
+
+1:01:39.6 --> 1:01:44.7
+terrible meaning of the word ghetto right look over here we've built these wonderful apartment
+
+1:01:44.7 --> 1:01:50.7
+complexes for you this is the neighborhood you're going to live in from now on right oh come on in
+
+1:01:50.7 --> 1:01:51.6
+It's wonderful.
+
+1:01:51.8 --> 1:01:53.6
+You're going to love it, right?
+
+1:01:53.9 --> 1:01:56.2
+And you're going to hate it, right?
+
+1:01:56.3 --> 1:01:58.7
+Because you're never getting out,
+
+1:01:59.2 --> 1:02:05.9
+and that's the way in which you get, again, co-opted, right?
+
+1:02:06.0 --> 1:02:08.4
+And there'll be occasional show trials, like I say,
+
+1:02:08.5 --> 1:02:10.7
+of the coyote that has to get taken out on the street
+
+1:02:10.7 --> 1:02:11.8
+and shot from time to time.
+
+1:02:12.1 --> 1:02:14.2
+You'll have a lot of raccoons who,
+
+1:02:14.4 --> 1:02:15.9
+just as they have in Gold World,
+
+1:02:17.4 --> 1:02:22.8
+have just stolen, stolen from you, right?
+
+1:02:23.9 --> 1:02:26.9
+Will you be able to make money trading Bitcoin?
+
+1:02:27.6 --> 1:02:28.1
+Absolutely.
+
+1:02:28.8 --> 1:02:30.6
+Just like, you know, there are a lot of people
+
+1:02:30.6 --> 1:02:33.3
+who trade, you know, commodities and, you know,
+
+1:02:33.4 --> 1:02:34.9
+precious metals, right?
+
+1:02:35.1 --> 1:02:35.7
+It's a living.
+
+1:02:36.3 --> 1:02:37.0
+It's a living.
+
+1:02:37.6 --> 1:02:40.4
+And you'll have these kind of stories like,
+
+1:02:41.2 --> 1:02:43.8
+oh, this is, you know, this helped, you know,
+
+1:02:43.8 --> 1:02:52.6
+you know the the the uncle of my friend survive in some country right but but you are you are
+
+1:02:52.6 --> 1:03:00.6
+being you're being ghettoized when this is happening well i love that phrase being ghettoized
+
+1:03:00.6 --> 1:03:05.5
+and i i would agree i would we're def the the state is definitely starting to frame the narrative
+
+1:03:05.5 --> 1:03:11.8
+especially the last week in particular with trump powell and mucin coming out and and talking about
+
+1:03:11.8 --> 1:03:15.7
+this obviously they want to have an opinion or getting ahead of it with a certain narrative
+
+1:03:16.6 --> 1:03:22.6
+um but with that being said we have confidence in governments at all time low we have uh we have a
+
+1:03:22.6 --> 1:03:29.8
+lot of inequality in the world that i would argue is driven by monetary policy largely and i believe
+
+1:03:29.8 --> 1:03:35.6
+you would agree with that to an extent of course i would of course i would so but but but but marty
+
+1:03:35.6 --> 1:03:44.9
+The revolution of the type you're talking about doesn't come from, you know, blogs and an op-ed post, right?
+
+1:03:45.0 --> 1:03:51.8
+It comes from, and this is awful, but this is true in Venezuela and true in a place where you have real revolutions, right?
+
+1:03:51.9 --> 1:03:54.7
+It comes from freaking guns and bullets and people dying, right?
+
+1:03:55.0 --> 1:04:05.2
+And, you know, if you think that that's what, you know, the Bitcoin community has signed up for, right, it ain't.
+
+1:04:05.6 --> 1:04:07.5
+It just ain't, right?
+
+1:04:07.8 --> 1:04:14.4
+And instead, you end up being the grumpy old man, like you see in Gold World, right?
+
+1:04:14.7 --> 1:04:16.6
+You say, oh, we'll be right eventually.
+
+1:04:17.7 --> 1:04:24.0
+And then you spend your life with that sort of negative energy.
+
+1:04:24.2 --> 1:04:27.5
+And I swear to God, it is literally fatal.
+
+1:04:27.9 --> 1:04:34.6
+It is the most soul-crushing thing in the world to find yourself, and you will find yourself.
+
+1:04:34.6 --> 1:04:37.0
+and I speak from experience here
+
+1:04:37.0 --> 1:04:39.2
+you find yourself rooting
+
+1:04:39.2 --> 1:04:40.4
+for bad things to happen
+
+1:04:40.9 --> 1:04:43.3
+because that's going to prove you right
+
+1:04:45.0 --> 1:04:45.8
+and it's
+
+1:04:46.4 --> 1:04:47.1
+it's just
+
+1:04:47.1 --> 1:04:48.6
+a crappy way to live
+
+1:04:49.4 --> 1:04:50.0
+well
+
+1:04:50.8 --> 1:04:53.4
+is there a timeline in which you see Bitcoin succeeding at all
+
+1:04:54.2 --> 1:04:55.0
+like what
+
+1:04:55.0 --> 1:04:56.2
+what I'm trying to
+
+1:04:56.2 --> 1:04:57.5
+what do you mean succeeding
+
+1:04:57.5 --> 1:05:00.3
+do you mean that I can trade it and I can make money from it
+
+1:05:00.3 --> 1:05:01.0
+it's now
+
+1:05:01.9 --> 1:05:04.3
+hell yeah you can make money
+
+1:05:04.8 --> 1:05:15.1
+Well, I'm talking about route around the state and successfully route around the state by taking possession of your own UTXOs and sending them without any being able to be censored.
+
+1:05:15.2 --> 1:05:24.7
+So the scenario which you laid out a little bit earlier was taking control of exchanges and basically creating a derivative that people have access to.
+
+1:05:24.7 --> 1:05:40.0
+So what I would say is that I do not see any scenario in which what you are describing can be achieved without also the use of guns and bullets and blood.
+
+1:05:40.2 --> 1:05:40.9
+Why is that?
+
+1:05:42.0 --> 1:05:53.1
+Because the whole reason that governments exist, the whole reason that governments exist is to tax.
+
+1:05:53.6 --> 1:05:54.5
+Right?
+
+1:05:54.5 --> 1:06:12.7
+And that is the existential, it is existential to governments to control the money, the form in which those taxes are paid and can be levied.
+
+1:06:13.4 --> 1:06:22.2
+And if you are saying, I am opting out of that system, I am routing around you, the government says, you are my enemy.
+
+1:06:22.5 --> 1:06:23.8
+Which government, though?
+
+1:06:24.5 --> 1:06:33.7
+uh the the government of of whatever piece of land in which you are living so yeah so do you
+
+1:06:33.7 --> 1:06:38.6
+do you see a future in which governments around the world have swift coordination to do this at
+
+1:06:38.6 --> 1:06:44.0
+the same time because that is probably what's what's needed if you want to shut down and
+
+1:06:44.0 --> 1:06:51.6
+neuter bitcoin to the to the extent that you're you're talking about so i and that's i get people
+
+1:06:51.6 --> 1:06:53.0
+who say that and it's just like
+
+1:06:53.0 --> 1:06:55.4
+what world are you living in
+
+1:06:55.4 --> 1:06:56.2
+what do you mean
+
+1:06:56.2 --> 1:06:59.6
+so you're going to
+
+1:06:59.6 --> 1:07:01.2
+pick up and move to
+
+1:07:01.2 --> 1:07:01.8
+Belize
+
+1:07:01.8 --> 1:07:03.9
+I mean I know lots of guys
+
+1:07:04.7 --> 1:07:06.7
+one of the great
+
+1:07:08.2 --> 1:07:09.4
+when I look back at my
+
+1:07:09.4 --> 1:07:11.2
+life I think thank god
+
+1:07:12.0 --> 1:07:13.5
+internet gambling didn't
+
+1:07:13.5 --> 1:07:15.2
+exist when I was in college right
+
+1:07:15.2 --> 1:07:17.4
+because my life would have gone
+
+1:07:17.4 --> 1:07:19.2
+down a very different path
+
+1:07:19.2 --> 1:07:21.4
+a very different and I'd probably be in Belize
+
+1:07:21.4 --> 1:07:26.9
+right now and and and making sure that when i get a connecting flight to europe i don't you know
+
+1:07:27.6 --> 1:07:32.7
+i don't land i'm not on a plane that might touch down in miami right honest to god that's that i
+
+1:07:32.7 --> 1:07:37.3
+think that's where my life would have gone but when you talk about oh we're going to be kind of
+
+1:07:37.3 --> 1:07:43.4
+sovereign man right and and and i'm and i i don't need the the nation state and i can
+
+1:07:44.1 --> 1:07:52.0
+go from here to over there it's like this that that's the that's the the belief of someone who
+
+1:07:52.0 --> 1:08:00.0
+grows up in a in a in a in a that's the belief of an orchid right who believes that the that
+
+1:08:00.0 --> 1:08:05.6
+the greenhouse they've grown up in is is is the world right that ain't the world
+
+1:08:06.5 --> 1:08:12.2
+uh it doesn't require coordination it just requires one big country it requires the
+
+1:08:12.2 --> 1:08:16.9
+United States is saying, no, no, we're going to do a little more stick.
+
+1:08:17.2 --> 1:08:19.4
+I think they're going to go with the carrot root, right?
+
+1:08:19.5 --> 1:08:28.1
+Whether it's Libra or something else, you'll come up with basically state-sponsored, quote-unquote, coins that are just electronic cash, right?
+
+1:08:28.2 --> 1:08:36.4
+And you don't need, and they will reject anything that's censorship-resistant.
+
+1:08:36.6 --> 1:08:39.4
+The whole goal is for it to be censorship-embracing.
+
+1:08:40.6 --> 1:08:42.0
+so I don't get this
+
+1:08:42.0 --> 1:08:44.1
+that oh I'm just going to pick up stakes
+
+1:08:44.1 --> 1:08:44.9
+and I'm going to move to
+
+1:08:45.5 --> 1:08:46.5
+you're going to move somewhere
+
+1:08:46.5 --> 1:08:47.9
+no I'm not going to move anywhere
+
+1:08:47.9 --> 1:08:49.4
+the argument would be that
+
+1:08:49.4 --> 1:08:51.8
+the U.S. is clamping down
+
+1:08:51.8 --> 1:08:53.4
+would be an opportunity for
+
+1:08:53.4 --> 1:08:54.8
+for some other jurisdiction
+
+1:08:54.8 --> 1:08:56.6
+that is not happy with the state of
+
+1:08:56.6 --> 1:08:58.1
+maybe the U.S. dollar
+
+1:08:58.1 --> 1:08:59.4
+being the reserve currency of the world
+
+1:08:59.4 --> 1:09:00.3
+or the petrodollar
+
+1:09:01.3 --> 1:09:01.7
+being
+
+1:09:01.7 --> 1:09:02.1
+no no no
+
+1:09:02.1 --> 1:09:04.4
+there's no jurisdiction in the world
+
+1:09:04.4 --> 1:09:05.9
+other than Iran
+
+1:09:05.9 --> 1:09:06.4
+right
+
+1:09:06.4 --> 1:09:08.0
+which is also launching their own
+
+1:09:08.0 --> 1:09:13.7
+state sponsored coin i hear right you know how did that work out for switzerland right so switzerland
+
+1:09:13.7 --> 1:09:20.8
+used to be that place right switzerland used to be that place and the the the fact is there is no
+
+1:09:20.8 --> 1:09:27.2
+yeah switzerland got the message pretty quickly right over the last 10 years is that okay those
+
+1:09:27.2 --> 1:09:33.7
+days are just gone they're they're just gone i wish i wish they still existed the coyote in me
+
+1:09:33.7 --> 1:09:38.5
+wishes there was there was this still existed but they don't that's what disheartens me a little
+
+1:09:38.5 --> 1:09:43.9
+bit about is that bitcoin is specifically the code part of it and the distributed nature of
+
+1:09:43.9 --> 1:09:49.6
+it make it so that it is almost impossible to clamp down due to yes you can bury it in your
+
+1:09:49.6 --> 1:09:54.6
+backyard you can not even that but like you can't go house to house and stop people from running
+
+1:09:54.6 --> 1:10:01.2
+nodes it would be logistically very arduous and no need to and so you think it could just be
+
+1:10:01.2 --> 1:10:03.4
+completely neutered with a carrot
+
+1:10:03.4 --> 1:10:04.9
+and a stick. Carrot or a stick.
+
+1:10:05.4 --> 1:10:07.2
+Mostly carrot, right? Because
+
+1:10:07.2 --> 1:10:09.5
+it'll become part... I really think in five
+
+1:10:09.5 --> 1:10:11.0
+years... Is this the future we want, though?
+
+1:10:11.3 --> 1:10:13.6
+Of course not! Of course it's not
+
+1:10:13.6 --> 1:10:15.6
+the future we want. Then how do we
+
+1:10:15.6 --> 1:10:17.4
+get about it? This seems very
+
+1:10:17.4 --> 1:10:19.4
+dystopian. Stop playing in the world of money.
+
+1:10:20.0 --> 1:10:21.6
+Stop playing in the world of money
+
+1:10:21.6 --> 1:10:23.5
+and apply this positive energy and this
+
+1:10:23.5 --> 1:10:25.3
+technology to applying
+
+1:10:25.3 --> 1:10:27.4
+problems of distributed trust for
+
+1:10:27.4 --> 1:10:29.7
+identity away from money.
+
+1:10:29.7 --> 1:10:34.0
+well that's again you can't separate it from money that's the incentive that makes it run
+
+1:10:34.0 --> 1:10:39.3
+i know you keep using this word incentive like you like why why would people there are lots of
+
+1:10:39.3 --> 1:10:47.4
+incentives in this world other than money are there though and so yeah it's a secure yeah and
+
+1:10:47.4 --> 1:10:52.7
+james is james is jumping in here too but yeah so the argument big winners would make is to have
+
+1:10:52.7 --> 1:10:57.1
+this distributed system you need people to be incentivized to run the code to plug in a miner
+
+1:10:57.1 --> 1:10:59.6
+and the incentive for that is the token, is the money.
+
+1:10:59.7 --> 1:11:03.9
+And then from there, you can start building.
+
+1:11:04.0 --> 1:11:06.4
+I'll go back and use Wikipedia as my example, right?
+
+1:11:06.8 --> 1:11:08.6
+But Wikipedia can be shut down at any moment.
+
+1:11:09.5 --> 1:11:11.6
+So, no, my point is going to be
+
+1:11:11.6 --> 1:11:13.3
+it's not that Wikipedia today is.
+
+1:11:13.4 --> 1:11:15.6
+I think you could absolutely run Wikipedia
+
+1:11:15.6 --> 1:11:19.4
+on a distributed network that was censorship resistant.
+
+1:11:19.7 --> 1:11:20.2
+How?
+
+1:11:20.2 --> 1:11:24.6
+How would you incentivize miners to secure that network?
+
+1:11:27.1 --> 1:11:34.2
+I'm not going to pay them, or I'm going to ask people to donate money to pay the miners.
+
+1:11:34.4 --> 1:11:35.9
+And what currency are you going to pay them in?
+
+1:11:36.0 --> 1:11:37.0
+I'll pay them in dollars.
+
+1:11:37.0 --> 1:11:37.9
+I'll pay them in anything.
+
+1:11:38.0 --> 1:11:39.0
+What if that gets sanctioned?
+
+1:11:39.0 --> 1:11:39.8
+What if that gets neutered?
+
+1:11:43.0 --> 1:11:46.8
+Let's go to another uh uh wiki uh wiki leaks so WikiLeaks.
+
+1:11:47.6 --> 1:11:48.6
+That's a perfect example.
+
+1:11:48.6 --> 1:11:56.6
+This is what I've tried to build the Epsilon Theory community around, which is that I believe
+
+1:11:56.6 --> 1:11:58.4
+in the same way that
+
+1:12:00.0 --> 1:12:01.0
+I'll call it
+
+1:12:01.0 --> 1:12:02.0
+a civic religion
+
+1:12:02.0 --> 1:12:05.0
+what incentivizes
+
+1:12:05.0 --> 1:12:06.3
+people to
+
+1:12:07.5 --> 1:12:08.2
+build
+
+1:12:09.1 --> 1:12:10.6
+churches or to
+
+1:12:10.6 --> 1:12:12.0
+spread a
+
+1:12:13.2 --> 1:12:14.6
+creed and a faith
+
+1:12:14.6 --> 1:12:17.0
+it's not the incentivization
+
+1:12:17.0 --> 1:12:19.0
+of oh I'm going to make money from this
+
+1:12:19.0 --> 1:12:20.0
+it's just not
+
+1:12:20.9 --> 1:12:22.6
+and my belief
+
+1:12:22.6 --> 1:12:23.9
+is that
+
+1:12:23.9 --> 1:12:26.5
+the civic religion
+
+1:12:26.5 --> 1:12:29.2
+the civic faith that I have, again,
+
+1:12:29.4 --> 1:12:31.4
+in these small-l liberal virtues,
+
+1:12:32.3 --> 1:12:36.0
+the virtues of an autonomy of mind,
+
+1:12:37.3 --> 1:12:40.5
+a freedom of association and speech
+
+1:12:40.5 --> 1:12:42.3
+for myself and my children,
+
+1:12:43.0 --> 1:12:47.2
+I think that there is a motivating spirit
+
+1:12:47.2 --> 1:12:51.7
+around promulgating and securing those liberties
+
+1:12:51.7 --> 1:12:54.7
+which is absolutely as strong
+
+1:12:54.7 --> 1:13:00.9
+as the desire to make money right so you so you ask how am i going to incentivize this
+
+1:13:01.8 --> 1:13:08.1
+i'm incentivizing it in the same thing that is driving this hundred thousand person strong
+
+1:13:08.1 --> 1:13:15.8
+community i've got in epsilon theory now which is that it's like-minded people who care about
+
+1:13:15.8 --> 1:13:25.1
+that autonomy of mind and recognize that we are besieged by what i like to call the nudging
+
+1:13:25.1 --> 1:13:32.9
+oligarchy and the nudging state by a community of people who want to exercise clear eyes and full
+
+1:13:32.9 --> 1:13:42.6
+hearts and that's incentive enough that's my belief no and i i drop the mic i believe no i
+
+1:13:42.6 --> 1:13:49.5
+believe that like i would like that as well too but again like who's going to build these systems
+
+1:13:49.5 --> 1:13:53.5
+like and and why are they going to build it and how are they going to fund it and that's
+
+1:13:54.0 --> 1:13:59.9
+and again you talk about like don't do finance don't go money don't go after money and do you
+
+1:13:59.9 --> 1:14:07.4
+think this could possibly be a bias of your experience and maybe uh like your your previous
+
+1:14:07.4 --> 1:14:13.0
+experience in mortgage-backed securities and observing that and other financial phenomenons
+
+1:14:13.0 --> 1:14:18.2
+in your lifetime may have jaded you to the opportunity i mean look one man's bias is
+
+1:14:18.2 --> 1:14:29.7
+another man's belief right and i it but it but it is my belief right it it and and all i can do is
+
+1:14:29.7 --> 1:14:39.1
+is say it to you as authentically as I can because it's an authentic belief.
+
+1:14:39.3 --> 1:14:43.0
+I'm not telling you this because I think there's something in it for me.
+
+1:14:44.6 --> 1:14:54.4
+I'm telling you this as, like you, someone who's thought about this a lot,
+
+1:14:54.4 --> 1:14:58.3
+and I'm not saying that I'm the sole repository
+
+1:14:58.3 --> 1:15:02.3
+of knowledge on any of these subjects, right?
+
+1:15:02.6 --> 1:15:08.2
+What I am saying is that this is my true and authentic belief,
+
+1:15:08.2 --> 1:15:13.7
+which I'm presenting to you without um um you know ulterior motive.
+
+1:15:14.1 --> 1:15:14.9
+No, no.
+
+1:15:15.3 --> 1:15:18.0
+I love that we're having, like, I love this conversation.
+
+1:15:18.4 --> 1:15:18.6
+Oh, my God, me too.
+
+1:15:18.6 --> 1:15:18.7
+Yeah.
+
+1:15:19.4 --> 1:15:21.6
+No, it's something Bitcoiners need to hear more of.
+
+1:15:21.6 --> 1:15:22.2
+Am I jaded?
+
+1:15:22.5 --> 1:15:23.9
+Absolutely, I'm jaded.
+
+1:15:24.1 --> 1:15:24.4
+Mm-hmm.
+
+1:15:24.6 --> 1:15:32.0
+Because I have seen so many coyotes have their lives freaking ruined.
+
+1:15:34.0 --> 1:15:39.5
+ruined seeing their their their their their families ruined and you say oh he's a first world
+
+1:15:39.5 --> 1:15:43.3
+problem yeah i get that but we're in the first world we're in the freaking first world so let's
+
+1:15:43.3 --> 1:15:56.6
+get over that right especially in this i've seen lives ruined and and i feel that the the the the
+
+1:15:56.6 --> 1:16:07.0
+the powers of nudging are growing are growing and and and they're suffocating and and and it
+
+1:16:07.0 --> 1:16:13.2
+it feels i feel cassandra like right to say okay i think i see where this is going guys
+
+1:16:13.2 --> 1:16:17.5
+and nobody's believing me and i understand why you don't believe me because we're coyotes and
+
+1:16:17.5 --> 1:16:26.3
+want to make money and and and and i wish and i wish it were true uh but i but i really don't
+
+1:16:26.3 --> 1:16:35.3
+think it is yeah ah are we ever going to turn ben hunt um no it's uh turn it's not a matter of
+
+1:16:35.3 --> 1:16:43.2
+turning right i i it it's that i don't believe that the end all and be all of human behavioral
+
+1:16:43.2 --> 1:16:51.4
+incentives are based on making money um i don't i don't either it's a strong incentive i would
+
+1:16:51.4 --> 1:16:57.2
+argue so earlier you said money is not part of your identity um and it's a small but it is
+
+1:16:57.2 --> 1:17:02.2
+absolutely part of my identity it's a small part small part of my small part of your identity but
+
+1:17:02.2 --> 1:17:07.6
+yep and so here's another thing that bitcoin is arguing sound money and bitcoin being a sound
+
+1:17:07.6 --> 1:17:12.5
+money in particular is that it would help us get back to sort of a quasi metric system for money
+
+1:17:12.5 --> 1:17:16.8
+and value in having under the freedom.
+
+1:17:17.1 --> 1:17:21.1
+Why are you embracing, right, this, again,
+
+1:17:21.4 --> 1:17:25.8
+the role of the gold person, right?
+
+1:17:27.5 --> 1:17:30.5
+Because, again, going back to representing your identity,
+
+1:17:30.5 --> 1:17:32.9
+I think it is imperative because it may not represent,
+
+1:17:32.9 --> 1:17:35.8
+be as big a part of your identity as you think,
+
+1:17:36.0 --> 1:17:39.6
+but it represents time that you have expended
+
+1:17:39.6 --> 1:17:46.6
+in energy that you've expended money does in particular and it represents that may not be
+
+1:17:46.6 --> 1:17:51.2
+identity but it represents the amount of work that you've expended in your life at some point
+
+1:17:51.2 --> 1:17:56.4
+and that's what i like that's what's drawing me to bitcoin is not yes obviously we want to make
+
+1:17:56.4 --> 1:18:02.4
+money on top of it being censorship resistant freedom enabling i do think what yeah you don't
+
+1:18:02.4 --> 1:18:07.4
+want to be stolen from you essentially in the form of inflation exactly yeah and that's your so
+
+1:18:07.4 --> 1:18:12.4
+you're having part of your past identity stolen from you, diluted, if you will, in this current
+
+1:18:12.4 --> 1:18:19.0
+system. I'm with you, and I don't mean to make fun of gold world. You know, I said earlier,
+
+1:18:19.2 --> 1:18:24.7
+you know, I speak from experience, right? Shit, I believe in gold too, right? I don't want to go
+
+1:18:24.7 --> 1:18:32.2
+back to a gold standard, right? You talk about the kind of metricization, but I think the search
+
+1:18:35.5 --> 1:18:39.0
+for behaviorally inflation-resistant things,
+
+1:18:39.3 --> 1:18:40.4
+whether it's gold or Bitcoin,
+
+1:18:41.8 --> 1:18:43.0
+again, I get it.
+
+1:18:43.4 --> 1:18:44.9
+I really do.
+
+1:18:45.0 --> 1:18:46.0
+There is a place for it.
+
+1:18:46.2 --> 1:18:47.3
+I've never been one of those guys,
+
+1:18:47.4 --> 1:18:48.4
+oh, Bitcoin goes to zero,
+
+1:18:48.6 --> 1:18:50.2
+Bitcoin is Beanie Babies, you know.
+
+1:18:51.3 --> 1:18:53.4
+Give me a fucking break, right?
+
+1:18:55.2 --> 1:18:56.8
+What I am saying, though,
+
+1:18:56.8 --> 1:19:04.7
+is that that ship has sailed people, right?
+
+1:19:04.8 --> 1:19:08.9
+The ship of fiat currency and governments controlling money
+
+1:19:08.9 --> 1:19:12.4
+in this framework of fiat
+
+1:19:12.4 --> 1:19:15.8
+and soon going now to electronic fiat and electronic cash,
+
+1:19:16.1 --> 1:19:18.9
+the ship has sailed, right?
+
+1:19:18.9 --> 1:19:23.2
+So our goal here, right,
+
+1:19:23.2 --> 1:19:35.1
+It's not to storm the bridge of the ship and take it by force and turn the ship back around and let's go back into that port of sound money.
+
+1:19:35.5 --> 1:19:38.9
+No, our goal here is we're on this ship.
+
+1:19:38.9 --> 1:19:56.2
+And so our goal is to keep those principles of freedom and sovereignty and autonomy alive in ourselves and our pack.
+
+1:19:56.4 --> 1:20:01.2
+This is what I mean, that we have the ability to join together.
+
+1:20:01.2 --> 1:20:03.9
+It's a civic religion, right?
+
+1:20:04.1 --> 1:20:08.2
+And it's not relying on any old man with a beard up in the sky.
+
+1:20:08.2 --> 1:20:17.2
+it's relying on us and and it is something that we can then keep and maintain for our pack and
+
+1:20:17.2 --> 1:20:23.8
+our children and their children and that's it's the power of a movement as opposed to the power
+
+1:20:23.8 --> 1:20:30.4
+of a of a political party right this this is a bottoms up thing not a top down thing
+
+1:20:31.2 --> 1:20:36.6
+and and it it's the most powerful thing in the world and there's an energy and a technology and
+
+1:20:36.6 --> 1:20:43.0
+know you know brain power and money in this community to make it happen which is why i like
+
+1:20:43.0 --> 1:20:46.4
+being on podcasts like this because it gives me a chance to talk to that community so you think we
+
+1:20:46.4 --> 1:20:52.7
+can make it happen absolutely oh of course i do so i wouldn't be here so let's get into this so
+
+1:20:52.7 --> 1:20:57.2
+you just talk about the ship we're on a ship it's not turning around is the ship is the ship the
+
+1:20:57.2 --> 1:21:02.6
+titanic though um and so let's talk about the macro landscape do we need bitcoin as sort of a
+
+1:21:02.6 --> 1:21:09.3
+uh a steam valve that can release some of the pressure of what looks to be the inevitability
+
+1:21:09.3 --> 1:21:14.5
+see unfortunately i think you've got it right in terms of the steam valve but but but but it's not
+
+1:21:14.5 --> 1:21:20.4
+a steam valve the way you think it is the so the the road you are going down and and again i say
+
+1:21:20.4 --> 1:21:26.5
+this from an outsider's perspective is the same to take on the same steam valve role that gold has
+
+1:21:26.5 --> 1:21:35.3
+played right so that so that if if gold bugs did not exist government would have to invent them
+
+1:21:35.3 --> 1:21:38.8
+right it gives a place for
+
+1:21:41.8 --> 1:21:49.2
+disgruntlement to exist right it's it's a it's a it's again you are pegged you're in a safe place
+
+1:21:49.2 --> 1:21:55.2
+it's a safe place to warehouse the disgruntled right if you're in the government so it's a
+
+1:21:55.2 --> 1:22:00.4
+steam valve in the sense that it's safe you're not going to be taking up guns right against it's
+
+1:22:00.4 --> 1:22:06.0
+the government and and we're going to put you in a role where you say yeah we're a store of value
+
+1:22:06.0 --> 1:22:11.9
+and and and that's fine you'll get you'll get you'll get a pat on the head and and you know
+
+1:22:11.9 --> 1:22:18.0
+as soon as you go you leave the room everyone who's left in the room will go right which is what
+
+1:22:18.0 --> 1:22:22.2
+which is the attitude towards gold today that's going to be the attitude towards bitcoin so it's
+
+1:22:22.2 --> 1:22:29.2
+a steam valve but not in the way you think well would you agree that bitcoin and bitcoiners are
+
+1:22:29.2 --> 1:22:33.5
+better equipped to to bring their vision of the world into fruition than gold bugs because gold
+
+1:22:33.5 --> 1:22:38.6
+has literally been neutered by centralization physical centralization of supply and bitcoin
+
+1:22:38.6 --> 1:22:46.4
+sort of avoids that inherent centralization uh risk that exists with physical gold so so yes and
+
+1:22:46.4 --> 1:22:53.5
+know what what i would tell you though is that um what i call gold true believers have been fighting
+
+1:22:53.5 --> 1:23:00.7
+this fight for a lot longer than you have oh i know and and and the gold true believers when i
+
+1:23:00.7 --> 1:23:06.4
+talk to them about this about the way they've been ghettoized the way they've been relegated
+
+1:23:06.4 --> 1:23:15.7
+into a socially acceptable role of disgruntlement right they get it they they they get it and and
+
+1:23:15.7 --> 1:23:17.7
+And I don't think Bitcoiners get it yet.
+
+1:23:17.8 --> 1:23:21.2
+They're so excited that, oh, we're a store of value.
+
+1:23:21.3 --> 1:23:22.4
+We're like digital gold.
+
+1:23:22.6 --> 1:23:25.8
+And it's like, don't be excited about this.
+
+1:23:26.8 --> 1:23:28.0
+Really, don't be.
+
+1:23:28.9 --> 1:23:37.2
+Because there's so much more that this technology could be achieving than trading it, which I get it.
+
+1:23:37.2 --> 1:23:38.1
+We all want to make money.
+
+1:23:38.2 --> 1:23:38.5
+Trade it.
+
+1:23:38.6 --> 1:23:38.8
+Fine.
+
+1:23:39.0 --> 1:23:39.2
+Good.
+
+1:23:39.4 --> 1:23:39.6
+Go.
+
+1:23:40.1 --> 1:23:40.2
+Right?
+
+1:23:40.5 --> 1:23:42.0
+Just like you can trade gold.
+
+1:23:42.0 --> 1:23:47.5
+But putting gold in your safe deposit box,
+
+1:23:47.5 --> 1:23:49.3
+by the way, did you know that some banks
+
+1:23:49.3 --> 1:23:50.8
+are no longer allowing you to keep gold
+
+1:23:50.8 --> 1:23:51.7
+in your safe deposit box?
+
+1:23:51.9 --> 1:23:54.0
+Well, Italy's raiding the safety deposit box,
+
+1:23:54.1 --> 1:23:54.3
+aren't they?
+
+1:23:54.6 --> 1:23:59.4
+So this is all towards a move towards electronic cash.
+
+1:23:59.9 --> 1:24:00.3
+Yes.
+
+1:24:00.5 --> 1:24:01.6
+Censorship, embrace, and cash.
+
+1:24:01.8 --> 1:24:04.4
+And what I'm telling you is this is Caesar's business.
+
+1:24:04.5 --> 1:24:06.3
+Render unto Caesar that which is Caesar's.
+
+1:24:07.2 --> 1:24:11.2
+And we have, there's so much we can accomplish
+
+1:24:11.2 --> 1:24:19.6
+by resisting caesar outside of what is his because we we we have let caesar take over so much
+
+1:24:19.6 --> 1:24:25.6
+that doesn't belong to caesar's money belongs to caesar all right good fine have it there's a lot
+
+1:24:25.6 --> 1:24:31.7
+that we've given up to caesar and i damn well want to take that back yeah you're i mean we're
+
+1:24:31.7 --> 1:24:36.4
+you're preaching to the choir here i think money money i am and i'm not right because because because
+
+1:24:36.4 --> 1:24:42.9
+Because I know that it's so hard to let go of this notion of I can have the money too.
+
+1:24:43.3 --> 1:24:50.8
+And the tough love I'm giving to you here is you can't have the money.
+
+1:24:51.1 --> 1:24:53.6
+I'm sorry, but you can't have the money.
+
+1:24:54.0 --> 1:24:56.4
+The problem with this conversation is I'm mistaken.
+
+1:24:56.9 --> 1:24:57.2
+Thank you.
+
+1:24:57.5 --> 1:24:58.2
+Hi, freaks.
+
+1:24:58.7 --> 1:25:02.7
+Ben, Marty's pack goes by freak.
+
+1:25:03.0 --> 1:25:04.8
+So sort of equivalent there.
+
+1:25:05.6 --> 1:25:09.8
+One of the frustrating parts about this conversation, at least this part of the conversation for me,
+
+1:25:09.8 --> 1:25:13.5
+is that I think the substrates of Bitcoin and gold are fundamentally different.
+
+1:25:13.8 --> 1:25:18.1
+You talk about the government saying, okay, yeah, bury it in your backyard.
+
+1:25:18.8 --> 1:25:25.9
+I think for me, the big difference is that Bitcoin can be teleported to somebody else's backyard immediately.
+
+1:25:26.3 --> 1:25:34.4
+And so that feature makes it into sort of a substrate for value transmission that gold could never even have.
+
+1:25:34.4 --> 1:26:00.4
+I get it. You know? You're right. You're right. It's better. It's better. It's better than gold, right? For that reason, I can think of other reasons too, right? But you're in the same, that's a difference of degree or attribute, not a difference in category, right?
+
+1:26:00.4 --> 1:26:14.0
+So what I think is that the way in which Bitcoin is co-opted is to, A, introduce a more narrative-friendly censorship-embracing coin.
+
+1:26:14.0 --> 1:26:15.0
+I think that's coming.
+
+1:26:15.1 --> 1:26:19.5
+I think Libra is the first of many that are coming down the pike.
+
+1:26:20.0 --> 1:26:27.3
+And then I think the second piece of this is to relegate Bitcoin
+
+1:26:27.3 --> 1:26:33.3
+and any sort of censorship-resistant store of value into this category
+
+1:26:33.3 --> 1:26:35.6
+to tell you who you are.
+
+1:26:36.6 --> 1:26:39.2
+I know who you want to be, right?
+
+1:26:39.2 --> 1:26:43.4
+You want to be the way to route around the state and the state's money.
+
+1:26:43.4 --> 1:26:51.0
+And you are, by being told, oh, you're a store of value,
+
+1:26:51.6 --> 1:26:55.7
+you are being relegated to a category that does not allow you to route around.
+
+1:26:55.8 --> 1:27:02.4
+Instead, it's a category that creates of you a socially acceptable disgruntlement.
+
+1:27:02.8 --> 1:27:03.3
+Yes.
+
+1:27:03.4 --> 1:27:08.5
+And so the store of value narrative and framing in particular,
+
+1:27:08.5 --> 1:27:12.8
+I think that's just a product of the timeline of Bitcoin and where we are right now.
+
+1:27:12.8 --> 1:27:18.5
+so i'd say this a lot in the newsletter on the podcast is like if bitcoin is to be money it
+
+1:27:18.5 --> 1:27:22.9
+should be a store value like eventually it'll be a store value medium of exchange a unit of count
+
+1:27:22.9 --> 1:27:28.3
+and a unit of account and just you're not going to get that out of the box at once like you're
+
+1:27:28.3 --> 1:27:32.8
+not going to have a perfect money because money you have to come to agree that it is a particular
+
+1:27:32.8 --> 1:27:38.7
+monetary good is is good for the double coincidence of once problem so yes while bitcoin may be a
+
+1:27:38.7 --> 1:27:45.2
+store it may be market and rightfully so is better use case as a store of value than a medium of
+
+1:27:45.2 --> 1:27:53.3
+exchange now because uh it sending sending at the protocol once you go into the store of value world
+
+1:27:53.3 --> 1:27:58.8
+it's a one-way street you can't come back from that into why well there's change there's because
+
+1:27:58.8 --> 1:28:05.6
+i'll tell you why because i'll tell you why if you think i am i am preserving and saving value here
+
+1:28:05.6 --> 1:28:07.4
+in gold or what have you.
+
+1:28:09.0 --> 1:28:10.3
+And now I'm going to turn around,
+
+1:28:10.4 --> 1:28:12.2
+I'm going to spend that on a cup of coffee?
+
+1:28:14.1 --> 1:28:14.5
+What?
+
+1:28:18.6 --> 1:28:19.9
+Why would I do that?
+
+1:28:20.9 --> 1:28:23.0
+Because you need to drink coffee.
+
+1:28:23.2 --> 1:28:23.7
+You need to eat.
+
+1:28:25.3 --> 1:28:28.4
+So, but my point is that my investments,
+
+1:28:28.7 --> 1:28:31.2
+the things that I am investing in
+
+1:28:31.2 --> 1:28:32.7
+because I think that they are going to,
+
+1:28:32.7 --> 1:28:52.2
+So investing in the stock market is another way to try to preserve value, to do something where, okay, if there's an inflation, if that's hitting at my cash, right, I'm going to buy a cash-flowing real-world company.
+
+1:28:52.2 --> 1:29:12.7
+You know, I want to buy, you know, a fractional ownership share in those cash flows because I believe, if I pick the right companies, that that company, they can grow their cash flows at least as fast as, and if they've got pricing power, more quickly than the hit that my currency takes in the form of inflation, right?
+
+1:29:13.3 --> 1:29:18.5
+So when I make an investment like that, then that's its purpose.
+
+1:29:18.7 --> 1:29:21.6
+Its purpose there is to preserve my wealth, like you were talking before.
+
+1:29:21.6 --> 1:29:33.3
+I've worked my whole freaking life for this and spent, you know, years and years, and I'll be damned if I'm going to let, you know, just some printing press and, you know, take that away from me.
+
+1:29:34.1 --> 1:29:42.4
+Well, all right, if I've got to cash in my investment because I've got to freaking live, I've got to pay the rent, I get it, right?
+
+1:29:42.4 --> 1:29:50.8
+But you're not going to go to a store of value to become a medium of exchange
+
+1:29:50.8 --> 1:29:57.4
+any more than somebody who's got a couple of gold bars in a safe deposit box
+
+1:29:57.4 --> 1:30:01.2
+goes in and says, oh, well, I need to pay the rent this way.
+
+1:30:01.2 --> 1:30:04.6
+I'm going to shave off some gold, trade it in, and
+
+1:30:04.6 --> 1:30:06.2
+and trade that in for what I'm doing.
+
+1:30:06.5 --> 1:30:09.0
+Going into that store of value world,
+
+1:30:09.9 --> 1:30:10.9
+I'd say it's impossible.
+
+1:30:11.0 --> 1:30:14.0
+Let's just say it makes it extremely, extremely difficult, right,
+
+1:30:14.1 --> 1:30:15.9
+to move it back to a medium of exchange
+
+1:30:16.3 --> 1:30:18.7
+because the purpose is very different.
+
+1:30:19.9 --> 1:30:22.9
+Yes, the purpose is different, but it could be both, right,
+
+1:30:22.9 --> 1:30:25.3
+if the monetary supply is not being expanded
+
+1:30:25.3 --> 1:30:29.2
+and the ability to be both is, again, unique against gold.
+
+1:30:29.3 --> 1:30:31.6
+Like nobody's going to bring a gold bar and start shaving it off.
+
+1:30:32.8 --> 1:30:34.6
+that's not practical.
+
+1:30:34.8 --> 1:30:37.0
+Bitcoin, like layer two, like lightning,
+
+1:30:37.3 --> 1:30:38.9
+you can send satoshis,
+
+1:30:39.0 --> 1:30:40.8
+you can send a fraction of a Bitcoin.
+
+1:30:41.0 --> 1:30:43.6
+I know there's a practicalness to,
+
+1:30:44.2 --> 1:30:45.6
+it's like James was saying,
+
+1:30:45.7 --> 1:30:48.5
+yes, it's also easier to move it
+
+1:30:48.5 --> 1:30:49.6
+from one yard to another.
+
+1:30:49.7 --> 1:30:52.6
+It's easier to shave little bits of it off.
+
+1:30:53.9 --> 1:30:55.3
+So stipulated, right?
+
+1:30:55.6 --> 1:30:59.5
+My point's, again, a category differential, right?
+
+1:30:59.6 --> 1:31:00.8
+What about monetary history?
+
+1:31:00.8 --> 1:31:06.4
+Gold was used as a medium of exchange and a store of value throughout history for 4,000 years.
+
+1:31:06.7 --> 1:31:13.2
+Why are we – you're – why are you doing this?
+
+1:31:13.9 --> 1:31:19.7
+Why are you doing – so that – again, that ship has freaking sailed, right?
+
+1:31:19.9 --> 1:31:28.3
+And if there was some risk that the government perceived that, oh, my God, this could be an alternative to –
+
+1:31:28.3 --> 1:31:30.9
+that people start taking the cash, right?
+
+1:31:31.0 --> 1:31:32.1
+So that's, you know,
+
+1:31:33.5 --> 1:31:36.2
+people start taking this as an alternative
+
+1:31:36.2 --> 1:31:40.2
+or worse, preferring it to taking dollars, right?
+
+1:31:40.6 --> 1:31:44.5
+Well, that's when you get the jackboot, right?
+
+1:31:44.6 --> 1:31:45.9
+That's when you get, all right, sorry,
+
+1:31:46.0 --> 1:31:47.4
+all these exchanges are shut down.
+
+1:31:47.7 --> 1:31:49.7
+And it's just like you did with gold,
+
+1:31:49.9 --> 1:31:51.1
+just like you did with gold.
+
+1:31:51.2 --> 1:31:53.1
+And this is something Bitcoin is very upfront about
+
+1:31:53.1 --> 1:31:55.9
+and very, this is on the top of
+
+1:31:55.9 --> 1:31:57.4
+at least some of the most
+
+1:31:59.0 --> 1:32:00.3
+sort of thoroughly thinking
+
+1:32:00.3 --> 1:32:01.3
+Bitcoiners that I know
+
+1:32:01.3 --> 1:32:02.2
+is everybody's thinking
+
+1:32:02.2 --> 1:32:02.9
+of a state actor.
+
+1:32:03.1 --> 1:32:03.4
+Everybody's thinking
+
+1:32:03.4 --> 1:32:04.3
+of the final boss
+
+1:32:04.3 --> 1:32:06.1
+and how to fortify the system
+
+1:32:06.1 --> 1:32:07.7
+and get to a level
+
+1:32:07.7 --> 1:32:08.7
+of decentralization.
+
+1:32:08.9 --> 1:32:09.0
+But Marty, think about
+
+1:32:09.0 --> 1:32:09.7
+what you're saying here.
+
+1:32:09.8 --> 1:32:10.9
+What you are saying is,
+
+1:32:11.3 --> 1:32:13.3
+gosh, I'm going to be
+
+1:32:13.3 --> 1:32:14.0
+sitting pretty
+
+1:32:16.2 --> 1:32:18.2
+when the world freaking ends.
+
+1:32:19.1 --> 1:32:20.0
+This is what I mean
+
+1:32:20.0 --> 1:32:20.6
+by negative energy.
+
+1:32:20.6 --> 1:32:21.3
+I don't want the world to end.
+
+1:32:21.7 --> 1:32:24.1
+Well, you want it to end enough,
+
+1:32:24.3 --> 1:32:25.5
+right, so that
+
+1:32:25.5 --> 1:32:33.0
+dollar so we have to go back to some you know quote unquote sound money standard well right
+
+1:32:33.0 --> 1:32:41.3
+and when when you think about the deflationary shock that would be required for that right it
+
+1:32:41.3 --> 1:32:50.3
+means that you know the the average house price in america would be you know five thousand dollars
+
+1:32:50.9 --> 1:32:57.0
+right that that that's what you're talking about and and and that that is a deflationary shock of
+
+1:32:58.7 --> 1:33:03.3
+unparalleled proportions right but that's what you're saying okay if if that happens i win
+
+1:33:04.2 --> 1:33:08.4
+and and again i'm telling you that it's such a miserable way to go through life
+
+1:33:09.6 --> 1:33:14.9
+it is such a miserable way to go through life well this is where i get so i don't i'm not
+
+1:33:15.8 --> 1:33:18.9
+praying for the end of the world or the end of the financial system having worked in it
+
+1:33:18.9 --> 1:33:24.6
+and looking at it and looking at you know where it seems that it's going with modern monetary
+
+1:33:24.6 --> 1:33:30.1
+theory like more money printing it's like what like i think this is bitcoin is completely necessary
+
+1:33:30.1 --> 1:33:36.5
+in our day and age because without it we are just going to drift on this ship towards a dystopian
+
+1:33:36.5 --> 1:33:45.0
+future that nobody wants and um it's okay so so we're in complete agreement about where the ship
+
+1:33:45.0 --> 1:33:53.2
+is going yeah and and and what i'm asking for so and it's hard it is a hard ask it's a tough ask
+
+1:33:53.2 --> 1:34:06.8
+i'm saying that there are ways to change the our society on the ship right that we're not going to
+
+1:34:06.8 --> 1:34:12.4
+storm the bridge and get the captains to to to stop sailing us in particular direction
+
+1:34:12.4 --> 1:34:21.6
+but if we can change the way we think and hear the captain's announcements over the loudspeaker
+
+1:34:21.6 --> 1:34:28.2
+right that that is what changes everything right there so this this you know when i when i talk
+
+1:34:28.2 --> 1:34:31.6
+about these small l principles of liberalism it's talking about basically the scottish
+
+1:34:31.6 --> 1:34:37.7
+enlightenment you know it's guys like adam smith and and guys like that who weren't you know
+
+1:34:37.7 --> 1:34:44.9
+laissez-faire you know call of the wild you know kind of guys there's a role for government and
+
+1:34:44.9 --> 1:34:51.3
+and you you need all that right but but one of those those scottish enlightenment guys
+
+1:34:52.3 --> 1:35:00.0
+a real patriotic guy right he said you know i'd rather i'd rather i care not who writes the laws
+
+1:35:00.0 --> 1:35:07.1
+of a country if i can write the songs and what i'm saying is let's write the songs i like that
+
+1:35:07.1 --> 1:35:12.5
+let's write let's write the songs let's let's let's let's change our society in the way that
+
+1:35:12.5 --> 1:35:23.7
+a civic religion can change the society uh in in a way that has i think uh a lot of historical
+
+1:35:23.7 --> 1:35:29.6
+examples of success in a way that challenging caesar over money does not okay
+
+1:35:31.3 --> 1:35:36.1
+all right the last question on bitcoin and money like what is the future of money then
+
+1:35:36.1 --> 1:35:41.3
+I guess money just destined to be the state controlled tool that steals from
+
+1:35:41.3 --> 1:35:41.8
+you over time.
+
+1:35:42.7 --> 1:35:43.1
+Yes.
+
+1:35:43.5 --> 1:35:43.9
+Yes.
+
+1:35:44.5 --> 1:35:44.8
+Ah,
+
+1:35:45.2 --> 1:35:46.2
+that's so pessimistic.
+
+1:35:49.0 --> 1:35:49.5
+Hey,
+
+1:35:51.1 --> 1:35:51.5
+like I say,
+
+1:35:51.5 --> 1:35:51.9
+it's,
+
+1:35:51.9 --> 1:35:52.2
+it's,
+
+1:35:52.2 --> 1:35:52.4
+it's,
+
+1:35:52.4 --> 1:35:52.8
+it's,
+
+1:35:52.8 --> 1:35:53.1
+it's,
+
+1:35:53.2 --> 1:35:54.1
+tough love.
+
+1:35:55.5 --> 1:35:56.0
+Right.
+
+1:35:56.3 --> 1:35:56.5
+And,
+
+1:35:56.6 --> 1:35:56.8
+and,
+
+1:35:56.9 --> 1:35:57.9
+and I wish it were otherwise,
+
+1:35:57.9 --> 1:36:01.6
+but for it to be otherwise requires you to,
+
+1:36:01.8 --> 1:36:03.8
+to do something I don't want to wish on anybody,
+
+1:36:03.8 --> 1:36:05.6
+which is the guns and bullets route.
+
+1:36:07.1 --> 1:36:07.6
+yeah
+
+1:36:08.1 --> 1:36:09.0
+no it's heavy
+
+1:36:09.0 --> 1:36:10.8
+no this has been great
+
+1:36:12.6 --> 1:36:13.3
+getting this
+
+1:36:13.3 --> 1:36:14.6
+I mean as a Bitcoiner
+
+1:36:14.6 --> 1:36:15.7
+somebody writes about it every day
+
+1:36:15.7 --> 1:36:16.7
+talks about it every week
+
+1:36:16.7 --> 1:36:18.9
+it's important to have these tough conversations
+
+1:36:18.9 --> 1:36:20.7
+I am still optimistic that it's possible
+
+1:36:20.7 --> 1:36:21.6
+good I'm glad
+
+1:36:21.6 --> 1:36:22.8
+I wouldn't have it any other way
+
+1:36:22.8 --> 1:36:23.6
+honestly Marty
+
+1:36:23.6 --> 1:36:25.0
+it's been fantastic being here
+
+1:36:25.0 --> 1:36:27.7
+thanks for giving me the opportunity to come on
+
+1:36:27.7 --> 1:36:28.5
+I really appreciate it
+
+1:36:28.5 --> 1:36:30.1
+well I have one more topic to talk about
+
+1:36:30.1 --> 1:36:33.2
+if you are willing to indulge
+
+1:36:34.1 --> 1:36:35.9
+another way that you took back your autonomy
+
+1:36:35.9 --> 1:36:39.3
+of me is something i'm just fascinated about because you shared this re-shared this article
+
+1:36:39.3 --> 1:36:45.4
+on the fourth of july is you decided to homeschool your kids and uh one thing that really stuck out
+
+1:36:45.4 --> 1:36:51.5
+to me out to me in that article in particular that that newsletter in particular uh was the
+
+1:36:51.5 --> 1:36:55.4
+fact that you said the amount of stress that was lifted off your shoulders immediately just because
+
+1:36:55.4 --> 1:36:59.5
+the time you were able to save each day so what off my shoulders right right off my shoulders
+
+1:36:59.5 --> 1:37:05.4
+yes off my children's shoulders and first of all let me say when i say we decided to homeschool
+
+1:37:05.4 --> 1:37:12.1
+that's an entirely a royal we right i do so little of the actual work around this it's it's my wife
+
+1:37:12.1 --> 1:37:18.1
+doing a lot of the the work and it's and it's a work again that is shared in a community
+
+1:37:18.1 --> 1:37:25.9
+right it's finding like-minded families so we're not religious wackos right we're not um you know
+
+1:37:25.9 --> 1:37:33.9
+unschoolers right it's a belief in a i'll call it a classical education and you pool your resources
+
+1:37:33.9 --> 1:37:39.7
+and you hire the chemistry teacher right it's a it's a movable feast where you're playing this
+
+1:37:39.7 --> 1:37:45.4
+sort of active role it's it's it's where you are acting in partnership with your local school
+
+1:37:45.4 --> 1:37:52.9
+they're not the enemy that your local schools are great right and and i don't begrudge a thing about
+
+1:37:53.8 --> 1:37:59.1
+public education right i don't begrudge the taxes i pay hell i'd pay more don't tell anyone i'd pay
+
+1:37:59.1 --> 1:38:08.2
+more right and and we had a luxury of being able to go down this path it was the best thing we ever
+
+1:38:08.2 --> 1:38:15.7
+did right it's a luxury because of the just the the my my kids were up for it you know we had a
+
+1:38:15.7 --> 1:38:21.4
+family situation that allowed us to do it it's not for everybody right either by aptitude or just
+
+1:38:21.4 --> 1:38:28.2
+just can't swing it you just can't make it work but what everyone can do is play an active
+
+1:38:28.2 --> 1:38:34.6
+participatory role in their children's education and realize you're not sharing responsibility
+
+1:38:34.6 --> 1:38:41.5
+with the state when you send your kids off to school. This is not a joint venture in child
+
+1:38:41.5 --> 1:38:48.2
+raising between you and the government, right? It's your responsibility all the time, all the
+
+1:38:48.2 --> 1:38:54.8
+time. And playing that sort of active role and understanding, yeah, you know what? It's tough.
+
+1:38:54.8 --> 1:39:00.7
+is difficult this is your job that that changes everything changes everything how do you even go
+
+1:39:00.7 --> 1:39:05.6
+about like structuring a curriculum is it is it do you see what your your kids are interested in
+
+1:39:05.6 --> 1:39:10.9
+and sort of push them in a certain direction or well it's it's a it's it's a couple of things it
+
+1:39:10.9 --> 1:39:16.8
+is first of all there there's so many resources available uh online today that that make this
+
+1:39:17.4 --> 1:39:27.8
+possible. Second, and this is really I found only true in the United States, there is much less of a
+
+1:39:28.8 --> 1:39:37.3
+look askance in a social penalty that you pay from homeschooling in the U.S. than you do in
+
+1:39:37.3 --> 1:39:44.0
+other countries. You can homeschool in other countries. It's not, there is a path though
+
+1:39:44.0 --> 1:39:48.0
+where your homeschooling can absolutely be
+
+1:39:48.0 --> 1:39:52.1
+and in my view should be a college preparatory path, right?
+
+1:39:52.3 --> 1:39:57.6
+So colleges today, it's not weird.
+
+1:39:57.6 --> 1:40:00.1
+It's not looked at so unusually.
+
+1:40:00.5 --> 1:40:05.3
+It's part of the road there, right?
+
+1:40:05.6 --> 1:40:10.7
+So it is so much easier today
+
+1:40:12.0 --> 1:40:19.6
+than you know any decade or you know in the past to to homeschool your kids
+
+1:40:21.2 --> 1:40:24.9
+um and look you can go back and forth we know lots of parents who you know the homeschool
+
+1:40:24.9 --> 1:40:28.1
+for a couple years say middle school because middle school is a crappy experience for everyone
+
+1:40:28.1 --> 1:40:32.5
+that's terrible imagine moving to a new town it's oh my god right it's terrible and then you
+
+1:40:32.5 --> 1:40:36.6
+you know you you go back to the local school for high school you can go back and forth like i say
+
+1:40:36.6 --> 1:40:42.9
+the local public schools are not the enemy right they're an ally in this they really are and and
+
+1:40:42.9 --> 1:40:48.2
+so it's it's it's a matter of of taking that active involvement in your child's education
+
+1:40:48.2 --> 1:40:55.0
+all the time not just when they're home right but but all the time and structuring that mix
+
+1:40:55.0 --> 1:41:04.2
+in that curriculum that works for your family that's what that that's all it is and so if you
+
+1:41:04.2 --> 1:41:09.5
+don't mind me asking like what what were your your daughters drawn towards and to learn about
+
+1:41:11.0 --> 1:41:16.9
+each have different interests it's it it is a a class again i'll call it a classical education
+
+1:41:16.9 --> 1:41:26.7
+right right meaning that it is you know the it's it's it's it's all the usual subjects right and
+
+1:41:26.7 --> 1:41:32.9
+and yet you take all the ap classes you you you but you're doing it in a participatory way
+
+1:41:32.9 --> 1:41:40.7
+you're doing it in a way that allows the families in these cooperatives right there's a series of
+
+1:41:40.7 --> 1:41:46.8
+co-ops that you can you join and you find good like-minded families you either hire teachers
+
+1:41:46.8 --> 1:41:55.0
+in certain subjects families have have ability so so so my wife is a lawyer right so she teaches
+
+1:41:55.0 --> 1:42:02.8
+the debate class of these homeschoolers and you know as i was high school i didn't think anything
+
+1:42:02.8 --> 1:42:08.3
+about debate that just seemed like you know just just something weird to do man it's been just
+
+1:42:08.3 --> 1:42:13.6
+fantastic they've won the you know the state championships and these teams and i find it so
+
+1:42:13.6 --> 1:42:21.4
+useful particularly for uh for for young women for girls right to to to learn critical thinking
+
+1:42:21.4 --> 1:42:30.3
+and critical speaking right the ability to get up and you know argue with you know these kind of
+
+1:42:30.9 --> 1:42:37.4
+mansplainer boys in training and and and hold their own of this so so what you end up with
+
+1:42:37.4 --> 1:42:43.6
+in these classes these debate classes for homeschoolers are children of different ages
+
+1:42:43.6 --> 1:42:47.0
+because that's the other thing you get a homeschooling experience it's not let's warehouse
+
+1:42:47.0 --> 1:42:53.7
+you know 30 or 40 13 year olds all together one group and kind of heard them from room to room
+
+1:42:53.7 --> 1:43:00.7
+for most of the day right it's it's it's children of different ages right boys and girls all working
+
+1:43:00.7 --> 1:43:07.5
+together to uh argue with each other and develop their critical thinking abilities i mean people
+
+1:43:07.5 --> 1:43:11.1
+always ask you know homeschooling well you know how do they get socialized you know aren't don't
+
+1:43:11.1 --> 1:43:16.6
+you worry about socialization of your kids and my answer is you know don't you right right right
+
+1:43:16.6 --> 1:43:24.9
+and and and the socialization that happens in in a in a in a group of you know multiple ages
+
+1:43:25.8 --> 1:43:31.7
+boys girls different backgrounds because you also get a lot of different class backgrounds
+
+1:43:31.7 --> 1:43:36.4
+in in homeschooling you you get people who got a lot of money you got people who got no money
+
+1:43:37.3 --> 1:43:43.9
+and and and you you put that group together and they're all there to develop critical thinking
+
+1:43:43.9 --> 1:43:49.9
+and reading abilities you know that's the kind of socialization that i sure get get get get can
+
+1:43:49.9 --> 1:43:56.5
+get behind that's something like the montessori uh sort of structure just allocated yeah there
+
+1:43:56.5 --> 1:44:00.9
+are a lot of elements around this and again this is you know nobody's inventing cold fusion here
+
+1:44:00.9 --> 1:44:07.9
+these are ideas that whether i'm talking about it when it comes to investing in finance or
+
+1:44:07.9 --> 1:44:12.7
+whether i'm talking about you know our families and our political lives you know shit man we're
+
+1:44:12.7 --> 1:44:18.8
+not we're not smarter than socrates and we're not wiser than jesus right and and so you've got you
+
+1:44:18.8 --> 1:44:26.5
+know the the core thing of socrates was know thyself yeah right on brother i mean know thyself
+
+1:44:26.5 --> 1:44:34.4
+right and and and and keep that that that north star of your own autonomy and your own identity
+
+1:44:34.4 --> 1:44:39.2
+right and jesus is the golden rule right do it do unto others as they would do unto you
+
+1:44:39.2 --> 1:44:48.1
+right think cooperatively right yeah yeah that that's that's how society is made you yeah just
+
+1:44:48.1 --> 1:44:53.0
+apply those two rules it's like what i call you know from friday night lights right it's clear
+
+1:44:53.0 --> 1:44:59.8
+eyes know yourself full hearts do unto others as they would do unto you can't lose clear eyes full
+
+1:44:59.8 --> 1:45:04.7
+hearts can't lose it's true for high school football in texas and it's true for our lives
+
+1:45:04.7 --> 1:45:09.9
+today it really is it's a good model to live by it's uh i've blown through that series many times
+
+1:45:09.9 --> 1:45:15.6
+in the past no it's true it's it is and that's what i think draws us to bitcoin pointing the
+
+1:45:15.6 --> 1:45:21.1
+james here next to me is that bitcoin really does force you to know who you are and in many aspects
+
+1:45:21.1 --> 1:45:23.8
+because you have to take control of it
+
+1:45:23.8 --> 1:45:26.3
+and you have to make that decision.
+
+1:45:26.3 --> 1:45:27.8
+Am I willing to take control of this?
+
+1:45:30.3 --> 1:45:31.1
+I think...
+
+1:45:31.1 --> 1:45:32.7
+Yeah, look, I love it.
+
+1:45:32.7 --> 1:45:33.9
+So make money with it.
+
+1:45:34.0 --> 1:45:35.2
+I'm not saying don't make money.
+
+1:45:35.3 --> 1:45:37.4
+I'm not saying live like a freaking monk.
+
+1:45:38.2 --> 1:45:39.5
+Make some money with it.
+
+1:45:41.0 --> 1:45:42.5
+I don't want to make some money.
+
+1:45:42.5 --> 1:45:43.4
+I want to make money.
+
+1:45:43.5 --> 1:45:44.5
+We want to make new money.
+
+1:45:44.7 --> 1:45:45.6
+And that's where we disagree.
+
+1:45:45.9 --> 1:45:46.7
+That's where we disagree.
+
+1:45:46.9 --> 1:45:47.9
+If you make money,
+
+1:45:47.9 --> 1:45:49.4
+you're getting into Caesar's business
+
+1:45:49.4 --> 1:45:52.3
+and you are going to be either taken out on the street and shot
+
+1:45:52.3 --> 1:45:53.9
+or you're going to be co-opted
+
+1:45:53.9 --> 1:45:58.6
+or you're going to be turned into the safe, grumpy old man yelling at clouds.
+
+1:45:59.2 --> 1:46:01.2
+And what I'm saying is make money.
+
+1:46:02.1 --> 1:46:06.4
+Don't make the money, but make yourself some money.
+
+1:46:06.6 --> 1:46:06.8
+Profit.
+
+1:46:06.8 --> 1:46:07.6
+Make some profit, right?
+
+1:46:07.7 --> 1:46:08.2
+Trade it.
+
+1:46:08.3 --> 1:46:09.4
+Do all this.
+
+1:46:11.6 --> 1:46:14.2
+And use that for good, right?
+
+1:46:14.2 --> 1:46:19.3
+Use it to develop this technology in a modern way, right?
+
+1:46:19.4 --> 1:46:22.4
+that we can really change the culture
+
+1:46:22.4 --> 1:46:24.1
+of this ship we're sailing on.
+
+1:46:24.1 --> 1:46:26.7
+Yeah, this is poetic that we're in Chainco Labs,
+
+1:46:26.7 --> 1:46:29.4
+a company started by two men who made a lot of money.
+
+1:46:29.5 --> 1:46:30.9
+Absolutely, God bless them.
+
+1:46:32.5 --> 1:46:33.9
+It's been a pleasure.
+
+1:46:34.1 --> 1:46:35.6
+Should we end on your announcement
+
+1:46:35.6 --> 1:46:37.0
+about the site moving away from ads?
+
+1:46:37.2 --> 1:46:40.9
+Yes, so like I say, it's been an evolution for me,
+
+1:46:41.1 --> 1:46:43.6
+not in my views about, again,
+
+1:46:43.8 --> 1:46:45.9
+the Karnak fatal flaw in Bitcoin.
+
+1:46:46.3 --> 1:46:48.9
+It's been absolutely an evolution for me
+
+1:46:48.9 --> 1:46:53.2
+to get to know the people in this community
+
+1:46:53.2 --> 1:46:56.6
+and just be in awe of that positive energy
+
+1:46:56.6 --> 1:47:01.8
+and that shared coyote spirit, frankly.
+
+1:47:02.1 --> 1:47:06.3
+And so we're making some changes on Epsilon Theory.
+
+1:47:06.5 --> 1:47:08.3
+We're getting rid of the ads on the website.
+
+1:47:09.2 --> 1:47:13.5
+We're going to move even more in the direction of
+
+1:47:13.5 --> 1:47:15.3
+pay what you can,
+
+1:47:15.3 --> 1:47:18.1
+and we're going to build this community, right?
+
+1:47:19.6 --> 1:47:27.4
+And we want to make a good living, so we're going to charge subscriptions, but we're not going to put up a total wall on this content.
+
+1:47:27.6 --> 1:47:35.2
+But part of what we're doing is we will start taking Bitcoin for subscriptions and for moving forward in our mission. right so we're gonna we're gonna
+
+1:47:35.8 --> 1:47:45.6
+So we're going to set up a node, whether some BTC pay server thing, and we'll have that up and running in a week or two.
+
+1:47:45.6 --> 1:47:49.9
+well it's great to hear you're using it as a medium of exchange you crazy crazy i know right
+
+1:47:49.9 --> 1:47:54.1
+exactly exactly ben uh shave off your bar goal your bar of gold
+
+1:47:56.2 --> 1:48:00.8
+um it's been a pleasure thank you so much for coming in anytime marty thank you for what you're
+
+1:48:00.8 --> 1:48:06.5
+doing oh it's it's extremely flattering to hear that from you again your writing is is profound
+
+1:48:06.5 --> 1:48:12.5
+in my mind and it it really helps develop a perspective of how the world works and
+
+1:48:12.5 --> 1:48:14.2
+And thank you for doing what you do as well.
+
+1:48:14.4 --> 1:48:15.1
+You got it, man.
+
+1:48:15.5 --> 1:48:16.3
+Peace and love, freaks.
+
+1:48:16.8 --> 1:48:17.1
+Be careful!

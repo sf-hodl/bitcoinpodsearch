@@ -1,0 +1,2813 @@
+0:00:00.8 --> 0:00:06.0
+Well, hey there, freaks. It's your boy, Marty, here to introduce this week's sponsor, the
+
+0:00:06.0 --> 0:00:10.8
+Cash App. You know all about them already. Cash App has been the number one finance app
+
+0:00:10.8 --> 0:00:16.3
+in the App Store for the last two years. They were the first P2P payments app to let you
+
+0:00:16.3 --> 0:00:21.4
+freaks buy it and sell Bitcoin. Then they were the first P2P payments app to let you
+
+0:00:21.4 --> 0:00:26.9
+withdraw Bitcoin to your own private keys. And now they're the first P2P payments app
+
+0:00:26.9 --> 0:00:32.4
+to allow you to withdraw, excuse me, to deposit Bitcoin on the app and then do with it what you
+
+0:00:32.4 --> 0:00:39.8
+may. I participated in Cash App Wednesday last week and sent my hashtag. They sent me $5 worth
+
+0:00:39.8 --> 0:00:45.0
+of Bitcoin and it was really cool. On top of this, they have their boost program, which allows you
+
+0:00:45.0 --> 0:00:49.5
+to go to merchants like Chick-fil-A, Whole Foods, Taco Bell. I go to Whole Foods and use it almost
+
+0:00:49.5 --> 0:00:54.3
+every day. And then I'll go walk to the coffee shop down the street, get a little coffee and use
+
+0:00:54.3 --> 0:00:59.9
+a second time that day to save a dollar the boost program is incredible um so make sure if you
+
+0:00:59.9 --> 0:01:04.1
+download the app you get the boost card as well and if you download the app make sure you use the
+
+0:01:04.1 --> 0:01:09.2
+promo code stacking sats because that'll allow you to get five dollars for free and then we will give
+
+0:01:09.2 --> 0:01:14.9
+five dollars to a charity of our choice um we're whittling that down right now the the charity
+
+0:01:14.9 --> 0:01:19.4
+will be decided on soon but let's help a good cause raise some money download the cash app today
+
+0:01:19.4 --> 0:01:25.1
+use the promo code stacking sats and enjoy this episode with the bull bitcoin team matt and i sat
+
+0:01:25.1 --> 0:01:30.1
+down with btc sessions and francis pollett and we had an incredible conversation talking about
+
+0:01:30.1 --> 0:01:35.2
+the old days we actually talked a lot about the segwit 2x wars um and it's a lot of history a lot
+
+0:01:35.2 --> 0:01:40.1
+of history in this episode it was fun to finally sit down with francis and and benny and and we
+
+0:01:40.1 --> 0:01:42.1
+had a really good time hope you freaks enjoy
+
+0:01:52.5 --> 0:01:55.3
+what is up freaks welcome back to tales from the crypt
+
+0:01:56.1 --> 0:02:00.4
+second recording of the day sitting down with two fine gentlemen and matt odell's with us again
+
+0:02:00.4 --> 0:02:05.0
+so fucking pumped so happy to be here guys uh we're sitting down with francis paulette
+
+0:02:05.0 --> 0:02:08.8
+and btc sessions from bull bitcoin very excited for this is a long time coming
+
+0:02:08.8 --> 0:02:12.7
+welcome to the podcast yeah thanks so much for inviting us yeah thanks for having me i love the
+
+0:02:12.7 --> 0:02:17.9
+show by the way i listen religiously thank you i uh like i was telling you earlier your your
+
+0:02:17.9 --> 0:02:22.8
+youtube videos from from years past i was a big fan of you're a good advocate no shit actually
+
+0:02:22.8 --> 0:02:26.8
+yeah you were traveling the world chilling bitcoin you actually watched oh shit that's
+
+0:02:26.8 --> 0:02:30.9
+fucking cool yeah i it blows my mind whenever somebody's like oh yeah you were like on a beach
+
+0:02:30.9 --> 0:02:37.8
+somewhere talking about hardware wallets yeah i'm like what no it's crazy so we're at what i wanted
+
+0:02:37.8 --> 0:02:44.1
+to start with is we had Eric Spano on the podcast months ago and he was the original
+
+0:02:44.1 --> 0:02:48.6
+founder of MyBills and handed it off to you guys. So I want to hear about the Montreal
+
+0:02:48.6 --> 0:02:52.9
+Bitcoin scene back in the day, how you came to meet Eric and how you came to acquire MyBills.
+
+0:02:53.6 --> 0:02:59.3
+Yeah, the Montreal Bitcoin scene, those years were the years with Eric and the Bitcoin MSC were
+
+0:02:59.3 --> 0:03:07.5
+2013, 2014. They were insane. When I think back of what we were doing, we were way too early for
+
+0:03:07.5 --> 0:03:12.6
+doing what we were doing. So the Bitcoin Embassy was a non-profit organization that was founded
+
+0:03:12.6 --> 0:03:18.6
+by three early Bitcoin adopters and Bitcoin entrepreneurs. And it was kind of, it was a
+
+0:03:18.6 --> 0:03:24.5
+four-story building downtown Montreal. And we kind of started it as a co-working space,
+
+0:03:25.5 --> 0:03:32.5
+as a, I guess, meetup space mostly. We did some, you know, kind of coin center public advocacy
+
+0:03:32.5 --> 0:03:37.2
+and stuff like that. And Eric came on board. He was helping us with the finances because he was
+
+0:03:37.2 --> 0:03:41.2
+studying in accounting but he came up with this great business idea so he came
+
+0:03:41.2 --> 0:03:45.4
+on board as kind of one of the resident like founders entrepreneurs and I don't
+
+0:03:45.4 --> 0:03:50.5
+know how he came up with the idea for Bills exactly but I was working at the
+
+0:03:50.5 --> 0:03:54.2
+Bitcoin Embassy so I was just helping him out on his project and it did
+
+0:03:54.2 --> 0:03:58.0
+extremely well and like Bills was really awesome because if someone's like well
+
+0:03:58.0 --> 0:04:01.1
+what can you spend with Bitcoin and I was just like well first of all you can
+
+0:04:01.1 --> 0:04:05.5
+just use a prepaid credit card and you just don't have a bank account you can
+
+0:04:05.5 --> 0:04:10.3
+spend fiat everywhere just paid off with bills you can pay any of the telcos with
+
+0:04:10.3 --> 0:04:13.4
+bills with bitcoin so that was like a great soundbite to like every journalist
+
+0:04:13.4 --> 0:04:19.7
+so and he was running bills like as a one-man operation he did pretty much
+
+0:04:19.7 --> 0:04:25.1
+everything himself he designed the UX he he really created the just a concept
+
+0:04:25.1 --> 0:04:30.6
+the brand and and and the website and then well you know not unfortunately but
+
+0:04:30.6 --> 0:04:34.8
+after a while he just got a really good opportunity to move to the US and to
+
+0:04:34.8 --> 0:04:40.6
+work for in consulting and like I was kind of crushed you know because like
+
+0:04:40.6 --> 0:04:44.3
+I've been pumping bills as part of you know my job at the Bitcoin Embassy I
+
+0:04:44.3 --> 0:04:47.4
+was promoting the Bitcoin companies in the space that were there were like
+
+0:04:47.4 --> 0:04:51.6
+residents there I was pumping bills I was helping him out on it and it was
+
+0:04:51.6 --> 0:04:56.4
+like we can't let that go but it's such a difficult thing to operate like a bill
+
+0:04:56.4 --> 0:05:00.3
+Bitcoin bill payment payment business it's such a difficult like not a lot of
+
+0:05:00.3 --> 0:05:03.6
+people were able like how can you sell that company to someone else when you
+
+0:05:03.6 --> 0:05:08.1
+built it entirely from the ground up and it's all dependent on like what you imagined um so luckily
+
+0:05:08.1 --> 0:05:12.4
+i mean i had some experience with it so we took it over and at the same time we were also running
+
+0:05:12.4 --> 0:05:18.8
+like a uh bitcoin cash to bitcoin counter so the bitcoin embassy had a legit like trading desk
+
+0:05:18.8 --> 0:05:24.0
+where people would come in sit down like here's a bunch of cash and like all right take our phones
+
+0:05:24.0 --> 0:05:28.8
+out you know pay them you know sell them bitcoin on the spot put the money in the safe uh so we
+
+0:05:28.8 --> 0:05:32.6
+We were kind of doing a bit of local Bitcoin initially, and then it just scaled.
+
+0:05:32.8 --> 0:05:38.8
+So we created this trading desk and it was great because in bills, people pay their bills
+
+0:05:38.8 --> 0:05:43.0
+with Bitcoin and at the counter people would buy Bitcoin.
+
+0:05:43.1 --> 0:05:46.8
+So we would get the Bitcoins from bills and sell it to the people at the counter, get
+
+0:05:46.8 --> 0:05:49.4
+the cash and then use that cash to pay the bills.
+
+0:05:50.0 --> 0:05:55.9
+So this idea of the two sided merger of a payment processor on one end where people
+
+0:05:55.9 --> 0:06:02.5
+are paying Bitcoin and an OTC desk where people are buying those Bitcoins made it so we avoided
+
+0:06:02.5 --> 0:06:07.0
+the exchanges. We didn't have to leave a lot of money on the exchanges for deposits. We weren't
+
+0:06:07.0 --> 0:06:11.4
+paying as much exchange fees. So it just turned out to be like a perfect match, right? The OTC
+
+0:06:11.4 --> 0:06:15.0
+desk on one side and the bill payment on the other side. You didn't have to touch Quadriga at all?
+
+0:06:15.5 --> 0:06:21.5
+We did. We didn't have to touch Quadriga, but we stopped using them, I think like two years,
+
+0:06:21.5 --> 0:06:22.5
+It was two and a half years ago.
+
+0:06:23.4 --> 0:06:28.6
+We, of course, being in Bitcoin since like 2013, we all use Quadriga, right?
+
+0:06:28.7 --> 0:06:31.6
+Quadriga is like, it was like the Bitstamp of Canada, right?
+
+0:06:31.6 --> 0:06:32.3
+Or the Kraken of Canada.
+
+0:06:32.3 --> 0:06:33.0
+Everybody uses that.
+
+0:06:34.0 --> 0:06:39.2
+But, I mean, it was pretty obvious to a lot of the Bitcoin community that it was sketchy, right?
+
+0:06:39.4 --> 0:06:45.4
+And I think a lot of the people that left their money on there, they kind of knew that they were kind of taking out like a gamble,
+
+0:06:45.5 --> 0:06:48.2
+that it wasn't going to be them, but, you know, when the exit scam happens.
+
+0:06:48.8 --> 0:06:51.7
+But yeah, so we tried to avoid the exchanges as possible.
+
+0:06:52.3 --> 0:06:55.5
+And eventually, I took over Bills.
+
+0:06:55.8 --> 0:07:00.1
+I hired a software engineering team to have everything in-house.
+
+0:07:00.4 --> 0:07:03.3
+So Bills was built by a contracting company before.
+
+0:07:03.4 --> 0:07:04.6
+Now everything's in-house.
+
+0:07:04.6 --> 0:07:09.4
+So if you want to add a crazy feature, my devs are sitting next to me.
+
+0:07:09.5 --> 0:07:10.1
+I just ask them.
+
+0:07:10.9 --> 0:07:17.5
+And we merged Bills and my company that acquired the Bills from Eric
+
+0:07:17.5 --> 0:07:24.5
+with Bitcoin Brains from Calgary Alberta and these were they were running kind of
+
+0:07:24.5 --> 0:07:27.6
+the same operation as we were at the Bitcoin Embassy so they had a physical
+
+0:07:27.6 --> 0:07:32.0
+space they had like meetups people were coming in to buy miners and you ask
+
+0:07:32.0 --> 0:07:36.1
+questions and stuff like that so we merged the two companies to create like a
+
+0:07:36.1 --> 0:07:43.1
+pan-Canadian bigger company we didn't want to scale with VC money we didn't
+
+0:07:43.1 --> 0:07:49.6
+want to scale internationally at all. So we had both the same mindset that let's just serve the
+
+0:07:49.6 --> 0:07:55.2
+Canadian market extremely well and just focus on one cryptocurrency, which is Bitcoin, obviously,
+
+0:07:55.4 --> 0:07:58.4
+and not do anything else. Just serve the Canadians extremely well with Bitcoin
+
+0:07:59.2 --> 0:08:02.8
+and forget about everything else. And that turned out pretty well.
+
+0:08:03.3 --> 0:08:08.0
+Yeah. It seems like what you guys are building with Bull Bitcoin is you're building on momentum
+
+0:08:08.0 --> 0:08:12.7
+of the last five years so like you're you're it seems like everything's coming together for you
+
+0:08:12.7 --> 0:08:17.0
+guys in particular and so what was yeah totally what was the journey like for combining all this
+
+0:08:17.0 --> 0:08:23.1
+into one uh umbrella company that is bull bitcoin well yeah great question so when we first uh
+
+0:08:23.1 --> 0:08:28.3
+around like 2014 i mean we had these uh skype groups that were like today's telegram groups
+
+0:08:28.3 --> 0:08:35.1
+like of early bitcoin ogs like well back then we were just like bitcoiners and uh we had a canadian
+
+0:08:35.1 --> 0:08:40.1
+Bitcoin like Skype channel and they were in there and we kind of knew what they
+
+0:08:40.1 --> 0:08:44.3
+were doing there was like 2014 and then we just started to talk and then we
+
+0:08:44.3 --> 0:08:47.5
+started to do some trades between each other right some OTC trades for for
+
+0:08:47.5 --> 0:08:51.2
+liquidity and then they kind of just became our mentors because they had been
+
+0:08:51.2 --> 0:08:55.6
+doing that for like two years before us or a year and a half before us so we
+
+0:08:55.6 --> 0:08:59.3
+were just kind of like pen pals I guess like just we're doing trades and talking
+
+0:08:59.3 --> 0:09:03.7
+shit you know making fun of shit coins you know reviewing like GPUs and like
+
+0:09:03.7 --> 0:09:07.4
+minor ASICs and stuff like that so we just yeah we just became friends and
+
+0:09:07.4 --> 0:09:10.8
+eventually we just started to trade exclusively with each other like every
+
+0:09:10.8 --> 0:09:17.2
+single day so at some point I decided to quit doing blockchain consulting I did
+
+0:09:17.2 --> 0:09:21.2
+blockchain consulting for a year and a half and that was like horrible yeah
+
+0:09:21.2 --> 0:09:25.7
+what was that like that was like your soul dying like there's every worst
+
+0:09:25.7 --> 0:09:29.5
+thing you can imagine about a job like were you consulting for I was consulting
+
+0:09:29.5 --> 0:09:43.3
+I created a subsidiary of Grant Thornton in Quebec, and we were consulting for like energy companies, miners, some tax stuff, like just typical big five consulting.
+
+0:09:43.8 --> 0:09:49.3
+But like we were extremely Bitcoin only and trying to push that into the mainstream.
+
+0:09:50.1 --> 0:09:57.2
+And I didn't see me having the patience to like wait 15 years to convince the mainstream.
+
+0:09:57.2 --> 0:10:03.2
+And then I became much more interested and I talked to like Pierre Rochard and Bitstein and Save Dean.
+
+0:10:03.5 --> 0:10:06.2
+And through talking to them, I was like, fuck the mainstream.
+
+0:10:07.0 --> 0:10:10.5
+I don't want to, I don't have to, I don't have to sell Bitcoin.
+
+0:10:10.8 --> 0:10:11.5
+It sells itself.
+
+0:10:11.7 --> 0:10:12.0
+Okay.
+
+0:10:12.3 --> 0:10:14.3
+And I should be focused on just one thing.
+
+0:10:14.3 --> 0:10:17.7
+Like we were, we were thinking, oh, we're going to be the Trojan horse of Bitcoin in the institution.
+
+0:10:17.7 --> 0:10:26.4
+So we're going to start with open timestamps and like ECDSA signatures and PGP PKIs and like try to make them think that they're doing blockchain.
+
+0:10:26.4 --> 0:10:33.4
+But they're actually just doing like Bitcoin and we really had like a plan to do that and like, you know, sneak Bitcoin through the back door.
+
+0:10:33.5 --> 0:10:35.9
+So, oh, now you are using Bitcoin. You can't say you're not.
+
+0:10:36.9 --> 0:10:40.4
+But we decided that I just I was just grew tired of all the bullshit.
+
+0:10:40.5 --> 0:10:45.4
+Like I'm allergic to bullshit and I was having like severe allergic reactions every single day.
+
+0:10:46.1 --> 0:10:49.1
+So, yeah, so I stopped doing that. And then, yeah, that's how I made Dave.
+
+0:10:49.1 --> 0:10:50.9
+So we just became super good friends and I quit that.
+
+0:10:50.9 --> 0:10:56.0
+I spent like a year a month on vacation and then you know kind of like you know
+
+0:10:56.0 --> 0:10:59.3
+when Jack Dorsey came back from his like meditation he would like went full
+
+0:10:59.3 --> 0:11:03.7
+Bitcoin maximalist I had a kind of yeah I had a similar kind of experience
+
+0:11:03.7 --> 0:11:06.8
+where I was like just a month on the beach and doing nothing and I was just
+
+0:11:06.8 --> 0:11:11.3
+like I just I don't know I spent too much time thinking I don't know and I
+
+0:11:11.3 --> 0:11:15.5
+just decided to go full full Bitcoin maximalist and call Dave and said yeah
+
+0:11:15.5 --> 0:11:19.8
+this is like the time and we both felt like this was the time to go Bitcoin
+
+0:11:19.8 --> 0:11:25.9
+only and to like specifically make a Bitcoin only brand and to make that like our thing.
+
+0:11:26.2 --> 0:11:32.4
+I mean, our main thing, which is Bitcoin only, Cypherpunk and just the highest standards.
+
+0:11:32.6 --> 0:11:34.6
+And I think that was like really a good timing.
+
+0:11:34.8 --> 0:11:37.5
+And I'm seeing a lot of other companies that are kind of going in the same direction.
+
+0:11:38.0 --> 0:11:43.3
+And I see this just spontaneous convergence of like what we should be focusing on the
+
+0:11:43.3 --> 0:11:44.1
+priorities, basically.
+
+0:11:44.3 --> 0:11:45.4
+Everybody's priorities are getting straight.
+
+0:11:45.6 --> 0:11:46.8
+And I'm pretty happy with that.
+
+0:11:46.8 --> 0:11:53.2
+what uh what priorities in particular you think are becoming aligned uh well i mean when when we
+
+0:11:53.2 --> 0:12:00.5
+first so so i got basically francis and bitcoin brains uh they poached me from my old job so i
+
+0:12:00.5 --> 0:12:06.0
+was you know i was lucky enough to be already working full-time like in the the crypto space
+
+0:12:06.0 --> 0:12:12.1
+as i think a lot of people do initially even though they're like i'm i'm into bitcoin but
+
+0:12:12.1 --> 0:12:16.5
+i'll put up with this so i can do this full-time you know that's that's seems to be a lot of
+
+0:12:16.5 --> 0:12:24.4
+people's trajectory and so like um you know i i was working in the space um but the job became
+
+0:12:24.4 --> 0:12:31.2
+like hey we're gonna we're gonna add every coin as like the the business model that you see
+
+0:12:31.2 --> 0:12:36.4
+basically everywhere that's not a bitcoin only company um and and we're just gonna do the trading
+
+0:12:36.4 --> 0:12:40.3
+fees and we'll just we'll just add whatever doesn't matter like how many coins can we get
+
+0:12:40.3 --> 0:12:45.2
+and so i i got a little disillusioned there and so when i remember having the conversation with
+
+0:12:45.2 --> 0:12:51.3
+I was at work and so I went I went for a three hour walk because I was talking to Francis and
+
+0:12:51.3 --> 0:12:58.5
+that's how conversations with Francis go and uh and you just basically dumped your brain of like
+
+0:12:58.5 --> 0:13:04.5
+everything you wanted to accomplish to me and I remember there's a few key points where where we
+
+0:13:04.5 --> 0:13:13.0
+both came to this like mutual I think the wording was unapologetically Bitcoin maximalist and we
+
+0:13:13.0 --> 0:13:18.3
+We just started shooting the shit and saying, like, I think we were talking about the term
+
+0:13:18.3 --> 0:13:25.8
+maximalists and how, you know, instead of rejecting that term, people just just, you
+
+0:13:25.8 --> 0:13:26.6
+know, took it on.
+
+0:13:26.8 --> 0:13:27.2
+We're like, great.
+
+0:13:27.3 --> 0:13:28.3
+That's what that's what we're called.
+
+0:13:28.5 --> 0:13:28.7
+Cool.
+
+0:13:28.8 --> 0:13:29.7
+We'll go with that.
+
+0:13:29.8 --> 0:13:31.0
+And we've seen a lot of that.
+
+0:13:31.1 --> 0:13:36.9
+And so I think our with with bull Bitcoin, it was just whatever people call us, we'll
+
+0:13:36.9 --> 0:13:38.0
+just we'll just take it.
+
+0:13:38.1 --> 0:13:42.2
+And like we've seen a lot of that with like our bull Bitcoin kind of marketing push for
+
+0:13:42.2 --> 0:13:42.5
+like.
+
+0:13:42.5 --> 0:13:49.2
+how about those advertisements those video ads people there's there's like a a it's very segmented
+
+0:13:49.2 --> 0:13:54.2
+it's either one or the other people are either like that shit was hilarious or you guys are
+
+0:13:54.2 --> 0:14:01.1
+cancer and so like you know i got a lot of a lot of like i can't believe you guys spent money
+
+0:14:01.1 --> 0:14:06.1
+like calling out shit coins and making a professional video about it and i was i was
+
+0:14:06.1 --> 0:14:10.0
+like guys we had the money to spare because we didn't buy any shit coins
+
+0:14:11.9 --> 0:14:14.4
+the funny thing is they still use our services
+
+0:14:14.8 --> 0:14:16.4
+they still do convert to bitcoin
+
+0:14:16.4 --> 0:14:18.5
+and use us to cash out in fiat
+
+0:14:18.5 --> 0:14:19.8
+so you know joke's on them
+
+0:14:19.8 --> 0:14:21.7
+they have to pay exchange fees somewhere else
+
+0:14:21.7 --> 0:14:23.7
+the dirty little secret of every shit coiner
+
+0:14:23.7 --> 0:14:25.6
+is that they have a huge bag of bitcoin
+
+0:14:25.6 --> 0:14:27.2
+oh they all do, they all totally do
+
+0:14:28.2 --> 0:14:30.8
+it is the reserve asset of the space
+
+0:14:30.8 --> 0:14:31.3
+for a reason
+
+0:14:32.6 --> 0:14:34.0
+and you know the priority
+
+0:14:34.0 --> 0:14:35.9
+I think if Dave was here he would say
+
+0:14:36.9 --> 0:14:38.4
+this is our only chance
+
+0:14:38.4 --> 0:14:40.2
+at getting a decentralized
+
+0:14:40.2 --> 0:14:42.1
+selling point around sound money, ever.
+
+0:14:42.4 --> 0:14:43.8
+Like, we have to do this now, right?
+
+0:14:44.0 --> 0:14:45.6
+And for me, it's very much the same.
+
+0:14:46.3 --> 0:14:48.2
+I'm a huge sound money
+
+0:14:48.2 --> 0:14:50.4
+Austrian economics advocate.
+
+0:14:50.4 --> 0:14:52.2
+I was an economics researcher before
+
+0:14:52.2 --> 0:14:53.5
+I joined Bitcoin. I was
+
+0:14:54.2 --> 0:14:56.1
+working at the Montreal Economic Institute,
+
+0:14:56.3 --> 0:14:57.7
+which is a very notoriously
+
+0:14:57.7 --> 0:15:00.0
+Austrian economics-focused think tank.
+
+0:15:00.1 --> 0:15:01.2
+I worked at the
+
+0:15:01.2 --> 0:15:30.1
+Institute of Economic Affairs, which is the same, and the Fraser Institute in Canada, which is also an Austrian economics focused think tank. And I was trying to kind of exactly that strategy of incremental change of like moving the Overton window over time by like producing research, showing how the free market can help and that kind of stuff and liberties. And it's just it was going nowhere. Like and then, you know, Bitcoin for us is political. It's it's a force of disruption.
+
+0:15:31.0 --> 0:15:38.0
+And let me contrast that, for example, with other Bitcoin companies that started out maybe 2013, 2014, where for them, Bitcoin was a market.
+
+0:15:38.2 --> 0:15:45.5
+And it was a new innovation that they can get funding for to subsidize their entrepreneur lifestyle.
+
+0:15:45.5 --> 0:15:49.9
+They didn't have a mission to eradicate the fucking Bank of International Settlement, right?
+
+0:15:50.0 --> 0:15:51.3
+So when I'm talking about priority.
+
+0:15:51.5 --> 0:15:52.9
+All I can think about is Coinbase when you're talking like that.
+
+0:15:53.3 --> 0:15:54.5
+Maybe, maybe probably.
+
+0:15:55.0 --> 0:15:55.5
+And BitPay.
+
+0:15:55.8 --> 0:15:56.6
+Coinbase and BitPay.
+
+0:15:57.1 --> 0:15:58.2
+And Blockchain Info.
+
+0:15:59.0 --> 0:16:00.0
+These three are the worst.
+
+0:16:01.2 --> 0:16:05.2
+But yeah, so the priority for us is that that that's what it is.
+
+0:16:05.3 --> 0:16:08.9
+So how do we get there? Our motto is building the Bitcoin standard.
+
+0:16:09.0 --> 0:16:12.1
+So that's the software and financial infrastructure.
+
+0:16:12.4 --> 0:16:17.7
+So the on-ramp, off-ramp and the one of the huge priorities of Bitcoin is Cyphernode.
+
+0:16:17.9 --> 0:16:22.5
+Like people do not realize how much of our time we spend on Cyphernode, like an insane amount of time.
+
+0:16:22.6 --> 0:16:28.7
+Me personally, I probably spend more time in Cyphernode than the rest of Bitcoin because our and CoinJone and that kind of stuff,
+
+0:16:28.7 --> 0:16:34.6
+because like our goal as a company is to accumulate more bitcoins like we don't have a target for an
+
+0:16:34.6 --> 0:16:40.5
+exit we don't have like a transaction volume what we do projection but really what we're looking for
+
+0:16:40.5 --> 0:16:47.2
+is can we accumulate a huge stash of bitcoins while it's still humanly possible like under a
+
+0:16:47.2 --> 0:16:54.2
+huge like amount of dollars and and and also uh well we are doing this for ourselves we want to
+
+0:16:54.2 --> 0:17:00.0
+make Bitcoin the king. We want to make Bitcoin. We want to see our purchasing power do 100x
+
+0:17:00.0 --> 0:17:03.6
+over the next 10 years. So when we're talking about priorities, I mean, this is the priority
+
+0:17:03.6 --> 0:17:07.8
+for us. Stack as many sats as possible. That is the number one priority for us.
+
+0:17:08.8 --> 0:17:13.7
+I mean, I think, I mean, you kind of touched on this. The memes are extremely important,
+
+0:17:14.1 --> 0:17:19.9
+right? All these, the Murch you guys have, the ads, those videos, right? Like they're
+
+0:17:19.9 --> 0:17:25.3
+extremely powerful like you can release research paper after research paper or whatever but like
+
+0:17:25.3 --> 0:17:31.4
+what really gets through to people are those memes it's so the the it's i i came to francis
+
+0:17:31.4 --> 0:17:37.5
+last year as i as i joined the company and i was like listen i got this idea for like a really
+
+0:17:37.5 --> 0:17:45.2
+fucking stupid like out there video and i i basically said like i want to do a a world
+
+0:17:45.2 --> 0:17:51.7
+vision ad for wrecked shit coiners and i was like and so like those of you that haven't seen it
+
+0:17:51.7 --> 0:17:56.2
+basically it's like a bunch of dudes on the street that look like down and out and then in the yeah
+
+0:17:56.2 --> 0:18:01.2
+and haggard and then it zooms in and they're all like they've all got like their signs that would
+
+0:18:01.2 --> 0:18:06.0
+typically be like you can spare any change except for it's like send eth y'all got any more of them
+
+0:18:06.0 --> 0:18:14.0
+daps and so and so and then it's like to still testimonials of them like you know and that and
+
+0:18:14.0 --> 0:18:22.5
+And, and, and the guys in the video, like they're, they, they're all like pro Bitcoin, but they're like, yeah, we can, we can step into that realm for a little bit.
+
+0:18:22.7 --> 0:18:29.8
+And so we, we took, we took aim at like the biggest three that we kind of saw through 2017 that were getting pumped.
+
+0:18:29.9 --> 0:18:32.9
+So like Bcash is in there, Ripple and Ethereum.
+
+0:18:32.9 --> 0:18:40.0
+and uh and we just kind of i don't know we just the whole point was to to to take the absolute
+
+0:18:40.9 --> 0:18:49.1
+ludicrous pumps and and irrationality of 2017 and and comedically look at the fallout from that
+
+0:18:49.1 --> 0:18:54.3
+and so we just yeah i don't know we just went with it we filmed for like half a day with a really
+
+0:18:54.3 --> 0:19:01.3
+wicked uh filmographer videographer in calgary numero films that guy's morgan's a boss and he
+
+0:19:01.3 --> 0:19:06.2
+just turned it into this like hilarious looking thing and we put it out there and half the people
+
+0:19:06.2 --> 0:19:11.3
+were laughing and half the people were super mad right well and that comes back to like the shirt
+
+0:19:11.3 --> 0:19:16.8
+you're wearing toxic bitcoin maximalist and i think those videos personify bull bitcoin but francis
+
+0:19:16.8 --> 0:19:22.5
+you more in particular because you are are well known as an outspoken maximalist yes what's it
+
+0:19:22.5 --> 0:19:30.3
+like taking shit from people who you probably innately uh believe are sort of misguided in
+
+0:19:30.3 --> 0:19:36.8
+this space and being principled and not backing down when people are calling you out for calling
+
+0:19:36.8 --> 0:19:45.6
+out shit coins? I don't really feel much actually. I give less than zero fucks. Someone asked me
+
+0:19:45.6 --> 0:19:52.4
+earlier, a Twitter follower, and she's told me, how do you know you're right? You seem like you
+
+0:19:52.4 --> 0:19:57.2
+always think that you're right and that everyone else is wrong. It's because genuinely, I mean,
+
+0:19:57.2 --> 0:20:01.0
+i've been researching this stuff for 10 years and every time i was wrong i changed my mind
+
+0:20:01.0 --> 0:20:05.6
+and through the process of elimination i haven't found a single new argument over the last like
+
+0:20:05.6 --> 0:20:11.1
+three years uh you know i have some some minor things but nothing has changed my world world
+
+0:20:11.1 --> 0:20:16.5
+view since like possibly uh reading and they seem to have skin in the game right that was like the
+
+0:20:16.5 --> 0:20:24.8
+last time i had like an epiphany of oh wow this is uh and and uh so uh i focus on what's more
+
+0:20:24.8 --> 0:20:30.9
+important is the the what I call the remnant after reading the the really
+
+0:20:30.9 --> 0:20:36.6
+amazing short story Isaiah's job which is about essentially the central idea is
+
+0:20:36.6 --> 0:20:40.7
+that I want to focus on getting people more radical I want to focus on getting
+
+0:20:40.7 --> 0:20:45.6
+people more committed put more resources in I want the highest quality people to
+
+0:20:45.6 --> 0:20:50.7
+get as crazy for Bitcoin as I am and the way that you do that is by not diluting
+
+0:20:50.7 --> 0:20:54.6
+the message and these are people that do not identify with the mainstream and if
+
+0:20:54.6 --> 0:20:59.4
+they see you diluting your message uh uh and really if i see myself diluting the message
+
+0:20:59.9 --> 0:21:05.9
+i'm going to lose interest in in what i'm doing uh so uh yeah i i don't i don't even see people
+
+0:21:05.9 --> 0:21:10.2
+giving me shit on twitter twitter for me is uh and i say this i'm not even joking like twitter
+
+0:21:10.2 --> 0:21:16.3
+when i i'm still surprised that people read my tweets and i know i see the likes and everything
+
+0:21:16.3 --> 0:21:20.1
+and like i see the retweets and stuff but when people come up to me in person they're like i
+
+0:21:20.1 --> 0:21:25.7
+love your tweets man or like oh that's what you did i'm like and this is just like my own diary
+
+0:21:25.7 --> 0:21:30.5
+and i got like you know i'm very add type of person i can't sit down and write a blog for
+
+0:21:30.5 --> 0:21:34.9
+my thoughts i need that immediate it comes to my head i tweeted out and you know this also comes
+
+0:21:34.9 --> 0:21:41.5
+back to the memes like i studied working as a like pr person in politics doing economic research
+
+0:21:41.5 --> 0:21:47.6
+i know and i did my my master's my master's thesis on this on narrative framing right so i
+
+0:21:47.6 --> 0:21:53.3
+became kind of an expert before bitcoin on narrative framing and memes are the way that we
+
+0:21:53.3 --> 0:21:58.7
+win people's hearts and minds because they're the most kind of condensed way to share information
+
+0:21:58.7 --> 0:22:06.7
+in a way where we know what we're thinking and it's a way to get people to think about a set of
+
+0:22:06.7 --> 0:22:12.5
+ideas in kind of a box really quickly so that you can digest a lot of really complex information
+
+0:22:12.5 --> 0:22:17.0
+that's like bombarding you into something your brain can comprehend and like make sense of so
+
+0:22:17.0 --> 0:22:20.9
+like a meme is that right it's a it's a condensed like shortcut for your brain
+
+0:22:22.0 --> 0:22:28.8
+and and you know putting the memes out there solidifies the narrative that
+
+0:22:28.8 --> 0:22:32.6
+we're trying to push it's focused on Bitcoin be cypherpunk and you know
+
+0:22:32.6 --> 0:22:37.1
+protect privacy and focus on the core values and a lot of people also they you
+
+0:22:37.1 --> 0:22:41.3
+know thinking about it as a business as a way of doing business I mean a lot of
+
+0:22:41.3 --> 0:22:46.6
+my thinking has been actually inspired by a Montreal company called Dime and if
+
+0:22:46.6 --> 0:22:52.3
+guys know Dime, the skateboarding company. And my friends started that. We were early on the meme
+
+0:22:52.3 --> 0:22:57.5
+boards, like when we were super young, like 14, you know, YTMND, we were doing memes. And they
+
+0:22:57.5 --> 0:23:04.7
+started to do memes in skateboarding and do very, very short videos, you know, doing exactly what
+
+0:23:04.7 --> 0:23:08.5
+we're doing in the Bitcoin space, but in skateboarding. And what they did is they transformed
+
+0:23:08.5 --> 0:23:14.7
+their business into a cause that people who had no financial interest in were like you guys,
+
+0:23:14.7 --> 0:23:20.0
+seriously like i know you guys like us i mean i i hear i hear the comments a lot of people they're
+
+0:23:20.0 --> 0:23:26.7
+like go bull bitcoin you know and uh instead of having to uh you know hire raise tons of money
+
+0:23:26.7 --> 0:23:31.8
+for marketing and that kind of stuff um we can just put out our memes out there and you know the
+
+0:23:31.8 --> 0:23:38.0
+uh the people who uh some people are going to take up our memes uh take up our our branding or
+
+0:23:38.0 --> 0:23:43.0
+take up our ideas and root for us as a cause acting you guys have like a decentralized marketing
+
+0:23:43.0 --> 0:23:49.1
+force um so you know going people say like oh i was talking to a vc yesterday and like being
+
+0:23:49.1 --> 0:23:54.3
+bitcoin only and strictly bitcoin only and they're like i said why don't you go bitcoin only
+
+0:23:54.3 --> 0:24:00.3
+and so because we like the money we think we don't like money either like allowing to be
+
+0:24:00.3 --> 0:24:05.0
+being bitcoin only means that we have time to develop coin join we have time to develop
+
+0:24:05.0 --> 0:24:09.4
+cypher node and lightning and like the on ramps and off ramps and just focus on our core business
+
+0:24:09.4 --> 0:24:19.0
+And like this makes our business much more likely to exist in 10 years than all the ones that are scrambling, fighting against each other for the next thing that grabs, you know, the VC's attention.
+
+0:24:19.4 --> 0:24:23.5
+So it is not a it's not like selfless to be Bitcoin only.
+
+0:24:23.7 --> 0:24:29.4
+Not only is it our mission, but this is our competitive edge financially against the other companies in the long term.
+
+0:24:29.7 --> 0:24:32.0
+Yeah. Focus is key. Right. And totally.
+
+0:24:32.2 --> 0:24:38.0
+And reputation is key, too. So people are a lot of people blew their reputations in 2017, 2018.
+
+0:24:38.0 --> 0:24:45.2
+And especially during those mania phases, to try and stick Bitcoin only is imperative for your long-term rep in this game.
+
+0:24:45.7 --> 0:24:46.1
+Yeah, yeah.
+
+0:24:48.1 --> 0:24:50.1
+Bitcoin Twitter and Bitcoin Journal is brutal.
+
+0:24:50.4 --> 0:24:54.2
+A lot of people, there's a lot of pressure in being an influencer.
+
+0:24:54.5 --> 0:25:02.2
+But, you know, I think that the way that, I hope I didn't blow it, but I might blow it.
+
+0:25:02.2 --> 0:25:02.5
+I don't know.
+
+0:25:02.6 --> 0:25:03.8
+I hope to retire before I blow it, actually.
+
+0:25:03.9 --> 0:25:04.4
+That would be great.
+
+0:25:04.7 --> 0:25:05.5
+That would be really good.
+
+0:25:05.6 --> 0:25:07.0
+I think you're on a good path right now.
+
+0:25:08.0 --> 0:25:15.4
+But let's jump into Cyphernode because I believe the first time Cyphernode popped in my head, you gave the presentation in Riga last year.
+
+0:25:15.5 --> 0:25:16.4
+Yeah, that was it.
+
+0:25:17.1 --> 0:25:18.8
+So Cyphernode was born.
+
+0:25:18.9 --> 0:25:24.3
+Cyphernode is an open source software project, which is sponsored and supported by BullBitcoin.
+
+0:25:24.5 --> 0:25:29.4
+But there's other contributors that are like key contributors that are not part of BullBitcoin.
+
+0:25:29.6 --> 0:25:34.3
+Well, actually, that's not true because we just hired him last week.
+
+0:25:36.0 --> 0:25:41.9
+But the idea for Cypher Node was that when we started out doing builds, we were using third-party Bitcoin APIs.
+
+0:25:42.2 --> 0:25:48.9
+So we were specifically using blockchain info for a while and then we were using BlockCypher, stuff like the BitPay API.
+
+0:25:50.1 --> 0:25:59.9
+So when we started to build a new platform, we hired regular web developers and it's not easy to run your own Bitcoin core full node in an enterprise setting
+
+0:25:59.9 --> 0:26:02.5
+when you can just pay like Blockside for 70 bucks a month
+
+0:26:02.5 --> 0:26:03.9
+and like, or BitGo for example,
+
+0:26:04.2 --> 0:26:05.7
+we were using BitGo as a hot wallet
+
+0:26:06.4 --> 0:26:08.1
+because, you know, my web developers,
+
+0:26:08.4 --> 0:26:10.1
+they don't, I don't want them,
+
+0:26:10.1 --> 0:26:12.6
+they don't want to manage a Bitcoin core server
+
+0:26:12.6 --> 0:26:13.4
+for a business.
+
+0:26:13.6 --> 0:26:15.2
+I mean, that's very hard and really dangerous
+
+0:26:15.2 --> 0:26:17.9
+and you need to really kind of know Bitcoin
+
+0:26:17.9 --> 0:26:19.1
+to interface with Bitcoin core
+
+0:26:19.1 --> 0:26:20.6
+and if you're building a web app,
+
+0:26:20.6 --> 0:26:21.4
+you don't have time for that.
+
+0:26:22.3 --> 0:26:24.3
+But when the USF happened,
+
+0:26:24.5 --> 0:26:25.4
+we're like, oh shit,
+
+0:26:25.7 --> 0:26:26.9
+like we don't have a choice
+
+0:26:26.9 --> 0:26:29.3
+but to run Bitcoin core for all our operations
+
+0:26:29.3 --> 0:26:34.6
+exclusively because we are going on this minority software project,
+
+0:26:34.6 --> 0:26:36.9
+which has not been adopted by those third-party APIs.
+
+0:26:37.2 --> 0:26:41.2
+So we managed to miraculously do that at the last minute
+
+0:26:41.2 --> 0:26:45.7
+using a software project called Insight and BitCore by BitPay.
+
+0:26:46.2 --> 0:26:49.2
+But after that, they refused to integrate SegWit in it,
+
+0:26:49.2 --> 0:26:50.6
+and it was just garbage.
+
+0:26:50.8 --> 0:26:52.8
+So we had to build our own.
+
+0:26:53.3 --> 0:26:55.6
+And also, when Lightning Network came out,
+
+0:26:55.6 --> 0:26:57.8
+we wanted to be the first business to accept it.
+
+0:26:58.7 --> 0:27:00.3
+My thoughts on that have changed a little bit.
+
+0:27:00.6 --> 0:27:02.6
+I'd rather not rush that yet.
+
+0:27:02.8 --> 0:27:07.7
+But anyway, the concept was we didn't know which instance we were going to use
+
+0:27:07.7 --> 0:27:09.2
+or which one was going to come out on top.
+
+0:27:09.4 --> 0:27:14.5
+So we wanted to build a software project that would be like a meta layer above Bitcoin Core,
+
+0:27:15.0 --> 0:27:18.8
+BTCD, LND, Eclair, so that we can kind of just switch from one to another
+
+0:27:18.8 --> 0:27:20.6
+and do some abstraction on top of that.
+
+0:27:20.6 --> 0:27:32.9
+So Cypher Node is basically a method of deploying a network of virtual machines that are connected together in an encrypted network that is your own network that you're controlling.
+
+0:27:32.9 --> 0:27:53.0
+So you spawn this daemon, this network that's running in the cloud, and it includes stuff like Bitcoin Core, C-Lightning, the Open Timestamp Client, PGP, some business logic like a timer, a web API, a web hook, all sorts of utilities that you need to run apps.
+
+0:27:53.0 --> 0:27:56.3
+and that is exposed through an API
+
+0:27:56.3 --> 0:27:59.1
+and it's also a way of deploying web applications
+
+0:27:59.1 --> 0:28:01.1
+in tandem with Bitcoin
+
+0:28:01.1 --> 0:28:03.7
+so that you create an encrypted network
+
+0:28:03.7 --> 0:28:06.0
+which is protecting a sub-network of web apps
+
+0:28:06.0 --> 0:28:08.0
+and a sub-network of Bitcoin stuff.
+
+0:28:08.2 --> 0:28:09.3
+So it's kind of like,
+
+0:28:09.4 --> 0:28:12.4
+it's almost evolving more like an AWS type of thing
+
+0:28:12.4 --> 0:28:13.4
+where it's kind of like,
+
+0:28:13.5 --> 0:28:14.4
+but it's all self-hosted.
+
+0:28:14.6 --> 0:28:16.1
+So the concept of CypherNode is
+
+0:28:16.1 --> 0:28:18.9
+self-host your own Bitcoin API.
+
+0:28:19.2 --> 0:28:22.0
+Like why would you pay for BlogCypher
+
+0:28:22.0 --> 0:28:25.1
+when we basically open sourced what BlockCypher does.
+
+0:28:25.9 --> 0:28:27.7
+It's your own Bitcoin Explorer.
+
+0:28:28.1 --> 0:28:29.4
+It's your own Bitcoin hot wallet.
+
+0:28:30.1 --> 0:28:34.3
+And where we're heading is adding all sorts of cool Bitcoin side projects
+
+0:28:34.3 --> 0:28:38.2
+in this stuff so that it's also a Bitcoin node launcher as well, right?
+
+0:28:38.4 --> 0:28:42.7
+So it's a way to deploy and launch a bunch of nodes in a very secure way.
+
+0:28:42.8 --> 0:28:47.1
+So secure, in fact, like, I mean, we, BoldBitcoin is in CypherNode.
+
+0:28:47.4 --> 0:28:50.3
+BoldBitcoin is a component, a business logic component
+
+0:28:50.3 --> 0:28:51.6
+as part of a CypherNode network.
+
+0:28:52.0 --> 0:28:55.2
+So, I mean, it's used in production and it definitely does work.
+
+0:28:55.7 --> 0:29:07.9
+And the concept is that we wanted the other startups in the space to be able to deploy a self-hosted backend without going the easy route, which is going through these web APIs.
+
+0:29:08.1 --> 0:29:16.3
+And specifically the younger generation of people that are, you know, they don't really care about Bitcoin, Ethereum or EOS or whatever.
+
+0:29:16.6 --> 0:29:18.4
+They just want to work in the blockchain space.
+
+0:29:18.6 --> 0:29:19.7
+They're just looking for some cool tech.
+
+0:29:19.7 --> 0:29:26.7
+And Ethereum had all these like tools and dev tools and dev kits that are super like easy to integrate
+
+0:29:26.7 --> 0:29:28.7
+Like if you're at a weekend hackathon, for example
+
+0:29:29.2 --> 0:29:32.6
+Ethereum people, I was at a few hackathons and Ethereum people would show up
+
+0:29:32.6 --> 0:29:35.8
+And they were like, this is like four software libraries that you can deploy
+
+0:29:35.8 --> 0:29:38.5
+And you'll get like an Ethereum app in like a day, right?
+
+0:29:38.7 --> 0:29:40.3
+So they get them while they're young, seriously
+
+0:29:40.3 --> 0:29:43.9
+And then if you're doing a thing like a startup thing
+
+0:29:43.9 --> 0:29:47.0
+You will continue on the path of whatever you started on
+
+0:29:47.6 --> 0:29:50.3
+rather than switching to like Bitcoin, which is super difficult.
+
+0:29:50.5 --> 0:29:51.9
+You've already got investment of time in it.
+
+0:29:52.1 --> 0:29:56.7
+So our idea was just that, like make it super easy to build and deploy Bitcoin apps
+
+0:29:56.7 --> 0:30:01.2
+and abstract away the difficulty of stuff like
+
+0:30:01.6 --> 0:30:04.5
+automated CoinJoin for payment processing and all that kind of stuff.
+
+0:30:04.8 --> 0:30:08.5
+Yeah, so it seems like it's very privacy conscious and that's one thing that you guys have done
+
+0:30:08.5 --> 0:30:12.4
+most recently is you guys are wasabbing your CoinJoin, all the deposits.
+
+0:30:12.6 --> 0:30:18.3
+Yeah, yeah, totally. So CypherNote itself is the development philosophy is extreme lightweight
+
+0:30:18.3 --> 0:30:24.3
+and extreme privacy and no decision made on behalf of the user, right? So total sovereignty.
+
+0:30:24.3 --> 0:30:32.0
+and in in bull bitcoin like we still do kyc coin join and bitcoin privacy has nothing to do with
+
+0:30:32.0 --> 0:30:38.5
+kyc uh but we want to protect our users like and part of our philosophy is skin in the game and i
+
+0:30:38.5 --> 0:30:42.4
+got family members that are using my my company i'm using my company the staff is using the company
+
+0:30:42.4 --> 0:30:46.3
+friends are using the company other bitcoin influencers are using the company and like how
+
+0:30:46.3 --> 0:30:52.6
+can i accept having like garbage companies like uh what's the neutrino or other blockchain trackers
+
+0:30:53.1 --> 0:30:59.2
+Chainalysis, send us to our deposit addresses, try to reverse engineer how many users we have.
+
+0:30:59.4 --> 0:31:03.8
+They can try to reverse engineer if their users are also users of their platform.
+
+0:31:04.6 --> 0:31:06.8
+There's a lot of corporate espionage going on in the blockchain.
+
+0:31:07.0 --> 0:31:08.5
+Like, it's hardcore.
+
+0:31:09.0 --> 0:31:11.4
+So I can't accept that.
+
+0:31:11.6 --> 0:31:12.4
+Like, that's bullshit, right?
+
+0:31:12.5 --> 0:31:17.9
+So we figured out a way to coin join all the incoming coins.
+
+0:31:17.9 --> 0:31:23.8
+and the way that we do it is is kind of cool because we and actually we're
+
+0:31:23.8 --> 0:31:27.0
+working very closely with the Wasabi team they're good friends of ours and
+
+0:31:27.0 --> 0:31:31.3
+they've been extremely responsive to like our needs as a business and like I
+
+0:31:31.3 --> 0:31:36.7
+think we're each using each other as a test case for how how the large-scale
+
+0:31:36.7 --> 0:31:43.4
+coin join of every business is gonna kind of evolve towards but we are using
+
+0:31:43.4 --> 0:31:50.6
+the wasabi RPC API or using a wasabi x pub we can have the user deposits be wasabi addresses
+
+0:31:50.6 --> 0:31:55.8
+and then coin join them directly without being aggregated before the coin join which means that
+
+0:31:55.8 --> 0:32:03.7
+you cannot see if you're a user of bills who else is a user of bills because as soon as like from
+
+0:32:03.7 --> 0:32:09.8
+the deposit address the next hop is out of a coin join and we can do all sorts of crazy stuff we can
+
+0:32:09.8 --> 0:32:14.6
+do fake coin join sometimes we can put some decoys we can emerge outputs how
+
+0:32:14.6 --> 0:32:19.4
+would you do that so well you know a fake coin join is basically you splitting
+
+0:32:19.4 --> 0:32:25.2
+your UTXLs and making a coin join transaction with yourself without
+
+0:32:25.2 --> 0:32:29.4
+actually going through a public coordinator but and there's just there's
+
+0:32:29.4 --> 0:32:33.2
+a few scripts to do that like that automate doing that but if you are
+
+0:32:33.2 --> 0:32:39.6
+imagine a BCC pay server where you put a different addresses for for invoices
+
+0:32:39.6 --> 0:32:42.6
+and different people pay, well, these are different people's UTXOs.
+
+0:32:42.8 --> 0:32:45.9
+So if you do a fake CoinJoin with different people's UTXOs,
+
+0:32:46.2 --> 0:32:48.4
+well, it kind of becomes a real CoinJoin, right?
+
+0:32:49.0 --> 0:32:51.4
+And there's also, like, people do not understand
+
+0:32:51.4 --> 0:32:55.0
+how insanely difficult it is to track CoinJoin.
+
+0:32:55.1 --> 0:32:57.6
+Like, CoinJoin actually works super well.
+
+0:32:58.2 --> 0:33:00.4
+I've done blockchain analysis in the past.
+
+0:33:00.4 --> 0:33:04.4
+I was hired in a court case, and I did it as a hobby,
+
+0:33:04.7 --> 0:33:05.6
+you know, stolen Bitcoins.
+
+0:33:06.0 --> 0:33:08.0
+I really like doing blockchain analysis,
+
+0:33:08.5 --> 0:33:09.5
+trying to figure out
+
+0:33:09.5 --> 0:33:10.0
+what's going on
+
+0:33:10.0 --> 0:33:10.4
+on the blockchain
+
+0:33:10.4 --> 0:33:11.5
+and like
+
+0:33:11.5 --> 0:33:13.4
+I can't see shit
+
+0:33:13.4 --> 0:33:14.2
+past a coin join
+
+0:33:14.2 --> 0:33:15.4
+and even worse
+
+0:33:15.4 --> 0:33:16.0
+there's
+
+0:33:17.0 --> 0:33:18.3
+if you merge
+
+0:33:18.3 --> 0:33:19.6
+if we merge
+
+0:33:19.6 --> 0:33:20.0
+for example
+
+0:33:20.0 --> 0:33:21.0
+the users outputs
+
+0:33:22.5 --> 0:33:23.3
+which are people
+
+0:33:23.3 --> 0:33:24.0
+selling bitcoins to us
+
+0:33:24.0 --> 0:33:24.7
+and paying bills
+
+0:33:24.7 --> 0:33:26.0
+we merge them
+
+0:33:26.0 --> 0:33:26.7
+into another hot wallet
+
+0:33:26.7 --> 0:33:27.2
+for example
+
+0:33:27.2 --> 0:33:28.2
+for our own use
+
+0:33:28.2 --> 0:33:29.4
+or to sell to someone else
+
+0:33:29.4 --> 0:33:30.2
+someone's looking
+
+0:33:30.2 --> 0:33:30.8
+at the blockchain
+
+0:33:30.8 --> 0:33:32.4
+he's seeing like
+
+0:33:32.4 --> 0:33:33.3
+7 inputs
+
+0:33:33.3 --> 0:33:33.8
+for example
+
+0:33:33.8 --> 0:33:34.9
+that are being merged
+
+0:33:34.9 --> 0:33:35.6
+into one input
+
+0:33:35.6 --> 0:33:36.4
+or 30 inputs
+
+0:33:36.4 --> 0:33:37.2
+being merged into one input
+
+0:33:37.2 --> 0:33:43.7
+And he thinks, oh, well, it must have been one person which is cashing out of his coin join.
+
+0:33:43.8 --> 0:33:49.4
+So I'm going to look at the blockchain backwards and try to figure out who that person is by looking at the patterns of his UTXOs.
+
+0:33:49.7 --> 0:33:56.7
+But what they're actually going to be looking at is all sorts of different random people that have completely randomly different patterns of Bitcoin usage.
+
+0:33:56.8 --> 0:33:58.3
+And they're going to be like, whoa, what the fuck is this?
+
+0:33:58.4 --> 0:34:00.8
+Like, what is this person doing?
+
+0:34:00.8 --> 0:34:02.4
+He's on local Bitcoins in this country.
+
+0:34:03.6 --> 0:34:11.6
+So the level of plausible deniability that you get from CoinJoin is like really, I mean, it destroys every single privacy coin that you can imagine.
+
+0:34:11.8 --> 0:34:13.2
+It really does truly work.
+
+0:34:13.6 --> 0:34:17.7
+Two questions regarding Wasabi and CoinJoin.
+
+0:34:17.9 --> 0:34:21.2
+One, how are you guys managing like the fees with that?
+
+0:34:21.2 --> 0:34:24.8
+And then two, we talk about this a lot on Rabbit Hole Recap.
+
+0:34:24.9 --> 0:34:34.5
+Is there a threshold at which there's an amount of Bitcoin that's being coined join that that coinjoined that affords us a degree of privacy across the whole network, do you think?
+
+0:34:35.0 --> 0:34:35.2
+Yeah.
+
+0:34:35.4 --> 0:34:39.4
+So regarding the fees, the real answer is we haven't really kept track. uh it's uh uh it's it's not
+
+0:34:42.8 --> 0:34:49.1
+It's not a business expense that I look at and I'm like, I want to save on it.
+
+0:34:49.8 --> 0:34:55.7
+So the fees of coin join are I pre CoinJoin, they're decided by the coordinator, first of all.
+
+0:34:55.9 --> 0:34:59.2
+So the Wasabi coordinator is going to decide the transaction fees
+
+0:34:59.2 --> 0:35:00.8
+because he creates and crafts the transaction.
+
+0:35:02.1 --> 0:35:05.2
+And I think that they've increased them recently
+
+0:35:05.2 --> 0:35:07.0
+so that the CoinJoin speed is a little bit faster.
+
+0:35:07.6 --> 0:35:10.9
+Regarding the anonymity set fees, like the coordinator fees,
+
+0:35:11.1 --> 0:35:13.8
+I mean, that's a very reasonable business expense to have.
+
+0:35:15.2 --> 0:35:19.2
+In Wasabi, it's 0.003% per anonymity set.
+
+0:35:19.6 --> 0:35:23.7
+I'm not going to say how much anonymity set we use, but we only use 100.
+
+0:35:24.4 --> 0:35:27.4
+There's a certain level of anonymity set that is completely fine.
+
+0:35:27.6 --> 0:35:32.0
+And it's actually a good thing to alternate so that people can try to figure out who you are
+
+0:35:32.0 --> 0:35:34.8
+if you have a weird 17 of anonymity set, stuff like that.
+
+0:35:35.7 --> 0:35:38.7
+And the transaction fees, they're just Bitcoin transaction fees.
+
+0:35:38.8 --> 0:35:41.8
+So it's not a huge issue.
+
+0:35:43.1 --> 0:35:48.0
+The thing with CoinJoin is the more liquidity comes in, it's kind of a compounding effect, right?
+
+0:35:48.2 --> 0:35:53.9
+So Wasabi is going much faster since we started to put our liquidity through it and it's going fairly well.
+
+0:35:54.9 --> 0:35:59.6
+The level at which CoinJoin becomes, it's a very good question actually because I was just thinking that
+
+0:35:59.6 --> 0:36:02.8
+and I was talking with Susan Bitcoin earlier on his podcast.
+
+0:36:04.5 --> 0:36:09.8
+I don't want there to be like a two-tier system of private users and non-private users.
+
+0:36:09.8 --> 0:36:11.9
+I think that's a really bad outcome for a few reasons.
+
+0:36:12.1 --> 0:36:14.9
+One, it makes it easier to track the non-private users.
+
+0:36:15.3 --> 0:36:19.3
+So it makes their situation worse, actually, if we are using CoinJoin in mass,
+
+0:36:19.4 --> 0:36:22.8
+because the channel assists can focus their efforts on them
+
+0:36:22.8 --> 0:36:25.5
+having completely abandoned the idea of tracking us.
+
+0:36:26.3 --> 0:36:28.2
+Or so, I hope, unless I'm wrong.
+
+0:36:30.1 --> 0:36:33.3
+But I don't really know the answer in percentage.
+
+0:36:34.9 --> 0:36:37.4
+I don't know how much. I haven't really kept track.
+
+0:36:37.8 --> 0:36:39.5
+I think we're at like 5% right now.
+
+0:36:39.5 --> 0:36:40.3
+That's very possible.
+
+0:36:40.6 --> 0:36:41.5
+You guys were a nice boost.
+
+0:36:41.7 --> 0:36:43.8
+We need more actual exchanges doing it.
+
+0:36:43.8 --> 0:36:48.7
+If you look at the amount of UTXOs holding 0.1 BTC or more,
+
+0:36:48.9 --> 0:36:50.0
+it's increased crazily.
+
+0:36:50.2 --> 0:36:50.5
+Yeah, yeah.
+
+0:36:50.6 --> 0:36:54.4
+And all those BEC32 addresses with a fixed amount of the coins.
+
+0:36:54.5 --> 0:37:01.2
+My question is, what are you doing with the change that's below the threshold?
+
+0:37:01.8 --> 0:37:03.2
+How are you dealing with that?
+
+0:37:03.4 --> 0:37:06.1
+Yeah, I'm not the person who operates.
+
+0:37:06.2 --> 0:37:08.9
+I have a specific guy that operates the Wasabi wallet.
+
+0:37:09.5 --> 0:37:18.5
+I think that's a problem actually. I think that's I don't know exactly what the problem is what you can do for those I think you have to merge. You have to merge them.
+
+0:37:18.7 --> 0:37:21.8
+You merge them with an already coin join transaction and you mix it again.
+
+0:37:22.2 --> 0:37:25.5
+Or you use something like Samurai that has smaller pools.
+
+0:37:25.8 --> 0:37:38.3
+What we can probably do is I think send them out to another Wasabi wallet or merge some random coins.
+
+0:37:38.3 --> 0:37:44.5
+like send some random coins to that to add them up and merge them later or possibly even we could
+
+0:37:44.5 --> 0:37:49.0
+do it actually we can do fake coin join actually you can fight fake coin dungeon you fake coin
+
+0:37:49.0 --> 0:37:54.3
+join them into a larger input right uh it's only like a temporary it's more of a temporary problem
+
+0:37:54.3 --> 0:37:59.2
+because as liquidity increases you'll be able to coin join of all amounts so the future of coin
+
+0:37:59.2 --> 0:38:03.4
+join is going to be a large market of different coordinators that are offering different uh
+
+0:38:03.4 --> 0:38:06.8
+trade-offs between enemy set time and fees and stuff like that so we're already seeing that
+
+0:38:06.8 --> 0:38:17.1
+Right. So, for example, if we want to make a 200 Bitcoin coin join, we can also go on the joint market order book and get absolutely wrecked with a really deep order of like 2% for the coin join.
+
+0:38:17.2 --> 0:38:19.2
+But like if you want to do that, there's the option.
+
+0:38:19.2 --> 0:38:25.0
+If you want to have a faster coin join with Whirlpool or something like that, that's definitely possible.
+
+0:38:25.2 --> 0:38:31.2
+Even within Wasabi, I think that you can create a Wasabi compliant coordinator.
+
+0:38:31.3 --> 0:38:33.6
+You just fork out the coordinator with your own coordinator.
+
+0:38:33.6 --> 0:38:38.6
+Sure. And maybe is there going to be a high volume coin joint between startups like us?
+
+0:38:38.7 --> 0:38:43.0
+Maybe. Is there going to be a super pleb, tiny coin joint in Wasabi?
+
+0:38:43.8 --> 0:38:46.4
+Maybe Wasabi will have, you know, large, medium and small.
+
+0:38:47.5 --> 0:38:49.2
+If you're listening, that's actually not a bad idea.
+
+0:38:49.8 --> 0:38:52.0
+I think they just need liquidity to increase, right?
+
+0:38:52.1 --> 0:38:54.0
+Like there's plenty of people that want bigger amounts.
+
+0:38:54.2 --> 0:38:55.6
+There's plenty of people that want smaller amounts.
+
+0:38:55.7 --> 0:38:55.9
+Yes.
+
+0:38:56.2 --> 0:38:59.7
+Just keep them all in the same pool for now because we don't have enough people using it.
+
+0:38:59.8 --> 0:39:01.6
+Yeah. But I think they will specialize over time.
+
+0:39:01.6 --> 0:39:06.4
+yeah yeah and then obviously the emergence of Schnorr and all this stuff
+
+0:39:06.4 --> 0:39:10.5
+will make will make it even more incentivized to coin join yes yes so
+
+0:39:10.5 --> 0:39:15.0
+Schnorr is gonna make it much cheaper and I think there's it's not unlikely
+
+0:39:15.0 --> 0:39:18.4
+that someone's gonna figure out a way to make like coin join cheaper than
+
+0:39:18.4 --> 0:39:21.2
+regular Bitcoin transactions like I would not be surprised if someone figured
+
+0:39:21.2 --> 0:39:26.1
+out a way for that to happen but they say once they say P2EP will be right oh
+
+0:39:26.1 --> 0:39:30.2
+yeah that's amazing actually that's that's something that's one I want us
+
+0:39:30.2 --> 0:39:35.1
+to be the first ones to use that uh so i'm actually thinking about that a lot i've been
+
+0:39:35.1 --> 0:39:40.7
+thinking about that a lot uh i talked to the uh the the joint market guys that have it i think
+
+0:39:40.7 --> 0:39:45.1
+it's the only wallet that no summer has it as well summer has it as well uh so there's pay join
+
+0:39:45.1 --> 0:39:51.7
+i think they call it uh in joint market and in summer i think it's called uh ricochet or
+
+0:39:51.7 --> 0:39:57.0
+cahoots spend or something yeah it's not very sure no no i think it's cahoots that makes more
+
+0:39:57.0 --> 0:40:01.7
+sense something that ricochet is uh having the transaction bounce off like a random number like
+
+0:40:01.7 --> 0:40:06.5
+seven times before it hits its final destination cycling through your own addresses um no so that's
+
+0:40:06.5 --> 0:40:11.2
+great so p2 endpoint is kind of like a it's a little bit like lightning uh in the sense that
+
+0:40:11.2 --> 0:40:15.3
+you know i think both nodes need to be online there's some kind of key exchange going on over
+
+0:40:15.3 --> 0:40:21.2
+there uh but yeah i think it's extremely promising and uh that's a very very private transaction type
+
+0:40:21.2 --> 0:40:33.8
+Yeah. No, I'm bullish on Bitcoin privacy as we head into the future. And that's like probably one of the biggest Achilles heels. Would you agree with that? Biggest Achilles heel of the network is privacy?
+
+0:40:33.8 --> 0:41:03.5
+Yeah, I think that's, I think that's, well, not, I've never seen it like that because I mean, CoinJoin is like an old concept. So I could definitely see why people think that, right? Because the way that I see Bitcoin is so extensible at layers on top. And I have, I guess, a lot of imagination on what kind of crazy apps and crazy systems that are semi-centralized, completely centralized are going to pop up on top and make it more anonymous.
+
+0:41:03.8 --> 0:41:07.9
+at the at the top but for example i've always been more concerned about the auditability of
+
+0:41:07.9 --> 0:41:13.0
+the bitcoin supply and the permissionless trustless validation than i've been with
+
+0:41:13.0 --> 0:41:20.4
+the privacy because it's kind of like privacy is something uh that you get at a higher layer but
+
+0:41:20.4 --> 0:41:25.4
+it's also something more contextual for example when people say they talk about monero being
+
+0:41:25.4 --> 0:41:31.0
+more private i'm like are you a drug dealer have you used monero to sell drugs or have you used
+
+0:41:31.0 --> 0:41:35.8
+monero to move money out of a country you're saying it's more private have you have you done
+
+0:41:35.8 --> 0:41:40.1
+it show me the whole cycle of what's going to happen you're going to get the monero what do
+
+0:41:40.1 --> 0:41:42.2
+you do with the monero you're going to have to sell it we're going to sell you're going to go
+
+0:41:42.2 --> 0:41:46.0
+on bisque and then from bisque what are you going to get bitcoins or you're going to go with some
+
+0:41:46.0 --> 0:41:51.9
+otc guy i mean it's there's always going to be a trail monero is not used out of context if it
+
+0:41:51.9 --> 0:41:57.0
+was a hundred percent monero economy for example maybe it would be a very private coin but to me
+
+0:41:57.0 --> 0:42:02.6
+like liquidity is one of the biggest drivers of privacy right if you think
+
+0:42:02.6 --> 0:42:07.5
+about it about it like liquidity is just anonymity set right in Monero like sure
+
+0:42:07.5 --> 0:42:12.6
+you have some some fancy crypto but your anonymity set is almost nil and you can't
+
+0:42:12.6 --> 0:42:18.3
+liquidate it and the less the less liquidity the more likely you get you
+
+0:42:18.3 --> 0:42:20.9
+know into a honeypot or you get the anonymized or something like that or you
+
+0:42:20.9 --> 0:42:28.2
+get trapped yeah so you're looking at assailant number one on the Monero
+
+0:42:28.2 --> 0:42:31.8
+community shit list right here all right I have like a whole group of Monero
+
+0:42:31.8 --> 0:42:38.0
+trolls I love my tweets oh my god no but Monero Monero is great but I mean it's
+
+0:42:38.0 --> 0:42:43.2
+it's a cool idea I think it's the least worst shitcoin it is it is the least
+
+0:42:43.2 --> 0:42:48.4
+worst shitcoin as far as I'm concerned but again like Monero is the privacy
+
+0:42:48.4 --> 0:42:56.9
+in Monero is very theoretical, I would say. And I think the people that are using Monero to
+
+0:42:56.9 --> 0:43:02.2
+actually hide their transactions are not thinking about the other aspects of privacy. And maybe
+
+0:43:02.2 --> 0:43:07.7
+that's even worse. But I mean, I'm happy that Monero existed because it did obviously put
+
+0:43:07.7 --> 0:43:13.5
+pressure on people to work out CoinJoin into Bitcoin. Because if you want to have the one
+
+0:43:13.5 --> 0:43:18.4
+coin, I mean, you need to have the main competing feature. And I think that with CoinJoin,
+
+0:43:18.4 --> 0:43:30.1
+We have that. And I think with, you know, stuff like state chains, for example, Lightning, obviously, and Liquid, I don't think there's a demand for smart contracts at all.
+
+0:43:30.3 --> 0:43:36.3
+I really don't think so, actually. Smart contracts like Turing Complete smart contracts, like the Ethereum smart contracts.
+
+0:43:36.3 --> 0:43:54.8
+So, I mean, RSK, I don't really care that they exist, but as far as I'm concerned, like all the features that are missing in Bitcoin on paper, you know, for the normies to compare coins, we are getting them at a pretty good pace.
+
+0:43:54.8 --> 0:44:02.4
+no i would i would agree as well and um so i want to shift this to like you guys are building bull
+
+0:44:02.4 --> 0:44:08.6
+bitcoin you're let's say you're pretty radical right do you there's some big implications if
+
+0:44:08.6 --> 0:44:14.3
+bitcoin does become successful like what's it like being this radical this this sort of
+
+0:44:15.9 --> 0:44:20.4
+like abrupt about your bitcoin love and you're you're basically building a company that's
+
+0:44:20.4 --> 0:44:26.4
+coming at the state and their power to to issue money and stuff like that you you ever have your
+
+0:44:26.4 --> 0:44:31.3
+head on a swivel like walking around are you worried about anything from my perspective i i
+
+0:44:31.3 --> 0:44:39.3
+think this kind of an attitude in bitcoin is necessary to to kind of shift the what is normal
+
+0:44:39.3 --> 0:44:46.4
+like yeah okay we're we're for sure the most extreme company in this state like i mean we're
+
+0:44:46.4 --> 0:44:52.4
+like we said unapologetically maximalist maybe like rodolfo is the only one who yeah oh yeah
+
+0:44:52.4 --> 0:45:00.6
+yeah yeah he's uh i love i love i love rodolfo um yeah i i think that
+
+0:45:00.8 --> 0:45:13.3
+We're all we're doing is is we're taking, you know, the far side of the spectrum to help shift the normies into a reasonable level of Bitcoin maximalism.
+
+0:45:13.5 --> 0:45:24.2
+I think there is, you know, like, OK, just myself and Francis sitting here like I'm I would say like Francis is one of the more extreme people that I've met.
+
+0:45:24.2 --> 0:45:46.0
+But I appreciate that because it keeps that it it keeps the narrative on a path of like, you know, you get to a Bitcoin only conference and, you know, there's some extreme maximalism, which actually, you know what I found here at the event that that everybody's been super nice and super inviting and the conversations have been great.
+
+0:45:46.0 --> 0:46:03.4
+But having that sentiment in the room, it takes the people that would have been pumping bullshit and it brings them into the conversation as a, you know what, like, yeah, you know, Bitcoin is important and like, and they're very cautious to like try and pump bullshit.
+
+0:46:03.4 --> 0:46:17.1
+And I think when we are unforgiving in the way that we approach this, again, we drive that narrative into the realm where it's just not okay to be pumping outright scams.
+
+0:46:17.2 --> 0:46:18.5
+And we've seen kind of this shift.
+
+0:46:18.6 --> 0:46:22.2
+I'm sure it'll migrate back with another crazy pump.
+
+0:46:22.3 --> 0:46:27.0
+There's going to be bullshit coming in the next major bull market.
+
+0:46:27.0 --> 0:46:39.2
+But, yeah, I think it's important that we just shift those goalposts a little bit so that people can't be as blatant with what they're trying to what they're trying to scam people with.
+
+0:46:39.4 --> 0:46:42.8
+Yeah. And this harpens back to earlier on the conversation with narratives.
+
+0:46:43.0 --> 0:46:46.8
+And that's something that Matt and I talk about a lot is like we're trying to normalize coin joining.
+
+0:46:47.0 --> 0:46:48.3
+Like this should be a good thing.
+
+0:46:48.4 --> 0:46:50.3
+Like you should have financial privacy.
+
+0:46:50.3 --> 0:46:52.7
+You should not feel dirty when you're coin joining your coins.
+
+0:46:52.7 --> 0:46:58.5
+like yeah yeah totally just making it socially palatable is important like when we're crafting
+
+0:46:58.5 --> 0:47:03.5
+these narratives like it is not a bad thing to want financial privacy yeah no and like you know
+
+0:47:03.5 --> 0:47:09.3
+one of the reasons i'm doing that is because i'm good at it right i mean uh i was uh i studied it
+
+0:47:09.3 --> 0:47:16.4
+i worked professionally in bitcoin before uh kind of uh condensing complex ideas into things that
+
+0:47:16.4 --> 0:47:24.9
+kind of resonate with people and you know since i like kind of made a conscious decision to really
+
+0:47:24.9 --> 0:47:31.8
+up up the the rhetoric and like quit uh like also i can i don't have a boss right so i can
+
+0:47:31.8 --> 0:47:37.0
+and not only that but my business partners think that you know my radical humor is
+
+0:47:37.0 --> 0:47:43.5
+fucking hilarious and you know my friends think it's super funny and everybody around me that i
+
+0:47:43.5 --> 0:47:48.5
+care about. They don't give me shit, right? They see what I'm doing, they get what I'm doing.
+
+0:47:49.2 --> 0:47:55.6
+But it does feel strange and weird to have that effect on people in the sense that to me, like,
+
+0:47:55.8 --> 0:48:00.8
+again, when I tweet, when I say things, I do it very consciously knowing that I'm influencing
+
+0:48:00.8 --> 0:48:06.6
+people. I'm very careful with the way that I say things, for example. But I'm still kind of super
+
+0:48:06.6 --> 0:48:12.8
+surprised. When I joined the Bitcoin embassy in the first time, you notice I didn't name any one
+
+0:48:12.8 --> 0:48:17.4
+of the founders is because I rarely do it's because these guys they told me
+
+0:48:17.4 --> 0:48:22.3
+hey we'll take you in they we met through libertarian circles and they
+
+0:48:22.3 --> 0:48:25.3
+said okay we'll take you in we'll teach you everything we know about Bitcoin
+
+0:48:25.3 --> 0:48:27.6
+we'll get you in the Bitcoin space but you're gonna be the public face and
+
+0:48:27.6 --> 0:48:31.4
+you're gonna be the one who talks and your job is to be you have the
+
+0:48:31.4 --> 0:48:35.7
+responsibility of being that face and like I just started doing it and you know
+
+0:48:35.7 --> 0:48:40.9
+I can't really go back but the thing is I get a huge amount of love also like a
+
+0:48:40.9 --> 0:48:47.5
+huge I'm just so every time shocked when people they come to me and they like they always say
+
+0:48:47.5 --> 0:48:52.1
+like I learned so much because of you I changed my mind because of you I got into it I quit my
+
+0:48:52.1 --> 0:48:57.6
+job I did this I did that and I'm like holy crap like this is awesome like I'm having a huge ripple
+
+0:48:57.6 --> 0:49:04.4
+effect on all sorts of other people and the criticism and the the bullshit like I you know
+
+0:49:04.4 --> 0:49:10.7
+I always imagined when I was younger I was very romantic in the French literary sense like in
+
+0:49:10.7 --> 0:49:13.1
+I'm enamored with the resistance and the French Revolution.
+
+0:49:13.6 --> 0:49:16.6
+You recently posted a picture of you when you were younger, like in a leather jacket.
+
+0:49:16.9 --> 0:49:17.2
+Yeah, yeah.
+
+0:49:17.3 --> 0:49:18.4
+Giving the finger to something.
+
+0:49:18.4 --> 0:49:19.0
+What was that?
+
+0:49:19.2 --> 0:49:22.4
+I think that was me in Berlin at the fall of the wall of Berlin.
+
+0:49:22.7 --> 0:49:27.0
+And I've always been kind of, Bitcoin is just the best cause, right?
+
+0:49:27.2 --> 0:49:30.6
+It's just like, it's the best thing to dedicate yourself fully to.
+
+0:49:31.1 --> 0:49:33.7
+And like, I feel very good about myself.
+
+0:49:34.0 --> 0:49:35.6
+I sleep like a baby.
+
+0:49:35.9 --> 0:49:37.9
+I don't feel like I'm scamming anyone.
+
+0:49:38.1 --> 0:49:39.2
+I feel like I'm doing the right thing.
+
+0:49:39.2 --> 0:49:47.4
+uh and i feel you know i'm very very content and uh uh the the twitter rhetoric i think
+
+0:49:47.4 --> 0:49:53.6
+shows people that like it's kind of you know someone i hope people see it as someone standing
+
+0:49:53.6 --> 0:49:58.5
+up and being like you know fuck this like let's just real talk like bitcoin is too important
+
+0:49:58.5 --> 0:50:04.4
+uh this is not a game uh we're not here to make friends uh we're here to like change the world
+
+0:50:04.4 --> 0:50:10.6
+change the world and like your feelings matter not at all to to me right and it's something we
+
+0:50:10.6 --> 0:50:14.9
+harp on a lot here too is like bitcoin's provided this common mission for people to to sort of
+
+0:50:15.8 --> 0:50:20.4
+gather around and and make happen in a very disparate decentralized way and it's fucking
+
+0:50:20.4 --> 0:50:26.1
+beautiful in my opinion like it's giving me purpose that's why we do this podcast is why
+
+0:50:26.1 --> 0:50:30.4
+i write every day like it feels good to wake up like you said i sleep like a baby as well and
+
+0:50:30.4 --> 0:50:35.6
+yeah totally be invigorated every day around a common cause that so many like-minded people have
+
+0:50:35.6 --> 0:50:41.8
+have have dedicated their lives to as well and like most of the you know uh most of the builders
+
+0:50:41.8 --> 0:50:48.6
+of bitcoin uh uh guys that i like that i've met uh all of us most of them they think of like
+
+0:50:48.6 --> 0:50:54.6
+building cathedrals that last for like hundreds of years right like thousands of years like i
+
+0:50:54.6 --> 0:50:59.4
+always have this joke where i'm saying like i want to have like statues of me from my grateful
+
+0:50:59.4 --> 0:51:05.6
+descendants which are now like barons that own australia or something i'm thinking like eight
+
+0:51:05.6 --> 0:51:09.4
+generations down where there's gonna be like paintings of me on the wall like the medicis
+
+0:51:09.4 --> 0:51:13.8
+or something the seven generation uh mindset you gotta have and i'm half joking in a way right
+
+0:51:13.8 --> 0:51:17.9
+i i think a lot of people that are building bitcoin are starting to really extend
+
+0:51:17.9 --> 0:51:22.5
+there and it's something that we haven't seen since like there's there's another there's two
+
+0:51:22.5 --> 0:51:26.9
+other things that do that to people there is religion and climate change right these are the
+
+0:51:26.9 --> 0:51:33.3
+two other things out there that get people to really think like extremely long term and to like
+
+0:51:33.3 --> 0:51:40.2
+um try to see the the effect of their life in in a cross-generational span and be mindful of that
+
+0:51:40.2 --> 0:51:43.9
+but bitcoin is the third one you know and i'm not a richest person i'm like i don't care about
+
+0:51:43.9 --> 0:51:49.3
+religion climate change not the biggest fan of the climate change religion uh but bitcoin is that
+
+0:51:49.3 --> 0:51:54.2
+other one that and if you're an adventurer if you're if you're a fucking rebel what are you
+
+0:51:54.2 --> 0:52:01.0
+gonna do like all all the vices have been you know we can't even buy vapes e6 in san francisco if
+
+0:52:01.0 --> 0:52:04.3
+you're a rebel what are you gonna do you're gonna build on bitcoin right if you want to explore
+
+0:52:04.3 --> 0:52:12.0
+like space well you can't and the oceans are like boring so like so no the oceans are amazing but
+
+0:52:12.0 --> 0:52:16.3
+you know you're gonna you're gonna you're gonna explore bitcoin right the next frontier so yeah
+
+0:52:16.3 --> 0:52:21.4
+it's just uh it's just the best ride like i don't know why someone it's it's the new far west right
+
+0:52:21.4 --> 0:52:22.3
+It's a new Wild West.
+
+0:52:22.5 --> 0:52:25.0
+And the way that I see it is like, I'm going there.
+
+0:52:25.7 --> 0:52:28.1
+And, you know, some people there, they discovered it.
+
+0:52:28.2 --> 0:52:31.9
+And some people landscaped, you know, they did the maps.
+
+0:52:32.2 --> 0:52:34.0
+And I'm coming in and I'm building a railway.
+
+0:52:34.7 --> 0:52:37.0
+And I'm building a general store.
+
+0:52:37.0 --> 0:52:38.5
+And I'm getting that prime real estate.
+
+0:52:38.8 --> 0:52:40.1
+And, like, anybody can do that.
+
+0:52:40.2 --> 0:52:42.1
+Like, all you have to do is pick up your bags, go west.
+
+0:52:42.3 --> 0:52:44.0
+And it's just, like, don't get killed.
+
+0:52:44.6 --> 0:52:45.0
+Exactly.
+
+0:52:45.2 --> 0:52:46.8
+No, and it's, Bitcoin's very punk rock.
+
+0:52:46.9 --> 0:52:49.9
+That's why I like to learn that you're into skateboarding.
+
+0:52:49.9 --> 0:52:53.3
+growing. I've talked about this as well. Bitcoin reminds me a lot about skateboarding. It's just
+
+0:52:53.3 --> 0:52:58.1
+rebels trying to figure out new ways to make something happen. And using their energy in a
+
+0:52:58.1 --> 0:53:06.0
+constructive way. Because people in Bitcoin, even the craziest toxic Bitcoin anonymous accounts on
+
+0:53:06.0 --> 0:53:11.1
+Twitter that I've talked to in person and stuff like that, they're actually very positive-minded
+
+0:53:11.1 --> 0:53:18.2
+people like extremely like they clearly have a lot of energy and uh uh you know uh maybe some
+
+0:53:18.2 --> 0:53:25.8
+testosterone or some uh they they are contrarians they're people that are conflictual maybe but
+
+0:53:25.8 --> 0:53:30.4
+they are all driven by a very positive thing instead of you know destroying people's lives
+
+0:53:30.4 --> 0:53:35.5
+or killing people or or creating wars or like these are people that are dedicated truly to
+
+0:53:35.5 --> 0:53:40.6
+something that's positive regardless of their personalities yeah and the toxic toxicity is
+
+0:53:40.6 --> 0:53:45.5
+quote-unquote toxicity i don't think it's toxic at all but it's a it's a defense mechanism to
+
+0:53:45.5 --> 0:53:51.6
+make sure we don't fuck this up which is absolutely absolutely absolutely and you know uh toxic to me
+
+0:53:51.6 --> 0:53:58.0
+is like maximalist you know um you call me toxic you know fuck it i'll i'll reclaim that word
+
+0:53:58.0 --> 0:54:04.6
+i because i identify with it i think of toxic i think of guys like giacomo i think of my other
+
+0:54:04.6 --> 0:54:08.9
+Twitter friends that I know for a long time you know I put the toxic logo in my
+
+0:54:08.9 --> 0:54:13.3
+in my handle and I mean screw it like if this is how you want to paint us do it
+
+0:54:13.3 --> 0:54:17.5
+at your own detriment and the the people that identify in such a way now have
+
+0:54:17.5 --> 0:54:21.5
+something to rally around which is funny and which offends people and I'm
+
+0:54:21.5 --> 0:54:26.0
+perfectly fine with that we actually took out a full page ad in Bitcoin
+
+0:54:26.0 --> 0:54:30.9
+magazine for the when they started doing you know the new the new issue and so at
+
+0:54:30.9 --> 0:54:35.6
+bottom of the ad it says follow the toxicity and there's like the twitter handles of everybody
+
+0:54:35.6 --> 0:54:40.7
+involved in bull bitcoin there and uh yeah it's it's it's pretty solid it's it's funny oh and
+
+0:54:40.7 --> 0:54:44.9
+there's there's a funny backstory i can share with you guys uh we actually submitted no shit coins
+
+0:54:44.9 --> 0:54:51.5
+on our ad but the bitcoin magazine review board said that's not appropriate so we changed it to
+
+0:54:51.5 --> 0:54:58.7
+no honk coins not knowing that there's like a honk pepe thing what because honk for us was just
+
+0:54:58.7 --> 0:55:00.4
+like a clown
+
+0:55:00.4 --> 0:55:01.0
+like a clown
+
+0:55:01.0 --> 0:55:02.0
+like you know
+
+0:55:02.0 --> 0:55:03.0
+when you like
+
+0:55:03.0 --> 0:55:03.8
+censor someone
+
+0:55:03.8 --> 0:55:05.0
+with like a clown thing
+
+0:55:05.6 --> 0:55:06.4
+and then
+
+0:55:06.4 --> 0:55:07.6
+that exact day
+
+0:55:07.6 --> 0:55:08.8
+Facebook banned
+
+0:55:08.8 --> 0:55:09.3
+Honk
+
+0:55:09.3 --> 0:55:11.1
+from their site
+
+0:55:11.1 --> 0:55:12.8
+so we're like
+
+0:55:12.8 --> 0:55:14.0
+we just got in
+
+0:55:14.0 --> 0:55:14.6
+like
+
+0:55:15.3 --> 0:55:16.3
+it's there forever
+
+0:55:16.3 --> 0:55:17.2
+if Honk
+
+0:55:17.2 --> 0:55:17.8
+ever becomes
+
+0:55:17.8 --> 0:55:18.6
+maybe in like
+
+0:55:18.6 --> 0:55:19.2
+50 years
+
+0:55:19.2 --> 0:55:19.6
+I'd be like
+
+0:55:19.6 --> 0:55:20.2
+oh it was
+
+0:55:20.2 --> 0:55:21.3
+like using the N word
+
+0:55:21.3 --> 0:55:22.3
+back in the 20s
+
+0:55:22.3 --> 0:55:23.6
+these guys were
+
+0:55:23.6 --> 0:55:24.2
+socially backward
+
+0:55:24.2 --> 0:55:24.8
+I don't know
+
+0:55:24.8 --> 0:55:26.2
+but it's in there
+
+0:55:26.2 --> 0:55:27.7
+and we also love
+
+0:55:27.7 --> 0:55:28.2
+Bitcoin Magazine
+
+0:55:28.2 --> 0:55:32.8
+I think just generally people listening were at the Bitcoin 2019 conference, obviously.
+
+0:55:33.1 --> 0:55:38.7
+And I've been like following them and friends with them for a really long time.
+
+0:55:38.8 --> 0:55:43.0
+At the Bitcoin Embassy, we were distributing Why Bitcoin Magazine, which they sent us for free.
+
+0:55:43.4 --> 0:55:45.5
+I think thousands of copies for us to hand out.
+
+0:55:45.6 --> 0:55:47.1
+I don't know if you guys remember Why Bitcoin.
+
+0:55:48.0 --> 0:55:50.0
+And that was BTC Media as well.
+
+0:55:50.3 --> 0:55:52.3
+Yeah, that was Dave Bailey and then Bitcoin Magazine.
+
+0:55:52.3 --> 0:56:06.4
+And I saw I talked to them, a few other team for a while, and I really saw the Bitcoin only transformation and they announced that we're going Bitcoin only like I think a week after or a week before we announced the Bitcoin only exchange.
+
+0:56:06.8 --> 0:56:13.6
+And it is a genuine, true shift that they're bringing, which is like, let's take it back home.
+
+0:56:13.9 --> 0:56:17.1
+And I'm really excited to see what they're going to be building.
+
+0:56:17.1 --> 0:56:24.7
+I think they are putting a lot of resources into and they are one of the institutions around which the Bitcoin narrative revolves.
+
+0:56:25.1 --> 0:56:37.8
+And we're incredibly lucky that we ended up with these like really good people in different businesses and different sectors that are just holding the fort so well and that are really creating a big gravitational pull around them.
+
+0:56:38.5 --> 0:56:43.4
+It really speaks a lot to the Bitcoin project, just the quality of the people that are that are like dedicated to it.
+
+0:56:43.5 --> 0:56:45.5
+Let's give a quick shout out to Aaron Van Weirdom.
+
+0:56:45.5 --> 0:56:51.5
+Oh, yeah. Aaron, also I've been following his work for a long time, and he's definitely, we're lucky to have him.
+
+0:56:51.8 --> 0:56:55.6
+We are very lucky. His technical details of Bitcoin magazine throughout the years have been incredible.
+
+0:56:57.4 --> 0:57:02.0
+His documenting of the fork wars, explaining SegWit, whatever it may be.
+
+0:57:02.2 --> 0:57:03.2
+How to dump your Bcash.
+
+0:57:03.3 --> 0:57:04.4
+How to dump your Bcash.
+
+0:57:04.5 --> 0:57:07.4
+Totally. And what's great about him is his articles are like evergreen.
+
+0:57:07.5 --> 0:57:11.2
+Like, if you read his old stuff, it's still good. It's still super amazing.
+
+0:57:11.9 --> 0:57:13.3
+and yeah we need
+
+0:57:13.3 --> 0:57:14.9
+people like that to
+
+0:57:15.6 --> 0:57:17.7
+and actually we need to remember our history
+
+0:57:17.7 --> 0:57:19.7
+as well and we need to carry
+
+0:57:19.7 --> 0:57:21.4
+the history forward one thing that I've noticed is
+
+0:57:21.4 --> 0:57:23.8
+not a lot of people were around in USF times
+
+0:57:23.8 --> 0:57:25.7
+I thought I didn't
+
+0:57:25.7 --> 0:57:27.6
+realize how many new Bitcoiners there are
+
+0:57:27.6 --> 0:57:29.6
+until I feel like an old guy
+
+0:57:29.6 --> 0:57:31.2
+like you remember USF like
+
+0:57:31.2 --> 0:57:33.4
+well I've heard about it on Twitter but no
+
+0:57:33.4 --> 0:57:35.5
+and I'm like oh shit you weren't there
+
+0:57:35.5 --> 0:57:37.0
+like you missed a massive show
+
+0:57:37.0 --> 0:57:39.3
+a lot of people that were there too were just
+
+0:57:39.3 --> 0:57:44.5
+completely oblivious to it like i talked to people who came into the space you know a year
+
+0:57:44.5 --> 0:57:49.3
+two years before and they just had no idea they didn't even realize it was what a fun time to be
+
+0:57:49.3 --> 0:57:55.8
+on twitter that summer was oh my god that was brutal i i a few of the of the twitter of usf
+
+0:57:55.8 --> 0:58:02.2
+guys like we spent like man like four or five months almost entirely dedicated to that it was
+
+0:58:02.2 --> 0:58:10.0
+just non-stop flying to every other place like behind the scenes like it was super it was a lot
+
+0:58:10.0 --> 0:58:18.0
+of effort uh because the uh the segway 2x the gavin the my current 148 bit 91 all that shit
+
+0:58:18.0 --> 0:58:24.9
+uh garzik uh camp uh they were really active and we we like we hang out at the same conferences so
+
+0:58:24.9 --> 0:58:29.4
+we could see them being extremely active taking people away so we just had to and then twitter
+
+0:58:29.4 --> 0:58:35.6
+became the uh like that started the whole idea of the twitter signaling uh the idea of putting
+
+0:58:35.6 --> 0:58:41.0
+your lightning that was after uasf was done i was like a few people like what do we put in our
+
+0:58:41.0 --> 0:58:44.5
+handles now let's put a lightning sign yeah we need something and now i put the toxic sign
+
+0:58:44.5 --> 0:58:53.0
+uh no 2x um so yeah it was it was like uh and what it did was it provided evidence of a few
+
+0:58:53.0 --> 0:58:58.3
+things uh it also made us all learn about how bitcoin works uh but one of them was the miners
+
+0:58:58.3 --> 0:59:04.3
+don't decide the rules there is no such thing as democracy uh now that seems like a very ingrained
+
+0:59:04.3 --> 0:59:09.6
+idea that if you ask like a bitcoin expert or someone that's like us that's really into this
+
+0:59:09.6 --> 0:59:14.9
+like is bitcoin a democracy where miners vote uh 95 of people will say no that's not the bitcoin
+
+0:59:14.9 --> 0:59:19.4
+consensus but at that time maybe people do i don't know but not in my circles and at that time
+
+0:59:19.4 --> 0:59:23.9
+it was a very contested issue is bitcoin a democracy or not and i was like no fucking way
+
+0:59:23.9 --> 0:59:25.8
+I'm getting another, I just
+
+0:59:25.8 --> 0:59:27.9
+left democracy in order to change how
+
+0:59:27.9 --> 0:59:29.5
+things are running, I don't want a new democracy
+
+0:59:29.5 --> 0:59:31.8
+and with 90% of the
+
+0:59:31.8 --> 0:59:33.7
+hash power going for Segway2x
+
+0:59:33.7 --> 0:59:35.4
+and half of the businesses
+
+0:59:36.2 --> 0:59:37.5
+transaction volume going for
+
+0:59:37.5 --> 0:59:39.5
+Segway2x and getting wrecked
+
+0:59:40.2 --> 0:59:42.0
+by the economic reality
+
+0:59:42.0 --> 0:59:43.5
+of Bitcoin, it's like
+
+0:59:43.5 --> 0:59:46.6
+if we have the insiders that are
+
+0:59:46.6 --> 0:59:48.0
+trying to wreck this thing
+
+0:59:48.0 --> 0:59:49.8
+and that can't
+
+0:59:49.8 --> 0:59:51.9
+and it's not easy to like
+
+0:59:51.9 --> 0:59:53.9
+screw with Bitcoin, like there was a lot of
+
+0:59:54.4 --> 1:00:00.4
+hardcore schemes with bitmain at that time and you know funding bitpay and like funding other
+
+1:00:00.4 --> 1:00:06.3
+projects and getting people to like sign mutual like defense agreements against others other
+
+1:00:06.3 --> 1:00:13.0
+it was like super intense and uh that whole like scheming i think is come done like it's not gonna
+
+1:00:13.0 --> 1:00:17.1
+happen again so that was like that that was one of the things that made me super bullish on bitcoin
+
+1:00:18.0 --> 1:00:26.6
+UASF, not that much, but Segwit2x, I'm like, there's no way that any coin ever, other than Bitcoin, could have resisted that, ever.
+
+1:00:26.9 --> 1:00:27.1
+Right.
+
+1:00:27.4 --> 1:00:27.9
+Yeah, totally.
+
+1:00:28.7 --> 1:00:31.2
+I remember I interviewed you twice.
+
+1:00:31.7 --> 1:00:36.0
+Before we worked together, before anything, I interviewed you twice leading up to this.
+
+1:00:36.2 --> 1:00:41.5
+The first one, it was like, your quote was, it's over, we won.
+
+1:00:41.6 --> 1:00:45.9
+And that was with the activation of uas like we got segway UASF, we got Segwit and everything.
+
+1:00:45.9 --> 1:00:58.7
+And then we were talking in September of 2017 and you basically called the outcome of what was going to happen a couple months down the road when 2X failed.
+
+1:00:58.7 --> 1:01:04.5
+You basically said preemptively like they're going to, you know, they're going to back out like this.
+
+1:01:04.6 --> 1:01:06.9
+It's going to fail. It's probably not even going to run.
+
+1:01:07.1 --> 1:01:08.5
+And like all of that shit happened.
+
+1:01:08.7 --> 1:01:15.5
+And and for me personally, like I I was still I was learning about the stuff.
+
+1:01:15.5 --> 1:01:21.8
+and and i mean i i always am constantly trying to to learn and take it in but for me that
+
+1:01:21.8 --> 1:01:28.3
+realization when was it like 24 hours before they they backed out of 2x yeah is that the one-off
+
+1:01:28.3 --> 1:01:33.9
+single letter yeah the single letter like some low key email like yo one-off bug was later
+
+1:01:33.9 --> 1:01:38.8
+because it wouldn't have actually implemented anyway but like the the main signer sent out
+
+1:01:38.8 --> 1:01:44.8
+like a oh yeah an email blog post where they were like we're not doing it it was very dry
+
+1:01:44.8 --> 1:01:50.2
+and uh but like and they didn't apologize there was no no today was a great opportunity to
+
+1:01:50.2 --> 1:01:56.8
+apologize for eric uh or he's uh he was he's a good guy but i think he should have just said
+
+1:01:56.8 --> 1:02:04.9
+yeah i was wrong like it's okay to be wrong it's okay to be wrong um but i think why i was so
+
+1:02:04.9 --> 1:02:10.6
+confident was uh i met a lot of the uesf advocates and like a lot of the companies that we talked to
+
+1:02:10.6 --> 1:02:16.6
+and that were kind of on our side and the the the we were definitely outnumbered and definitely
+
+1:02:16.6 --> 1:02:23.5
+most of the outgunned ridiculously outgunned and uh but we had the resolve that they didn't have
+
+1:02:23.5 --> 1:02:29.0
+the intolerant minority baby exactly that's it and it's just before that time i think that i read
+
+1:02:29.0 --> 1:02:33.5
+skin in the game and i read anti-fragile before and i had read uh and i had read his article
+
+1:02:33.5 --> 1:02:38.6
+before it came out in the book and i and i just completely it's it's the way that i saw it was
+
+1:02:38.6 --> 1:02:44.1
+it was a game of chicken and we were like rednecks like downing balls of vodka like shooting in the
+
+1:02:44.1 --> 1:02:50.6
+air ready to die moonshine versus like jihan and the other business like sitcom valley business
+
+1:02:50.6 --> 1:02:55.1
+leaders like in their little suits and you know of course they're gonna swear out of the way uh
+
+1:02:55.1 --> 1:03:00.9
+they they didn't believe in it as much as we did because a lot of them for them bitcoin again it's
+
+1:03:00.9 --> 1:03:05.1
+just a market it's just uh it's just uh it could have been ai but it was bitcoin by the time it
+
+1:03:05.1 --> 1:03:09.3
+happened they had like nothing to gain and they had like everything to lose so like all the
+
+1:03:09.3 --> 1:03:14.5
+incentives just stacked completely in favor of not changing yeah totally i was gonna say in that
+
+1:03:14.5 --> 1:03:21.3
+event in particular like that we got segway uh segway 2x did not happen i think that signals
+
+1:03:21.3 --> 1:03:25.3
+to the greater public too like this is not what we're used to corporations are not going to come
+
+1:03:25.3 --> 1:03:30.7
+in and run this system like it is truly a system for the people that honestly was like my moment
+
+1:03:30.7 --> 1:03:36.0
+in bitcoin where i was like well there's nobody can fuck with bitcoin like i saw i saw that happen
+
+1:03:36.0 --> 1:03:41.4
+i was like are you kidding me imagine any other industry where every industry leader every major
+
+1:03:41.4 --> 1:03:46.4
+company gets together and says yeah we're changing this shit and people are like nah yeah not fam
+
+1:03:46.4 --> 1:03:53.8
+not gonna happen to 20k right yeah and they were definitely correlated i think so as well yeah no And then we pumped a 20K right after this.
+
+1:03:53.8 --> 1:04:01.9
+no absolutely uh like when when i i told people to buy three times in my life uh when bear well
+
+1:04:01.9 --> 1:04:12.6
+got uh destroyed when uh segway got activated and uh in uh just at the end of this year uh when i
+
+1:04:12.6 --> 1:04:18.7
+just could not see more bitcoins being sold anywhere like from an otc standpoint it was
+
+1:04:18.7 --> 1:04:24.7
+like super dried up it was like people are just refusing to sell now and um because the the
+
+1:04:24.7 --> 1:04:31.3
+activation of segwits was like the last barrier to convincing people like that the the fact that
+
+1:04:31.3 --> 1:04:36.9
+the idea that miners are in control of bitcoin was a huge problem for a lot of people because
+
+1:04:36.9 --> 1:04:43.8
+they saw it as china a chinese coin yeah uh like uh uh that was gonna serve the and it was a big
+
+1:04:43.8 --> 1:04:49.0
+problem for for for many many people and then we're like no no no it's it's it's and the idea
+
+1:04:49.0 --> 1:04:55.0
+now is that uh we can scale socially because we don't have to worry about these things because
+
+1:04:55.0 --> 1:05:00.3
+people will never agree on anything there's no there's no sense in trying we've seen that
+
+1:05:00.3 --> 1:05:07.1
+on a doubling of the block size we could not agree to a to a point where people are calling
+
+1:05:07.1 --> 1:05:13.1
+this a civil war so forget the idea of going to governing bitcoin forget the idea that there's
+
+1:05:13.1 --> 1:05:19.0
+any centralization and that you're going to make it happen with your very nice governance scheme
+
+1:05:19.0 --> 1:05:23.7
+with balanced incentives that you're going to impose on us or whatever. These trade-offs that
+
+1:05:23.7 --> 1:05:28.6
+are negotiated by responsible business people or whatever they think they're doing. And then we can
+
+1:05:28.6 --> 1:05:33.6
+focus on other things. And Bitcoiners should not have to think that much about Bitcoin. We're
+
+1:05:33.6 --> 1:05:39.1
+thinking about Bitcoin now because we're in the bootstrap industry. But in 20 years, there should
+
+1:05:39.1 --> 1:05:42.2
+be no Bitcoin community there should be like Bitcoin IT experts and Bitcoin
+
+1:05:42.2 --> 1:05:47.4
+economists and whatever and if we're if we have to scale Bitcoin like we have
+
+1:05:47.4 --> 1:05:52.0
+to the idea of following on social media in order to be aware of what's going on
+
+1:05:52.0 --> 1:05:56.2
+it needs to go away and this is this was my ultimate argument for backwards
+
+1:05:56.8 --> 1:06:02.8
+incompatible hard forks is that if some guy that bought Bitcoin in 2012 wants to
+
+1:06:02.8 --> 1:06:09.9
+use bills uh he and he syncs up his bitcoin node and he sends his money to me it must work
+
+1:06:09.9 --> 1:06:15.9
+you got to think about the man in the coma absolutely right and and they they when the
+
+1:06:15.9 --> 1:06:20.3
+the segway 2x people were talking about the users and how they represent the users i'm like
+
+1:06:20.3 --> 1:06:26.7
+when's the last time you've spent a day with one of your users like don't don't bullshit me like
+
+1:06:26.7 --> 1:06:31.7
+you don't know what the users are and and the users will not upgrade to your fork the users
+
+1:06:31.7 --> 1:06:38.4
+will lose coins when this happens and they will be super disappointed. And then I will never look
+
+1:06:38.4 --> 1:06:42.3
+at someone in the eye and tell them that I'm in a new Bitcoin with different rules and his Bitcoin
+
+1:06:42.3 --> 1:06:47.1
+are not valid anymore. Like I will never do that. Right. And thank you for that. And this has been
+
+1:06:47.1 --> 1:06:50.8
+a great conversation. We're an hour, five minutes in. I think this is a great segue to X history
+
+1:06:50.8 --> 1:06:59.1
+episode. Cool. I'm just extremely bullish right now. I am so bullish. It's unreal. Bullish with
+
+1:06:59.1 --> 1:07:03.0
+I didn't want to be bullish. I really didn't. I'm begrudgingly bullish.
+
+1:07:03.3 --> 1:07:05.3
+I'm just always bullish, but now I'm extra bullish.
+
+1:07:05.5 --> 1:07:10.1
+I really, and this is a comment that so many Bitcoiners have been telling me over the last few days,
+
+1:07:10.3 --> 1:07:12.2
+is I really thought I had more time.
+
+1:07:13.2 --> 1:07:15.0
+It always catches you off guard no matter what.
+
+1:07:15.2 --> 1:07:16.5
+It doesn't matter how long you've been here.
+
+1:07:17.2 --> 1:07:19.7
+It's a beautiful thing. It's a beautiful thing.
+
+1:07:19.8 --> 1:07:22.5
+Before we part here, do you guys have any parting notes about what you're working on?
+
+1:07:22.6 --> 1:07:24.1
+Any messages you want to send the freaks out there?
+
+1:07:24.4 --> 1:07:28.4
+Oh, one thing. So bull Bitcoin is Canada only.
+
+1:07:28.4 --> 1:07:34.0
+So, unfortunately, Bill and BullBitcoin, all you non-Canadian users, you can't use us.
+
+1:07:34.1 --> 1:07:41.1
+But we also just launched an art store and a Murch store where we're selling some gear.
+
+1:07:42.0 --> 1:07:45.9
+And we're adding unique items like every two couple of weeks.
+
+1:07:46.0 --> 1:07:48.9
+So, we have an artist that's putting some cool stuff out there.
+
+1:07:49.0 --> 1:07:52.7
+So, if you want to, you know, see some Murch, some Bitcoin art.
+
+1:07:52.8 --> 1:07:54.3
+Are Americans allowed to buy Murch?
+
+1:07:54.5 --> 1:07:55.3
+Oh, they are.
+
+1:07:55.4 --> 1:07:56.4
+They most definitely are.
+
+1:07:56.6 --> 1:07:57.8
+And a few of them have bought it.
+
+1:07:58.6 --> 1:08:04.7
+and and i i will say that uh any of the trolls out there that that tell us like we're toxic or
+
+1:08:04.7 --> 1:08:09.4
+whatever it just gives us more fodder to like create new Murch i was telling you guys before
+
+1:08:09.4 --> 1:08:14.9
+we started but some dude was calling one of our designs satanist and so our our our artist was
+
+1:08:14.9 --> 1:08:20.3
+like oh you're gonna love the next designing did like a quick like paper napkin like design of like
+
+1:08:20.3 --> 1:08:27.0
+you know like some goat head and so that's coming so you know the trolls out there keep keep it going
+
+1:08:27.0 --> 1:08:28.4
+because it gives us great ideas.
+
+1:08:28.6 --> 1:08:29.3
+Keep feeding the bull.
+
+1:08:29.8 --> 1:08:31.0
+Keep feeding the bull Bitcoin.
+
+1:08:31.4 --> 1:08:32.2
+Yeah, cut the bullshit.
+
+1:08:32.7 --> 1:08:34.4
+Gentlemen, thank you for joining us.
+
+1:08:34.5 --> 1:08:35.3
+It's been an incredible conversation.
+
+1:08:35.6 --> 1:08:35.8
+Thanks, guys.
+
+1:08:36.4 --> 1:08:36.6
+Love you.
+
+1:08:36.8 --> 1:08:37.0
+Cheers.
+
+1:08:37.3 --> 1:08:37.7
+Peace and love.
+
+1:08:38.0 --> 1:08:38.1
+Bye.
+
+1:08:38.5 --> 1:08:38.8
+Bye-bye.

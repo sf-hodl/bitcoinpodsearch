@@ -1,0 +1,1526 @@
+0:00:00.8 --> 0:00:03.0
+Well, hey there, freaks. It's your boy, Marty, here.
+
+0:00:04.6 --> 0:00:07.9
+Brief prelude to this episode. Had to cut out about 15 minutes.
+
+0:00:08.9 --> 0:00:14.0
+Matt and I tried to explain the history of the user-activated soft fork on the fly
+
+0:00:14.0 --> 0:00:19.2
+after getting a user contribution question, and after 15 minutes of discussion,
+
+0:00:21.0 --> 0:00:23.4
+trying to put this together off the top of our heads,
+
+0:00:23.5 --> 0:00:27.3
+we realized how confused we were on the timeline and just had to cut everything.
+
+0:00:27.3 --> 0:00:38.0
+So we are going to organize our thoughts, get a timeline together with pen and paper so that we can give you the true history of the user-activated soft fork.
+
+0:00:38.2 --> 0:00:44.4
+So the contributor out there who paid for a contributor this week, just know we are working on it.
+
+0:00:45.8 --> 0:00:47.5
+But again, we couldn't do it on the fly.
+
+0:00:47.6 --> 0:00:53.7
+It's a very dense subject with a lot of nuance and a lot of different BIP numbers that you have to remember.
+
+0:00:53.7 --> 0:00:58.2
+So we are going to try and do that subject justice by getting our thoughts organized.
+
+0:00:58.8 --> 0:01:03.6
+So I hope you enjoy the 45 minutes episode today.
+
+0:01:03.8 --> 0:01:11.9
+Sorry, it's a little bit short, but we just felt the content that we talked about for 15 minutes was too confusing.
+
+0:01:12.7 --> 0:01:15.2
+And it's better to get our thoughts in order.
+
+0:01:15.4 --> 0:01:16.1
+So enjoy.
+
+0:01:17.2 --> 0:01:18.0
+I'm good to go.
+
+0:01:18.4 --> 0:01:19.4
+You sure you're good to go, Matthew?
+
+0:01:19.6 --> 0:01:21.3
+Yeah, I'm trying to be a little reformed today.
+
+0:01:21.9 --> 0:01:22.9
+Trying to dry out?
+
+0:01:22.9 --> 0:01:27.9
+nice and responsible yeah me too what is up freaks welcome back to tales from the crypt
+
+0:01:28.6 --> 0:01:32.5
+welcome back to rabbit hole recap specifically matt matt's coming back from a trip a little
+
+0:01:32.5 --> 0:01:39.2
+hung over right now how are you happy to be here as usual sorry to throw you under the bus like
+
+0:01:39.2 --> 0:01:43.0
+that a little bit slow right now but i'm gonna work through it we got a lot to talk about today
+
+0:01:43.0 --> 0:01:48.8
+matt um there's gonna be many aspects to this episode of rabbit hole recap we've got a special
+
+0:01:48.8 --> 0:01:56.1
+request from the freaks out there via contribution and we feel obliged to to attack the task at hand
+
+0:01:56.1 --> 0:02:04.5
+it is it is bit of an arduous task but we'll do our best to accomplish it uh mind you we are doing
+
+0:02:04.5 --> 0:02:09.3
+this in haze because we just saw the contribution uh 10 minutes ago we're trying to throw this
+
+0:02:09.3 --> 0:02:14.2
+together um are we gonna like do the ad reads or anything yeah we're gonna do the ad reads first
+
+0:02:14.2 --> 0:02:20.2
+i'm just prepping people mentally for for explanation we'll get to that um but before
+
+0:02:20.2 --> 0:02:24.1
+we get into it we got to give a shout out to our sponsors you freaks know all about them the cash
+
+0:02:24.1 --> 0:02:31.8
+app uh use them this morning use the cash app this morning to buy uh a spot at our cold card
+
+0:02:32.9 --> 0:02:38.7
+demonstration on september 26 here in new york city uh and i the cold card demonstration
+
+0:02:38.7 --> 0:02:45.4
+used btc pay server to produce an invoice and that invoice produced a beck 32 address and i sent
+
+0:02:46.2 --> 0:02:51.5
+from my cash app to the beck 32 address pretty seamlessly was able to designate my spot
+
+0:02:53.0 --> 0:02:59.8
+so shout out to cash app beck 32 addresses sending to beck 32 addresses is enabled on top of that
+
+0:02:59.8 --> 0:03:05.1
+you're able to buy sell withdraw bitcoin obviously withdraw bitcoin you can send bitcoin to the app
+
+0:03:05.1 --> 0:03:11.6
+as well um and they got that incredible boost program i actually used a coffee boost less than
+
+0:03:11.6 --> 0:03:17.6
+30 minutes ago i'm looking at my iced coffee now saved a dollar at uh at blue bottle coffee using
+
+0:03:17.6 --> 0:03:24.1
+my my my local coffee shop boost so go to your local uh app store whether it's google play
+
+0:03:24.1 --> 0:03:29.9
+apple app store use the code stacking sats you'll get five dollars and five dollars we'll go to
+
+0:03:29.9 --> 0:03:33.1
+owls lacrosse which is a charity very near and dear to our hearts
+
+0:03:33.7 --> 0:03:39.5
+and download the cash app today and then shout out to unchained capital um we will be seeing
+
+0:03:39.5 --> 0:03:45.8
+those guys next week in dallas when we head down there for the bit block boom conference um and
+
+0:03:45.8 --> 0:03:51.4
+unchained's actually doing a joint uh event the friday before that bit block boom conference in
+
+0:03:51.4 --> 0:03:56.1
+dallas with adamant capital with tordemista and that team a few freaks don't know about unchained
+
+0:03:56.1 --> 0:04:02.5
+yet uh they are helping us out with their vault program they've got a two or three multi-sig set
+
+0:04:02.5 --> 0:04:09.1
+up and you can even get more exotic with it if you feel the need to. And basically what will
+
+0:04:09.1 --> 0:04:14.5
+happen is you'll keep two or three keys on a Trezor or Ledger and then Unchained is there
+
+0:04:14.5 --> 0:04:19.1
+to be the second key of that two or three multi-sig if you ever need them. Otherwise,
+
+0:04:19.2 --> 0:04:24.2
+you have full custody of your funds. And on top of that, they have on the other side
+
+0:04:25.2 --> 0:04:28.8
+Bitcoin collateralized loans. So if you earn a crunch, you don't want to sell Bitcoin,
+
+0:04:28.8 --> 0:04:36.6
+you want to get some usd you can use unchained-capital.com and get a usd bitcoin collateralized
+
+0:04:36.6 --> 0:04:43.5
+loan friends don't let friends sell bitcoin um again that's www.unchained-capital.com
+
+0:04:44.7 --> 0:04:51.5
+and if you still haven't bought your bitblock boom ticket our promo code is rhr it is rhr it's
+
+0:04:51.5 --> 0:04:56.6
+coming up quick place to dallas still pretty cheap not that bad i booked my flight yesterday
+
+0:04:56.6 --> 0:04:57.6
+You're cheap as hell.
+
+0:04:57.9 --> 0:04:58.0
+Yeah.
+
+0:04:59.4 --> 0:05:00.5
+We got a big list today.
+
+0:05:00.7 --> 0:05:03.8
+Before we get to the list, we were alluding to it earlier.
+
+0:05:04.4 --> 0:05:05.9
+Wait, the block height is...
+
+0:05:05.9 --> 0:05:06.6
+Oh, yes, yes.
+
+0:05:06.6 --> 0:05:07.3
+We got to stay on this.
+
+0:05:07.4 --> 0:05:10.5
+The block height is 589,218.
+
+0:05:12.3 --> 0:05:13.0
+589,218?
+
+0:05:13.2 --> 0:05:13.6
+Yeah, correct.
+
+0:05:14.1 --> 0:05:23.5
+So we are 30,218?
+
+0:05:26.1 --> 0:05:37.2
+what was that did you say 5 8 9 2 18 yeah 5 8 so we're 30 000 uh 700 and 82 blocks away from the
+
+0:05:37.2 --> 0:05:43.4
+next having quick math from your boy marty i think that's right too hope it is and we're looking at
+
+0:05:43.4 --> 0:05:51.0
+the trade block xbx index price of bitcoin would you say it's like 40 000 40 000 right i said i
+
+0:05:51.0 --> 0:05:51.7
+I said 30,000.
+
+0:05:52.3 --> 0:05:56.2
+Yeah, it's 41,000 blocks until the next seven.
+
+0:05:57.5 --> 0:05:58.9
+Oh, it's 630,000.
+
+0:05:59.1 --> 0:06:00.4
+I got mixed up there.
+
+0:06:00.8 --> 0:06:04.0
+I thought the block had 620,000.
+
+0:06:04.2 --> 0:06:04.5
+You're right.
+
+0:06:06.0 --> 0:06:07.2
+So my math was wrong.
+
+0:06:07.8 --> 0:06:08.6
+Yeah, I don't know.
+
+0:06:09.3 --> 0:06:11.0
+It wasn't my math.
+
+0:06:11.0 --> 0:06:13.4
+It was my designation of the next block.
+
+0:06:13.6 --> 0:06:15.0
+I'm not very sharp here anyway.
+
+0:06:15.3 --> 0:06:18.6
+Yeah, blocked 630,000, not 620,000.
+
+0:06:18.8 --> 0:06:19.3
+Damn it, Marty.
+
+0:06:20.2 --> 0:06:27.0
+And the trade block XBX index right now is $11,566.35.
+
+0:06:27.9 --> 0:06:30.1
+We've been slacking on giving that information,
+
+0:06:30.1 --> 0:06:34.8
+and we feel the need to get back in order here on Rabbit Hole Recap.
+
+0:06:35.1 --> 0:06:36.1
+Yeah, we couldn't forget it again.
+
+0:06:36.3 --> 0:06:37.5
+I had to make sure we didn't forget it.
+
+0:06:37.8 --> 0:06:38.4
+All right.
+
+0:06:38.7 --> 0:06:41.3
+So on to the contribution, the request.
+
+0:06:42.3 --> 0:06:45.0
+Slow it down for the plebs of request.
+
+0:06:45.3 --> 0:06:45.6
+User act.
+
+0:06:48.0 --> 0:06:53.6
+um but segwit staying on that perfect segue with segwit uh it enables
+
+0:06:54.8 --> 0:07:01.8
+uh what i wrote about in the bin today which was brian bishop's uh proposal for bitcoin vaults
+
+0:07:01.8 --> 0:07:08.2
+uh which basically would allow you to construct a transaction in a certain way
+
+0:07:08.2 --> 0:07:13.7
+that uh sort of delays the sending of that transaction for nblocks and allows you to
+
+0:07:13.7 --> 0:07:20.7
+create another transaction that moves those utxos to another wallet to quote unquote safety just in
+
+0:07:20.7 --> 0:07:25.8
+case the initiation of the first transaction was fraudulent or you sent it to the wrong address or
+
+0:07:25.8 --> 0:07:31.9
+something so it's basically like an undo button for transactions uh that i believe it was like
+
+0:07:31.9 --> 0:07:38.3
+a huge would be a huge upgrade uh ux wise or almost like a watchtower yes basically yeah
+
+0:07:38.3 --> 0:07:42.8
+it's very similar to watchtower so like if someone's is trying to steal your bitcoin you can
+
+0:07:42.8 --> 0:07:52.2
+you can revert it to a different wallet yes um yeah so it's really cool your boy uh eamon
+
+0:07:52.2 --> 0:07:57.3
+is actually the first was part of the the team that right not our boy he's your boy dude
+
+0:07:59.1 --> 0:08:04.6
+so this is uh this is something these vaults the concept of quote unquote covenants has been around
+
+0:08:04.6 --> 0:08:09.1
+since 2016 got to give credit where credit is due i believe eamon did write the paper
+
+0:08:09.1 --> 0:08:13.9
+he was one of them yes one of the people that wrote the paper describing this but his required
+
+0:08:13.9 --> 0:08:21.0
+a hard fork yes it did uh brian's brian's proposal doesn't recall doesn't uh uh doesn't
+
+0:08:21.0 --> 0:08:25.5
+require a hard or soft fork actually you don't need any upgrade like that you just need to move
+
+0:08:25.5 --> 0:08:31.4
+do a bit of refactoring i believe but uh yeah so this is a concept that's been around for a while
+
+0:08:31.4 --> 0:08:37.6
+but uh brian finally and a couple others i believe put their minds together and put a proposal out
+
+0:08:37.6 --> 0:08:43.8
+for it to try and make it possible i mean my quick like uneducated uh question would be
+
+0:08:44.4 --> 0:08:51.1
+aren't you kind of just pushing the security on to wherever that yeah well it is that's
+
+0:08:51.1 --> 0:08:56.3
+i was actually solving walking back from getting my uh coffee well that's that's the question i
+
+0:08:56.3 --> 0:09:00.8
+have like do you have to do you have a predetermined address that you send it to and then how do i
+
+0:09:00.8 --> 0:09:04.5
+protect that address do i have a watch hour protected like what is well i'll be speaking
+
+0:09:04.5 --> 0:09:09.6
+with brian next friday we can ask him that um that's another thing should we we should touch
+
+0:09:09.6 --> 0:09:16.5
+on what the difference between a hard fork and a soft fork is yes um like that's a pretty big one
+
+0:09:16.5 --> 0:09:21.3
+that we just didn't talk about and the user activated it's true it's true so like a hard
+
+0:09:21.3 --> 0:09:25.7
+fork is consensus breaking change like everyone needs to upgrade otherwise you're on two different
+
+0:09:25.7 --> 0:09:33.1
+uh you have two different chains but with a soft fork it's uh like all the old clients still can
+
+0:09:33.1 --> 0:09:54.5
+It's backwards compatible. So SoftFork users can upgrade to the software that is SoftFork compatible, run it, and users can also stay on old software versions or old versions of Bitcoin and still be interacting with nodes that are on the new software and be backwards compatible.
+
+0:09:54.5 --> 0:10:02.9
+right and if you have as we um if you remember like the most the the more recent bug we had the
+
+0:10:02.9 --> 0:10:10.7
+inflation bug um that was caught and fixed uh that was only possible in the newer clients
+
+0:10:10.7 --> 0:10:17.9
+it wasn't possible in the older clients so that's the kind of negative that's one of the main
+
+0:10:17.9 --> 0:10:23.8
+negatives is if you if you do these hard forks you don't have the older clients yeah so i believe
+
+0:10:23.8 --> 0:10:29.5
+that was like version any version before 16.5 0.16.5 was okay from that one right so if you
+
+0:10:29.5 --> 0:10:36.1
+were running an old client you would immediately see that it was an invalid block um but if if we
+
+0:10:36.1 --> 0:10:39.9
+had hard forked then none of those clients would have been able to do that this is why we think of
+
+0:10:39.9 --> 0:10:44.5
+the man of the coma here on rabbit hole recap you think of the man of the coma and you saw a fork
+
+0:10:45.2 --> 0:10:50.9
+uh because of him and you never know that man in the coma running an old client version may
+
+0:10:50.9 --> 0:10:52.8
+fucking save your life for the future by
+
+0:10:53.2 --> 0:10:53.6
+recognizing
+
+0:10:54.9 --> 0:10:56.9
+invalid blocks. He's not going to see
+
+0:10:56.9 --> 0:10:58.6
+the invalid block if he's in a fucking coma.
+
+0:10:59.0 --> 0:11:00.9
+This is true. He has to like wake
+
+0:11:00.9 --> 0:11:03.0
+up from the coma and be like, ooh, invalid
+
+0:11:03.0 --> 0:11:03.4
+block.
+
+0:11:06.0 --> 0:11:07.0
+We'll work on
+
+0:11:07.0 --> 0:11:08.8
+that hypothetical.
+
+0:11:09.2 --> 0:11:10.9
+But think of the man in the coma. He's important.
+
+0:11:12.1 --> 0:11:12.7
+You want
+
+0:11:12.7 --> 0:11:14.7
+him to be able to wake up and use his money.
+
+0:11:18.3 --> 0:11:19.1
+Yeah, so check
+
+0:11:19.1 --> 0:11:29.0
+up we'll put the link to the github proposal for the vaults um yeah do you want to you take this
+
+0:11:29.0 --> 0:11:35.1
+one over so this is your bread and butter trade-offs bitcoin sv last week bitmex research
+
+0:11:35.1 --> 0:11:40.7
+uh pointed out that they they attempted to uh or they didn't attempt to they
+
+0:11:40.7 --> 0:11:48.7
+mine the network mined the block with a 210 megabyte block and it uh caused a lot of nodes
+
+0:11:48.7 --> 0:11:52.5
+to fall off the network like all of them went down right a bunch of them went down that's the
+
+0:11:52.5 --> 0:11:57.3
+thing like people were calling out bitmix like you're you're uh you're your hardware is not up
+
+0:11:57.3 --> 0:12:01.4
+to clap like if you want to be running bsv you have to be running this hardware like it's your
+
+0:12:01.4 --> 0:12:06.8
+fault and like the tweet where they pointed it out was them being like us and to make sure that
+
+0:12:06.8 --> 0:12:12.4
+we weren't just like running in uh inefficient hardware we checked four other services and
+
+0:12:12.4 --> 0:12:17.8
+screenshotted that their block explorers and everything yeah and like five or six block
+
+0:12:17.8 --> 0:12:23.1
+explorers which you would think are investing in pretty hefty hardware weren't able to and we just
+
+0:12:23.1 --> 0:12:30.7
+talked about this other guy uh ryan charles yes last week who who basically like right before this
+
+0:12:30.7 --> 0:12:34.8
+block happened was he was the one complaining saying like my node costs are going through the
+
+0:12:34.8 --> 0:12:41.2
+roof i like can't afford this like it's not charity and yeah that's exactly what we said
+
+0:12:41.2 --> 0:12:46.0
+like node costs go up no people that run nodes don't get paid to run it so it's an indirect
+
+0:12:46.0 --> 0:12:52.4
+benefit so you have less nodes and then you if you if you have flexible block sizes like this
+
+0:12:54.2 --> 0:13:00.4
+um where the blocks aren't always full but they have really high you know non-existing caps
+
+0:13:00.4 --> 0:13:07.0
+basically then anyone running a node needs to be able to handle it's like such an attack vector
+
+0:13:07.0 --> 0:13:13.0
+they need to be able to handle like the rogue 210 megabyte block right like because because
+
+0:13:13.0 --> 0:13:16.7
+think about like you're thinking about your resources and like usually it's only using two
+
+0:13:16.7 --> 0:13:22.6
+megabytes or something like that and then all of a sudden anyone can just send a 200 megabyte or
+
+0:13:22.6 --> 0:13:26.9
+just bullshit data you can send whatever you want weather data or whatever well the weather data is
+
+0:13:26.9 --> 0:13:34.8
+important we need it on a blockchain what would we do without it it's not even a secure blockchain
+
+0:13:34.8 --> 0:13:39.6
+trade-offs freaks oh yeah your tweet was great what was your tweet if you ignore trade-offs
+
+0:13:39.6 --> 0:13:43.4
+they're going to come back and kick you in the dick yeah that's that's what will happen we'll
+
+0:13:43.4 --> 0:13:48.9
+get kicked in the dick protect your dicks think about the trade-offs and your vaginas you should
+
+0:13:48.9 --> 0:13:53.9
+protect your vaginas too if you're if you're listening out there with one um we're pretty
+
+0:13:53.9 --> 0:13:58.2
+heavy macro from here on out it's been a crazy crazy week in the traditional financial world
+
+0:13:59.7 --> 0:14:04.6
+uh i guess we should start with like the chinese yuan u.s dollar peg breaking pretty heavily
+
+0:14:04.6 --> 0:14:11.9
+uh and there's a lot of there's been a lot going on there's a lot of nuance to all this and
+
+0:14:12.7 --> 0:14:17.0
+misunderstandings uh i would say in the mainstream and even at in the presidency so
+
+0:14:17.6 --> 0:14:22.7
+trump came out on monday i believe and basically called china out for for manipulating their
+
+0:14:22.7 --> 0:14:30.2
+currency uh so let's jump to the mechanics of what's going on saying that for a while but now
+
+0:14:30.2 --> 0:14:31.1
+Now you made it official, right?
+
+0:14:31.1 --> 0:14:35.1
+Like the treasury charged them with being money manipulators.
+
+0:14:37.0 --> 0:14:38.9
+But the way, so basically what happened,
+
+0:14:39.0 --> 0:14:45.1
+the reason the Chinese yuan broke its peg with the dollar
+
+0:14:45.1 --> 0:14:50.0
+and sort of went above seven yuan per dollar over the week
+
+0:14:50.0 --> 0:14:51.9
+is because if you're really looking at it,
+
+0:14:52.0 --> 0:14:53.5
+they're not really manipulating the currency,
+
+0:14:53.5 --> 0:14:56.0
+actually stop manipulating the currency,
+
+0:14:56.2 --> 0:14:59.7
+stop using U.S. dollars to buy the Chinese yuan,
+
+0:14:59.7 --> 0:15:01.5
+which was keeping the peg holding the peg
+
+0:15:02.6 --> 0:15:08.0
+And so that's basically how China, the People's Bank of China has been holding the peg with the U.S. dollars.
+
+0:15:08.3 --> 0:15:09.8
+They were propping it up, right?
+
+0:15:09.8 --> 0:15:12.3
+They're propping it up with dollars that they have on their balance sheet.
+
+0:15:12.8 --> 0:15:16.6
+And Kyle Bass actually went on CNBC earlier this week and had a great interview.
+
+0:15:16.7 --> 0:15:20.4
+I'll share that YouTube link in the show notes.
+
+0:15:20.4 --> 0:15:27.0
+But he basically went on this drive and I can't prove whether this is true or not, but this is just one view of what's going on.
+
+0:15:27.0 --> 0:15:43.8
+And he basically alluded to maybe something similar to what happened to South Korea in the 90s Asian currency crisis where within Asia, they had the largest amount of U.S. dollars on their balance sheet at the time, like right before the crisis.
+
+0:15:44.0 --> 0:15:54.0
+But what we came to find was they were keeping those dollars on their balance sheet as they were lending it out to South Korean banks who were then lending it out throughout the economy.
+
+0:15:54.0 --> 0:15:59.4
+and when push came to shove in the 90s currency crisis,
+
+0:16:00.5 --> 0:16:02.8
+South Korea basically had a liquidity crunch
+
+0:16:02.8 --> 0:16:06.2
+and even though they were keeping those dollars on their balance sheet,
+
+0:16:06.3 --> 0:16:08.1
+they loaned them all out and didn't have access to them.
+
+0:16:08.1 --> 0:16:08.7
+There's not enough money to go around.
+
+0:16:08.8 --> 0:16:13.7
+Yeah, so they didn't have access to buy their currency with dollars
+
+0:16:13.7 --> 0:16:14.8
+because they loaned it all out.
+
+0:16:15.1 --> 0:16:18.5
+Kyle Bass is saying something similar is happening to China right now
+
+0:16:18.5 --> 0:16:22.0
+where they've done something maybe not exactly the same but similar
+
+0:16:22.0 --> 0:16:27.4
+and that is why the the peg is broken is because they don't have enough dollar liquidity to hold
+
+0:16:27.4 --> 0:16:32.5
+the peg um so it actually brings up this weird not weird but it's interesting philosophical
+
+0:16:32.5 --> 0:16:37.4
+debate like what is money manipulation like is is using the dollar to prop up the yuan
+
+0:16:37.9 --> 0:16:42.2
+manipulation to me that would seem yes we're saying it's not right yeah well let's go over
+
+0:16:42.2 --> 0:16:47.2
+and say it's not well the trump well that's like the thing like what you get into the slippery
+
+0:16:47.2 --> 0:16:51.0
+slow but what is manipulation what is your definition definition of manipulation and
+
+0:16:52.0 --> 0:16:56.8
+how uh isn't it all manipulation at all yeah that's what i would argue i would argue it's
+
+0:16:56.8 --> 0:17:01.7
+all manipulation it's just who's manipulating it in the most fashionable way at any given point in
+
+0:17:01.7 --> 0:17:08.0
+time um i mean in a truly free market there's no such thing as manipulation right right because
+
+0:17:08.0 --> 0:17:11.5
+one man's manipulation is like another man like don't hate the player hate the game yeah
+
+0:17:11.5 --> 0:17:18.3
+but so there's rumors out there now this china situation could be pretty big and if it is
+
+0:17:19.4 --> 0:17:23.0
+there's a lot of money quote-unquote floating around in china at least a lot of money on
+
+0:17:23.0 --> 0:17:28.4
+balance sheets in china and there's rumors even that this is completely conjecture up to this
+
+0:17:28.4 --> 0:17:33.0
+point i cannot prove this but there's some very reputable people saying that it might be true
+
+0:17:33.0 --> 0:17:39.0
+is that the ceo of hsbc was recently fired because it was found that he was he had lended something
+
+0:17:39.0 --> 0:17:45.7
+like 400 billion dollars uh to the pboc like to try to help them in their efforts to prop up
+
+0:17:46.2 --> 0:17:50.8
+uh the system so see they seem to be implying there that that's currency manipulation right
+
+0:17:50.8 --> 0:17:57.6
+yeah so maybe that's what do we know if they're hitting them for the propping or the not propping
+
+0:17:57.6 --> 0:18:04.3
+i don't know like i'm it's all confused i think um yeah i don't know i'm not sure
+
+0:18:05.0 --> 0:18:08.2
+what does that mean it just means like the trade war is escalating anyway right
+
+0:18:08.2 --> 0:18:16.1
+right yeah yes and this is you have trump coming out today and and basically begging the fed to
+
+0:18:16.1 --> 0:18:19.4
+lower rates because we're getting crushed he does not want a strong dollar he came out and said
+
+0:18:19.4 --> 0:18:24.0
+today like believe it or not i do not want a strong dollar uh it hurts our great exporters
+
+0:18:24.0 --> 0:18:30.4
+like caterpillar and all that he tweeted it yeah he tweeted it um so that's the thing like and
+
+0:18:30.4 --> 0:18:35.6
+that's so that's a crazy thing about this week in my mind i wrote about on monday is like again
+
+0:18:35.6 --> 0:18:40.3
+like the slippery slope of starting to like what is manipulation like if you're in a currency war
+
+0:18:40.3 --> 0:18:45.5
+you do not say that you're in a currency war you posture you mean you maneuver based off your
+
+0:18:45.5 --> 0:18:50.0
+enemies moves and you basically just you're playing this game but you're never letting
+
+0:18:50.0 --> 0:18:53.8
+everybody know that you're playing this game it feels like this week the whole world knows that
+
+0:18:53.8 --> 0:18:58.4
+they're playing this game yeah i mean i think if you if you start having people question what is
+
+0:18:58.4 --> 0:19:04.5
+money like the fiat proponents are going to have a hard time like once you start actually thinking
+
+0:19:04.5 --> 0:19:10.8
+about it just doesn't really make any sense um i uh so this all started because the fed
+
+0:19:11.6 --> 0:19:19.4
+lowered rates for the first time since 2009 right or whatever well but they didn't lower them as
+
+0:19:19.4 --> 0:19:24.6
+much as the market had expected right what did you say uh i don't think that causality like that line
+
+0:19:24.6 --> 0:19:30.2
+of cause like cause and effect is exact but it's all playing like it's all right they're all off
+
+0:19:30.2 --> 0:19:35.2
+each other they're all variables in a in a in a shit soup if you will because when did that happen
+
+0:19:35.2 --> 0:19:40.1
+was that like a week ago when they lowered it 25 basis points yeah like two weeks ago i believe
+
+0:19:40.7 --> 0:19:47.8
+and then everything's just yeah it's well like the market's been going down since then right
+
+0:19:47.8 --> 0:19:55.4
+yeah so you have something like every duration of bond in germany i believe is negative right now so
+
+0:19:55.4 --> 0:20:00.8
+any duration of bond that you buy at least at one point i believe all the way to like 30 years all
+
+0:20:00.8 --> 0:20:06.1
+the way to 30 years was you're expected to you're guaranteeing a loss basically their their economy
+
+0:20:06.1 --> 0:20:11.6
+is not expected to grow over over every duration which is scary to see i don't we had to be close
+
+0:20:11.6 --> 0:20:18.6
+to that with us right or something we're um like we get a paltry our one year is at like 127 right
+
+0:20:18.6 --> 0:20:27.9
+now crazy yeah but stocks are down oils down bitcoin's up bitcoin is up bitcoin does seem
+
+0:20:27.9 --> 0:20:35.3
+to be plans gold is up silver's up um but not as much as bitcoin not as much as bitcoin bitcoin's
+
+0:20:35.3 --> 0:20:42.0
+down though today and we're seeing bitcoin is a safe haven we may be everywhere it's uncorrelated
+
+0:20:42.0 --> 0:20:46.7
+we can say it's uncorrelated at least that's uh i think that's a i think that's a safer vernacular
+
+0:20:46.7 --> 0:20:51.6
+for now um even though i'm one of the biggest proponents of bitcoin in my mind is a perfect
+
+0:20:51.6 --> 0:20:57.5
+safe haven it has the properties through which you can save your your haven of wealth but uh
+
+0:20:57.5 --> 0:21:04.2
+find safety and sats find safety and sats i like that god damn it matt you're too good at this
+
+0:21:05.6 --> 0:21:12.1
+sats are my safe haven um they are my safe sats are my safe haven pump it there you go
+
+0:21:14.0 --> 0:21:19.3
+um it's been pretty crazy to see that narrative play out and you can really see how it it can
+
+0:21:19.3 --> 0:21:24.5
+become very much a self-fulfilling prophecy if we like it a couple weeks here where just like
+
+0:21:24.5 --> 0:21:30.4
+shit's hitting the fan and and the money that be decides that they want to take advantage of the
+
+0:21:30.4 --> 0:21:37.4
+fact that bitcoin is pretty illiquid uh it'll yeah it could just hasten the ultimate because
+
+0:21:37.4 --> 0:21:42.8
+i mean i think bitcoin is naturally the ultimate safe haven asset right yes it's hard to seize it's
+
+0:21:42.8 --> 0:21:50.8
+easy to move um easy to secure and that's so that's been the big debate uh around crypto twitter
+
+0:21:50.8 --> 0:21:58.4
+and telegram crypto bitcoin twitter and telegram uh at least in my observation last week is is china
+
+0:21:58.4 --> 0:22:05.0
+driving this rally you want to be able to tell uh via the exchange volumes but i don't know if we
+
+0:22:05.0 --> 0:22:10.1
+can look at exchange volumes in china like from what i understand like a lot of it's done otc via
+
+0:22:10.1 --> 0:22:16.2
+wechat and stuff like that so you have like probably dark markets in china may be bigger than
+
+0:22:16.8 --> 0:22:23.4
+than the uh regulated markets yeah i mean i wouldn't be surprised like the miners especially
+
+0:22:23.4 --> 0:22:28.7
+use a lot of otc relationships and stuff but it doesn't really matter like if it's
+
+0:22:29.3 --> 0:22:36.8
+who's buying it right yeah it could be westerners buying it because they think chinese should buy it
+
+0:22:36.8 --> 0:22:44.0
+or will buy it um but or it could be both which is probably both yeah we just know that it's going
+
+0:22:44.0 --> 0:22:51.9
+up orange orange orange coin good number go up but i mean but i mean uh these kind of situations
+
+0:22:51.9 --> 0:23:00.0
+really highlight you know they make people think like if if i've had plenty of people throughout
+
+0:23:00.0 --> 0:23:07.5
+the years say to me matt like that's great like bitcoin is like a like a non-government currency
+
+0:23:07.5 --> 0:23:14.0
+that's independent of any governments uh but why would i need that right like government's fine
+
+0:23:14.0 --> 0:23:18.8
+running my money and then when you have this kind of situation both in you know hong kong and like
+
+0:23:18.8 --> 0:23:23.7
+the global macro like all this this trade war stuff between china and the united states well
+
+0:23:23.7 --> 0:23:31.0
+beyond china like we just completely embargoed venezuela i believe um india and pakistan i
+
+0:23:31.0 --> 0:23:35.9
+believe are starting to get into it shit is like heating up this summer sorry for interrupting
+
+0:23:37.2 --> 0:23:44.5
+no yeah so i i think these are like it's clear learning uh experiences right for everyone who's
+
+0:23:44.5 --> 0:23:52.2
+not who's who's watching on the sidelines yeah and that's another interesting thing this is like
+
+0:23:52.2 --> 0:24:01.0
+also bitcoin's truth if we are going to if we are turning into a recession here um or in the
+
+0:24:01.0 --> 0:24:06.8
+midst of a recession that we'll only know in retrospect this will be uh the first time in
+
+0:24:06.8 --> 0:24:13.2
+bitcoin's life cycle that's experienced uh a market cycle like this it was born in the depths
+
+0:24:13.2 --> 0:24:21.1
+of the last crazy recession yeah so what happens do we i mean who the fuck sells their bitcoin
+
+0:24:21.8 --> 0:24:26.6
+in uh market collapse do people really do that are people like gonna rush to the exits like
+
+0:24:26.6 --> 0:24:32.5
+all the bitcoiners are gonna be like oh my god you gotta sell not the not the bitcoiners i know
+
+0:24:32.5 --> 0:24:39.3
+right yeah all it needs to do is spike like a little bit and it becomes a self-fulfilling
+
+0:24:39.3 --> 0:24:43.8
+probably like so that's the the weird thing that's happening right now is like the dollar
+
+0:24:43.8 --> 0:24:49.0
+strengthening that's what like trump's freaking out because the dollar strengthening against all
+
+0:24:49.0 --> 0:24:55.2
+these uh all these currency crosses and so basically what you're seeing is like all the
+
+0:24:55.2 --> 0:25:00.2
+weaker currencies die as people seek flight in the dollar and that's the overarching question
+
+0:25:00.2 --> 0:25:07.3
+i have in my mind especially if china and russia get screwed over in this macro situation do they
+
+0:25:07.3 --> 0:25:12.1
+had the balls to give the finger and say we're not going to find safety in dollars we're going
+
+0:25:12.1 --> 0:25:18.7
+to seek for gold we're going to seek gold or bitcoin find safety in sats sats are my safe
+
+0:25:18.7 --> 0:25:25.6
+haven baby sats are my safe haven it's true now i mean and again empirically there was actually
+
+0:25:25.6 --> 0:25:32.2
+i've retweeted a uh infographic that was going around bloomberg terminals today like lining up
+
+0:25:32.2 --> 0:25:36.9
+bitcoin versus gold i believe the chart was called smackdown for store value and you just
+
+0:25:36.9 --> 0:25:41.4
+look at the properties that bitcoin has when compared to the best store value the world had
+
+0:25:41.4 --> 0:25:49.5
+ever known up till 2009 it uh it beats it out a lot of a lot of uh a lot of core features and
+
+0:25:49.5 --> 0:25:53.8
+then the features that uh it doesn't beat it out on it just so happened to be like time
+
+0:25:55.4 --> 0:26:03.6
+yeah they had like a segment where they were like age 10 years x um yeah i mean i think
+
+0:26:03.6 --> 0:26:08.9
+right bitcoin as a store of value used to be like crazy fringe talk and now it's
+
+0:26:09.5 --> 0:26:16.7
+on cnbc every day yeah it's you know at least there's a there's a debate around it so people
+
+0:26:16.7 --> 0:26:20.6
+don't you know you're not so crazy if you take at least some percentage in bitcoin
+
+0:26:23.0 --> 0:26:26.9
+um you're almost more crazy not to have an allocation to bitcoin now
+
+0:26:28.3 --> 0:26:34.5
+yeah yeah i would argue maybe at least a small one yeah there were like yeah again it's riskier
+
+0:26:34.5 --> 0:26:39.6
+not to have skin in the game at this point binary people it's still it's still very early in the
+
+0:26:39.6 --> 0:26:47.4
+uh potential upward value uh at creation of bitcoin i don't know if that was just a sentence
+
+0:26:47.4 --> 0:26:52.5
+or not it could be it's definitely early this is a good uh sure good segue into the next topic
+
+0:26:52.5 --> 0:26:59.5
+are the havings priced in matt it's all priced in marty everything's priced in i i i like have
+
+0:26:59.5 --> 0:27:07.1
+sympathy for the efficient market hypothesis which is that like all known information is priced into
+
+0:27:07.1 --> 0:27:12.1
+the price of it like if you have a truly free market like that should be the end result like
+
+0:27:12.1 --> 0:27:18.9
+if someone knows you know apple crops are going to do poorly next year like the prices of apples
+
+0:27:18.9 --> 0:27:24.9
+it should be priced in prices of apple farms and shit um at the same time
+
+0:27:26.9 --> 0:27:32.4
+most industrial miners are selling all of their bitcoin or most of their bitcoin on a regular
+
+0:27:32.4 --> 0:27:38.4
+basis to cover their real life expenses which are usually pretty tight margin um
+
+0:27:39.4 --> 0:27:46.7
+and that supply of that amount of bitcoin is going to half the question becomes
+
+0:27:48.0 --> 0:27:55.4
+i mean that's a supply shock but i don't think we've ever seen in any other situation seen
+
+0:27:55.4 --> 0:28:01.6
+a supply shock that was like known ahead of time right like that's a pretty crazy combination
+
+0:28:01.6 --> 0:28:05.1
+so it's like it is known but
+
+0:28:07.0 --> 0:28:11.8
+you know the market attempts to price it in but i don't think is very effective at doing it
+
+0:28:14.1 --> 0:28:22.7
+see i would even i hate to focus on havings too right because people my point is nothing's priced
+
+0:28:22.7 --> 0:28:28.3
+in like again this is binary this is right we're at zero we're so far off from being priced
+
+0:28:28.3 --> 0:28:34.5
+effectively yeah like how what the fuck you that it's like laughable to to even assume that having
+
+0:28:34.5 --> 0:28:38.3
+is a price and people aren't even aware of bitcoin let alone havings and that's actually
+
+0:28:38.3 --> 0:28:43.7
+interesting concept like by the time people find out or become cognizant of what halvings are and
+
+0:28:43.7 --> 0:28:50.2
+like the actual impact they had on the supply schedule like it's probably like five to ten
+
+0:28:50.2 --> 0:28:55.4
+years from now and that and there will be almost like one bitcoin mine per day but the the efficient
+
+0:28:55.4 --> 0:29:03.1
+market hypothesis would state that you don't need everyone to know about it you just if you have a
+
+0:29:03.1 --> 0:29:08.0
+handful of people that know that it's incorrectly priced and what the proper price is then they will
+
+0:29:08.0 --> 0:29:13.4
+price it in they'll price in the future users or whatever but i think on the contrary is that as
+
+0:29:13.4 --> 0:29:19.7
+bitcoin price goes up that amount of like daily flow we need to match the minor cell pressure
+
+0:29:20.7 --> 0:29:26.0
+increases right and we're still pretty low on the adoption curve so like as long as that
+
+0:29:26.0 --> 0:29:33.3
+daily flow can't be quenched um it's not even a matter of of of even getting to like there's
+
+0:29:33.3 --> 0:29:39.4
+not enough capital to effectively price in the scale of of what future all especially since
+
+0:29:39.4 --> 0:29:44.1
+the proponents that say that this having a price didn't say that all future havings are priced
+
+0:29:44.1 --> 0:29:51.4
+exactly and the humans aren't that the privilege that these efficient market hypothesis people are
+
+0:29:51.4 --> 0:29:57.0
+putting out there assuming that the richest people in the world will also have the most foresight to
+
+0:29:57.0 --> 0:30:01.6
+invest in bitcoin uh it's
+
+0:30:01.6 --> 0:30:02.6
+it's very hubristic in my mind,
+
+0:30:02.7 --> 0:30:03.0
+you know,
+
+0:30:05.3 --> 0:30:07.4
+like you could just have it where,
+
+0:30:07.6 --> 0:30:07.8
+yeah,
+
+0:30:07.9 --> 0:30:13.6
+the people who recognize that this is mispriced actually don't have the
+
+0:30:13.6 --> 0:30:15.4
+capital to get it to the price where it should be.
+
+0:30:15.8 --> 0:30:16.2
+Yeah.
+
+0:30:16.2 --> 0:30:16.3
+I mean,
+
+0:30:16.4 --> 0:30:16.6
+it should be,
+
+0:30:16.8 --> 0:30:16.9
+sorry,
+
+0:30:16.9 --> 0:30:19.2
+Bitcoiners don't have a hundred trillion dollars laying around.
+
+0:30:19.8 --> 0:30:22.4
+Everything should get more priced in appropriately,
+
+0:30:22.7 --> 0:30:22.8
+right?
+
+0:30:22.9 --> 0:30:24.6
+As like a liquidity increases,
+
+0:30:24.6 --> 0:30:26.8
+as like volume increases and stuff.
+
+0:30:27.0 --> 0:30:27.2
+Yeah.
+
+0:30:27.9 --> 0:30:35.0
+you need more more demand demand side yeah so i guess that's
+
+0:30:37.0 --> 0:30:43.7
+for me as somebody if i'm putting on my investor cap looking at bitcoin i have a vision of where
+
+0:30:43.7 --> 0:30:49.4
+i think total addressable market is and where it will be at some point i think i put 2030 in my
+
+0:30:49.4 --> 0:30:54.9
+and it was not at that point at 2030 it's either
+
+0:30:57.2 --> 0:31:00.5
+mispriced or not what what point do you want it to be at 2030
+
+0:31:02.4 --> 0:31:07.2
+um i think like five mil by 2030 makes sense the price for bitcoin yeah
+
+0:31:09.4 --> 0:31:16.8
+so what is that that is uh that you're you've you've passed since that parity right yeah since
+
+0:31:16.8 --> 0:31:23.9
+sat parity is one million dollars a coin that might be a little too too soon it seems pretty
+
+0:31:23.9 --> 0:31:31.2
+aggressive and if it doesn't hit that then bitcoin has failed okay marty um i just forgot what i was
+
+0:31:31.2 --> 0:31:35.8
+gonna say i think i'm gonna cut that out because that was too fucking stupid what five million
+
+0:31:35.8 --> 0:31:44.6
+dollars yeah no it's fine i meant to say 2040 2045 million dollars is less stupid okay uh either way
+
+0:31:44.6 --> 0:31:50.0
+i'm happy i would be happy with sat percent i'd be happy with a million dollars of coin i think
+
+0:31:50.0 --> 0:31:56.6
+bitcoin is being just just fine enough um i just feel like the having is being priced in like
+
+0:31:56.6 --> 0:32:03.6
+just this we've been having this conversation about the havings priced in since i got it into
+
+0:32:03.6 --> 0:32:08.8
+bitcoin right everyone knows and the prices keeps going up and the havings keep happening so like
+
+0:32:08.8 --> 0:32:14.3
+if you want to say like oh that's not the having price action that's a different price action like
+
+0:32:14.3 --> 0:32:19.6
+adoption like you want to split it up or whatever fine but it's like all interconnected and and it's
+
+0:32:19.6 --> 0:32:27.4
+like we're arguing about things being priced in and i watched it go from from uh from six to three
+
+0:32:27.4 --> 0:32:33.2
+six thousand to three thousand to thirteen thousand to ten thousand and we're still talking
+
+0:32:33.2 --> 0:32:37.3
+about the halvings being priced in nothing like they can't even we can't even price in like day
+
+0:32:37.3 --> 0:32:44.4
+to day action but we're like pricing in like six months in the future or whatever yeah and all the
+
+0:32:44.4 --> 0:32:50.4
+havings after that yeah it's pretty um it is a pretty it's a tedious or tedious conversation
+
+0:32:50.4 --> 0:32:56.0
+to have at this point it's just stupid to think that anything's priced in right now i would say
+
+0:32:56.6 --> 0:33:01.8
+not enough people now that's that's all i'm going to say about that that's all except for everything
+
+0:33:01.8 --> 0:33:08.4
+we just said except for that yeah okay i mean yeah i mean i think a number go up so and havings
+
+0:33:08.4 --> 0:33:18.8
+continue are you um are you sympathetic for the people who got hacked got their kyc aml information
+
+0:33:18.8 --> 0:33:24.7
+hacked on binance shit dude that's fucked up so so it's alleged right binance is saying that it
+
+0:33:24.7 --> 0:33:29.7
+might not be true but it might be and coindesk is saying it's definitely true yeah so let's break
+
+0:33:29.7 --> 0:33:35.8
+down what we know so far apparently uh there has been an information leak at finance or a third
+
+0:33:35.8 --> 0:33:43.5
+party that they've engaged with that was doing kyc aml on their customers for them uh and basically
+
+0:33:43.5 --> 0:33:50.4
+hackers i've seen videos of hackers going through pictures of people sharing their passports yeah
+
+0:33:50.4 --> 0:33:55.6
+email address phone number yeah like yeah pictures of people holding up their passports pretty creepy
+
+0:33:55.6 --> 0:34:03.3
+um and so yeah apparently coindesk has been orbiting been like an arbitrator between the
+
+0:34:03.3 --> 0:34:11.3
+hackers who presented themselves as a white hat group originally in binance um and like a month
+
+0:34:11.3 --> 0:34:17.7
+they said yeah for like a month so there yeah so long story short seems that uh binance users
+
+0:34:17.7 --> 0:34:23.7
+information has been leaked is on the dark web and we're trying to figure out who who is uh in
+
+0:34:23.7 --> 0:34:30.2
+the wrong here can't can't uh pinpoint if it's binance uh third party they're using for their
+
+0:34:30.2 --> 0:34:35.0
+kyc binance is definitely at fault and their third party if if that's the case that there
+
+0:34:35.0 --> 0:34:39.2
+was a third party because binance gave it to the third party you know this is a perfect this is
+
+0:34:39.2 --> 0:34:46.0
+exactly why kyc is freaking dangerous because all your personal information that they're storing
+
+0:34:46.0 --> 0:34:52.3
+is is like such a prime target for hackers they don't store it well it gets leaked and then as
+
+0:34:52.3 --> 0:35:01.2
+it gets leaked and stolen like then it can get used for like you know identity theft to other
+
+0:35:01.2 --> 0:35:07.5
+kyc platforms so like the k like the k the criminals are using stolen leaked data and
+
+0:35:07.5 --> 0:35:13.2
+purchased data they could purchase kyc from people to do these accounts fraudulently anyway
+
+0:35:13.2 --> 0:35:19.2
+and then honest users are getting screwed because now all their identifiable information is
+
+0:35:19.2 --> 0:35:26.6
+wrecking out there yeah it's not a good not a good situation and it's i mean we've spoken about
+
+0:35:26.6 --> 0:35:34.6
+this ad nauseum on this show but it's like you almost get pissed at at binance because you come
+
+0:35:34.6 --> 0:35:41.3
+out of the gates like no kyc no aml you develop this this economy of scale which sort of forces
+
+0:35:41.3 --> 0:35:46.6
+you to put shackles on people and then when you go to implement it it's done in a shoddy way that
+
+0:35:46.6 --> 0:35:50.4
+that leaves your users at risk so it's pretty scummy all around it's like i hate
+
+0:35:52.8 --> 0:35:58.8
+the shitcoin casino to like debate my mind like it always perturbs me like every like cz gets
+
+0:35:58.8 --> 0:36:05.0
+prayed around like uh some some god and some respectable figure but from a tech perspective
+
+0:36:05.0 --> 0:36:08.7
+and a data security perspective it's a pretty piss poor job especially after this leak
+
+0:36:09.9 --> 0:36:16.2
+yeah i mean it's completely irresponsible for them to be using you know using a third party
+
+0:36:16.2 --> 0:36:24.0
+uh to to process this for them and then and then to just like dismiss so they they released a blog
+
+0:36:24.0 --> 0:36:29.8
+post and they were like well it looks like that's from like what february 2018 and or it's either
+
+0:36:29.8 --> 0:36:34.8
+february 2019 or february 2018 one specific day or something and they were like we had a third
+
+0:36:34.8 --> 0:36:39.6
+party doing it so we definitely didn't lose it and it's like no like that's your fault if those
+
+0:36:39.6 --> 0:36:48.2
+are gone um and like you have to remember too that finance has been known to say that you don't need
+
+0:36:48.2 --> 0:36:53.6
+to do kyc and then after you have funds on the platform then force you to do it to withdraw your
+
+0:36:53.6 --> 0:37:00.5
+funds um so like some of those users who got exposed here my they might have had no choice
+
+0:37:00.5 --> 0:37:08.8
+but to either send this or lose their money yeah yeah pretty fucked all around um so yeah look out
+
+0:37:08.8 --> 0:37:13.8
+for that i believe they're also turning on their usa exchange soon we'll see how much traction that
+
+0:37:13.8 --> 0:37:20.8
+gets i think so they're asking binance or 300 bitcoin right ransom uh yes that was it otherwise
+
+0:37:20.8 --> 0:37:26.0
+they're just going to keep leaking data i would pay it they have it don't they yeah but if you
+
+0:37:26.0 --> 0:37:33.1
+pay it then you yeah set a bad precedent you reward them it's true that is true does not take
+
+0:37:33.1 --> 0:37:37.2
+the data in the first place what did you think about uh this wasn't on the list but what do you
+
+0:37:37.2 --> 0:37:44.1
+about coinbase's new additions are they real are they official yet i'm pretty sure they were i
+
+0:37:44.1 --> 0:37:49.8
+thought they were what the new tokens yeah no i think they said they were like we're thinking
+
+0:37:49.8 --> 0:37:55.4
+about adding these six it's eight we're thinking about adding these eight but we might not add
+
+0:37:55.4 --> 0:38:01.4
+them all it's like their new way of announcing them yeah i think they add most of them when they
+
+0:38:01.4 --> 0:38:08.6
+do it i don't know they're still they're so like they need to focus man i someone was looking at
+
+0:38:08.6 --> 0:38:13.8
+the daily volumes and some of these tokens on the ones they've already added less than ten thousand
+
+0:38:13.8 --> 0:38:20.0
+dollars a day ridiculous and they don't even they don't give them a bitcoin pair which is
+
+0:38:20.0 --> 0:38:27.6
+ridiculous to me they only you can only trade them against usdc why would anybody yeah and it's weird
+
+0:38:27.6 --> 0:38:31.9
+that they like pigeonhole the stable coin in there when like they could just call it usd
+
+0:38:31.9 --> 0:38:38.5
+it's on your platform it's coinbase some kind of regulatory thing maybe it's very confusing
+
+0:38:40.7 --> 0:38:49.0
+i mean we know coinbase has no focus and brian armstrong is trying to create the world's best
+
+0:38:49.0 --> 0:38:53.3
+payment system and doesn't understand that bitcoin is is going after re-architecting money
+
+0:38:53.3 --> 0:38:59.6
+yeah i mean they're fucking clueless uh the other thing with coinbase is you see they're
+
+0:38:59.6 --> 0:39:07.1
+getting sued i think negligence some bitcoiners for bitcoin cash launch it's uh it's a good way
+
+0:39:07.1 --> 0:39:12.4
+to bookend the episode we have the uh user activated soft fork on the front end that
+
+0:39:12.4 --> 0:39:19.6
+explanation and then yeah so this ninja launch of bitcoin cash on coinbase so they they launched
+
+0:39:19.6 --> 0:39:23.7
+it on like a random tuesday it's like seven months after the fork or something six months
+
+0:39:23.7 --> 0:39:30.6
+december 22nd i believe yeah um december 22nd 2017 and the fork was august 1st so yeah this
+
+0:39:30.6 --> 0:39:35.9
+was like right after bitcoin it hit all-time high and then uh yeah so they basically launched it
+
+0:39:35.9 --> 0:39:41.5
+out of nowhere on a random tuesday like announced it via tweet or something like that i think it
+
+0:39:41.5 --> 0:39:46.4
+was earlier than december 22nd because it went to like 50 percent of i think bitcoin was trading
+
+0:39:46.4 --> 0:39:55.7
+at like 9k and it went to like 4k or 4,500 so i think it was before we hit i actually recorded
+
+0:39:55.7 --> 0:40:03.7
+an episode on the day but let me pull it up before we hit uh well the all-time high of all-time highs
+
+0:40:03.7 --> 0:40:08.6
+the 20k or whatever hey give me a second here which i think was like around like december 15th
+
+0:40:08.6 --> 0:40:17.5
+or something like that but anyway that was some bullshit that they pulled and they're being sued
+
+0:40:17.5 --> 0:40:23.0
+for negligence a lot of people freaked out and were like oh my god i'm on the wrong side of the
+
+0:40:23.0 --> 0:40:27.9
+fork bitcoin cash is going to take over and they like traded in haste and lost a bunch of bitcoin
+
+0:40:27.9 --> 0:40:34.7
+for it um then there was like rumors and big trading going around yeah it just went straight
+
+0:40:34.7 --> 0:40:40.8
+down right after that um here let me find this date and then the other thing is you see what
+
+0:40:40.8 --> 0:40:46.1
+happened to 8chan oh yeah this is actually cloudflare kicked them off which is i think we've
+
+0:40:46.1 --> 0:40:53.2
+spoke about it before on the pod they do the denial of service protection yeah no and what's
+
+0:40:53.2 --> 0:40:59.0
+crazy interesting about this is so i guess 8chan uh the founder of 8chan came out of the video and
+
+0:40:59.0 --> 0:41:07.3
+basically described the misunderstanding like people uh said that the i believe was the the
+
+0:41:07.3 --> 0:41:11.4
+el paso shooter i don't know which one but it was one of the shooters actually it might have been
+
+0:41:11.4 --> 0:41:18.9
+it's fucking fucked up they had to choose between mass shootings one of the shooters uh left a
+
+0:41:18.9 --> 0:41:24.9
+manifesto uh and the hn founders actually claiming that it was shared on instagram first and then
+
+0:41:24.9 --> 0:41:30.5
+somebody reposted it on hn uh it was removed from instagram and it wasn't removed from hn
+
+0:41:30.5 --> 0:41:38.2
+yes and hn's like an unmoderated forum on the internet yeah it's yeah it's the evolution i
+
+0:41:38.2 --> 0:41:42.5
+think it was like yeah it was like too heavy for 4chan's owner and so they went made hn
+
+0:41:43.9 --> 0:41:49.3
+um but yeah so this is like the whole argument of internet censorship and actually it's we
+
+0:41:49.3 --> 0:41:53.6
+should probably talk about this too like trump's press conference on monday was actually scary as
+
+0:41:53.6 --> 0:42:00.3
+tell the shit he wants to do uh basically create he's like the first steps to pre-crime and like
+
+0:42:00.9 --> 0:42:07.6
+executive orders on par with the patriot act or uh or i don't even know if that was an executive
+
+0:42:07.6 --> 0:42:14.0
+order but patriot act i don't think was no it wasn't executive order but uh trump is is looking
+
+0:42:14.0 --> 0:42:21.0
+to take the patriot act and bulk it up a little bit it seems after these shootings oh really yeah
+
+0:42:21.0 --> 0:42:27.0
+he didn't you know monday he came out and he said he he was like thinking about um he proposed the
+
+0:42:27.0 --> 0:42:33.2
+fucking death penalty for hate crimes dude which is extremely slippery so what what the fuck is a
+
+0:42:33.2 --> 0:42:39.1
+hate crime are we really willing to bring back capital punishment for that yeah that could be
+
+0:42:39.1 --> 0:42:43.0
+i mean because you can interpret it but you can make a bunch of things hate crimes if you wanted
+
+0:42:43.0 --> 0:42:50.4
+to exactly that's interesting i've uh i like kind of tuned out at least non-bitcoin stuff i tuned
+
+0:42:50.4 --> 0:42:56.8
+out this week yeah um yeah so that i mean
+
+0:42:59.6 --> 0:43:02.5
+it's been a long week on that side of the world and that
+
+0:43:02.5 --> 0:43:06.6
+and those conversations like the the gun debate and stuff like that and
+
+0:43:08.3 --> 0:43:10.5
+people get yelled at for saying like these these
+
+0:43:11.6 --> 0:43:16.5
+these events uh are exploited to take away your rights and i would argue i
+
+0:43:16.5 --> 0:43:22.7
+agree with that um and i i really just hate the media around these these whole things i hate the
+
+0:43:22.7 --> 0:43:29.7
+way everything's exploited and it's pushing your face and i'm usually depressed for many reasons
+
+0:43:29.7 --> 0:43:36.6
+when shit like this happens and most of it's um a lot of it's the reaction from from the
+
+0:43:36.6 --> 0:43:43.2
+mainstream media in particular yeah i mean i i like that i can just safely ignore it because
+
+0:43:43.2 --> 0:43:51.8
+i have bitcoin so it really does give me peace in times like these sats are our safe haven they
+
+0:43:51.8 --> 0:43:57.2
+really are more ways than one like not just financially right you can opt out you can opt
+
+0:43:57.2 --> 0:44:04.1
+out of it you know gives me optimism gives me reason to hope yeah um that's all we got for
+
+0:44:04.1 --> 0:44:08.1
+this week we're almost exactly an hour and you have anything you want to end it on anything you
+
+0:44:08.1 --> 0:44:17.2
+want to touch on no i just you know it's to and to another good week i mean let's let's see uh
+
+0:44:17.2 --> 0:44:25.7
+let's let's see where we go from here and it'd be pretty i yeah it's it's pretty it's it's
+
+0:44:25.7 --> 0:44:30.4
+something else seeing bitcoin emerge as this it's like almost like everyone's like there's not that
+
+0:44:30.4 --> 0:44:36.0
+much argument about it being we used to be called crazy for saying safe haven i like went into
+
+0:44:36.0 --> 0:44:42.0
+hiding for a little bit i've been saying calling it a safe haven since like 2013 i was like like
+
+0:44:42.0 --> 0:44:48.4
+during the bear everyone's like you know it's a risk asset risk asset blah blah yeah um so it
+
+0:44:48.4 --> 0:44:54.6
+should be interesting sats are safe haven they can be your safe haven too uh we've got a youtube
+
+0:44:54.6 --> 0:44:59.3
+channel now oh yeah let's show that we need to do more videos though we did we are going to do more
+
+0:44:59.3 --> 0:45:04.9
+videos we will do more videos if you subscribe subscribe and we are uh we're gonna you know
+
+0:45:04.9 --> 0:45:09.2
+why we're going to do more videos because we're going to set a target for ourselves and push
+
+0:45:09.2 --> 0:45:13.7
+ourselves to put out maybe one video a week starting at a certain date reasonable target
+
+0:45:13.7 --> 0:45:19.4
+i think so as well um yeah so go check out the youtube if you want to give a shout out and have
+
+0:45:19.4 --> 0:45:25.1
+us explain some shit to you you can get a tftc.io slash contribute we have ask us questions there
+
+0:45:25.8 --> 0:45:30.8
+we have this event coming up the cold card class the cold card class if you're in new york city
+
+0:45:30.8 --> 0:45:37.8
+uh tickets are out now thursday september 26th yeah i believe so it's definitely september 26th
+
+0:45:37.8 --> 0:45:46.7
+believe it's a thursday 130 includes a cold card and sd cards you need or you can just bring your
+
+0:45:46.7 --> 0:45:52.2
+own for 30 dollars yeah because it comes with pizza and beer yeah soda so we'll be doing that
+
+0:45:52.2 --> 0:45:56.6
+at chain code labs uh here in new york city we're we'll put the link in the show notes to that
+
+0:45:56.6 --> 0:46:02.6
+yeah uh space is limited so i would hop on it as quickly as possible if you want to go if you want
+
+0:46:02.6 --> 0:46:07.4
+to go if you want i mean and know that if you are going to go like you're going to be doing work
+
+0:46:07.4 --> 0:46:12.2
+um we're gonna it's gonna be hands-on you're like actually we're just gonna like do it together
+
+0:46:12.2 --> 0:46:17.2
+yeah so you're gonna have to prep for it too and our friend evan colutis is gonna be doing it as
+
+0:46:17.2 --> 0:46:21.0
+well there's a bunch of us that are helping out yeah shout out to evan don out there we'll actually
+
+0:46:21.0 --> 0:46:25.4
+have him on on the podcast soon as well in the future like yes i'm looking forward to that one
+
+0:46:27.1 --> 0:46:28.2
+yeah that's all we got for this week
+
+0:46:29.6 --> 0:46:30.3
+peace and love freaks
+
+0:46:31.0 --> 0:46:31.2
+cheers

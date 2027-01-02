@@ -1,0 +1,3155 @@
+0:00:00.0 --> 0:00:04.7
+Well, hey there, freaks. It's your boy Marty here to introduce this week's episode with James Chang,
+
+0:00:04.7 --> 0:00:10.7
+who's in town as part of the Chain Code residency doing some incredible stuff. James is an incredibly
+
+0:00:10.7 --> 0:00:17.0
+humble man, incredibly intelligent man. We had a far wide-ranging discussion, everything from
+
+0:00:17.0 --> 0:00:25.1
+LibBitcoin to Taproot to energy and solar and renewable energy in particular. I must warn you,
+
+0:00:25.1 --> 0:00:34.3
+freaks i'm sorry i must apologize up front while we were recording uh my my idiot self had the
+
+0:00:34.3 --> 0:00:40.8
+leg chair of my chair sitting on james's mic line i did not notice until after we had recorded
+
+0:00:40.8 --> 0:00:46.2
+i was worried that it was going to affect the audio after i hit uh stop record and
+
+0:00:46.2 --> 0:00:50.9
+my worries were warranted because james's audio is a little gravelly at times
+
+0:00:52.7 --> 0:00:59.7
+i contemplated not posting this but i feel that the conversation is still able to be be be listened
+
+0:00:59.7 --> 0:01:03.7
+to if you can put up with the noise and it's an important one i think so i hope you guys enjoy
+
+0:01:03.7 --> 0:01:09.0
+despite the the audio issues and i know this is an issue that plagues this podcast in particular
+
+0:01:09.5 --> 0:01:16.4
+and just know that we are working on upgrading the the sound equipment as i speak and this is
+
+0:01:16.4 --> 0:01:23.0
+hopefully a problem that should not be a problem in the future going forward uh very soon um this
+
+0:01:23.0 --> 0:01:26.8
+episode of tales from the crypt is also brought to you by the cash app you freaks already know
+
+0:01:26.8 --> 0:01:31.1
+all about it they're helping us stack sats they're helping us save money at merchants
+
+0:01:31.1 --> 0:01:37.6
+uh and now they're letting us send and withdraw bitcoin uh to and from the app which is pretty
+
+0:01:37.6 --> 0:01:42.5
+cool uh they're letting you send to beck 32 addresses as well so if you want to send straight
+
+0:01:42.5 --> 0:01:48.3
+from cash app to wasabi or another coin drain service like samurai that is totally possible
+
+0:01:48.3 --> 0:01:54.1
+now um and then on top of that uh yeah they got the boost card you can personalize that
+
+0:01:54.1 --> 0:01:59.2
+i used it this morning again another low time preference excuse me high time preference move
+
+0:01:59.2 --> 0:02:04.9
+went and bought coffee but i did save a dollar um and every time i go to whole foods i use it
+
+0:02:04.9 --> 0:02:11.6
+say five percent so go down to your local app store today whether it's google or apple download
+
+0:02:11.6 --> 0:02:15.7
+the cash app and then when you download it make sure you use the promo code stacking sats one
+
+0:02:15.7 --> 0:02:20.0
+word that's stacking sats you're going to get five dollars and then five dollars is going to
+
+0:02:20.0 --> 0:02:25.2
+go to a charity owls lacrosse which is very near and dear to my heart doing great things in chicago
+
+0:02:25.9 --> 0:02:31.6
+again that's stacking sats one word five dollars to you five dollars to owls hope you guys enjoy
+
+0:02:31.6 --> 0:02:37.3
+this despite the the audio troubles we had um james again incredibly humble incredibly smart
+
+0:02:37.3 --> 0:02:39.9
+and we're lucky to have him working on bitcoin
+
+0:02:51.4 --> 0:02:55.2
+what is up freaks welcome back to tales from the crypt it's your boy marty bent
+
+0:02:55.9 --> 0:03:00.1
+back in the foreign chain code lab studio it's uh it's always a pleasure to be here
+
+0:03:00.1 --> 0:03:04.5
+i'm sitting down with somebody i'm very excited to speak with uh who's relatively new to bitcoin
+
+0:03:04.5 --> 0:03:08.9
+but has done an immense amount in the, what did you say, year and three quarters that you've been into it?
+
+0:03:09.2 --> 0:03:09.8
+Yeah, roughly.
+
+0:03:09.9 --> 0:03:15.2
+And so I'd like to introduce you, Freaks, to James Chang, who's the founder of TeachingBitcoin.io.
+
+0:03:16.2 --> 0:03:21.1
+We've been shooting the shit here for like 15 minutes, and you're a very fascinating person.
+
+0:03:22.2 --> 0:03:26.3
+Marty, that's very kind of you. Thanks for having me on. I look forward to talking to you.
+
+0:03:26.3 --> 0:03:30.5
+Yeah, so thanks for agreeing to sit down with me.
+
+0:03:30.6 --> 0:03:42.3
+I always feel very honored to be able to come here
+
+0:03:42.3 --> 0:03:44.4
+and speak to the people working on the Bitcoin Core.
+
+0:03:44.8 --> 0:03:46.7
+Or not Bitcoin Core, just on Bitcoin in general.
+
+0:03:47.2 --> 0:03:48.5
+Actually, you shouldn't have said Bitcoin Core
+
+0:03:48.5 --> 0:03:49.7
+because you started out in LibBitcoin,
+
+0:03:49.9 --> 0:03:51.8
+which is what I want to start with.
+
+0:03:52.7 --> 0:03:54.7
+And what we usually do here on Tales from the Crypt
+
+0:03:54.7 --> 0:03:56.2
+is how do you find Bitcoin?
+
+0:03:56.3 --> 0:03:57.8
+and what sort of drove you towards Bitcoin,
+
+0:03:58.1 --> 0:04:01.2
+and how did you first sort of learn about this whole network?
+
+0:04:01.7 --> 0:04:02.0
+Yeah, yeah.
+
+0:04:03.6 --> 0:04:07.5
+I want to say I first learned about Bitcoin, like, back in 2014, 15.
+
+0:04:07.6 --> 0:04:08.3
+I was on vacation.
+
+0:04:08.5 --> 0:04:09.1
+I remember this.
+
+0:04:09.4 --> 0:04:11.2
+I haven't told this story that frequently,
+
+0:04:11.3 --> 0:04:14.6
+but I was on vacation in Japan, in Tokyo,
+
+0:04:14.8 --> 0:04:18.3
+and we had just arrived, and I read this news article about,
+
+0:04:19.2 --> 0:04:25.3
+I can't remember, was it a price hike or whatever?
+
+0:04:25.3 --> 0:04:25.9
+It was in the news.
+
+0:04:26.7 --> 0:04:31.0
+And I started reading about it, and I had to sleep for the entire night.
+
+0:04:31.3 --> 0:04:33.9
+Like, my partner was lying in bed right next to me.
+
+0:04:34.3 --> 0:04:37.6
+And so I ended up taking the phone to the bathroom where I could turn the lights on
+
+0:04:39.0 --> 0:04:40.8
+and continue Googling this thing on Bitcoin.
+
+0:04:42.0 --> 0:04:44.2
+But I kind of ignored it for years.
+
+0:04:45.0 --> 0:04:45.7
+I ignored it for years.
+
+0:04:45.9 --> 0:04:49.9
+So you had, like, an initial rush, 24-hour period where you Googled the hell out of it.
+
+0:04:50.2 --> 0:04:50.9
+Yeah, yeah.
+
+0:04:51.1 --> 0:04:54.4
+And what were you doing before you came to work on the Bitcoin protocol?
+
+0:04:55.4 --> 0:05:00.0
+I think I was running my own software firm back then.
+
+0:05:00.5 --> 0:05:12.2
+We were building a solar simulation tool for people who wanted to kind of figure out whether it was economical to run a solar power plant with perhaps battery storage at their homes.
+
+0:05:12.7 --> 0:05:23.1
+So we built a web tool for that where you could upload your consumption data so you can see what kind of battery capacity makes sense,
+
+0:05:23.1 --> 0:05:25.4
+whether that west-facing roof actually produces
+
+0:05:25.4 --> 0:05:26.7
+when you actually consume at home.
+
+0:05:27.1 --> 0:05:29.2
+So that's a product I worked on for about two years.
+
+0:05:30.2 --> 0:05:33.1
+But it was during that time that I learned about Bitcoin.
+
+0:05:34.1 --> 0:05:37.2
+And yeah, I was fascinated by that,
+
+0:05:37.4 --> 0:05:39.0
+but at the same time, for some reason,
+
+0:05:39.1 --> 0:05:40.3
+it just drifted away.
+
+0:05:40.5 --> 0:05:42.4
+Like, I never chased it.
+
+0:05:42.6 --> 0:05:45.1
+Like, I never, you know,
+
+0:05:45.5 --> 0:05:47.3
+spent more time or effort to really improve
+
+0:05:47.3 --> 0:05:49.0
+my understanding of what Bitcoin was.
+
+0:05:49.3 --> 0:05:52.4
+So what was the catalyst to sort of make you
+
+0:05:53.2 --> 0:05:57.3
+Pay more attention to this. I don't know. That's a great question. Uh
+
+0:05:58.2 --> 0:06:01.6
+Yeah, I want to say I want to say nothing really unique. I mean, I guess
+
+0:06:02.2 --> 0:06:03.7
+2017-18 a whole
+
+0:06:04.4 --> 0:06:09.2
+wave of people were introduced to Bitcoin through the media and and the price increase and
+
+0:06:10.2 --> 0:06:13.8
+Quite frankly, I'm you know the same whatever affected those people affected me
+
+0:06:13.8 --> 0:06:20.2
+And so like a lot of communities locally probably just reached like these meetup communities probably reached some kind of critical mass and I
+
+0:06:20.2 --> 0:06:21.4
+got swept away with everybody else
+
+0:06:22.5 --> 0:06:29.7
+And for me personally, I really want to understand the technical aspect of how Bitcoin worked.
+
+0:06:29.9 --> 0:06:32.6
+I think that's something that's important to me.
+
+0:06:32.6 --> 0:06:34.3
+I really want to understand how this stuff works.
+
+0:06:34.7 --> 0:06:37.7
+And so that's what brought me here, I guess.
+
+0:06:37.8 --> 0:06:43.5
+And you've done a great service in the fact that you've been teaching people sort of your journey,
+
+0:06:43.7 --> 0:06:45.6
+what you've learned with teaching Bitcoin.io.
+
+0:06:45.8 --> 0:06:46.2
+Yeah.
+
+0:06:46.2 --> 0:06:56.2
+And what's interesting to me is you got your chops learning about LibBitcoin and that implementation in particular.
+
+0:06:56.6 --> 0:07:02.7
+So how did you attack learning how LibBitcoin works?
+
+0:07:03.2 --> 0:07:06.7
+We'll get into that eventually, like how LibBitcoin works compared to Bitcoin Core.
+
+0:07:07.5 --> 0:07:15.0
+You told me you took a couple train rides to Milan to go to Yakima's meetup and you met Eric Glasgow.
+
+0:07:15.0 --> 0:07:21.4
+yeah yeah yeah yeah so this is like uh february 2000 february last year and um as i told you
+
+0:07:21.4 --> 0:07:26.2
+for like i i had um you know i was i could take the train in switzerland for free so i'm living
+
+0:07:26.2 --> 0:07:30.9
+in switzerland and close to zirka this time and i can take the trains for free so giacomo's back
+
+0:07:30.9 --> 0:07:35.0
+then was in milan his meetups were about three hours away by train as i realized i could go
+
+0:07:35.0 --> 0:07:40.3
+there for almost free um just to pay pay for the small trains uh ride segment across from like
+
+0:07:40.3 --> 0:07:46.0
+to chino to to milan so i went a couple times and and one of these meetups i i um eric voskell was
+
+0:07:46.0 --> 0:07:52.7
+was speaking um and he was speaking about a couple topics he had added to his crypto economics work
+
+0:07:53.7 --> 0:07:58.7
+um and i i still remember the first first article that and i read it the the day he showed up i was
+
+0:07:58.7 --> 0:08:03.5
+like who is this guy and what he's going to talk about what is he crypto economics and the the
+
+0:08:03.5 --> 0:08:04.8
+the article that I read was called
+
+0:08:05.5 --> 0:08:07.1
+The Dedicated Cost Principle.
+
+0:08:08.7 --> 0:08:09.1
+And
+
+0:08:09.8 --> 0:08:11.1
+The Dedicated Cost Principle is
+
+0:08:11.1 --> 0:08:13.3
+fantastic. You guys should go check it out. But basically
+
+0:08:13.3 --> 0:08:15.2
+it explains why, like if you try
+
+0:08:15.2 --> 0:08:17.4
+to do mining, and
+
+0:08:17.4 --> 0:08:19.3
+you try to use, let's say, waste
+
+0:08:19.3 --> 0:08:21.2
+heat, or you try to produce any kind of secondary
+
+0:08:21.7 --> 0:08:23.4
+product that has some kind of marketable
+
+0:08:23.4 --> 0:08:25.3
+value, like Eric will argue
+
+0:08:25.3 --> 0:08:27.3
+that, or actually prove, if you accept the
+
+0:08:27.3 --> 0:08:28.5
+premise, that
+
+0:08:29.4 --> 0:08:30.1
+there's no
+
+0:08:31.9 --> 0:08:32.8
+energy saved.
+
+0:08:33.5 --> 0:08:39.8
+through that um and we can go into why but uh it explained like a very specific aspect of mining
+
+0:08:39.8 --> 0:08:44.5
+which i had questions about myself but nobody really answered and economists talk about a lot
+
+0:08:44.5 --> 0:08:49.6
+and yeah let's dive into something that fascinates me as well um so what is the premise that we have
+
+0:08:49.6 --> 0:08:57.1
+to accept uh that he proves yeah yeah or excuse me that makes it right that he proves this is
+
+0:08:57.1 --> 0:09:05.6
+correct right right um i guess one is for example um you know like you have to accept that there
+
+0:09:05.6 --> 0:09:13.7
+there there is a free market right so miners compete freely uh so like if you if it's a free
+
+0:09:13.7 --> 0:09:20.1
+market and there's no you know hurdle to to entry we can all start mining tomorrow so if let's say
+
+0:09:20.1 --> 0:09:28.4
+if that's a you are particularly profitable as a miner um and um yeah so if somebody's
+
+0:09:28.4 --> 0:09:33.2
+particularly profitable or the mining market as a whole is particularly profitable then capital
+
+0:09:33.2 --> 0:09:37.6
+will necessarily come in and join the market because they're they're getting better returns
+
+0:09:37.6 --> 0:09:45.0
+right so over the long run the the the tendency for for the mining market is is that is that the
+
+0:09:45.0 --> 0:09:51.5
+margins tend to go to zero so so if somebody starts mining and they can kind of extract some
+
+0:09:51.5 --> 0:09:57.3
+marketable value from from waste heat now they're they're they're mining with higher margins um and
+
+0:09:57.3 --> 0:10:02.8
+everybody starts doing that um more capital will join the market more miners will come online and
+
+0:10:02.8 --> 0:10:07.5
+that competition just drives that margin back down to zero uh can't dip below zero because
+
+0:10:07.5 --> 0:10:13.6
+then miners will leave right so um yeah that's a that's a very logical fact that you can reason
+
+0:10:13.6 --> 0:10:14.9
+about, and if you
+
+0:10:16.1 --> 0:10:17.6
+accept that, you know, like, capital
+
+0:10:17.6 --> 0:10:19.7
+can join and capital can leave, and they're free markets,
+
+0:10:19.8 --> 0:10:21.7
+then that all kind of makes sense.
+
+0:10:21.9 --> 0:10:23.1
+That all explains it very nicely.
+
+0:10:23.1 --> 0:10:25.5
+The way steep basically being used first to cut
+
+0:10:25.5 --> 0:10:27.5
+costs somewhere else, or maybe, like, cleaning water
+
+0:10:27.5 --> 0:10:29.8
+or something like that. Right, right, right.
+
+0:10:30.8 --> 0:10:31.5
+That's fascinating.
+
+0:10:32.0 --> 0:10:33.6
+Yeah. I mean, there's
+
+0:10:33.6 --> 0:10:35.1
+so many chains that are, like,
+
+0:10:35.3 --> 0:10:37.0
+there are chains that attempt to
+
+0:10:37.6 --> 0:10:39.2
+utilize a different proof of work or
+
+0:10:40.5 --> 0:10:40.9
+proof
+
+0:10:42.3 --> 0:10:42.6
+algorithm
+
+0:10:43.2 --> 0:10:46.8
+to produce some kind of alternative marketable product,
+
+0:10:47.0 --> 0:10:50.3
+thereby supposedly saving energy
+
+0:10:50.3 --> 0:10:52.2
+or making things more efficient,
+
+0:10:52.4 --> 0:10:54.9
+but the cost has to be dedicated to mining.
+
+0:10:55.8 --> 0:10:57.6
+In other words, the cost needs to be dedicated
+
+0:10:57.6 --> 0:10:59.8
+to the security of the coin.
+
+0:11:00.0 --> 0:11:07.1
+Otherwise, yeah that's crazy well it's crazy how extensive
+
+0:11:07.1 --> 0:11:11.2
+Eric's crypto economics Wikipedia page is.
+
+0:11:11.2 --> 0:11:17.0
+that wiki wikipedia pages that wiki insane it's a trove of of great uh yeah sort of thoughts on bitcoin and economics in general
+
+0:11:17.0 --> 0:11:22.1
+absolutely um and you know we could go down crazy rabbit holes just talking about
+
+0:11:22.1 --> 0:11:27.6
+that wiki in particular right and mining in particular so that do you think uh your experience
+
+0:11:27.6 --> 0:11:34.3
+like creating the solar simulation tech um sort of helped you understand this stuff better or i was
+
+0:11:34.3 --> 0:11:40.7
+very i've become very very disillusioned by uh alternative energy why is that uh through just
+
+0:11:40.7 --> 0:11:45.6
+through the subsidies and how the markets work or don't work um i think we we see that now you
+
+0:11:45.6 --> 0:11:51.7
+know the a lot of the um there's there's like increasing little capacity added at least in the
+
+0:11:51.7 --> 0:11:57.9
+western western world partly because the subsidies are are being withdrawn slowly slowly um and and
+
+0:11:57.9 --> 0:12:02.9
+you also see like where a lot of overcapacity is being built because of artificial incentives like
+
+0:12:02.9 --> 0:12:09.0
+like you know local or federal subsidies and um yeah these capacities may or may not actually
+
+0:12:09.0 --> 0:12:11.2
+benefit the system
+
+0:12:11.2 --> 0:12:13.2
+as a whole. I'll give you one example
+
+0:12:13.2 --> 0:12:14.6
+like in Germany, till this day
+
+0:12:14.6 --> 0:12:16.0
+they heat
+
+0:12:17.3 --> 0:12:18.9
+railroads, like the, what do you call them
+
+0:12:18.9 --> 0:12:20.6
+the rail, the rails? Yeah, the rails.
+
+0:12:20.9 --> 0:12:23.1
+The rails, right? Train tracks, rails.
+
+0:12:23.3 --> 0:12:24.7
+Train tracks, yeah, you know what the kind of
+
+0:12:24.7 --> 0:12:26.9
+yeah, train tracks basically and you know they have
+
+0:12:26.9 --> 0:12:28.9
+a lot of these have heating systems so that during
+
+0:12:28.9 --> 0:12:31.2
+you know during winter like they don't ice over
+
+0:12:32.4 --> 0:12:32.9
+and so
+
+0:12:32.9 --> 0:12:34.8
+in a lot of these sections they have
+
+0:12:34.8 --> 0:12:36.8
+heating systems and they will actually
+
+0:12:36.8 --> 0:12:38.8
+heat these tracks during the summer because the
+
+0:12:38.8 --> 0:12:51.7
+The grid in Germany cannot find a buyer or taker for the excess capacity during peak production times because it's like sunny all over the continent, right?
+
+0:12:51.9 --> 0:12:52.0
+Yeah.
+
+0:12:52.1 --> 0:12:53.9
+And is this renewable energy in particular?
+
+0:12:54.6 --> 0:12:57.3
+This is, in this case, a lot of it is solar.
+
+0:12:57.6 --> 0:13:04.8
+I mean, I know they do a lot of other things like wind, but in particular, these peaks during summer where everybody's just producing water to try.
+
+0:13:04.8 --> 0:13:12.3
+Right. And so, so yeah, that's like, you know, whenever I hear the energy efficiency argument, I'm always a little, a little skeptical.
+
+0:13:12.7 --> 0:13:13.5
+And yeah.
+
+0:13:13.7 --> 0:13:20.5
+No, that's what you were actually alluding to earlier when your product is to help people recognize when they're profitable.
+
+0:13:21.0 --> 0:13:21.2
+Right.
+
+0:13:21.5 --> 0:13:24.4
+Because that's the thing with solar and wind in particular, right?
+
+0:13:24.5 --> 0:13:24.7
+Right.
+
+0:13:24.9 --> 0:13:27.6
+You could have a cloudy day or a stretch where there's no wind.
+
+0:13:28.0 --> 0:13:28.2
+Yes.
+
+0:13:28.2 --> 0:13:32.6
+There's sort of an uncertainty of when you'll have power and how much power you'll have.
+
+0:13:32.6 --> 0:13:33.0
+A hundred percent. A hundred percent.
+
+0:13:33.0 --> 0:13:55.0
+100%. And then that variability in production, that's also a cost, right? Like, you either need a store or you need to find a way to buffer. And a lot of these aren't, you know, aren't factored in. Again, through these subsidy schemes where, you know, for every kilowatt hour you've produced, the state would reimburse you, you know, very, very good rate.
+
+0:13:55.0 --> 0:13:57.3
+that does not take into account the fact that
+
+0:13:57.3 --> 0:13:59.4
+sometimes the sun doesn't shine at all
+
+0:13:59.4 --> 0:14:01.4
+or sometimes everybody's producing but we're not
+
+0:14:01.4 --> 0:14:02.7
+consuming so
+
+0:14:03.4 --> 0:14:04.0
+it's just
+
+0:14:05.1 --> 0:14:05.5
+when
+
+0:14:07.4 --> 0:14:09.1
+the market mechanism is kind of
+
+0:14:09.8 --> 0:14:11.3
+overridden by policy
+
+0:14:11.3 --> 0:14:12.4
+top down policy
+
+0:14:13.6 --> 0:14:15.4
+you tend to see a lot of inefficiencies
+
+0:14:15.4 --> 0:14:16.3
+and things don't work
+
+0:14:16.3 --> 0:14:17.3
+so you think
+
+0:14:20.7 --> 0:14:21.6
+you seem like
+
+0:14:21.6 --> 0:14:22.9
+to be a huge fan of the free market
+
+0:14:22.9 --> 0:14:28.0
+do you think bitcoin uh made you that way or were you that way and you found bitcoin and
+
+0:14:28.0 --> 0:14:34.6
+and sort of it clicked i i i think i think i think i've i've i think because given me a lot of that
+
+0:14:34.6 --> 0:14:40.9
+that education in fact right i i think i will i i am in many ways and i and i was very just very
+
+0:14:40.9 --> 0:14:46.5
+average person in my thinking and in my indoctrination and and i can't i would i would
+
+0:14:46.5 --> 0:14:48.3
+never argue that i don't think i can argue that
+
+0:14:48.8 --> 0:14:53.6
+that's changed that much i think i'm still victim or you know i'm still in that sense um
+
+0:14:53.6 --> 0:14:57.6
+you know very just very average person i consume the same information everybody else does
+
+0:14:57.6 --> 0:15:04.2
+but bitcoin it definitely has has um has introduced me to this world like austrian economics or
+
+0:15:04.9 --> 0:15:11.0
+just just rational thought and you know these these mental like these i think a lot of the
+
+0:15:11.0 --> 0:15:16.1
+things that you hear about in bitcoin space are you know like little logical thought experiments
+
+0:15:16.1 --> 0:15:16.4
+That's right.
+
+0:15:18.9 --> 0:15:22.8
+Bitcoin, in a sense, is also like, it's a really cool thought experiment.
+
+0:15:23.0 --> 0:15:25.2
+Like, what if you created like the argument?
+
+0:15:27.3 --> 0:15:30.2
+And it's a P2P system, and here we are.
+
+0:15:30.5 --> 0:15:35.8
+I mean, this question's nagging you so much that you've been driven to write code for the protocol.
+
+0:15:37.4 --> 0:15:39.6
+I'm not a prolific contributor.
+
+0:15:39.8 --> 0:15:40.6
+Well, to contribute.
+
+0:15:41.1 --> 0:15:41.8
+Yeah, yeah.
+
+0:15:41.8 --> 0:15:51.2
+i mean and that'll be decided in history i bet or yeah in retrospect uh get a little
+
+0:15:52.6 --> 0:15:57.0
+could go a little down a little cosmic tangent there but we'll we'll stop ourselves from that
+
+0:15:57.0 --> 0:16:04.2
+but no whether whether or not you recognize this you you are so fascinated by this it seems to me
+
+0:16:04.2 --> 0:16:09.0
+at least now now you're here the chain code doing a residency for the summer right right you spent
+
+0:16:09.9 --> 0:16:11.8
+hours diving so you dove through
+
+0:16:11.8 --> 0:16:13.5
+every line of code in Libby
+
+0:16:13.5 --> 0:16:14.9
+or not every line of code a lot of it
+
+0:16:14.9 --> 0:16:16.8
+but I looked at a lot of the
+
+0:16:17.4 --> 0:16:19.3
+different interfaces that Libby
+
+0:16:19.3 --> 0:16:21.3
+is internally and they were
+
+0:16:21.3 --> 0:16:23.5
+very instructive to my understanding of how Bitcoin works
+
+0:16:23.5 --> 0:16:25.1
+so yeah let's walk through that
+
+0:16:25.1 --> 0:16:27.0
+where did you start
+
+0:16:27.0 --> 0:16:29.5
+and how did it all sort of come together
+
+0:16:29.5 --> 0:16:30.6
+so for me for
+
+0:16:31.8 --> 0:16:33.1
+probably the first five or
+
+0:16:33.7 --> 0:16:35.1
+six years on this journey
+
+0:16:35.1 --> 0:16:37.1
+not that everything is fully formed in my mind
+
+0:16:37.1 --> 0:16:39.3
+it's definitely more form than it was in the beginning
+
+0:16:39.3 --> 0:16:41.0
+but everything sort of like floated above my head
+
+0:16:41.0 --> 0:16:42.7
+just like disparate ideas that eventually
+
+0:16:42.7 --> 0:16:43.8
+you put together
+
+0:16:44.7 --> 0:16:46.6
+since you had that experience looking at the code base
+
+0:16:46.6 --> 0:16:47.9
+I felt the same way
+
+0:16:50.6 --> 0:16:52.8
+I started out just trying to figure out
+
+0:16:52.8 --> 0:16:53.7
+what transactions are
+
+0:16:54.4 --> 0:16:56.1
+and I had trouble doing that
+
+0:16:58.1 --> 0:16:59.1
+so I'd run
+
+0:16:59.9 --> 0:17:00.8
+the core daemon
+
+0:17:00.8 --> 0:17:02.6
+and the RPC interface, the command line
+
+0:17:03.1 --> 0:17:05.0
+and then I struggled to get
+
+0:17:05.0 --> 0:17:07.0
+a deeper understanding beyond just the RPC interface
+
+0:17:08.0 --> 0:17:13.7
+But then I had trouble really understanding how to work myself through core.
+
+0:17:14.9 --> 0:17:16.6
+The Bitcoin is really nice in that aspect.
+
+0:17:17.4 --> 0:17:18.9
+It's an alternative implementation.
+
+0:17:19.2 --> 0:17:22.6
+It has a completely different architecture than core itself.
+
+0:17:23.3 --> 0:17:25.0
+A lot of different design decisions.
+
+0:17:25.9 --> 0:17:29.9
+I'll leave it up to the user to decide whether it's better for him or her or not.
+
+0:17:29.9 --> 0:17:35.8
+but it's it's got a lot of very nice internal interfaces so that the the user
+
+0:17:35.8 --> 0:17:42.2
+of the of the Bitcoin either as a full node as a command line tool or perhaps
+
+0:17:42.2 --> 0:17:48.5
+just as a library it's it's very you know the again the interfaces are very
+
+0:17:48.5 --> 0:17:54.4
+structured and clear and and so you can use the Bitcoin as a very modular toolkit
+
+0:17:54.4 --> 0:17:57.5
+you can decide like let's say I just want to build a wallet so I'm just going
+
+0:17:57.5 --> 0:18:04.5
+to use the transaction library. If I want to build maybe some SPV client, I don't want
+
+0:18:04.5 --> 0:18:10.2
+to have actually a full node, I'm going to use the PDP node class. And so I just run
+
+0:18:10.2 --> 0:18:17.0
+a PDP object that connects automatically to the different, to the BigQuery network. Or
+
+0:18:17.0 --> 0:18:20.3
+perhaps I want to run a node without a server. I want to develop my own server. That's something
+
+0:18:20.3 --> 0:18:25.8
+I can do too. So from day one, they've actually structured the library. So, you know, it's
+
+0:18:25.8 --> 0:18:27.8
+almost like Lego. You can pick and take
+
+0:18:27.8 --> 0:18:29.6
+whatever you need. That's the one thing
+
+0:18:29.6 --> 0:18:31.4
+that fascinated me when
+
+0:18:31.4 --> 0:18:33.6
+Eric came to BitDev
+
+0:18:33.6 --> 0:18:35.4
+last summer and presented all the Bitcoin is
+
+0:18:35.4 --> 0:18:37.8
+I didn't know it didn't have a UTXO. It doesn't
+
+0:18:37.8 --> 0:18:39.4
+work on the same UTXO model that
+
+0:18:39.4 --> 0:18:40.6
+Bitcoin Core does. It's more
+
+0:18:41.2 --> 0:18:42.6
+transaction index based.
+
+0:18:43.0 --> 0:18:45.6
+Yeah, there's a transaction database.
+
+0:18:47.8 --> 0:18:49.0
+Maybe a step back.
+
+0:18:49.4 --> 0:18:51.1
+Because it's an alternative implantation,
+
+0:18:51.3 --> 0:18:53.2
+they took different
+
+0:18:53.7 --> 0:18:54.3
+design choices.
+
+0:18:55.9 --> 0:19:05.7
+And when we talk about like the mempool or the UTXO set, it turns out like we're often talking about core specific implementation data structures.
+
+0:19:06.2 --> 0:19:13.1
+So in LibbyCoin, there's no mempool per se because they're simply transactions which are all stored in a transaction database.
+
+0:19:13.4 --> 0:19:17.5
+It's a memory map file, so they've rolled their own database in that sense.
+
+0:19:18.4 --> 0:19:22.4
+It's a very clean, it's a very nicely written database,
+
+0:19:22.6 --> 0:19:26.6
+database template that they also use for blocks and headers.
+
+0:19:27.4 --> 0:19:28.4
+Sorry, headers.
+
+0:19:28.9 --> 0:19:30.5
+And the headers then point to the transactions,
+
+0:19:30.8 --> 0:19:32.2
+thereby creating blocks.
+
+0:19:33.8 --> 0:19:39.4
+And so if you want to know what transactions are unspent,
+
+0:19:40.3 --> 0:19:42.9
+they're just flagged in the transaction database as unspent.
+
+0:19:43.2 --> 0:19:46.2
+There's no separate data wall that says this is the UTXO set.
+
+0:19:46.2 --> 0:19:49.8
+Yet we talk about it all the time. It's kind of entered the Bitcoin. What do you call it?
+
+0:19:50.3 --> 0:19:58.9
+Vernacular. Vernacular. Yeah. Yeah. Right. It's every intermediate user of Bitcoin will know what a UTXO set as a mental model.
+
+0:19:59.2 --> 0:20:05.7
+Yes. But it only has its origins, I think, in an implementation design choice.
+
+0:20:06.2 --> 0:20:14.8
+I know it's definitely very deeply seen in my mind as sort of the mental framework from which I approach using and interacting with Bitcoin.
+
+0:20:14.8 --> 0:20:16.3
+as a UTXO set.
+
+0:20:16.6 --> 0:20:17.0
+Right.
+
+0:20:17.6 --> 0:20:20.8
+I mean, there arguably is a UTXO set in Libitcoin.
+
+0:20:21.0 --> 0:20:25.7
+It's just not, you know, like an explicit data model.
+
+0:20:27.7 --> 0:20:32.4
+And so were you learning about Libitcoin and Core in parallel?
+
+0:20:33.0 --> 0:20:34.4
+No, no, no, no, no.
+
+0:20:34.8 --> 0:20:37.7
+I was just learning about Libitcoin.
+
+0:20:39.5 --> 0:20:43.1
+And then eventually I started, so, you know, I got invited to do,
+
+0:20:43.7 --> 0:20:45.4
+I was teaching at Swiss universities
+
+0:20:45.4 --> 0:20:47.2
+but I was teaching like Ethereum stuff
+
+0:20:49.4 --> 0:20:51.4
+you know like the ICO market
+
+0:20:51.4 --> 0:20:52.7
+was going crazy in Switzerland
+
+0:20:52.7 --> 0:20:54.3
+so every university
+
+0:20:54.3 --> 0:20:56.7
+until now they will offer
+
+0:20:56.7 --> 0:20:57.6
+some kind of smart contract
+
+0:20:57.6 --> 0:21:00.0
+or blockchain course
+
+0:21:00.0 --> 0:21:01.7
+and so that was what I was doing
+
+0:21:01.7 --> 0:21:04.7
+was that sort of what fascinated you first
+
+0:21:04.7 --> 0:21:06.8
+was Ethereum or was that just
+
+0:21:06.8 --> 0:21:08.3
+a job or were you
+
+0:21:09.7 --> 0:21:10.8
+genuinely intrigued
+
+0:21:10.8 --> 0:21:12.7
+no I was generally intrigued by
+
+0:21:12.7 --> 0:21:14.4
+this thing and it's so accessible like
+
+0:21:15.0 --> 0:21:16.7
+there's like this web IDE and
+
+0:21:17.6 --> 0:21:19.0
+there are smart contract
+
+0:21:19.0 --> 0:21:20.8
+templates and within 10 minutes you're
+
+0:21:20.8 --> 0:21:23.0
+you know you've deployed your first contract and
+
+0:21:23.0 --> 0:21:25.0
+that's really the lure I think of something
+
+0:21:25.0 --> 0:21:26.9
+like Ethereum is how fast you can get a web developer
+
+0:21:26.9 --> 0:21:27.8
+up to speed.
+
+0:21:29.8 --> 0:21:30.8
+And so do you
+
+0:21:30.8 --> 0:21:31.8
+are you still a fan of Ethereum?
+
+0:21:32.7 --> 0:21:34.7
+I mean it's what it is I mean
+
+0:21:34.7 --> 0:21:37.0
+I think all big corners know the trade
+
+0:21:37.0 --> 0:21:38.2
+offs they're pretty apparent
+
+0:21:39.2 --> 0:21:41.1
+in the design choices that they made
+
+0:21:43.2 --> 0:21:44.6
+I think it's a great teaching tool
+
+0:21:44.6 --> 0:21:47.2
+till this day I think it's a fantastic teaching tool
+
+0:21:47.2 --> 0:21:48.5
+if people want to understand
+
+0:21:48.5 --> 0:21:50.2
+what state change is
+
+0:21:52.3 --> 0:21:53.2
+it's very hard
+
+0:21:53.2 --> 0:21:55.2
+for somebody to write a Bitcoin
+
+0:21:55.2 --> 0:21:57.1
+script, it's not accessible
+
+0:21:59.3 --> 0:22:00.9
+but like an Ethereum
+
+0:22:00.9 --> 0:22:01.8
+Solidity contract
+
+0:22:01.8 --> 0:22:04.6
+if somebody can read JavaScript
+
+0:22:04.6 --> 0:22:06.0
+they can follow that
+
+0:22:07.4 --> 0:22:09.1
+and the rush of creating
+
+0:22:09.1 --> 0:22:10.6
+your first coin in Solidity
+
+0:22:10.6 --> 0:22:12.7
+it's like it's a non-trivial experience
+
+0:22:12.7 --> 0:22:14.6
+I still think that's one of the greatest learning
+
+0:22:14.6 --> 0:22:15.9
+tools out there. What's the process like?
+
+0:22:17.2 --> 0:22:18.0
+You know you just
+
+0:22:18.0 --> 0:22:20.4
+create a contract in Solidity
+
+0:22:20.4 --> 0:22:22.0
+and you decide what your
+
+0:22:22.0 --> 0:22:24.4
+how the coins are going to be created
+
+0:22:25.6 --> 0:22:26.7
+there are many ways you can do it
+
+0:22:26.7 --> 0:22:28.7
+you can do it by
+
+0:22:28.7 --> 0:22:30.2
+by a time interval
+
+0:22:30.2 --> 0:22:31.8
+you can do it by
+
+0:22:32.9 --> 0:22:33.9
+proof of work
+
+0:22:33.9 --> 0:22:36.7
+I can implement a very basic proof of work scheme
+
+0:22:36.7 --> 0:22:37.9
+in a Solidity contract
+
+0:22:39.5 --> 0:22:40.5
+and so the
+
+0:22:40.5 --> 0:22:46.1
+basic principles of how bitcoin works are reflected there but in a way that that that i can teach in
+
+0:22:46.1 --> 0:22:54.4
+like you know two hours yeah do you um do you think bitcoin's uh scripting capabilities being
+
+0:22:54.4 --> 0:22:59.0
+as limited as they are or as difficult as they are to interact with is that a benefit or a net
+
+0:22:59.0 --> 0:23:05.4
+negative in the long run uh no i'm i'm i'm absolutely i i think it's it's it's i mean
+
+0:23:05.4 --> 0:23:09.7
+there's their their legacy decisions that have flown in there but overall i think it's it's
+
+0:23:09.7 --> 0:23:11.4
+It's actually, it's a good thing.
+
+0:23:11.8 --> 0:23:14.0
+It's a good thing that it's so restrictive.
+
+0:23:15.0 --> 0:23:15.7
+So let's do this.
+
+0:23:15.8 --> 0:23:16.3
+Let's try to.
+
+0:23:16.5 --> 0:23:18.6
+It's easier to reason about, I guess is the way to put it.
+
+0:23:18.8 --> 0:23:22.4
+Can we break down like what a scripting language is within a blockchain?
+
+0:23:22.6 --> 0:23:28.4
+Like what its purpose is and why you might want it to be a little more basic or simple
+
+0:23:28.4 --> 0:23:30.5
+than solidity or something like that?
+
+0:23:30.7 --> 0:23:31.2
+Solidity, yeah.
+
+0:23:31.3 --> 0:23:32.0
+No, that's super interesting.
+
+0:23:32.3 --> 0:23:35.4
+I'm currently studying Peter Willis' miniscript stuff.
+
+0:23:36.5 --> 0:23:38.9
+And it took me a while to figure out like what miniscript is.
+
+0:23:38.9 --> 0:23:40.9
+and so basically
+
+0:23:40.9 --> 0:23:42.5
+mini script is saying actually
+
+0:23:42.5 --> 0:23:44.6
+even though scripting language in Bitcoin
+
+0:23:44.6 --> 0:23:46.7
+compared to other blockchains seems
+
+0:23:46.7 --> 0:23:49.0
+restrictive already, we actually
+
+0:23:49.0 --> 0:23:50.3
+can reduce it even more
+
+0:23:51.4 --> 0:23:53.0
+so Peter Willey and Andrew
+
+0:23:53.0 --> 0:23:54.8
+Polster have said we're going to reduce it even more
+
+0:23:54.8 --> 0:23:56.7
+we're going to take a subset and
+
+0:23:56.7 --> 0:23:58.6
+we're going to, it's almost like
+
+0:23:58.6 --> 0:23:59.5
+it's almost like
+
+0:24:00.1 --> 0:24:01.8
+it's been formally verified
+
+0:24:01.8 --> 0:24:05.0
+all these building blocks are so well understood
+
+0:24:05.0 --> 0:24:06.7
+and these building blocks are
+
+0:24:06.7 --> 0:24:08.8
+nothing than, you know, they're just
+
+0:24:08.8 --> 0:24:15.4
+script templates you're like chunks of liquid script opcodes which you can then use and compose
+
+0:24:15.9 --> 0:24:23.0
+a more complicated um like spinning logic okay uh and and because they've thought so much about
+
+0:24:23.0 --> 0:24:27.0
+all these little chunks all these little if you will all these little templates have certain
+
+0:24:27.0 --> 0:24:31.4
+properties malleability properties correctness properties and they've all defined them uh very
+
+0:24:31.4 --> 0:24:43.1
+So, you know when you put these things together what the property will be of the resulting, you know, final composed Bitcoin script.
+
+0:24:43.8 --> 0:24:45.7
+It's like a straightforward function on this?
+
+0:24:47.0 --> 0:24:53.2
+Like actually compiling these mini scripts are, I think it's not quite trivial,
+
+0:24:53.3 --> 0:25:00.4
+but the basic idea is because I've understood the building blocks so well and how their properties relate to each other
+
+0:25:00.4 --> 0:25:02.1
+and how the properties change
+
+0:25:02.1 --> 0:25:04.4
+when I compose them into a more complicated script,
+
+0:25:05.1 --> 0:25:07.4
+the user doesn't have to worry about
+
+0:25:08.8 --> 0:25:10.7
+whether a script is malleable,
+
+0:25:11.0 --> 0:25:14.6
+whether all possible spending conditions
+
+0:25:14.6 --> 0:25:15.8
+are safe or not safe.
+
+0:25:17.6 --> 0:25:20.6
+And so it just provides a more robust way
+
+0:25:20.6 --> 0:25:22.7
+to design outputs in the future.
+
+0:25:23.1 --> 0:25:24.8
+And Miniscript's agnostic, right?
+
+0:25:25.7 --> 0:25:27.2
+It's chain-out agnostic.
+
+0:25:27.4 --> 0:25:29.0
+It could be used for multiple protocols?
+
+0:25:29.6 --> 0:25:32.1
+Yeah, I guess if another chain adopted Bitcoin script,
+
+0:25:33.0 --> 0:25:34.9
+it could definitely work on another chain as well.
+
+0:25:35.0 --> 0:25:36.6
+It's really just a scripting language.
+
+0:25:38.4 --> 0:25:39.1
+So what's...
+
+0:25:39.7 --> 0:25:42.2
+And you've been working on Taproot as well, correct?
+
+0:25:43.5 --> 0:25:43.8
+Pardon?
+
+0:25:43.8 --> 0:25:45.1
+You've been working on Taproot as well, correct?
+
+0:25:45.1 --> 0:25:45.8
+Yeah, yeah, yeah.
+
+0:25:46.1 --> 0:25:47.3
+So this is like...
+
+0:25:47.9 --> 0:25:48.8
+Again, I'm adult.
+
+0:25:48.8 --> 0:25:49.7
+I've said this before.
+
+0:25:50.0 --> 0:25:54.0
+I am an adult, but I'm also adult when it comes to this stuff.
+
+0:25:54.1 --> 0:25:57.2
+And so for me, like terms like Miniscript, Taproot...
+
+0:25:57.2 --> 0:25:57.3
+Yeah.
+
+0:25:57.8 --> 0:25:58.9
+I'm not going to put Schnorr in there.
+
+0:25:59.0 --> 0:26:05.8
+sort of understand snore pretty well at this point but like rafroot MuSig those four or five
+
+0:26:05.8 --> 0:26:15.5
+concepts or ideas yeah sort of are uh amoebously associated together in my mind yeah they're very
+
+0:26:15.5 --> 0:26:20.8
+different as well yeah and sort of how do they interact with each other or do they even interact
+
+0:26:20.8 --> 0:26:25.9
+yeah i i by first of all i have to say like i don't i don't claim to be an expert of any of
+
+0:26:25.9 --> 0:26:27.0
+these topics you just mentioned, right?
+
+0:26:27.0 --> 0:26:29.8
+Like, I can tell you about what my journey has been.
+
+0:26:31.1 --> 0:26:34.4
+So Taproot is fascinating for me because, well, for one,
+
+0:26:34.5 --> 0:26:38.5
+it introduces Schnorr into Bitcoin.
+
+0:26:38.8 --> 0:26:39.6
+So that's great.
+
+0:26:39.8 --> 0:26:41.2
+So, like, Schnorr has two aspects.
+
+0:26:41.4 --> 0:26:46.1
+One is it makes verification cheaper because we can, you know,
+
+0:26:46.2 --> 0:26:46.6
+batch verify.
+
+0:26:46.9 --> 0:26:52.0
+And so for the system, the network, it's good because, let's say,
+
+0:26:52.1 --> 0:26:53.9
+IBD will be less costly.
+
+0:26:54.4 --> 0:26:56.3
+initial block down will be less costly because
+
+0:26:56.3 --> 0:26:58.2
+verification happens more efficiently
+
+0:26:59.0 --> 0:27:00.6
+but for the end user for the person
+
+0:27:00.6 --> 0:27:02.0
+that's actually spending bitcoin
+
+0:27:02.8 --> 0:27:04.4
+the question is like why would you care
+
+0:27:04.4 --> 0:27:06.4
+why do I care if like
+
+0:27:06.4 --> 0:27:07.8
+transactions verify faster
+
+0:27:07.8 --> 0:27:10.5
+yeah my node might run more efficiently
+
+0:27:10.5 --> 0:27:12.4
+but like once I'm synced up do I really care
+
+0:27:13.7 --> 0:27:14.6
+so that's more
+
+0:27:14.6 --> 0:27:16.6
+like a system level benefit I think for a user
+
+0:27:16.6 --> 0:27:17.4
+level benefit
+
+0:27:18.5 --> 0:27:20.3
+like that's where Taproot
+
+0:27:20.3 --> 0:27:22.6
+comes into play like Schnorr allows
+
+0:27:22.6 --> 0:27:24.5
+us to do things like
+
+0:27:25.5 --> 0:27:26.4
+I want to say
+
+0:27:26.4 --> 0:27:28.4
+tweak signatures, but I'm not sure if that's
+
+0:27:28.4 --> 0:27:29.4
+unique to Schnorr.
+
+0:27:30.6 --> 0:27:32.2
+But that's definitely what
+
+0:27:32.2 --> 0:27:34.0
+Taproot does. So Taproot introduces Schnorr.
+
+0:27:34.6 --> 0:27:36.4
+Taproot also introduces or
+
+0:27:36.4 --> 0:27:38.7
+hides a bunch of
+
+0:27:38.7 --> 0:27:39.4
+alternative
+
+0:27:40.7 --> 0:27:41.9
+spending paths
+
+0:27:42.8 --> 0:27:44.0
+inside a
+
+0:27:44.0 --> 0:27:45.9
+you know, like this normal
+
+0:27:45.9 --> 0:27:47.2
+SegWit looking output.
+
+0:27:48.3 --> 0:27:50.0
+So it's like, yes it's
+
+0:27:50.0 --> 0:27:51.5
+Schnorr, but it's also like
+
+0:27:52.3 --> 0:27:53.7
+because of Schnorr, we can also
+
+0:27:54.2 --> 0:27:55.3
+create these alternative
+
+0:27:57.0 --> 0:27:57.9
+hidden spending
+
+0:27:57.9 --> 0:27:59.4
+paths, which are only
+
+0:28:00.6 --> 0:28:01.8
+visible on-chain if I
+
+0:28:01.8 --> 0:28:03.3
+actually use them. I think the observation
+
+0:28:03.3 --> 0:28:05.2
+that one can make is if you look at
+
+0:28:05.2 --> 0:28:07.2
+Lightning, most of the times
+
+0:28:07.2 --> 0:28:09.6
+all these HTLCs and revocation
+
+0:28:10.6 --> 0:28:11.8
+paths, they're never actually
+
+0:28:11.8 --> 0:28:13.4
+they're mostly not executed.
+
+0:28:14.6 --> 0:28:16.0
+Notes will have a collaborative
+
+0:28:16.0 --> 0:28:17.9
+close, which is both signed
+
+0:28:17.9 --> 0:28:20.2
+and you don't see this complicated scripts on chain. these complicated scripts on-chain.
+
+0:28:21.8 --> 0:28:23.4
+And then Taproot's a similar idea.
+
+0:28:23.5 --> 0:28:24.9
+It's like we can create this output
+
+0:28:24.9 --> 0:28:30.4
+which has all these complicated spending paths
+
+0:28:30.4 --> 0:28:31.4
+or enforcement paths,
+
+0:28:31.8 --> 0:28:35.4
+but most of the time we will never actually use it.
+
+0:28:36.4 --> 0:28:36.8
+Interesting.
+
+0:28:39.8 --> 0:28:41.5
+And so we were talking about this also
+
+0:28:41.5 --> 0:28:42.7
+before we hit record,
+
+0:28:42.9 --> 0:28:45.2
+is trying to figure out how to soft fork this stuff
+
+0:28:45.2 --> 0:28:46.3
+into the protocol.
+
+0:28:46.7 --> 0:28:49.3
+That actually, I don't even know. Yeah, no.
+
+0:28:50.4 --> 0:28:51.4
+but that's what you're saying
+
+0:28:51.4 --> 0:28:52.7
+you missed the Segwit
+
+0:28:52.7 --> 0:28:53.0
+yeah
+
+0:28:53.0 --> 0:28:54.0
+fork wars
+
+0:28:54.0 --> 0:28:54.5
+yeah
+
+0:28:54.5 --> 0:28:55.2
+and that's
+
+0:28:55.2 --> 0:28:56.0
+that's
+
+0:28:56.0 --> 0:28:57.3
+a big
+
+0:28:57.3 --> 0:28:58.4
+a big
+
+0:28:58.4 --> 0:28:59.1
+I don't want to say hurdle
+
+0:28:59.1 --> 0:29:00.0
+but just a
+
+0:29:00.0 --> 0:29:01.3
+a weird
+
+0:29:03.0 --> 0:29:11.1
+constraint that we've been giving right grading this right and so um or you're contributing
+
+0:29:11.1 --> 0:29:14.8
+you're helping contribute to a to a bit that would that would implement this stuff correct
+
+0:29:14.8 --> 0:29:20.0
+uh so so i'm not contributing the bit the bit has been written and proposed by by peter willie
+
+0:29:20.0 --> 0:29:27.1
+and i think a lot of other people but i'd like to provide a python library with which people
+
+0:29:27.1 --> 0:29:31.8
+can start uh playing around and getting more familiar with what you can do with taproot
+
+0:29:32.7 --> 0:29:34.1
+so like convenience methods
+
+0:29:34.1 --> 0:29:35.5
+if you want to construct a path
+
+0:29:35.5 --> 0:29:36.4
+like a taproot
+
+0:29:36.4 --> 0:29:38.4
+taproot has this interesting
+
+0:29:38.4 --> 0:29:39.5
+like Merkle tree structure
+
+0:29:39.5 --> 0:29:40.2
+where you can
+
+0:29:40.2 --> 0:29:42.1
+and you're entirely free
+
+0:29:42.1 --> 0:29:43.0
+to design this tree
+
+0:29:43.0 --> 0:29:43.5
+the way you want
+
+0:29:43.5 --> 0:29:44.0
+their trade-offs
+
+0:29:44.0 --> 0:29:45.5
+in terms of how long
+
+0:29:45.5 --> 0:29:46.3
+the Merkle proofs are
+
+0:29:46.3 --> 0:29:47.5
+and that affects
+
+0:29:47.5 --> 0:29:49.5
+whether a spend
+
+0:29:49.5 --> 0:29:50.1
+is more expensive
+
+0:29:50.1 --> 0:29:50.6
+than the other
+
+0:29:51.4 --> 0:29:52.5
+so there are all these
+
+0:29:52.5 --> 0:29:53.8
+subtleties that I think
+
+0:29:53.8 --> 0:29:54.8
+people need to
+
+0:29:54.8 --> 0:29:55.6
+play around with
+
+0:29:55.6 --> 0:29:56.3
+so they can actually
+
+0:29:56.3 --> 0:29:56.9
+have an opinion
+
+0:29:57.5 --> 0:29:58.7
+like I have to be quite frank
+
+0:29:58.7 --> 0:30:01.2
+having not used
+
+0:30:01.2 --> 0:30:06.6
+taproot for that long like i i i really have an opinion yeah and so it takes time for for somebody
+
+0:30:06.6 --> 0:30:11.3
+to get familiar with proposal the way it's you know how their proposal is implemented right now
+
+0:30:11.3 --> 0:30:16.2
+um and then thirdly then to provide feedback yeah and i think maybe that's that's that's
+
+0:30:16.2 --> 0:30:23.9
+that may be the goal to to have a you know a more uh to more inclusive maybe moving it from
+
+0:30:24.6 --> 0:30:30.8
+a theoretical level to a to an experimental level yeah 100 100 100 action 100 which is
+
+0:30:30.8 --> 0:30:31.4
+100%
+
+0:30:31.4 --> 0:30:32.8
+what you want to see right
+
+0:30:32.8 --> 0:30:33.7
+100%
+
+0:30:33.7 --> 0:30:34.3
+figure out if it works
+
+0:30:34.3 --> 0:30:35.0
+or if it doesn't
+
+0:30:35.0 --> 0:30:35.9
+100%
+
+0:30:35.9 --> 0:30:37.1
+and people get creative
+
+0:30:37.1 --> 0:30:37.7
+with the ways they
+
+0:30:37.7 --> 0:30:38.5
+they want to use this stuff
+
+0:30:38.5 --> 0:30:39.8
+I do believe
+
+0:30:40.6 --> 0:30:41.3
+so I do hope
+
+0:30:41.3 --> 0:30:41.8
+if I can
+
+0:30:41.8 --> 0:30:42.4
+if I can help
+
+0:30:42.4 --> 0:30:43.3
+make that
+
+0:30:43.3 --> 0:30:44.0
+make that
+
+0:30:44.0 --> 0:30:45.2
+make that access
+
+0:30:45.2 --> 0:30:46.0
+to tap it a little
+
+0:30:46.0 --> 0:30:47.1
+little more
+
+0:30:47.1 --> 0:30:47.8
+little easier
+
+0:30:47.8 --> 0:30:48.6
+that'd be awesome
+
+0:30:48.6 --> 0:30:50.1
+thank you for working on it
+
+0:30:50.1 --> 0:30:51.0
+well hey
+
+0:30:51.0 --> 0:30:52.2
+you know
+
+0:30:52.2 --> 0:30:52.9
+like chain codes
+
+0:30:52.9 --> 0:30:53.8
+providing me with the opportunity
+
+0:30:53.8 --> 0:30:54.2
+to do so
+
+0:30:54.2 --> 0:30:54.8
+well that's a
+
+0:30:54.8 --> 0:30:55.9
+thanks for providing us
+
+0:30:55.9 --> 0:30:56.1
+segue
+
+0:30:56.1 --> 0:30:56.8
+how's your summer
+
+0:30:56.8 --> 0:30:59.0
+so how did you
+
+0:30:59.0 --> 0:31:00.0
+how did you get hooked up here
+
+0:31:01.5 --> 0:31:08.8
+Obviously, you submitted an application and accepted you.
+
+0:31:09.5 --> 0:31:10.5
+I just applied. i mean i had you know i'd
+
+0:31:10.7 --> 0:31:14.7
+I've known a couple of guys here just from the meetups and conferences,
+
+0:31:15.0 --> 0:31:16.1
+but I basically just applied.
+
+0:31:16.4 --> 0:31:18.4
+And I would encourage anybody else.
+
+0:31:20.1 --> 0:31:24.7
+I hear they're going to do this again, so I'd recommend it to anybody.
+
+0:31:24.8 --> 0:31:27.4
+It's been a really awesome experience.
+
+0:31:27.4 --> 0:31:36.5
+What's the process been like? How has the summer been and sort of open-ended when you first start, correct?
+
+0:31:36.9 --> 0:31:50.4
+Yeah, absolutely. That's quite a luxury. You basically come here, you're asked what you want to work on when you're applying, and then you just kind of make something up, right?
+
+0:31:52.3 --> 0:31:55.6
+you're like this seems something very interesting that i like to work on but you don't really know
+
+0:31:55.6 --> 0:32:00.1
+until you start start picking apart or start start actually working your way towards that
+
+0:32:01.0 --> 0:32:07.6
+and uh i initially wanted to just get more familiar with core right um i you know i studied
+
+0:32:07.6 --> 0:32:13.0
+libitcoin quite extensively um i had i've done a lot of trip bitcoin training um with libitcoin
+
+0:32:13.0 --> 0:32:18.0
+um but a lot of future work like taproot for example is done on in the core community
+
+0:32:19.4 --> 0:32:25.5
+And so I wanted to get more from with core and it turns out like right now I'm not even
+
+0:32:25.5 --> 0:32:28.6
+contributing to the actual core code base.
+
+0:32:29.0 --> 0:32:33.4
+I'm building this library on the core test framework which is written in Python.
+
+0:32:33.9 --> 0:32:38.3
+Right, so you've got a lot of the, you've got like transaction classes there, block classes,
+
+0:32:40.6 --> 0:32:42.0
+and it's all written in Python.
+
+0:32:42.0 --> 0:32:45.9
+And it's used to test the C++ code in core.
+
+0:32:46.1 --> 0:32:47.2
+It's like for an integration test.
+
+0:32:47.8 --> 0:32:49.1
+So I just build on top of that,
+
+0:32:49.2 --> 0:32:51.8
+and then people can just use it as a regular Python library.
+
+0:32:52.1 --> 0:32:55.1
+Has the core, the Bitcoin core learning curve
+
+0:32:55.1 --> 0:32:56.2
+been steeper than Libitcoin?
+
+0:32:57.1 --> 0:32:57.8
+Less steep?
+
+0:32:58.3 --> 0:32:59.7
+It's definitely a little steeper.
+
+0:32:59.7 --> 0:32:59.9
+Yeah.
+
+0:33:00.2 --> 0:33:00.9
+It's definitely a little steeper.
+
+0:33:01.7 --> 0:33:04.9
+Yeah, it's like a, I've heard the term,
+
+0:33:05.0 --> 0:33:07.2
+like it's like an evolved prototype in some ways.
+
+0:33:07.3 --> 0:33:07.6
+Okay.
+
+0:33:08.1 --> 0:33:10.3
+Like the core software, you know,
+
+0:33:10.3 --> 0:33:16.3
+You know, it's like you have a lot of people, it's the one with predominant market share.
+
+0:33:17.1 --> 0:33:20.9
+You know, you can't change the interface that quickly because people are actually using it a lot.
+
+0:33:22.9 --> 0:33:29.2
+You, like, a lot of these decisions in terms of how the wallet is structured and the known, et cetera, were made many, many years ago.
+
+0:33:29.5 --> 0:33:31.8
+So you can't make changes that quickly.
+
+0:33:31.8 --> 0:33:43.5
+Having said that, like, after coming here, I realized there are actually a lot of people in that chain code working very hard to refactor a lot of different interfaces internally, which actually don't change behavior.
+
+0:33:43.7 --> 0:33:48.1
+So you as a user, you may not directly see the effect of that.
+
+0:33:48.5 --> 0:33:50.8
+Yeah, we got Ruskianovsky here.
+
+0:33:51.6 --> 0:33:52.3
+Yeah, 100%.
+
+0:33:52.3 --> 0:33:54.5
+Helping separate the wallet and the node, correct?
+
+0:33:54.8 --> 0:33:55.7
+Right, right, exactly.
+
+0:33:55.8 --> 0:33:58.6
+And that would make it more modular, similar to Libiquin, correct?
+
+0:33:58.9 --> 0:34:00.1
+Right, right, 100%.
+
+0:34:00.1 --> 0:34:02.7
+That's kind of how I see that as well.
+
+0:34:03.5 --> 0:34:07.9
+I mean, as a user and somebody who's not an engineer,
+
+0:34:08.1 --> 0:34:11.7
+just thinking design-wise, that seems most advantageous
+
+0:34:11.7 --> 0:34:14.2
+is to separate that stuff, make it easier to work on individually.
+
+0:34:14.7 --> 0:34:15.0
+Yes.
+
+0:34:15.5 --> 0:34:17.3
+So, yeah, we were talking about trade-offs
+
+0:34:17.3 --> 0:34:19.4
+with scripting languages earlier
+
+0:34:19.4 --> 0:34:23.8
+and why you want them to be more sort of simpler.
+
+0:34:24.7 --> 0:34:26.6
+But the trade-offs, that's interesting.
+
+0:34:26.6 --> 0:34:27.2
+you're sort of
+
+0:34:29.2 --> 0:34:30.5
+you're burdened to these
+
+0:34:31.6 --> 0:34:33.1
+you're handcuffed to these trade-offs
+
+0:34:33.1 --> 0:34:34.6
+that were made almost a decade ago
+
+0:34:34.6 --> 0:34:35.8
+in the coin core in particular
+
+0:34:35.8 --> 0:34:37.1
+I guess
+
+0:34:39.7 --> 0:34:40.6
+I'm trying to think of
+
+0:34:40.6 --> 0:34:42.4
+how I want to frame this question
+
+0:34:44.4 --> 0:34:45.8
+so there's like a sunk cost
+
+0:34:45.8 --> 0:34:47.5
+into how everything works
+
+0:34:47.5 --> 0:34:50.1
+and I didn't appreciate this
+
+0:34:50.1 --> 0:34:51.1
+until coming here
+
+0:34:51.1 --> 0:34:53.3
+the art of refactoring something
+
+0:34:53.3 --> 0:34:54.3
+that's as complex as core
+
+0:34:55.0 --> 0:34:56.4
+it's an incredible skill set
+
+0:34:57.6 --> 0:34:59.3
+you know where you want to go
+
+0:34:59.3 --> 0:35:01.5
+you know this interface should look
+
+0:35:01.5 --> 0:35:03.5
+like this but you have to break
+
+0:35:03.5 --> 0:35:05.3
+it down into a lot of little couple steps
+
+0:35:05.3 --> 0:35:06.6
+and each step cannot break
+
+0:35:06.6 --> 0:35:08.3
+the product
+
+0:35:09.7 --> 0:35:11.4
+it's like if it's too long
+
+0:35:11.4 --> 0:35:12.7
+people won't review your PR
+
+0:35:13.4 --> 0:35:15.5
+when you break it down every single piece
+
+0:35:15.5 --> 0:35:16.6
+has to be atomic in this sense
+
+0:35:16.6 --> 0:35:18.8
+it can't break things along the way
+
+0:35:18.8 --> 0:35:21.8
+that's why I like
+
+0:35:21.8 --> 0:35:22.9
+the phrase you're working on
+
+0:35:23.7 --> 0:35:24.5
+nuclear technology
+
+0:35:24.5 --> 0:35:30.0
+I think it's like live you have to treat it with that much respect and right yeah I think the
+
+0:35:30.0 --> 0:35:35.6
+question I'm getting at here is like is there a point at which uh bitcoin core in particular will
+
+0:35:35.6 --> 0:35:43.2
+be uh sufficiently modular that it will like sort of a launch pad like a growth and development
+
+0:35:43.2 --> 0:35:49.6
+and building on top of it uh I I don't know I I think I think we will I mean looking at the
+
+0:35:49.6 --> 0:35:55.9
+people who are working on it i'm pretty sure we'll reach a point where um this this modularity is is
+
+0:35:55.9 --> 0:36:02.1
+is in a good place um whether whether that will like you know bootstrap this entire wave of
+
+0:36:02.1 --> 0:36:07.3
+new features and i i is that what you mean that or maybe even get us closer to ossification which
+
+0:36:07.3 --> 0:36:16.0
+uh theoretically seems like a good idea to me but i don't know um yeah yeah um i don't know
+
+0:36:16.0 --> 0:36:17.1
+I don't know
+
+0:36:18.2 --> 0:36:19.3
+yeah I don't know
+
+0:36:20.1 --> 0:36:21.4
+people are free to do what they want
+
+0:36:21.4 --> 0:36:22.8
+people are free to use
+
+0:36:23.4 --> 0:36:25.8
+what tools they deem right for the job
+
+0:36:26.7 --> 0:36:27.4
+so I guess
+
+0:36:27.4 --> 0:36:28.9
+the users will decide
+
+0:36:28.9 --> 0:36:29.4
+yeah
+
+0:36:32.3 --> 0:36:33.8
+but it is crazy to see
+
+0:36:33.8 --> 0:36:34.7
+how much you do know
+
+0:36:35.3 --> 0:36:37.7
+considering that you've only been studying this
+
+0:36:38.8 --> 0:36:39.8
+intently for the last year
+
+0:36:39.8 --> 0:36:41.6
+and a half and you were very humble
+
+0:36:42.4 --> 0:36:44.0
+getting into the residency
+
+0:36:44.0 --> 0:36:45.7
+and contributing in the ways
+
+0:36:45.7 --> 0:36:46.3
+that you are already
+
+0:36:47.7 --> 0:36:49.1
+it's great to see you
+
+0:36:49.1 --> 0:36:50.4
+awesome thanks
+
+0:36:50.4 --> 0:36:52.4
+thanks for doing it
+
+0:36:52.4 --> 0:36:52.9
+we've got
+
+0:36:52.9 --> 0:36:54.2
+we're only 34 minutes in here
+
+0:36:54.2 --> 0:36:54.9
+so we've got
+
+0:36:54.9 --> 0:36:55.8
+plenty of time
+
+0:36:58.2 --> 0:36:59.9
+or do you have to get back to work?
+
+0:37:01.4 --> 0:37:02.0
+no take
+
+0:37:02.0 --> 0:37:03.2
+as long as
+
+0:37:03.2 --> 0:37:03.9
+as long as you
+
+0:37:05.9 --> 0:37:06.9
+so when you were making
+
+0:37:06.9 --> 0:37:08.8
+the teaching bitcoin.io
+
+0:37:08.8 --> 0:37:09.4
+like videos
+
+0:37:10.0 --> 0:37:11.3
+was that an exercise
+
+0:37:11.3 --> 0:37:12.1
+that helped you learn
+
+0:37:12.1 --> 0:37:13.8
+or did you feel compelled
+
+0:37:13.8 --> 0:37:16.2
+to get better information out there?
+
+0:37:17.1 --> 0:37:19.7
+I did feel compelled to get better information out there.
+
+0:37:20.0 --> 0:37:22.4
+I ultimately didn't really find an audience.
+
+0:37:23.1 --> 0:37:30.5
+I feel like there's a lack of quality information
+
+0:37:30.5 --> 0:37:34.6
+which was technically accurate or correct.
+
+0:37:35.6 --> 0:37:38.5
+I feel like there are not a lot of explanations
+
+0:37:38.5 --> 0:37:43.0
+which rely on analogies or hand-wavy metaphors.
+
+0:37:43.8 --> 0:37:48.7
+and um yeah like i i wanted i wanted something that was a little more precise having said that
+
+0:37:48.7 --> 0:37:56.0
+i also realized um like the audience for that in on on youtube is probably not not huge right like
+
+0:37:56.0 --> 0:38:00.0
+like like people will go to bitcoin stack exchange they'll read the bips themselves they'll they'll
+
+0:38:00.0 --> 0:38:06.0
+read the the lightning rsc and so like that's that's that's like let's say that that's that's
+
+0:38:06.0 --> 0:38:10.1
+the top of the pyramid right yes like people who really want to get deep they they'll find ways to
+
+0:38:10.1 --> 0:38:14.8
+do it they'll read a lot they'll educate themselves so who are these videos
+
+0:38:14.8 --> 0:38:19.4
+actually for like is it for an audience that doesn't have the time or prefers
+
+0:38:19.4 --> 0:38:26.3
+like something that's a little easier to to digest they may perhaps not want all
+
+0:38:26.3 --> 0:38:29.7
+the detail right they may want something that's a little more high level and so I
+
+0:38:29.7 --> 0:38:33.1
+think I failed to it's good it's good experience for me but I think I didn't
+
+0:38:33.1 --> 0:38:38.0
+find the balance between the the granularity of the content and the
+
+0:38:38.0 --> 0:38:43.8
+audience yeah no it's tough yeah yeah that's why we do this podcast the newsletter and we're getting
+
+0:38:43.8 --> 0:38:47.6
+into videos now as well but it's it's uh it's hard trying to find like the product market fit
+
+0:38:47.6 --> 0:38:53.9
+and education yes especially in bitcoin yes you have developers who have to learn uh a certain
+
+0:38:53.9 --> 0:38:58.0
+way and then you have users who have to learn about the system interacting with it 100 that's
+
+0:38:58.0 --> 0:39:01.9
+what i think is most lacking right now is education in the space yeah how we make that better so
+
+0:39:01.9 --> 0:39:09.7
+anybody putting an effort to make that better is a okay in my book yeah awesome what um so what
+
+0:39:09.7 --> 0:39:16.9
+else like what uh what are your thoughts on the current state of bitcoin both from like a protocol
+
+0:39:16.9 --> 0:39:22.5
+development level um given how much you've seen the last year and a half and then at a social and
+
+0:39:22.5 --> 0:39:29.9
+uh basically a phenomena in the yeah in the world boy that's a good question um
+
+0:39:29.9 --> 0:39:38.2
+Um, I don't, I don't, do you edit this?
+
+0:39:38.4 --> 0:39:39.3
+I can edit it, yeah.
+
+0:39:39.6 --> 0:39:39.8
+Okay.
+
+0:39:41.3 --> 0:39:45.4
+Um, let me think about that.
+
+0:39:53.5 --> 0:39:55.7
+Said it another way, are you optimistic or pessimistic?
+
+0:39:56.2 --> 0:40:00.4
+I've been following the protests in Hong Kong in recent weeks.
+
+0:40:01.9 --> 0:40:02.5
+I don't know.
+
+0:40:03.8 --> 0:40:08.0
+It does feel like the world is falling apart or just tearing apart at its seams.
+
+0:40:08.8 --> 0:40:08.9
+Right.
+
+0:40:09.3 --> 0:40:10.5
+Well, that's what I'm trying to determine.
+
+0:40:10.6 --> 0:40:11.9
+Is the world falling apart at the seams?
+
+0:40:12.0 --> 0:40:12.2
+I don't.
+
+0:40:12.2 --> 0:40:14.7
+Or do you just have more access to how terrible it is today?
+
+0:40:15.0 --> 0:40:15.8
+I don't know.
+
+0:40:16.3 --> 0:40:17.1
+I don't know.
+
+0:40:18.6 --> 0:40:19.4
+I don't know.
+
+0:40:19.6 --> 0:40:20.8
+I really don't know.
+
+0:40:22.1 --> 0:40:24.9
+The fact that I can be here in New York on a whim,
+
+0:40:24.9 --> 0:40:28.8
+And having never met these people before, that's amazing, right?
+
+0:40:28.8 --> 0:40:30.1
+Technology enables this to happen.
+
+0:40:30.5 --> 0:40:32.5
+The fact that I can learn about Bitcoin from anywhere in the world,
+
+0:40:33.3 --> 0:40:36.7
+that's a privilege of being alive today.
+
+0:40:37.1 --> 0:40:38.2
+That's a real privilege, right?
+
+0:40:38.3 --> 0:40:41.2
+But at the same time, as you say, it's really hard to assess.
+
+0:40:41.7 --> 0:40:42.0
+Yeah.
+
+0:40:42.8 --> 0:40:46.3
+This access also makes it hard to assess what's actually happened, ironically.
+
+0:40:46.6 --> 0:40:47.4
+Yeah, what's...
+
+0:40:50.0 --> 0:40:53.4
+Like the access to information, yeah, I mean...
+
+0:40:53.4 --> 0:40:55.8
+all you freaks who read The Sovereign Individual
+
+0:40:55.8 --> 0:40:56.6
+they predicted this
+
+0:40:57.7 --> 0:40:58.3
+obviously
+
+0:40:59.9 --> 0:41:01.3
+over saturation of
+
+0:41:01.3 --> 0:41:03.5
+exposure to information will lead you to be
+
+0:41:03.5 --> 0:41:05.7
+you sort of lose grip with reality
+
+0:41:05.7 --> 0:41:07.4
+or what you perceive reality was
+
+0:41:07.4 --> 0:41:09.6
+and that's what I think
+
+0:41:09.6 --> 0:41:10.9
+the information age is
+
+0:41:12.1 --> 0:41:13.6
+bursting people's preconceived
+
+0:41:14.2 --> 0:41:15.7
+notions of what reality is
+
+0:41:15.7 --> 0:41:17.1
+and how the world works
+
+0:41:17.8 --> 0:41:19.6
+I mean we have a perfect example of this
+
+0:41:19.6 --> 0:41:21.4
+Jeffrey Epstein stuff going on over the weekend right over suicide but it's
+
+0:41:21.4 --> 0:41:22.6
+that overt
+
+0:41:23.8 --> 0:41:24.8
+suicide but
+
+0:41:24.8 --> 0:41:27.0
+people are starting to really question the
+
+0:41:27.7 --> 0:41:29.2
+institutions and the pillars
+
+0:41:29.2 --> 0:41:31.5
+of the status
+
+0:41:31.5 --> 0:41:32.2
+quo if you will
+
+0:41:32.2 --> 0:41:34.3
+that's why I'm into Bitcoin
+
+0:41:34.9 --> 0:41:37.4
+I like to think that it provides an optimistic
+
+0:41:38.1 --> 0:41:39.0
+future or
+
+0:41:39.0 --> 0:41:41.7
+the hope of an optimistic system that can be built
+
+0:41:41.7 --> 0:41:43.0
+separate from
+
+0:41:43.0 --> 0:41:45.7
+this one which my reality used to be
+
+0:41:45.7 --> 0:41:46.6
+based around and now
+
+0:41:48.0 --> 0:41:49.5
+after years of sort of
+
+0:41:49.5 --> 0:41:51.0
+peeling back the onions and seeing how
+
+0:41:51.0 --> 0:41:59.0
+the world works whether it be exposure to working in the markets or um just exposure to our our
+
+0:41:59.0 --> 0:42:02.8
+political system here in the united states particularly the last eight years it's uh
+
+0:42:02.8 --> 0:42:08.1
+right it's interesting that's why i'm so enthralled with bitcoin because it's uh something exciting
+
+0:42:08.1 --> 0:42:12.9
+to work on and yeah a little bit i've said this before punk rock and yeah rebellious if you will
+
+0:42:12.9 --> 0:42:21.4
+right right um i guess because i my my first foray to become came to the the eric voskell
+
+0:42:21.4 --> 0:42:26.0
+crypto economics angle i mean um the way he writes about it i think i think is very accurate
+
+0:42:26.0 --> 0:42:30.1
+it's like it's it's a tool of resistance right yeah it's dark dark market money it's black
+
+0:42:30.1 --> 0:42:37.7
+black market money yeah right and i love how um he's very uh very cut and dry about that like
+
+0:42:37.7 --> 0:42:40.9
+Bitcoin only succeeds if it's black market money.
+
+0:42:42.0 --> 0:42:44.2
+So do you ever see, how do you,
+
+0:42:44.8 --> 0:42:48.1
+if you had envisioned Bitcoin being curbed
+
+0:42:48.1 --> 0:42:49.2
+or being stopped in the future,
+
+0:42:49.3 --> 0:42:50.5
+how do you imagine that would happen
+
+0:42:50.5 --> 0:42:51.9
+or could it even happen?
+
+0:42:52.2 --> 0:42:52.5
+Yeah.
+
+0:42:53.2 --> 0:42:56.6
+Well, I mean, I've, you know,
+
+0:42:56.7 --> 0:42:58.7
+I just observed that, you know,
+
+0:42:58.9 --> 0:43:02.8
+a lot of this, a lot of the, you know,
+
+0:43:02.9 --> 0:43:04.0
+like how do people get into Bitcoin?
+
+0:43:04.2 --> 0:43:05.7
+You know, they have some kind of exchange account.
+
+0:43:05.7 --> 0:43:07.6
+there are certain on-ramps
+
+0:43:07.6 --> 0:43:09.9
+often almost exclusively KYC'd
+
+0:43:09.9 --> 0:43:11.7
+and so these are all permission
+
+0:43:11.7 --> 0:43:13.4
+transactions right there
+
+0:43:13.4 --> 0:43:14.7
+we're using Bitcoin
+
+0:43:14.7 --> 0:43:17.5
+like cryptographically I'm signing something
+
+0:43:17.5 --> 0:43:19.5
+and I'm depositing some funds at
+
+0:43:19.5 --> 0:43:21.4
+an exchange or to some business
+
+0:43:21.4 --> 0:43:23.1
+but it's all KYC'd
+
+0:43:23.1 --> 0:43:25.7
+it's a permission
+
+0:43:25.7 --> 0:43:27.0
+transaction even though
+
+0:43:27.0 --> 0:43:28.7
+the technology itself
+
+0:43:29.9 --> 0:43:31.6
+is pointless if it's
+
+0:43:31.6 --> 0:43:33.7
+a white market
+
+0:43:33.7 --> 0:43:34.1
+transaction
+
+0:43:35.8 --> 0:43:52.6
+Implicitly, because my identity is given, you know, I presume like, you know, if the state wanted to or if the regulator wanted to, that could be an illegal, you know, could be an illegal transaction.
+
+0:43:52.8 --> 0:44:00.5
+So there's like this whole world of Bitcoin, which is kind of like permissioned and a white market, and it seems to make up the bulk.
+
+0:44:00.6 --> 0:44:01.3
+Yeah, the majority.
+
+0:44:01.9 --> 0:44:03.5
+Right, of what we see today.
+
+0:44:03.5 --> 0:44:07.6
+Maybe you can prove that with just looking at exchange wallets and seeing how much they hold.
+
+0:44:08.6 --> 0:44:09.8
+That worries me as well.
+
+0:44:11.4 --> 0:44:15.8
+maybe there's some like crazy future in which Bitcoin,
+
+0:44:16.0 --> 0:44:16.4
+like all the,
+
+0:44:16.4 --> 0:44:20.9
+all the coins held on the exchange eventually maybe get locked up there and
+
+0:44:20.9 --> 0:44:24.4
+you have just like the free floating Bitcoin people that actually took their
+
+0:44:24.4 --> 0:44:24.8
+control,
+
+0:44:24.8 --> 0:44:25.7
+their private keys.
+
+0:44:25.9 --> 0:44:26.1
+And yeah,
+
+0:44:26.7 --> 0:44:29.0
+they may or may or may be like two sets of Bitcoin.
+
+0:44:29.2 --> 0:44:29.3
+Yeah.
+
+0:44:29.7 --> 0:44:29.9
+Right.
+
+0:44:31.4 --> 0:44:32.2
+I hope not.
+
+0:44:32.5 --> 0:44:33.3
+How can we,
+
+0:44:33.4 --> 0:44:35.8
+how can we prevent that from happening?
+
+0:44:36.0 --> 0:44:36.1
+How,
+
+0:44:36.1 --> 0:44:36.5
+what would you,
+
+0:44:37.0 --> 0:44:37.8
+what do you think?
+
+0:44:38.4 --> 0:44:41.3
+How do you think users should act or can you even try to,
+
+0:44:41.3 --> 0:44:46.3
+dictate how users act do you think people will just naturally coalesce to these frankly easier
+
+0:44:47.1 --> 0:44:54.1
+yeah solutions more convenient i would say yeah like it would seem it would seem like if if the
+
+0:44:54.8 --> 0:45:02.4
+so like like the utility of bitcoin today probably as as a as a as a black market money to most
+
+0:45:02.4 --> 0:45:08.0
+people is is not not very high you know a lot of it's it's like i i think i think huddling huddling
+
+0:45:08.0 --> 0:45:12.3
+For me, it's actually a speculative act.
+
+0:45:12.6 --> 0:45:16.1
+I hodl because I believe the value will increase.
+
+0:45:17.5 --> 0:45:19.2
+There's active speculation there.
+
+0:45:19.3 --> 0:45:22.3
+The future is unknowable, but if I hodl,
+
+0:45:22.4 --> 0:45:24.4
+I'm making a presumption about what the future will be.
+
+0:45:25.8 --> 0:45:28.4
+So if you like to like a speculative act.
+
+0:45:29.5 --> 0:45:33.9
+But as a medium of transfer to transfer value,
+
+0:45:34.2 --> 0:45:36.0
+we're just not quite there yet, I think.
+
+0:45:36.0 --> 0:45:42.3
+Like, you know, we're not, we don't, very few people make, you know, trade in Bitcoin.
+
+0:45:43.4 --> 0:45:50.1
+And perhaps one day, perhaps one day where that becomes, like, the utility of that is this positive.
+
+0:45:50.2 --> 0:45:57.1
+Like, I will, I'm a freelancer and you're going to pay me in Bitcoin because otherwise my freelance activity would be illegal.
+
+0:45:57.8 --> 0:46:01.1
+Or, you know, like, I would need to acquire a license very expensively.
+
+0:46:01.3 --> 0:46:05.5
+Or, you know, when we're at that point, I think the utility of Bitcoin becomes tremendous.
+
+0:46:05.5 --> 0:46:09.5
+right and then tremendous and you see what's happening today like in argentina where their
+
+0:46:09.5 --> 0:46:16.8
+their currency collapses by i think 25 against the dollar overnight and it's nuts um i checked
+
+0:46:16.8 --> 0:46:22.6
+the the bitcoin to argentinian peso chart today and it's nearing an all-time high while the bitcoin
+
+0:46:22.6 --> 0:46:31.5
+the u.s dollar pair is still 42 below its all-time high so um the utility is also relative so like
+
+0:46:31.5 --> 0:46:36.8
+bitcoin is probably or is it relative what would eric say about that the head eric probably like I just had Eric pop.
+
+0:46:37.2 --> 0:46:42.0
+no that's not that's not true like it's it's relative to altruism yeah is there more bitcoin
+
+0:46:42.0 --> 0:46:46.5
+have more utility in argentina compared to the u.s right now right because the alternatives are
+
+0:46:46.5 --> 0:46:53.7
+better here absolutely absolutely that's absolute possibility yeah exactly exactly like the competition
+
+0:46:53.7 --> 0:46:58.5
+to bitcoin is just alternative money that we could use in a in a transaction that's the other thing
+
+0:46:58.5 --> 0:47:00.3
+so there was people saying last week
+
+0:47:00.3 --> 0:47:02.5
+and I'll be frank here
+
+0:47:02.5 --> 0:47:04.4
+I've said it on this podcast and written about it a lot
+
+0:47:04.8 --> 0:47:05.5
+speculating that
+
+0:47:07.3 --> 0:47:08.5
+focusing on China and Hong Kong
+
+0:47:08.5 --> 0:47:10.1
+in particular that there was probably
+
+0:47:10.1 --> 0:47:11.7
+capital flows into Bitcoin
+
+0:47:11.7 --> 0:47:14.6
+from Chinese
+
+0:47:15.0 --> 0:47:16.8
+nationals trying to get out of their system
+
+0:47:17.5 --> 0:47:18.6
+but a couple people
+
+0:47:18.6 --> 0:47:20.6
+last week at the end of last week were saying if you look at
+
+0:47:21.3 --> 0:47:22.7
+Chinese exchanges in particular
+
+0:47:23.4 --> 0:47:24.8
+Bitcoin and Tether are trading
+
+0:47:24.8 --> 0:47:26.3
+at like a 1.5 to 2%
+
+0:47:27.2 --> 0:47:28.7
+discount, which would signal
+
+0:47:28.7 --> 0:47:30.8
+that there isn't that much demand, but then you get into
+
+0:47:30.8 --> 0:47:32.4
+the question, if it is truly dark market
+
+0:47:32.4 --> 0:47:34.9
+money, maybe they're selling and
+
+0:47:34.9 --> 0:47:36.5
+trading on WeChat or something like that.
+
+0:47:37.8 --> 0:47:38.8
+How will you ever
+
+0:47:38.8 --> 0:47:39.5
+really know?
+
+0:47:41.4 --> 0:47:42.9
+Especially if it is dark market money.
+
+0:47:43.1 --> 0:47:44.8
+The true saturation
+
+0:47:44.8 --> 0:47:46.9
+and overall use within a particular
+
+0:47:46.9 --> 0:47:48.9
+country. Yeah, because the stuff on the
+
+0:47:48.9 --> 0:47:50.2
+exchanges, that's the KYC stuff.
+
+0:47:51.2 --> 0:47:52.8
+That's why it's true. I don't know. I'm making this stuff up.
+
+0:47:53.8 --> 0:47:54.5
+Right, so
+
+0:47:54.5 --> 0:47:56.3
+I don't know
+
+0:47:56.3 --> 0:47:57.5
+but it just seems like
+
+0:47:58.9 --> 0:47:59.7
+Hong Kong
+
+0:48:00.4 --> 0:48:02.2
+maybe it's a flashpoint for something bigger
+
+0:48:02.2 --> 0:48:02.7
+who knows
+
+0:48:04.1 --> 0:48:06.0
+that's kind of how I feel about the situation right now
+
+0:48:06.0 --> 0:48:07.6
+the Hong Kong situation in particular
+
+0:48:07.6 --> 0:48:08.9
+that's pretty nuts pretty much yeah uh yeah
+
+0:48:11.3 --> 0:48:13.0
+they shut down the airport yesterday
+
+0:48:13.0 --> 0:48:14.0
+canceled every flight
+
+0:48:15.4 --> 0:48:16.8
+shut down the airport
+
+0:48:18.3 --> 0:48:20.7
+I've been following their updates
+
+0:48:20.7 --> 0:48:21.4
+on Twitter
+
+0:48:21.4 --> 0:48:24.5
+it seems like
+
+0:48:24.5 --> 0:48:27.0
+it's just an incredibly organized movement
+
+0:48:27.0 --> 0:48:29.9
+with the support from such a broad swath of population.
+
+0:48:30.1 --> 0:48:30.9
+I think that's unique.
+
+0:48:31.2 --> 0:48:32.4
+That's different from, like, say, 2014.
+
+0:48:32.7 --> 0:48:37.1
+Yeah, it was, like, 30% showed up to the marches, maybe more,
+
+0:48:37.2 --> 0:48:38.0
+which is crazy.
+
+0:48:38.6 --> 0:48:38.7
+Right.
+
+0:48:39.4 --> 0:48:44.4
+And, like, anecdotally, like, people from all ages are supportive.
+
+0:48:44.7 --> 0:48:52.3
+Like, and, yeah, so I just don't see how there's a obvious, like, solution
+
+0:48:52.3 --> 0:48:57.5
+to this um to this uh to this movement yeah uh which makes it so precarious i guess
+
+0:48:57.5 --> 0:49:06.5
+no it's i've been observing it like uh like very anxiously right yeah it's like it just makes me
+
+0:49:06.5 --> 0:49:13.0
+very anxious to see how heated it's getting and if china does push back how hard will they push
+
+0:49:13.0 --> 0:49:19.6
+back and yeah are about to see something like pretty fucked up on the global stage yeah big
+
+0:49:19.6 --> 0:49:26.7
+time yeah but turning back to bitcoin's dark market money i think it made me think about this
+
+0:49:26.7 --> 0:49:32.7
+um yeah this conversation like which makes me believe that like so i can't prove this because
+
+0:49:32.7 --> 0:49:38.6
+i'm not in china i'm not on we chatter but i do yeah i surmise that there is a lot of dark market
+
+0:49:38.6 --> 0:49:43.5
+activity with bitcoin in particular just trading it if that's it i would surmise that's happening
+
+0:49:43.5 --> 0:49:46.8
+because there was actually a Vice documentary.
+
+0:49:48.1 --> 0:49:49.5
+They actually took it down,
+
+0:49:50.5 --> 0:49:52.5
+but it was on credit card fraud.
+
+0:49:53.2 --> 0:49:53.6
+In China?
+
+0:49:53.8 --> 0:49:54.7
+No, in the U.S.
+
+0:49:54.9 --> 0:49:55.2
+Oh, okay.
+
+0:49:55.3 --> 0:49:56.8
+They followed the gang in Atlanta
+
+0:49:56.8 --> 0:49:59.3
+that figured out this credit card identity,
+
+0:49:59.7 --> 0:50:00.3
+that scheme.
+
+0:50:00.8 --> 0:50:03.2
+Bitcoin was a very integral part.
+
+0:50:03.3 --> 0:50:04.3
+They were going to Bitcoin ATMs,
+
+0:50:04.5 --> 0:50:05.4
+buying Bitcoin in cash,
+
+0:50:05.5 --> 0:50:06.6
+buying the information online,
+
+0:50:06.8 --> 0:50:10.0
+and then using it as black market money.
+
+0:50:10.1 --> 0:50:10.5
+Wow.
+
+0:50:10.7 --> 0:50:11.2
+Doing that,
+
+0:50:11.2 --> 0:50:16.9
+And that isn't reported much here in America, but criminals in America are obviously using that way.
+
+0:50:17.1 --> 0:50:21.9
+And I don't want to say the Chinese are criminals, Chinese citizens are criminals or anything, but it's illegal there.
+
+0:50:22.0 --> 0:50:25.3
+And they may be using it in a similar fashion as well.
+
+0:50:27.2 --> 0:50:29.7
+Totally imaginable. I don't know. I don't know.
+
+0:50:29.9 --> 0:50:30.6
+No, neither do I.
+
+0:50:31.2 --> 0:50:34.3
+These are all cosmic musings of two Bitcoiners.
+
+0:50:36.5 --> 0:50:39.9
+So what else are you excited for in the world of Bitcoin?
+
+0:50:43.0 --> 0:50:50.5
+Like any consumer apps or wallets or hardware that you're excited for?
+
+0:50:50.8 --> 0:50:52.1
+No, not really.
+
+0:50:53.1 --> 0:50:56.1
+That's kind of the contradiction of Bitcoin for me.
+
+0:50:56.2 --> 0:51:01.9
+Like I'm super excited about the IDEO, the protocol, you know,
+
+0:51:02.0 --> 0:51:03.5
+like the protocol implementation.
+
+0:51:04.3 --> 0:51:10.5
+I'm less excited about products because I just don't – I'm not a user.
+
+0:51:11.2 --> 0:51:12.8
+I'm not a user of these products
+
+0:51:12.8 --> 0:51:13.6
+quite frankly
+
+0:51:15.2 --> 0:51:17.1
+I don't trade in Bitcoin
+
+0:51:18.9 --> 0:51:21.1
+I don't get paid in Bitcoin
+
+0:51:21.7 --> 0:51:23.1
+so Bitcoin as a
+
+0:51:23.1 --> 0:51:24.5
+medium of transfer
+
+0:51:24.5 --> 0:51:27.0
+it's not something I use
+
+0:51:27.0 --> 0:51:27.5
+yet
+
+0:51:28.2 --> 0:51:29.8
+I'm just enthralled by the idea and I want to, I want to, like
+
+0:51:29.8 --> 0:51:31.9
+I believe in it
+
+0:51:31.9 --> 0:51:34.0
+and it's in a way obvious to me
+
+0:51:34.0 --> 0:51:36.0
+but I'm not
+
+0:51:36.0 --> 0:51:38.0
+a user day to day
+
+0:51:38.6 --> 0:51:40.0
+I think that's
+
+0:51:40.0 --> 0:51:45.1
+that's why it's hard for me to you're huddling your user that's not uh that's correct misinformation
+
+0:51:45.1 --> 0:51:51.2
+you are using it just as a savings uh tool right and no but it's something i think about a lot like
+
+0:51:51.2 --> 0:51:57.7
+what the timing of this quote-unquote industry and yeah where we are on the timeline of bitcoin
+
+0:51:57.7 --> 0:52:05.6
+inception and when it will be yeah uh or if it will be like a mass market tool and yeah when
+
+0:52:05.6 --> 0:52:11.6
+like a new internet like system will be on top of it yeah maybe very i mean obviously because we
+
+0:52:11.6 --> 0:52:16.5
+have a lot of protocol things to figure out yeah do we have a lot of protocol things to figure out
+
+0:52:16.5 --> 0:52:24.5
+could this uh be successful in perpetuity as is do you think that's a great question yeah that's
+
+0:52:24.5 --> 0:52:30.9
+a great question uh it would seem the alternatives so far haven't been that compelling that seems
+
+0:52:30.9 --> 0:52:36.4
+like that's what the market is saying it seems like the basic utility of Bitcoin hasn't changed
+
+0:52:36.4 --> 0:52:43.6
+much I guess the implementation has has evolved improved as as its usage has increased in the
+
+0:52:43.6 --> 0:52:50.2
+network and but yeah generally the the feature set seems to have been relatively constant right
+
+0:52:51.2 --> 0:52:58.6
+we have lightning now which is cool but like come back to like the daily you like who I presume
+
+0:52:58.6 --> 0:52:59.8
+very few people actually use Lightning
+
+0:52:59.8 --> 0:53:02.1
+as a transfer medium, right?
+
+0:53:02.2 --> 0:53:03.9
+There's a novelty aspect in it.
+
+0:53:05.1 --> 0:53:07.7
+Potentially, you know, like, I guess...
+
+0:53:07.7 --> 0:53:09.8
+Yeah, I guess there can be a lot of use cases
+
+0:53:09.8 --> 0:53:10.4
+for in the future,
+
+0:53:11.0 --> 0:53:14.7
+but where fees are on-chain remain,
+
+0:53:15.3 --> 0:53:16.9
+you know, okay,
+
+0:53:18.4 --> 0:53:21.3
+it seems like it's still a while out
+
+0:53:21.3 --> 0:53:25.7
+before that becomes, yeah, mainstream.
+
+0:53:25.9 --> 0:53:26.1
+Yeah.
+
+0:53:27.0 --> 0:53:33.2
+No, it's, um, no, it's, uh, it's something I think about a lot, like, is, is my screeching
+
+0:53:33.2 --> 0:53:38.1
+to this microphone even, even, uh, worth it at this point, right, because it's, it's
+
+0:53:38.1 --> 0:53:44.2
+still so nation, I mean, I think so, but, yeah, it's, uh, so I just like hearing myself
+
+0:53:44.2 --> 0:53:50.4
+talk is, uh, yeah, I take that into consideration, yeah, um, yeah, well, thank you for joining
+
+0:53:50.4 --> 0:53:51.4
+me on this Monday afternoon.
+
+0:53:52.2 --> 0:53:53.2
+My pleasure, Marty.
+
+0:53:53.3 --> 0:53:54.0
+It's great to meet you.
+
+0:53:54.2 --> 0:53:57.7
+And I know you've been doing this for a lot of years,
+
+0:53:57.7 --> 0:53:59.6
+and you've been putting a lot of content out there.
+
+0:53:59.7 --> 0:54:01.2
+So that's awesome.
+
+0:54:01.4 --> 0:54:02.2
+Big thanks to you.
+
+0:54:02.2 --> 0:54:02.7
+Thanks for having me.
+
+0:54:02.9 --> 0:54:04.4
+Well, thanks for doing what you're doing.
+
+0:54:04.5 --> 0:54:08.4
+Thanks for putting out my random meandering line of questioning here.
+
+0:54:08.4 --> 0:54:11.7
+I feel like it was a lot of splattering of questions there.
+
+0:54:12.2 --> 0:54:12.7
+They're awesome.
+
+0:54:12.7 --> 0:54:17.2
+That's because your background is seriously crazy and diverse.
+
+0:54:17.6 --> 0:54:20.6
+And you're Bitcoin from Libitcoin to Bitcoin Core.
+
+0:54:22.3 --> 0:54:25.4
+is not a common journey,
+
+0:54:25.4 --> 0:54:26.0
+I would say,
+
+0:54:26.0 --> 0:54:26.9
+for most people I've talked to
+
+0:54:26.9 --> 0:54:27.8
+on this podcast, at least.
+
+0:54:28.3 --> 0:54:29.3
+I think you're like the first.
+
+0:54:29.9 --> 0:54:30.5
+Libby Quinn,
+
+0:54:31.5 --> 0:54:33.0
+did you contribute to the protocol too,
+
+0:54:33.1 --> 0:54:33.7
+or did you just?
+
+0:54:34.0 --> 0:54:35.6
+I wrote a lot of documentation.
+
+0:54:36.1 --> 0:54:36.8
+And I did,
+
+0:54:38.6 --> 0:54:40.9
+I went to a couple of meetups with Eric
+
+0:54:40.9 --> 0:54:42.8
+to do like Libby Quinn training
+
+0:54:42.8 --> 0:54:43.5
+for developers.
+
+0:54:43.8 --> 0:54:44.5
+Yeah, so you're right.
+
+0:54:44.6 --> 0:54:44.7
+Yeah.
+
+0:54:45.4 --> 0:54:46.5
+First Libby Quinn.
+
+0:54:46.8 --> 0:54:46.9
+Yeah.
+
+0:54:47.3 --> 0:54:48.1
+Have you had him on the show?
+
+0:54:48.4 --> 0:54:49.8
+I have not, but we're talking.
+
+0:54:49.8 --> 0:54:52.2
+it's actually going to be in the city at the end of the month
+
+0:54:52.2 --> 0:54:53.4
+I believe or soon
+
+0:54:53.4 --> 0:54:54.7
+and we're going to try to make it happen
+
+0:54:55.5 --> 0:54:56.4
+Eric if you're listening
+
+0:54:57.0 --> 0:54:57.7
+let's make it happen
+
+0:55:00.3 --> 0:55:01.5
+James thank you for your time
+
+0:55:02.0 --> 0:55:02.6
+cheers Marty
+
+0:55:02.6 --> 0:55:05.3
+you weren't I'm going to stop bothering you.
+
+0:55:07.8 --> 0:55:09.0
+keep doing what you're doing man
+
+0:55:10.1 --> 0:55:10.9
+peace and love
+
+0:55:11.3 --> 0:55:11.8
+bye guys
