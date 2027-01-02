@@ -1,0 +1,2390 @@
+0:00:00.0 --> 0:00:04.4
+Well hey there freaks, it's your boy Marty Bent here to introduce this week's episode
+
+0:00:04.4 --> 0:00:05.6
+of Tales from the Crypt.
+
+0:00:06.0 --> 0:00:12.5
+I had the pleasure of sitting down with Matt Alborg, the creator of UsefulTulips.org, a
+
+0:00:12.5 --> 0:00:18.0
+data scientist and somebody who's been doing some incredible work diving into P2P exchange
+
+0:00:18.0 --> 0:00:19.4
+data across the world.
+
+0:00:19.6 --> 0:00:23.7
+Matt's got some incredible stories in this episode of how people are using Bitcoin around
+
+0:00:23.7 --> 0:00:24.2
+the world.
+
+0:00:24.4 --> 0:00:26.6
+There's some very unique use cases going on.
+
+0:00:26.7 --> 0:00:28.3
+People are actually using this.
+
+0:00:28.3 --> 0:00:38.7
+People are skirting sanctions or getting around expensive remittance systems and actually using Bitcoin, as you'll find out.
+
+0:00:39.2 --> 0:00:52.0
+It is not the only rail being used or the main rail, but it is a rail and it is being used creatively around the world by people who need to move money and may not even need to save it.
+
+0:00:52.4 --> 0:00:56.0
+This week's episode of Tales from the Crypt is brought to you by the Cash App.
+
+0:00:56.0 --> 0:01:05.9
+As you know now, Cash App is the simplest way to send and save money, and now it's the simplest way to try to grow your money.
+
+0:01:06.0 --> 0:01:07.3
+Introducing Cash App Investing.
+
+0:01:07.3 --> 0:01:08.5
+You freaks already know all about this.
+
+0:01:08.6 --> 0:01:10.2
+We're stacking slivers of shares now.
+
+0:01:10.9 --> 0:01:19.7
+Unlike investing tools that only let you buy entire shares of stocks, Cash App lets you instantly invest as little or as much as you want.
+
+0:01:19.7 --> 0:01:26.3
+That way, when your favorite company's stock is just a little bit too expensive, you can still own a piece with as little as $1.
+
+0:01:26.8 --> 0:01:32.7
+Because Cash App is directly connected to your bank account, there are no four- to five-day waiting periods for inbound transfers.
+
+0:01:32.9 --> 0:01:34.5
+So you can start investing today.
+
+0:01:35.1 --> 0:01:41.3
+Brokerage services are provided by Cash App Investing, a subsidiary of Square, and member SIPC.
+
+0:01:41.9 --> 0:01:45.1
+And as always, we're going to use the code STACKINGSATS when we download.
+
+0:01:45.1 --> 0:01:49.4
+If you freaks are listening to this podcast and you not download the cash app yet, number
+
+0:01:49.4 --> 0:01:50.2
+one, what are you waiting for?
+
+0:01:50.3 --> 0:01:54.8
+Number two, when you do download it, uh, use the code stacking sats, uh, because you're
+
+0:01:54.8 --> 0:01:55.5
+going to get $10.
+
+0:01:55.7 --> 0:02:03.0
+Then cash app is going to be so kind to give $10 to owls lacrosse, a charity very near
+
+0:02:03.0 --> 0:02:04.0
+and dear to our hearts.
+
+0:02:04.4 --> 0:02:10.5
+They're not, uh, not to be confused with owls lacrosse, some scumbag who's trying to riff
+
+0:02:10.5 --> 0:02:12.4
+off the coattails of owls lacrosse.
+
+0:02:12.4 --> 0:02:18.3
+All right, so download the Cash App from the App Store or the Google Play Store today and use the code StackingSats.
+
+0:02:18.8 --> 0:02:21.4
+This episode is also brought to you by our friends at Casa.
+
+0:02:21.9 --> 0:02:24.4
+What keeps you up at night with your personal OPSEC?
+
+0:02:25.2 --> 0:02:27.9
+Have you gotten set up with your multi-sig yet?
+
+0:02:28.0 --> 0:02:29.6
+Our friends at Casa are working on this.
+
+0:02:29.6 --> 0:02:33.2
+They've drummed up one of the smartest and most secure ways to hoddle your Bitcoin.
+
+0:02:33.4 --> 0:02:38.3
+They're really trying to help bring peace of mind to your hoddling situation, right?
+
+0:02:38.4 --> 0:02:39.1
+There's no KYC.
+
+0:02:39.2 --> 0:02:41.4
+There's no altcoins, no percentage fees on your Bitcoin.
+
+0:02:41.4 --> 0:02:46.4
+and no one's standing between you and your keys uh it's a bitcoin first company cost is focused
+
+0:02:46.4 --> 0:02:51.6
+on bitcoin and lightning only and on security only all right they're really worried about
+
+0:02:51.6 --> 0:02:56.1
+sovereign recovery too because you always control your keys you can never be denied access to your
+
+0:02:56.1 --> 0:03:00.5
+bitcoin and access to your funds can never be frozen even if casa were to go out of business
+
+0:03:00.5 --> 0:03:05.3
+they've been working on this they include sovereign recovery plans uh during setup you
+
+0:03:05.3 --> 0:03:10.7
+even practice accessing your funds outside of casa's app in case of emergencies all right they
+
+0:03:10.7 --> 0:03:17.3
+thought about all this hard stuff they want to help you help yourself so use the code tftc to
+
+0:03:17.3 --> 0:03:23.1
+get up to 250 off your cost of membership hit them up directly at membership at team.casa for
+
+0:03:23.1 --> 0:03:27.3
+free demo so you can put them to the test for your hardest questions have them walk you through
+
+0:03:27.3 --> 0:03:32.2
+their process and all that good stuff and on top of this they have membership packages depending on
+
+0:03:32.2 --> 0:03:37.2
+how much bitcoin you're looking to secure with them and the multi-six setup so go check them
+
+0:03:37.2 --> 0:03:43.9
+out today at keys.casa slash keymaster or again email them at membership at team.casa and use
+
+0:03:43.9 --> 0:03:50.5
+that code tftc to get up to 250 dollars off freaks i really enjoyed sitting down with matt again he's
+
+0:03:50.5 --> 0:03:54.5
+been working on some things that i've been fascinated about this year in particular
+
+0:03:54.5 --> 0:04:01.8
+he hit the scene in february uh came out of nowhere dropped some incredible uh details about
+
+0:04:01.8 --> 0:04:08.7
+how people are using bitcoin in the developing world and in october he grew on that added paxful
+
+0:04:09.5 --> 0:04:15.9
+data to his data set and came out with a website and then last week he made the world aware of how
+
+0:04:15.9 --> 0:04:23.2
+people are using bitcoin as a remittance system with gift cards in nigeria fascinating conversation
+
+0:04:23.2 --> 0:04:28.4
+a fascinating man working on fascinating stuff to make bitcoin better all right so i hope you
+
+0:04:28.4 --> 0:04:45.4
+freaks enjoy love y'all okay what is up freaks welcome back to tales from the crypt it's your
+
+0:04:45.4 --> 0:04:51.0
+boy marty bent here sitting down on a snowy night with somebody i'm very very excited to talk about
+
+0:04:51.0 --> 0:04:56.7
+this gentleman has been putting together uh some incredible incredible data sets and stories
+
+0:04:56.7 --> 0:05:01.3
+with how bitcoin is actually being used in the third world specifically dissecting
+
+0:05:01.3 --> 0:05:09.4
+peer-to-peer bitcoin exchange data being local bitcoins and paxful my first he first hopped
+
+0:05:09.4 --> 0:05:15.7
+onto my scene in february when he wrote about a usage per online economic person metric that he
+
+0:05:15.7 --> 0:05:20.9
+created and how bitcoin was actually being adopted in places like venezuela and has since come out
+
+0:05:20.9 --> 0:05:25.0
+with a bunch more stuff that we're going to dive in tonight i want to introduce you freaks to matt
+
+0:05:27.3 --> 0:05:30.8
+Alborg, founder of UsefulTulips.org and data scientist. What's up, dude?
+
+0:05:31.3 --> 0:05:32.6
+Hey, great to be here. Thanks.
+
+0:05:32.9 --> 0:05:37.2
+Dude, thank you for all you've been doing. We're going to dive into a lot here. We've been doing
+
+0:05:37.6 --> 0:05:43.0
+a lot of talking pre-interview, but I think it's important to start, as is always the case here
+
+0:05:43.0 --> 0:05:46.6
+at Tales from the Crypt. How did you get into Bitcoin? How did you get into data science?
+
+0:05:47.1 --> 0:05:48.6
+What's a little bit of your background story here?
+
+0:05:49.2 --> 0:05:49.4
+Sure.
+
+0:05:50.6 --> 0:05:53.8
+Yeah, I got into Bitcoin in late 2013.
+
+0:05:55.9 --> 0:05:59.1
+I saw it in the headlines as the price was going up.
+
+0:05:59.4 --> 0:06:04.4
+I bought my first Bitcoin, I think, for right around $1,000.
+
+0:06:04.9 --> 0:06:08.8
+And two days later, it lost 50% of its value.
+
+0:06:09.2 --> 0:06:10.8
+So that was my baptism.
+
+0:06:11.3 --> 0:06:15.1
+I think it's important to preface how you got into Bitcoin, what you were doing at the time.
+
+0:06:15.9 --> 0:06:16.1
+Yeah.
+
+0:06:16.1 --> 0:06:36.7
+Yeah. So at that time, I was in the Navy. I was a trained cryptologic linguist. The Navy taught me how to speak Chinese and read Chinese. And so while I was going through school there, yeah, like I said, I happened to catch wind of Bitcoin and it kind of fit a lot of my personality traits.
+
+0:06:37.4 --> 0:06:57.7
+You know, I have kind of a libertarian lean. I love technology. I love the efficiency of programmable money. And so I also like gambling. And I think a lot of people, if they admit to themselves, a lot of the reason they're in Bitcoin is they love the roller coaster ride. So I think that's a part of me as well.
+
+0:06:57.7 --> 0:07:01.3
+So it's certainly a fun rollercoaster ride if you've been through it.
+
+0:07:02.0 --> 0:07:03.3
+We're a little bit of a lull here.
+
+0:07:04.0 --> 0:07:05.2
+A little bit of turbulence.
+
+0:07:05.4 --> 0:07:06.1
+Yeah, a little bit.
+
+0:07:08.8 --> 0:07:16.4
+So how did you come to, so again, it's about the data that you've brought to light.
+
+0:07:16.6 --> 0:07:19.0
+And we'll start with your first piece that was written in February.
+
+0:07:20.5 --> 0:07:26.7
+Why did you, or before we even jump into that piece in particular, why did you want to attack these data projects?
+
+0:07:28.0 --> 0:07:33.0
+And what drove you towards diving into LocalBitcoins and Paxful?
+
+0:07:33.9 --> 0:07:43.6
+Yeah, so I think LocalBitcoins and Paxful show a lot of how Bitcoin is actually being used in the real world.
+
+0:07:44.9 --> 0:07:53.0
+In the West, it's very easy to get caught up in a lot of the retail investment and all the hype and things of that nature.
+
+0:07:54.1 --> 0:08:05.0
+but I found that the type of data that LocalBitcoins and Paxful provides is that they show volumes in different currencies around the world
+
+0:08:05.0 --> 0:08:15.3
+and the first time that I really, it caught my interest was I noticed that in 2014 and 15, you know, where there was really not much to talk about
+
+0:08:15.3 --> 0:08:18.7
+in terms of the price or developments,
+
+0:08:20.0 --> 0:08:23.9
+there was definitely an uptick in local Bitcoin's volume during that time.
+
+0:08:23.9 --> 0:08:25.4
+And I found that very interesting.
+
+0:08:25.4 --> 0:08:31.7
+And I thought that it's a lot of the promises that Bitcoin people put forward,
+
+0:08:31.7 --> 0:08:37.5
+they relate to banking the unbanked and things of that nature.
+
+0:08:37.7 --> 0:08:41.0
+And I think that the data on these peer-to-peer exchanges
+
+0:08:42.7 --> 0:08:45.3
+definitely can start to tell you some of that story
+
+0:08:45.3 --> 0:08:48.6
+and whether or not it's actually being useful to people.
+
+0:08:49.2 --> 0:08:52.1
+Yeah, and so that's what I was fascinated
+
+0:08:52.1 --> 0:08:54.7
+was by how much you could glean from this data
+
+0:08:54.7 --> 0:08:59.1
+and particularly with the first metric that you created.
+
+0:08:59.3 --> 0:09:02.4
+So how did you attack this from a data project perspective?
+
+0:09:02.4 --> 0:09:04.6
+What were you looking at for the...
+
+0:09:05.2 --> 0:09:07.3
+uh, for the, uh, So you're taking all this exchange data
+
+0:09:07.3 --> 0:09:08.6
+into consideration of volume data.
+
+0:09:08.6 --> 0:09:10.5
+You're converting it into U.S. dollar volume
+
+0:09:10.5 --> 0:09:17.6
+And then on top of that, you're taking the access to Internet within each given country into consideration as well, correct?
+
+0:09:17.9 --> 0:09:25.0
+Yeah. So the way that Coindance lays out the volumes is it breaks it down by fiat value and various currencies.
+
+0:09:25.0 --> 0:09:30.9
+And I knew that wasn't the best way to look at it because there's a lot of countries that have very small populations.
+
+0:09:31.2 --> 0:09:34.2
+There's different standards of living in those countries.
+
+0:09:34.8 --> 0:09:37.0
+Like you said, different levels of Internet penetration.
+
+0:09:37.0 --> 0:09:47.1
+And so if Venezuela, for example, has like a million dollar a week, what does that really mean in the context of those other variables?
+
+0:09:47.5 --> 0:09:53.1
+And so coming up with that metric, it was kind of like a piece by piece thing.
+
+0:09:53.1 --> 0:10:00.8
+I thought, well, first we should we should take it and look at it, look at the population of these given countries.
+
+0:10:01.5 --> 0:10:11.3
+And then I thought, well, a dollar in the United States is worth a different amount than a dollar in Venezuela, so we should take that into account.
+
+0:10:11.5 --> 0:10:21.4
+And then also, you know, many of these countries where we're seeing this massive uptick in usage, they have like a smaller proportion of people online.
+
+0:10:21.4 --> 0:10:28.3
+And so, yeah, it was kind of just a one thing at a time I thought would make a better metric.
+
+0:10:28.3 --> 0:10:30.2
+And that's kind of what I ended up at.
+
+0:10:30.2 --> 0:10:43.9
+And it was really amazing when I first, I plugged it all in and I saw in my article in February, there's a map where it's kind of this heat map where certain countries are like really red.
+
+0:10:44.1 --> 0:10:52.1
+And first time I saw that, it just, it really validated a lot of the things that I was trying to go for or trying to show.
+
+0:10:52.3 --> 0:10:54.5
+And it was like a big Eureka moment for me.
+
+0:10:54.5 --> 0:11:01.8
+Yeah. And so the data outside of local Bitcoins and PAX, what were we getting that from? Like the internet penetration and the.
+
+0:11:02.0 --> 0:11:18.8
+Okay. So the internet penetration, I got that from, oh, I honestly can't remember anymore. It is some standardized, I think maybe by the UN or something like that. And they do these surveys like once every five years.
+
+0:11:18.8 --> 0:11:24.3
+So it's not perfectly accurate, which a lot of the time causes a problem.
+
+0:11:24.5 --> 0:11:30.9
+But and then in terms of the I also used GDP per capita.
+
+0:11:31.1 --> 0:11:34.4
+I think that was from the CIA fact book, world fact book.
+
+0:11:35.3 --> 0:11:39.7
+And then another index I used was measures of economic freedom.
+
+0:11:39.8 --> 0:11:45.7
+And that was done by the Heritage Foundation, which is like a libertarian think tank here in the U.S.
+
+0:11:45.7 --> 0:11:47.5
+or Canada. I can't I don't know which.
+
+0:11:47.5 --> 0:11:52.1
+Yeah. And so you described the heat map, but what does this heat map show?
+
+0:11:53.5 --> 0:11:57.5
+You were surprised by the colors, but what do these colors represent on the ground?
+
+0:11:57.7 --> 0:12:11.4
+Yeah, it showed that at least in terms of local bitcoins, over the last progression of the last five years, usage on this platform, it started in the more developed Western economies.
+
+0:12:11.4 --> 0:12:17.1
+economies and it transitioned to these less developed economies.
+
+0:12:17.8 --> 0:12:24.7
+And as of this year or as of the end of last year, when I published a report, the top countries
+
+0:12:24.7 --> 0:12:31.2
+are Venezuela, Nigeria, Kenya, Russia, and these countries all have particular sets of
+
+0:12:31.2 --> 0:12:34.1
+issues that they have in common that they're facing.
+
+0:12:34.1 --> 0:12:43.5
+Yeah. And on top of that, coincidentally, last year, around this time, when uh bitcoin was arguably Bitcoin was at the low point of this.
+
+0:12:43.6 --> 0:12:44.1
+Yeah, it was about $3,500.
+
+0:12:44.6 --> 0:12:53.1
+Yeah. The 23 countries on local Bitcoins, or 23 of the smaller countries on local Bitcoins, had their best quarter ever.
+
+0:12:53.4 --> 0:13:01.3
+Right. And that, again, it shows that in the West, a lot of people don't know what people are using this for.
+
+0:13:01.5 --> 0:13:03.9
+They even question whether or not it has a use.
+
+0:13:04.1 --> 0:13:15.2
+And this fact, the fact that, you know, a couple dozen countries in one of Bitcoin's worst quarter in many years, a couple dozen countries had their best volume quarters ever.
+
+0:13:15.4 --> 0:13:18.8
+And that shows that there's something more going on than just speculation.
+
+0:13:19.2 --> 0:13:22.9
+Yes. And well, where do we go from here?
+
+0:13:23.1 --> 0:13:29.0
+So which I'm right now in my mind, I'm thinking about just going chronologically through your pieces.
+
+0:13:29.0 --> 0:13:35.1
+The second one being when you announced the launch of theusebletulips.org and the addition of Paxful data.
+
+0:13:35.3 --> 0:13:40.7
+But speaking of how people are using Bitcoin, I think we have to skip to your most recent, which was launched last week.
+
+0:13:40.8 --> 0:13:58.0
+And you described sort of the remittance flow that exists between Nigerian expats living here in America using gift cards that they buy in local bodegas or 7-Elevens that they then send back to their family in Nigeria, who then exchanges it for Bitcoin or other.
+
+0:13:59.0 --> 0:14:02.3
+Or they eventually end up with local Nigerian currency.
+
+0:14:02.5 --> 0:14:02.7
+Yes.
+
+0:14:02.8 --> 0:14:03.8
+That's the end result.
+
+0:14:04.0 --> 0:14:04.2
+Yes.
+
+0:14:04.3 --> 0:14:05.6
+Don't, I'm not here to explain this.
+
+0:14:05.7 --> 0:14:07.3
+You wrote the piece, you've done all the research.
+
+0:14:07.5 --> 0:14:08.6
+So explain the workflow.
+
+0:14:08.7 --> 0:14:09.3
+What's going on here?
+
+0:14:09.7 --> 0:14:10.1
+Yeah.
+
+0:14:10.4 --> 0:14:18.3
+So, um, basically I, I went into Paxful, uh, the, the Paxful data set with an open mind,
+
+0:14:18.3 --> 0:14:23.7
+but with the idea that, uh, I had heard through the grapevine of the people that I interview.
+
+0:14:24.0 --> 0:14:28.6
+Um, I do reach out to a lot of these, uh, traders on these platforms as well.
+
+0:14:29.0 --> 0:14:33.2
+Uh, they, they publish their phone number oftentimes in their advertisement.
+
+0:14:33.4 --> 0:14:36.3
+They'll, um, they'll say, Hey, these are the terms of my trade.
+
+0:14:36.3 --> 0:14:39.9
+And if you have any other questions, call my phone number here and we'll sort it out.
+
+0:14:40.0 --> 0:14:44.5
+And so I kind of use that to reach out to these people and figure out what's going on
+
+0:14:44.5 --> 0:14:44.8
+there.
+
+0:14:45.0 --> 0:14:47.6
+What's it like cold call calling a Paxil trader?
+
+0:14:47.9 --> 0:14:56.7
+Uh, it's, it's very interesting, uh, because these guys have their scam radar up when they're
+
+0:14:56.7 --> 0:14:58.2
+trading on these peer to peer exchanges.
+
+0:14:58.6 --> 0:15:07.3
+And it's packs full local Bitcoins, all of them, the way that the model of these peer-to-peer exchanges, there is an increased amount of risk.
+
+0:15:07.7 --> 0:15:14.5
+You are, there are a lot of scammers or things like that that kind of float on these platforms because it's less regulated.
+
+0:15:15.5 --> 0:15:25.8
+And so their radar is up, their guard is up, and then this random guy says, hey, I want to ask you something, what are you doing with that Bitcoin or what are your customers doing with Bitcoin?
+
+0:15:25.8 --> 0:15:29.3
+And so, yeah, it was tough, especially to start with.
+
+0:15:29.7 --> 0:15:34.0
+But once I published my first article, I had something to refer to.
+
+0:15:34.1 --> 0:15:36.3
+I said, hey, this is me. Go read my article.
+
+0:15:36.5 --> 0:15:39.5
+You'll understand. You'll get context as to what I'm doing.
+
+0:15:40.5 --> 0:15:42.7
+Some of the they're really interesting characters.
+
+0:15:42.9 --> 0:15:51.2
+Some of them are understand the ideology of Bitcoin, which is beautiful in a sense, because they are kind of sovereign individuals.
+
+0:15:51.5 --> 0:15:55.4
+So how many different traders from different countries have you talked to?
+
+0:15:55.8 --> 0:16:00.2
+I would say at this point, at least three to four dozen.
+
+0:16:01.2 --> 0:16:05.7
+Now, that's, I would say maybe half of those were directly from the phone numbers.
+
+0:16:05.7 --> 0:16:09.4
+And then the other half are kind of once I meet one, they refer me to another.
+
+0:16:09.6 --> 0:16:14.1
+Or once I write these articles, they reach out to me and they say,
+
+0:16:14.2 --> 0:16:17.9
+hey, you got these things right in your article and you got these things wrong in your article.
+
+0:16:18.2 --> 0:16:18.8
+And so, yeah.
+
+0:16:19.0 --> 0:16:19.8
+That's pretty sweet.
+
+0:16:20.1 --> 0:16:23.4
+So 13 or one to two dozen countries represented?
+
+0:16:24.0 --> 0:16:25.2
+I would say so, yeah.
+
+0:16:25.5 --> 0:16:25.6
+Yeah.
+
+0:16:25.8 --> 0:16:30.3
+the countries that I really care about are probably a dozen of them that are the most
+
+0:16:30.3 --> 0:16:35.6
+interesting to me. And so that's kind of the ones that I really go after. Yeah. Okay. So let's hone
+
+0:16:35.6 --> 0:16:42.1
+in on Nigeria's use case. Okay. What is, they're using it as remittance tool, uh, pairing it with
+
+0:16:42.1 --> 0:16:49.4
+gift cards bought here in America. Yeah. So even, even now it is a bit of an enigma to me. There's
+
+0:16:49.4 --> 0:16:55.3
+a lot that's hard to understand. Um, and it really comes from my very narrow perspective
+
+0:16:55.3 --> 0:17:00.7
+growing up here in the States. I have full documentation. I have, uh, I have, I'm fully
+
+0:17:00.7 --> 0:17:08.6
+banked, um, where a lot of these people who are using packs full, um, they are less banked or they
+
+0:17:08.6 --> 0:17:15.5
+don't have the required documents. Um, and so it's really hard to wrap your mind around why they
+
+0:17:15.5 --> 0:17:22.8
+would go through this complicated effort to remit back home. Um, so yeah, it's, it's, uh, tough.
+
+0:17:23.3 --> 0:17:30.5
+Yeah, and so how does Bitcoin fit into their solution to this problem?
+
+0:17:31.1 --> 0:17:41.0
+Yeah, so what I discovered is that, as I wrote in my article, a lot of these gift cards, a lot of the advertisements.
+
+0:17:42.1 --> 0:17:46.3
+So on Paxful, you have people bringing cards to Paxful to sell.
+
+0:17:46.3 --> 0:17:50.4
+And then you also have another class of trader that is the people who are buying the cards.
+
+0:17:50.4 --> 0:18:02.4
+When you go on to Paxful, you'll see that these people who are offering to buy these cards, and they buy a lot of cards, we can get to that later, but they require that the cards are of a certain type.
+
+0:18:02.6 --> 0:18:08.7
+If it's an Amazon card, oftentimes they'll want a physical gift card versus a digital e-code.
+
+0:18:09.2 --> 0:18:12.5
+They'll want the card paired with a receipt.
+
+0:18:12.5 --> 0:18:16.8
+They'll want the card purchased in the last 24 hours, et cetera, et cetera.
+
+0:18:17.3 --> 0:18:23.8
+And so basically, I came to the conclusion that a lot of the cards being sold on Paxful are coming in at a substantial discount.
+
+0:18:24.4 --> 0:18:26.4
+And that really intrigued me.
+
+0:18:26.5 --> 0:18:39.7
+And when I opened up an account on Paxful and I started trading myself, I found out that a lot of these people who were possessing these cards, a lot of the people who were selling them to me, I was purchasing the cards.
+
+0:18:39.7 --> 0:18:46.9
+they their ips were from nigeria and west africa and they were coming to paxful with pictures of
+
+0:18:46.9 --> 0:18:53.0
+gift cards like the back of a gift card uh and the receipt said that that card was purchased in
+
+0:18:53.0 --> 0:19:00.2
+the u.s like you know five six hours ago which i thought was crazy um what i ended what ended up
+
+0:19:01.3 --> 0:19:08.9
+what i ended up finding was that immigrants in the united states uh they will purchase gift cards
+
+0:19:08.9 --> 0:19:11.7
+at their local convenience store.
+
+0:19:12.3 --> 0:19:14.9
+They will then take a picture of those gift cards.
+
+0:19:15.1 --> 0:19:17.8
+They'll send them to their counterparties back in Nigeria.
+
+0:19:18.1 --> 0:19:19.3
+It could be a friend or family
+
+0:19:19.3 --> 0:19:24.3
+or somebody who is actually kind of an informal money broker type person.
+
+0:19:24.9 --> 0:19:27.1
+And then those people in Nigeria are the ones
+
+0:19:27.1 --> 0:19:28.9
+who are uploading the pictures to Paxful.
+
+0:19:29.7 --> 0:19:33.3
+Once they sell the gift card to a person like me,
+
+0:19:34.6 --> 0:19:38.7
+I could use the gift cards on Amazon personally or whatever,
+
+0:19:38.9 --> 0:19:42.4
+Once they sell that gift card to me, I give them Bitcoin for the gift card.
+
+0:19:42.6 --> 0:19:49.1
+And then they turn around and they enter into a second trade immediately where they sell that Bitcoin that they just earned from me.
+
+0:19:49.3 --> 0:19:53.4
+And they trade that Bitcoin for their local currency, Nigeria, Nara's.
+
+0:19:54.1 --> 0:19:54.3
+Yeah.
+
+0:19:54.8 --> 0:19:57.5
+So it's fascinating, right?
+
+0:19:57.6 --> 0:20:06.1
+Because it's just easier for them to do it in this way than to go through the traditional banking system.
+
+0:20:06.4 --> 0:20:07.2
+Why is that?
+
+0:20:07.2 --> 0:20:22.8
+So it is easier in some ways and it's not not easier in other ways. And and so what I found is that I looked at the on my website, I have this metric for Nigerian Nara's percentage from spot price.
+
+0:20:22.8 --> 0:20:39.2
+That is, how much do Bitcoins trade against the U.S. dollar in that particular market compared to the global spot price on regulated exchanges like Coinbase, Bitstamp, etc.?
+
+0:20:39.2 --> 0:20:54.8
+I found that in a lot of 2017 and early 18, Nigerian Nara to Bitcoin trades, Bitcoin was trading at like 30, 40 percent premium during a lot of that time.
+
+0:20:54.8 --> 0:21:10.5
+And so people were able to sell gift cards at a substantial discount and still achieve more NARAs delivered to their family than any other remittance method possible at that time.
+
+0:21:10.9 --> 0:21:23.4
+Yeah, so it sort of ebbs and flows, and you go into this in the paper, where it may make sense to use this remittance flow with gift cards and Bitcoin as opposed to something like Western Union.
+
+0:21:23.4 --> 0:21:23.8
+Right.
+
+0:21:24.8 --> 0:21:30.8
+for for smaller transactions right and the thing about it is is is with western union because it's
+
+0:21:30.8 --> 0:21:37.3
+a brick and mortar establishment it has to abide by the laws and regulations of the countries that
+
+0:21:37.3 --> 0:21:42.4
+it operates in and so if you're a western union in nigeria the exchange rate that you have to
+
+0:21:42.4 --> 0:21:49.1
+honor is the exchange rate that the government forces you to honor and so back during that time
+
+0:21:49.1 --> 0:21:57.2
+2016, 17, 18, the Nigerian Central Bank forced Western Union to honor basically a fake exchange
+
+0:21:57.2 --> 0:22:04.5
+rate. And it was not competitive at all with the black market rate there. And so if you're using
+
+0:22:04.5 --> 0:22:08.8
+Western Union, you have to go through the official exchange rate. But if you're using gift cards and
+
+0:22:08.8 --> 0:22:14.2
+Bitcoin, you can go through and redeem your Bitcoin for the black market rate, which is much
+
+0:22:14.2 --> 0:22:20.3
+more favorable yeah and so i think this is a good point to dive into the gift cards like what gift
+
+0:22:20.3 --> 0:22:25.7
+cards are they using why are they being used as currency and like they're trading at a discount
+
+0:22:25.7 --> 0:22:30.4
+because of risk right custodian risk and stuff like that uh counterparty risk i would say
+
+0:22:30.4 --> 0:22:35.0
+counterparty risk yes um yeah i'm sorry could you repeat the question just one more time
+
+0:22:35.0 --> 0:22:40.4
+so what like what are the range of types of gift cards that are being used why would someone use
+
+0:22:40.4 --> 0:22:51.9
+one gift card over another um and um uh how are they being used as money yes so the types of cards
+
+0:22:51.9 --> 0:22:56.2
+that demand the best price on the platform it's it's governed by the people who are buying the
+
+0:22:56.2 --> 0:23:06.1
+cards um and uh the people who are buying the cards uh more generally or majorly uh fall into
+
+0:23:06.1 --> 0:23:13.2
+a class of people known as drop shippers, which is these are professional traders who
+
+0:23:13.2 --> 0:23:20.5
+run small e-commerce websites, either in the US or abroad, and they will sell a product
+
+0:23:20.5 --> 0:23:30.4
+on their website, and they will ship directly from a particular company directly to the
+
+0:23:30.4 --> 0:23:38.6
+customer. And so whatever products, um, are, uh, whatever items you can buy with the card that
+
+0:23:39.4 --> 0:23:45.7
+definitely determines, uh, uh, what the price of card you can, how much money you can get for
+
+0:23:45.7 --> 0:23:52.6
+a particular card. Um, and so, uh, according to the, the data, as I laid it out, like some of
+
+0:23:52.6 --> 0:23:59.3
+the top cards are like Amazon gift cards, uh, Google play gift cards, steam wallet gift cards,
+
+0:23:59.3 --> 0:24:04.3
+but also some really interesting ones like sephora gift cards i saw that that was like
+
+0:24:04.3 --> 0:24:09.6
+it blew my mind the makeup company yeah it's like a makeup company but when you learn about these
+
+0:24:09.6 --> 0:24:15.8
+drop shippers and like how they operate their business sephora is like this branded item that
+
+0:24:15.8 --> 0:24:22.4
+a lot of people around the world they love the status of having a sephora cosmetics they're small
+
+0:24:22.4 --> 0:24:29.4
+items. Uh, you can buy like, you know, small pieces of makeup for 20, $30 and you can ship
+
+0:24:29.4 --> 0:24:35.9
+them there. You can ship them across the world and, um, it doesn't cost that much. So once you
+
+0:24:35.9 --> 0:24:39.7
+kind of learn about the other side of the trade, you, you realize that, okay, that actually makes
+
+0:24:39.7 --> 0:24:46.5
+total sense. Yeah. Yeah. And these drop shippers are essentially trying to, uh, create supply
+
+0:24:46.5 --> 0:24:52.9
+chains and other parts of the world. Yeah. So they will, um, they will set up these like really
+
+0:24:52.9 --> 0:25:01.0
+complicated logistics networks. And oftentimes this more or less, um, runs potentially in
+
+0:25:01.0 --> 0:25:05.9
+violation of the terms of service of the gift cards that they're working with. Uh, like for
+
+0:25:05.9 --> 0:25:11.1
+example, Amazon gift cards, I think Amazon probably has like a love hate relationship with these
+
+0:25:11.1 --> 0:25:16.5
+dropshippers because on the one hand they're increasing sales, but on the other, um, they're,
+
+0:25:16.5 --> 0:25:23.3
+are a lot of kind of, um, problems related with drop shipping that can affect, um, the
+
+0:25:23.9 --> 0:25:29.2
+returnability of the item and, and, uh, the quality assurance and things can go wrong if
+
+0:25:29.2 --> 0:25:33.7
+it, if the, if a particular item is changing hands like three or four times in the course
+
+0:25:33.7 --> 0:25:35.7
+of its transit to the final customer.
+
+0:25:36.0 --> 0:25:37.4
+So, um, yeah.
+
+0:25:37.7 --> 0:25:43.5
+And that's beautiful how this sort of natural economy of people needing to remit money from
+
+0:25:43.5 --> 0:25:49.3
+from America to Nigeria, people looking to create e-commerce sites, global e-commerce sites,
+
+0:25:49.4 --> 0:25:54.0
+and then people looking to acquire Bitcoin. Yeah, it is amazing. I was trying to write a
+
+0:25:54.0 --> 0:26:00.4
+sentence at the end of the article, which kind of beautifully said that, but it's a bunch of
+
+0:26:00.4 --> 0:26:06.8
+people who are coming to this market. They really have no idea what the other guy or girl wants.
+
+0:26:07.3 --> 0:26:12.2
+What's the other person trading for? I don't know. I don't care. All I know is that they're
+
+0:26:12.2 --> 0:26:17.8
+buying and I'm selling or they're selling and I'm buying and somehow it all works. Yeah. And
+
+0:26:17.8 --> 0:26:22.2
+what I said in the newsletter that I wrote about the piece that you wrote last week was
+
+0:26:22.2 --> 0:26:29.5
+Bitcoin in this use case really shines as something that allows us to extend our creativity. It's not
+
+0:26:29.5 --> 0:26:33.7
+the main rail, it is a rail within this process, but it does help immensely, correct?
+
+0:26:34.0 --> 0:26:41.4
+Yeah. Yeah. And every time I interview somebody new or somebody from a different country and
+
+0:26:41.4 --> 0:26:48.4
+and how their customers use Bitcoins, I find out crazy new use cases that I never thought of before.
+
+0:26:48.8 --> 0:26:51.3
+So let's dive into them. What are you seeing out there?
+
+0:26:51.7 --> 0:27:00.0
+Okay, so one person I know, he's Venezuelan. He lives in Argentina now.
+
+0:27:01.7 --> 0:27:07.9
+Really cool guy. He's worked for quite an established Bitcoin company for a few years now.
+
+0:27:07.9 --> 0:27:15.8
+I won't say which one, but he lives in Argentina, and he lives in kind of one of the more affluent
+
+0:27:15.8 --> 0:27:21.1
+neighborhoods of Buenos Aires, and he pays his rent. Traditionally, he pays it with U.S. dollars
+
+0:27:21.1 --> 0:27:25.2
+because when you live in kind of an affluent neighborhood, as I've learned, they don't want
+
+0:27:25.2 --> 0:27:30.2
+pesos for rent because pesos lose value quickly. They would rather you just give them U.S. dollars.
+
+0:27:30.6 --> 0:27:37.0
+Also, an added benefit is when you pay somebody with U.S. dollars there, it's a little bit easier
+
+0:27:37.0 --> 0:27:44.9
+to get around the taxes and things like that and um so he traditionally was he gets paid in bitcoin
+
+0:27:44.9 --> 0:27:52.9
+um he takes that bitcoin to local bitcoins he sells it for argentine pesos um into his bank he
+
+0:27:52.9 --> 0:27:58.8
+has uh it's through a bank transfer so he had he finds somebody in argentina who has argentine
+
+0:27:58.8 --> 0:28:03.6
+pesos in their bank account and they want bitcoin he will give them bitcoin they will transfer
+
+0:28:03.6 --> 0:28:10.4
+Argentine pesos to his account. And then what he normally does is he exchanges those Argentine
+
+0:28:10.4 --> 0:28:15.8
+pesos for U.S. dollars. And then he pays his landlord with U.S. dollars. But more recently,
+
+0:28:17.6 --> 0:28:22.6
+Argentina really strengthened their capital controls. And they previously had a limit of
+
+0:28:22.6 --> 0:28:30.3
+$10,000 per month that you can exchange in pesos to U.S. dollars. That's been cut drastically,
+
+0:28:30.3 --> 0:29:00.3
+Yeah, so now it's down to $200. So he can no longer convert his pesos to enough US dollars to cover his rent. So here's the really cool part. His landlord, she's like half Argentine, half French or something has like dual citizenship. And so she has a European bank account. And so he will take his Bitcoin that he's earned from his job. He will then sell it for sell it to somebody who has a European bank account.
+
+0:29:00.3 --> 0:29:05.5
+that person with the european bank account will then transfer euros into her french bank account
+
+0:29:05.5 --> 0:29:12.3
+into his landlord's bank account yeah and so she's getting paid in euros uh this venezuelan guy who
+
+0:29:12.3 --> 0:29:18.1
+lives in argentina is paying for his apartment rent um with euros to a french bank account
+
+0:29:18.1 --> 0:29:22.7
+that's pretty crazy and that's just one of like there's there's a lot of other crazy stuff let's
+
+0:29:22.7 --> 0:29:27.7
+get we have plenty of time here what else are you seeing so another one uh i was really interested
+
+0:29:27.7 --> 0:29:35.9
+in zimbabwe um they also have serious inflation problems um so this is one where i use the phone
+
+0:29:35.9 --> 0:29:40.5
+numbers on local bitcoins i called up a couple traders there and and i asked them like hey why
+
+0:29:40.5 --> 0:29:45.6
+are people buying bitcoin in your country like um there's a lot there's a big premium to it
+
+0:29:45.6 --> 0:29:51.9
+it's crazy just fucking cold call the traders who would have thought yeah and yeah one of them was
+
+0:29:51.9 --> 0:29:53.9
+kind of tough to crack but um
+
+0:29:54.3 --> 0:30:16.0
+Yeah. So I heard from two different people and there's a lot of this is kind of soft data. It's just like I heard that this happened or I heard that that happened. So it's not hard data. But I heard from two separate independent Zimbabwe traders that people acquire Bitcoin in Zimbabwe because, again, it's another story of capital controls.
+
+0:30:16.0 --> 0:30:20.0
+In Zimbabwe, you're not allowed to exchange your Zimbabwe dollars.
+
+0:30:20.0 --> 0:30:23.2
+They're called RTGS dollars, real-time gross settlement.
+
+0:30:23.4 --> 0:30:27.1
+It's like Zimbabwe Central Bank's fake pig to the U.S. dollar.
+
+0:30:29.1 --> 0:30:36.7
+I think right now it takes like 40 or 50 RTGS to get one real U.S. dollar
+
+0:30:36.7 --> 0:30:38.9
+when originally it was supposed to be a one-to-one.
+
+0:30:38.9 --> 0:30:48.2
+but so they're not allowed to exchange their RTGS US dollars for actual real dollars and so they
+
+0:30:48.2 --> 0:30:55.0
+cannot purchase goods on the foreign market because US dollars are usually what is accepted
+
+0:30:55.0 --> 0:31:00.2
+on the foreign market you can't take your RTGS dollars and buy stuff all around the world nobody
+
+0:31:00.2 --> 0:31:06.3
+accepts them so what they're doing is they will trade their RTGS dollars on local bitcoins
+
+0:31:06.3 --> 0:31:14.8
+for bitcoin and then they will take those uh it's used car dealers is is is uh the use case here so
+
+0:31:14.8 --> 0:31:22.0
+so they will acquire bitcoin they will take the bitcoin to this random japanese used car website
+
+0:31:22.0 --> 0:31:29.4
+um and it was interesting coming across that website because uh you know in 2017 there were
+
+0:31:29.4 --> 0:31:34.9
+all sorts of companies who kind of jumped on the we accept bitcoin bandwagon but like it's kind of
+
+0:31:34.9 --> 0:31:42.5
+strange for this like random used car company in japan to accept bitcoin it's like it um it's like
+
+0:31:42.5 --> 0:31:48.6
+what what is this gimmick about well um it turns out that it was not a gimmick uh people were
+
+0:31:48.6 --> 0:31:55.3
+acquiring bitcoin in zimbabwe they buy these used cars from this japanese website um these cars are
+
+0:31:55.3 --> 0:32:02.2
+like 500 to a thousand bucks uh a lot of the time uh you know like 1997 mercedes or something like
+
+0:32:02.2 --> 0:32:07.2
+that you know two hundred thousand miles on it they'll buy these cars they'll
+
+0:32:07.2 --> 0:32:11.7
+they'll put them on a ship they'll ship them to Durban South Africa where the
+
+0:32:11.7 --> 0:32:16.2
+person in Zimbabwe will go down to South Africa and pick up their cars if their
+
+0:32:16.2 --> 0:32:19.7
+car salesman they're probably buying a few cars at a time and then they'll roll
+
+0:32:19.7 --> 0:32:24.4
+them back up to Zimbabwe through the border and they will be able to now sell
+
+0:32:24.4 --> 0:32:29.8
+their cars in Zimbabwe so well so they wouldn't so they wouldn't have been able
+
+0:32:29.8 --> 0:32:39.8
+to use the ZGTS, the RGTS, those dollars to buy from an outside country and import it.
+
+0:32:40.2 --> 0:32:45.4
+Exactly. Because the central bank of Zimbabwe does not allow people inside of Zimbabwe to
+
+0:32:45.4 --> 0:32:49.4
+send their money abroad because that hurts the Zimbabwe economy.
+
+0:32:49.7 --> 0:32:54.2
+And this Japanese provider was probably providing for a while, needed a solution with them.
+
+0:32:54.2 --> 0:32:55.5
+It was like, all right, I'll accept Bitcoin.
+
+0:32:55.6 --> 0:32:55.7
+Yeah.
+
+0:32:56.2 --> 0:32:56.8
+Wow.
+
+0:32:56.8 --> 0:33:01.0
+So I like I said, I heard this from two people. I don't know the full scale of this
+
+0:33:01.0 --> 0:33:06.3
+I reached out to the company about it. I never got anything back. I feel like this
+
+0:33:07.4 --> 0:33:12.6
+This type of gray area activity a lot of people don't really want to talk about it as much
+
+0:33:13.8 --> 0:33:16.3
+But this type of stuff is happening everywhere
+
+0:33:16.3 --> 0:33:24.0
+What would you say is your like gnarliest or most creative use case? Have you talked about already or is there so?
+
+0:33:27.0 --> 0:33:35.4
+here's another one i found um this is a paxful trader he's bought his volume is one to two
+
+0:33:35.4 --> 0:33:42.3
+thousand bitcoins of volume on paxful so i i would imagine that's like over ten million dollars
+
+0:33:42.3 --> 0:33:49.5
+pretty substantial yeah and it's mostly steam steam gift cards he's buying a shit ton of steam
+
+0:33:49.5 --> 0:33:52.8
+gift cards over the years for you freaks out there don't know what steam is it's a gaming
+
+0:33:52.8 --> 0:33:59.6
+site correct yeah it's like a piece of software where you can um they have like a bunch of games
+
+0:33:59.6 --> 0:34:06.4
+and you can buy the video games using these steam credits and uh you can also buy skins
+
+0:34:06.4 --> 0:34:13.8
+to items in these games uh like cs counter-strike it's like a shoot shoot them up game you can buy
+
+0:34:13.8 --> 0:34:21.1
+like cool skins on your guns make them look cooler etc etc so this guy buys discounted uh
+
+0:34:21.1 --> 0:34:29.3
+discounted gift cards on Paxful. He will then use those gift cards to purchase items like these
+
+0:34:29.3 --> 0:34:36.9
+in-game items. He'll use the Steam wallet credits to purchase these in-game items and then he will
+
+0:34:36.9 --> 0:34:41.7
+turn around and he'll flip those. He'll resell them again for Bitcoin because a lot of these
+
+0:34:41.7 --> 0:34:47.0
+item trading websites, these skin trading websites, they have Bitcoin as a deposit and withdrawal
+
+0:34:47.0 --> 0:34:56.8
+option. So he'll flip those. His bot on Paxful uses IBM Watson natural language processing. So
+
+0:34:56.8 --> 0:35:03.3
+it's all automated from the Paxful side where he basically has a robot trading with people on
+
+0:35:03.3 --> 0:35:08.2
+Paxful. And then he's running machine learning algorithms on these skin trading websites. So
+
+0:35:08.2 --> 0:35:14.3
+he'll be buying these items for low, selling them a little higher, but he's still making money even
+
+0:35:14.3 --> 0:35:18.4
+if he's selling them for a slight loss because he's getting these discounted gift cards for like
+
+0:35:18.4 --> 0:35:27.1
+30 or 40% off. And he's, I think he's like 25, 26 years old. So, um, you know, just found a loop
+
+0:35:27.1 --> 0:35:33.1
+in the system. Yeah, yeah, exactly. Um, so yeah, that was another really cool one that I found out
+
+0:35:33.1 --> 0:35:40.8
+about. Um, but you know, there's also, there's also some, uh, use cases that might not be approved
+
+0:35:40.8 --> 0:35:47.2
+by a lot of people in the world and so let's dive into those yeah so i mean i i just when i wrote
+
+0:35:47.2 --> 0:35:52.7
+the article i i mentioned it a few times throughout and i you know we just have i want to have a
+
+0:35:52.7 --> 0:36:00.1
+disclaimer here that i don't know the proportion of noble utility use to potential nefarious use
+
+0:36:00.1 --> 0:36:06.4
+so some potential nefarious use cases one which was actually documented was that
+
+0:36:06.4 --> 0:36:13.0
+um if you've ever heard of like a romance scam maybe you know what that is i do not so you
+
+0:36:13.0 --> 0:36:21.1
+heard of catfishing yes okay so in nigeria because uh most nigerians speak english um
+
+0:36:21.1 --> 0:36:28.5
+they it is like their cyber crime is a very big thing in nigeria and um they will uh catfish
+
+0:36:28.5 --> 0:36:33.8
+people in the united states and then if they do a good enough job they can convince those people
+
+0:36:33.8 --> 0:36:41.5
+in the u.s to uh buy it buy them gift cards and say hey baby please send me an amazon gift card
+
+0:36:41.5 --> 0:36:49.0
+or whatever um and so they will have their victims buy the gift cards for them and then send those
+
+0:36:49.0 --> 0:36:56.3
+pictures to them um and then you know it has been documented yeah i'm not too mad about that if
+
+0:36:56.3 --> 0:37:00.8
+you're getting catfished you deserve it yeah don't get catfished people meet the person in real life
+
+0:37:00.8 --> 0:37:07.9
+before you send them in a gift card yeah it's you know it is kind of um it is interesting and
+
+0:37:07.9 --> 0:37:16.2
+um when you go down this road from somebody in my shoes where you actually you know i i am like i
+
+0:37:16.2 --> 0:37:21.5
+said a good libertarian and i believe that everybody should um should have privacy in
+
+0:37:21.5 --> 0:37:25.1
+their behavior and everything like that but when you come face to face with some of these
+
+0:37:25.1 --> 0:37:30.7
+use cases, you start to understand some people in law enforcement because,
+
+0:37:33.0 --> 0:37:36.4
+you know, Bitcoin can enable some bad things sometimes, for sure.
+
+0:37:36.6 --> 0:37:40.5
+What else? Let's just go down the list.
+
+0:37:42.5 --> 0:37:43.2
+I mean,
+
+0:37:47.0 --> 0:37:52.8
+there's a couple others that are pure speculation of mine. And so I don't want to
+
+0:37:52.8 --> 0:38:00.9
+throw shade on anybody lay it out there lay it out there nah it maybe like i said a lot of the
+
+0:38:00.9 --> 0:38:06.6
+things i have are just pure speculation and i don't want to throw shade on if i if i draw negative
+
+0:38:06.6 --> 0:38:13.6
+attention to these uh to these companies or to these user sets um i could be destroying a lot
+
+0:38:13.6 --> 0:38:18.9
+of good activity because maybe i'd be falsely labeling it uh otherwise that's a very good
+
+0:38:18.9 --> 0:38:23.0
+point all right if i don't have hard evidence then i'm not gonna you know go on and point
+
+0:38:23.0 --> 0:38:26.7
+fingers and things like that all right i wouldn't want to make you do that that was just me trying
+
+0:38:26.7 --> 0:38:33.5
+to prod a little bit further but did you approach this with the mindset of if i'm into bitcoin like
+
+0:38:33.5 --> 0:38:37.7
+i want to prove that it's working in a certain way and like i just need to know that was it like
+
+0:38:37.7 --> 0:38:45.8
+a scratch that you were just yeah absolutely i a part of my personality is i love proving people
+
+0:38:45.8 --> 0:38:54.5
+wrong and so there's there's a lot of um pompous people in the world to say that bitcoin is this
+
+0:38:54.5 --> 0:39:00.5
+worthless uh instrument and it's it is tulip mania that's kind of where i got the name for
+
+0:39:00.5 --> 0:39:07.4
+my website is you know bitcoin haters favorite uh meme is that uh it's just another tulip mania
+
+0:39:07.4 --> 0:39:13.7
+referring to the dutch tulip bulb history yeah which lasted three months which lasted three
+
+0:39:13.7 --> 0:39:19.9
+months yeah it's a terrible comparison exactly but it is what it is and so that is the one of
+
+0:39:19.9 --> 0:39:27.0
+the favorite insults and so i love really digging in and proving a lot of these so-called very smart
+
+0:39:27.0 --> 0:39:35.3
+people wrong and so um but that also kind of exposes me to bias because when i'm doing my
+
+0:39:35.3 --> 0:39:41.2
+research in my heart of hearts i do want to find out these noble utility uses and i do want to find
+
+0:39:41.2 --> 0:39:46.8
+um, all the beautiful things that are happening. And so I have to acknowledge that that's a part
+
+0:39:46.8 --> 0:39:52.2
+of my bias as well. And so how do you go about that? Trying to acknowledge and curb your bias
+
+0:39:52.2 --> 0:39:58.4
+as much as possible? Yeah. I mean, it really, it's, um, at the end of the day, it comes down to
+
+0:39:58.4 --> 0:40:06.0
+you, you have to be honest about, um, what you're doing. I understand how in journalism, it's so
+
+0:40:06.0 --> 0:40:12.7
+easy to to warp a story one way or another and you can do the same thing with data i could i could
+
+0:40:12.7 --> 0:40:19.4
+use packs full data to write a completely different story if i wanted to um so really that's what it
+
+0:40:19.4 --> 0:40:24.5
+comes down to is integrity and and trying to tell a complete story and being able to sleep at night
+
+0:40:24.5 --> 0:40:33.1
+so yeah no that's what i love about your research in particular is that you've you've followed up
+
+0:40:33.1 --> 0:40:37.2
+by cold calling the traitors and getting personal stories and anecdotes.
+
+0:40:37.4 --> 0:40:41.9
+Yes, it's anecdotal evidence, but it's better than just looking at the numbers
+
+0:40:41.9 --> 0:40:50.8
+and trying to basically make your own conclusions without speaking with anybody.
+
+0:40:50.9 --> 0:40:55.8
+Yeah, and still, I'm learning just like everybody else.
+
+0:40:55.9 --> 0:41:01.4
+So I do my best to track down the complete story,
+
+0:41:01.4 --> 0:41:06.6
+But at the end of the day, this is still a really murky, murky market.
+
+0:41:07.0 --> 0:41:13.8
+And so there's a lot of things we will continue to find out about how this stuff is being used.
+
+0:41:14.4 --> 0:41:19.0
+Do you envision Bitcoin sort of closing the loop at all in the future?
+
+0:41:20.2 --> 0:41:21.3
+You mean as?
+
+0:41:22.2 --> 0:41:24.0
+iterating and making
+
+0:41:24.0 --> 0:41:25.5
+not like I described earlier
+
+0:41:25.5 --> 0:41:28.0
+in the Nigerian
+
+0:41:28.0 --> 0:41:29.0
+remittance gift card
+
+0:41:30.2 --> 0:41:31.9
+flow, Bitcoin is just one
+
+0:41:31.9 --> 0:41:33.9
+where it never goes to fiat and it just stays in Bitcoin
+
+0:41:33.9 --> 0:41:34.4
+yes
+
+0:41:36.2 --> 0:41:38.1
+I think that's going to take a long time
+
+0:41:39.6 --> 0:41:41.4
+I think there are
+
+0:41:41.4 --> 0:41:44.3
+a lot of inefficiencies to how Bitcoin works
+
+0:41:44.3 --> 0:41:45.1
+and
+
+0:41:45.7 --> 0:41:48.0
+the number one inefficiency that I see
+
+0:41:48.0 --> 0:41:49.9
+and that I hear from these people
+
+0:41:49.9 --> 0:41:56.2
+that I talk to. It is the volatility of Bitcoin. These people, a lot of the people that I talk to,
+
+0:41:56.4 --> 0:42:04.8
+they are really scraping by. And so they have no patience for something that can lose or gain
+
+0:42:04.8 --> 0:42:12.5
+10% in a day. They want something reliable. And that's one thing that I guess I'm pretty
+
+0:42:12.5 --> 0:42:19.3
+confident about now is in in I'm gonna kind of try to make sure that the
+
+0:42:19.3 --> 0:42:24.5
+community knows that a lot of people are using Bitcoin in developing economies
+
+0:42:24.5 --> 0:42:30.3
+the end goal is not to get Bitcoin the end goal is to get US dollars or to get
+
+0:42:30.3 --> 0:42:34.6
+some sort of stable fiat currency and Bitcoin is simply a conduit to get to
+
+0:42:34.6 --> 0:42:42.6
+that. Um, and that's what I see very frequently, um, uh, across many user sets on, on local
+
+0:42:42.6 --> 0:42:47.3
+Bitcoins and Paxful. And that's what we learned when we had, uh, Adam Reads and Mauricio and
+
+0:42:47.3 --> 0:42:52.6
+DiBartolo, no Bitartomo. Oh God, I always fuck up his name. We had Mauricio and Adam on from,
+
+0:42:52.6 --> 0:42:58.4
+uh, lead in.io. I mean, these people are demanding stable coins. Then you can't survive the
+
+0:42:58.4 --> 0:43:04.6
+volatility risk yeah and so I think that stable coins will will continue to get
+
+0:43:04.6 --> 0:43:12.5
+bigger and bigger I think that I think that the United States it's in its
+
+0:43:12.5 --> 0:43:16.7
+advantage it's in the interest of the United States government to allow people
+
+0:43:16.7 --> 0:43:21.0
+from all around the world to use the US dollar I think they would want that
+
+0:43:21.0 --> 0:43:24.8
+because definitely it increases their competitive advantage over other
+
+0:43:24.8 --> 0:43:31.2
+countries. It increases the network effect of the dollar. I don't know if they have fully realized
+
+0:43:31.2 --> 0:43:37.9
+that yet. And I think they still, they associate Bitcoin with criminal activity and things like
+
+0:43:37.9 --> 0:43:45.0
+that. But once they figure out that Bitcoin can be this brilliant channel to the U.S. dollar,
+
+0:43:45.0 --> 0:43:53.1
+they will start changing their tune um and so once that happens i do think that
+
+0:43:54.0 --> 0:43:59.8
+um stable coins will will get bigger and bigger and bigger do you have a preferred stable coin at
+
+0:43:59.8 --> 0:44:05.8
+this point i mean again i'm not the one using these stable coins it's the people that i talk
+
+0:44:05.8 --> 0:44:13.0
+to and from what i hear um i hear that there is a lot of tether usage i've heard of usdc usage
+
+0:44:16.7 --> 0:44:25.0
+However, the couple of people I heard about the USDC usage, they were storing it on Coinbase
+
+0:44:25.0 --> 0:44:26.6
+and then Coinbase raised its fees.
+
+0:44:27.4 --> 0:44:32.7
+And so basically it priced these developing country users off the platform because they
+
+0:44:32.7 --> 0:44:37.8
+couldn't afford to go from Bitcoin to USDC anymore, because they were getting gouged
+
+0:44:37.8 --> 0:44:38.5
+by Coinbase.
+
+0:44:38.5 --> 0:44:49.5
+um uh i've heard of that guy in argentina he actually uh he puts his money in compound
+
+0:44:49.5 --> 0:44:55.1
+so he he has uh he uses dye he uses compound um
+
+0:44:55.1 --> 0:44:59.0
+Um, he's earning, I think like 6% or whatever the rate is for die now.
+
+0:44:59.2 --> 0:45:05.8
+So, um, I think, yeah, that stuff will continue to be used and, and, um, yeah.
+
+0:45:06.7 --> 0:45:07.2
+Yeah.
+
+0:45:07.3 --> 0:45:07.8
+It's fascinating.
+
+0:45:08.0 --> 0:45:19.5
+It's, um, no, there's a lot of, it's fascinating the, uh, the, uh, the different angles through
+
+0:45:19.5 --> 0:45:24.2
+which you come from, it's either good savings technology or it's a good rail to, to skirt
+
+0:45:24.2 --> 0:45:30.6
+around in an efficient incumbent system right yeah and that stuff is constantly evolving as
+
+0:45:30.6 --> 0:45:36.5
+the user interface on all these platforms increases that will make these crypto assets
+
+0:45:36.5 --> 0:45:43.1
+more and more attractive to use but at the same time you also have your kind of
+
+0:45:44.8 --> 0:45:51.4
+the what happened with Napster and LimeWire and all that stuff a lot of the record companies or
+
+0:45:51.4 --> 0:45:57.1
+the MuSig industry or whatever they caught up in terms of technology or providing their services
+
+0:45:57.1 --> 0:46:04.0
+and so they were able to eventually provide their services in a more convenient efficient way and
+
+0:46:04.0 --> 0:46:14.3
+so there's all sorts of shifting um shifting uh phenomenon uh happening and so it's constantly
+
+0:46:14.3 --> 0:46:22.6
+evolving yeah yeah that's crazy to be a part of and uh and again i'm like very glad that you've
+
+0:46:22.6 --> 0:46:26.8
+taken the time to dive into this data and bring these stories to light because again it's important
+
+0:46:26.8 --> 0:46:32.6
+i feel like a lot of people are driving blind uh lee qn's actually done some great journalism
+
+0:46:32.6 --> 0:46:38.5
+around this subject as well yeah i've talked to her a few times uh yeah she she does really great
+
+0:46:38.5 --> 0:46:46.5
+work yeah like her her recent post uh her recent articles on uh mesh networks i think right yeah
+
+0:46:46.5 --> 0:46:53.0
+bitcoin's being used in protest and uh and how it's helping people skirt sanctions and how it's
+
+0:46:53.0 --> 0:47:00.6
+falling short in some some cases are you optimistic in bitcoin's long term uh for sure i am uh in
+
+0:47:00.6 --> 0:47:06.0
+in terms of people being able to use this internet money i'm very optimistic and bullish on that um
+
+0:47:06.0 --> 0:47:17.6
+I don't know which token it will end up being, but the increase in the prevalence of the Internet, I think nobody is going to argue that that's going to drop.
+
+0:47:17.9 --> 0:47:25.1
+Obviously, there are moments in particular countries where the power goes out or where they shut down the Internet during protest times.
+
+0:47:25.3 --> 0:47:31.1
+But on the whole, this access to the Internet is only going to increase.
+
+0:47:31.1 --> 0:47:39.2
+um and so yeah i'm very bullish on on people doing that yeah do you have any uh personal
+
+0:47:39.2 --> 0:47:45.0
+leanings towards bitcoin over other assets in particular like do you think yeah i mean i i've
+
+0:47:45.0 --> 0:47:52.0
+definitely i think bitcoin has all of the network effects um i also since moving to new york i go
+
+0:47:52.0 --> 0:48:00.7
+to bit devs meetups um and so the developer network effects that bitcoin has uh are amazing
+
+0:48:00.7 --> 0:48:13.6
+When you go to a BitDevs meeting, over 100 incredibly smart people voluntarily come into a crowded room every month, and they talk about GitHub commits.
+
+0:48:14.0 --> 0:48:26.5
+And I think there's something really special about that, and you can't discount this amount of super smart people working on a project, a lot of the times for free.
+
+0:48:26.5 --> 0:48:29.1
+A lot of the times they are getting paid or they've already made their money.
+
+0:48:29.2 --> 0:48:31.5
+So now they're just doing it to piss people off.
+
+0:48:31.6 --> 0:48:35.9
+But, I mean, there's a lot of super smart people.
+
+0:48:36.1 --> 0:48:37.2
+BitDevs tomorrow night, you're going to be there?
+
+0:48:37.4 --> 0:48:38.2
+I'll be there, yeah.
+
+0:48:38.3 --> 0:48:39.2
+I think I will be too.
+
+0:48:39.4 --> 0:48:40.4
+I've missed the last few months.
+
+0:48:40.5 --> 0:48:42.2
+I think it's going to be the first one I make in like four months.
+
+0:48:43.6 --> 0:48:44.8
+No, BitDevs is incredible.
+
+0:48:45.0 --> 0:48:46.4
+We are spoiled here in New York.
+
+0:48:47.4 --> 0:48:51.0
+And that's one of the reasons I came to New York is I was living in Hawaii.
+
+0:48:51.3 --> 0:48:54.2
+And it really is a lot about the people in the space.
+
+0:48:54.2 --> 0:49:06.0
+And even if you don't happen to live in New York, I would encourage anybody in the space, start reaching out to people, you know, send those, do those cold calls, do those cold emails.
+
+0:49:06.3 --> 0:49:13.1
+You would be surprised if you know, if you know something cool or if you're onto something cool, you'll be surprised how much response you get back.
+
+0:49:13.3 --> 0:49:16.3
+Yeah, I mean, I think you're a fucking perfect example of that.
+
+0:49:16.5 --> 0:49:19.5
+You pretty much burst onto the scene with your piece of February.
+
+0:49:19.6 --> 0:49:21.6
+I found that and knew immediately, like, boom.
+
+0:49:21.6 --> 0:49:27.4
+i think you had less less than 500 followers at that point right like if you're putting out good
+
+0:49:27.4 --> 0:49:37.8
+taunta this is a meritocracy like yeah absolutely and was there um was there do you have any like
+
+0:49:39.0 --> 0:49:42.6
+apprehension to putting putting yourself out there or putting this data out there
+
+0:49:43.5 --> 0:49:48.0
+um in what way do you mean like were you nervous about putting it out yeah for sure
+
+0:49:48.0 --> 0:49:52.3
+anytime you put something out there, you're, you're just waiting for people to poke holes in
+
+0:49:52.3 --> 0:49:57.9
+it or things of that nature. Um, it's just something you kind of have to get over and it
+
+0:49:57.9 --> 0:50:02.6
+also forces you to really do your homework. So by the time it does get out the door,
+
+0:50:02.7 --> 0:50:08.2
+you've kind of already anguished over it for a long time. And so the chances are it's probably
+
+0:50:08.2 --> 0:50:15.6
+pretty decent by then. Yeah, no, it's, it's very decent, uh, from observation, uh, more than
+
+0:50:15.6 --> 0:50:21.1
+decent better than decent uh i i wanted to get to know more about you like you have a very
+
+0:50:21.1 --> 0:50:28.0
+interesting story you were describing how uh you did college on and off and you went into the navy
+
+0:50:28.0 --> 0:50:32.9
+and you lived in hawaii now you're here what what sort of drives you it seems like i think we're
+
+0:50:32.9 --> 0:50:38.9
+very similar in that we were the c students that were yeah fixated on things outside of school i
+
+0:50:38.9 --> 0:50:45.2
+was it was very much that kid as well yeah i mean it it has been like a really interesting
+
+0:50:45.2 --> 0:50:55.6
+journey for me. And, um, it, yeah, it, it really, I found something that I was passionate about
+
+0:50:55.6 --> 0:51:05.0
+and, um, I had the guts to kind of go for it. And it was nice that, you know, I'm not, um,
+
+0:51:06.1 --> 0:51:13.0
+rich by anybody's standards, but I, I invested a little bit early. And so I was able to build up
+
+0:51:13.0 --> 0:51:17.2
+a little bit of padding to the point where I could kind of jump off and pursue this thing that I
+
+0:51:17.2 --> 0:51:24.8
+wanted to. And so, um, yeah, it was really cool. And so far it has paid off. Um, I'm doing what I
+
+0:51:24.8 --> 0:51:30.6
+love and, um, uh, it's been a really fun ride. I'm meeting a lot of cool people. What were some
+
+0:51:30.6 --> 0:51:39.7
+of the harder times on this journey? Yeah. Um, I guess the first few jobs that I got are the not
+
+0:51:39.7 --> 0:51:46.4
+few i've only had two jobs since the graduating the data science program last year um my first
+
+0:51:46.4 --> 0:51:54.2
+my first job i went to mexico city i worked for a company called air tm they um they're a super
+
+0:51:54.2 --> 0:51:59.5
+cool company they also have a peer-to-peer exchange only their base currency is not bitcoin
+
+0:51:59.5 --> 0:52:05.4
+it's actually u.s dollars which is a very interesting angle that they're trying cash
+
+0:52:05.4 --> 0:52:12.2
+no it's not cash so they have this thing called the air usd it's like fully it's a digital dollar
+
+0:52:12.2 --> 0:52:17.6
+fully backed inside of u.s bank accounts they do run like full kyc aml on the platform
+
+0:52:17.6 --> 0:52:25.4
+um but like i think over 90 of their customers are venezuelan they they really caught fire in
+
+0:52:25.4 --> 0:52:31.7
+venezuela during the crisis there and um they read my piece and they said hey come to come
+
+0:52:31.7 --> 0:52:40.0
+Mexico city. And, um, it was great. I, I learned so much about, uh, the team and, and the challenges
+
+0:52:40.0 --> 0:52:46.4
+that they're working with and, um, things like that. But I mean, it didn't pay much. So, uh,
+
+0:52:47.2 --> 0:52:52.7
+it was, it was a struggle to, to, to, you know, try to earn that first kind of steady,
+
+0:52:53.1 --> 0:52:59.0
+steady dollar doing this crazy Bitcoin thing. So I'm sure you can relate, you know?
+
+0:52:59.0 --> 0:53:04.9
+yeah it certainly can yeah it's uh it's definitely not easy keep your daytime i mean
+
+0:53:06.1 --> 0:53:10.9
+unless you have like a padding or cushion definitely keep your daytime job rip a side
+
+0:53:10.9 --> 0:53:17.5
+hustle in this space yeah absolutely it's uh it's worthwhile though it feels like i get to meet
+
+0:53:17.5 --> 0:53:23.2
+people like you uh working on cool stuff so i guess what's uh what's the future have in store
+
+0:53:23.2 --> 0:53:24.5
+What do you want to do with useful tool-ups?
+
+0:53:25.0 --> 0:53:27.1
+What projects do you lie ahead?
+
+0:53:30.6 --> 0:53:33.1
+Is there anything anybody else can help you with, like outside?
+
+0:53:34.0 --> 0:53:34.5
+Yeah. um for useful tulips i i do can
+
+0:53:35.1 --> 0:53:40.9
+For useful tool-ups, I do intend to continue expanding on the data sets.
+
+0:53:41.7 --> 0:53:45.3
+I would like to bring in more peer-to-peer exchange data.
+
+0:53:45.5 --> 0:53:47.6
+I'm trying to talk to some of those exchanges.
+
+0:53:48.9 --> 0:53:51.4
+It's sometimes hard to get them to fully cooperate
+
+0:53:51.4 --> 0:53:55.5
+because when they share data, they're kind of giving up some of their business intelligence
+
+0:53:56.5 --> 0:54:00.6
+as well as if they do it in the wrong way, they're giving up privacy of their users.
+
+0:54:02.8 --> 0:54:06.3
+I'm also, I'm kind of a data scientist, like I said.
+
+0:54:06.5 --> 0:54:11.7
+So if anybody out there knows how to do front end a little bit better,
+
+0:54:11.8 --> 0:54:17.1
+if you go to my website, UsefulTulips.org, you open up the developer tab,
+
+0:54:17.2 --> 0:54:19.0
+you'll see all sorts of bugs popping up.
+
+0:54:19.0 --> 0:54:25.7
+So, um, if you want to help out with the project, uh, as little as five hours every week or two is
+
+0:54:25.7 --> 0:54:32.6
+fine with me. Um, you can fix some of those bugs. Uh, that would be really cool. Um, as far as in
+
+0:54:32.6 --> 0:54:39.8
+the future, uh, uh, I don't know, I'm finding all these crazy patterns. I would eventually like to
+
+0:54:39.8 --> 0:54:46.6
+maybe, uh, find a pattern in there that I can kind of capitalize and maybe build a business around.
+
+0:54:46.6 --> 0:54:53.5
+um what do you mean by pattern well these these use cases that i'm discovering like for example
+
+0:54:53.5 --> 0:55:01.2
+gift card gift cards in nigeria or um any any one of the use cases that i that i talked about if if
+
+0:55:01.2 --> 0:55:06.0
+i find one of those and i find it's happening on a massive enough scale maybe i can build a business
+
+0:55:06.0 --> 0:55:14.2
+around it um and so yeah that that would be really cool that's one thing i said uh in the bent that
+
+0:55:14.2 --> 0:55:20.0
+i wrote about your most recent piece is research and data like this is very important because it
+
+0:55:20.0 --> 0:55:28.3
+helps like so it helps people uh develop a better ux perspective better product for sure exactly
+
+0:55:28.3 --> 0:55:34.3
+and build a better product for these use cases so what what are the low-hanging fruits right now
+
+0:55:34.3 --> 0:55:40.2
+like what what how would you build a product for this this is uh basically better market making or
+
+0:55:40.2 --> 0:55:47.2
+market matching for people selling these goods or? Yeah. I mean, the companies that have been
+
+0:55:47.2 --> 0:55:54.9
+doing this for a few years, they have gotten good at it. I, in my opinion, I do think that stable
+
+0:55:54.9 --> 0:56:01.9
+coins could be a big thing. I think if somebody came along with a peer-to-peer exchange and they
+
+0:56:01.9 --> 0:56:07.7
+offered instead of the base currency being Bitcoin, it were some sort of stable coin. And again,
+
+0:56:07.7 --> 0:56:14.6
+AirTM is kind of doing that already. I think that's potentially something. I also think that
+
+0:56:14.6 --> 0:56:22.9
+if these companies start linking in DeFi products to their platforms so that, because a lot of the
+
+0:56:22.9 --> 0:56:27.5
+times, like I said, people are in and out of Bitcoin very quickly. They go from one fiat to
+
+0:56:27.5 --> 0:56:33.2
+Bitcoin and then immediately they go from Bitcoin to that other fiat. If they can provide interest
+
+0:56:33.2 --> 0:56:39.8
+sparing uh accounts in some way on these platforms i think that could also be big um yeah and then
+
+0:56:39.8 --> 0:56:49.0
+other than that just cutting down on the amount of um uh user experience problems uh cutting down
+
+0:56:49.0 --> 0:56:54.8
+on the amount of scammers on the platforms that's very hard to do they always worm their way in no
+
+0:56:54.8 --> 0:57:03.1
+matter what but um all that stuff is is big yeah very important and that's fascinating how
+
+0:57:04.6 --> 0:57:13.8
+how people are actually using bitcoin and other cryptocurrencies so do you so i believe inherently
+
+0:57:13.8 --> 0:57:18.6
+that stable coins are inherently unstable right because the underlying currency is that sure
+
+0:57:18.6 --> 0:57:26.8
+and when i say stable coin i'm talking about this uh magical fantasy stable coin that doesn't break
+
+0:57:26.8 --> 0:57:33.8
+or that doesn't require a ridiculous amount of bureaucracy to administer it.
+
+0:57:34.0 --> 0:57:38.2
+And that is still really hard to come by.
+
+0:57:38.4 --> 0:57:41.9
+I think Tether has kind of pulled that off in a certain way.
+
+0:57:42.1 --> 0:57:49.4
+The magic that Tether works is that you have to KYC when you get the tokens
+
+0:57:49.4 --> 0:57:52.2
+and then you have to KYC when you redeem them.
+
+0:57:52.2 --> 0:58:00.3
+but you can trade them uh infinitely they can jump from user to user without any kyc aml they
+
+0:58:00.3 --> 0:58:06.4
+just have to do it at the two end points and so um that's kind of i guess you could say i don't
+
+0:58:06.4 --> 0:58:10.1
+know if you want to call it an innovation or a loophole but they have done something there and
+
+0:58:10.1 --> 0:58:16.6
+the other stable coins are doing that as well um but yeah it's it is tricky i don't know if it's
+
+0:58:16.6 --> 0:58:22.7
+even possible to have a stable coin based currency type thing because um there are a lot of problems
+
+0:58:22.7 --> 0:58:30.1
+with it for sure yeah like we found out with the zimbabwe um currency that was quasi stable yeah
+
+0:58:30.1 --> 0:58:36.7
+that's right it was yeah yep it's fascinating what um what else are you are the people on
+
+0:58:36.7 --> 0:58:43.0
+these platforms worried about privacy at all yeah that's that's also tricky i think um
+
+0:58:43.0 --> 0:58:53.1
+Um, the, for the users who are simply trying to get access to stable currency and they're
+
+0:58:53.1 --> 0:59:01.3
+not doing any other type of potentially bad stuff, which I think is, there's a lot of
+
+0:59:01.3 --> 0:59:06.5
+legit users on these platforms that are using bitcoin to help improve their lives
+
+0:59:13.3 --> 0:59:17.6
+sorry i forgot your question but i had a great answer i swear you're trying to improve their
+
+0:59:17.6 --> 0:59:22.8
+lives or do they care about privacy like a privacy right particularly at a protocol level or
+
+0:59:22.8 --> 0:59:31.2
+yeah so for privacy they they um they're willing to do kyc aml with a jurisdiction that's outside
+
+0:59:31.2 --> 0:59:37.7
+of their own jurisdiction so that's if i'm a if i'm a venezuelan user i don't mind submitting
+
+0:59:37.7 --> 0:59:43.8
+my documents to local bitcoins in finland or to paxville in new york uh so long as my documents
+
+0:59:43.8 --> 0:59:49.2
+and my trading activity don't make it back to venezuela yeah because that's what was fascinating
+
+0:59:49.2 --> 0:59:49.5
+was
+
+0:59:49.8 --> 0:59:56.0
+The local bitcoins added KYC AML recently and their activity went down, but Paxful has KYC AML too, correct?
+
+0:59:56.4 --> 0:59:57.9
+They do, but it's-
+
+0:59:57.9 --> 0:59:58.9
+Up to a certain, is there a threshold?
+
+0:59:59.1 --> 1:00:14.6
+Yeah, you can, I think, and I might be wrong, but I think you can trade up to $1,500 worth before you have to go do the KYC AML on Paxful, whereas local bitcoins, I think right out of the gate, you have to do some level of KYC AML with them.
+
+1:00:14.6 --> 1:00:23.0
+um so yeah it's it is a little different and again these things change all the time so um
+
+1:00:23.0 --> 1:00:29.3
+i don't know how that's going to play out in the future but i i also think that you know local
+
+1:00:29.3 --> 1:00:35.6
+bitcoins lost a lot of volume when they really tightened up the kyc aml but i i think that a
+
+1:00:35.6 --> 1:00:41.6
+lot of people's thought is that oh they're just all the bad people left and i don't think that's
+
+1:00:41.6 --> 1:00:47.2
+true a lot of the time I think what's happening is that and I've heard this from both Paxful and
+
+1:00:47.2 --> 1:00:54.3
+LocalBitcoins is that it's actually really hard to do KYC AML when you are living in one of these
+
+1:00:54.3 --> 1:01:00.5
+countries and you don't have your documentation doesn't match the standards of the country that
+
+1:01:00.5 --> 1:01:08.1
+you're trying to do KYC AML with like one example I think Paxful told me was like I don't know which
+
+1:01:08.1 --> 1:01:14.1
+country it was but on some countries like i most popular identity document they don't have an
+
+1:01:14.1 --> 1:01:21.5
+expiration date on that document and yet in the u.s when you do kyc aml that's one of the fields
+
+1:01:21.5 --> 1:01:26.5
+that you have to fill out in order to make the regulators you know give it their blessing or
+
+1:01:26.5 --> 1:01:32.4
+whatever and so they basically like had to cut off a lot of these users who are legitimately
+
+1:01:32.4 --> 1:01:38.9
+trying to do KYC AML simply because, um, you know, their documents didn't match the standards.
+
+1:01:39.5 --> 1:01:45.8
+Yeah. Uh, Alejandro Machado, uh, showed me his Venezuelan ID and it looked like the fake ID
+
+1:01:45.8 --> 1:01:50.6
+made my dorm room, my freshman year. Yeah, yeah, absolutely. So there's, there's all sorts of
+
+1:01:50.6 --> 1:01:57.2
+problems like this and yeah. And it's, I think that there's a lot of room for innovation in that
+
+1:01:57.2 --> 1:02:02.3
+market. I think there's a lot of hard work that has to be done in terms of like creating these
+
+1:02:02.3 --> 1:02:07.6
+uniform standards and dealing with all of these different documents across all of these different
+
+1:02:07.6 --> 1:02:14.4
+countries and things like that so yeah so i actually think you're doing some of the most
+
+1:02:14.4 --> 1:02:20.4
+important work here again getting to the the most important work being done outside of like
+
+1:02:20.4 --> 1:02:27.4
+development of the bitcoin protocol within the bitcoin and ecosystem because that's been the
+
+1:02:27.4 --> 1:02:33.0
+problem the first 11 years in right is uh miss marketing bitcoin is something like something
+
+1:02:33.0 --> 1:02:40.6
+that's easy fast transactions uh private at one point people were spilling that but now
+
+1:02:40.6 --> 1:02:48.1
+again by cold calling the traders on these p2p exchanges you're here uh really diving into how
+
+1:02:48.1 --> 1:02:52.1
+people are using this and i think we're going to be able to build better products with more
+
+1:02:52.1 --> 1:02:56.7
+research like this so outside of what you're doing like what else do you think we need to focus on
+
+1:02:56.7 --> 1:03:07.1
+um yeah i mean like i said uh or like you said i i do think the ui ux is is huge and i think
+
+1:03:07.1 --> 1:03:13.5
+if you are building a ui ux in the space you better be talking to your potential customers
+
+1:03:13.5 --> 1:03:20.3
+um and you better be learning how they are using your product i think that is massively important
+
+1:03:20.3 --> 1:03:28.5
+You have to make this stuff easy to use and in a way that people understand how it's working.
+
+1:03:29.0 --> 1:03:33.0
+So I think that is very, very important.
+
+1:03:33.3 --> 1:03:34.9
+That's the biggest one I can think of.
+
+1:03:35.4 --> 1:03:35.5
+Yeah.
+
+1:03:36.7 --> 1:03:45.2
+Yes, because are most people holding these Bitcoin to off exchange or just using local Bitcoins as sort of a trade?
+
+1:03:45.5 --> 1:03:48.4
+So, yeah, local Bitcoins does custody the Bitcoin.
+
+1:03:48.6 --> 1:03:48.7
+Yeah.
+
+1:03:48.7 --> 1:03:55.5
+Um, I think what happens a lot of the time is, is, um, in a remittance case, like a user
+
+1:03:55.5 --> 1:04:01.0
+will buy Bitcoin off of a regulated exchange and then they will transfer it to local Bitcoins,
+
+1:04:01.6 --> 1:04:06.0
+local Bitcoins will then custody it and then they'll, um, offload it there.
+
+1:04:06.2 --> 1:04:08.2
+So, um, yeah.
+
+1:04:08.5 --> 1:04:08.8
+Yeah.
+
+1:04:08.9 --> 1:04:14.0
+And that, and the last question I've been forgetting for the last 10 minutes, it pops
+
+1:04:14.0 --> 1:04:18.5
+in my head and pops out is how much, uh, how much volume are we not seeing?
+
+1:04:18.5 --> 1:04:25.6
+Like how many traders are making relationships on these P2P exchanges and then just contacting each other directly outside of the website?
+
+1:04:25.9 --> 1:04:31.0
+I mean, there's no way I could answer that, but I think it's probably pretty damn big.
+
+1:04:31.6 --> 1:04:36.1
+Like, do you think what we're shown is the tip of the iceberg and everything else?
+
+1:04:36.3 --> 1:04:37.4
+I think I really do.
+
+1:04:38.0 --> 1:04:38.8
+I don't know.
+
+1:04:39.0 --> 1:04:45.0
+Like I said, I don't want to say any numbers, but it's a 1% fee to trade on local bitcoins.
+
+1:04:45.0 --> 1:04:48.5
+It's a 1% fee, 1% or 2% to pay on packs full.
+
+1:04:48.7 --> 1:04:52.1
+That in itself is an incentive for people to leave the exchange.
+
+1:04:52.3 --> 1:04:58.4
+In addition, when you leave the exchange, you can gain more privacy in what you're doing.
+
+1:04:59.9 --> 1:05:06.2
+And so, and the people that I've talked to, they do talk about that all the time.
+
+1:05:06.2 --> 1:05:09.2
+They say, yes, when I build up a relationship, we move off.
+
+1:05:09.3 --> 1:05:13.1
+And so I talked to a guy in Mexico City.
+
+1:05:14.0 --> 1:05:18.1
+he was a local bitcoins trader for quite a while. And he said,
+
+1:05:20.5 --> 1:05:28.7
+he said, I think he said his best month he did low seven figures volume, and none of it was on
+
+1:05:28.7 --> 1:05:34.5
+local bitcoins. And he doesn't even really use local bitcoins anymore. He has his network of
+
+1:05:34.5 --> 1:05:41.2
+people that know him. He's a known trader. He's been in the game for so long. And so he's not
+
+1:05:41.2 --> 1:05:45.7
+even really on local bitcoins much anymore local bitcoins could be just like an incubator for these
+
+1:05:45.7 --> 1:05:52.6
+huge trading it trading is yeah and so the only place you can look is on the blockchain at that
+
+1:05:52.6 --> 1:05:59.2
+point you um you can look at a number of transactions uh occurring across the network
+
+1:05:59.2 --> 1:06:04.3
+you have to look at the fees are people willing to pay money to send bitcoins that's really the
+
+1:06:04.3 --> 1:06:10.7
+only other way you could measure it if you had to guess i know you don't want to throw any hard
+
+1:06:10.7 --> 1:06:17.2
+numbers out there like yeah i in one of my articles i said it could be i would say the
+
+1:06:17.2 --> 1:06:25.5
+lowest it could be would maybe be 30 of what we're seeing on on local bitcoins in paxville
+
+1:06:25.5 --> 1:06:30.8
+so that's the lowest it could be and the highest it could be would be like a few multiples of the
+
+1:06:30.8 --> 1:06:35.6
+volume that we're seeing on local bitcoins in paxville so it i think it could be pretty darn
+
+1:06:35.6 --> 1:06:46.9
+big but who knows yeah um there's all sorts of these um whatsapp groups and in telegram groups
+
+1:06:46.9 --> 1:06:51.9
+that people trade on all the time yeah what are the biggest worries of these traders just
+
+1:06:51.9 --> 1:07:03.0
+government crackdown tax man jail no i i think a lot of these users they they're in countries
+
+1:07:03.0 --> 1:07:10.8
+where things are so chaotic that they're not really worried about um they're not even a blip
+
+1:07:10.8 --> 1:07:14.5
+on the radar of the government the government's just trying to hold things together you know um
+
+1:07:15.1 --> 1:07:21.0
+i i think their biggest worry is just getting scammed um in some way um
+
+1:07:22.5 --> 1:07:28.3
+they they go into a trade uh that they thought they were going to get something out of it and
+
+1:07:28.3 --> 1:07:34.8
+then through some trickery, they lost their money. Every single trader I've talked to has
+
+1:07:34.8 --> 1:07:39.3
+some sort of story about that. And what's interesting is that they almost always blame
+
+1:07:39.3 --> 1:07:47.0
+themselves, which is, I think, yeah, it is really core to a lot of people in Bitcoin is like they
+
+1:07:47.0 --> 1:07:54.0
+do kind of, they understand that they're playing in the Wild West right now. And if they get burned,
+
+1:07:54.0 --> 1:07:59.6
+that's kind of a part of the learning experience and I think there's also in like libertarian
+
+1:07:59.6 --> 1:08:05.2
+ideology there is that kind of self-accountability and I shouldn't have done that or I should have
+
+1:08:05.2 --> 1:08:11.5
+been smarter so that's kind of interesting to see as well yeah what are your um speaking of
+
+1:08:11.5 --> 1:08:16.0
+libertarian ideology I'm just like interested to get your thoughts on America the current state
+
+1:08:16.0 --> 1:08:24.7
+of america the world politics it seems like things are in a very uh volatile and um i don't
+
+1:08:24.7 --> 1:08:29.1
+want to talk about like politics directly but it seems like the world is at a very volatile
+
+1:08:29.9 --> 1:08:34.5
+inflection point like do you do you see bitcoin as an imperative or something like it as an
+
+1:08:34.5 --> 1:08:43.7
+imperative to to curb uh the state and its power i think that uh yes i do think bitcoin
+
+1:08:43.7 --> 1:08:52.4
+will keep governments honest. It will force governments to be more honest. I personally
+
+1:08:52.4 --> 1:08:57.0
+think we've already seen it happen. I think Bitcoin has already influenced the policy in
+
+1:08:57.0 --> 1:09:05.1
+Venezuela because the Venezuelan government imposes XYZ policies and then people use Bitcoin
+
+1:09:05.1 --> 1:09:09.7
+and get around those policies and it kind of forces the government's hand. And I'm not saying
+
+1:09:09.7 --> 1:09:15.4
+that bitcoin is like you know the biggest reason for this but i think it has already played a part
+
+1:09:15.4 --> 1:09:24.4
+in changing government policy to be a little more honest yeah damn man it's uh it's great like do you
+
+1:09:25.8 --> 1:09:31.5
+it's then the governments get involved too so like on top of that keeping them honest
+
+1:09:32.4 --> 1:09:36.4
+uh like the venezuelan government being able to tell where people are mining bitcoin and
+
+1:09:36.4 --> 1:09:41.7
+confiscate their miners and then talk about nefarious use case of bitcoin potentially i mean
+
+1:09:43.0 --> 1:09:49.4
+it's hard like i consider the mandor like mandora and the putin like regimes terrible but like uh
+
+1:09:49.4 --> 1:09:54.1
+if you throw sanctions on these countries and they still need to buy economic goods and they're
+
+1:09:54.1 --> 1:09:58.0
+trying to feed their citizens using bitcoin to buy goods from russia and stuff like that
+
+1:09:58.0 --> 1:10:05.0
+but uh to the u.s it's a completely nefarious uh yeah so that's kind of another it depends on
+
+1:10:05.0 --> 1:10:11.0
+what your perspective is you could argue that um these rogue states using bitcoin is also
+
+1:10:11.0 --> 1:10:18.4
+it's like a way of keeping these world this world hegemon honest in a sense because
+
+1:10:21.5 --> 1:10:27.7
+you know you definitely the u.s government i think has probably leveraged the power of its
+
+1:10:27.7 --> 1:10:33.9
+network effects of its dollar and of its military force to get other countries to do certain things
+
+1:10:34.4 --> 1:10:43.1
+And so just as those governments force their citizens to do certain things, America forces these smaller countries to do these certain things.
+
+1:10:43.3 --> 1:10:52.3
+And I think on different levels, Bitcoin is keeping all of these entities a little more honest, and it will make them a little more honest.
+
+1:10:52.8 --> 1:10:56.3
+Yeah, somebody's been in the Navy and served our country. Thank you.
+
+1:10:57.8 --> 1:11:02.5
+Is there stuff that you saw while you were working for the state?
+
+1:11:02.5 --> 1:11:09.1
+that? No, I mean, the Navy was very, very good to me. They, like I told you before the interview
+
+1:11:09.1 --> 1:11:14.3
+started, um, yeah, I didn't have a lot of direction in life before the military and they gave me a lot
+
+1:11:14.3 --> 1:11:19.6
+of direction. They gave me excellent training. They're still paying for my education. Uh, very
+
+1:11:19.6 --> 1:11:26.9
+grateful for all that. Um, but when I was in the Navy, uh, it is a gigantic bureaucracy and there's
+
+1:11:26.9 --> 1:11:34.7
+a ton of inefficiency in government institutions and so I guess you could say that was one thing
+
+1:11:34.7 --> 1:11:42.2
+that I learned when I was in the military is there is a lot of inefficiency when the incentives are
+
+1:11:42.2 --> 1:11:46.9
+not aligned correctly like for example if you if you're in the go if you work in the government
+
+1:11:46.9 --> 1:11:52.4
+for a long time a lot of government workers they just they're they're going for that pension check
+
+1:11:52.4 --> 1:11:56.8
+and they're doing just a good enough a job to get to that pension,
+
+1:11:56.8 --> 1:11:59.2
+and they're not doing any better job than that.
+
+1:12:00.4 --> 1:12:06.0
+And so I think that taught me a little bit of a lesson, yeah.
+
+1:12:06.3 --> 1:12:06.6
+Yeah.
+
+1:12:09.4 --> 1:12:14.0
+That's – what was – yeah, no, and I mean it's –
+
+1:12:14.0 --> 1:12:18.1
+you're talking to somebody who worked for uh, a cap and maybe a Navy –
+
+1:12:18.7 --> 1:12:22.3
+a Naval captain for eight summers down the shore.
+
+1:12:22.8 --> 1:12:23.2
+You did?
+
+1:12:23.4 --> 1:12:23.7
+Yeah, yeah.
+
+1:12:23.9 --> 1:12:24.1
+Huh.
+
+1:12:24.4 --> 1:12:25.2
+What did you do?
+
+1:12:25.4 --> 1:12:26.7
+I worked at a hot dog stand.
+
+1:12:27.0 --> 1:12:27.6
+Ah, okay.
+
+1:12:27.9 --> 1:12:32.2
+And the owner was a naval captain.
+
+1:12:32.3 --> 1:12:32.8
+It's actually funny.
+
+1:12:33.0 --> 1:12:35.0
+The town in which the hot dog stand resided,
+
+1:12:35.0 --> 1:12:38.6
+you're only allowed to get a permit to start a hot dog stand
+
+1:12:38.6 --> 1:12:39.7
+if you're a member of the military.
+
+1:12:40.0 --> 1:12:40.5
+I see.
+
+1:12:41.0 --> 1:12:41.4
+Bureaucracy.
+
+1:12:41.7 --> 1:12:41.9
+Right?
+
+1:12:42.6 --> 1:12:51.5
+No, but Bubba would echo the sentiment you said about,
+
+1:12:51.5 --> 1:12:58.5
+like being great from a uh getting your shit in order perspective great life lessons and all that
+
+1:12:58.5 --> 1:13:03.8
+but then uh the bureaucracy as well definitely got into things like sitting in the ocean
+
+1:13:04.5 --> 1:13:10.2
+blowing up random random boats and stuff like that there's really hanging out not really doing
+
+1:13:10.2 --> 1:13:16.0
+too much but yeah it's uh it's crazy it's interesting because a lot of people like to
+
+1:13:16.0 --> 1:13:20.2
+hate on the state and the army and they figure about the individuals who actually build up this
+
+1:13:20.2 --> 1:13:24.7
+stuff right and yeah you're all free thinkers there's a lot of red-blooded freedom-loving
+
+1:13:24.7 --> 1:13:31.5
+privacy-loving people in government as well and you you can't forget that yeah the fifth the fifth
+
+1:13:31.5 --> 1:13:36.1
+column if you will right do you think there's there's more than people would like to say that
+
+1:13:36.1 --> 1:13:43.7
+again explain that the fifth what the fifth column uh not understanding people people who uh
+
+1:13:44.9 --> 1:13:49.9
+so edward snowden would be like fifth column i think somebody somebody whistleblower
+
+1:13:49.9 --> 1:13:57.2
+blowers people oh i see people who have uh the true uh the true best interest of the people at
+
+1:13:57.2 --> 1:14:03.6
+heart within these bureaucracies that sometimes may uh uh not be working in people's best interest
+
+1:14:03.6 --> 1:14:11.6
+in some people's mind i see yeah um debatable like snowman may not be the best example but like
+
+1:14:11.6 --> 1:14:20.4
+somebody uh the representatives uh mchenry and davidson who are pro bitcoin would be fifth column
+
+1:14:20.4 --> 1:14:25.8
+okay to bitcoiners they're in the government and pushing for something that is yeah it's sort of
+
+1:14:25.8 --> 1:14:31.1
+for the people's rights and yeah it's a bit abrasive to the the uh the incumbent system
+
+1:14:31.1 --> 1:14:40.4
+a lot of absolutely a lot of um people recognize that uh big government can uh create problems a
+
+1:14:40.4 --> 1:14:47.9
+lot of the time yeah yeah well where can we find out more obviously we go to usefultulips.org
+
+1:14:47.9 --> 1:14:53.7
+what you already described how uh you need help on the front end and stuff like that what how
+
+1:14:53.7 --> 1:15:00.4
+would you encourage others to to help in this sort of uh research like again just picking up
+
+1:15:00.4 --> 1:15:07.0
+the phone cold calling these yeah if you're one of those people who uses bitcoin in a really cool
+
+1:15:07.0 --> 1:15:13.8
+a novel way reach out to me um you know like i said there's nothing stopping anybody from
+
+1:15:13.8 --> 1:15:19.6
+from digging in and and uh finding out more you just follow your curiosity if you're interested
+
+1:15:19.6 --> 1:15:27.2
+in this stuff um yeah go for it so well man i can't thank you enough for the work you're doing
+
+1:15:27.2 --> 1:15:34.3
+it's truly i think uh very underrated right now very important imperative if you will again we
+
+1:15:34.3 --> 1:15:35.8
+We need to figure out how people are using Bitcoin.
+
+1:15:36.1 --> 1:15:40.1
+And I'm very thankful that you're doing what you do and that you're here with us.
+
+1:15:40.7 --> 1:15:43.4
+And thank you very much for having me on the show.
+
+1:15:43.6 --> 1:15:44.3
+I appreciate it.
+
+1:15:44.4 --> 1:15:48.0
+I had to knock on the door a couple of times.
+
+1:15:48.0 --> 1:15:48.8
+We finally got in.
+
+1:15:48.9 --> 1:15:49.5
+Yeah, yeah.
+
+1:15:49.9 --> 1:15:50.3
+All right, dude.
+
+1:15:51.2 --> 1:15:52.4
+That's all we got this week, freaks.
+
+1:15:52.6 --> 1:15:53.1
+Peace and love.

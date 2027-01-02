@@ -1,0 +1,4964 @@
+0:00:00.5 --> 0:00:05.4
+Well, hey there, freaks. It's your boy Marty here on a Friday afternoon. Sorry for dropping
+
+0:00:05.4 --> 0:00:13.0
+this episode late today. I had a long morning. I watched an hour-long demo of the Unchained
+
+0:00:13.0 --> 0:00:19.5
+Capitals Caravan product. Dope. Go check that out if you haven't already. Gonna be a game
+
+0:00:19.5 --> 0:00:25.1
+changer for the multi-sig game. Then I had a dentist appointment. I had to run to a lunch.
+
+0:00:25.7 --> 0:00:31.8
+now i'm just getting back to my apartment and finally have time to record these ads and get
+
+0:00:31.8 --> 0:00:35.2
+this episode up i really like this episode had an incredible time earlier this week
+
+0:00:35.2 --> 0:00:42.4
+sitting down with will reeves from uh the fold team the founder of fold uh we had a good time
+
+0:00:42.4 --> 0:00:48.1
+drinking some very very good mezcal that will was kind enough to provide for the for the recording
+
+0:00:49.0 --> 0:00:54.2
+uh we waxed poetic for about two hours about fold how the app came to be what it's like building a
+
+0:00:54.2 --> 0:00:59.6
+distributed team what it's like building uh on a protocol like lightning which isn't fully
+
+0:00:59.6 --> 0:01:08.2
+fleshed out yet and how you sort of bridge the gap between uh new users um who aren't as technical
+
+0:01:08.2 --> 0:01:13.9
+and the cypher punks that we hope everybody can be eventually uh when they are leveraging
+
+0:01:14.5 --> 0:01:19.9
+technology like bitcoin i think you guys are really going to like this episode um will's great
+
+0:01:19.9 --> 0:01:26.9
+dude uh wound up rapping about uh wine country by the end of the episode got pretty cosmic
+
+0:01:28.0 --> 0:01:30.7
+so i think you guys are going to enjoy this episode of tales from the crypt is brought to
+
+0:01:30.7 --> 0:01:35.3
+you by cash app as you know cash app is the simplest way to send and save money and now
+
+0:01:35.3 --> 0:01:40.1
+the simplest way to try to grow your money introducing cash app investing unlike investing
+
+0:01:40.1 --> 0:01:46.3
+tools that only let you buy entire shares of stock cash app lets you instantly invest as little or as
+
+0:01:46.3 --> 0:01:52.4
+much as you want excuse me we're stacking slivers of shares now freaks this way when your favorite
+
+0:01:52.4 --> 0:01:56.7
+company's stock is just a little too expensive just a little out of your reach you can still
+
+0:01:56.7 --> 0:02:04.1
+own a piece with as little as one dollar you can stack it you can stack a sliver a dollar's worth
+
+0:02:04.1 --> 0:02:09.3
+of a sliver of a stock there we go and because uh cash app is directly connected to your bank
+
+0:02:09.3 --> 0:02:13.2
+account there are no four to five day waiting periods for inbound transfers so you can start
+
+0:02:13.2 --> 0:02:18.0
+investing today brokerage services are provided by cash app investing a subsidiary of square
+
+0:02:18.0 --> 0:02:23.5
+and members sipc and as always they still have the incredible boost program which i use every
+
+0:02:23.5 --> 0:02:27.8
+day use it at my local coffee shop this morning saved myself a dollar i usually use that dollar
+
+0:02:27.8 --> 0:02:33.4
+to tip the uh the coffee people you get a free tip in you get some good social cue points there
+
+0:02:33.4 --> 0:02:38.9
+and then uh you're you're really not spending that dollar you're saving it or are you spending it you
+
+0:02:38.9 --> 0:02:44.4
+are spending it but it's a dollar you would not have otherwise had if you did not have your coffee
+
+0:02:44.4 --> 0:02:49.4
+boost on and on top of that of course you're still gonna be able to stack sats uh sell sats send sats
+
+0:02:49.4 --> 0:02:54.2
+receive sats on the app as well and if you have not downloaded the app yet what the hell are you
+
+0:02:54.2 --> 0:02:59.9
+waiting for use the code stacking sats that's one word and you're gonna get ten dollars when you sign
+
+0:02:59.9 --> 0:03:05.5
+up for the cash app and cash app will send ten dollars to our good friends at owls lacrosse
+
+0:03:08.8 --> 0:03:13.4
+owls lacrosse so download the cash app from the app store google play store today use the code
+
+0:03:13.4 --> 0:03:18.5
+stacking sats get that ten dollars help our good friends out and then go check out our good friends
+
+0:03:18.5 --> 0:03:23.8
+at casa freaks how confident are you in your key security what keeps you up at night in your personal
+
+0:03:23.8 --> 0:03:28.6
+opsec with your personal opsec plan have you gotten set up with multi-set yet does your key
+
+0:03:28.6 --> 0:03:33.3
+setup have a single point of failure how protected are your seed phrases are you even asking yourself
+
+0:03:33.3 --> 0:03:37.4
+these questions our good friends at casa are thinking about these questions and they drummed
+
+0:03:37.4 --> 0:03:43.2
+up one of the smartest and most secure ways to hodl your bitcoin no kyc no altcoins no percentage
+
+0:03:43.2 --> 0:03:48.5
+fee on your bitcoin no one standing between you and your keys these guys have really worked hard
+
+0:03:48.5 --> 0:03:55.6
+to create a white glove service for multi-sig for you freaks all right so use the promo code tftc to
+
+0:03:55.6 --> 0:04:01.3
+get up to 250 off your casa membership they have many different tiers and you can find out about
+
+0:04:01.3 --> 0:04:08.0
+those tiers by emailing the casa team directly at membership at team.casa for a free demo put
+
+0:04:08.0 --> 0:04:12.1
+them through their test ask them your hardest offset questions have them walking through the
+
+0:04:12.1 --> 0:04:15.9
+product in the different tiers because they do have different tiers but all memberships come
+
+0:04:15.9 --> 0:04:20.8
+with a full set of hardware wallets for your multi-sig plus the casa node now the casa node
+
+0:04:20.8 --> 0:04:26.1
+too uh faraday bags and early access to all future casa products and if you're in that diamond and
+
+0:04:26.1 --> 0:04:32.5
+platinum membership level you're going to get 24 7 vip service dedicated client advisors and
+
+0:04:32.5 --> 0:04:38.6
+custom onboarding and opsec plans so go check them out go to keys.casa slash keymaster to check out
+
+0:04:38.6 --> 0:04:45.5
+their multi-sig or email them at membership at team.casa use that code tftc and get up to 250
+
+0:04:45.5 --> 0:04:49.7
+dollars off love what they're building love everything that's going on right now in bitcoin
+
+0:04:49.7 --> 0:04:54.6
+love this conversation with will reeds learn about the fold app what they're doing and a little bit
+
+0:04:54.6 --> 0:05:11.5
+about wine country enjoy freaks what is up freaks welcome back to tales from the crypt
+
+0:05:11.5 --> 0:05:14.2
+i gotta take a sip because i just cheers and didn't sip yet
+
+0:05:17.4 --> 0:05:21.0
+it's your boy marty ben drinking some delicious mezcal provided by
+
+0:05:21.0 --> 0:05:22.8
+Hi, our boy Will Reeves.
+
+0:05:22.9 --> 0:05:23.9
+Will, welcome to the podcast.
+
+0:05:24.2 --> 0:05:25.1
+How's it going, freaks?
+
+0:05:25.1 --> 0:05:26.1
+Marty, good to be here.
+
+0:05:26.3 --> 0:05:26.8
+Thanks for coming.
+
+0:05:27.5 --> 0:05:32.5
+For you freaks that don't know, Will is the founder of FoldApp, an app that just launched
+
+0:05:32.5 --> 0:05:34.5
+a couple months ago, end of September, correct?
+
+0:05:34.8 --> 0:05:41.3
+Yeah, we've been in beta for a little bit, end of September, but we've been around for
+
+0:05:42.1 --> 0:05:42.5
+a while.
+
+0:05:42.5 --> 0:05:43.4
+Been around for quite a while.
+
+0:05:43.6 --> 0:05:46.0
+Yeah, we've seen the ups and downs of Bitcoin.
+
+0:05:46.2 --> 0:05:46.4
+Yeah.
+
+0:05:47.3 --> 0:05:49.5
+Before we get into the FoldApp, you were just saying you were in Asia?
+
+0:05:50.7 --> 0:05:57.0
+i was uh let's see spent about a month and a half out in in thailand which was an experience
+
+0:05:57.0 --> 0:06:03.2
+what was that like you know i had to take the the took my dad out for his um 65th birthday
+
+0:06:03.8 --> 0:06:10.7
+flex the remote work possibilities world worldwide bitcoin um and at the time of my life i used to i
+
+0:06:10.7 --> 0:06:16.9
+used to go to asia quite a bit growing up my dad was a um wine salesman out there and so he would
+
+0:06:16.9 --> 0:06:24.1
+bring me when I was young, super blonde and, uh, just take me to like dinners with the, where the
+
+0:06:24.1 --> 0:06:28.8
+red army would be buying wine from them. And just, I was just completely in awe and had no idea what
+
+0:06:28.8 --> 0:06:33.7
+was going on. So it was good to have a return. That's pretty bad-ass. Hey, we were, uh, pre
+
+0:06:33.7 --> 0:06:38.3
+interview talking here. You're from Northern California from wine country. I am a big fan
+
+0:06:38.3 --> 0:06:45.2
+of wine country and, uh, you're boys with, uh, a wine club that we're part of scribe. Yeah. Love
+
+0:06:45.2 --> 0:06:50.3
+scribe shout out to scribe um you'll have to come by next time you're out there give me a give me a
+
+0:06:50.3 --> 0:06:56.0
+shout i definitely do um when you said your voice of those guys i was like i'm definitely gonna text
+
+0:06:56.0 --> 0:07:01.9
+him the next time i'm out there um but so what was your how did you hop around thailand you stay in
+
+0:07:01.9 --> 0:07:07.3
+one spot no i think i went just about everywhere you can go i started in bangkok saw that absolutely
+
+0:07:07.3 --> 0:07:17.2
+wild city um the just riding around the tuk-tuks there street food was phenomenal um then up north
+
+0:07:17.2 --> 0:07:22.6
+got to see some island action down south almost cross paths with dan held when he was out there
+
+0:07:22.6 --> 0:07:27.5
+actually which would which would have been quite a thing quite quite uh it's always great running
+
+0:07:27.5 --> 0:07:32.7
+into bitcoiners and running parts of the world they're everywhere were you were you actively
+
+0:07:32.7 --> 0:07:36.3
+seeking out bitcoiners when you're on your travels no but it's you know of course you're
+
+0:07:36.3 --> 0:07:39.7
+just out there you're you know you're you're you're putting stuff out there and then you know
+
+0:07:39.7 --> 0:07:45.0
+people hit you in the dm saying oh i'm i'm in the town right next uh right next to you let's hang
+
+0:07:45.0 --> 0:07:51.9
+out um i actually had a crazy i don't even want to blow up this guy's opsec but very large bitcoiner
+
+0:07:51.9 --> 0:07:58.0
+uh very active on twitter i was driving in in chiang mai i look out my window and he's just
+
+0:07:58.0 --> 0:08:05.7
+walking down the street with his family i had no idea he actually lived there um and so uh i
+
+0:08:05.7 --> 0:08:09.4
+couldn't get away from it's hard to get away from us we're a small group but we're everywhere how
+
+0:08:09.4 --> 0:08:16.8
+many people were in chiang mai oh thousands thousands uh what's uh what was your favorite
+
+0:08:16.8 --> 0:08:24.6
+part of thailand uh food uh food was amazing people were incredible my favorite thing i did
+
+0:08:24.6 --> 0:08:30.2
+i i went on his boat and just floated down the mekong river for like three days with this um
+
+0:08:30.2 --> 0:08:35.2
+about a group of 20 people and so you're with the same group you had no idea who they were getting
+
+0:08:35.2 --> 0:08:39.6
+now on the getting on the boat and then at the end you're just like playing cards with them you
+
+0:08:39.6 --> 0:08:45.0
+know sharing beer laos and uh just you know the stuff that you see out there is just incredible
+
+0:08:46.0 --> 0:08:55.5
+yeah asia's uh a uh frontier i've not explored yet yeah i think i've got a kind of sack up and
+
+0:08:55.5 --> 0:09:00.4
+get over to asia i've heard beautiful things i'd love to uh to check out thailand in particular
+
+0:09:01.2 --> 0:09:05.0
+that spot i'll give you recommendations i actually got speaking more bitcoiners
+
+0:09:05.0 --> 0:09:10.1
+peter mccormick has an incredible um itinerary that he can give out
+
+0:09:10.9 --> 0:09:16.9
+did you did you follow as much as i could i it checks out what uh what's the idea is there
+
+0:09:16.9 --> 0:09:22.9
+activities uh bars you know it was more just the spots where to go to make sure that you're hitting
+
+0:09:22.9 --> 0:09:28.4
+it's a big it's a big place yeah so you know it's um so it was just making sure you know you can you
+
+0:09:28.4 --> 0:09:33.9
+can go a lot of places and so just finding out the right spots and you know good itinerary what
+
+0:09:33.9 --> 0:09:40.4
+was it like working while you're over there uh insomniac that's what it makes you become uh
+
+0:09:40.4 --> 0:09:47.8
+the the time change is difficult so you basically start at around 8 p.m and uh you take the late
+
+0:09:47.8 --> 0:09:52.1
+shift right as everyone's waking up and you probably you know wake up again at 6 a.m but
+
+0:09:52.1 --> 0:09:57.1
+the good part is that you have the whole day just to mess around explore so that was positive yeah
+
+0:09:57.1 --> 0:10:13.8
+Yeah, and I work for a remote team, too, and it's interesting, coming from an office job to a remote team, the sort of habits you have to develop and you have to be responsible for yourself.
+
+0:10:13.9 --> 0:10:19.4
+Oh, yeah, and the rest of the team needs to flex as well, even to just where everyone else is, right?
+
+0:10:19.4 --> 0:10:26.3
+And so I think the beauty of, like, a remote team is understanding that, you know, people are going to find themselves in different situations.
+
+0:10:26.3 --> 0:10:29.9
+You know, life is going to take them different places, family, work stuff.
+
+0:10:29.9 --> 0:10:40.5
+And, you know, the team is less about, is as equally flexible in, like, in the work and also in the kind of lifestyle that they let, you know, everyone else live around them.
+
+0:10:40.7 --> 0:10:41.0
+All right.
+
+0:10:41.0 --> 0:10:45.0
+So I guess we'll start our dive into Fold from a unique angle.
+
+0:10:45.0 --> 0:10:49.2
+How do you go about picking the people to be on this distributed team?
+
+0:10:49.4 --> 0:10:54.6
+um this is uh this is what this is one of the things where i'm constantly thinking of because
+
+0:10:54.6 --> 0:11:00.0
+you know we're you know we're small we're about six people and so each person you add is is is
+
+0:11:00.0 --> 0:11:05.5
+changes could considerably change the entire culture could for better for worse and so far
+
+0:11:05.5 --> 0:11:10.7
+we've been super lucky that it's uh for whatever reason and i'm starting to figure out what the
+
+0:11:10.7 --> 0:11:16.1
+formula is is that we've been we've been choosing we've been betting on the right people so what
+
+0:11:16.1 --> 0:11:23.0
+we've learned is um you know there's a lot of people who will come within the within kind of
+
+0:11:23.0 --> 0:11:30.5
+the bitcoin or crypto ecosystem that are you know looking for work looking for gigs but um and you
+
+0:11:30.5 --> 0:11:35.1
+want someone passionate about just what we're doing you know it's not an easy place to work
+
+0:11:35.1 --> 0:11:40.8
+and so you need to believe in something and find your place in it and so that's important but even
+
+0:11:40.8 --> 0:11:46.1
+more that is just being excellent at what you do. And outside of that, bringing a fresh perspective
+
+0:11:46.1 --> 0:11:52.5
+is what I look for. But I'd say the key thing for us is that every single person on the team
+
+0:11:52.5 --> 0:12:00.8
+was a direct referral or had worked with someone else on the team. So everybody had spent time
+
+0:12:00.8 --> 0:12:05.6
+a year, two years already working with, you know, one of the other teammates and brought them on.
+
+0:12:05.6 --> 0:12:11.7
+who's like vouched for them already had a you know a good way of working with them that has
+
+0:12:11.7 --> 0:12:16.6
+just makes them able to just get on the team hit the ground running and just like mesh with the
+
+0:12:16.6 --> 0:12:22.5
+culture like um after crypto springs we did our first off site in uh in palm springs we've got
+
+0:12:22.5 --> 0:12:27.8
+the whole team down there and you know it's one thing to to see each other on hangouts or zoom
+
+0:12:27.8 --> 0:12:30.9
+every day and then work there but when you get everyone in the room it's like all right how
+
+0:12:30.9 --> 0:12:36.1
+how are we all gonna act we like each other you know and uh this was one of just the most fun
+
+0:12:36.1 --> 0:12:41.4
+times i've had just hanging out with good people and so when you are also doing good work you know
+
+0:12:41.4 --> 0:12:48.4
+you're doing something right yeah that's i mean a common theme on this podcast is uh pumping the
+
+0:12:48.4 --> 0:12:52.7
+the amount of good people that you meet along the way in this bitcoin journey so what the hell are
+
+0:12:52.7 --> 0:12:58.7
+you guys building fold app uh i've been using it a bit uh actually to buy amazon vouchers to shop on
+
+0:12:58.7 --> 0:13:04.0
+amazon using bitcoin via the lightning network i think i've been buying 50 voucher i think about
+
+0:13:04.0 --> 0:13:12.0
+100 no 50 um about a 50 about 250 vouchers via lightning transaction when i did it from my zap
+
+0:13:12.0 --> 0:13:18.8
+wallet did it pretty seamlessly within the app and just have loaded up my amazon account that's uh
+
+0:13:18.8 --> 0:13:26.1
+been my experience up to this point so what uh what are we building at fold why are you building
+
+0:13:26.1 --> 0:13:33.0
+it, how did you get to this point? Yeah. I mean, in short, we're trying to build a Trojan horse
+
+0:13:33.0 --> 0:13:37.7
+for hyper-Bitcoinization. How do we get Bitcoin to the most amount of people in the shortest
+
+0:13:37.7 --> 0:13:42.9
+amount of time while educating them about what it is? Because ultimately, Fold is trying to
+
+0:13:44.6 --> 0:13:49.0
+bring Bitcoin and make it accessible and rewarding to everybody. And so that means reaching far
+
+0:13:49.0 --> 0:13:54.0
+beyond those that even currently have it. And so, you know, right now as it stands,
+
+0:13:55.5 --> 0:14:00.6
+Fold allows you to earn Bitcoin while shopping at, you know, the retailers and businesses that
+
+0:14:00.6 --> 0:14:05.9
+you visit every day, whether that's through a credit card, or you can even earn even more
+
+0:14:05.9 --> 0:14:10.6
+cash back if you use Lightning and Bitcoin. So the idea is that we make, we lower the barrier
+
+0:14:10.6 --> 0:14:18.5
+to entry to gaining exposure to Bitcoin, make it as simple as possible, but don't stop there.
+
+0:14:18.5 --> 0:14:23.6
+The idea is that we're going to continue bringing these users, these noobs down the
+
+0:14:23.6 --> 0:14:28.4
+rabbit hole, introducing them more and more to what Bitcoin, the asset, can do along the
+
+0:14:28.4 --> 0:14:28.6
+way.
+
+0:14:28.6 --> 0:14:33.6
+And so my favorite use case and my favorite user journey is, you know, the person that
+
+0:14:33.6 --> 0:14:39.3
+has been curious about Bitcoin, you know, they sync their credit card or debit card
+
+0:14:39.3 --> 0:14:40.3
+and start to earn it.
+
+0:14:40.6 --> 0:14:44.8
+You know, they see the numbers start to go up a little bit and then they look and see,
+
+0:14:44.8 --> 0:14:50.8
+okay i understand a little bit what bitcoin is and uh i've been taught about like what a wallet
+
+0:14:50.8 --> 0:14:57.5
+is now i've been introduced what you know to some good wallets um and unfold i can get like you know
+
+0:14:57.5 --> 0:15:02.4
+three four percent more back um if i start spending bitcoin and
+
+0:15:02.4 --> 0:15:15.3
+And so what you see people do is start to transfer, and this is true of 20% of our users that come in with credit card, and they transfer over to spending with Lightning in a period of about 30 to 40 days.
+
+0:15:15.6 --> 0:15:23.7
+And so, you know, the idea is that we're educating about Bitcoin as a, you know, store of value, as an asset of savings that they can start to accumulate.
+
+0:15:24.8 --> 0:15:28.9
+But at the end is to start to show all the various different ways Bitcoin can be used.
+
+0:15:29.4 --> 0:15:33.0
+Why do you think your users are deciding to use Lightning predominantly?
+
+0:15:33.9 --> 0:15:36.5
+Well, partly it's because we only allow them in the app to use Lightning.
+
+0:15:38.0 --> 0:15:42.1
+You know, Fold originally was on-chain payments in the Starbucks.
+
+0:15:42.9 --> 0:15:46.5
+And you can imagine what that experience is like, holding up the line for 10 minutes.
+
+0:15:46.8 --> 0:15:51.0
+You may pay a hefty fee for a $5 cup of coffee.
+
+0:15:51.1 --> 0:15:56.2
+You may pay $1, $2, and it just makes zero sense for any kind of retail payment capacity.
+
+0:15:56.2 --> 0:16:02.8
+And so we knew that Lightning was going to be the only place that would make Bitcoin
+
+0:16:04.1 --> 0:16:09.1
+an ability to make it as a medium of exchange at all.
+
+0:16:09.2 --> 0:16:12.7
+And so we knew that this would be the great experiment was going to be with Lightning.
+
+0:16:12.9 --> 0:16:17.1
+And so pretty much with this launch of the app is we just cut right to the chase
+
+0:16:17.1 --> 0:16:25.3
+and are allowing users to directly experience Layer 2 as seamlessly and easy as possible.
+
+0:16:25.3 --> 0:16:37.4
+So we work directly with a lot of the, you know, great wallets to make sure that onboarding is great so that users first experience there is as rewarding as they could have expected from their credit card, if not even more.
+
+0:16:37.6 --> 0:16:44.1
+And we try to incentivize it more by, you know, by giving pretty much unprecedented cashback rewards to them in Bitcoin.
+
+0:16:45.0 --> 0:16:49.6
+What's it like pitching this to the merchants on the other side?
+
+0:16:49.6 --> 0:16:55.6
+this is uh you know there's the the story of merchant adoption in bitcoin has been long
+
+0:16:55.6 --> 0:17:03.7
+and fraught and um you know the the original uh you know days of going to merchants and saying
+
+0:17:03.7 --> 0:17:07.6
+you know this is a whole new asset that you need to accept there's all these people that wanting
+
+0:17:07.6 --> 0:17:12.5
+to spend it you know that just never came to fruition that that led to a lot of false starts
+
+0:17:12.5 --> 0:17:17.8
+really and so you had you know i think there was you know expedia i think or priceline and steam
+
+0:17:17.8 --> 0:17:23.5
+all these you know big retailers you know said okay let's check it out and the demand wasn't
+
+0:17:23.5 --> 0:17:28.4
+there and part of the reason is that the experience of spending bitcoin on chain is
+
+0:17:28.4 --> 0:17:35.2
+absolutely terrible there's no incentives at all for anyone to do that and so now when we look at
+
+0:17:35.2 --> 0:17:39.1
+this is that we've changed the conversation it's number one saying to these merchants
+
+0:17:40.2 --> 0:17:46.0
+we know uh that you're looking for new cut new customers you know that is a need that you have
+
+0:17:46.0 --> 0:17:50.4
+right now and there are a lot of people out there especially young people you're trying to get their
+
+0:17:50.4 --> 0:17:56.6
+dollars who would rather receive their rewards and loyalty points in bitcoin as opposed to you know
+
+0:17:56.6 --> 0:18:02.5
+your d-based internal loyalty system or your airline miles that constantly get changed and so
+
+0:18:02.5 --> 0:18:09.1
+um you know for for consumers it's it says you know bitcoin's pretty clearly a better reward
+
+0:18:09.1 --> 0:18:14.4
+maybe not money in their eyes yet but it's very very clearly a better reward than anything else
+
+0:18:14.4 --> 0:18:18.1
+on the market. And so we can approach these merchants saying, this is a, this is a big
+
+0:18:18.1 --> 0:18:23.0
+opportunity for you to stand out from the crowd. And so that's initially where the conversation
+
+0:18:23.0 --> 0:18:29.3
+starts is just how do we get more customers to you? Um, but the idea is to, uh, do the same
+
+0:18:29.3 --> 0:18:34.2
+thing we do to, to users is to educate them more and more, bring them further and further down the
+
+0:18:34.2 --> 0:18:39.2
+rabbit hole of the other benefits Bitcoin can bring. And so very quickly, the, the conversation
+
+0:18:39.2 --> 0:18:43.9
+changes to, okay, what else, what else can this, what can add to you, to you as a merchant,
+
+0:18:43.9 --> 0:18:49.9
+your payment processor. And, uh, what they see is that when users spend like, uh, via lightning or
+
+0:18:49.9 --> 0:18:56.4
+Bitcoin with us, there are zero chargebacks and there are zero processing fees. And for merchants,
+
+0:18:56.4 --> 0:19:02.8
+that's multi multi-billion dollar problem that they face every, every year. And, you know,
+
+0:19:03.0 --> 0:19:08.7
+on average their, their transaction fee is two to 5% and it's increasing more and more as credit
+
+0:19:08.7 --> 0:19:14.0
+cards are trying to give more and more rewards to lure new lure new users they're putting that
+
+0:19:14.0 --> 0:19:18.7
+more on the merchants to pay more fees and so it's it's kind of a way that it's hitting them
+
+0:19:18.7 --> 0:19:24.0
+right at this interesting point where fraud is increasing with with credit and debit cards
+
+0:19:24.7 --> 0:19:29.9
+processing fees are too and so they start to at least think about this it's now we're definitely
+
+0:19:29.9 --> 0:19:34.3
+not in a place right now where they're going to start adopting it at all this is you know for the
+
+0:19:34.3 --> 0:19:38.4
+most part they're still like okay what is bitcoin why are there no chargebacks what is
+
+0:19:38.4 --> 0:19:44.5
+finality and instant settlement mean um and so you know it's we just see it as really a starting
+
+0:19:44.5 --> 0:19:51.9
+point um with rewards that we could just can open up further and further education and yeah it's
+
+0:19:51.9 --> 0:20:00.2
+beautiful and it's i think i completely agree with your uh your thought that lightning is going to
+
+0:20:00.2 --> 0:20:06.8
+enable like more people transacting on bitcoin myself i myself have sent more bitcoin transactions
+
+0:20:06.8 --> 0:20:12.9
+this year than any other year up to this point and 95% of them have been lightning transactions
+
+0:20:12.9 --> 0:20:17.0
+and that's actually something we've uh noticed on our site which is actually pretty interesting
+
+0:20:17.0 --> 0:20:23.6
+i'm interested to see if you you're seeing this and uh fold your users as well uh for tftc our
+
+0:20:23.6 --> 0:20:32.4
+btc pay server uh something like 86% of all the transactions that we have received
+
+0:20:33.2 --> 0:20:38.2
+are via the lightning network but they only make up like nine percent of the total value we received
+
+0:20:38.2 --> 0:20:42.9
+so yeah and i think that's because of the dime bag and people are just like sending 10 10 cent
+
+0:20:42.9 --> 0:20:46.7
+little things but you know lightning network has been historically you know if you talked about a
+
+0:20:46.7 --> 0:20:51.3
+year ago average payment on lightning network is going to be you know a couple hundred couple
+
+0:20:51.3 --> 0:20:57.6
+thousand sets maximum um and this was kind of the idea you know fold is actually also behind
+
+0:20:57.6 --> 0:21:03.3
+lightning pizza and that was kind of part of the experiment was was all right let's now bring
+
+0:21:03.3 --> 0:21:07.6
+lightning oh you know to the next level in terms of transaction size and to make it something
+
+0:21:07.6 --> 0:21:12.5
+happen in the real world you know we are we've proven that micro transactions work really well
+
+0:21:12.5 --> 0:21:17.8
+y'alls all of that's you know really exciting stuff now what happens when we start sending you
+
+0:21:17.8 --> 0:21:23.2
+know 25 transactions through lightning and that at the point was was really rare to have happen
+
+0:21:23.2 --> 0:21:28.9
+yeah i believe i bought some dominoes uh you were not you were not alone yeah this was this was i
+
+0:21:28.9 --> 0:21:35.6
+mean just lightning pizza was a success beyond our wildest imagination the full team created it
+
+0:21:35.6 --> 0:21:41.4
+equally as just a project for us to learn about lightning as much as like okay let's let's see
+
+0:21:41.4 --> 0:21:47.2
+if people actually even use lightning for this like it was totally not something that um was
+
+0:21:47.2 --> 0:21:52.4
+guaranteed to happen and so let's dive into a couple things here back to like the chargebacks
+
+0:21:52.4 --> 0:21:58.2
+but then on top of that privacy as well like so you were describing before we hit record record
+
+0:21:58.2 --> 0:22:04.8
+record um how uh one of your biggest headaches right now is credit card fraud and basically
+
+0:22:04.8 --> 0:22:08.5
+the ills of collecting credit card data from other companies that have leaked that data onto
+
+0:22:08.5 --> 0:22:16.2
+the dark web yeah i mean it's anyone who uh accepts you know fiat or credit and debit cards
+
+0:22:16.2 --> 0:22:21.4
+faces this massive problem retailers everybody it's it's you know going through a checkout line
+
+0:22:22.6 --> 0:22:27.2
+at a given retailer is essentially entering a battle zone.
+
+0:22:27.6 --> 0:22:31.2
+Like, you swipe your card, you're giving your data to your bank,
+
+0:22:31.5 --> 0:22:33.6
+you're giving your data to the retailer,
+
+0:22:34.0 --> 0:22:37.3
+you're giving it to the corresponding retailer's bank,
+
+0:22:37.7 --> 0:22:40.3
+you're doing it through anyone who co-branded that credit card,
+
+0:22:40.3 --> 0:22:42.6
+so if it's an Amazon card, you're also giving it to Amazon,
+
+0:22:43.7 --> 0:22:48.4
+you're giving it to your loyalty or reward point app that you have,
+
+0:22:48.4 --> 0:22:55.6
+You're giving it to any kind of financial planning apps like Mint and not to mention your credit card networks.
+
+0:22:55.8 --> 0:23:00.9
+And all of them have permissions to do almost anything with your data.
+
+0:23:01.0 --> 0:23:10.6
+And now they make it about as hard as possible to not let you know that you actually have some control over this and you can opt out to a lot of this madness.
+
+0:23:10.6 --> 0:23:14.6
+But for the most part, it's free game every time you swipe your card.
+
+0:23:14.6 --> 0:23:42.6
+And it's giving not only your location, but your personal details, your private keys of your credit card, your transaction details, what you're buying, which ultimately just creates multiple honeypots for both attackers and advertisers alike, which creates this idea that now credit card and personal transaction data is rife on the dark web and freely available to honestly whoever wants it.
+
+0:23:42.6 --> 0:23:47.2
+so it is a problem for anybody who accepts credit cards it's it's it's it's pretty crazy
+
+0:23:47.7 --> 0:23:52.9
+now and then i was we were talking about the vice documentary and we also mentioned in the episode
+
+0:23:52.9 --> 0:23:57.8
+it was but it's crazy how accessible it is and this documentary in particular was in atlanta
+
+0:24:00.6 --> 0:24:05.8
+underground gang network basically using bitcoin to buy this information on the dark web and then
+
+0:24:05.8 --> 0:24:12.0
+creating credit cards and uh basically committing credit card fraud and all these merchants got
+
+0:24:12.0 --> 0:24:18.3
+fucked but via chargebacks yeah and this is why you know when we talk about you know spending
+
+0:24:19.0 --> 0:24:25.5
+spending bitcoin fold can actually and we've done this before so one thing we notice is that
+
+0:24:25.5 --> 0:24:30.4
+because we work with prepaid programs that's how fold works you know right you send us a credit
+
+0:24:30.4 --> 0:24:35.8
+card transaction or a lightning or bitcoin transaction we convert that into a prepaid
+
+0:24:36.6 --> 0:24:44.0
+equivalent at the merchant and every year after all of the um prepaid conventions that happen
+
+0:24:44.0 --> 0:24:49.1
+or nationally we get inbound from all the retailers saying hey you know let's tell me what
+
+0:24:49.1 --> 0:24:54.0
+you're what you're up to like you know our our friends over at x retailer told us that you know
+
+0:24:54.0 --> 0:24:59.2
+they saw you guys were uh you're working with them like can you tell us about it and this is all
+
+0:24:59.2 --> 0:25:04.9
+opportunities for to explain to them some of the benefits that that come with this different type
+
+0:25:04.9 --> 0:25:09.4
+of way of transacting with bitcoin and that number one that it doesn't have to be a painful
+
+0:25:09.4 --> 0:25:15.3
+onboarding experience for anybody but the benefits that you could potentially get are are pretty
+
+0:25:15.3 --> 0:25:23.5
+crazy and so for them they understand the benefit that it's a constant cat and mouse game to stop
+
+0:25:23.5 --> 0:25:28.3
+fraud and to protect your customers and that is only getting increasingly hard and when you're
+
+0:25:28.3 --> 0:25:34.4
+a retailer and your game is logistics or making sure this you know the shelves have inventory on
+
+0:25:34.4 --> 0:25:40.4
+them, you're not the best at, at protecting your customer's data, you know? And even so you think
+
+0:25:40.4 --> 0:25:45.4
+maybe, you know, maybe a big tech company like Google is, in fact, no, Google is one of the
+
+0:25:45.4 --> 0:25:51.7
+largest purchasers of this credit card user data at these retailers. The only difference is they're
+
+0:25:51.7 --> 0:25:55.8
+buying it instead of hacking it. Yeah. It just came out that they're partnering with Citigroup to
+
+0:25:55.8 --> 0:26:01.3
+basically create Google wallets or whatever. Oh yeah. I mean, and you can see why they're,
+
+0:26:01.3 --> 0:26:06.1
+they're trying to finally, you know, create the full loop between, you know, online advertising
+
+0:26:06.1 --> 0:26:11.3
+and actually in, in store spend. And that's like, that is the Holy grail for them. And, you know,
+
+0:26:11.4 --> 0:26:17.5
+this is very, very clear way to get to it. What's so bad about it though? We should be getting
+
+0:26:17.5 --> 0:26:23.6
+served ads that, uh, of stuff we probably are likely going to buy. Is it that bad? It's, it's
+
+0:26:23.6 --> 0:26:26.8
+a good, good, good point. And that's something that we get all the time. Okay. Why, why should
+
+0:26:26.8 --> 0:26:33.4
+i care about privacy what you know and so at full the the perspective we take because we get that
+
+0:26:33.4 --> 0:26:36.6
+so much is that we're just going to incentivize you to be more private we're going to give you
+
+0:26:36.6 --> 0:26:43.0
+more cash to stay private but really the reason is is you know you have stories like um there was a
+
+0:26:43.0 --> 0:26:50.3
+a guy i think in dc um he uh was shopping at a supermarket and there was some kind of spill
+
+0:26:50.3 --> 0:26:58.8
+and he slipped on it fell and like broke his back and um he sued the the supermarket and the
+
+0:26:58.8 --> 0:27:07.6
+supermarket goes in into his loyalty um points and looks at all of his transactions to find a history
+
+0:27:07.6 --> 0:27:13.9
+of buying alcohol and they use that in the court case against him to say that hey you were probably
+
+0:27:13.9 --> 0:27:22.0
+drunk boss but also terrible it's i mean it's that's some cold-hearted shit there was a a fire
+
+0:27:22.0 --> 0:27:29.4
+a firefighter was accused of arson um because uh he um looking at his credit card details they saw
+
+0:27:29.4 --> 0:27:34.8
+that he bought a fire starter at a hardware store and that was used as evidence that he was an
+
+0:27:34.8 --> 0:27:40.8
+arsonist and all of these people came out to be you know totally you know um exonerated and it
+
+0:27:40.8 --> 0:27:46.1
+wasn't like the guy wasn't actually an arsonist but it just goes to show that there are ways that
+
+0:27:46.1 --> 0:27:52.5
+data can be used that you just never could expect and luckily you know right now we theoretically
+
+0:27:52.5 --> 0:27:59.8
+live in a place that is the most benign to you know lazy data practices and lack of privacy
+
+0:28:00.4 --> 0:28:06.4
+and we can very quickly see you know in other places around the world where this can be
+
+0:28:06.4 --> 0:28:11.8
+weaponized against people very very quickly and if the infrastructure is there it will be used
+
+0:28:11.8 --> 0:28:18.9
+so it's about creating you know um uh new infrastructure that protects people and this
+
+0:28:18.9 --> 0:28:24.4
+is why like for us it's important it's not just about bringing like bitcoin little b currency to
+
+0:28:24.4 --> 0:28:30.8
+payments and rewards it's about bringing like bitcoin big b the ethos of bitcoin to it privacy
+
+0:28:30.8 --> 0:28:35.0
+sovereignty to the products themselves as opposed to just slapping bitcoin on something that's
+
+0:28:35.0 --> 0:28:45.7
+already out there and so how how does fold uh allow a user to transact more privately than
+
+0:28:45.7 --> 0:28:50.3
+they otherwise would uh if they use bitcoin as opposed to a credit card because i can see you
+
+0:28:50.3 --> 0:28:55.6
+guys sort of being a bridge and you're you're in this form now but over time you're like a pokemon
+
+0:28:55.6 --> 0:29:02.3
+that evolves and sheds some some features and slowly transitions to bitcoin only um is that
+
+0:29:02.3 --> 0:29:06.0
+I don't want to assume or ask a leading question, but is that on your mind?
+
+0:29:06.0 --> 0:29:13.6
+No, I mean, that's like we consider where we are as the product itself today is supposed to meet the user at where they are today.
+
+0:29:14.0 --> 0:29:19.0
+They don't even need to know about Bitcoin, and we're going to create something that entices them to come in.
+
+0:29:19.1 --> 0:29:22.0
+So we have to start at a really elementary level.
+
+0:29:22.0 --> 0:29:37.8
+And the idea is that we take them on this journey as the product evolves to become more private, to become more conscious about what happens with their data, to avoid the common kind of pitfalls that we currently see.
+
+0:29:37.9 --> 0:29:42.0
+And not just by beating it over the head that they need to do it, but just incentivizing them.
+
+0:29:42.0 --> 0:29:55.0
+And so, you know, right now, you know, Fold works with prepaid cards and prepaid cards have a long history of being something is used to protect anonymity, you know, for better or for worse.
+
+0:29:55.3 --> 0:30:01.1
+And we just use that in an everyday retail context to give that same privacy to
+
+0:30:01.4 --> 0:30:07.5
+everyday consumers and shoppers. And so the idea is that you can go through any of these
+
+0:30:07.5 --> 0:30:13.5
+checkout lines with Fold and avoid that entire line of people putting their hands in your data
+
+0:30:13.5 --> 0:30:18.6
+and their, you know, with their own surveillance. And it kind of throws a wrench in the whole thing.
+
+0:30:18.8 --> 0:30:23.2
+It just doesn't give them access, doesn't allow them to connect necessarily an identity with
+
+0:30:23.2 --> 0:30:28.8
+transaction data. And so it gives a level of privacy. It's not perfect, but it's by far
+
+0:30:29.8 --> 0:30:35.4
+leaps and bounds better than what is currently available and so our idea is to constantly evolve
+
+0:30:35.4 --> 0:30:42.9
+the product to continuously you know build this case and build these features for users and so
+
+0:30:42.9 --> 0:30:48.9
+the merchant just to them it looks like they're just interacting with fold to them it looks like
+
+0:30:48.9 --> 0:30:55.5
+there's a just a voucher yeah anonymous credit that's there and settled and um you know this is
+
+0:30:55.5 --> 0:31:01.5
+The way that we can talk about this to merchants is there's the long game and there's the short game.
+
+0:31:01.6 --> 0:31:10.5
+The short game is merchants right now experience a problem with rising processing fees that they cannot change or do anything about.
+
+0:31:10.6 --> 0:31:17.1
+You have Walmart trying to create their own parallel POS systems to try to get around Visa and MasterCard fees.
+
+0:31:17.1 --> 0:31:34.2
+You have American Express just announcing today that they are going around to retailers and paying them a half a million dollars to take American Express, who historically has the highest fees, 4% for a given transaction, just to take it.
+
+0:31:34.4 --> 0:31:39.6
+And the reason is American Express gets that much value back from all the transaction data that's going to happen.
+
+0:31:39.6 --> 0:31:47.2
+And so for merchants, they're looking right now for alternative ways of accepting money from their users.
+
+0:31:47.3 --> 0:31:55.5
+And so you start to see a weird pattern that the number one app in the app store, finance app, was Starbucks.
+
+0:31:56.4 --> 0:32:00.2
+And the way the Starbucks app works is that you don't sync a credit card to that.
+
+0:32:00.2 --> 0:32:02.2
+You load gift cards into it.
+
+0:32:02.2 --> 0:32:14.9
+And essentially what they've done is divert a massive amount of their consumer spending away from a credit card into internal prepaid credit that for them lowers fees, lowers chargebacks.
+
+0:32:16.1 --> 0:32:18.2
+Uber is doing the exact same way.
+
+0:32:18.2 --> 0:32:23.6
+And so we see this massive shift and desire for them to search for alternatives.
+
+0:32:23.9 --> 0:32:31.5
+And so Fold is really, when we talk to merchants, really presenting that narrative and that vision.
+
+0:32:31.5 --> 0:32:40.5
+Now, our long game is the idea that merchants shouldn't be holding this data to begin with.
+
+0:32:40.6 --> 0:32:43.5
+And in fact, it's more of a liability for them than anything.
+
+0:32:43.8 --> 0:32:47.3
+And so that's not something that we come out and talk about.
+
+0:32:47.3 --> 0:32:49.2
+That's not our first point.
+
+0:32:49.3 --> 0:32:50.8
+That's not what happens when I get in the boardroom.
+
+0:32:50.8 --> 0:32:52.2
+It's not exactly what I say first.
+
+0:32:52.4 --> 0:32:57.4
+But we'll get there in a couple years, five, ten years, because that's going to be the case.
+
+0:32:57.4 --> 0:33:02.2
+This game of cat and mouse will always be against the merchants.
+
+0:33:02.4 --> 0:33:03.3
+They will be at a disadvantage.
+
+0:33:03.7 --> 0:33:13.5
+Is there an equal amount of stress that these merchants feel from having to handle this data as the amount of joy they get from profiting off of it?
+
+0:33:13.9 --> 0:33:20.0
+You know, it's hard because it's one of those cases where, you know, if you're a small merchant, it's not that big of a deal, right?
+
+0:33:20.0 --> 0:33:26.0
+You may have hurt a couple customers, but it's—and first of all, you're not a target.
+
+0:33:26.0 --> 0:33:33.3
+like large, large retailers, target or something like that. Yeah, no names. And so the idea is
+
+0:33:33.3 --> 0:33:39.7
+that in the last year, 50% of retailers were hacked or compromised in some way. And that 50%
+
+0:33:40.5 --> 0:33:45.0
+translates into like hundreds of millions of people getting hacked and their data going out
+
+0:33:45.0 --> 0:33:52.7
+into, you know, freely available to advertisers, attackers, whoever. And so, um, uh, you know,
+
+0:33:52.7 --> 0:34:01.4
+for them the idea is uh they benefit from the tracking the advertising abilities that they also
+
+0:34:01.4 --> 0:34:08.5
+get but they also know that when users when this pr comes out that that you know 50 of their
+
+0:34:08.5 --> 0:34:14.2
+customers now have been compromised it's it's it's been proven and studied that those users
+
+0:34:14.2 --> 0:34:19.0
+don't come back for another six months like there's some crazy figure that people just decide
+
+0:34:19.0 --> 0:34:24.8
+to change their habits away because they feel it's unsafe now the the unwritten rule is that
+
+0:34:24.8 --> 0:34:30.2
+it's going to happen to the other retailer you're switching your spending to anyway it's a it's a
+
+0:34:30.2 --> 0:34:37.4
+structural problem not a problem with one retailer overall yeah why why do we keep doing it though
+
+0:34:37.4 --> 0:34:42.9
+like was there i'm trying to like is there just like a sunk cost fallacy and in the way all this
+
+0:34:42.9 --> 0:34:48.7
+data is select collected excuse me that was created like in the 80s 70s or 80s when this
+
+0:34:48.7 --> 0:34:53.7
+credit card system was being created i i mean what like you you look at right now that you know the
+
+0:34:53.7 --> 0:34:58.8
+whole thing of you know the data is the new um oil you know this whole the whole the story of
+
+0:34:59.5 --> 0:35:07.6
+the 80s to 90s to now has been the ever expanding mining of data out of customers to then use to
+
+0:35:07.6 --> 0:35:12.2
+market to them more and make them even more customers and it's just been about how pervasive
+
+0:35:12.2 --> 0:35:16.6
+and how deep can they get and they're only getting better and more and more and it's historically
+
+0:35:16.6 --> 0:35:24.7
+been a source of massive value and money that's why we have google which is is so um so powerful
+
+0:35:24.7 --> 0:35:29.0
+because that's what they're entirely based on and so it's a business model that's definitely
+
+0:35:29.0 --> 0:35:35.5
+proven out um but i think it's also been blinded by how fast it's come on and we you know there's
+
+0:35:35.5 --> 0:35:39.6
+some negative externalities to this that aren't being accounted for that i think retailers are
+
+0:35:39.6 --> 0:35:47.4
+starting to understand yeah like we could be erecting the chinese panopticon social credit
+
+0:35:47.4 --> 0:35:53.1
+system uh of our future without even realizing it right that's that's the thing it's like it's
+
+0:35:53.1 --> 0:35:57.2
+you know for them well they could just flip a switch and turn it on us yeah and it's it's not
+
+0:35:57.2 --> 0:36:03.9
+it's one of those it's like when the infrastructure is there it will be used if it can happen it will
+
+0:36:03.9 --> 0:36:13.0
+happen and so you know politics change larger macro things shift and it's not it's not um you
+
+0:36:13.0 --> 0:36:18.4
+know unbelievable that things will be weaponized that were once maybe good like maybe i was maybe
+
+0:36:18.4 --> 0:36:23.1
+i really did like the fact that i got more targeted ads instead of just these you know remember you
+
+0:36:23.1 --> 0:36:26.7
+know early days of the internet where you just get these like massive banners in your face that
+
+0:36:26.7 --> 0:36:32.5
+weren't relevant at all yeah one day you're getting served uh links to the Murch store for
+
+0:36:32.5 --> 0:36:36.6
+rage against the machine the next year uh you're getting sent to the gulag for having listened to
+
+0:36:36.6 --> 0:36:47.3
+them on spotify exactly be careful freaks be aware it is uh do you think and that's a big
+
+0:36:47.3 --> 0:36:52.0
+theme around here too is like i think people are just too apathetic i don't i'm worried about my
+
+0:36:52.0 --> 0:36:56.4
+fellow man that that's that's that's one of the things that we like we're one of the biggest
+
+0:36:56.4 --> 0:37:01.6
+challenges that i see that we have people ask how okay you care about privacy you care about you
+
+0:37:01.6 --> 0:37:06.9
+this how do you make people care about that why people don't care people aren't going to pay for
+
+0:37:06.9 --> 0:37:12.0
+that people don't want that and it's like you're you're right generally you're right the pain has
+
+0:37:12.0 --> 0:37:17.9
+not been felt for whatever reason it is something that everyone says they want but we'll do really
+
+0:37:17.9 --> 0:37:25.0
+very minimal things to actually get it and so our position on this is okay well we know how to make
+
+0:37:25.0 --> 0:37:32.7
+people do things and that's pay them to do it. And so we are taking the, the, um, uh, efficiencies
+
+0:37:32.7 --> 0:37:38.6
+that, you know, technology like Bitcoin can bring to, uh, you know, a retail environment,
+
+0:37:39.5 --> 0:37:44.3
+harvesting that, those savings and giving it right back to users as more cash back,
+
+0:37:44.3 --> 0:37:49.3
+more than they could ever expect from a credit card or, you know, anything else. And so,
+
+0:37:49.3 --> 0:37:53.9
+and it just happens to come with all of these other good things. And so how do you,
+
+0:37:55.0 --> 0:37:56.6
+see your users balancing
+
+0:37:56.6 --> 0:37:58.8
+the hodl versus spend
+
+0:37:58.8 --> 0:38:00.6
+versus spend and replace
+
+0:38:00.6 --> 0:38:02.2
+and sats back
+
+0:38:02.8 --> 0:38:04.6
+ecosystem? Do you see
+
+0:38:04.6 --> 0:38:06.4
+sort of unknown
+
+0:38:06.4 --> 0:38:07.6
+externality and
+
+0:38:09.9 --> 0:38:10.4
+user
+
+0:38:14.8 --> 0:38:16.6
+tendencies that sort of arise
+
+0:38:16.6 --> 0:38:18.7
+when they're like, alright, they're like, all right, I can get sats back, but I have to
+
+0:38:18.7 --> 0:38:20.7
+spend Bitcoin, but I can get around
+
+0:38:20.7 --> 0:38:22.8
+this if I just at the same time buy a little
+
+0:38:22.8 --> 0:38:28.6
+bit of it on the cash app disclaimer cash app's a sponsor um or something like do you see any
+
+0:38:28.6 --> 0:38:34.4
+weird things popping up or people using the app and in ways you did not expect yeah i mean um this
+
+0:38:34.4 --> 0:38:40.6
+has been one of the amazing things to watch like the product itself provides a very in real time
+
+0:38:40.6 --> 0:38:46.0
+the warring narratives that are the seemingly warring narratives oh is it a store of value
+
+0:38:46.0 --> 0:38:50.3
+is a medium exchange because it provides opportunity for both you can sync your credit
+
+0:38:50.3 --> 0:38:57.4
+card spend your fiat and start stacking sats and never never spend them huddle them very soon you'll
+
+0:38:57.4 --> 0:39:02.1
+be able to withdraw it to your your personal wallet um and it supports that use case it also
+
+0:39:02.1 --> 0:39:07.8
+supports the use case of of spending your bitcoin and it's been really interesting to bring you
+
+0:39:07.8 --> 0:39:13.7
+know historically fold was was about spending was about spending bitcoin so we had hardcore users
+
+0:39:13.7 --> 0:39:17.6
+that were there for that use case there might have been also you know they were also hodlers but
+
+0:39:17.6 --> 0:39:23.0
+they were there and wanted to spend and felt that there was value in doing that so we helped them
+
+0:39:23.0 --> 0:39:28.5
+do that now when we released support for fiat we get a bunch of these maximalists and hardcore
+
+0:39:28.5 --> 0:39:33.7
+hodlers coming back saying now i can finally use fold thank you for providing this feature so i can
+
+0:39:33.7 --> 0:39:38.4
+you know i don't have to spend my bitcoin but i can still support you know a bitcoin company like
+
+0:39:38.4 --> 0:39:46.6
+yourself like great but the awesome thing is that those same users will see them in about two weeks
+
+0:39:46.6 --> 0:39:54.7
+later they're like hey check this out and they're getting using services like um spark swap um or
+
+0:39:54.7 --> 0:39:59.4
+you know few and you know in the future could be you know jack mauler's olympus or escher
+
+0:39:59.4 --> 0:40:06.6
+that are instantaneous usd to lightning invoices and essentially it's an instant purchase of light
+
+0:40:06.6 --> 0:40:11.6
+of bitcoin and an instant sell so there's no exposure to capital gains in this in this scenario
+
+0:40:12.9 --> 0:40:18.5
+um what which you know historically has been a huge friction for users spending bitcoin it's
+
+0:40:18.5 --> 0:40:23.2
+it is a headache to do your taxes at the end of the year now we're working on making that easier
+
+0:40:24.0 --> 0:40:30.6
+a couple partnerships with companies that help you do this accounting but one of the biggest
+
+0:40:30.6 --> 0:40:34.7
+things has been the capital gains exposure that you could have that you know that could totally
+
+0:40:34.7 --> 0:40:40.1
+wipe out the value that you got in spending it and users are now taking advantage of these services
+
+0:40:40.1 --> 0:40:45.0
+sending us videos saying hey check this out i'm spending with usd but i'm stacking sats at the
+
+0:40:45.0 --> 0:40:49.8
+bitcoin level on fold and i'm coming out in total with more bitcoin than i started
+
+0:40:50.4 --> 0:40:58.1
+so they buy via like a spark swap yeah the spark swap right now has been the the most popular use
+
+0:40:58.1 --> 0:41:03.5
+case and people have been using that the most um which is desktop right now hopefully you know
+
+0:41:03.5 --> 0:41:04.9
+Trey, let's get that on mobile.
+
+0:41:05.3 --> 0:41:10.9
+But that allows for instantaneous buy of Bitcoin into a lightning channel,
+
+0:41:11.2 --> 0:41:13.9
+spend it directly in the same invoice, two-fold,
+
+0:41:14.8 --> 0:41:16.7
+which, so right there, instant buys and sell,
+
+0:41:16.8 --> 0:41:18.2
+and then you get advantage of the Bitcoin.
+
+0:41:18.2 --> 0:41:20.2
+There's another abstraction of privacy there
+
+0:41:20.2 --> 0:41:23.0
+where your bank only sees that you're using SparkSwap or something like that.
+
+0:41:23.2 --> 0:41:27.1
+Exactly, and we're going to see these, you know, we use what we can,
+
+0:41:27.2 --> 0:41:30.2
+and some of these are daisy-chaining things together to obfuscate things,
+
+0:41:30.2 --> 0:41:33.2
+and other ways is just to get more efficiencies.
+
+0:41:33.2 --> 0:41:34.8
+And you start to look at this opportunity.
+
+0:41:34.8 --> 0:41:43.8
+It's like you have a user who has no idea about Bitcoin, but under the hood, this POS
+
+0:41:43.8 --> 0:41:48.3
+system is converting into Bitcoin so that the merchant doesn't take the processing hit
+
+0:41:48.3 --> 0:41:53.0
+and has no exposure to chargeback, but the end consumer is none the wiser.
+
+0:41:53.4 --> 0:41:59.1
+So you start to see how Bitcoin can start to be used in retail context in a mass adoption
+
+0:41:59.1 --> 0:42:04.6
+scenario without them ever knowing it's happening and it's equally incentivized for both parties
+
+0:42:06.8 --> 0:42:10.5
+feels like it's happening it feels like it's happening like today did you see that uh
+
+0:42:10.5 --> 0:42:17.9
+that video game drop of uh like oh the first person shooter one yeah yes yes yes i haven't
+
+0:42:17.9 --> 0:42:23.5
+checked that out but i saw it it's crazy how how fast this is all happening um i feel it i feel
+
+0:42:23.5 --> 0:42:28.4
+there's like some momentum picking up and it started it started last year and it's i don't
+
+0:42:28.4 --> 0:42:32.5
+know what it is i don't know i don't know if it's just a bunch of new builders coming in or the
+
+0:42:32.5 --> 0:42:37.3
+technology is mature i don't i have no idea but it is happening time is passing it's inevitable
+
+0:42:37.3 --> 0:42:45.4
+it's inevitable 18 more months so what so what would you say to people who think you're dancing
+
+0:42:45.4 --> 0:42:52.1
+with the devil with all these terrible merchants who have historically uh taken our data mishandled
+
+0:42:52.1 --> 0:43:02.0
+it um and like interacting with that uh that beast and still trying to like maintain the the
+
+0:43:02.0 --> 0:43:06.3
+cypherpunk ethos how do you how do you balance that out it's a good question everyone on the
+
+0:43:06.3 --> 0:43:12.4
+team at fold struggles with this and and considers it a challenge to like bring to the product
+
+0:43:12.4 --> 0:43:17.4
+roadmap to bring to you know when we look at what are we going to build this is this is the tension
+
+0:43:17.4 --> 0:43:23.3
+that is constantly there you know there are easy ways to do what we're doing that don't have any of
+
+0:43:23.3 --> 0:43:30.0
+these other parts that to fold and it's frankly easier to build those things but this the way
+
+0:43:30.0 --> 0:43:38.2
+that we take it is that we almost use the can't be evil scenario build it in a way that incentivizes
+
+0:43:38.2 --> 0:43:42.7
+both parties to use the product right now in the state that they are now not with a bunch of
+
+0:43:42.7 --> 0:43:49.5
+education but use it right now but from the ground up it's built in a way that there are it is
+
+0:43:49.5 --> 0:43:54.5
+fundamentally changing how payments and rewards happen you know fold is a weird it's a weird
+
+0:43:54.5 --> 0:43:59.8
+thing because it's a payment gateway that whose business model is not based on charging fees
+
+0:43:59.8 --> 0:44:05.4
+and it's a rewards platform that's not based on selling user data which are fundamentally and
+
+0:44:05.4 --> 0:44:12.7
+historically the business models of both of those um of of those uh verticals yeah of those
+
+0:44:12.7 --> 0:44:20.2
+verticals and so the idea is to change it from within without sacrificing um the incentives for
+
+0:44:20.2 --> 0:44:27.6
+users and merchants to use it today yeah no because it does make sense in the long run that
+
+0:44:28.3 --> 0:44:34.3
+this data does become a burden on these merchants and chargebacks in particular are really what
+
+0:44:34.3 --> 0:44:39.6
+draws me to the quote-unquote merchant adoption meme right like that should be the number one
+
+0:44:39.6 --> 0:44:45.6
+selling point and i'm like you're not going to get charged back and i think uh if more and more
+
+0:44:45.6 --> 0:44:51.2
+i mean this is this debate's been going on for fucking half a decade now too right it is merchant
+
+0:44:51.2 --> 0:44:56.1
+adoption merchant adoption in circles and you know it's it's historically you know it's a funny thing
+
+0:44:56.1 --> 0:44:58.6
+because um the
+
+0:44:58.6 --> 0:45:04.2
+the merchant adoption question historically as you know was largely seeded to at the you know at the
+
+0:45:04.2 --> 0:45:10.6
+the hard fork and the the block size wars were was largely seeded as like a you know a a b cashier
+
+0:45:10.6 --> 0:45:15.8
+goal and it actually was they they were trying to sacrifice everything good about it to solve this
+
+0:45:15.8 --> 0:45:20.4
+weird adoption issue that they had and sacrifice everything good that had been built for this
+
+0:45:20.4 --> 0:45:27.9
+strange use case yeah and so now with lightning we finally have the ability to be like actually
+
+0:45:27.9 --> 0:45:32.0
+we're going to take that territory back you clearly have not done anything good with it
+
+0:45:33.0 --> 0:45:38.8
+and the technology has a place where we can completely fulfill all of those goals and so
+
+0:45:39.7 --> 0:45:44.6
+it's i think it's at a point where it is a positive thing to come and it's a reason why
+
+0:45:44.6 --> 0:45:51.0
+it's coming back into the picture now and this is not just about people accepting you know accepting
+
+0:45:51.6 --> 0:45:55.9
+getting into retailers that we know retailers proton mail just came out saying that they're
+
+0:45:55.9 --> 0:46:02.3
+actually hodling all the bitcoin i saw that so boss you see um uh porn hub getting kicked off
+
+0:46:02.3 --> 0:46:10.4
+of paypal um you saw um in the past things like ease you see you saw the the ce former founder
+
+0:46:10.4 --> 0:46:17.4
+of paypal get axed from bank of america yes in the great irony after that and so you all of these
+
+0:46:17.4 --> 0:46:23.8
+first they came for the ex-founder of paypal and i said nothing what wait they started there this
+
+0:46:23.8 --> 0:46:29.6
+that needs to be memed this in the house of memes here that that could work um and so yeah we're
+
+0:46:29.6 --> 0:46:34.2
+starting to see all these different ways that merchants can interact with it whether that's
+
+0:46:34.2 --> 0:46:38.6
+you know hodling it for privacy using it for privacy means using it for censorship resistant
+
+0:46:38.6 --> 0:46:42.0
+means using it because they feel it's an asset that's going to appreciate it's going to help
+
+0:46:42.0 --> 0:46:47.1
+their bottom line or in our case streamline and make more efficient payments and so
+
+0:46:48.0 --> 0:46:51.6
+it's it's something that i don't think i think you know there's a lot of people have made their
+
+0:46:51.6 --> 0:46:57.4
+career on saying, you know, Bitcoin is not for payments. And I think now that's starting to seem
+
+0:46:57.4 --> 0:47:02.9
+a little anachronistic. It's like, we actually can do both right now. Bitcoin is large enough
+
+0:47:02.9 --> 0:47:08.4
+to accomplish that. Yeah. Do you ever worry you're too early though? Is that? Always. This is, and
+
+0:47:08.4 --> 0:47:13.6
+this is, you know, being in this space in general is, is, you have to always think that way. And so
+
+0:47:13.6 --> 0:47:20.0
+the reason I'm even working on this is, you know, I think primarily out of the white paper and in
+
+0:47:20.0 --> 0:47:27.9
+And, you know, after mining the first Genesis block, the use case of hodling was pretty much supported in an incredible way.
+
+0:47:28.2 --> 0:47:30.0
+Ascend and receive and hodl.
+
+0:47:30.5 --> 0:47:43.1
+And so that technology was almost right out of the gate, just great for a use case of store of value and the accumulation use case of Bitcoin.
+
+0:47:43.1 --> 0:47:44.6
+And I think that makes sense.
+
+0:47:44.6 --> 0:47:51.6
+the the the idea of it being a medium of exchange the infrastructure for that has never ever been
+
+0:47:51.6 --> 0:47:57.4
+there not even close it's only now that you start to see how it could be there and now we may be
+
+0:47:57.4 --> 0:48:03.4
+early but you if you're not working on it now it will never happen it will always be early i bought
+
+0:48:03.4 --> 0:48:10.1
+a four dollar ad on a beta video game via lightning from somebody who was on the complete opposite
+
+0:48:10.1 --> 0:48:15.4
+side of the earth this morning yeah and we're seeing we're seeing that you see some of my
+
+0:48:15.4 --> 0:48:21.3
+favorite new things you have so if we just look at you know what i imagine how bitcoin is starting
+
+0:48:21.3 --> 0:48:26.8
+to tap into these what i see as these payment reservoirs that happen in in the you know incumbent
+
+0:48:26.8 --> 0:48:32.2
+world you know we are taking on payments and rewards billions of dollars are locked up in
+
+0:48:32.2 --> 0:48:38.8
+in rewards if every if every person who earned rewards in the u.s last year got bitcoin back
+
+0:48:38.8 --> 0:48:43.4
+instead of their you know points or airline miles 16 million bitcoin would have been distributed
+
+0:48:44.0 --> 0:48:49.4
+it's no it's no joke this is like we talk about instant ways to instantly get distributed
+
+0:48:49.4 --> 0:48:54.6
+everywhere like that's one of them but there are a lot of others there's stack work is working on
+
+0:48:54.6 --> 0:49:02.0
+essentially a mechanical turk for um using lightning for uh payout in bitcoin excuse me
+
+0:49:02.0 --> 0:49:08.4
+and you think about you know it as a global use case you know it's a couple satoshis 100 satoshis
+
+0:49:08.4 --> 0:49:13.4
+is one thing here but it's it's it's good money in different parts of the world and so you start
+
+0:49:13.4 --> 0:49:21.9
+to see how its use as a payment uh rail is is is both a way to explore a new use case but it's also
+
+0:49:21.9 --> 0:49:27.6
+about um distributing bitcoin more widely to the rest of the world more efficiently than just
+
+0:49:27.6 --> 0:49:33.4
+locking it up in a kind of speculative use case and so even if all of these payment you know use
+
+0:49:33.4 --> 0:49:38.1
+cases end up with people as hodlers at the end of the day we're happy with that that's fine
+
+0:49:38.6 --> 0:49:39.0
+Yeah.
+
+0:49:39.2 --> 0:49:44.3
+No, I think a good example of this is the UTXO consolidation we saw over the weekend.
+
+0:49:45.1 --> 0:49:57.7
+Sergey from BitRefill, I think, pointed out that Binance, they seem to have consolidated the dust outputs in their Tether wallet.
+
+0:49:58.0 --> 0:50:07.8
+So apparently Tether, every time Tether is burned or something, it creates a Bitcoin UTXO of 564 sats.
+
+0:50:08.3 --> 0:50:11.1
+which is about like four and a half cents right now I checked this morning
+
+0:50:11.1 --> 0:50:13.2
+or whatever the price is, four and a half cents,
+
+0:50:13.4 --> 0:50:15.1
+according to whatever the price was this morning.
+
+0:50:16.0 --> 0:50:18.9
+When I was thinking like, shit, man, like if that was on chain,
+
+0:50:19.1 --> 0:50:20.5
+like one UTXO, you're never going to send that.
+
+0:50:20.6 --> 0:50:21.1
+So that's what they did.
+
+0:50:21.2 --> 0:50:24.6
+They consolidated millions of them into bigger UTXOs.
+
+0:50:24.6 --> 0:50:30.1
+But I've received less than 500 Satoshi payments on the Lightning Network many times,
+
+0:50:30.2 --> 0:50:31.4
+like without a problem.
+
+0:50:32.1 --> 0:50:39.5
+it is it has loosened up people's relationship in a certain way you know there's obviously the
+
+0:50:39.5 --> 0:50:45.0
+hoarding element will always be there you know everyone on on the full team is is a hodler like
+
+0:50:45.0 --> 0:50:50.4
+we're not spending down our bitcoin but our but a lot of us are spending our bitcoin are spending
+
+0:50:50.4 --> 0:50:57.2
+bitcoin that we get specifically to to fulfill that that given transaction and so what we've
+
+0:50:57.2 --> 0:51:03.7
+seen is that lightning first with this idea of you know a couple sats sending here here has just
+
+0:51:03.7 --> 0:51:10.3
+loosened people's relationship to bitcoin overall in a way that makes it flow far more freely than
+
+0:51:10.3 --> 0:51:16.0
+it ever has before and that alone changes a lot in in terms of people's relationship to it yeah
+
+0:51:16.0 --> 0:51:23.7
+now it's crazy running like the Murch store it's sort of becoming a way to just via accepting
+
+0:51:23.7 --> 0:51:28.0
+lightning more people are buying Murch via lightning but i've come to realize so the way
+
+0:51:28.0 --> 0:51:33.3
+we've hooked it up with our shopify is we've had to do a workaround shout out dj seeds for putting
+
+0:51:33.3 --> 0:51:44.2
+this together via btc pay server where um users can buy Murch using bitcoin via btc pay server
+
+0:51:44.2 --> 0:51:50.2
+but then i have to manually go mark the the item as paid on the back on on shopify but then it
+
+0:51:50.2 --> 0:51:53.7
+takes that from my business account and like thinking about this a lot of people are buying
+
+0:51:53.7 --> 0:52:01.6
+using lightning but for me as a business owner if i just add bitcoin uh like receiving bitcoin
+
+0:52:01.6 --> 0:52:06.4
+via lightning as a functionality that's actually a way to get exposure to bitcoin like i'm buying
+
+0:52:06.4 --> 0:52:14.4
+bitcoin at a discount basically because they're buying Murch and i'm getting uh um and my business
+
+0:52:14.4 --> 0:52:18.8
+account is just getting charged like the raw cost for that and i'm getting the the profit on top of
+
+0:52:18.8 --> 0:52:23.4
+that bond Bitcoin right away and send right to my custody. I mean, this is what, you know, so
+
+0:52:23.4 --> 0:52:28.4
+one of the issues that we always had and always a legitimate criticism about, you know, fold in the
+
+0:52:28.4 --> 0:52:33.4
+past is that we were essentially an off ramp, right? Selling Bitcoin to get prepaid access.
+
+0:52:34.2 --> 0:52:41.2
+And so one of the great things of introducing rewards to this is that now we're, we are almost
+
+0:52:41.2 --> 0:52:46.4
+hodling a hundred percent of what we bring in as Bitcoin payments because we're paying those out
+
+0:52:46.4 --> 0:52:52.8
+as rewards uh to to users using fiat and and their bitcoin and so we're creating this closed
+
+0:52:52.8 --> 0:52:58.2
+loop system now where it's not being offloaded and sold um in the way that it we had to in the
+
+0:52:58.2 --> 0:53:03.5
+past just to keep the lights on we're keeping it internal and rerouting it as rewards which
+
+0:53:03.5 --> 0:53:09.0
+is um also creates you know a whole new relationship for at least us as a business and
+
+0:53:09.0 --> 0:53:15.8
+you know keeps that you know buy pressure right so how do you go building about how do you go
+
+0:53:15.8 --> 0:53:20.8
+building about how do you go about building i've got a lot of spoon isms and word mix-ups today
+
+0:53:20.8 --> 0:53:26.7
+how do you go about building this app uh while lightning itself is being built out like building
+
+0:53:26.7 --> 0:53:32.4
+on top of something that's not not finished yet it's it's a um it's a great question you know a
+
+0:53:32.4 --> 0:53:39.0
+lot of times we get people asking oh so you know btc pay servers underneath it right and it's not
+
+0:53:39.0 --> 0:53:45.9
+fold is built out a hundred percent everything under the hood and it's not because we don't want
+
+0:53:45.9 --> 0:53:51.0
+to use btc base server we love btc base server we think it's one of the most exciting projects in
+
+0:53:51.0 --> 0:53:58.3
+the space it's because we need to be on the ground looking at how lightning is developing as a
+
+0:53:58.3 --> 0:54:03.8
+technology and we need to see that forward we're basing a lot of our business on the growth of
+
+0:54:03.8 --> 0:54:08.4
+lightning happening and if we don't have that on the ground look at how it's progressing the
+
+0:54:08.4 --> 0:54:14.0
+challenges that it's being that are facing it the limitations the you know some key benefits that
+
+0:54:14.0 --> 0:54:21.1
+can be you know uh um uh got from it like we lose out on a huge opportunity and puts us at a
+
+0:54:21.1 --> 0:54:26.8
+disadvantage and so we build out everything we're managing our own nodes we're you know doing things
+
+0:54:26.8 --> 0:54:31.5
+right then we're doing things wrong then we learn how to fix it and constantly the greatest part
+
+0:54:31.5 --> 0:54:39.9
+about the lightning community right now is that it is so um geared towards um improving this and
+
+0:54:39.9 --> 0:54:45.6
+sharing information that you know people that would you know consider we'd be competitors to
+
+0:54:45.6 --> 0:54:50.2
+we're freely sharing information about you know how to improve our stack how to improve our lightning
+
+0:54:50.2 --> 0:54:58.3
+like 10 of um every fold's uh employees time is to contributing open source to lightning whether
+
+0:54:58.3 --> 0:55:04.5
+that is, you know, tooling to manage your node better, educational materials, you know,
+
+0:55:04.6 --> 0:55:09.3
+things like this that is all in spirit of, you know, we're doing this as a community.
+
+0:55:09.3 --> 0:55:14.9
+And so it is definitely not without its challenges, and we see those firsthand, and that's kind
+
+0:55:14.9 --> 0:55:16.6
+of the point of why we build out everything.
+
+0:55:17.1 --> 0:55:21.4
+So how has the network changed as you've been building on it?
+
+0:55:21.4 --> 0:55:26.6
+Has it gotten better, worse, things that you want, things that you need, things that you
+
+0:55:26.6 --> 0:55:27.2
+wish weren't there?
+
+0:55:27.8 --> 0:55:29.6
+So I would say when we first,
+
+0:55:29.7 --> 0:55:32.0
+there was a huge controversy that happened
+
+0:55:32.0 --> 0:55:33.9
+when we launched Lightning Pizza
+
+0:55:33.9 --> 0:55:35.5
+because there's a stat that we said
+
+0:55:35.5 --> 0:55:37.3
+saying like, you know,
+
+0:55:37.9 --> 0:55:40.1
+50% of transactions didn't go through
+
+0:55:40.1 --> 0:55:41.1
+or something like that.
+
+0:55:41.2 --> 0:55:43.3
+And that was the, you know,
+
+0:55:43.4 --> 0:55:44.8
+there were certain other communities
+
+0:55:44.8 --> 0:55:47.1
+who loved that stat and jumped on it
+
+0:55:47.1 --> 0:55:49.2
+as a reason why Lightning could never work.
+
+0:55:50.3 --> 0:55:52.6
+And actually it was not,
+
+0:55:52.7 --> 0:55:53.5
+it was kind of our fault
+
+0:55:53.5 --> 0:55:55.2
+because we didn't actually position that stat right.
+
+0:55:55.2 --> 0:56:01.3
+it was also the fact of onboarding into lightning wallets was also the issue and so for us we have
+
+0:56:01.3 --> 0:56:08.9
+seen huge leaps of improvement in user experience of wallets themselves so onboarding is getting
+
+0:56:08.9 --> 0:56:15.1
+better and better you're starting to see you know at that at that time the only viable wallet to get
+
+0:56:15.1 --> 0:56:21.4
+someone casually onto lightning to try lightning pizza was blue wallet at the time that was something
+
+0:56:21.4 --> 0:56:25.4
+you could spin up really quickly get it done it's custodial you know there's all you know all these
+
+0:56:25.4 --> 0:56:30.2
+other criticisms of it but it was definitely the easiest way to get started it works it works
+
+0:56:30.2 --> 0:56:36.0
+not gonna lie i've used blue wallet this morning we we had so many people we were doing uh we were
+
+0:56:36.0 --> 0:56:40.7
+you know we'd have people come out saying oh you know people who've been in bitcoin for a long time
+
+0:56:40.7 --> 0:56:46.3
+you know always non-custodial they would say okay like actually how should i how do i get how do i
+
+0:56:46.3 --> 0:56:50.0
+get lightning pizza we're like okay well here are your options and wallets and they'd always come
+
+0:56:50.0 --> 0:56:55.4
+back and say you know what i use blue wallet i really liked it and they wouldn't admit that
+
+0:56:55.4 --> 0:57:00.5
+in public and there's you know there's a reason because you know i did a demo matt yelled at me
+
+0:57:00.5 --> 0:57:05.4
+because i did a demo on my phone just to show how the uh the dime bag worked um because i was
+
+0:57:05.4 --> 0:57:09.4
+pushing lightning network microtransactions and i use blue wallet i got some shit from people i was
+
+0:57:09.4 --> 0:57:14.4
+like fuck it it works i only have ten dollars on there get off my back yeah we're i mean i i think
+
+0:57:14.4 --> 0:57:21.2
+there's a custodial solutions provided. Let me be clear. I use other non-custodial wallets as well.
+
+0:57:21.4 --> 0:57:26.4
+Many, many wallets. I jumped from wallet to wallet. I just happened to hit the blue wallet
+
+0:57:26.4 --> 0:57:32.8
+that time. That's a good caveat, Marty. Save your DMs. You know, there's an immediate
+
+0:57:35.7 --> 0:57:40.8
+bringing a custodial wallet to market is much easier to do in a user-friendly way,
+
+0:57:41.3 --> 0:57:48.2
+much faster to do non-custodial has a longer time horizon and it's catching up already and we're
+
+0:57:48.2 --> 0:57:52.5
+already seeing it there and so you know if you ask like what do we need from the lightning network
+
+0:57:52.5 --> 0:58:00.3
+what do we want and one of them was just wallets to to improve their ux and i would say right now
+
+0:58:00.3 --> 0:58:04.8
+i'm kind of changing from improving the ux because i think there's a lot of really good solutions
+
+0:58:04.8 --> 0:58:10.4
+that need six months a year and then they'll be really good but the thing that we're seeing now
+
+0:58:10.4 --> 0:58:16.8
+is channel management and liquidity is the big problem we frequently have users from many
+
+0:58:16.8 --> 0:58:23.2
+different of the wallets that we all know saying I can't route a payment to folds because we've
+
+0:58:23.2 --> 0:58:27.7
+exhausted all of the payments to our to our side of the channel the people from those wallets have
+
+0:58:27.7 --> 0:58:32.3
+just spent it all our way because we're one way right now and the wallets are still learning on
+
+0:58:32.3 --> 0:58:38.7
+how to spin up new channels with more capacity with more for the ability to route higher payments
+
+0:58:38.7 --> 0:58:44.9
+like $25 through fold on nearly a hundred percent of the time, $200, $400 payments through fold
+
+0:58:44.9 --> 0:58:50.0
+takes, you know, sometimes we can run into issues there, but that has, you know, that's coming from
+
+0:58:50.0 --> 0:58:56.0
+a time where we were excited about a $25 payment in February with lightning pizza. And now we're
+
+0:58:56.0 --> 0:59:03.4
+regularly transacting 200, $250 every day. That's eight X improvement there. Oh yeah, of course.
+
+0:59:03.9 --> 0:59:08.2
+and it's you know and part of that is that there's a ceiling like the develop like lightning
+
+0:59:08.2 --> 0:59:14.1
+developers are purposely keeping that limit low for good reason right now um we don't need to be
+
+0:59:14.1 --> 0:59:22.3
+too reckless so uh i i think most of the things and most of the criticisms that i see are it's
+
+0:59:22.3 --> 0:59:28.1
+it's one of those things that it's just like yes i see it you're right but just wait a little bit
+
+0:59:28.1 --> 0:59:35.9
+and it will be there yeah i mean like bitcoin and lightning both of them more bitcoin i mean
+
+0:59:35.9 --> 0:59:40.8
+bitcoin in the eyes of the mainstream and lightning network in the eyes of uh the people closer uh
+
+0:59:40.8 --> 0:59:45.9
+in bitcoin and in the space this shit is not going to happen like out of the box overnight
+
+0:59:45.9 --> 0:59:50.5
+like nothing room wasn't built in a day that's like hilarious that people like oh this thing
+
+0:59:50.5 --> 0:59:55.6
+sucks it's like it's fucking yeah i mean i'm almost two years old and i think like i'm i'm
+
+0:59:55.6 --> 0:59:59.4
+one of those people who believe that the majority of onboarding is going to be layer two and it's
+
+0:59:59.4 --> 1:00:04.2
+going to be rare for people to hit layer one. Why do you believe this?
+
+1:00:05.9 --> 1:00:11.6
+There is a level of an expectation of what products can do.
+
+1:00:11.8 --> 1:00:17.4
+There's no doubt that when we release things, our product is not judged in the realm of
+
+1:00:17.4 --> 1:00:18.6
+the world of Bitcoin.
+
+1:00:18.9 --> 1:00:23.3
+It's judged in the world of as it is with everything else and every other available
+
+1:00:23.3 --> 1:00:27.1
+option with all of their trade-offs and all of our trade-offs.
+
+1:00:27.3 --> 1:00:29.2
+It's judged in that greater sphere.
+
+1:00:29.2 --> 1:00:36.0
+and lightning is the only chance that we can have a user experience that even comes close to what
+
+1:00:36.0 --> 1:00:43.5
+can be offered with cheaper options that sacrifice a lot more but in the moment may make it seem like
+
+1:00:43.5 --> 1:00:47.6
+a good trade-off even though you're sacrificing more than you know lightning is the only way it's
+
+1:00:47.6 --> 1:00:53.6
+going to get to a user experience that that is going to be expected by a bunch of people now
+
+1:00:54.5 --> 1:00:59.7
+we'll see if the use case you know if bitcoin just becomes a safe haven for you know rogue
+
+1:00:59.7 --> 1:01:03.6
+states then maybe we don't need to care about lightning too much i don't think that's gonna
+
+1:01:03.6 --> 1:01:08.0
+i mean rogue states will definitely use bitcoin but i think others will too i i think i know i
+
+1:01:08.0 --> 1:01:14.8
+certainly want to use it i we we know for a fact people want to use it the just adding uh fiat
+
+1:01:14.8 --> 1:01:20.7
+alone has grown our lightning transactions from people moving to there to lightning to just raising
+
+1:01:20.7 --> 1:01:26.4
+the awareness people are saying oh what is the very fact that we are offering in our app a way
+
+1:01:26.4 --> 1:01:33.3
+for you to use it and just having it's it's like the cash app um effect millions of people are
+
+1:01:33.3 --> 1:01:41.0
+using cash app and there's just this bitcoin symbol ever present in front of you boss you it's
+
+1:01:41.0 --> 1:01:46.4
+it's it's it's one it's not only that in their metadata it talks about bitcoin on the app store
+
+1:01:46.4 --> 1:01:51.9
+and it's one of those things that is just right it's like it's the next level bitcoin sign guy
+
+1:01:52.7 --> 1:01:58.4
+it's it's shout out bsg shout out bsg just had a great couple days with him out in berlin at the
+
+1:01:58.4 --> 1:02:04.8
+lightning conference um and it's it's one of those things that is is um starts to raise awareness and
+
+1:02:04.8 --> 1:02:10.2
+starts to even put it as a potential option in front of people that would have never thought
+
+1:02:10.2 --> 1:02:15.6
+about it or or even looked at it before and so that's kind of what fold is trying to do we see
+
+1:02:15.6 --> 1:02:20.1
+ourselves we want to see ourselves as not just a bitcoin company but just a straight-up consumer
+
+1:02:21.6 --> 1:02:27.1
+retail spending option that is going to just pump bitcoin into your life in ways that are
+
+1:02:27.1 --> 1:02:33.8
+unexpected yeah and with lightning in particular i've been i don't want to say apprehensive but
+
+1:02:33.8 --> 1:02:38.0
+more skeptical i've been okay i've been a little apprehensive and a little skeptical
+
+1:02:38.8 --> 1:02:45.0
+or i was at least um just because it's like all right this is brand new it's like a huge endeavor
+
+1:02:45.0 --> 1:02:49.0
+and you don't know you're literally holding your breath until you see people adopting it and using
+
+1:02:49.0 --> 1:02:54.8
+it i think uh i'm becoming less and less apprehensive and skeptical particularly more
+
+1:02:54.8 --> 1:03:01.4
+recently because you see uh dev tooling come out so you saw like jamal james who did the the
+
+1:03:01.4 --> 1:03:07.6
+lightning residency a chain code over the summer create polar which is a tool that devs can use to
+
+1:03:08.2 --> 1:03:14.8
+create reg test lightning setup so it seems it's from an outsider's perspective outsider to the
+
+1:03:14.8 --> 1:03:20.2
+developer community's perspective looking in it seems that developers in particular are interested
+
+1:03:20.2 --> 1:03:25.0
+in using this to build and are actually building tools to make it easier to build on which is a
+
+1:03:25.0 --> 1:03:29.5
+good sign and it's what you want to see yeah that's so important and you know what to be honest
+
+1:03:29.5 --> 1:03:34.9
+like it's going to be layer two our bet is lightning and lightning is what we have now
+
+1:03:34.9 --> 1:03:41.0
+and it's working and progressing the exact beyond our expectations but it may be something else
+
+1:03:41.0 --> 1:03:48.0
+in the future it very well could be and we're here to to follow that trail wherever it goes
+
+1:03:48.0 --> 1:03:54.1
+in service of building upon the base protocol and increasing adoption like we're we're there
+
+1:03:54.1 --> 1:03:59.8
+on that path but you know with lightning it's funny to see right now people are even saying
+
+1:03:59.8 --> 1:04:04.6
+okay you have a bunch of devs on the you know on the payments use case of lightning i want to make
+
+1:04:04.6 --> 1:04:10.3
+a lightning messaging app and you start to see this it's like that's also a good sign when it
+
+1:04:10.3 --> 1:04:15.9
+starts to diversify on top of the protocol the various different uses and it's it's people are
+
+1:04:15.9 --> 1:04:22.1
+finding opportunity beyond what it's maybe core use was promoted as and starting to see all these
+
+1:04:22.1 --> 1:04:26.7
+varied with different things that it could also be yeah no what's that shout out what's that
+
+1:04:27.5 --> 1:04:34.4
+um like it would be crazy uh if you could build like an alipay or wechat uh that's completely
+
+1:04:34.4 --> 1:04:40.0
+distributed and you own your own data and you have a quasi passport and your lightning node and
+
+1:04:40.0 --> 1:04:44.5
+it's it's it's it's the dream and i don't think it's that far off i mean it's it is what do you
+
+1:04:44.5 --> 1:04:49.2
+think it's imperative i think i think it's imperative i think if you're in this space
+
+1:04:50.4 --> 1:04:55.5
+and you are not building for those use cases i think you're missing the point of what we're here
+
+1:04:55.5 --> 1:05:02.4
+for i think this is an interesting segue into how you got into this and your story um about hearing
+
+1:05:02.4 --> 1:05:10.6
+Bitcoin at a, uh, a town hall meeting or, uh, yeah, this is, um, uh, so I, I look back and I
+
+1:05:10.6 --> 1:05:16.4
+had basically like three seminal moments with Bitcoin before I ever even really dove down the
+
+1:05:16.4 --> 1:05:23.1
+rabbit hole. And one of those, um, as Marty mentioned, I grew up in, um, uh, Northern
+
+1:05:23.1 --> 1:05:29.7
+California wine country. And one of the things I was working on, uh, was services for migrant
+
+1:05:29.7 --> 1:05:34.9
+workers coming through you know uh it's kind of a shadow population that comes through uh several
+
+1:05:34.9 --> 1:05:39.9
+thousand each year they come and go and so really no not there's no infrastructure built and so
+
+1:05:39.9 --> 1:05:45.5
+the idea was okay how do we support this population that essentially supports the
+
+1:05:45.5 --> 1:05:51.2
+prosperity of this town year long and they're only here for a couple weeks um and so we talked
+
+1:05:51.2 --> 1:05:58.3
+about we got brought housing legal representation medical um and one guy was coming out there and
+
+1:05:58.3 --> 1:06:05.6
+saying uh giving workshops on uh alternatives for remittances uh to send money back home and the
+
+1:06:05.6 --> 1:06:09.9
+reason why is because a lot of these guys would either take a 20 15 to 20 percent hit sending
+
+1:06:09.9 --> 1:06:15.5
+remittances back home you know on a western union or whatever um but also some of them would bring
+
+1:06:15.5 --> 1:06:19.6
+it with them which would cause personal danger and harm with them as they follow the harvest going up
+
+1:06:19.6 --> 1:06:26.4
+to western seaboard and so this was brought very early on i can't even remember the exact wallet
+
+1:06:26.4 --> 1:06:31.2
+that he was even promoting at the time because it was so primitive who was promoting it it was a guy
+
+1:06:31.2 --> 1:06:36.0
+from uh uc berkeley i believe and he just came out there the whole thing was that this was citizens
+
+1:06:36.0 --> 1:06:40.2
+coming together to provide services and connect them so it was like are you a lawyer okay great
+
+1:06:40.2 --> 1:06:44.2
+come help out are you a you know you a doctor okay you can give a you know on the spot clinic
+
+1:06:44.2 --> 1:06:49.0
+you know you have land okay we can we can put some temporary housing on there for every year
+
+1:06:50.4 --> 1:06:54.7
+and uh that was kind of just one you know it was something that passed my mind there was a lot of
+
+1:06:54.7 --> 1:06:59.4
+problems. And so this was like one really interesting one that, you know, didn't, didn't
+
+1:06:59.4 --> 1:07:04.8
+strike me at the moment that I would be, you know, lead me to here in this day, but it was an early
+
+1:07:04.8 --> 1:07:13.0
+one, you know, but I think, you know, two others, I had one, I was living in Argentina and the house
+
+1:07:13.0 --> 1:07:17.2
+I was in a, was, they had a big family party and one of the cousins was there and he was a big
+
+1:07:17.2 --> 1:07:22.0
+security researcher developer down there. And he was telling me all about this thing called Bitcoin.
+
+1:07:22.0 --> 1:07:28.8
+and um he was saying how he was you know it's the future it's money and his family was laughing him
+
+1:07:28.8 --> 1:07:35.5
+off and everything and argentina went through a couple defaults since then the guy used it
+
+1:07:35.5 --> 1:07:42.0
+legitimately as a safe haze and asset and came out on not only on top but very stronger but like
+
+1:07:42.0 --> 1:07:49.3
+citadel in argentina boss and was able to completely demonstrate the narrative an
+
+1:07:49.3 --> 1:07:55.5
+an incredible use case of of what it could be of exiting an economy in turmoil at a time told
+
+1:07:55.5 --> 1:08:02.0
+you fuckers as soon as they printed those 100 year bonds i was out of here so it's like these
+
+1:08:02.0 --> 1:08:07.3
+use cases are just hitting me these like very pure demonstrations of what it could be are just
+
+1:08:07.3 --> 1:08:14.1
+like hitting me directly in the face no a later one was um uh occupy wall street i was i was um
+
+1:08:14.1 --> 1:08:20.0
+I was involved in that in Oakland for a little bit, and we were taking donations and paying
+
+1:08:20.0 --> 1:08:21.5
+out vendors with Bitcoin.
+
+1:08:22.0 --> 1:08:26.5
+And, you know, it wasn't a lot of Bitcoin coming through, but this was one of the first
+
+1:08:26.5 --> 1:08:34.0
+times that anyone saw, you know, Bitcoin signs and QR codes and like onboarding people who
+
+1:08:34.0 --> 1:08:36.8
+had no idea what it was to just, you know, custody it.
+
+1:08:37.0 --> 1:08:40.3
+And how would that work with a bunch of people who needed access to it to pay out different
+
+1:08:40.3 --> 1:08:40.6
+people?
+
+1:08:40.6 --> 1:08:42.5
+and again
+
+1:08:42.5 --> 1:08:44.2
+censorship resistant payments
+
+1:08:44.2 --> 1:08:46.7
+these beautiful kernels
+
+1:08:46.7 --> 1:08:49.1
+of what this technology
+
+1:08:49.1 --> 1:08:51.1
+could be and that would ultimately
+
+1:08:51.1 --> 1:08:52.8
+go through all these different
+
+1:08:52.8 --> 1:08:54.4
+narrative changes but
+
+1:08:54.4 --> 1:08:56.8
+it was just one of those things that was just so
+
+1:08:56.8 --> 1:08:57.8
+very clear
+
+1:08:59.7 --> 1:09:01.1
+and provided
+
+1:09:01.1 --> 1:09:02.9
+like an aggregate
+
+1:09:02.9 --> 1:09:04.0
+like oh damn this
+
+1:09:04.0 --> 1:09:07.2
+is something I need to pay attention to
+
+1:09:07.2 --> 1:09:09.1
+and how do you
+
+1:09:09.1 --> 1:09:10.4
+end up like alright
+
+1:09:10.4 --> 1:09:16.7
+it fold is the way that i'm going to pay attention to it like what uh good question like my background
+
+1:09:16.7 --> 1:09:24.2
+is um you know i've entrepreneur building companies primarily in payments consumer and retail um uh
+
+1:09:24.2 --> 1:09:32.8
+and in one of those uh gigs i was uh working alongside on a project for google with matt
+
+1:09:32.8 --> 1:09:44.6
+Wango, who is founder of Fold and now works lead of Thesis, founder of Thesis, doing a lot of crazy
+
+1:09:44.6 --> 1:09:51.1
+work over there, too. And we were just working together and we were sharing ideas. And it just
+
+1:09:51.1 --> 1:09:56.2
+was a fit. It was one of those times when on-chain Bitcoin just wasn't seeming like it was going to
+
+1:09:56.2 --> 1:10:00.8
+actually happen. And we knew layer two was coming. And once we saw the inklings of that, we're like,
+
+1:10:00.8 --> 1:10:06.1
+let's let's let's kick this let's let's get this thing going now is the now is the time to start
+
+1:10:06.1 --> 1:10:13.0
+this thing again this use case again is here and we have a good shot at it so we we partnered up
+
+1:10:13.0 --> 1:10:20.8
+and got to work was this like were you at a point in your life where like all right i need to give
+
+1:10:20.8 --> 1:10:25.9
+up what i'm working on now and i want to focus on this was the most exciting important thing i could
+
+1:10:25.9 --> 1:10:32.2
+think of working on you know before that you know working on you know what other people consider is
+
+1:10:32.2 --> 1:10:38.6
+super exciting things like you know you know autonomous and like all of like in hindsight this
+
+1:10:38.6 --> 1:10:44.7
+is this is by far the most important thing that i could consider myself working on right now
+
+1:10:44.7 --> 1:10:52.2
+where this experiment goes who who knows but um i would absolutely not trade it for any other
+
+1:10:52.2 --> 1:10:58.8
+life path that that had presented itself to me yeah i feel very strongly the same way but
+
+1:10:58.8 --> 1:11:02.1
+interestingly you said that you guys saw that layer two was coming and that you decided to
+
+1:11:02.1 --> 1:11:07.8
+hop on that opportunity because i was having a conversation last night uh at a bar here in
+
+1:11:07.8 --> 1:11:13.3
+brooklyn uh with a fellow freak and i've been thinking about this for a while like do you
+
+1:11:13.3 --> 1:11:19.9
+think there's like an order of operations through which these networks can become successful yes
+
+1:11:19.9 --> 1:11:29.4
+Is there like a PEMDAS for a successful distributed peer-to-peer digital cache system?
+
+1:11:29.5 --> 1:11:33.4
+I honestly have never heard the PEMDAS analogy, and it's perfect.
+
+1:11:33.6 --> 1:11:33.8
+Right?
+
+1:11:34.0 --> 1:11:34.4
+It's perfect.
+
+1:11:34.7 --> 1:11:36.3
+I've been thinking about this for a bit.
+
+1:11:37.2 --> 1:11:39.6
+I'm thinking about writing something long form about it like long-form about it.
+
+1:11:39.7 --> 1:11:41.0
+Is there a PEMDAS for this stuff?
+
+1:11:41.1 --> 1:11:49.8
+I think we have been experiencing the PEMDAS in real time and excruciatingly painful.
+
+1:11:49.9 --> 1:11:57.0
+we were going like pa demos for a while and then we we we re you know restructured some people went
+
+1:11:57.0 --> 1:12:01.3
+on the fork of podemos and they're doing their thing now i'm not sure what what's happening with
+
+1:12:01.3 --> 1:12:08.2
+them but like it is a hundred percent by trial and error figuring out how to build a system from
+
+1:12:08.2 --> 1:12:15.2
+the ground up again and it and it seems that there is an order of operations that you can only unlock
+
+1:12:15.2 --> 1:12:19.4
+you can see the next level like it's not like everyone couldn't see oh instant
+
+1:12:19.4 --> 1:12:22.7
+payments would be incredible censorship resistant payments around the world
+
+1:12:22.7 --> 1:12:27.7
+everyone could see that that was great some people leapfrog just to go right to
+
+1:12:27.7 --> 1:12:31.9
+that tried to go right to that we know how we know what happened we know what's
+
+1:12:31.9 --> 1:12:37.4
+happening with all of that and so you know it's it's not about being able to
+
+1:12:37.4 --> 1:12:41.4
+see it but you you literally have to live through it and build it it's it's
+
+1:12:41.4 --> 1:12:47.6
+it's like how blocks are formed the sediment just needs to build at a certain point where the next
+
+1:12:47.6 --> 1:12:52.4
+layer can be viable at a certain point even if you can articulate it in the in the present yeah
+
+1:12:52.4 --> 1:12:58.0
+it's like an expanding universe revealing itself yeah no but i do i do want to expand on that pem
+
+1:12:58.0 --> 1:13:02.1
+dot like i think that's where i think a lot of the confusion in the altcoin world is is they
+
+1:13:02.1 --> 1:13:07.8
+don't understand the order of operations that may exist um for these systems to be
+
+1:13:08.6 --> 1:13:09.1
+sufficiently
+
+1:13:10.7 --> 1:13:11.6
+distributed, right?
+
+1:13:11.8 --> 1:13:12.2
+I think
+
+1:13:14.9 --> 1:13:15.8
+Bitcoin community
+
+1:13:15.8 --> 1:13:17.7
+needs this. I think perhaps
+
+1:13:17.7 --> 1:13:19.8
+the rest of the crypto
+
+1:13:19.8 --> 1:13:21.1
+world needs that even more.
+
+1:13:21.6 --> 1:13:23.8
+That perspective, because I think that's a fundamental
+
+1:13:23.8 --> 1:13:25.8
+I've never heard that way of putting
+
+1:13:25.8 --> 1:13:27.9
+it. I think it's awesome. I would
+
+1:13:27.9 --> 1:13:28.9
+love to see a paper on that.
+
+1:13:29.4 --> 1:13:31.3
+Alright, I only ever read. Get to work.
+
+1:13:31.7 --> 1:13:33.9
+Alright, maybe there'll be a bend tomorrow. I'll write
+
+1:13:33.9 --> 1:13:34.3
+about it.
+
+1:13:36.3 --> 1:13:37.8
+No, let's brainstorm.
+
+1:13:37.8 --> 1:13:45.0
+arm on that um because that is i think uh for um creating mental models of this stuff i think
+
+1:13:45.0 --> 1:13:51.2
+it just it just seems natural i mean like zabo talks about the progression from collectible to
+
+1:13:51.2 --> 1:13:59.3
+store value exchange unit of account you can extrapolate that to uh you can only have a defy
+
+1:13:59.3 --> 1:14:04.0
+enabled future if the base layer is sufficiently distributed to such a point where your average
+
+1:14:04.0 --> 1:14:08.9
+joke and download a full node and verify his transactions yeah i mean we like you just you
+
+1:14:08.9 --> 1:14:13.6
+look at the you look at the you know history of currency that you know he laid out and others
+
+1:14:13.6 --> 1:14:21.6
+have in the past it's about creating the it's you can't skip the steps right you have to go through
+
+1:14:21.6 --> 1:14:26.8
+the steps it had to be at the beginning that bitcoin was this weird ass collectible trading
+
+1:14:26.8 --> 1:14:33.2
+card being traded on a you know um uh you know a mount gok style thing that's used to be trading
+
+1:14:33.2 --> 1:14:39.0
+trading cards and things like that like it had to go through a collectible phase and evolve and now
+
+1:14:39.0 --> 1:14:43.4
+right now and go back to the utxo consolidation like that's what i wrote about today like
+
+1:14:43.4 --> 1:14:49.7
+we're 11 years in and the quote-unquote people with asymmetric information as opposed to people
+
+1:14:49.7 --> 1:14:53.4
+outside the bitcoin and cryptocurrency bubble still don't have their shit together they don't
+
+1:14:53.4 --> 1:14:59.2
+know how to consolidate utxos and uh interact economically with the blockchain like they're
+
+1:14:59.2 --> 1:15:04.8
+still figuring it out. I mean and it's weird that we it's like all that we're building essentially
+
+1:15:04.8 --> 1:15:06.9
+is a technology to
+
+1:15:06.9 --> 1:15:12.8
+to facilitate that narrative transition and it will change as it goes like the only thing that
+
+1:15:12.8 --> 1:15:17.2
+was needed at the beginning was essentially what came out and it was a general widely available
+
+1:15:17.2 --> 1:15:23.2
+at the genesis block in in order for then as the narrative changed the technology had to change
+
+1:15:23.2 --> 1:15:28.7
+with it but you you couldn't jump start the narrative the the narrative of it and just bring
+
+1:15:28.7 --> 1:15:32.6
+that technology into the present like it has to go through these periods yeah it has that growing
+
+1:15:32.6 --> 1:15:39.1
+pants you can't have it all like it's not going to be a completely saturated fully liquid but in
+
+1:15:39.1 --> 1:15:45.0
+stable currency here's where we might you know the silicon valley mindset of just oh we can build
+
+1:15:45.0 --> 1:15:50.3
+that right now oh we got it we got it and it will happen tomorrow and we'll raise a bunch of money
+
+1:15:50.3 --> 1:15:55.3
+and it'll be real and then we realize like we work like you know 10 years later like oh
+
+1:15:55.9 --> 1:16:04.3
+wasn't real whoops having worked at a we work here in new york city it was obvious like we
+
+1:16:04.3 --> 1:16:10.9
+work itself was a like a vc funded unicorn that was probably bloated and then at the time i was
+
+1:16:10.9 --> 1:16:16.6
+working for a software company that was a great company but not not going to be like unicorn
+
+1:16:16.6 --> 1:16:20.4
+status or anything but looking around the other companies on our floor it was like ah
+
+1:16:20.4 --> 1:16:28.3
+They were like Groupon knockoffs, and Groupon was already a VC-funded asshole company.
+
+1:16:29.2 --> 1:16:41.0
+And the WeWork saga was personified in the companies that roamed its floors, at least in the office that I was in.
+
+1:16:41.2 --> 1:16:48.5
+Maybe I got a bad crop of companies at the 5th Ave WeWork here in New York City.
+
+1:16:48.5 --> 1:16:55.8
+I think the history is going to be defined by there actually was only a couple good ones.
+
+1:16:56.1 --> 1:17:05.3
+And free money everywhere, easy money, allowed a lot of ideas that maybe shouldn't have existed to flourish for a while.
+
+1:17:05.7 --> 1:17:10.2
+And I think history is going to be pretty brutal on a lot of this stuff.
+
+1:17:10.5 --> 1:17:13.2
+Yeah, so what's made you this way?
+
+1:17:13.4 --> 1:17:17.2
+You were traveling with your dad in Asia, selling wine growing up.
+
+1:17:17.2 --> 1:17:22.6
+uh you were at these these meetings trying to figure out how to help migrant workers what
+
+1:17:22.6 --> 1:17:30.5
+what drives your your passion for this this technology in particular like uh from your
+
+1:17:30.5 --> 1:17:34.3
+past like it seems like you're a good dude who just wants to get back to his community
+
+1:17:35.1 --> 1:17:40.2
+i think that's what i like uh you know we we've known each other for a little bit marty this has
+
+1:17:40.2 --> 1:17:44.9
+been a long time in the making but i i i buy into your reading right there i think a lot of it is
+
+1:17:44.9 --> 1:17:55.3
+that bitcoin provides a level of brings a level of truth to interactions and life that is
+
+1:17:55.3 --> 1:18:02.4
+obfuscated and just about every other um you know what we consider technology or where the future is
+
+1:18:02.4 --> 1:18:06.9
+and things it's it's a lot of that is just like smoke and mirrors and you can feel it and especially
+
+1:18:06.9 --> 1:18:13.0
+working in silicon valley you see it you don't just feel it you see it and so when a technology
+
+1:18:13.0 --> 1:18:20.8
+comes along that just cuts right to the core of it and presents this extremely transparent way of
+
+1:18:20.8 --> 1:18:28.3
+going about life and relating to people that can be audited by anybody and freely engaged with
+
+1:18:28.3 --> 1:18:33.2
+anybody else like the smoke and mirrors like in fact there is no smoke like it's with such a
+
+1:18:33.2 --> 1:18:41.6
+such an incredible counterpoint to crypto overall it's like there is a very clear smoke and mirrors
+
+1:18:41.6 --> 1:18:46.7
+and then this kernel of brutal honesty in the center,
+
+1:18:46.8 --> 1:18:48.5
+which I consider that's the Bitcoin world.
+
+1:18:48.9 --> 1:18:53.1
+So what did you see in Silicon Valley?
+
+1:18:53.3 --> 1:18:54.1
+What was your experience like?
+
+1:18:54.4 --> 1:18:58.8
+Did you see the monotonous rot of feeding the machine?
+
+1:18:59.5 --> 1:19:01.4
+Again, not to ask a leading question.
+
+1:19:02.6 --> 1:19:06.5
+I would say it becomes abundantly clear.
+
+1:19:06.6 --> 1:19:10.1
+You spend a couple years living in San Francisco,
+
+1:19:11.0 --> 1:19:20.7
+and a city that i grew up absolutely in awe of of its beauty its history um you know i started i
+
+1:19:20.7 --> 1:19:27.7
+was before this stuff i was a rhetoric history major studying like how societies transform
+
+1:19:27.7 --> 1:19:32.2
+themselves by like moving to new frontiers and things like that and san francisco is a
+
+1:19:32.2 --> 1:19:37.7
+pretty crazy use case of that and you get there and you start to see it and
+
+1:19:37.7 --> 1:19:51.3
+And there's definitely a sense that things have gone awry or there's some specter that is fueling this in just these odd ways.
+
+1:19:51.3 --> 1:19:53.3
+And you start to see that very quickly.
+
+1:19:53.4 --> 1:19:58.2
+You start to see that affect the people there, the discourse, the conversations, the friends.
+
+1:19:58.4 --> 1:20:01.4
+And, you know, for someone, you know, I grew up in the Bay Area.
+
+1:20:01.6 --> 1:20:03.2
+I got to see it for a long time.
+
+1:20:03.2 --> 1:20:08.8
+i grew up in a you know small town up there that you know just barely has a um you know a stoplight
+
+1:20:08.8 --> 1:20:13.6
+really and then getting to you know come into the you know the bay area and see that and know the
+
+1:20:13.6 --> 1:20:20.2
+history it it becomes uh something that reveals itself like you can feel it in the place in like
+
+1:20:20.2 --> 1:20:26.1
+there's something like about a new york what i love so much is nothing can it's very hard to
+
+1:20:26.1 --> 1:20:34.2
+change this spot it has changed a lot but it is seems endless like someone if forces like that
+
+1:20:34.2 --> 1:20:40.2
+happened in san francisco can take it over in a matter of years because it's small is it is
+
+1:20:40.2 --> 1:20:47.4
+essentially a small village and so you know like forces like a gold rush or a tech boom or
+
+1:20:47.4 --> 1:20:54.1
+can just absolutely change it without you know in in a matter of a decade it takes things longer
+
+1:20:54.1 --> 1:20:58.4
+here and things change. And so I admire this about this, even though how many people I come
+
+1:20:58.4 --> 1:21:03.8
+here say how much has changed. Like there's a certain immovability that you feel when you're
+
+1:21:03.8 --> 1:21:10.8
+here, um, that, uh, just doesn't happen, you know, necessarily in, you know, back home where I'm,
+
+1:21:10.9 --> 1:21:14.2
+where I'm from or what I've seen happen. So I don't, I don't know how that has affected me or
+
+1:21:14.2 --> 1:21:19.9
+how it came to inform it, but, um, it's, it's certainly the reality that I've, I've witnessed
+
+1:21:19.9 --> 1:21:28.0
+out there yeah no it's it's crazy as an outsider looking in uh san francisco these days in
+
+1:21:28.0 --> 1:21:32.8
+particular gets a lot of shit and it's like there's a weird sense that when you fly into
+
+1:21:32.8 --> 1:21:39.7
+san francisco and you look down you feel like i can change that place like i can like it is like
+
+1:21:39.7 --> 1:21:47.4
+i can i can see it all out of my the window of my you know airplane and i like it's small it's you
+
+1:21:47.4 --> 1:21:51.9
+know it's it's beautiful it's there i can live a good life i feel i can change that way you look
+
+1:21:51.9 --> 1:21:56.7
+at new york out there i was just walking down out of you know and i had a shot somewhere in
+
+1:21:56.7 --> 1:22:02.7
+williamsburg and looked out to the skyline of manhattan out there and you just feel completely
+
+1:22:02.7 --> 1:22:06.6
+it's the concrete jungle they feel inundated for you like i'm not you know i'm just going to be
+
+1:22:06.6 --> 1:22:10.6
+living my life here it's going to affect me i'm going to have a good life and try to do it
+
+1:22:11.2 --> 1:22:16.9
+you know and you know i know there's a bunch of there are certainly forces here that are
+
+1:22:16.9 --> 1:22:25.2
+are not for the positive but they don't seem um as pervasive as what can happen and kind of
+
+1:22:25.2 --> 1:22:31.2
+monoculturally can happen in a place like san francisco yeah i want to bring back the uh the
+
+1:22:31.2 --> 1:22:38.4
+san francisco from film noir oh yeah my favorite that's uh very nice i took like american literature
+
+1:22:38.4 --> 1:22:44.6
+classes in college for a few of my electives dove into a lot of film noir especially in the film
+
+1:22:44.6 --> 1:22:49.3
+classes obviously that's a wonderful period of san francisco there's so many good ones i mean
+
+1:22:49.3 --> 1:22:54.5
+right part yeah part of what i what i studied there was the growth of san francisco how that
+
+1:22:54.5 --> 1:23:00.2
+changed how it changed from this essentially little village on the edge of the pacific
+
+1:23:00.2 --> 1:23:06.5
+that was inhabited by at one point 10 nations all saying they laid claim to it
+
+1:23:07.2 --> 1:23:13.3
+to what it is today i never knew that yeah and part of it was a tech very very powerful
+
+1:23:13.3 --> 1:23:20.9
+technology called the goddamn railroad that allowed that was essentially used to to change
+
+1:23:20.9 --> 1:23:25.5
+the narrative of who owned that who controlled culture and at the end of that railroad they
+
+1:23:25.5 --> 1:23:31.4
+created universities to to indoctrinate that idea of who's you know that they would say that
+
+1:23:31.4 --> 1:23:39.6
+this railroad is is an unbroken line between here and ancient greece directly to uh uh san francisco
+
+1:23:39.6 --> 1:23:41.6
+that will take that thread of history,
+
+1:23:41.6 --> 1:23:46.9
+when most people there were from Russia, China,
+
+1:23:47.4 --> 1:23:49.7
+indigenous populations, Mexico,
+
+1:23:50.1 --> 1:23:55.3
+but no, nothing to care about this unbroken line from Greece.
+
+1:23:55.5 --> 1:23:58.6
+We're all nation-building and world-building in their own way,
+
+1:23:58.6 --> 1:24:01.9
+but this technology gave them an unprecedented power
+
+1:24:01.9 --> 1:24:04.3
+to lay claim to that,
+
+1:24:04.4 --> 1:24:07.8
+that was able to be extremely successful.
+
+1:24:09.3 --> 1:24:13.6
+that's why it's like such a shame to see the state today like the state of san francisco today
+
+1:24:13.6 --> 1:24:19.4
+because it's got such a rich history this it'll come back we will great melting pot but like i
+
+1:24:19.4 --> 1:24:26.9
+saw a woman tweet somebody tweeted out a picture of their tesla being broken into and like the
+
+1:24:26.9 --> 1:24:30.3
+tweet was hey this is the fourth time this has happened in a month let's figure this out san
+
+1:24:30.3 --> 1:24:34.5
+francisco and somebody quote tweeted it was like maybe you shouldn't be flaunting your richness in
+
+1:24:34.5 --> 1:24:39.8
+front of everybody he's like what the fuck like you can't expect common decency of your fellow
+
+1:24:39.8 --> 1:24:45.7
+man not to break into your car like that's that's what that is a that is called a you know a san
+
+1:24:45.7 --> 1:24:50.0
+francisco you know welcome right that's how we that's how we welcome you oh it's happened to me
+
+1:24:50.0 --> 1:24:56.7
+before yeah my first trip when my first trip to sonoma to hillsburg uh like five or six years ago
+
+1:24:56.7 --> 1:25:02.4
+yeah we're actually on our way back is martin luther king uh weekend and it was martin luther
+
+1:25:02.4 --> 1:25:08.8
+king jr day and we were in golden gate park it was again a holiday there were thousands of people
+
+1:25:08.8 --> 1:25:13.1
+we had our car parked in golden gate alongside like hundreds of other cars were dumb philadelphians
+
+1:25:13.1 --> 1:25:19.4
+had no idea of what was going on we go walk into the uh the japanese garden walk walk through that
+
+1:25:19.4 --> 1:25:25.5
+beautiful spot yeah beautiful spot it's the uh background of my phone still oh yeah um yeah we
+
+1:25:25.5 --> 1:25:31.7
+got our shit ganged yep window broke took all of our bags made me were dumb get all of our bags in
+
+1:25:31.7 --> 1:25:37.3
+there, but it happened. That was, you know, I lived in the Tenderloin of San Francisco, which
+
+1:25:37.3 --> 1:25:42.8
+I don't know if you know, that's like, yeah, I've been there before. Yeah. So some people come to
+
+1:25:42.8 --> 1:25:48.4
+visit. I was living there for a while. And that was, and the funny thing about San Francisco and
+
+1:25:48.4 --> 1:25:54.0
+what, if anything, if the tourism board of San Francisco could change one thing, it was, it would
+
+1:25:54.0 --> 1:26:00.3
+be to not make all of the hotels essentially in the Tenderloin so that you're basically having
+
+1:26:00.3 --> 1:26:05.8
+all these visitors come through and that's what they see that's well this year when we went to
+
+1:26:05.8 --> 1:26:10.7
+sonoma before bitcoin 2019 we stayed in the tenderloin and my wife's first visit to san
+
+1:26:10.7 --> 1:26:14.2
+francisco and she was not happy we got out of our cabin there's literally some dude masturbating
+
+1:26:14.2 --> 1:26:19.1
+right outside that's you know we had i had neighbors and and uh outside neighbors that
+
+1:26:19.1 --> 1:26:23.4
+would you know that would be common but you know let's let's let's let's vote for a couple more
+
+1:26:23.4 --> 1:26:28.1
+hotels more equally distributed throughout the the city to give a why don't they want to build
+
+1:26:28.1 --> 1:26:33.4
+weren't like that's the problem right it's well would you so here that's a good question so you
+
+1:26:33.4 --> 1:26:37.9
+can it's it's a weird thing right a lot of people like and not liken but there are some similarities
+
+1:26:37.9 --> 1:26:51.1
+between um uh building uh real estate and realist block size right and there are arguments like okay
+
+1:26:51.1 --> 1:26:57.1
+why would i want to increase my uh why would i want to allow someone else to increase the utility of
+
+1:26:57.1 --> 1:27:03.2
+my area around me if that's if i live in such a scarce asset why would i want to allow that
+
+1:27:03.2 --> 1:27:09.2
+if that's going to depress any kind of uh you know price and chance of my home going up i can
+
+1:27:09.2 --> 1:27:14.4
+if i more the more scarce my my land is the more it's going to go number is going to go up
+
+1:27:14.4 --> 1:27:19.8
+and so the i you know the i the scarcity thing is bitches don't understand marginal utility there
+
+1:27:19.8 --> 1:27:25.9
+you go let's go a hundred percent a hundred percent so we need to bring that these these
+
+1:27:25.9 --> 1:27:30.9
+things that we have learned into the space into san francisco politics but it may be too far gone
+
+1:27:30.9 --> 1:27:39.5
+anyway for that but um yeah they just elected some zealot right uh who for da uh oh so this was um
+
+1:27:39.5 --> 1:27:45.0
+the guy who came from the weather under his parents were weather underground murdered some
+
+1:27:45.0 --> 1:27:51.3
+yeah i think they were behind one of the bombings yes i don't know unfortunately because i actually
+
+1:27:52.3 --> 1:27:57.6
+lived in san francisco for a couple years i find my home and i call uh where i live in the bay is
+
+1:27:57.6 --> 1:28:03.1
+oakland which has a whole different world congrats good good for you yes so i you know i was i was a
+
+1:28:03.6 --> 1:28:09.0
+transitory figure in san francisco but um yes i think that did just happen i don't know his
+
+1:28:09.0 --> 1:28:14.2
+politics too much but um i've definitely heard some things yeah yeah this guy's apparently been
+
+1:28:14.2 --> 1:28:19.7
+groomed by some left-wing extremists yeah and it's not my city that's not my city not your
+
+1:28:19.7 --> 1:28:24.4
+you know not my city either except they won't stop calling me to vote on these ballots so maybe
+
+1:28:24.4 --> 1:28:28.3
+i should answer these and say okay give me a ballot i'll vote well that was another thing
+
+1:28:28.3 --> 1:28:32.0
+apparently like the voter turnout was pretty abysmal for the shit too yeah and you know the
+
+1:28:32.0 --> 1:28:36.6
+way you know it's it's stack rank and things like that so that just the we talk about governance
+
+1:28:36.6 --> 1:28:41.3
+and how governance is supposed to work and like the technology of governance produces
+
+1:28:42.3 --> 1:28:48.2
+the governing body you know like how how people vote and the rules around who is elected
+
+1:28:48.8 --> 1:28:53.1
+produce the certain people who get into these offices and create the incentive system through
+
+1:28:53.1 --> 1:28:58.1
+which people try to exploit exactly and so we're seeing these in real time an experiment there in
+
+1:28:58.1 --> 1:29:06.8
+a place that historically has had you know pretty much no no no um balance of another there's no
+
+1:29:06.8 --> 1:29:13.2
+other party in san francisco right there's just there's just you know uh you know left leaning
+
+1:29:13.2 --> 1:29:20.6
+and like left extreme and so we get to see what that what happens there really yeah as a lifelong
+
+1:29:20.6 --> 1:29:26.7
+californian do you think california breaks up secedes it was interesting when draper draper
+
+1:29:26.7 --> 1:29:34.2
+submitted that proposal for it he says to this day that it would have passed for sure um but you know
+
+1:29:34.2 --> 1:29:39.5
+i i know like up closer to where i live there's the whole jefferson state movement and that's like
+
+1:29:39.5 --> 1:29:46.3
+what's that it's a it's a movement to break up california basically everywhere um sacramento
+
+1:29:46.3 --> 1:29:52.4
+and north essentially um and southern oregon and a little of idaho i believe or something like that
+
+1:29:52.4 --> 1:29:59.9
+uh would break off into its own state because the interests are so misaligned um with the rest of
+
+1:29:59.9 --> 1:30:04.9
+california and the power bases just basically mean they're unrepresented up there yeah they're
+
+1:30:04.9 --> 1:30:06.6
+beholden to LA and
+
+1:30:06.8 --> 1:30:11.6
+San Francisco yeah so you see this you know you'll get up on you'll be driving
+
+1:30:11.6 --> 1:30:19.1
+up to 101 you pass you know Sonoma County and then basically after that is
+
+1:30:19.1 --> 1:30:23.7
+when you start to get into you have entered Jefferson State State of
+
+1:30:23.7 --> 1:30:28.2
+Jefferson you'll see the propaganda everywhere you know it's it's one of
+
+1:30:28.2 --> 1:30:33.0
+those things that goes in and out of being you know a serious movement to
+
+1:30:33.0 --> 1:30:38.8
+just the relics of the propaganda are there but then it will it constantly is coming in and out
+
+1:30:38.8 --> 1:30:46.4
+and being a thing and so i think i think in general the if it's not going to happen then
+
+1:30:46.4 --> 1:30:52.9
+california will have had to have found a way to govern more locally um which is hard to hard to
+
+1:30:52.9 --> 1:30:57.2
+imagine that outcome happening at the moment um it seems like you were trying to get involved with
+
+1:30:57.2 --> 1:31:02.1
+that well that's that's yeah there's plenty of there's plenty of people doing that well it's
+
+1:31:02.1 --> 1:31:06.7
+it's also crazy most people especially us dumb americans don't realize that california is bigger
+
+1:31:06.7 --> 1:31:11.5
+than like canada yeah a bunch of other countries like people don't realize how fucking big california
+
+1:31:11.5 --> 1:31:15.6
+is exactly and you you definitely feel that like that's what i'm kind of talking about like
+
+1:31:15.6 --> 1:31:19.3
+you know you can feel like you can change you feel like you could change san francisco but
+
+1:31:19.3 --> 1:31:23.9
+coming to new york you feel like you're gonna be the ones who's gonna be more changed you know you
+
+1:31:23.9 --> 1:31:29.6
+look at california as a whole and you're like oh my god how you know that that almost seems out of
+
+1:31:29.6 --> 1:31:35.2
+reach as well and so i do think there will there has to be a shake-up there has to be something
+
+1:31:35.2 --> 1:31:45.1
+because interests are increasingly being misaligned uh um uh focus is being paid to a smaller smaller
+
+1:31:45.1 --> 1:31:51.0
+aggregate of people and like you just see it in all different style that's why like the water
+
+1:31:51.0 --> 1:31:57.6
+situation in california is so terrible like and all of these pieces of california politics are
+
+1:31:57.6 --> 1:32:03.9
+are show this what happens when it becomes misaligned with the general electorate well
+
+1:32:03.9 --> 1:32:08.6
+is california just a little microcosm of what's going on in the world right now we got hong kong
+
+1:32:08.6 --> 1:32:17.6
+chile bolivia venezuela lebanon iran iraq there's people are pissed off right now people are people
+
+1:32:17.6 --> 1:32:22.7
+are a little hot tempered and and showing i i agree i but i would say so people are saying like
+
+1:32:22.7 --> 1:32:29.2
+oh right now is different but i would like it has been like this for a good decade and countries
+
+1:32:29.2 --> 1:32:35.3
+have been changing their i mean the whole syria debacle yeah there's like it's not this is not a
+
+1:32:35.3 --> 1:32:43.0
+new thing as in the last year or two this is a a musical chairs of rebellion but do you agree that
+
+1:32:43.0 --> 1:32:46.8
+the MuSig's coming to a bit of a crescendo right now it is well it's i think it's coming to a
+
+1:32:46.8 --> 1:32:52.3
+crescendo because it's hitting centers of power that have historically not been hit like the hong
+
+1:32:52.3 --> 1:33:00.7
+kong uh china thing is is um absolutely a moment where okay the world's watching the world's
+
+1:33:00.7 --> 1:33:06.4
+watching and not only that is that this it is that an unprecedented power who's already demonstrated
+
+1:33:06.4 --> 1:33:12.2
+that they don't necessarily deal with problems in the way that other countries do not give a fuck
+
+1:33:12.2 --> 1:33:20.1
+yeah and so i think we'll we'll see how that ends up i wish um uh health and safety to those doing
+
+1:33:20.1 --> 1:33:28.5
+good work out there uh but i i i agree it's only ramping up yeah no i wish health and safety to
+
+1:33:28.5 --> 1:33:34.2
+those as well but i am very worried for your health and safety yeah yeah i don't mean to even
+
+1:33:34.2 --> 1:33:39.1
+do the thoughts and prayers kind of thing no so that's why you know you start to see you know
+
+1:33:39.1 --> 1:33:44.6
+taking this back to bitcoin like people setting up i think it was matt starting to like send out
+
+1:33:44.6 --> 1:33:49.9
+uh sats over to you know creating campaigns to send sats back to the hong kong protesters and
+
+1:33:49.9 --> 1:33:55.5
+like let's there are certain moments where this like this can be demonstrated the hong kong
+
+1:33:55.5 --> 1:34:02.2
+protesters hsbc was canceling bank accounts for them yep and so i love their mexican drug lords
+
+1:34:02.2 --> 1:34:08.8
+but if you're trying to protest the uh yeah the communist party of china you're uh you're fucked
+
+1:34:09.4 --> 1:34:16.0
+and we see you know find it like i was uh driving um back to my trip in thailand
+
+1:34:16.9 --> 1:34:21.5
+i was going down the mekong delta mekong river and they were pointing out you know hey look at
+
+1:34:21.5 --> 1:34:26.4
+this look at this amazing bridge that's being built it's got a railway directly from beijing
+
+1:34:26.4 --> 1:34:33.0
+to bangkok and they're like the chinese are are building it and i'm like oh okay that you know
+
+1:34:33.0 --> 1:34:40.4
+connecting the the region okay cool um and they say well actually not not not cool um
+
+1:34:40.4 --> 1:34:47.7
+they they come in and they bribe officials to essentially approve plans for incredibly large
+
+1:34:47.7 --> 1:34:55.1
+infrastructure projects and they have terms where if you don't pay this back in a certain amount of
+
+1:34:55.1 --> 1:35:01.5
+time this is effectively our sovereign zone oh china's doing this yes so they're doing this in
+
+1:35:01.5 --> 1:35:06.4
+africa as well and they just see and they're not they didn't seize but this is what's it real time
+
+1:35:06.4 --> 1:35:11.4
+happening in kenya at the largest port in kenya i believe yeah alex gladstein's all over this yes
+
+1:35:11.4 --> 1:35:16.0
+and so this is it's like a four trillion dollar initiative or something like that so this is
+
+1:35:16.0 --> 1:35:23.4
+directly out of the playbook and it is honestly genius playbook it's like if you if you've ever
+
+1:35:23.4 --> 1:35:27.4
+read a life of an economic hitman that's what you know you make them dependent there you go
+
+1:35:27.4 --> 1:35:56.8
+Yeah. And so I think if there's any time for a counterbalance of, you know, this idea of massive credit and massive expenditures of money that can dwarf any logical agreements or can easily take over the, you know, basically bribe of your governing bodies that are so overwhelming.
+
+1:35:56.8 --> 1:36:02.5
+in the terms of how much money is is on the table that there's a counterbalance in power that is
+
+1:36:02.5 --> 1:36:10.1
+almost on is unbelievable and that has almost an inevitable outcome and so you start to see how
+
+1:36:11.0 --> 1:36:17.4
+a a counterbalance of a different type of of money to sovereign money for this to happen is
+
+1:36:17.4 --> 1:36:23.3
+is more important than ever now will that be bitcoin i don't know i hope it will but like
+
+1:36:23.3 --> 1:36:28.3
+There needs to be, at a base layer of the currency,
+
+1:36:28.5 --> 1:36:31.0
+needs to be something to fight against this
+
+1:36:31.0 --> 1:36:32.5
+because at the end of the day,
+
+1:36:33.2 --> 1:36:34.6
+the money creation is happening
+
+1:36:34.6 --> 1:36:36.6
+at only a few locusts around the world,
+
+1:36:36.6 --> 1:36:39.3
+and that gives incredible leverage against everybody.
+
+1:36:39.5 --> 1:36:41.9
+That gives the most amount of leverage
+
+1:36:41.9 --> 1:36:44.3
+that anybody can have against anybody else, right?
+
+1:36:44.4 --> 1:36:46.7
+Because that is the most important tool, is money.
+
+1:36:47.0 --> 1:36:51.1
+It is there to communicate value transfer
+
+1:36:51.1 --> 1:36:52.7
+between disparate goods
+
+1:36:52.7 --> 1:37:01.0
+and now it is why i'm up why i'm very optimistic because it does feel like we are it can't get
+
+1:37:01.0 --> 1:37:06.3
+that much worse like it's literally it's literally you have to be optimistic because it's we just
+
+1:37:06.3 --> 1:37:14.1
+literally end up in 1984 full-on right chinese surveillance state exported to the rest of the
+
+1:37:14.1 --> 1:37:21.3
+world and that just doesn't seem tenable like uh it doesn't seem good doesn't seem tenable but then
+
+1:37:21.3 --> 1:37:26.4
+think you have like 1.5 billion people in china living under this regime yeah but and a lot you
+
+1:37:26.4 --> 1:37:32.2
+know even it's it's not like how many people they're also living under this too and it's like
+
+1:37:32.2 --> 1:37:39.8
+it's not that that this is being exported by the people of no but it's the corporations it's the
+
+1:37:39.8 --> 1:37:46.0
+corporations and these are technologies that are allowing this to happen this is this is ideas of
+
+1:37:46.0 --> 1:37:53.2
+how money works and how money can be deployed and taking advantage of economic climates and
+
+1:37:53.2 --> 1:37:59.9
+other countries that provide on the surface great benefits but come with incredible drawbacks that
+
+1:37:59.9 --> 1:38:04.4
+just can't be known in the moment. Yeah and that's what's actually interesting to see on the
+
+1:38:05.2 --> 1:38:14.0
+world stage right now is the battle for 5G and that's the battle for 5G, the battle for
+
+1:38:14.0 --> 1:38:18.6
+cooperating on 5g or going our separate routes right and i think i saw something today where
+
+1:38:18.6 --> 1:38:24.8
+it looks like china and the u.s are dead set on just going their separate ways in this 5g world
+
+1:38:24.8 --> 1:38:33.0
+and so you could have a bifurcation of the digital world happening here if i mean you look at if 5g
+
+1:38:33.0 --> 1:38:39.8
+is not turning us all into drones whatever right giving us all cancer um but if it is if we survive
+
+1:38:39.8 --> 1:38:45.5
+the cancer. Yes, we get over that and there's a technology worth pursuing. It seems that
+
+1:38:46.2 --> 1:38:50.4
+we might bifurcate into two worlds here. It seems like, I mean, the Silk Road Initiative,
+
+1:38:50.6 --> 1:38:54.7
+I believe that's what it's called that they have. Yeah, the Silk Road Initiative they have, I think
+
+1:38:56.9 --> 1:39:01.7
+it's, that's already been presented. There's two world operating systems right now that are being
+
+1:39:01.7 --> 1:39:07.6
+offered and they're definitely not both wholesome and great for the rest of the world. Like,
+
+1:39:07.6 --> 1:39:14.1
+absolutely and that's not what i'm saying but this is almost a a a point where
+
+1:39:15.5 --> 1:39:20.0
+you know interoperability was fine while we're all figuring it out you know we're stealing each
+
+1:39:20.0 --> 1:39:24.4
+other's technologies you know figuring it out but now we figured out how to create these walled
+
+1:39:24.4 --> 1:39:31.4
+gardens that that are extremely extremely powerful and can operate at the state level and be exported
+
+1:39:33.1 --> 1:39:39.4
+exponentially the u.s has been doing it for a long time um and and china has just developed
+
+1:39:39.4 --> 1:39:45.7
+its own special blend of what that is that seems particularly powerful and in contrast to what we
+
+1:39:45.7 --> 1:39:51.7
+what we've seen you know yeah yeah and it's seems like just recently in the last six months in
+
+1:39:51.7 --> 1:39:56.4
+particular you have people starting to question like why do we have few why here giving us our
+
+1:39:56.4 --> 1:40:00.7
+our surveillance technology and that's i think that was an article in the new york times about
+
+1:40:00.7 --> 1:40:07.1
+the subway system here in new york they're considering uh experimenting with hui's facial
+
+1:40:07.1 --> 1:40:13.8
+recognition technology it's cheaper marty it's cheaper so fuck though we're all face fucked
+
+1:40:13.8 --> 1:40:22.2
+we're face fucked we are and that's uh it's weird it's unfortunate there's in there again it's like
+
+1:40:22.2 --> 1:40:28.7
+there's not like there's nothing we can do there we are erecting these systems that again can just
+
+1:40:28.7 --> 1:40:35.1
+flip a switch one day and it can be, Oh, we're catching, we're catching, uh, uh, people that
+
+1:40:35.1 --> 1:40:40.2
+are jumping the fair. And then the next day it's like, Oh, this dude said something on Twitter 30
+
+1:40:40.2 --> 1:40:47.1
+minutes ago. We saw that he was at the Monroe stop. So we're going to pick him up at 14th street
+
+1:40:47.1 --> 1:40:50.8
+and union square because we don't like what he said. Yeah. Like that is, that will be possible.
+
+1:40:51.1 --> 1:40:56.1
+I think that's why you're like, when you look at a world where things seem so abstracted away from
+
+1:40:56.1 --> 1:41:01.7
+you but you see the consequences you see where it's going and you seem almost like looking at
+
+1:41:01.7 --> 1:41:07.1
+new york you seem powerless for stopping where it's going that's why like you know you ask what
+
+1:41:07.1 --> 1:41:11.6
+you know how do you find yourself working on the stuff you do that's a hundred percent part of it
+
+1:41:11.6 --> 1:41:19.2
+is looking okay i'm gonna contribute time and energy and and mental focus to a technology that
+
+1:41:19.2 --> 1:41:26.9
+could potentially change the balance in some way and again this is all an experiment and so if
+
+1:41:26.9 --> 1:41:30.8
+there's an imagine this world that you see today and this experiment wasn't being run
+
+1:41:32.6 --> 1:41:38.3
+which which experiment the surveillance state or bitcoin bitcoin yeah imagine if this if things if
+
+1:41:38.3 --> 1:41:43.8
+this movement was not it i know i can't imagine it it would just be scary i've been thinking about
+
+1:41:43.8 --> 1:41:51.1
+this too long i can't get a bad night please don't take bitcoin from me please but with that being
+
+1:41:51.1 --> 1:41:58.8
+said like uh do you see people yeah i mean we were talking earlier about apathy and stuff like that
+
+1:41:58.8 --> 1:42:03.4
+but like is it is it too far gone like
+
+1:42:03.4 --> 1:42:13.4
+i i don't think it's ever too far gone or else if once that once you like if you're building
+
+1:42:13.4 --> 1:42:17.9
+stuff and you're like putting effort once you believe that it like it's like why wake up and
+
+1:42:17.9 --> 1:42:21.8
+do it and so that's actually not the question i want to ask okay good you're saying it's an
+
+1:42:21.8 --> 1:42:26.4
+experiment when is it not an experiment oh when is it not an experiment yeah is like some people
+
+1:42:26.4 --> 1:42:31.8
+when does the experiment become the reality yes that and some people would argue bitcoin's not
+
+1:42:31.8 --> 1:42:39.2
+experiments working as is it is today i i i completely agree but i i think it is i i still
+
+1:42:39.2 --> 1:42:46.4
+think that to not view it as an experiment and something that needs to continue being worked on
+
+1:42:46.4 --> 1:42:52.5
+is is is the wrong way to go and that's why i think this idea of ossification and all this
+
+1:42:52.5 --> 1:42:58.2
+stuff is a little naive right now i think i want us i don't want ossification right now i just want
+
+1:42:58.2 --> 1:43:02.4
+ossification in people's minds to be like hey this should be our goal that we should get to
+
+1:43:02.4 --> 1:43:08.2
+and so here here this brings me to okay i'm going to talk about fold right now a part of the like
+
+1:43:08.2 --> 1:43:14.1
+trojan horse aspect of fold is to again i said earlier is to distribute as much bitcoin to as
+
+1:43:14.1 --> 1:43:19.6
+many people as possible in the shortest amount of time the idea of that is both to get people to get
+
+1:43:19.6 --> 1:43:24.3
+exposure to asset and start to learning about it start to learn about it but it's also about
+
+1:43:24.3 --> 1:43:32.4
+building an electorate of people that that have its ideals and vote for and vote for its ideals
+
+1:43:32.4 --> 1:43:36.2
+or exert political power in favor of that.
+
+1:43:36.6 --> 1:43:39.1
+And without things that teach people that,
+
+1:43:40.1 --> 1:43:42.2
+people don't know necessarily how to act.
+
+1:43:42.5 --> 1:43:46.3
+And so I think giving someone something and teaching them
+
+1:43:46.3 --> 1:43:48.8
+and them learning to value it over time
+
+1:43:48.8 --> 1:43:50.4
+will be something that people defend.
+
+1:43:50.6 --> 1:43:53.2
+And I think that's when you change apathy from,
+
+1:43:53.4 --> 1:43:55.4
+away from just like, I don't know how to fix it,
+
+1:43:55.4 --> 1:43:57.6
+to like, okay, here's one small thing I can do.
+
+1:43:58.0 --> 1:44:01.4
+Yeah, and it's like, hey, I've learned so much about this
+
+1:44:01.4 --> 1:44:05.2
+and know how it's impacted my life that it is imperative that we all learn.
+
+1:44:05.7 --> 1:44:07.5
+Yeah, and again, like what we just said,
+
+1:44:08.0 --> 1:44:11.0
+okay, imagine your life right now with everything that's going on in the world
+
+1:44:11.0 --> 1:44:15.1
+and this experiment that you and I have been working on for a while doesn't exist.
+
+1:44:15.7 --> 1:44:17.6
+Like, Satoshi never happened.
+
+1:44:19.2 --> 1:44:23.2
+Genesis block never happened, but the world is still working the way it is.
+
+1:44:23.2 --> 1:44:26.1
+We'd be focused on, like, sofa rates and stuff like that.
+
+1:44:26.2 --> 1:44:29.9
+Like, not even, like, that's the type of innovation we'd be thinking about.
+
+1:44:29.9 --> 1:44:37.4
+not even and so it's it's it's imperative for us when we build things to not just slap it on it but
+
+1:44:37.4 --> 1:44:42.9
+just cultivate this idea the ideals that are brought from it both the stuff given to us from
+
+1:44:42.9 --> 1:44:49.3
+the cypher punks early on but also now as a global technology that offers an alternative to what we
+
+1:44:49.3 --> 1:44:54.7
+have and if you're not doing that and you're we're also working in the space then you know i think
+
+1:44:54.7 --> 1:45:02.6
+you could be more effective how can we best uh work to not come off as a cult that's a good
+
+1:45:02.6 --> 1:45:04.1
+question does
+
+1:45:04.1 --> 1:45:09.4
+does it need to be a cult yeah like how succeed like how cultish should we be is there like there's
+
+1:45:09.4 --> 1:45:17.1
+a there's a scale for everything here so maybe it's maybe it's just like just on like onboarding
+
+1:45:17.1 --> 1:45:22.2
+enough people that like are kind of on the fringes that it's hard to see the center of the cult
+
+1:45:22.9 --> 1:45:27.0
+is it like do we just need people who are willing to take like two ass laps like
+
+1:45:28.0 --> 1:45:33.4
+and if that like that's the intensity of the cult that we should be striving for like someone
+
+1:45:33.4 --> 1:45:40.4
+said i someone someone i don't remember who it was but someone's like uh uh mmt or fiat is the
+
+1:45:40.4 --> 1:45:45.9
+religion bitcoin is a cult i was trying to like what does that mean is that and i was the way i
+
+1:45:45.9 --> 1:45:53.0
+interpret it is just the cult is a precursor to a religion right like they all start that way
+
+1:45:53.6 --> 1:46:00.5
+and if you look at how those things form like again talking about pemdos like maybe the cult
+
+1:46:00.5 --> 1:46:02.6
+is part of the order of the
+
+1:46:02.6 --> 1:46:03.2
+operations
+
+1:46:05.1 --> 1:46:06.3
+I'm trying to think about
+
+1:46:07.7 --> 1:46:08.6
+religious inceptions
+
+1:46:11.1 --> 1:46:12.4
+what is the oldest religion
+
+1:46:13.1 --> 1:46:14.6
+the oldest religion
+
+1:46:16.1 --> 1:46:16.5
+Zoroastrian
+
+1:46:16.5 --> 1:46:17.3
+exploration
+
+1:46:19.5 --> 1:46:20.3
+I'm trying to think
+
+1:46:20.3 --> 1:46:21.9
+that's sort of like pre-Sumerian
+
+1:46:22.6 --> 1:46:24.6
+and that was very mystical religion
+
+1:46:24.6 --> 1:46:26.7
+I'm trying to go back to my
+
+1:46:27.4 --> 1:46:28.8
+Houston religions of the world
+
+1:46:28.8 --> 1:46:29.6
+book that I read
+
+1:46:29.6 --> 1:46:34.4
+You go to Gilgamesh, Indian religions.
+
+1:46:37.7 --> 1:46:39.2
+I'm trying to think of how they start.
+
+1:46:39.4 --> 1:46:41.4
+But here's one thing that was interesting.
+
+1:46:41.6 --> 1:46:48.6
+Again, going back to my travels in Asia was, you know, Buddhism was started in India.
+
+1:46:49.8 --> 1:46:51.2
+Zoroastrian astrology, not exploration.
+
+1:46:51.2 --> 1:46:51.8
+I'm sorry.
+
+1:46:53.5 --> 1:46:56.4
+Practicing could be called the exploration aspect of the astrology.
+
+1:46:56.6 --> 1:46:57.2
+Yes, yes.
+
+1:46:57.4 --> 1:46:58.3
+Thank you for saving me there.
+
+1:46:58.3 --> 1:47:05.0
+But like you go back to, in Thailand, you know, Buddhism is dominant religion.
+
+1:47:05.3 --> 1:47:08.9
+In Asia, it's also massive, but it's all started in India.
+
+1:47:10.0 --> 1:47:15.2
+And it's, in India, you see a lot of Muslim and a lot of Hindu.
+
+1:47:15.4 --> 1:47:23.4
+And so you start to see how places where they begin can start to emanate elsewhere around the world via memes.
+
+1:47:23.4 --> 1:47:29.4
+because you start to see in Thailand their whole thing is every day of the week has a different
+
+1:47:29.4 --> 1:47:36.2
+Buddha one Buddha is happy and one Buddha has a hand that's like stopping you from being bad one
+
+1:47:36.2 --> 1:47:41.3
+is like giving something to you and these are replicated across all of Asia are you supposed
+
+1:47:41.3 --> 1:47:47.0
+to exude these values on these days I or you're some people are associated with them I'm again
+
+1:47:47.0 --> 1:47:52.4
+I tried to pay attention to learn as much as I could so there are much people better who could
+
+1:47:52.4 --> 1:48:00.0
+represent them but you start to look and these same images are replicated in other countries
+
+1:48:00.0 --> 1:48:07.8
+across you know southeast asia um uh japan and and and china but the buddha just looks maybe
+
+1:48:07.8 --> 1:48:12.7
+different maybe it's a little bit more plump versus thailand it's much more uh it's a thinner
+
+1:48:12.7 --> 1:48:17.9
+buddha some are more feminine some more masculine yes and these are all just memes that go into
+
+1:48:17.9 --> 1:48:25.4
+their culture solidify in them to like bring what ultimately started in india and that even in india
+
+1:48:25.4 --> 1:48:31.7
+is not as big of a thing as it it's like anime yeah it suggests and so like i think here at that
+
+1:48:31.7 --> 1:48:37.1
+you know at the bent the origination of stacking sets all of these things this is the work that is
+
+1:48:37.1 --> 1:48:41.6
+needed to be done i cannot take credit for that that's all matthew it was not me well this is this
+
+1:48:41.6 --> 1:48:46.8
+This happens at the Citadel we call, you know, TFTC.
+
+1:48:47.0 --> 1:48:48.0
+I'm anti-Citadel.
+
+1:48:48.2 --> 1:48:49.6
+I do not want a future of Citadels.
+
+1:48:49.7 --> 1:48:51.6
+The future of Citadel seems despotic to me.
+
+1:48:51.7 --> 1:48:52.7
+The freak Citadel.
+
+1:48:53.7 --> 1:48:54.4
+It does.
+
+1:48:54.4 --> 1:48:55.0
+I agree with that.
+
+1:48:55.2 --> 1:48:57.0
+I'm not pro-Citadel in that way.
+
+1:48:57.2 --> 1:49:02.6
+I want a future where I could just live in Northern California and live on a vineyard and make dope wine,
+
+1:49:02.6 --> 1:49:05.2
+have people come on my vineyard and talk about wine.
+
+1:49:05.6 --> 1:49:06.6
+Let's talk about wine.
+
+1:49:06.8 --> 1:49:07.3
+I love that.
+
+1:49:07.3 --> 1:49:08.0
+Do you love wine?
+
+1:49:09.9 --> 1:49:11.0
+I love wine.
+
+1:49:11.0 --> 1:49:20.5
+i don't know um so we had this idea that i was doing before was um a wine club based on uh I do as well.
+
+1:49:20.5 --> 1:49:26.7
+insurgent wineries around the world and so you have you know in lebanon you have literally you
+
+1:49:26.7 --> 1:49:33.4
+have wineries and that are in in palestine too they're in between the actual essentially dmz
+
+1:49:33.4 --> 1:49:39.3
+zones that are just the main work is just taking up the shells every you know like that's part of
+
+1:49:39.3 --> 1:49:45.0
+harvest is like removing like military shells and things like that you have um in france in the
+
+1:49:45.0 --> 1:49:51.0
+languedoc region these guys are blowing up american and chilean and uh australian wine
+
+1:49:51.0 --> 1:49:57.8
+is being imported into france and diluting the the the french wine mystique so they're going
+
+1:49:57.8 --> 1:50:02.6
+to villages and like blowing up wine containers and just flowing down like old medieval french
+
+1:50:02.6 --> 1:50:09.6
+villages. Talk about pity. Yeah. Pettiness, excuse me, pettiness. Yeah, you have wineries in
+
+1:50:09.6 --> 1:50:17.0
+south of the border of Mexico in the valley, in the Guadalupe Valley right there that are related
+
+1:50:17.0 --> 1:50:23.9
+to Zapata and the kind of movements across the border. Wine is something that had been tamed
+
+1:50:23.9 --> 1:50:30.0
+so much that I wish that we need more memes and narrative to bring it back to its roots of
+
+1:50:30.7 --> 1:50:32.4
+not only just like a base of
+
+1:50:32.4 --> 1:50:34.2
+civilization but like
+
+1:50:34.2 --> 1:50:35.1
+pretty badass
+
+1:50:36.2 --> 1:50:38.3
+right well that's that's why I like
+
+1:50:38.3 --> 1:50:40.2
+the California wine scene in particular right because they
+
+1:50:40.2 --> 1:50:42.4
+blew up on the scene in the 70s what was it
+
+1:50:42.4 --> 1:50:44.3
+Ridge went to the French tasting
+
+1:50:44.3 --> 1:50:46.2
+and won yeah they
+
+1:50:46.2 --> 1:50:48.0
+went there they had also the French tasting California
+
+1:50:48.0 --> 1:50:49.6
+Chateau Montalena that one
+
+1:50:50.4 --> 1:50:51.9
+yes and I agree that's true
+
+1:50:51.9 --> 1:50:54.1
+now you go look at Napa and it looks like
+
+1:50:54.1 --> 1:50:55.8
+Disneyland French Disneyland
+
+1:50:56.6 --> 1:50:58.1
+in Robert Mdavi
+
+1:50:58.1 --> 1:50:59.9
+yeah it just looks strange it looks strange
+
+1:50:59.9 --> 1:51:07.4
+So that's why I'm proud Sonoma on the other side, a little bit more down-to-earth, but that's changing, too.
+
+1:51:07.6 --> 1:51:18.2
+Like, speaking of just massive consolidation, you know, wineries that were run by family friends and families just scooped up by massive distributors that own...
+
+1:51:18.2 --> 1:51:20.3
+Yeah, Copain just bought a...
+
+1:51:20.3 --> 1:51:24.4
+Well, yeah, and that's a relatively innocuous version of this.
+
+1:51:24.4 --> 1:51:29.5
+there's you know the massive distributors i won't name them but that could come in there and just
+
+1:51:30.0 --> 1:51:35.5
+pluck up any old winery they want change the soul of it which changes the town and the area around
+
+1:51:35.5 --> 1:51:40.9
+it well this is a good microcosm of america right now right like oh yeah how do you preserve
+
+1:51:42.1 --> 1:51:48.0
+sonoma's essence without it being bastardized it's the same thing for like a bitcoin maximalist
+
+1:51:48.0 --> 1:51:53.2
+who's trying to like run a non-console like how do you how do you always got to bring it back
+
+1:51:53.2 --> 1:51:59.6
+we'll bring it back right but like how do you like how do you stay authentic how do you so i
+
+1:51:59.6 --> 1:52:03.9
+keep authenticity i think it's natural progression is just what time of the era do you live in
+
+1:52:03.9 --> 1:52:08.2
+and we're seeing this now one of the coolest things that's happening now is like right now
+
+1:52:08.2 --> 1:52:14.4
+to spin up a new winery costs millions of dollars and like if you're if you're planting
+
+1:52:15.8 --> 1:52:19.5
+it's at least three years before you're going to see any fruit at least three years probably five
+
+1:52:19.5 --> 1:52:23.9
+years and then you have to wait put the wine down so that's another like 24 months or whatever
+
+1:52:23.9 --> 1:52:29.4
+and so you're talking about millions of dollars outlaying capital to only be able to like harvest
+
+1:52:29.4 --> 1:52:35.5
+years years later so like for most people that have really badass cool ideas of what to do with
+
+1:52:35.5 --> 1:52:42.2
+wine it's completely outside of their ability and so what you're seeing in uh in the wine industry
+
+1:52:42.2 --> 1:52:48.6
+right now the coolest stuff is people going around and sourcing amazing uh grapes bringing it back
+
+1:52:48.6 --> 1:52:51.1
+doing interesting things with interesting blends
+
+1:52:51.1 --> 1:52:57.2
+or just no longer having this estate landed gentry model, unfortunately,
+
+1:52:57.6 --> 1:52:59.7
+because that's one of the coolest parts about it.
+
+1:53:00.8 --> 1:53:04.0
+And moving towards this, where you see the most innovation
+
+1:53:04.0 --> 1:53:07.9
+is people just finding the right grapes, the right material,
+
+1:53:08.1 --> 1:53:11.3
+bringing it back and producing really new, exciting stuff.
+
+1:53:11.8 --> 1:53:13.9
+And then the other part is just outside.
+
+1:53:14.1 --> 1:53:18.4
+There is wine grown in every state in the U.S.
+
+1:53:19.2 --> 1:53:24.1
+in india produces wine like we're going to see some cool stuff and it's not going to come from
+
+1:53:24.1 --> 1:53:28.4
+these places that have just like solidified into what it is i don't know but like nobody has the
+
+1:53:28.4 --> 1:53:33.4
+microclimates that sonoma does right well good but these these grapes that people get are coming
+
+1:53:33.4 --> 1:53:38.2
+from sonoma it's just they don't own the land okay and so they have more ability to experiment
+
+1:53:38.2 --> 1:53:44.7
+and like bring a bit more of like punk rock vibe back to back to wine growing like you know growing
+
+1:53:44.7 --> 1:53:50.0
+up all the people in the wineries you know that I knew and I that was my first job I was 16 I
+
+1:53:50.0 --> 1:53:56.2
+started working on the wineries until I was you know 20 years old or so before you know I started What were you doing?
+
+1:53:56.2 --> 1:54:01.4
+out as a ranch hand at first like digging dishes and clearing suckers off the vines and then you
+
+1:54:01.4 --> 1:54:08.6
+know did other things across but that's where I started and um uh you these people like the
+
+1:54:08.6 --> 1:54:14.5
+stories would be yeah I you know I I was working in New York I had a liquor store that I had and
+
+1:54:14.5 --> 1:54:20.7
+you know um i just decided to head out head out west and i just like got this amazing property
+
+1:54:20.7 --> 1:54:27.3
+like pristine land and i just made it work i brought my family there and we just like made
+
+1:54:27.3 --> 1:54:33.0
+this into a reality it's so i'm so envious it's so fucking beautiful out there it is like i can't
+
+1:54:33.0 --> 1:54:39.8
+like living in new york city being from philadelphia i will make my way back to philadelphia
+
+1:54:39.8 --> 1:54:46.4
+soon freaks don't worry the prodigal son will return i can't wait for it but like driving like
+
+1:54:46.4 --> 1:54:50.9
+the drive from san francisco to sonoma oh yeah it's one of the most seat especially if you take
+
+1:54:50.9 --> 1:54:55.8
+the backwards you know absolutely you cut through napa and then go to sonoma through that way it's
+
+1:54:55.8 --> 1:55:02.0
+it's fucking immaculate view wise i could not agree more that's like that's just brings bad
+
+1:55:02.0 --> 1:55:07.4
+it's like that's that's childhood there and so it's it's interesting how it's it's changed but
+
+1:55:07.4 --> 1:55:12.8
+also just as like i hope you know like outsiders see that it's like oh yeah this is paradise like
+
+1:55:12.8 --> 1:55:20.5
+i mean like there's and that's been the truth you know you had um yeah jack london uh you know the
+
+1:55:20.5 --> 1:55:27.5
+call the wild rider guy who's living in oakland and he you know found his you know found his wife
+
+1:55:27.5 --> 1:55:34.0
+and he's just like you know we're done with this and he got on like a wagon and just rode up into
+
+1:55:34.0 --> 1:55:38.5
+the hills and found glen ellen and sonoma like right up kind of where i lived and just found
+
+1:55:38.5 --> 1:55:45.6
+this incredible piece of land started growing you know wine was one of the you know the earlier not
+
+1:55:45.6 --> 1:55:49.8
+the earliest because it was happening with the spaniards and stuff but um and just was able to
+
+1:55:49.8 --> 1:55:55.1
+create his entire life of his own and separate out there like that's i can't imagine that happening
+
+1:55:55.1 --> 1:56:01.6
+anywhere in california anymore and it's one of those stories that that property was uh then went
+
+1:56:01.6 --> 1:56:06.4
+into disrepair after he died and this whole property you know burned down then you have
+
+1:56:06.4 --> 1:56:11.4
+like utopian communities moving in and like flourishing for 20 years they're hiding gold
+
+1:56:11.4 --> 1:56:16.6
+in the trees and you know they die golden trees oh yeah like that's that's how they were like
+
+1:56:16.6 --> 1:56:22.1
+hiding their money and then the next group would come and they'd find this gold and they would fund
+
+1:56:22.1 --> 1:56:27.0
+like some other you know part of their community there and they were all about you know you know
+
+1:56:27.0 --> 1:56:32.1
+whatever different utopian vision this is like one of the properties i you know grew up working on
+
+1:56:32.1 --> 1:56:40.1
+has a uh a greek parthenon there and they would just like do stuff there and so go preach to the
+
+1:56:40.1 --> 1:56:47.1
+delphi or something like that and so it's just like this crazy you know this like it used to
+
+1:56:47.1 --> 1:56:52.8
+represent such a freedom of experimentation where you could go out there you would be an hour north
+
+1:56:52.8 --> 1:56:59.0
+of san francisco but you were for all intents and purposes like experimenting on the other side of
+
+1:56:59.0 --> 1:57:05.2
+the world and you know that that feeling is 100 not there anymore and it's weird how the world
+
+1:57:05.2 --> 1:57:11.3
+seems so much smaller well that's what i was just about to get into like is there a frontier in
+
+1:57:11.3 --> 1:57:17.5
+america is america a great frontier anymore and then was america the last great frontier and then
+
+1:57:17.5 --> 1:57:20.0
+let's get cosmic here are we going to space next
+
+1:57:21.2 --> 1:57:23.9
+did we get that fucking board we're like fuck
+
+1:57:24.4 --> 1:57:28.2
+we've made some dope white and in northern california that was the last frontier you
+
+1:57:28.2 --> 1:57:32.0
+might be right about that that's like because i i do not want to live on mars
+
+1:57:32.0 --> 1:57:36.1
+i don't either i don't i'm not getting on that on that space i've asked
+
+1:57:36.1 --> 1:57:40.8
+i've asked my wife she's like yeah not happening yeah i don't want to go i don't
+
+1:57:40.8 --> 1:57:45.7
+i like i'm i i would be happy like being that the
+
+1:57:45.7 --> 1:57:51.8
+captain on the boat like going down with the ship before i would ever like be like that's where my
+
+1:57:51.8 --> 1:57:58.1
+future is yeah i definitely go to space like one of the virgin galactic so the branson vision i
+
+1:57:58.1 --> 1:58:02.9
+like you know you go up a little champagne yeah you get a little anti-gravity and then you get a
+
+1:58:02.9 --> 1:58:08.3
+little existential like peek into your soul like oh yeah you have the you have the the i forget
+
+1:58:08.3 --> 1:58:12.4
+what the effect is called the astronauts come back with saying it blows your mind once you see
+
+1:58:12.4 --> 1:58:18.7
+the pale blue dot from afar yeah all the scale of it all yeah the scale of it all the scale of it
+
+1:58:18.7 --> 1:58:26.0
+all god what would um fuck why am i forgetting his name uh carl sagan sagan what carl sagan
+
+1:58:26.0 --> 1:58:32.6
+think of all this shit that's going on right now so he i remember i saw some interview with um
+
+1:58:33.6 --> 1:58:39.6
+uh elon musk and he was basically talking about he was he was he was dictating um something that
+
+1:58:39.6 --> 1:58:45.4
+Carl Sagan said about the pale blue dot and he said pale blue dots when I'm like still chills
+
+1:58:45.4 --> 1:58:51.5
+it's yeah you can think about and Elon is like reciting it and he then goes and says in part of
+
+1:58:51.5 --> 1:58:56.9
+the pale blue dot it says and this is all we have and this is all we ever have and Carl Sagan's point
+
+1:58:56.9 --> 1:59:02.2
+there is like like we need to work to be able to make this world livable forever because this is
+
+1:59:02.2 --> 1:59:08.5
+all we have and Elon was like in character reading it and then he pauses and he says well that's
+
+1:59:08.5 --> 1:59:15.0
+actually not true and then he goes back in but he was trying to like lay praise onto sagan and do
+
+1:59:15.0 --> 1:59:21.1
+all this but he stops to be like his his mars promotion sagan didn't know that my parents are
+
+1:59:21.1 --> 1:59:29.9
+gonna fuck and i was gonna be born yeah take us to mars exactly exactly so i mean like i i i like
+
+1:59:29.9 --> 1:59:36.8
+i prescribed the sagan world vision like work to make this place work yeah for sure just be nice
+
+1:59:36.8 --> 1:59:41.5
+see your fellow human this is the only thing we had it's crazy like the pale blue blue dot
+
+1:59:42.8 --> 1:59:46.8
+if you freaks are listening to this i've never seen the fucking video go watch it right now it's
+
+1:59:46.8 --> 1:59:52.0
+the most humanizing video if you can live under the assumption that the the earth is round and
+
+1:59:52.0 --> 2:00:00.4
+then the universe is in a a simulation before you go to sleep turn the lights off cue up pale blue
+
+2:00:00.4 --> 2:00:03.5
+dot and then you will float into some some
+
+2:00:03.5 --> 2:00:04.0
+Some heavy space.
+
+2:00:04.2 --> 2:00:04.8
+Some heavy space.
+
+2:00:05.1 --> 2:00:06.6
+It's all about perspective, freaks.
+
+2:00:06.8 --> 2:00:07.7
+What are we doing here?
+
+2:00:08.6 --> 2:00:09.7
+What are we doing here?
+
+2:00:09.8 --> 2:00:11.1
+What the fuck are we doing here, Will?
+
+2:00:12.2 --> 2:00:13.0
+I don't know.
+
+2:00:13.6 --> 2:00:15.2
+I think I need some more mezcal.
+
+2:00:15.7 --> 2:00:16.0
+You do.
+
+2:00:16.3 --> 2:00:18.0
+I mean, we can blame it on that for sure.
+
+2:00:18.2 --> 2:00:19.5
+We're almost two hours in.
+
+2:00:19.6 --> 2:00:20.5
+I'm still having fun.
+
+2:00:21.5 --> 2:00:23.2
+This is a...
+
+2:00:24.8 --> 2:00:25.6
+Oh, whoa.
+
+2:00:26.9 --> 2:00:27.8
+Heavy pour there.
+
+2:00:29.0 --> 2:00:29.7
+Sorry, honey.
+
+2:00:29.7 --> 2:00:30.9
+I'm coming up hot and horny.
+
+2:00:32.0 --> 2:00:32.7
+That's what they...
+
+2:00:32.7 --> 2:00:36.3
+So Mezcal, one of the things they call, I forget.
+
+2:00:36.6 --> 2:00:39.6
+Minute, hour 55, 25.
+
+2:00:40.7 --> 2:00:42.0
+Oh my God, okay.
+
+2:00:42.4 --> 2:00:43.4
+What else do we got?
+
+2:00:44.4 --> 2:00:48.2
+So the Mezcal, the maguey, what it's made of,
+
+2:00:48.9 --> 2:00:52.5
+the plant was considered like the cosmic plant
+
+2:00:52.5 --> 2:00:55.5
+because it's one of those things that the one thing
+
+2:00:55.5 --> 2:00:59.8
+provided everything that a society of people needed.
+
+2:00:59.8 --> 2:01:07.3
+it had food you can eat it you can make um uh materials out of it baskets rope
+
+2:01:07.3 --> 2:01:16.1
+you can make you tinder you can make mezcal you can make um absolutely anything fire everything
+
+2:01:16.1 --> 2:01:21.1
+with it the mezcal's got your boy showing real good right now yeah and that's like i think we
+
+2:01:21.1 --> 2:01:26.0
+what what happens is it shows in the mezcal well let's talk about the history of mezcal
+
+2:01:26.0 --> 2:01:28.0
+you were describing to me before we hit record
+
+2:01:29.2 --> 2:01:30.5
+you got a lot of warriors
+
+2:01:30.5 --> 2:01:32.1
+drunk and ready for battle
+
+2:01:33.1 --> 2:01:34.3
+so let's see
+
+2:01:34.3 --> 2:01:35.3
+where do you even start with this
+
+2:01:35.3 --> 2:01:37.5
+when you talk about the history of Mezcal
+
+2:01:37.5 --> 2:01:38.6
+you're really just talking about history
+
+2:01:38.6 --> 2:01:41.6
+because it's pretty much always been used for this
+
+2:01:42.4 --> 2:01:43.2
+and so
+
+2:01:44.2 --> 2:01:46.1
+the interesting part is when
+
+2:01:47.1 --> 2:01:48.9
+around the Mexican-American War
+
+2:01:48.9 --> 2:01:49.8
+a little bit before that
+
+2:01:49.8 --> 2:01:53.3
+you have these families up in Tequila
+
+2:01:53.3 --> 2:01:54.8
+up in Mexico
+
+2:01:55.7 --> 2:02:01.3
+Mexico, the Sousa family you may know of, the Cuervo family you may be familiar with,
+
+2:02:03.3 --> 2:02:08.1
+essentially all got together and as the U.S. was building up this massive population of
+
+2:02:08.1 --> 2:02:11.0
+people, they realized there was this huge market up there.
+
+2:02:11.3 --> 2:02:16.1
+And so, you know, in the Caribbean people were sending rum out there because there was
+
+2:02:16.1 --> 2:02:17.4
+such a big market for people.
+
+2:02:17.6 --> 2:02:23.0
+You had over in Europe they were sending gin out and Mexico was like, oh, we got tequila.
+
+2:02:23.0 --> 2:02:28.5
+this families could figure out this like you know whole new market to market to and so they started
+
+2:02:28.5 --> 2:02:33.7
+flooding america with tequila especially on the frontier and you'll go to tequila and they'll even
+
+2:02:33.7 --> 2:02:40.2
+tell you right now that the only thing that gave the americans the cojones to come and take the
+
+2:02:40.2 --> 2:02:44.7
+mexican territories was because they flooded it with tequila and they were all you know essentially
+
+2:02:44.7 --> 2:02:52.4
+white boy drunk you know and the alamo like fuck this exactly exactly and so it led to this
+
+2:02:52.4 --> 2:02:57.9
+incredible success in some ways and their downfall in others but they made so much money off of it
+
+2:02:58.7 --> 2:03:05.0
+they were able to create regulatory capture with the mexican government and say we're going to pay
+
+2:03:05.0 --> 2:03:10.1
+you off this money and what you're going to do is define the only type of alcohol that can be
+
+2:03:10.8 --> 2:03:15.6
+exported from mexico is going to be called tequila and it's going to have these characteristics it's
+
+2:03:15.6 --> 2:03:19.9
+going to be from this place it's going to look like this it's going to be made like this and
+
+2:03:19.9 --> 2:03:24.0
+which essentially outlawed the exportation of all other types of Mezcals,
+
+2:03:24.2 --> 2:03:25.5
+tequila being one Mezcal.
+
+2:03:25.7 --> 2:03:27.3
+So this is like a quasi-champagne?
+
+2:03:27.7 --> 2:03:30.0
+It's exactly the history of that, exactly.
+
+2:03:30.2 --> 2:03:32.1
+And this is the history of alcohol creating these.
+
+2:03:32.3 --> 2:03:38.2
+Some countries are better than others about creating these regulatory capture like this.
+
+2:03:38.3 --> 2:03:39.5
+But they're like memes at the end of the day.
+
+2:03:39.6 --> 2:03:41.5
+It's like you need tequila from tequila.
+
+2:03:41.7 --> 2:03:44.1
+You need champagne from champagne.
+
+2:03:44.3 --> 2:03:47.5
+Or we have to call it sparkling wine in California if it's not from there.
+
+2:03:47.7 --> 2:03:48.0
+Exactly.
+
+2:03:48.0 --> 2:03:52.9
+And so you have all these mezcal farmers who are essentially unable to make it.
+
+2:03:53.2 --> 2:03:59.0
+But the interesting thing is that because tequila became so industrialized,
+
+2:03:59.6 --> 2:04:06.0
+the technology of producing tequila also started to move away from its roots.
+
+2:04:06.3 --> 2:04:11.5
+And so whereas before, all mezcals are normally, the maguey is cut down,
+
+2:04:11.8 --> 2:04:17.7
+they cut it open, they bury it, they burn it with coals underneath.
+
+2:04:17.7 --> 2:04:22.4
+that's why you get that smoke in it um and then they'll they'll take it out and then they'll
+
+2:04:22.4 --> 2:04:29.3
+basically press it and then ferment it when you have to produce on such a scale that doesn't work
+
+2:04:29.3 --> 2:04:34.9
+like that proof of work is way too intense yeah so what they did small batch operation small batch
+
+2:04:34.9 --> 2:04:39.9
+operation so what they did was like okay we're going to create massive um factories that
+
+2:04:39.9 --> 2:04:46.6
+essentially steam the magueh on mass and so that's why in tequila you don't really taste the smoke
+
+2:04:46.6 --> 2:04:52.7
+on it anywhere the smoke and this mezcal is fucking incredible it's it's i like to call it
+
+2:04:52.7 --> 2:05:00.2
+the uh the scotch of mexico it really does remind me scotch yeah and and so tequila essentially was
+
+2:05:00.2 --> 2:05:05.9
+like became a bastardized version of itself because of the monopoly that the salsa and
+
+2:05:05.9 --> 2:05:13.5
+cuervo families were able to create and in in oaxaca you have this tradition of small batch
+
+2:05:13.5 --> 2:05:18.6
+producers keeping the tradition alive and there are hundreds of types of mezcal good for you
+
+2:05:20.0 --> 2:05:26.1
+cuervo and and swerza you create some shit brands terrible brands was it worth it
+
+2:05:26.1 --> 2:05:30.2
+was it worth it you're you're you're the bane of every white girl's existence
+
+2:05:31.4 --> 2:05:37.4
+is that what you wanted to be remembered for oh god i mean so like i was i was down there
+
+2:05:37.4 --> 2:06:06.8
+I was probably, I was down in Oaxaca maybe 10 years ago, and I was at this place called La Mescaleria, and it's this place in Oaxaca, I don't know if it still exists, but it's this bar that's run by a bunch of, a collective of mezcal producers who are basically just trying to keep the art alive, and their whole thing is to map out, map out all of the different types of mezcals that are in existence, and keep the tradition alive against what tequila essentially did to it.
+
+2:06:07.4 --> 2:06:11.3
+And I was in there, and next to me at this bar was this couple,
+
+2:06:11.5 --> 2:06:13.2
+and they happened to be from New York.
+
+2:06:13.5 --> 2:06:16.0
+And they had this bar somewhere around Williamsburg.
+
+2:06:16.1 --> 2:06:17.3
+I'm going to track down the name.
+
+2:06:18.5 --> 2:06:20.0
+And they were in there, and they were saying,
+
+2:06:20.5 --> 2:06:24.2
+oh, my God, we're going to we need to bring we're gonna bring Mezcal to the U.S.,
+
+2:06:24.2 --> 2:06:29.6
+and we're going to make this an incredible new hot thing.
+
+2:06:29.9 --> 2:06:30.6
+La Superior.
+
+2:06:30.9 --> 2:06:31.7
+La Superior.
+
+2:06:32.1 --> 2:06:32.6
+And it was...
+
+2:06:32.6 --> 2:06:34.8
+No, that's the restaurant I think you're thinking of.
+
+2:06:34.8 --> 2:06:35.7
+So it's a...
+
+2:06:35.7 --> 2:06:36.0
+Okay.
+
+2:06:36.0 --> 2:06:39.9
+and I don't know what it is apparently it was also attached to this place where like
+
+2:06:39.9 --> 2:06:45.4
+bands would come and record like huge recording studios anyway this is all I'll give you the
+
+2:06:45.4 --> 2:06:50.4
+name after but they were they were there to essentially come down and be like this is a
+
+2:06:50.4 --> 2:06:57.0
+massive business opportunity the problem was that Mexico never changed its laws of exportation on it
+
+2:06:57.0 --> 2:07:01.9
+and so it became this huge pain in the ass and so what happened was you have a bunch of
+
+2:07:01.9 --> 2:07:10.1
+a bunch of these mexican farm workers who are working in california at the wineries up in
+
+2:07:10.9 --> 2:07:16.7
+sonoma and napa who then saw this opportunity and says oh wait we have tons of wild mcgay
+
+2:07:16.7 --> 2:07:23.6
+growing all over sonoma all over california and so you started this whole new movement of
+
+2:07:23.6 --> 2:07:29.8
+u.s produced mezcal uh to get around these like laws around like nieto wouldn't let people yeah
+
+2:07:29.8 --> 2:07:36.1
+there's a lot of there's a lot that comes directly from the u.s shit man and now guadalajara and now
+
+2:07:36.1 --> 2:07:40.3
+you know everywhere and even in the territory of tequila and so we'll see i think it's still
+
+2:07:40.3 --> 2:07:44.6
+dwarfed by tequila just like it is a tiny fraction of total sales but
+
+2:07:46.2 --> 2:07:51.7
+quantity or excuse me quality over quantity oh quality i i don't drink anything this is
+
+2:07:51.7 --> 2:07:57.3
+high quality right here yeah and so is the wine in sonoma it's like uh i'm gonna i'm gonna send
+
+2:07:57.3 --> 2:08:03.7
+a couple bottles this is uh turning into a wine and spirits podcast i'm very happy about it
+
+2:08:03.7 --> 2:08:08.9
+obviously it's been a wine and spirits podcast for a while but we actually never talked about
+
+2:08:08.9 --> 2:08:13.6
+the wine and spirits we've just imbibed it's always been underneath it all they all know it
+
+2:08:13.6 --> 2:08:19.5
+though all the freaks know it are we pretentious for talking about this like that's what actually
+
+2:08:19.5 --> 2:08:24.6
+i love about wine is it is very nuanced and it's very low time preference right you have to plan
+
+2:08:24.6 --> 2:08:29.2
+this stuff out that's why i love the wine world in particular i do but to the point i made earlier
+
+2:08:29.2 --> 2:08:33.8
+wine needs to go back to being more dangerous than it currently is because it does have this
+
+2:08:33.8 --> 2:08:40.1
+air of pretension bullshit snobbiness and that's not what it comes from at all well that's why i
+
+2:08:40.1 --> 2:08:44.9
+love the california wine scene in particular is because they are an affront to that that trend
+
+2:08:44.9 --> 2:08:52.7
+yeah and a front and a huge affront to that yeah i agree let's hope it stays that way well you're
+
+2:08:52.7 --> 2:08:56.1
+worried about the fires right that's what you're saying how bad's that been what's going on with
+
+2:08:56.1 --> 2:09:02.3
+the fire situation with the california it's now at a point where people are saying i have worked
+
+2:09:02.3 --> 2:09:06.5
+my life i've come to california and always wanted to live here and always said i will always be a
+
+2:09:06.5 --> 2:09:12.6
+californian so now you have you're starting to hear things like if this has to happen every year
+
+2:09:12.6 --> 2:09:20.0
+and every year i need to deal with two weeks of like choking smoke how worth it is that especially
+
+2:09:20.0 --> 2:09:25.9
+when the fires are increasingly encroaching on where i actually live and so it's changing a
+
+2:09:25.9 --> 2:09:31.9
+mindset of this so let's take a step back what is the situation like what has happened in the last
+
+2:09:31.9 --> 2:09:37.9
+five to ten years in particular that has changed the right because like fire didn't come out of
+
+2:09:37.9 --> 2:09:46.0
+nowhere right yeah um it all i mean it's all because of of zoning and planning and in my
+
+2:09:46.0 --> 2:09:53.6
+opinion there's again there's we as california continues to increase its you know people try to
+
+2:09:53.6 --> 2:09:59.2
+find their own little plot of of utopia like we were talking about earlier more and more of it
+
+2:09:59.2 --> 2:10:04.8
+is about finding all the last remaining corners of california in which you can build that and so
+
+2:10:04.8 --> 2:10:12.7
+there's money fueling and finding and building in those areas and so you build what maybe used to be
+
+2:10:12.7 --> 2:10:18.5
+small you know rural towns that are expanding out that start to expand into actual wilderness
+
+2:10:19.5 --> 2:10:25.6
+that are just focused on building the services to to sustain that town but nothing about the
+
+2:10:25.6 --> 2:10:31.0
+environmental impact of the fact that that town is in the middle of a wildfire historic wildfire
+
+2:10:31.0 --> 2:10:38.6
+zone and so you you get this idea of like like high time high time preference planning just
+
+2:10:38.6 --> 2:10:42.0
+putting it out there because people want a place to consume and have this idea of what they're
+
+2:10:42.0 --> 2:10:47.6
+hot spot to be a hot spot to be and then it it's like oh well historically there's been massive
+
+2:10:47.6 --> 2:10:52.3
+wildfires here every five years so what are you going to do about that and people find themselves
+
+2:10:52.3 --> 2:10:58.0
+just in the midst of it and yeah it turns into a situation where everybody has to help out the
+
+2:10:58.0 --> 2:11:03.9
+topic that i just got out of was uh one of the one of the like um most popular things going on
+
+2:11:03.9 --> 2:11:10.9
+right now is this tool because everyone in california has a pool is this this uh fire hose
+
+2:11:10.9 --> 2:11:12.9
+that you put into your pool
+
+2:11:13.6 --> 2:11:16.1
+and you can personally battle the fire
+
+2:11:16.1 --> 2:11:17.0
+coming around you.
+
+2:11:17.3 --> 2:11:17.6
+Boss.
+
+2:11:18.8 --> 2:11:20.4
+And the reason is because like when...
+
+2:11:20.4 --> 2:11:21.2
+This is true of genuity.
+
+2:11:22.2 --> 2:11:24.0
+When fires happen in the area,
+
+2:11:24.3 --> 2:11:25.9
+the water pressure goes to zero
+
+2:11:25.9 --> 2:11:27.1
+because all the fire engines
+
+2:11:27.1 --> 2:11:29.7
+are pulling from the water sources.
+
+2:11:29.9 --> 2:11:31.9
+And so like you as a homeowner...
+
+2:11:31.9 --> 2:11:32.9
+That's something you don't think about.
+
+2:11:33.1 --> 2:11:34.3
+No, and you as a homeowner be like,
+
+2:11:34.4 --> 2:11:35.8
+oh my God, the fire's right there.
+
+2:11:35.9 --> 2:11:36.7
+I'm going to turn on my hose
+
+2:11:36.7 --> 2:11:37.5
+and do something about it.
+
+2:11:37.6 --> 2:11:38.2
+It doesn't work.
+
+2:11:38.5 --> 2:11:40.0
+And so what happens is
+
+2:11:40.0 --> 2:11:46.0
+this new set of kind of tools are coming out of put it in your in your you have your water
+
+2:11:46.0 --> 2:11:51.0
+generator it's called your pool the water generator is perfect and you put in your pool
+
+2:11:51.0 --> 2:11:56.9
+and they're the funny thing is like the marketing pictures of this are they're dropping a hose into
+
+2:11:56.9 --> 2:12:04.6
+the pool and they're like personally battling a massive wildfire which were rascals like taking
+
+2:12:04.6 --> 2:12:10.4
+down there which is a horrible horrible idea but i don't condone that you should leave but
+
+2:12:10.4 --> 2:12:16.2
+you know make sure you have insurance yeah i mean i honestly can't uh
+
+2:12:18.5 --> 2:12:24.5
+i i can't even pretend to know what that's like i've never lived through
+
+2:12:25.0 --> 2:12:29.5
+a quasi forest fire there was one time and i was in costa rica there was like forest fires near
+
+2:12:30.2 --> 2:12:34.2
+the surf resort i was staying at but that's it ruined my surf for the day yeah it was
+
+2:12:34.2 --> 2:12:43.7
+fucking terrible goddamn costa rica sucks no but honestly like i don't like i can't imagine what
+
+2:12:43.7 --> 2:12:48.0
+it's like living in an area in which you're like oh fire can just pop out of nowhere and
+
+2:12:48.0 --> 2:12:52.6
+fuck up my day yeah i mean it was definitely weird getting a call like 5 a.m seeing
+
+2:12:53.4 --> 2:13:01.3
+hearing like your mom and i have evacuated um you know we're going to this house uh if you come
+
+2:13:01.3 --> 2:13:09.1
+um, if you can get past the, the, um, exclusion zones, please go get these like, you know, uh,
+
+2:13:09.7 --> 2:13:14.9
+um, photo books for us. You know, it's like, that's a strange thing to hear from like a parent,
+
+2:13:15.1 --> 2:13:20.1
+you know? And so it's like forcing this weird, like, you know, dystopia on, on the whole thing
+
+2:13:20.1 --> 2:13:24.8
+in an area that was like, once like, Oh, this is where you come to just have the good life,
+
+2:13:25.0 --> 2:13:29.2
+you know? And that comment in particular, you're just like, really highlights what your parents
+
+2:13:29.2 --> 2:13:31.9
+It's like a verse, like, get my memories, get my happy memories.
+
+2:13:31.9 --> 2:13:32.2
+Oh, yeah, yeah, for sure.
+
+2:13:32.5 --> 2:13:33.8
+Like, fuck, man.
+
+2:13:34.5 --> 2:13:37.5
+And so how much does eucalyptus play in all this?
+
+2:13:38.2 --> 2:13:39.3
+Is that a conspiracy?
+
+2:13:40.0 --> 2:13:40.7
+You know what?
+
+2:13:40.7 --> 2:13:42.6
+I need to dive more into this eucalyptus thing.
+
+2:13:42.7 --> 2:13:44.9
+I think I'm just not educated enough on it.
+
+2:13:45.1 --> 2:13:45.3
+Yeah.
+
+2:13:45.4 --> 2:13:48.1
+But I know that they're highly flammable.
+
+2:13:48.7 --> 2:13:56.0
+And the reason why people hate eucalyptus is because there's one of these trees that grow up as rapidly as possible,
+
+2:13:56.0 --> 2:13:59.0
+have the lowest root base
+
+2:13:59.0 --> 2:14:01.3
+and so they inevitably just fall
+
+2:14:01.3 --> 2:14:03.7
+and they're just these disaster things
+
+2:14:03.7 --> 2:14:04.6
+that can spread
+
+2:14:05.6 --> 2:14:07.2
+even without fires
+
+2:14:07.2 --> 2:14:08.8
+but yeah exactly
+
+2:14:09.7 --> 2:14:11.1
+I'm going to look more into this
+
+2:14:11.1 --> 2:14:11.8
+I'll get back to you Marty
+
+2:14:13.3 --> 2:14:14.5
+Uncle Marty's
+
+2:14:16.3 --> 2:14:17.7
+spewing his conspiracies
+
+2:14:17.7 --> 2:14:20.7
+these aren't conspiracy theories
+
+2:14:20.7 --> 2:14:21.8
+they're conspiracy facts
+
+2:14:21.8 --> 2:14:23.3
+Will, alright
+
+2:14:23.3 --> 2:14:25.8
+Eucalyptus grows in the way you just described it
+
+2:14:25.8 --> 2:14:27.6
+and just ramp it throughout Comfort.
+
+2:14:28.4 --> 2:14:29.4
+I have no idea.
+
+2:14:29.7 --> 2:14:30.3
+I have no idea.
+
+2:14:30.4 --> 2:14:30.7
+I'm kidding.
+
+2:14:31.0 --> 2:14:32.2
+I was genuinely curious.
+
+2:14:32.6 --> 2:14:35.0
+This has been a hell of a night, man.
+
+2:14:35.3 --> 2:14:37.7
+We didn't talk about Bitcoin for the last hour, I don't think.
+
+2:14:38.1 --> 2:14:38.3
+I know.
+
+2:14:38.4 --> 2:14:38.8
+That's wild.
+
+2:14:39.2 --> 2:14:42.1
+And the funny thing is we tried to pull it back at certain points.
+
+2:14:43.0 --> 2:14:43.9
+Didn't need to go there.
+
+2:14:44.2 --> 2:14:45.9
+So, all right, let's bring it back to Bitcoin.
+
+2:14:46.1 --> 2:14:46.8
+Let's end it on Bitcoin.
+
+2:14:48.6 --> 2:14:50.0
+Where are we right now?
+
+2:14:51.0 --> 2:14:53.0
+We're in the middle, in my view,
+
+2:14:53.0 --> 2:14:55.0
+we're in the middle of a bear market
+
+2:14:55.0 --> 2:14:55.9
+still
+
+2:14:57.6 --> 2:14:59.3
+I think people are sleeping
+
+2:14:59.3 --> 2:15:01.2
+at the wheel I think Bitcoin's about to
+
+2:15:01.2 --> 2:15:02.5
+surprise a lot of people personally
+
+2:15:02.5 --> 2:15:05.0
+I don't want to lead you
+
+2:15:06.0 --> 2:15:07.4
+to agree with me or anything
+
+2:15:07.4 --> 2:15:08.2
+but I do think
+
+2:15:09.3 --> 2:15:11.4
+right now I can just tell you
+
+2:15:11.4 --> 2:15:13.4
+I'm getting a lot of DMs from people
+
+2:15:13.4 --> 2:15:15.6
+asking about paid groups and stuff like that
+
+2:15:17.3 --> 2:15:19.2
+that is a sure fire sign
+
+2:15:19.2 --> 2:15:21.2
+yeah and again the development
+
+2:15:21.2 --> 2:15:22.3
+things like Polar
+
+2:15:22.3 --> 2:15:28.5
+yeah whatsapp all this like what you're building fold up like all this shit coming like it feels
+
+2:15:28.5 --> 2:15:34.9
+like individuals are more equipped than ever to use bitcoin i i completely agree the the if you
+
+2:15:34.9 --> 2:15:39.6
+think about the bull market like last time and people were like okay what do i do what do i need
+
+2:15:39.6 --> 2:15:44.1
+to do what do i need to have to get involved like that question's no longer there people know
+
+2:15:44.1 --> 2:15:49.5
+the avenues you have cash app where it's been in front of their face forever people all know
+
+2:15:49.5 --> 2:15:57.0
+coinbase like the avenues in terms of immediate on ramps are far more understood than ever before
+
+2:15:57.0 --> 2:16:04.1
+and someone described like the having not as a fuel to the fire but gravity yeah who was that
+
+2:16:04.1 --> 2:16:07.2
+i don't know but it was really good i really like that as well
+
+2:16:10.9 --> 2:16:13.9
+apologies to that we're gonna get you and shout out you in the show notes
+
+2:16:14.9 --> 2:16:16.4
+I'm going to find this out right now
+
+2:16:16.4 --> 2:16:17.4
+that was such a great
+
+2:16:17.4 --> 2:16:19.4
+because everybody's like
+
+2:16:19.4 --> 2:16:20.6
+the happenings are
+
+2:16:21.3 --> 2:16:24.1
+it might have been Phil Geiger from Unchained Capital
+
+2:16:24.9 --> 2:16:25.9
+don't miss a tribute
+
+2:16:25.9 --> 2:16:26.9
+I don't want to miss a tribute
+
+2:16:28.4 --> 2:16:30.9
+I feel that is very real
+
+2:16:30.9 --> 2:16:32.6
+the amount of services that people have
+
+2:16:32.6 --> 2:16:34.1
+the amount of knowledge that people have
+
+2:16:34.1 --> 2:16:36.0
+is more than ever before
+
+2:16:37.1 --> 2:16:37.9
+and so
+
+2:16:37.9 --> 2:16:40.6
+I think when that does happen
+
+2:16:40.6 --> 2:16:42.6
+it's going to be exciting
+
+2:16:43.8 --> 2:16:44.4
+but
+
+2:16:45.4 --> 2:16:46.2
+this was
+
+2:16:46.2 --> 2:16:47.0
+Malik
+
+2:16:47.0 --> 2:16:47.9
+Manikian
+
+2:16:47.9 --> 2:16:48.8
+right
+
+2:16:51.6 --> 2:16:52.2
+awesome
+
+2:16:52.2 --> 2:16:52.6
+bitcoiner
+
+2:16:52.6 --> 2:16:53.2
+he's got the
+
+2:16:53.2 --> 2:16:54.0
+the line in the
+
+2:16:54.0 --> 2:16:54.5
+red circle
+
+2:16:54.5 --> 2:16:55.4
+Abby
+
+2:16:55.4 --> 2:16:56.1
+for those
+
+2:16:56.1 --> 2:16:57.1
+who are visual
+
+2:16:57.1 --> 2:16:57.7
+bitcoiners
+
+2:16:58.6 --> 2:16:59.4
+no but it's
+
+2:16:59.4 --> 2:16:59.9
+true it's like
+
+2:16:59.9 --> 2:17:00.4
+it's not
+
+2:17:00.4 --> 2:17:01.0
+the halvings
+
+2:17:01.0 --> 2:17:01.4
+are not
+
+2:17:02.1 --> 2:17:02.9
+rocket fuel
+
+2:17:02.9 --> 2:17:03.5
+the gravity
+
+2:17:03.5 --> 2:17:04.0
+it's just like
+
+2:17:04.0 --> 2:17:04.3
+all right
+
+2:17:04.3 --> 2:17:05.2
+you have to live
+
+2:17:05.2 --> 2:17:06.5
+under this
+
+2:17:06.5 --> 2:17:07.3
+condition of the
+
+2:17:07.3 --> 2:17:08.0
+physics of the
+
+2:17:08.0 --> 2:17:08.5
+system now
+
+2:17:08.5 --> 2:17:09.6
+the system only
+
+2:17:10.2 --> 2:17:11.1
+delegates you
+
+2:17:11.1 --> 2:17:12.0
+X amount of
+
+2:17:12.0 --> 2:17:16.8
+coins per block reward until x block deal with it gravity just got a little heavier
+
+2:17:17.7 --> 2:17:23.3
+so i'm i basically i'm excited to uh have a little lighter load be able to jump a little higher
+
+2:17:23.3 --> 2:17:30.6
+um and um you know honestly keep building this this this winter has been incredible like
+
+2:17:30.6 --> 2:17:36.9
+you don't see this kind of work being done in bowls and so to have this amount of time heads
+
+2:17:36.9 --> 2:17:42.8
+down is why we're going to see this gravity come even like besides just the having like even more
+
+2:17:42.8 --> 2:17:48.6
+because of the services that are immediately at hand to a large group of people i think it's that
+
+2:17:48.6 --> 2:17:58.3
+i think it's so how can people help what you're doing help fold help the adoption of bitcoin
+
+2:17:59.7 --> 2:18:10.9
+um let's see i think i think in general is to is to to continue to um be curious about what
+
+2:18:10.9 --> 2:18:20.5
+bitcoin can be and what bitcoin can do and um hodl accumulate stack sats but also look to the
+
+2:18:20.5 --> 2:18:24.3
+use cases that are continuously building and that right now are stronger than ever and so
+
+2:18:24.3 --> 2:18:30.7
+So I think with Fold or any of the other stacking sat services, like just use them, give them feedback.
+
+2:18:31.0 --> 2:18:37.7
+Like we, our team lives and thinks about this all the time and take very seriously all the feedback we get.
+
+2:18:37.8 --> 2:18:41.4
+We make changes on the fly because of what we hear from people.
+
+2:18:41.6 --> 2:18:48.1
+And we, the roadmap changes directly because of what we're hearing from the community of people using it.
+
+2:18:48.3 --> 2:18:51.2
+So the more, the more engagement we get, the better.
+
+2:18:52.3 --> 2:18:54.7
+and I think that's true of everyone building in this space
+
+2:18:55.7 --> 2:19:00.0
+and so Fold is available for everybody now
+
+2:19:00.0 --> 2:19:01.9
+so go check that out
+
+2:19:01.9 --> 2:19:05.9
+but start experimenting, be curious about all the other builders
+
+2:19:05.9 --> 2:19:10.4
+and start using the services, send some sats and stack some sats
+
+2:19:11.4 --> 2:19:13.9
+and I think we're all going to be better as a result
+
+2:19:14.9 --> 2:19:16.0
+I do as well
+
+2:19:16.0 --> 2:19:19.1
+Thank you for bringing me, Ms. Cal, we crushed more than half this bottle
+
+2:19:19.1 --> 2:19:21.0
+I'm starting to slur my words
+
+2:19:21.0 --> 2:19:28.0
+i think this is best to hit and on this recording where can we find you at wlrbs
+
+2:19:28.0 --> 2:19:34.9
+perfect at wlrbs on twitter well reeves fucking legend peace and love freaks

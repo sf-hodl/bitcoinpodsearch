@@ -1,0 +1,4595 @@
+0:00:00.0 --> 0:00:04.7
+Well, hey there, freaks. It's your boy, Marty Bent, here to introduce this week's episode of Tales from the Crypt.
+
+0:00:05.2 --> 0:00:10.3
+Matt O'Dell and I had the immense pleasure of sitting down with Wiz and Steve Jane from the BISC team.
+
+0:00:11.0 --> 0:00:14.0
+A lot of BISC talk in this episode, which is great talk.
+
+0:00:14.4 --> 0:00:19.6
+The nature of non-custodial exchanges, why they're important, why people should care about their privacy,
+
+0:00:19.9 --> 0:00:27.1
+how the incumbent's financial system that we currently are subjected to disregards our privacy
+
+0:00:27.1 --> 0:00:30.3
+and probably makes us worse off in the long run
+
+0:00:30.3 --> 0:00:32.7
+because of all the KYC AML compliance
+
+0:00:32.7 --> 0:00:33.6
+that they put us through.
+
+0:00:33.8 --> 0:00:35.9
+On top of that, we talked about some more stories
+
+0:00:36.6 --> 0:00:37.6
+throughout the years.
+
+0:00:38.3 --> 0:00:40.2
+Wiz is a very fascinating person
+
+0:00:40.2 --> 0:00:41.6
+within Bitcoin in particular.
+
+0:00:42.4 --> 0:00:44.5
+You guys are going to hear some cool stories
+
+0:00:44.5 --> 0:00:47.6
+about the space back in the day,
+
+0:00:48.4 --> 0:00:51.0
+specifically around the DAO hack
+
+0:00:51.0 --> 0:00:53.5
+and the hard fork of Ethereum around that period.
+
+0:00:53.7 --> 0:00:54.7
+So I hope you guys enjoy it.
+
+0:00:54.8 --> 0:00:55.4
+I know I did.
+
+0:00:55.5 --> 0:00:56.1
+I thoroughly did.
+
+0:00:56.1 --> 0:01:01.4
+I was very fortunate to have Wiz in person in the studio.
+
+0:01:01.7 --> 0:01:05.9
+Very gracious for him traveling to come make this happen.
+
+0:01:06.7 --> 0:01:11.9
+It's very humbling, and it was great to meet these gentlemen in person
+
+0:01:11.9 --> 0:01:14.8
+and hear their story and hear more about BISC.
+
+0:01:14.8 --> 0:01:16.1
+I think you guys are going to like it as well.
+
+0:01:16.2 --> 0:01:21.0
+I think it is going to be a project that becomes more and more popular
+
+0:01:21.0 --> 0:01:23.5
+in this space years to come.
+
+0:01:23.6 --> 0:01:25.7
+We forget how early on we are here.
+
+0:01:25.7 --> 0:01:28.5
+This episode of Tales from the Crypt is brought to you by the Cash App.
+
+0:01:28.7 --> 0:01:33.1
+As you know, as you freaks already know, you've been listening to this for a while,
+
+0:01:33.4 --> 0:01:35.6
+Cash App is the simplest way to send and save money.
+
+0:01:35.8 --> 0:01:37.3
+You can stack sats on the app.
+
+0:01:37.4 --> 0:01:38.9
+You can send sats off the app.
+
+0:01:39.0 --> 0:01:42.6
+You can use their boost program to go to a merchant and save money.
+
+0:01:43.1 --> 0:01:43.9
+You can do it.
+
+0:01:44.1 --> 0:01:46.0
+They're just trying to help you be better with your money.
+
+0:01:46.5 --> 0:01:49.5
+Now, it's the simplest way to try to grow your money.
+
+0:01:49.6 --> 0:01:51.1
+Introducing Cash App Investing.
+
+0:01:51.2 --> 0:01:54.4
+Unlike investing tools that only let you buy entire shares of a stock,
+
+0:01:54.9 --> 0:01:58.0
+Cash App lets you instantly invest as little or as much as you want.
+
+0:01:58.1 --> 0:02:00.1
+We're buying slivers of shares here, freaks.
+
+0:02:00.3 --> 0:02:03.5
+This way, when your favorite company stock is just a little bit too expensive,
+
+0:02:03.8 --> 0:02:07.5
+you can still own a piece with as little as $1.
+
+0:02:07.9 --> 0:02:08.4
+$1.
+
+0:02:08.4 --> 0:02:11.1
+You can spend $1 on a sliver of a share.
+
+0:02:11.4 --> 0:02:13.8
+Because Cash App is directly connected to your bank account,
+
+0:02:13.9 --> 0:02:17.5
+there are no four- to five-day waiting periods for inbound transfers,
+
+0:02:17.6 --> 0:02:18.7
+so you can start investing today.
+
+0:02:18.9 --> 0:02:19.4
+Brokerages.
+
+0:02:20.0 --> 0:02:20.5
+Brokerages.
+
+0:02:21.6 --> 0:02:24.3
+Brokerage services are provided by Cash App Investing.
+
+0:02:24.4 --> 0:02:31.1
+a subsidiary of square and member sipc as always when you sign up use the code stacking sats that's
+
+0:02:31.1 --> 0:02:36.2
+one word you're now going to get ten dollars and cash app will send ten dollars to our good friends
+
+0:02:36.2 --> 0:02:44.2
+at owls lacrosse owls lacrosse stacking sats one word pump it share it with your family and friends
+
+0:02:44.2 --> 0:02:49.7
+who have not downloaded the cash app yet let's get owls all the money that we can download the
+
+0:02:49.7 --> 0:02:55.1
+catch up today from the app store or the google play store stacking stats this episode is also
+
+0:02:55.1 --> 0:02:59.2
+brought to you by our good friends at casa freaks how confident are you in your key security
+
+0:02:59.2 --> 0:03:03.9
+how protected are your seed phrases have you gotten set up with a multi-sig yet our friends
+
+0:03:03.9 --> 0:03:07.2
+at casa have drummed up one of the smartest and most secure ways to hodl your bitcoin
+
+0:03:07.2 --> 0:03:13.9
+no kyc no all coins no percentage fees on your bitcoin no one's no one's no one's standing
+
+0:03:13.9 --> 0:03:19.5
+between you and your keys get peace of mind with the one of the world's most secure multi-sigs
+
+0:03:19.5 --> 0:03:24.9
+Use the promo code TFTC, and you're going to get up to $250 off your cost of memberships what's the cost of membership you CASA memberships.
+
+0:03:25.0 --> 0:03:26.7
+What's a CASA membership, you ask?
+
+0:03:27.2 --> 0:03:32.7
+They have different packages depending on how much Bitcoin you want to put in a multi-sig address with them.
+
+0:03:32.8 --> 0:03:36.8
+For serious hodlers, if you're a diamond or platinum membership member,
+
+0:03:37.0 --> 0:03:42.7
+you're going to get 24-7 VIP service, a dedicated client advisor, and custom onboarding in OPSEC plan.
+
+0:03:43.7 --> 0:03:50.0
+um bitcoin it excuse me casa is bitcoin only focused only on bitcoin and lightning and on
+
+0:03:50.0 --> 0:03:55.3
+security only so email them if you want to figure out how their product works at membership at team
+
+0:03:55.3 --> 0:03:59.2
+dot casa they're going to give you a free demo and you can put them to the test for your hardest
+
+0:03:59.2 --> 0:04:05.3
+offset questions again use the code tftc to get up to 250 off if you just want to check out their
+
+0:04:05.3 --> 0:04:12.5
+multi-sig setup go to keys.casa slash keymaster check them out use the code tftc secure those
+
+0:04:12.5 --> 0:04:14.5
+Bitcoins. I hope you guys
+
+0:04:14.5 --> 0:04:16.5
+enjoyed this episode. I know Matt
+
+0:04:16.5 --> 0:04:17.1
+and I certainly did.
+
+0:04:26.6 --> 0:04:28.1
+Tales from the Crypt.
+
+0:04:28.9 --> 0:04:30.5
+What is up, freaks? Welcome
+
+0:04:30.5 --> 0:04:32.6
+back to Tales from the Crypt. It's your boy Marty Bent here.
+
+0:04:33.9 --> 0:04:34.3
+Thursday.
+
+0:04:34.6 --> 0:04:36.4
+It's Thursday. On a Thursday afternoon with
+
+0:04:36.4 --> 0:04:38.4
+two very special guests, two team members
+
+0:04:38.4 --> 0:04:40.5
+from The Best Project. We got Matt O'Dell as well.
+
+0:04:40.7 --> 0:04:42.4
+What's up, freaks? I'd like to introduce you, freaks.
+
+0:04:42.5 --> 0:04:43.8
+to Wiz and Steve Jane.
+
+0:04:44.1 --> 0:04:45.3
+Thank you so much for coming.
+
+0:04:46.4 --> 0:04:47.1
+Hey, cypherpunks.
+
+0:04:47.6 --> 0:04:48.8
+Hey, thanks for having us.
+
+0:04:50.0 --> 0:04:52.3
+Yeah, so this is going to be a big BISC episode.
+
+0:04:52.5 --> 0:04:53.2
+We're going to get to BISC.
+
+0:04:53.4 --> 0:04:54.9
+We just had a long conversation
+
+0:04:55.9 --> 0:04:57.4
+warming up before we hit record.
+
+0:04:57.4 --> 0:04:58.7
+I think we should start.
+
+0:04:59.0 --> 0:05:01.3
+What can segue nicely into BISC
+
+0:05:01.3 --> 0:05:03.2
+is starting with you, Wiz,
+
+0:05:03.4 --> 0:05:05.3
+go all the way back to the DAO hack,
+
+0:05:06.6 --> 0:05:08.1
+mining Ethereum Classic
+
+0:05:08.1 --> 0:05:12.3
+after the hard fork state transition
+
+0:05:13.0 --> 0:05:18.0
+bail out whatever you want to call it um that's one so for you freaks that don't know is is
+
+0:05:18.0 --> 0:05:23.0
+an og in the space who's done some incredibly cool stuff this being one of the coolest things i think
+
+0:05:23.0 --> 0:05:30.1
+uh mining ethereum classic to keep the chain alive why did you do it yeah so in case you don't know
+
+0:05:30.1 --> 0:05:40.3
+um ethereum had this smart contract called the dow it was a socket dow yeah anyway um they got
+
+0:05:40.3 --> 0:05:45.2
+hacked because of some horrible security vulnerabilities in their smart contract and
+
+0:05:45.9 --> 0:05:52.2
+this attacker drew out just millions and millions of dollars worth of uh stolen ethereum token and
+
+0:05:53.0 --> 0:05:58.1
+of course the founders of the slocket dal also being um some of the same people who are founding
+
+0:05:58.1 --> 0:06:03.0
+ethereum they said oh no problem we'll just do a hard fork roll back the transactions and do a
+
+0:06:03.0 --> 0:06:09.7
+chargeback and it'll be totally fine and if you're a cypherpunk you know that rule number one of
+
+0:06:09.7 --> 0:06:15.4
+cryptocurrencies is that you have this immutable blockchain technology and you don't you don't
+
+0:06:15.4 --> 0:06:19.8
+roll back transactions you don't do a chargeback because that would just be like a bank if your
+
+0:06:19.8 --> 0:06:23.2
+credit card gets hacked you call up american express hey i got hacked oh no problem we'll
+
+0:06:23.2 --> 0:06:29.6
+just take it off the bill right and this is what ethereum is trying to do so me being the guy with
+
+0:06:29.6 --> 0:06:35.4
+a warehouse full of gpus at the time you know it was probably like only 0.2 percent of the ethereum
+
+0:06:35.4 --> 0:06:41.9
+mining hash power i knew that ethereum that the legacy blockchain um it was called like
+
+0:06:41.9 --> 0:06:46.3
+ethereum classic at the time i guess we were just coming up with this name would still be around
+
+0:06:46.3 --> 0:06:51.0
+like there's no way this is just going to die out because uh censorship as a feature is not going
+
+0:06:51.0 --> 0:06:56.4
+to be very popular and so uh there's this command line argument on the on the ethereum note you
+
+0:06:56.4 --> 0:07:03.6
+could do reject dow fork so i just kept mining on the old uh consensus rules and my 0.2 percent
+
+0:07:04.0 --> 0:07:11.0
+on the ethereum chain became something like 50 on the ethereum classic chain and if you actually
+
+0:07:11.0 --> 0:07:14.6
+look in the blockchain um there was a period where i was mining like all the blocks you can
+
+0:07:14.6 --> 0:07:17.8
+see where i mine like 30 something in a row and i was actually a hundred percent of the ethereum
+
+0:07:17.8 --> 0:07:21.9
+classic hash power so i don't know if the other guys dropped out or whatever
+
+0:07:23.1 --> 0:07:28.8
+but i knew this would be extremely profitable because there was this app at the time called
+
+0:07:28.8 --> 0:07:34.4
+Bitsquare. And they had this Ethereum Classic token listed. Do you remember this, Steve,
+
+0:07:34.5 --> 0:07:40.1
+when ETC started to be traded on Bitsquare? I think that was a little bit before my time.
+
+0:07:40.7 --> 0:07:48.5
+I think I joined just after they're renamed to BISC. Right. So basically, my experience at the
+
+0:07:48.5 --> 0:07:54.6
+time was you download this app and it syncs up to the network. And it showed me that the price
+
+0:07:54.6 --> 0:08:00.2
+discovery time was like a dollar and i was mining like half of all the ethereum classic at the time
+
+0:08:00.2 --> 0:08:06.1
+so you know with my electricity bill this was like a no-brainer for my uh profitability so
+
+0:08:06.7 --> 0:08:12.3
+i cranked up all my miners all my gpus to like 120 you know i'm telling all my guys go to the
+
+0:08:12.3 --> 0:08:16.9
+fries and buy all the gpus you can like we're gonna just mine the hell out of this etc thing
+
+0:08:16.9 --> 0:08:22.0
+and we mind something like 26 000 And we mined something like 26,000 ethereum classic in three days and then he got mine
+
+0:08:22.0 --> 0:08:26.7
+And then he got listed on Playnex at like $2 and they went to like four or five bucks.
+
+0:08:26.8 --> 0:08:30.0
+And we were like, oh my God, this is like the best call ever, right?
+
+0:08:30.1 --> 0:08:34.1
+Like all the investors are like opening the champagne, you know, they were really happy.
+
+0:08:35.0 --> 0:08:36.8
+Then I think it went up to like 40 bucks at the peak.
+
+0:08:36.9 --> 0:08:40.0
+So if the investors kept it and held it and traded properly, that was probably like a
+
+0:08:40.0 --> 0:08:43.8
+million dollar decision to reject censorship.
+
+0:08:44.1 --> 0:08:50.8
+So like the key there was when the fork happened, all the exchanges went in line with the Ethereum
+
+0:08:50.8 --> 0:08:55.3
+foundation and Vitalik and stuff so none of them were listing the original chain to begin with
+
+0:08:55.3 --> 0:09:00.2
+right and you had to use something like BitSquare or BISC which later became big running beef I
+
+0:09:00.2 --> 0:09:05.0
+have with Coinbase is that they took like a year and a half to release it yeah yeah yeah I mean
+
+0:09:05.0 --> 0:09:10.6
+that's exactly it um over 99% of the mining hash power and literally all the exchanges went along
+
+0:09:10.6 --> 0:09:17.6
+with Vitalik and the only exchange was BitSquare that was trading the the etc token and then and
+
+0:09:17.6 --> 0:09:18.8
+And then Palinix started trading it.
+
+0:09:18.9 --> 0:09:20.6
+And then it was like, oh my God,
+
+0:09:20.8 --> 0:09:23.3
+all the users were demanding their exchanges
+
+0:09:23.3 --> 0:09:25.9
+to give them the ETC that was now obviously very valuable.
+
+0:09:26.1 --> 0:09:27.9
+Yeah, and I think you glossed over something there.
+
+0:09:28.6 --> 0:09:29.3
+Slight detail.
+
+0:09:29.5 --> 0:09:30.6
+You said they followed Vitalik.
+
+0:09:30.7 --> 0:09:32.3
+Vitalik literally hopped in a chat room
+
+0:09:32.3 --> 0:09:33.7
+and told the exchanges to stop trading.
+
+0:09:33.9 --> 0:09:34.2
+Oh, yeah.
+
+0:09:35.6 --> 0:09:37.4
+If that's not centralization, you know.
+
+0:09:38.2 --> 0:09:40.8
+Is Ethereum sufficiently decentralized now, today?
+
+0:09:41.0 --> 0:09:41.9
+Oh, yeah, for sure.
+
+0:09:42.5 --> 0:09:43.6
+Garins, bond, Barins.
+
+0:09:43.8 --> 0:09:45.1
+Put all your money in Ethereum.
+
+0:09:45.1 --> 0:09:48.3
+In fact, isn't Udi like one of their best developer advocates now?
+
+0:09:48.5 --> 0:09:49.1
+Apparently, yes.
+
+0:09:49.2 --> 0:09:51.1
+He's a big Ethereum shill these days.
+
+0:09:51.2 --> 0:09:52.4
+No, he's full-on Tron now.
+
+0:09:52.6 --> 0:09:53.3
+Oh, he's shifted over?
+
+0:09:53.5 --> 0:09:53.7
+Yeah.
+
+0:09:54.0 --> 0:09:55.5
+All right, guys, it's Tron now.
+
+0:09:55.6 --> 0:09:57.3
+Tron is Ethereum 3.0.
+
+0:09:57.5 --> 0:09:57.7
+Yeah.
+
+0:09:58.0 --> 0:09:58.6
+According to Udi.
+
+0:09:58.8 --> 0:09:59.9
+Oh, straight to 3.0.
+
+0:09:59.9 --> 0:10:01.0
+We're not even going to get 2.0.
+
+0:10:01.1 --> 0:10:02.3
+You know, who needs 2.0?
+
+0:10:02.4 --> 0:10:02.6
+Yeah.
+
+0:10:03.4 --> 0:10:04.7
+Well, it'll be interesting.
+
+0:10:04.8 --> 0:10:08.4
+Like, it's funny because they just changed their difficulty bomb again.
+
+0:10:09.5 --> 0:10:12.2
+Oh, yeah, just when's Casper coming again?
+
+0:10:12.2 --> 0:10:17.1
+When's what was that a proof-of-stake they've been working on for over five six years now? I have a long thread
+
+0:10:18.3 --> 0:10:21.4
+Thread documenting the the pushbacks of the the ethereum roadmap
+
+0:10:21.9 --> 0:10:28.7
+It's the reverse Lindy the longer your weight the longer you will be expected to wait for proof-of-stake. Just keep that in mind
+
+0:10:28.7 --> 0:10:29.4
+Ethereans
+
+0:10:30.8 --> 0:10:36.0
+So this event led you to Bisk, right? That's what Bisk. Well, that was my first experience with this. Yeah
+
+0:10:36.4 --> 0:10:37.7
+I actually didn't
+
+0:10:37.7 --> 0:10:42.4
+use it after that for until until a few months maybe like four or five months
+
+0:10:42.4 --> 0:10:47.0
+ago I started getting involved in disc again Steve how did you get involved with
+
+0:10:47.0 --> 0:10:52.1
+disc I think it was a tweet I think I remember seeing a tweet about
+
+0:10:52.1 --> 0:11:00.2
+documentation and I guess I've been into writing and wanting I was wanting that
+
+0:11:00.2 --> 0:11:05.0
+kind of a roller to do that kind of work and when I saw I had been introduced to
+
+0:11:05.0 --> 0:11:08.7
+BISC a couple of months before the tweet and so I had my eye on the project and I liked what they
+
+0:11:08.7 --> 0:11:13.9
+were doing and when this opportunity came up to write documentation for the project I just thought
+
+0:11:13.9 --> 0:11:19.7
+maybe I would give it a try and got to talk to some people in the project got to see more about
+
+0:11:19.7 --> 0:11:24.9
+how what they were trying to achieve how the work was actually getting done the community
+
+0:11:25.9 --> 0:11:32.0
+and just got more and more into it and when was this exactly this was I found out about the project
+
+0:11:32.0 --> 0:11:36.8
+at the end of 2017 and then I started I think I made my first contribution in
+
+0:11:36.8 --> 0:11:42.6
+early 2018 all right so I think this is a good segue into 724 mark it down we're
+
+0:11:42.6 --> 0:11:47.4
+gonna edit it later it's sorry there was some feedback in the air I just started
+
+0:11:47.4 --> 0:11:52.8
+here I guess this is a good point to give the mark not the marketing pitch like
+
+0:11:53.9 --> 0:11:59.3
+obviously you use bis to create an ethereum classic market back in the day
+
+0:11:59.9 --> 0:12:03.4
+How has the experience changed since then?
+
+0:12:03.4 --> 0:12:04.4
+What is the ethos?
+
+0:12:04.5 --> 0:12:06.1
+And what is the current state today?
+
+0:12:07.0 --> 0:12:14.5
+So I guess the ethos is, at least the way I think of it as the game changer, in my opinion,
+
+0:12:14.7 --> 0:12:22.4
+is that BISC is taking what traditionally is a company that provides a service
+
+0:12:22.4 --> 0:12:27.3
+and has turned it into software, a network.
+
+0:12:28.4 --> 0:12:35.5
+You know, the common kind of phrase, the way we conceptualize it is if Bitcoin gives you
+
+0:12:35.5 --> 0:12:39.1
+the ability to be your own bank, this gives you the ability to be your own exchange.
+
+0:12:39.4 --> 0:12:45.4
+You're a node on an exchange network where you can trade Bitcoin for fiat currencies
+
+0:12:45.4 --> 0:12:46.3
+and other cryptocurrencies.
+
+0:12:47.3 --> 0:12:53.0
+And so, you know, this is software, it's open source, free software that you can download,
+
+0:12:53.0 --> 0:13:00.7
+build yourself, audit it yourself from top to bottom, run it. And, you know, the software
+
+0:13:00.7 --> 0:13:05.8
+itself is a hidden service. So everything goes over Tor, all data goes over Tor. There
+
+0:13:05.8 --> 0:13:12.8
+are no accounts, user accounts, emails, nothing required. It's just you, your node, you can
+
+0:13:12.8 --> 0:13:19.2
+connect it to your full node, of course, and go to town, you know, trade, trade Bitcoin.
+
+0:13:19.2 --> 0:13:39.7
+I think the biggest thing for me is the incentives. When you have a company, they eventually all pretty much turn out to be evil, right? Even Google started out as this tiny little startup when we're not going to be an evil, and they turn into this huge conglomerate where they're monetizing users' private data as much as they can.
+
+0:13:40.8 --> 0:13:47.3
+and uh it's simply because the incentives of the or the interest of the shareholders do not align
+
+0:13:47.3 --> 0:13:52.1
+with the interest of the users in fact they're like exact opposites in a lot of cases but in
+
+0:13:52.1 --> 0:13:56.3
+the case of bisk it's a community of individuals just like bitcoin and i'm very bullish on this
+
+0:13:56.3 --> 0:14:01.3
+community of individuals concept because everyone's aligns are perfectly in uh perfectly
+
+0:14:01.3 --> 0:14:07.5
+everyone's interests are perfectly aligned we're all incentivized to build and collaborate on this
+
+0:14:07.5 --> 0:14:12.4
+It's kind of like Wikipedia or any of these Creative Commons types of projects.
+
+0:14:12.6 --> 0:14:15.9
+They're just pure success, right?
+
+0:14:16.6 --> 0:14:25.7
+And it's like the first model where you can just remove all the corporate compliance department.
+
+0:14:26.5 --> 0:14:28.4
+There's a lot of government regulations.
+
+0:14:29.2 --> 0:14:33.4
+We're not affected by any of this simply because we're individuals running software, whereas
+
+0:14:33.4 --> 0:14:37.5
+Whereas every other centralized exchange out there would have to comply because they're
+
+0:14:37.5 --> 0:14:41.7
+a company and they have to be evil, not necessarily because they want to, but because the government
+
+0:14:41.7 --> 0:14:42.6
+is going to force them to.
+
+0:14:42.8 --> 0:14:45.1
+And I think a perfect example is like Shapeshift.
+
+0:14:45.3 --> 0:14:50.6
+They started out as this no KYC was like their whole value add.
+
+0:14:50.9 --> 0:14:54.4
+And sure enough, government puts the gun to their head.
+
+0:14:54.9 --> 0:15:00.4
+They now require a mandatory full KYC and so the way that BISC
+
+0:15:01.3 --> 0:15:01.9
+you know
+
+0:15:02.5 --> 0:15:03.3
+maintains its
+
+0:15:03.8 --> 0:15:12.0
+financial self-sovereignty is by not being a company by being a community of individuals that just collaborate to an open-source project where there are no servers
+
+0:15:12.0 --> 0:15:14.5
+There's no central point of failure, you know
+
+0:15:15.2 --> 0:15:19.5
+As much as as much as we can we're always try to improve the software to make it more sensitive resistant
+
+0:15:21.1 --> 0:15:25.3
+yeah and there's almost i think uh you could say kind of like a reverse pressure like because it's
+
+0:15:25.3 --> 0:15:30.8
+an open source code base and not a company that has everything just kind of locked behind in a
+
+0:15:30.8 --> 0:15:36.6
+black box if the project were to make a misstep it would just get forked so it's like this pressure
+
+0:15:36.6 --> 0:15:40.4
+that okay this project is about privacy security and freedom and if it doesn't stick to that
+
+0:15:41.0 --> 0:15:45.2
+it's going to be over it's going to be forked yeah so one thing we talk a lot about on this
+
+0:15:45.2 --> 0:15:50.1
+podcast we just alluded to with shapeshift is these shitcoin casinos get a lot of liquidity
+
+0:15:50.1 --> 0:15:57.3
+market themselves as the no kyc no aml uh place to trade binance is a perfect example most recently
+
+0:15:57.3 --> 0:16:05.9
+they blew up in 2017 and uh this year strapped kyc aml and everybody particularly americans um now
+
+0:16:05.9 --> 0:16:12.9
+and not even particularly everybody they had a big uh data dump with people's um passports and
+
+0:16:12.9 --> 0:16:18.2
+selfies that's not good we don't want that and that's so i guess where do we want to go this
+
+0:16:18.2 --> 0:16:24.5
+let's before we get into the uh the problems historically that biscus has with liquidity
+
+0:16:24.5 --> 0:16:32.0
+and ux and bootstrapping a network effect like let's get into the idiocy of kyc aml and like why
+
+0:16:32.0 --> 0:16:37.8
+collecting all this data is stupid steve do you want to take this one i mean where do you even
+
+0:16:37.8 --> 0:16:48.3
+begin oh i guess why why do it i think the the case that's being made traditionally is that it's
+
+0:16:48.3 --> 0:16:53.5
+for your safety we don't want you to be trading with bad people we don't want you to be scanned
+
+0:16:53.5 --> 0:16:59.4
+by other people we want to keep people safe and think about the children what about the terrorists
+
+0:16:59.4 --> 0:17:06.2
+you know exactly you need to get all your private data for this but i think the the foundational
+
+0:17:06.2 --> 0:17:12.9
+reason and the reason that the approach that this takes is it's not really about
+
+0:17:12.9 --> 0:17:15.5
+that it shouldn't really be about identity it should be more about
+
+0:17:15.5 --> 0:17:21.5
+integrity so verifying integrity as opposed to verifying identity so on
+
+0:17:21.5 --> 0:17:25.3
+bisque we just recently implemented account signing with the most major
+
+0:17:25.3 --> 0:17:29.7
+recent release and the idea there is that there were some bank account
+
+0:17:29.7 --> 0:17:35.0
+scammers over the past a few months ago where people were using stolen bank
+
+0:17:35.0 --> 0:17:39.8
+accounts to buy Bitcoin on BISC because there were no checks. You pretty much put your bank
+
+0:17:39.8 --> 0:17:45.4
+account information in the software and take a trade or take an offer to buy Bitcoin, buy the
+
+0:17:45.4 --> 0:17:49.8
+Bitcoin, and then turn around and just do a charge. The person who rightfully owned the account would
+
+0:17:49.8 --> 0:17:55.3
+see this charge and then do a charge back and the other person would be scammed. So the approach
+
+0:17:55.3 --> 0:18:06.3
+that we've taken to uh to fix that is to devise a way for a bank account owner to prove that they
+
+0:18:06.3 --> 0:18:13.5
+actually own the account um so not submit a passport not submit whatever video proof or
+
+0:18:13.5 --> 0:18:18.1
+blood sample whatever these people are these people are doing these days just do a trade
+
+0:18:18.1 --> 0:18:22.7
+and i wouldn't be surprised if we see blood samples in the future i think edward snowden
+
+0:18:22.7 --> 0:18:28.3
+originally made that joke somewhere but um yeah just like do a trade prove that you actually own
+
+0:18:28.3 --> 0:18:34.1
+this account do a successful trade where there isn't a charge back and you're probably good
+
+0:18:34.1 --> 0:18:39.2
+and we have other methods coming to verify but who do you do that first trade with you would do
+
+0:18:39.2 --> 0:18:45.0
+that first trade with a person who has already been signed so signed accounts have higher trade
+
+0:18:45.0 --> 0:18:50.3
+limits and then uh people who have unsigned accounts uh so you keep them below a threshold
+
+0:18:50.3 --> 0:18:55.7
+basically until yeah so you're limited to 0.01 it's like a reputation system kind of well i think
+
+0:18:55.7 --> 0:19:00.9
+i i i would i would kind of disagree with it it's more of a security vulnerability mitigation
+
+0:19:00.9 --> 0:19:07.3
+mechanism um the reputation system uh we can talk about that in a bit but in this case the way it
+
+0:19:07.3 --> 0:19:12.6
+works technically is um you take your bank account information and you make like a cryptographic
+
+0:19:12.6 --> 0:19:17.7
+digest it's like a you know shaw 256 hash of it so nobody can see what your bank account number is
+
+0:19:17.7 --> 0:19:23.9
+But the hash of it is now locked in, and this gets stored in everybody's BISC nodes.
+
+0:19:24.3 --> 0:19:27.8
+And after they see that this data has been on their node for more than one month,
+
+0:19:27.9 --> 0:19:32.4
+and this same account is still around, they know, well, if he was a scammer,
+
+0:19:32.4 --> 0:19:34.5
+he probably would have got the account closed within a minute.
+
+0:19:34.6 --> 0:19:35.3
+They would have figured it out.
+
+0:19:35.3 --> 0:19:36.9
+That's why he's using the same bank account.
+
+0:19:36.9 --> 0:19:37.3
+Exactly.
+
+0:19:37.6 --> 0:19:38.8
+That's what I was going to say.
+
+0:19:38.9 --> 0:19:43.2
+The way I envision it could be game to somebody who's a good actor in the beginning
+
+0:19:43.2 --> 0:19:45.1
+and then scams people after they get verified.
+
+0:19:45.1 --> 0:19:49.8
+Yeah, but if you do some chargebacks, they're going to figure it out, and they're going to close the account within one month.
+
+0:19:49.9 --> 0:19:50.6
+Like, that's fraud.
+
+0:19:50.9 --> 0:19:51.1
+Sure.
+
+0:19:52.0 --> 0:19:53.0
+You have normal.
+
+0:19:53.7 --> 0:19:57.6
+Yeah, so, and again, this is only for very insecure payment methods, right?
+
+0:19:57.7 --> 0:20:04.4
+Like, I live in Japan, and, well, Japanese bank transfers don't allow chargebacks because that's a stupid idea.
+
+0:20:04.5 --> 0:20:04.8
+Really?
+
+0:20:05.1 --> 0:20:13.0
+I mean, like, I really honestly don't understand how American or even European banks can just, you can just call them up and be like, oh, yeah, my account got hacked.
+
+0:20:13.1 --> 0:20:14.6
+And they'll, like, reverse all the charges.
+
+0:20:14.6 --> 0:20:19.6
+again it's going back to the ethereum thing but if you're like a merchant and uh you know you ship
+
+0:20:19.6 --> 0:20:22.7
+the goods thinking that you have the money and then the bank takes it out of your account like
+
+0:20:22.7 --> 0:20:27.0
+paypal and other insecure guys who do this right it's how can you even have like a business right
+
+0:20:27.0 --> 0:20:32.6
+they they put the pressure on the merchant to almost um vet the customers to make sure that
+
+0:20:32.6 --> 0:20:36.3
+they're not scammers or something right which you can't do in a lot of cases there's you know there's
+
+0:20:36.3 --> 0:20:40.2
+like these high risk credit card payment processors and it's like this whole other industry for that
+
+0:20:40.6 --> 0:20:45.6
+type of stuff. But yeah, I mean, the account signing is, um, it's more of a security for
+
+0:20:45.6 --> 0:20:49.0
+insecure payments to trying to make them like a little bit more secure by adding this time delay
+
+0:20:49.0 --> 0:20:54.6
+thing. Um, I don't know if you want to talk about the, the bonded, uh, reputation. Um, this is kind
+
+0:20:54.6 --> 0:20:59.6
+of a feature in, in BISC we haven't, uh, used widely so yet, but we're going to add it very
+
+0:20:59.6 --> 0:21:06.1
+soon. The way it works is, um, all right. I want to, I want to be a market maker. I want to do,
+
+0:21:06.1 --> 0:21:12.4
+uh trading on bisque as like my full-time thing and uh so to in order for people to see that i'm
+
+0:21:12.4 --> 0:21:18.3
+not just some random scammer i'm gonna lock up a whole bunch of money in the bisque network itself
+
+0:21:19.1 --> 0:21:24.8
+and um what we're gonna do is we're gonna modify the app to have like a score so if the guy has
+
+0:21:24.8 --> 0:21:29.8
+no money bonded it's got like a like a bond right so if you do something bad if you scam people
+
+0:21:29.8 --> 0:21:35.9
+say i i trade with steve and i scam him but i have a bond he can go to the bisque um you know
+
+0:21:35.9 --> 0:21:40.0
+decentralized organization and say you should confiscate this guy's bond because he scanned me
+
+0:21:40.0 --> 0:21:46.6
+and then you have this very decentralized way of uh you know enforcing that why am i thinking that
+
+0:21:46.6 --> 0:21:52.5
+adam gibson was working on something similar to this like a bond for like a coin join network too
+
+0:21:52.5 --> 0:21:56.8
+i don't know but no it seems very interesting right well i mean that's that's how things work
+
+0:21:56.8 --> 0:22:01.2
+in like a crypto anarchy system right if everybody has perfect privacy you have to assume that
+
+0:22:01.2 --> 0:22:06.1
+everyone are like scammers. And so the only way you can kind of steer people into the right thing,
+
+0:22:06.2 --> 0:22:10.0
+just like Bitcoin, you have to financially incentivize good behavior and financially
+
+0:22:10.0 --> 0:22:15.8
+disincentivize the bad behavior. So scammers aren't going to put money out of their own pocket
+
+0:22:15.8 --> 0:22:21.2
+and risk losing it just to scam like little trades here and there. They're going to go after
+
+0:22:21.2 --> 0:22:25.0
+some other lower hanging fruit. And that's what the bond system I think really should. It just
+
+0:22:25.0 --> 0:22:30.4
+prevents all scams basically when you have to put the security deposit. And the security deposit,
+
+0:22:30.4 --> 0:22:33.1
+The hard part here is interacting with fiat, right?
+
+0:22:33.3 --> 0:22:36.0
+So like the security deposit, that's in, I'm assuming in Bitcoin, right?
+
+0:22:37.2 --> 0:22:37.5
+Yes.
+
+0:22:37.7 --> 0:22:39.6
+And like a multi-sig or something like that?
+
+0:22:39.8 --> 0:22:40.1
+Yes.
+
+0:22:40.3 --> 0:22:44.4
+There's security deposit on each trade, which you can figure how many percent you want to do.
+
+0:22:44.5 --> 0:22:55.8
+And then there's this bonded reputation kind of system where you can lock up a certain amount of money for like one month or three months or six months, whatever time period you want to do.
+
+0:22:55.8 --> 0:23:00.4
+and then that also like influence your quote-unquote reputation score which we're still
+
+0:23:00.9 --> 0:23:05.6
+implementing right now and you mean steve you want to explain like how the whole trade process works
+
+0:23:05.6 --> 0:23:10.3
+because i think you're really good at explaining that i usually trip over myself and trying to do
+
+0:23:10.3 --> 0:23:16.3
+that but sure i um so essentially you're uh i guess it's important to first outline that there
+
+0:23:16.3 --> 0:23:22.0
+is no like order matching on this there is no real single order book what you see on in the
+
+0:23:22.0 --> 0:23:27.1
+software when you open it is a collection of offers from other people's nodes who are
+
+0:23:27.1 --> 0:23:33.3
+online at the moment which is kind of the basis of the peer-to-peer network every node
+
+0:23:33.3 --> 0:23:40.1
+hosts its own offers and has its own payment accounts when you want to take an offer on
+
+0:23:40.1 --> 0:23:50.2
+bisque you you send a bitcoin deposit usually it's about 10 or 20 percent of the the full
+
+0:23:50.2 --> 0:24:00.0
+trade amount to a multi-sig address and the other person the offer maker will do the same and once
+
+0:24:00.0 --> 0:24:07.5
+that transaction hits one confirmation the buyer is told to send the money acknowledge that they've
+
+0:24:07.5 --> 0:24:13.3
+done so in BISC once they have and then once the seller receives the payment they'll acknowledge
+
+0:24:13.3 --> 0:24:15.3
+that they've received the payment in BISC.
+
+0:24:16.0 --> 0:24:20.0
+And at that point, deposits and the trade,
+
+0:24:20.2 --> 0:24:23.4
+the Bitcoin amount are routed to the buyer
+
+0:24:23.4 --> 0:24:24.9
+and the seller appropriately.
+
+0:24:25.3 --> 0:24:27.0
+Yeah, this is a really secure system
+
+0:24:27.0 --> 0:24:31.0
+because for the two trade counterparties
+
+0:24:31.0 --> 0:24:33.1
+to enter into a trade at all, to even begin,
+
+0:24:33.4 --> 0:24:35.8
+they would both have to have their funds
+
+0:24:35.8 --> 0:24:37.0
+in the multi-sig escrow
+
+0:24:37.0 --> 0:24:38.8
+with at least one blockchain confirmation.
+
+0:24:38.8 --> 0:24:42.9
+So if for some reason the multi-sig escrow
+
+0:24:42.9 --> 0:24:47.3
+doesn't get confirmed maybe there was uh you know there was like an attacker trying to do some
+
+0:24:47.3 --> 0:24:52.7
+invalid thing then you could never risk losing any of your funds because the funds would never
+
+0:24:52.7 --> 0:24:57.2
+leave your wallet right it's it either goes into the escrow or it stays in your wallet there's no
+
+0:24:57.2 --> 0:25:00.9
+it's either all or nothing that's the beauty of a multi-sig escrow on-chain transaction right
+
+0:25:00.9 --> 0:25:07.4
+yeah and then from there once they have the funds in the multi-sig you just got to deal with the
+
+0:25:07.4 --> 0:25:11.5
+fiat stuff and as long as you can um mitigate the security on that you can make this really
+
+0:25:12.0 --> 0:25:13.1
+smooth trade process.
+
+0:25:13.4 --> 0:25:16.2
+Just really quick, I think it's important to mention for folks who are not familiar with
+
+0:25:16.2 --> 0:25:20.9
+BISC that all non-Bitcoin transactions or transfers happen off of BISC.
+
+0:25:21.1 --> 0:25:27.0
+So when you're sending US dollars or euros or whatever, you're sending it through your
+
+0:25:27.0 --> 0:25:30.6
+bank or through another payment app or whatever, and then just acknowledging that you've done
+
+0:25:30.6 --> 0:25:33.0
+so or received in BISC.
+
+0:25:33.2 --> 0:25:36.5
+So what is, from the user's perspective, what does their bank think they're doing?
+
+0:25:36.7 --> 0:25:39.9
+Just sending money to somebody, a friend, they assume is a friend or something like
+
+0:25:39.9 --> 0:25:40.0
+that?
+
+0:25:40.1 --> 0:25:40.2
+Yeah.
+
+0:25:40.2 --> 0:25:41.6
+It depends on the payment method, right?
+
+0:25:41.9 --> 0:25:45.9
+Like, Japanese bank transfer actually respects the user's privacy,
+
+0:25:45.9 --> 0:25:48.0
+so they don't ask what the bank transfer is for.
+
+0:25:49.0 --> 0:25:51.5
+In some countries, like, real totalitarian societies,
+
+0:25:52.9 --> 0:25:55.3
+like, when you do a bank wire in, like, USA or Europe,
+
+0:25:55.4 --> 0:25:57.8
+no, really, like, they ask, like, what are the funds for?
+
+0:25:58.0 --> 0:25:59.6
+I think Japan is an anomaly here.
+
+0:25:59.7 --> 0:26:01.7
+I mean, most places you have, like, a reason for payment.
+
+0:26:01.9 --> 0:26:02.9
+They, like, strip search you.
+
+0:26:03.0 --> 0:26:05.7
+Dude, I've had my bank text me, shut down my card and text me,
+
+0:26:05.7 --> 0:26:08.8
+like, three times in the last month because I've tried to use my card somewhere,
+
+0:26:08.8 --> 0:26:10.1
+and they're like, we think this is suspicious.
+
+0:26:10.2 --> 0:26:25.4
+Yeah, I mean, they pretty much, yeah, if they suspect you for any reason, they'll, you know, I think usually what we, what we require is, or whenever possible for users to put in a trade, like a string, a random alphanumeric string that corresponds with the trade.
+
+0:26:26.3 --> 0:26:35.6
+And I think some payment processors seem to have maybe caught on to that and kind of regard that as suspicious, but for the most part, they don't say anything.
+
+0:26:35.9 --> 0:26:39.0
+Yeah, I mean, you got to be careful of MO, right?
+
+0:26:39.0 --> 0:26:43.2
+You can't even say like the word I ran without getting shut down
+
+0:26:44.1 --> 0:26:51.8
+How does the escrow arbitration work like who is who's controlling the other keys there in the multi-sig besides the two parties?
+
+0:26:52.4 --> 0:26:58.2
+So right now it's so with the the launch of the most recent version 1.2. It's just the traders
+
+0:26:58.2 --> 0:27:04.0
+It's a two of two multi-sig got it. It used to be two of three where an arbitrator had a third key
+
+0:27:04.6 --> 0:27:09.1
+But now it's just the traders and dispute resolution has changed quite a bit.
+
+0:27:09.2 --> 0:27:13.8
+Yeah, BISC had this kind of maybe do a little background on the DAO.
+
+0:27:14.0 --> 0:27:24.4
+But basically, before the BISC DAO was launched, there was a two of three multi-sig escrow where an arbitrator had a third key and he could resolve a dispute between the two parties.
+
+0:27:25.8 --> 0:27:30.7
+But obviously, this is a trusted third party and a central point of failure.
+
+0:27:31.9 --> 0:27:34.9
+and, you know, we had to get rid of the arbitrators.
+
+0:27:35.1 --> 0:27:38.9
+So now that the BISC DAO is online and functioning healthy,
+
+0:27:38.9 --> 0:27:41.2
+what we did was we removed the arbitrators
+
+0:27:41.2 --> 0:27:44.3
+and now we have mediators only, which have no power.
+
+0:27:45.4 --> 0:27:48.3
+It's a 202 multi-sig between the two trade parties.
+
+0:27:48.4 --> 0:27:52.1
+So all the mediator can really do is help the newbies
+
+0:27:52.1 --> 0:27:53.1
+when they make a mistake.
+
+0:27:53.3 --> 0:27:55.7
+And this is actually the majority of issues.
+
+0:27:55.9 --> 0:27:57.8
+Like the actual rate of scamming is very, very low.
+
+0:27:58.2 --> 0:28:01.3
+It's just people who had a bug or they screwed up their wallet
+
+0:28:01.3 --> 0:28:03.4
+or they pressed the wrong button or something like this.
+
+0:28:04.1 --> 0:28:05.9
+And the mediator can resolve most of these disputes.
+
+0:28:06.1 --> 0:28:08.2
+But if the mediator cannot resolve disputes,
+
+0:28:08.3 --> 0:28:09.7
+like if the other person just disappears,
+
+0:28:10.6 --> 0:28:12.2
+which does kind of happen rarely
+
+0:28:13.0 --> 0:28:15.5
+because they have their money in the security deposit.
+
+0:28:15.7 --> 0:28:16.7
+Why would they disappear?
+
+0:28:16.8 --> 0:28:17.5
+Right, why would they disappear?
+
+0:28:18.2 --> 0:28:18.8
+Who knows?
+
+0:28:18.9 --> 0:28:21.8
+But yeah, they're going to risk losing their security deposit
+
+0:28:21.8 --> 0:28:22.7
+if they disappear.
+
+0:28:23.0 --> 0:28:25.0
+So there's this time-locked transaction
+
+0:28:25.0 --> 0:28:29.1
+where I think it's 10 days for crypto and 20 days for fiat,
+
+0:28:29.1 --> 0:28:32.7
+where if the trade is not resolved in this much time
+
+0:28:32.7 --> 0:28:35.0
+after it enters the multi-sig escrow,
+
+0:28:36.7 --> 0:28:40.1
+it'll essentially go to this, how do you say, like...
+
+0:28:40.1 --> 0:28:40.7
+Donation address.
+
+0:28:40.8 --> 0:28:41.7
+Yeah, donation address.
+
+0:28:41.9 --> 0:28:43.5
+It's kind of like not the right word for it.
+
+0:28:43.5 --> 0:28:45.3
+But basically, no, no, but it works
+
+0:28:45.3 --> 0:28:50.1
+because the money will get donated to the BISC DAO donation address,
+
+0:28:50.1 --> 0:28:52.5
+but what happens is you have this,
+
+0:28:53.4 --> 0:28:56.2
+kind of like the role formerly known as arbitrator maybe you can call him the
+
+0:28:56.2 --> 0:29:01.9
+underwriter now or something the refund agent where he'll just buy the this the
+
+0:29:01.9 --> 0:29:08.9
+the traders claim so if you're so 20 days after this trade fails you're gonna get
+
+0:29:08.9 --> 0:29:11.3
+your money back from the art for you he's gonna buy your claim it's a
+
+0:29:11.3 --> 0:29:14.4
+secondary markets already for me right but at a hundred percent so you get
+
+0:29:14.4 --> 0:29:18.0
+fully cashed out and then this underwriter guy is going to go to the
+
+0:29:18.0 --> 0:29:21.3
+bisque now and ask for reimbursement for the money that got donated to that
+
+0:29:21.3 --> 0:29:27.4
+donation address and so he's not a party of your trade at all but if you do have a dispute with
+
+0:29:27.4 --> 0:29:31.3
+this trade party he will buy you out a hundred percent and then he'll settle it with the dow
+
+0:29:31.3 --> 0:29:38.6
+on his own time and at least the deposit isn't locked forever right right that's basically what it's yeah because otherwise if
+
+0:29:38.6 --> 0:29:42.1
+um someone's computer just you know blew up or something and they weren't able to complete the
+
+0:29:42.1 --> 0:29:47.2
+trade then this would be the the ultimate way of resolving it and but this way we're also like
+
+0:29:47.2 --> 0:29:51.2
+Like Bisk is, even that Bisk underwriter guard, he's never a party to a trade, right?
+
+0:29:51.4 --> 0:29:53.1
+It's just totally between those two people.
+
+0:29:53.3 --> 0:29:56.6
+Unless it fails, he can buy the claim and recover the funds.
+
+0:29:56.9 --> 0:30:01.2
+i think it's important to point out that it the back end might sound a little complex and confusing
+
+0:30:01.2 --> 0:30:08.7
+for a new user but for a user it's largely the same as before um you're you're working with a
+
+0:30:08.7 --> 0:30:13.2
+mediator and that mediator is going to give you a suggested payout it's a button do i take it or not
+
+0:30:13.8 --> 0:30:20.0
+if you take it trades over and you get your funds if not then you request arbitration and the
+
+0:30:20.0 --> 0:30:24.8
+arbitrator will just pay you that coin right that's it you don't have to worry about the
+
+0:30:24.8 --> 0:30:27.9
+dower reimbursement i think we're going to change the word the terminology on that because it's not
+
+0:30:28.5 --> 0:30:32.5
+arbitration or yeah it was just like not confuse the users but yeah we got to change it to like
+
+0:30:32.5 --> 0:30:37.7
+underwriter or fund agent or something what uh so what type of users are becoming arbiters like
+
+0:30:37.7 --> 0:30:41.2
+is there people seeing this as something that could be profitable in the future i think one
+
+0:30:41.2 --> 0:30:46.4
+day it could be um we're coming from a time when arbitrators were highly trusted roles and so we
+
+0:30:46.4 --> 0:30:51.0
+and also i don't think we need we have a need for more arbitrators that are more refund agents at
+
+0:30:51.0 --> 0:30:58.0
+the moment right um but as volume grows and as the the the network grows in other countries and
+
+0:30:58.0 --> 0:31:03.6
+other regions and we have a need for more languages uh then we'll probably have a marketplace develop
+
+0:31:03.6 --> 0:31:10.4
+for that yeah yeah that's fascinating and so let's jump into the the clunky side of it like
+
+0:31:10.4 --> 0:31:15.8
+or not the clunky side but like it what bisque has been around for a while and it's competing with
+
+0:31:15.8 --> 0:31:20.5
+uh centralized exchanges that make it very easy to buy bitcoin what's it been like trying to
+
+0:31:20.5 --> 0:31:27.4
+bootstrap this network effect and and get it into more people's hands probably been a i call it a
+
+0:31:27.4 --> 0:31:33.0
+long slow process yeah it's uh yeah i mean it's it's still like you can if you if you open the
+
+0:31:33.0 --> 0:31:39.0
+software if you open the program at a you know a bad time in your in your region you might not see
+
+0:31:39.0 --> 0:31:45.2
+too many offers um and i think a lot of people get scared away by this but um the one thing that
+
+0:31:45.2 --> 0:31:50.7
+folks to know i think is that there are a lot of lurkers and if you make an offer i mean you'll
+
+0:31:50.7 --> 0:31:54.1
+probably get it taken pretty quickly that's the thing nobody really wants to be the maker right
+
+0:31:54.1 --> 0:31:58.2
+everybody wants to be the taker but but yeah there's there's a few issues right um anytime
+
+0:31:58.2 --> 0:32:02.8
+you have a decentralized system the ux always suffers as a result uh it's going to be slower
+
+0:32:02.8 --> 0:32:08.2
+than a centralized system you know your credit card's always going to be faster than uh well
+
+0:32:08.2 --> 0:32:14.5
+meeting someone in starbucks and exchanging cash or something like this right and um and not only
+
+0:32:14.5 --> 0:32:18.0
+this UX software we have like less liquidity right because you go on a
+
+0:32:18.0 --> 0:32:22.4
+centralized exchange there's a bazillion offers the market very deep in both ways
+
+0:32:22.4 --> 0:32:26.4
+whereas on a you know local trading pair like in Japan we might only have a few
+
+0:32:26.4 --> 0:32:30.6
+offers on the book on the offer book at any time so you know you just gotta
+
+0:32:30.6 --> 0:32:35.4
+everyone wants to be the taker you know they want like the instant result like I
+
+0:32:35.4 --> 0:32:37.9
+want to sell Bitcoin now let me go to the offers and they'll usually take an
+
+0:32:37.9 --> 0:32:43.6
+offer so this creates a market maker opportunity right it kind of reminds me
+
+0:32:43.6 --> 0:32:50.0
+of Bitcoin in that there's really no reason to use Bitcoin until you have no other option,
+
+0:32:50.5 --> 0:32:50.6
+right?
+
+0:32:50.8 --> 0:32:54.2
+And then all of a sudden, you really realize the value of Bitcoin, right?
+
+0:32:54.4 --> 0:32:56.6
+And with BISC, it's a similar idea.
+
+0:32:56.8 --> 0:33:03.8
+Like, if you have a way to get Bitcoin without KYC quicker, you know, centralized, like,
+
+0:33:03.9 --> 0:33:04.2
+you'll do it.
+
+0:33:04.3 --> 0:33:08.8
+But as we see KYC get implemented, you know, throughout the world, we saw local Bitcoins
+
+0:33:08.8 --> 0:33:13.3
+add KYC, then people come to BISC because that is their only option.
+
+0:33:13.6 --> 0:33:19.2
+right that's the only option for a lot of people uh for example in japan the centralized exchanges
+
+0:33:19.2 --> 0:33:25.8
+are only allowed to trade a few coins that the government has has whitelisted and um they don't
+
+0:33:25.8 --> 0:33:32.2
+want to whitelist monero because it has privacy so for some uh things like if you want to trade
+
+0:33:32.2 --> 0:33:37.8
+monero in japan your only option is bisque even in a free country like japan so uh it's already
+
+0:33:37.8 --> 0:33:42.0
+the only option or like me with the ethereum classic story earlier like before any centralized
+
+0:33:42.0 --> 0:33:46.9
+exchange listed it bit square was was the first yeah i mean it works even better with altcoins
+
+0:33:46.9 --> 0:33:54.4
+right because the whole the fiat the fiat ramp is a major pain point in general i'm not a huge fan
+
+0:33:54.4 --> 0:33:59.8
+of the altcoins uh i'm i'm always been you know more maximalist guy but in terms of actual like
+
+0:33:59.8 --> 0:34:04.0
+cryptographic enforcement and whatnot oh yeah i mean that's the easiest to prove a trade dispute
+
+0:34:04.0 --> 0:34:08.6
+either sent the money or not here's the blockchain block explorer link right it's the fiat stuff
+
+0:34:08.6 --> 0:34:12.0
+That's always a pain in the butt, but you know, you can you can work around that there's
+
+0:34:12.8 --> 0:34:15.5
+There's different payment methods that we support, you know
+
+0:34:15.5 --> 0:34:19.0
+We try to do something more creative with gift cards or something like this
+
+0:34:19.0 --> 0:34:22.6
+That would be really cool if we figure this out. So is there any stable coin integration?
+
+0:34:23.3 --> 0:34:26.7
+Is there any like tether we have a tether but nobody traded it
+
+0:34:26.7 --> 0:34:30.4
+So I think got delisted there like I think like two or three, but they yeah, I don't think there's anybody
+
+0:34:32.5 --> 0:34:37.0
+think there was any volume on them um Matt you mentioned local bitcoins that in KYC did you guys see like an influx of users after that?
+
+0:34:37.0 --> 0:34:41.0
+oh yeah i mean that's one of the reasons why i joined the project like uh it probably was like
+
+0:34:41.0 --> 0:34:47.2
+five months ago so in japan uh in tokyo our local bitcoin community we have a really cool meetup
+
+0:34:47.2 --> 0:34:52.7
+group of cypherpunk people and um we actually just use local bitcoins as like a excel sheet
+
+0:34:52.7 --> 0:34:58.2
+um we didn't actually use the custodial escrow because uh nobody wanted to trust local bitcoins
+
+0:34:58.2 --> 0:35:02.3
+and there's there's no real crime in tokyo so you can just meet someone in a starbucks exchange
+
+0:35:02.3 --> 0:35:08.6
+thousands of dollars never have any issue that's crazy i mean you know it's just sitting here in
+
+0:35:08.6 --> 0:35:14.5
+new york city it's like yeah in new york city quite the difference but um local bitcoin shut
+
+0:35:14.5 --> 0:35:20.4
+down the face-to-face cash uh offer book and so we lost our excel spreadsheet so i actually went
+
+0:35:20.4 --> 0:35:24.6
+to bisk and i was like we actually just want like a decentralized excel sheet if we could just have
+
+0:35:24.6 --> 0:35:28.8
+that offer book and if you look at the jpy offer book now there's some guys doing that where they
+
+0:35:28.8 --> 0:35:33.4
+They put like a one yen buy offer and then they put a note that says just email me with
+
+0:35:33.4 --> 0:35:36.7
+because they don't want to use the security escrow features of BISC.
+
+0:35:36.8 --> 0:35:39.4
+They don't want to pay the trading fees and that's fine too, right?
+
+0:35:39.5 --> 0:35:44.2
+It's like it's a censorship resistant, you know, like how is the government going to
+
+0:35:44.2 --> 0:35:45.2
+censor this message, right?
+
+0:35:45.3 --> 0:35:48.5
+Well, that's a big assumption we've been making on this podcast that people will meet
+
+0:35:48.5 --> 0:35:53.3
+on local Bitcoins or something like BISC once or twice and just have that connect and use
+
+0:35:53.3 --> 0:35:54.0
+them directly.
+
+0:35:54.0 --> 0:35:55.8
+Is that something that you've seen in your?
+
+0:35:55.8 --> 0:36:03.2
+so I have a lot of friends who are market makers on bisque actually and um they generally BISC actually and they
+
+0:36:03.2 --> 0:36:07.2
+generally want to keep trading if they meet someone on BISC they generally
+
+0:36:07.2 --> 0:36:11.2
+want to keep trading on this even if they kind of trust each other a little
+
+0:36:11.2 --> 0:36:17.6
+bit just because all the security mitigations are in place like yeah
+
+0:36:17.6 --> 0:36:21.6
+maybe we do a lot of business together but why would I want to just stop using
+
+0:36:21.6 --> 0:36:25.4
+multi-sig escrow which guarantees my security in the case that you screw me
+
+0:36:25.4 --> 0:36:30.8
+over, right? It's like the risk-benefit analysis is like, oh, I guess we could save maybe a dollar
+
+0:36:30.8 --> 0:36:35.0
+on the trading fee, but I would lose all my protections, right? Don't trust Verify, right?
+
+0:36:35.2 --> 0:36:41.8
+Exactly. Yeah. Um, nuts. So how do we see this moving forward? Like, are you guys
+
+0:36:41.8 --> 0:36:48.6
+bullish on BISC right now? You got the DAO. So let's talk about the DAO. You got the DAO token,
+
+0:36:48.7 --> 0:36:53.8
+and this is basically trying to incentivize people to build stuff out, correct? Bounties and...
+
+0:36:53.8 --> 0:36:58.0
+that's part of it i would say that i would say it's a little bit bigger than that yeah
+
+0:36:58.0 --> 0:37:02.6
+and it's this the dow i think is a big reason that i've been so fascinated by the project
+
+0:37:02.6 --> 0:37:08.0
+and then let's preface this is this is a dow is this a shit coin is this uh let's talk about the
+
+0:37:08.0 --> 0:37:15.8
+token colored bitcoin is uh how we've uh kind of preferred to refer to it lately yeah there wasn't
+
+0:37:15.8 --> 0:37:21.0
+there was no ico or anything like this and to use bisq you don't need to use the bsq it's actually
+
+0:37:21.0 --> 0:37:26.7
+mostly for the contributors to use internally but i the way i like to explain it is that um
+
+0:37:27.1 --> 0:37:31.2
+when you pay your when you pay your trading fees you can choose to pay them in bitcoin or you can
+
+0:37:31.2 --> 0:37:38.8
+choose to pay them in bsq and if you um pay with bsq then this bsq just gets decolored back into
+
+0:37:38.8 --> 0:37:44.7
+normal satoshis and so you're uh you know you're burning this bsq from the supply and the only way
+
+0:37:44.7 --> 0:37:51.6
+bsq gets issued is by the contributors because there's no bis company to do some bisk ico scam
+
+0:37:51.6 --> 0:37:57.2
+it's just uh the contributors say if i i implemented like dark mode into the app or something like this
+
+0:37:57.2 --> 0:38:03.9
+maybe i get like a few thousand uh bsq and now i can go on the the bisk exchange and sell my bsq
+
+0:38:03.9 --> 0:38:11.0
+to the the customers the users the traders um and get bitcoin to you know pay my rent or my other
+
+0:38:11.0 --> 0:38:14.8
+living expenses and they're going to use that to pay their trading fees so it's
+
+0:38:14.8 --> 0:38:19.4
+this very cool like closed-loop economy where the users trading fees are
+
+0:38:19.4 --> 0:38:24.1
+directly going to pay the contributors living expenses but who issues that BSQ
+
+0:38:24.1 --> 0:38:29.4
+to the contributor who created dark mode so it's a it's a colored Bitcoin so I'm
+
+0:38:29.4 --> 0:38:34.8
+taking my own Bitcoin my own Satoshi's and I'm creating a proposal in our Dow
+
+0:38:34.8 --> 0:38:39.6
+governance this system and if Steve approves my compensation request my
+
+0:38:39.6 --> 0:38:46.0
+satoshis will be colored into bsq and so they only exist on the bitcoin blockchain and they're just
+
+0:38:46.0 --> 0:38:51.9
+sats but they're in a different wallet now and i can trade this bsq to somebody else who has the
+
+0:38:51.9 --> 0:38:56.8
+same bsq colored bitcoin wallet and um you know it's built into the business right so i guess my
+
+0:38:56.8 --> 0:39:02.8
+question is who approves that proposal everybody it's a vote so it's like there's a voting system
+
+0:39:02.8 --> 0:39:09.2
+right you want to explain that to you yeah so it's it's a um uh you can think of it like yeah
+
+0:39:09.2 --> 0:39:15.0
+Yeah, like a voting system where, for example, the proposal kind of thing that was just mentioned
+
+0:39:15.0 --> 0:39:16.6
+is a Bitcoin transaction.
+
+0:39:17.0 --> 0:39:21.9
+You would ask for, you know, I did this much work this month and I think I deserve this
+
+0:39:21.9 --> 0:39:23.4
+much in BSQ compensation.
+
+0:39:24.0 --> 0:39:30.9
+You would make a proposal transaction with that request along with the sats that you
+
+0:39:30.9 --> 0:39:35.1
+would need to make, to produce that quantity of BSQ.
+
+0:39:35.1 --> 0:39:53.9
+And then in the voting, the next round, the next phase of the process is a voting cycle where each person in the community who wants to vote will go through the lists of proposals that were made in that cycle and yay or nay, accept or reject each one.
+
+0:39:54.0 --> 0:39:56.9
+And that's weighted based on how much BSQ they have?
+
+0:39:57.3 --> 0:39:57.6
+Yeah.
+
+0:39:57.6 --> 0:39:58.2
+Is that how that works?
+
+0:39:58.3 --> 0:40:02.1
+There's a little bit more to it, but yeah, pretty much how much you have and how much you've earned.
+
+0:40:02.1 --> 0:40:04.7
+and earned BSQ is worth a little bit more
+
+0:40:04.7 --> 0:40:07.3
+than bought BSQ to prevent against whales
+
+0:40:07.3 --> 0:40:08.4
+from coming in and just...
+
+0:40:08.4 --> 0:40:11.0
+So contributors have more of a vote, basically.
+
+0:40:11.5 --> 0:40:12.5
+Skin in the game, right?
+
+0:40:12.6 --> 0:40:13.6
+Skin in the game, exactly.
+
+0:40:15.8 --> 0:40:18.6
+So do you see this evolving beyond cryptocurrencies?
+
+0:40:19.3 --> 0:40:20.8
+Yeah, you could take the DAO model
+
+0:40:20.8 --> 0:40:23.2
+and apply it to other open source projects, right?
+
+0:40:23.4 --> 0:40:25.9
+Because I guess the critical component
+
+0:40:25.9 --> 0:40:27.4
+is that BISC is its own exchange,
+
+0:40:27.4 --> 0:40:31.9
+so it can trade its own colored Bitcoin token on itself.
+
+0:40:32.4 --> 0:40:38.4
+which is probably a really um critical point but you know you could take uh your open source
+
+0:40:38.4 --> 0:40:43.4
+project and for everybody who contributes to your open source project you issue them a token
+
+0:40:44.0 --> 0:40:47.7
+and then you know you have to have this closed loop economy somehow so they have to have some
+
+0:40:47.7 --> 0:40:51.9
+way of like burning or redeeming the token for something else right you know for example with
+
+0:40:51.9 --> 0:40:57.9
+btc pay server maybe they could um you know they have a foundation now so in theory they could make
+
+0:40:57.9 --> 0:41:03.6
+like a DAO that colors some Bitcoins to the contributors, and then for the users, if they
+
+0:41:03.6 --> 0:41:06.6
+want to donate, they could just buy these tokens from the contributors and burn them.
+
+0:41:07.0 --> 0:41:11.9
+And then that would be directly sending the contributors money based on how much they
+
+0:41:11.9 --> 0:41:12.4
+contributed.
+
+0:41:13.0 --> 0:41:15.6
+That's what I think is really cool about the mechanism.
+
+0:41:15.7 --> 0:41:19.9
+It goes back to what Wiz was saying earlier about companies and how their incentive structures
+
+0:41:19.9 --> 0:41:23.0
+are often flawed, especially when you get to a really big scale.
+
+0:41:23.6 --> 0:41:29.8
+With the BISC DAO, the entire project is responsible to its users,
+
+0:41:29.9 --> 0:41:32.0
+and the DAO constantly enforces that.
+
+0:41:32.1 --> 0:41:35.4
+It doesn't have a set of investors that it needs to please
+
+0:41:35.4 --> 0:41:37.6
+just for the sake of making another dollar.
+
+0:41:38.0 --> 0:41:41.7
+It has a set of principles that the users use the software for,
+
+0:41:41.9 --> 0:41:45.2
+and the whole DAO incentive structure just enforces that
+
+0:41:45.2 --> 0:41:49.0
+and requires the software to become better in those particular respects.
+
+0:41:49.9 --> 0:41:57.2
+yeah i mean it's a shame too because the uh ico boom uh the dow in particular sort of
+
+0:41:57.2 --> 0:42:03.0
+the socket dow yeah leaves a shit stain on the concept of a dow for sure yeah and it scares a
+
+0:42:03.0 --> 0:42:07.5
+lot of people away from like the first companies like i just think of a dow as a as a kind of a
+
+0:42:07.5 --> 0:42:11.9
+structure like the first companies there were a lot of really bad companies that started out if
+
+0:42:11.9 --> 0:42:16.3
+we looked at companies then as this evil thing that could never be done in a different way could
+
+0:42:16.3 --> 0:42:20.4
+never be done better then we wouldn't have the companies that we have today and the progress
+
+0:42:20.4 --> 0:42:25.8
+that we have today um so i think yeah there were certainly missteps with dows i think even the
+
+0:42:25.8 --> 0:42:31.7
+ethereum foundation pointed out a lot of like fundamental flaws in the financial uh economics
+
+0:42:31.7 --> 0:42:37.7
+of the dislocate dow like they basically said you know there's no there's there's no way even if the
+
+0:42:37.7 --> 0:42:42.4
+the dow were to somehow invest in a project that made some profits or some returns there was like
+
+0:42:42.4 --> 0:42:47.1
+no way to funnel those returns back to the investor it was just like it was just a scam i
+
+0:42:47.1 --> 0:42:50.6
+mean at the end of the day everyone lost their money right and how much did they raise like 150
+
+0:42:50.6 --> 0:42:57.4
+million for automated locks it didn't even work and it was you know security vulnerabilities
+
+0:42:57.4 --> 0:43:03.8
+like literally the guy was like oh no that we're totally not steven the tool tool yeah we're not
+
+0:43:03.8 --> 0:43:09.4
+vulnerable to this you know and then sure enough next week oh actually uh we lost all the money
+
+0:43:09.4 --> 0:43:10.9
+We're going to need you to stop trading, please.
+
+0:43:14.1 --> 0:43:21.8
+But so do you think we will, I mean, we obviously are trying to flesh out a DAO here with BISC.
+
+0:43:22.0 --> 0:43:30.8
+Like, do you see bisque dow model as a uh BISC DAO model as something that can sort of save the image of DAOs in particular?
+
+0:43:31.0 --> 0:43:31.9
+Well, it's profitable, right?
+
+0:43:31.9 --> 0:43:48.6
+Like the BISC DAO is profitable in the sense that if it issues, you know, 50,000 BSQ each month and the traders are burning 50,000 BSQ each month, you know, it's like an actual profitable business.
+
+0:43:48.8 --> 0:43:49.7
+You know, this is sustainable.
+
+0:43:49.9 --> 0:43:57.5
+It's not like one of these ICO scams where they just sell millions of dollars with the tokens and then deliver nothing and promise the world, you know.
+
+0:43:57.5 --> 0:44:04.1
+Well, the key here is I feel like exchange tokens are one of the few things that have very straightforward utility, right?
+
+0:44:04.5 --> 0:44:05.8
+So, like, you actually pay fees.
+
+0:44:06.0 --> 0:44:07.8
+You can pay fees with the BSQ token.
+
+0:44:07.8 --> 0:44:13.2
+So, it's, like, very easy to put it in a circular, like, create, like, a little circular economy there.
+
+0:44:13.4 --> 0:44:13.6
+Maybe.
+
+0:44:13.6 --> 0:44:14.0
+You could.
+
+0:44:14.2 --> 0:44:19.3
+I guess I don't know of any other exchange tokens that have this kind of cycle.
+
+0:44:19.6 --> 0:44:21.9
+So, what do you guys think about BNB and Leo?
+
+0:44:22.0 --> 0:44:24.4
+Well, no, but that's a totally, it's like apples and oranges, right?
+
+0:44:24.5 --> 0:44:25.7
+Because they're doing ICO.
+
+0:44:25.7 --> 0:44:30.3
+They're like they have a company that's just printing the tokens like by the billions or whatever
+
+0:44:30.3 --> 0:44:35.7
+You know, they have market maker trading bots, you know, it's this is like this is really peer-to-peer
+
+0:44:35.7 --> 0:44:43.2
+You're literally buying the tokens directly right from the contributor. And also there's a loop like I think I mean from what I know about BNB
+
+0:44:43.2 --> 0:44:45.3
+It's like the token was issued and like yeah
+
+0:44:45.3 --> 0:44:48.4
+You can use it to pay fees and you can use it to do other things supposedly
+
+0:44:48.4 --> 0:44:50.8
+Maybe use I saw you could buy champagne in a club and
+
+0:44:50.8 --> 0:44:57.2
+something like that yeah yeah i guess clubs are accepting bmb but like ultimately what's the use
+
+0:44:57.2 --> 0:44:57.8
+case for it
+
+0:44:58.0 --> 0:45:01.6
+You know, it's not really benefiting the Binance company.
+
+0:45:02.1 --> 0:45:02.8
+Clients use these pockets?
+
+0:45:03.5 --> 0:45:04.1
+Yeah, pretty much.
+
+0:45:04.2 --> 0:45:05.9
+Right, it's like faux equity or whatever.
+
+0:45:05.9 --> 0:45:08.2
+Right, but with this, there's actually an other side
+
+0:45:09.0 --> 0:45:11.4
+where, you know, it's actually funding the project.
+
+0:45:11.9 --> 0:45:13.1
+There is no other source of capital.
+
+0:45:13.2 --> 0:45:14.2
+There is nothing else.
+
+0:45:14.3 --> 0:45:15.4
+It's the BSQ token.
+
+0:45:15.5 --> 0:45:16.2
+But the key there,
+
+0:45:16.4 --> 0:45:20.0
+but obviously it's completely different than BNB or Leo,
+
+0:45:20.2 --> 0:45:23.3
+but the key is that utility of the fees, right?
+
+0:45:23.4 --> 0:45:24.7
+That's what I'm trying to say.
+
+0:45:24.7 --> 0:45:26.0
+It's like one of these things is like,
+
+0:45:26.0 --> 0:45:29.1
+Like everyone kept talking about utility tokens, utility tokens, utility tokens.
+
+0:45:29.3 --> 0:45:33.1
+And really, at the end of the day, no one has any incentive to hold these tokens.
+
+0:45:33.4 --> 0:45:37.6
+Right. But with BSQ, there's like a real usage of it.
+
+0:45:37.7 --> 0:45:39.0
+Right. Because you can pay the fees.
+
+0:45:39.2 --> 0:45:43.7
+It's actually like the economics of BSQ are actually really complex.
+
+0:45:44.2 --> 0:45:55.9
+And so, for example, if you pay your trading fees in Bitcoin, they essentially go to this what might as well just be a trading bot that takes the Bitcoin and buys BSQ off the market.
+
+0:45:56.0 --> 0:46:02.4
+and just burns it in a cryptographically provable way and this in a way um this actually combines
+
+0:46:02.4 --> 0:46:08.6
+the utility token purpose of bsq for the trading fees with the kind of like the shares or or
+
+0:46:09.2 --> 0:46:13.1
+ownership is the wrong word but the stakeholders of the bsq and these are the people who
+
+0:46:13.6 --> 0:46:18.3
+are essentially investing in the bisque project because if you want to invest in this you could
+
+0:46:18.3 --> 0:46:24.9
+just buy bsq and hold it and because of this um closed loop system as i mentioned before if you're
+
+0:46:24.9 --> 0:46:30.6
+issuing 50 000 bsq but bis gets really popular and the trading volume goes up by 10x and now
+
+0:46:31.1 --> 0:46:36.0
+um you know the traders are burning 500 000 bsq just because there's 10x more trading volume
+
+0:46:36.0 --> 0:46:43.1
+well now there's a huge demand for bsq and um that's going to make the users you know maybe
+
+0:46:43.1 --> 0:46:47.5
+some of them are going to pay in bitcoin now or we have the dow has to adjust the trading fees
+
+0:46:47.5 --> 0:46:51.9
+in bsq to go down to kind of balance it up but but at the end of the day these profits will be
+
+0:46:51.9 --> 0:46:57.9
+realized by the price of bsq going up and for the the contributors who are holding bsq it's kind of
+
+0:46:57.9 --> 0:47:01.8
+like getting sweat equity in a way and if you want to invest in this you know you can do this so it
+
+0:47:01.8 --> 0:47:07.3
+has the utility token purpose it has this uh stakeholder purpose it has this voting governance
+
+0:47:07.3 --> 0:47:15.9
+purpose yeah whereas bnb is just a shit coin yeah and yeah bnb is just a shit coin but it's crazy
+
+0:47:15.9 --> 0:47:22.4
+see how like so i guess what we should hop in here too like the cypherpunk values versus the
+
+0:47:23.4 --> 0:47:29.9
+make as much money as possible values which a lot of these exchanges exude um right like
+
+0:47:29.9 --> 0:47:33.6
+yeah and so we have a path like i've been saying this a lot on this podcast i believe we have a
+
+0:47:33.6 --> 0:47:40.4
+path and we have two paths to choose from like we either have the chinese surveillance state
+
+0:47:40.4 --> 0:47:44.4
+exported to the rest of the world like we were just talking about a rabbit hole recap here in
+
+0:47:44.4 --> 0:47:47.3
+York they're talking about facial recognition in the subway system making
+
+0:47:47.3 --> 0:47:52.1
+stuff like that and then we can do that or go towards the best completely
+
+0:47:52.1 --> 0:47:55.6
+decentralized but it's gonna be harder right like so how do we incentivize
+
+0:47:55.6 --> 0:47:59.2
+people to go to hard route well first of all we have to improve the UX because
+
+0:47:59.2 --> 0:48:05.6
+right now you have to run it on a like a desktop computer or laptop and it has to
+
+0:48:05.6 --> 0:48:09.7
+be running like 24 hours basically like a Bitcoin node or a lightning node maybe
+
+0:48:09.7 --> 0:48:13.7
+it's actually lightning is a really good analogy for bis because they're both
+
+0:48:13.7 --> 0:48:18.7
+built on top of bitcoin and they both use bitcoin as like this layer one thing and lightning and
+
+0:48:18.7 --> 0:48:24.9
+the bisque network both kind of like layer two and um you know instead of uh payment channels
+
+0:48:24.9 --> 0:48:29.7
+you have like trade channels which are these multi-sig escrow and uh you also have time locks
+
+0:48:29.7 --> 0:48:33.4
+and all these things so there's a lot of similarities but um i know what do you think
+
+0:48:33.4 --> 0:48:38.1
+steve like we're like how do we how do we make it because i think the mobile app is probably the
+
+0:48:38.1 --> 0:48:43.8
+coolest way so this is this is one thing that i'm really uh pushing for in the in the bisque project
+
+0:48:43.8 --> 0:48:49.5
+now is that um i figured out this architecture where we can make bisque run on an android phone
+
+0:48:50.9 --> 0:48:56.1
+um it's kind of technical details but long story short i want to be able to have a bitcoin meetup
+
+0:48:56.1 --> 0:49:00.9
+in a bar and say okay guys install this app on your phone and just be up and running on
+
+0:49:00.9 --> 0:49:06.1
+bisque like right away and i feel that's a good way to probably increase the user base by 5x or
+
+0:49:06.1 --> 0:49:12.7
+10x hopefully yeah i think yeah i definitely agree with that that uh ux is a is a huge part of it
+
+0:49:12.7 --> 0:49:18.1
+both in terms of availability and platforms but and yeah i'll let you finish then i got a question
+
+0:49:18.1 --> 0:49:24.5
+sure oh um i was i was just gonna add that also in terms of the the ux and software like i know
+
+0:49:24.5 --> 0:49:31.3
+a lot of people surprisingly a lot of people have heard about bisque and they've downloaded bisque
+
+0:49:31.3 --> 0:49:35.5
+who i've spoken to but they've never actually used it they open it and they go they're just
+
+0:49:35.5 --> 0:49:41.5
+immediately like it's a little overwhelming it's a little overwhelming and um i've seen some mock-ups
+
+0:49:41.5 --> 0:49:47.3
+from our designer for a uh an overhaul of the of the ux that like you know guides people when they
+
+0:49:47.3 --> 0:49:51.6
+open the software for the first time step by step what do i do now what's the first thing how do you
+
+0:49:51.6 --> 0:49:57.6
+create a payment account how do i make an offer and just guide them step by step um things like
+
+0:49:57.6 --> 0:50:02.8
+that i think making making the key actions more obvious well what i'm really trying to get at
+
+0:50:02.8 --> 0:50:07.0
+here is like so even if the ux does improve will it ever get to the point where it's on par with
+
+0:50:07.0 --> 0:50:11.8
+these centralized exchanges and if not how do we convince people to take the harder route right
+
+0:50:11.8 --> 0:50:14.9
+i think a lot of that's just going to be automatic like you're just going to need to
+
+0:50:15.4 --> 0:50:19.8
+you're just you're just not going to want to put up with whatever the central you don't even have
+
+0:50:19.8 --> 0:50:25.3
+an option it's your only option yeah yeah if you want to go to china right now and they have these
+
+0:50:25.3 --> 0:50:31.6
+really strict capital controls and i heard that the reason why they're um making their own
+
+0:50:31.6 --> 0:50:37.3
+cryptocurrency is so that they can basically censor bitcoin and the others force these i mean
+
+0:50:37.3 --> 0:50:40.7
+the same thing they did with the internet right they want to force people to use their government
+
+0:50:40.7 --> 0:50:46.5
+controlled cryptocurrency so that they can enforce their capital controls on this cryptocurrency as
+
+0:50:46.5 --> 0:50:52.4
+well and china just announced their uh what was it selective anonymity in their government speak
+
+0:50:52.4 --> 0:50:56.6
+yeah it's they have like a honey and stick approach where they they ban something and
+
+0:50:56.6 --> 0:51:00.1
+then they give you like right a good enough alternative they have all the
+
+0:51:00.1 --> 0:51:07.2
+Google yeah editors and stuff we chat we bow and so they give you some kind of
+
+0:51:07.2 --> 0:51:10.0
+tool that you can use and people just use it out of convenience well you get
+
+0:51:10.0 --> 0:51:16.9
+all the benefits of that centralized UX and all the totalitarianism of the the
+
+0:51:16.9 --> 0:51:22.1
+Chinese government to you know social credit score and even in the USA it like
+
+0:51:22.1 --> 0:51:26.6
+it's trending towards that here oh yeah try to rent a hotel room or car with
+
+0:51:26.6 --> 0:51:32.2
+a credit card and uh try getting a credit card without a credit score you know this it's not
+
+0:51:32.2 --> 0:51:37.4
+it's not a social credit score but you it's a slippery slope towards it's a slippery slope
+
+0:51:37.4 --> 0:51:42.0
+right it's like in in the bitcoin world this these concepts just don't exist right in the
+
+0:51:42.0 --> 0:51:48.7
+bisque world you know there you your your identity is just this string of uh letters and onion
+
+0:51:48.7 --> 0:51:54.2
+address right like if you have perfect privacy it's uh it's pretty easy to have perfect freedom
+
+0:51:54.2 --> 0:51:59.6
+because nobody knows who you are nobody knows what you're doing and they just can't uh regulate you
+
+0:51:59.6 --> 0:52:04.6
+right so we talked about some of the pain points of ux but i think one of the cool parts of bisque
+
+0:52:04.6 --> 0:52:11.8
+which i want to see go to more software in this space is that it's got tor bundled in so you
+
+0:52:11.8 --> 0:52:17.7
+you boot it up it's an actual node in the network it's connecting p2p through tor and then when you
+
+0:52:17.7 --> 0:52:23.8
+have an update that update not only gets delivered to you through tor but the previous software you
+
+0:52:23.8 --> 0:52:30.8
+installed then verifies uh the pgp signature for you since almost nobody is verifying these
+
+0:52:30.8 --> 0:52:34.7
+signatures so at least you know if you have the previous software and the previous software
+
+0:52:34.7 --> 0:52:39.6
+wasn't malicious that the next update you get is a legitimate update i think that's really
+
+0:52:39.6 --> 0:52:45.6
+fucking cool yeah bisca is written by cypherpunks for cypherpunks but we try to make the ux nice
+
+0:52:45.6 --> 0:52:50.8
+enough so that even newbies can can use it how many people are contributing right now
+
+0:52:51.8 --> 0:52:55.5
+not enough that's that's the easy answer i mean i guess you could say
+
+0:52:56.2 --> 0:53:00.6
+consistent contributors probably 15 to 20 right you might yeah there's a lot more people but
+
+0:53:00.6 --> 0:53:05.3
+just consistently about that much there's some people doing like translations or like kind of
+
+0:53:05.3 --> 0:53:10.9
+lesser roles but then the core developer team is quite small um what's the stack look like
+
+0:53:11.5 --> 0:53:19.7
+uh right now it's this uh java jvm thing we got um the original founder of the project was like a
+
+0:53:19.7 --> 0:53:26.3
+java guy so um he's not really active these days he's just probably pretty much totally out of it
+
+0:53:26.3 --> 0:53:32.3
+actually but um you know we're still maintaining the java code base and uh you know it it took
+
+0:53:32.3 --> 0:53:37.8
+bisque like five years to get to this point right bisque is not new just to get to one around for a
+
+0:53:37.8 --> 0:53:42.6
+minute yeah i mean it it launched like so it was in development since five years ago it launched
+
+0:53:42.6 --> 0:53:47.2
+three years ago and then the dow launched about seven months ago yeah april yeah eight months ago
+
+0:53:47.2 --> 0:54:01.4
+So if you figure that it took five years just to get to this V1.2 where we're just able now to do like trading in this decentralized way, even with all the pain points, like, you know, like we did a feasibility study to kind of re-implement the code.
+
+0:54:01.8 --> 0:54:10.9
+And at the end of the day, we realized, you know, we kind of, you know, it was a hard decision, but we came back and said, yeah, let's keep working with the Java app for now.
+
+0:54:10.9 --> 0:54:21.1
+I think probably when we do, like, the V2 trade protocol, which is a whole discussion in itself, you know, basically we try to get rid of the on-chain transactions entirely at that point.
+
+0:54:21.2 --> 0:54:31.8
+Well, because eventually the Bitcoin blocks will get full and we'll have to, you know, Lightning has a similar issue, right, where if you have to pay a $100 fee to open a channel to someone, then, you know.
+
+0:54:32.0 --> 0:54:34.6
+Yeah, so how are you guys preparing for this?
+
+0:54:35.5 --> 0:54:40.6
+um everybody would be bonded basically and there would be no security deposits and no on-chain
+
+0:54:40.6 --> 0:54:47.0
+multi-sig escrow that's the short summary but it's uh easier said than done yeah no so let's
+
+0:54:47.0 --> 0:54:51.3
+jump into the fee debate we actually just talked about that as well in the podcast we just recorded
+
+0:54:51.3 --> 0:54:56.7
+like are you worried do you think a fee market will develop oh it has to do i mean satoshi
+
+0:54:56.7 --> 0:55:02.8
+intentionally like uh built this into the protocol this is how the miners get compensated after the
+
+0:55:02.8 --> 0:55:09.1
+block subsidies goes down but will people pay the fees of course they will it will it happen
+
+0:55:09.1 --> 0:55:16.6
+there's a there's a lot of fun out there yeah let him fudge yeah so what gives you this confidence
+
+0:55:16.6 --> 0:55:22.6
+just because you've been around for a while the effect that you i mean when when bitmain and uh
+
+0:55:22.6 --> 0:55:27.2
+woojihan were intentionally spamming the bitcoin blockchain with their own uh high fee transactions
+
+0:55:27.2 --> 0:55:31.0
+because they were 50 of the hash rate and they were getting half of those high fees back
+
+0:55:31.6 --> 0:55:37.4
+um users were still using bitcoin and they didn't fall for the bcash foot you know they didn't fall
+
+0:55:37.4 --> 0:55:43.1
+for bcash is the real bitcoin like propaganda despite the millions of dollars of marketing
+
+0:55:43.7 --> 0:55:47.1
+backing it right like users are not dumb especially when it comes to their own money
+
+0:55:47.1 --> 0:55:54.0
+you know maybe maybe you can fool like uh half of a country's population into voting for a corrupt
+
+0:55:54.0 --> 0:55:59.6
+politician but when it comes to like fooling cypherpunks with their hard-earned uh satoshis
+
+0:55:59.6 --> 0:56:03.4
+they're not so gullible you know they're gonna they're gonna verify they're not just gonna trust
+
+0:56:03.4 --> 0:56:11.9
+whatever you say yeah no i'm the um the debate around the fee market developing in the future
+
+0:56:11.9 --> 0:56:17.4
+is intellectually masturbatory in my my opinion well it's not a debate it's a science here it's
+
+0:56:17.4 --> 0:56:22.3
+like you know we hit this like bitcoin's like this peer-reviewed science uh debating is what
+
+0:56:22.3 --> 0:56:28.4
+politicians do you know this isn't this isn't like theory it's it's already developing yeah
+
+0:56:28.4 --> 0:56:39.0
+There's another element here, too, right? Because do. Am I mistaken or every BISC transaction has an on-chain footprint, right? There's a privacy element.
+
+0:56:39.3 --> 0:56:48.4
+Exactly. So that's another big advantage of the V2 protocol, which is still highly, you know, in discussion and not even conceptually solid at this point.
+
+0:56:48.4 --> 0:56:55.7
+But, right, if you do the totally V2 off-chain trading protocol, you could just use Lightning to trade.
+
+0:56:55.9 --> 0:56:56.1
+Right.
+
+0:56:56.3 --> 0:57:02.1
+And then, you know, you would trade through the Lightning network and you would do some other fiat transaction on the side.
+
+0:57:02.3 --> 0:57:10.6
+And because you're both bonded, if there's any dispute, you can go to the refund agents or whatever that we decide to call them in the future.
+
+0:57:11.0 --> 0:57:13.0
+You know, in mediation, you would still have this.
+
+0:57:13.0 --> 0:57:18.8
+So it's evolving slowly to kind of grow with Bitcoin or to kind of scale with it.
+
+0:57:19.1 --> 0:57:24.0
+But yeah, right now every BISC trade is like four on-chain transactions, which is very inefficient and unoptimized.
+
+0:57:24.4 --> 0:57:27.1
+So, you know, we have a lot of work to do.
+
+0:57:27.3 --> 0:57:29.7
+And you can tell. You can tell it's a BISC transaction, right?
+
+0:57:29.8 --> 0:57:36.7
+Like if you get Bitcoin, that Bitcoin on-chain, you can see that it's from BISC, right?
+
+0:57:36.7 --> 0:57:37.3
+It's like a vanity.
+
+0:57:37.3 --> 0:57:47.4
+I mean, I'm sure there are some very evil blockchain analysis companies out there that have already identified the BISC signature on the blockchain and they're already indexing it.
+
+0:57:47.8 --> 0:57:56.8
+And I wouldn't be surprised if they're trying to like blacklist Bitcoins that are traded through BISC because, you know, we're somehow evil for protecting users' privacy, right?
+
+0:57:57.7 --> 0:58:00.1
+It's, yeah, we got to improve the privacy.
+
+0:58:00.1 --> 0:58:01.2
+We got to improve the security.
+
+0:58:01.4 --> 0:58:03.1
+We got to improve the on-chain.
+
+0:58:03.3 --> 0:58:05.8
+How funny is that evil for protecting privacy?
+
+0:58:06.3 --> 0:58:08.2
+That's how ass-backwards it is today, right?
+
+0:58:08.4 --> 0:58:09.3
+It really is.
+
+0:58:09.5 --> 0:58:10.4
+It really is.
+
+0:58:12.6 --> 0:58:14.0
+Let's get a little cosmic here.
+
+0:58:14.1 --> 0:58:17.2
+Like, why the fuck are people okay with not having privacy today?
+
+0:58:17.2 --> 0:58:17.3
+Right.
+
+0:58:17.3 --> 0:58:20.3
+It's like, what if KYC is the illicit activity, right?
+
+0:58:21.4 --> 0:58:21.8
+Yeah.
+
+0:58:23.1 --> 0:58:28.3
+We talk about this a lot, and it's just they make up all this propaganda
+
+0:58:28.3 --> 0:58:30.6
+about why they have to know what you're doing,
+
+0:58:31.2 --> 0:58:33.7
+why they have to invade your privacy for security.
+
+0:58:33.7 --> 0:58:46.9
+But if we can implement security on top of Bitcoin with privacy, without sacrificing your privacy, then you can keep your freedom and avoid that entire banking system, the central banking system.
+
+0:58:47.6 --> 0:58:54.1
+Yeah, and the KYC isn't even effective because you can either get leaked, stolen KYC data or you can buy it.
+
+0:58:54.3 --> 0:58:59.2
+There's like a whole market now where you could buy KYC data from like people in third world countries.
+
+0:58:59.6 --> 0:59:02.9
+I got to notice like two months ago that SoulCycle leaked my data.
+
+0:59:02.9 --> 0:59:05.7
+I've never, like, I've never even, like.
+
+0:59:06.3 --> 0:59:08.0
+Confession, you were doing SoulCycle for a while?
+
+0:59:08.2 --> 0:59:08.5
+No.
+
+0:59:08.7 --> 0:59:09.1
+God, no.
+
+0:59:09.2 --> 0:59:09.7
+I can't.
+
+0:59:09.7 --> 0:59:10.5
+I tore my ACL.
+
+0:59:10.6 --> 0:59:11.1
+I never got a fix.
+
+0:59:11.2 --> 0:59:12.5
+I can't, like, stand up on those bikes.
+
+0:59:14.2 --> 0:59:14.8
+Pay cash.
+
+0:59:15.1 --> 0:59:15.4
+Yeah.
+
+0:59:16.1 --> 0:59:18.0
+Pay cash, especially when you go to dinner with Bitcoiners.
+
+0:59:21.9 --> 0:59:27.5
+Yeah, so moving away from this, like, for a little bit here,
+
+0:59:27.7 --> 0:59:28.8
+like, Wiz, in particular,
+
+0:59:29.0 --> 0:59:30.6
+what are your thoughts on the current state of Bitcoin?
+
+0:59:30.7 --> 0:59:31.8
+Like, you've been around for a while.
+
+0:59:31.8 --> 0:59:39.3
+You've seen a lot as Bitcoin exceeded your expectations underperformed your expectations. I think in our lifetimes
+
+0:59:40.3 --> 0:59:43.2
+Bitcoin is probably the coolest thing that we could work on
+
+0:59:43.6 --> 0:59:46.4
+Honestly, like in the previous generation. It was probably like the internet
+
+0:59:46.4 --> 0:59:50.7
+Well, or maybe even the beginning of the web was the coolest thing you could work on but now
+
+0:59:51.3 --> 0:59:55.1
+The internet is basically like a hundred percent of the world almost
+
+0:59:56.2 --> 1:00:00.1
+Literally everyone has like a smartphone in their pocket connected to a high-speed network
+
+1:00:00.5 --> 1:00:04.1
+Even the third world countries are really advancing with their mobile networks.
+
+1:00:04.3 --> 1:00:06.8
+And so we now can build the next layer.
+
+1:00:07.2 --> 1:00:13.1
+And there's all these, you know, there's some apps on the Internet already that were very successful, like communications.
+
+1:00:13.5 --> 1:00:16.6
+You know, nobody writes letters through the postal system anymore to communicate.
+
+1:00:16.6 --> 1:00:18.1
+We just text each other or whatever.
+
+1:00:18.8 --> 1:00:26.2
+And, you know, Wikipedia for some kind of information exchange or some kind of cat photos on Facebook or whatever people do.
+
+1:00:26.2 --> 1:00:33.4
+But now we have money as an app and in a very secure way in a very decentralized way like the internet was designed to and so
+
+1:00:34.2 --> 1:00:39.8
+You know we can escape out of this fiat debt slavery and we can we really push the human race forward
+
+1:00:41.4 --> 1:00:42.7
+What made you this way?
+
+1:00:44.1 --> 1:00:48.0
+What uh born this way where you like I thought so what were you into it? Like what?
+
+1:00:48.4 --> 1:00:55.2
+I dropped out of school at 14 to be a network engineer at this ISP startup configuring like Cisco routers
+
+1:00:55.2 --> 1:01:00.2
+I grew up working in a data center, consulting for random people in Hawaii, where I'm from.
+
+1:01:00.4 --> 1:01:02.2
+And I moved to Japan when I was 20.
+
+1:01:02.2 --> 1:01:04.2
+And I was always the rebel.
+
+1:01:04.3 --> 1:01:09.5
+I never wanted to conform to any system or society or take a real job.
+
+1:01:09.5 --> 1:01:11.5
+I always wanted to be the freelancer or the entrepreneur.
+
+1:01:12.8 --> 1:01:18.7
+And once you get a taste of freedom, you can never go back to working for a 9-to-5 job,
+
+1:01:19.3 --> 1:01:24.4
+you know, where you get your fiat paycheck and half the money is taken for taxes and all this other stuff.
+
+1:01:25.8 --> 1:01:47.3
+Yeah, once you get a taste of freedom with Bitcoin and BISC, man, once you start trading on BISC, like, you know, you sign up for a centralized exchange, you're like, you want me to do what? ID selfie? You just delete the app. Because once you get a taste of this better system, you know, you look at the existing stuff, like, this is rubbish, who's going to use this, you know?
+
+1:01:47.7 --> 1:01:54.1
+Yeah. And so that explains why you, you're able to build your own internet service provider, you grew up working?
+
+1:01:54.7 --> 1:02:01.2
+yeah i mean i've got i've i've got gear in that data center that's like uh probably like 15 20
+
+1:02:01.2 --> 1:02:07.6
+years old i got like a whole museum of old servers in there and new stuff too um like bisque has a
+
+1:02:07.6 --> 1:02:12.8
+few um not not trusted but they have like data relay nodes where they're not they're not trusted
+
+1:02:12.8 --> 1:02:17.1
+by the network but they um they just relay encrypted and signed data without knowing what
+
+1:02:17.1 --> 1:02:22.2
+it is um there's like some seed nodes and stuff like this bitcoin has this too uh bitcoin has seed
+
+1:02:22.2 --> 1:02:28.5
+nodes. And so I run a few of those on my, uh, on my ISP, which is basically just for BISC
+
+1:02:28.5 --> 1:02:32.9
+these days. And, uh, yeah, I mean, you gotta, if you want to be censorship resistant, you
+
+1:02:32.9 --> 1:02:39.4
+can't host this kind of stuff on Google. Right. Do you see, uh, a breaking up of the ISP
+
+1:02:39.4 --> 1:02:44.8
+world at all in the future? Uh, like, I don't know. There's, there's not a huge need for
+
+1:02:44.8 --> 1:02:49.2
+that because, um, if, as long as you can run Tor, you can kind of run your own virtual
+
+1:02:49.2 --> 1:02:53.9
+isp right like you don't need to register a domain name you just create an onion address
+
+1:02:53.9 --> 1:03:00.9
+which is just a cryptographic key and um you know if your isp is uh doing surveillance on you or
+
+1:03:00.9 --> 1:03:06.7
+censorship on you well yeah just use a tor or use some kind of vpn you know which tor is basically
+
+1:03:06.7 --> 1:03:11.9
+a decentralized vpn network um we don't have to trust people so much i mean this is not a huge
+
+1:03:11.9 --> 1:03:17.9
+need to build a new layer one when you can build this virtual layer one on top of a maybe compromise
+
+1:03:17.9 --> 1:03:19.8
+slightly compromised layer one, right?
+
+1:03:19.9 --> 1:03:23.9
+It's like Tails on top of the ISP's door.
+
+1:03:25.2 --> 1:03:28.6
+Yeah, you can do all kinds of cool stuff these days, right?
+
+1:03:28.8 --> 1:03:32.3
+Like you can put Tails on the USB stick and boot it up
+
+1:03:32.3 --> 1:03:37.7
+and do your secure stuff and then go back to your probably backdoor to NSA.
+
+1:03:38.4 --> 1:03:39.0
+This thing.
+
+1:03:39.2 --> 1:03:40.8
+Yeah, this MacBook you got right here.
+
+1:03:42.4 --> 1:03:43.4
+There's nothing wrong with it.
+
+1:03:43.5 --> 1:03:47.7
+It's just, I mean, like personally, I have like a pair of devices for everything.
+
+1:03:47.7 --> 1:03:54.2
+I have, like, the iPhone, which is, you know, totally rooted by Apple, and, you know, I have some, like, Twitter.
+
+1:03:54.4 --> 1:03:55.0
+What are you talking about?
+
+1:03:55.0 --> 1:03:56.0
+They're all about privacy, man.
+
+1:03:57.3 --> 1:03:57.7
+Right.
+
+1:03:57.7 --> 1:03:59.2
+Just, like, the Apple credit card, right?
+
+1:04:00.0 --> 1:04:02.2
+Which is, what a joke.
+
+1:04:02.4 --> 1:04:04.0
+It's just another credit card, right?
+
+1:04:04.1 --> 1:04:04.7
+I mean, they.
+
+1:04:04.8 --> 1:04:09.3
+It is actually crazy seeing all these big tech companies pivot towards becoming banking services as well.
+
+1:04:09.4 --> 1:04:10.8
+Just announced checking accounts, right?
+
+1:04:10.8 --> 1:04:11.0
+Yeah.
+
+1:04:11.3 --> 1:04:11.4
+Yeah.
+
+1:04:12.5 --> 1:04:16.2
+Well, and in their defense, like, they should go further.
+
+1:04:16.2 --> 1:04:19.8
+They're able to out-compete the banks from an iterative UX process.
+
+1:04:20.1 --> 1:04:25.3
+And the banks are so beholden to regulations that they might as well go either launch, right?
+
+1:04:25.4 --> 1:04:25.9
+It's so weird.
+
+1:04:25.9 --> 1:04:31.4
+I have a bunch of friends who work at Google in Tokyo, and I was talking to them about Bitcoin stuff.
+
+1:04:31.6 --> 1:04:37.6
+And they don't understand why anyone would use Bitcoin because it's so slow and you have to wait 10 minutes for the confirmation.
+
+1:04:38.3 --> 1:04:42.1
+And I'm like, wow, you live in this corporate bubble.
+
+1:04:42.1 --> 1:04:49.6
+Like, you really don't understand that users don't want to have to trust Google with their security, privacy, and freedom.
+
+1:04:49.6 --> 1:04:57.7
+They want to, you know, be able to verify their own open source software and just run it on their own hardware and have their money secured by their own private keys.
+
+1:04:57.8 --> 1:05:04.2
+Like, once mainstream users start adopting this, they're not going to want it.
+
+1:05:04.3 --> 1:05:05.7
+You know, the UX has to catch up.
+
+1:05:06.0 --> 1:05:09.8
+But once it gets there, it's going to be like a waterfall.
+
+1:05:09.8 --> 1:05:13.5
+like everyone's just going to be like oh you're still running that centralized thing it's like
+
+1:05:13.5 --> 1:05:18.8
+it's like going to the post office right it feels like I mean another big topic on this podcast like
+
+1:05:18.8 --> 1:05:25.1
+trying to put we us the people are born in this day and age in the context of a bigger history
+
+1:05:25.1 --> 1:05:29.7
+right I think I was born in the 90s the internet was just coming up and feels like we're building
+
+1:05:29.7 --> 1:05:35.4
+out this digital infrastructure which may take five to seven decades we're already how many
+
+1:05:35.4 --> 1:05:42.3
+decades in and so do you see a point where we're basically just building uh infrastructure and a
+
+1:05:42.3 --> 1:05:48.6
+new system that will be somewhat uh on cruise control at some point in our lives and how does
+
+1:05:48.6 --> 1:05:54.8
+that change the world if so well how long did it take for the early days of the internet or the
+
+1:05:54.8 --> 1:06:00.9
+arpanet um to get to like this hundred percent where everyone has the internet in their pocket
+
+1:06:00.9 --> 1:06:06.0
+probably like a good 30 plus years for all this infrastructure to be built and you know the
+
+1:06:06.0 --> 1:06:11.4
+internet still has tons of technical debt like ipv4 addresses are you know uh totally running
+
+1:06:11.4 --> 1:06:16.2
+out of the supply and um it'll probably take another 20 30 years for everyone to make the
+
+1:06:16.2 --> 1:06:21.8
+switch to ipv6 right for example right and so there's there's all these kind of uh legacy things
+
+1:06:21.8 --> 1:06:25.9
+and it always takes a long time once something's like good enough and kind of working you know
+
+1:06:25.9 --> 1:06:30.0
+this is the problem with the banking system right is that people don't see the funny thing is you go
+
+1:06:30.0 --> 1:06:36.2
+like venezuela or zimbabwe they it's like common knowledge it's like obvious to them why you would
+
+1:06:36.2 --> 1:06:42.1
+never use the fiat currency right but uh if you go to like other countries like oh no we love our
+
+1:06:42.1 --> 1:06:47.6
+fiat currency we think it's the coolest thing ever and uh like japan is an extremely challenging
+
+1:06:47.6 --> 1:06:55.0
+market to try and uh advocate for bitcoin or bisque right because in japan the banks are so
+
+1:06:55.0 --> 1:07:00.6
+efficient like literally i can transfer money from my bank account to bitflyer like less than five
+
+1:07:00.6 --> 1:07:06.5
+minutes do a trade uh and get the bitcoin in my wallet like another five minutes later it's like
+
+1:07:06.5 --> 1:07:12.1
+you know round trip trade time like less than 10 minutes how would visc ever fix this if it's doing
+
+1:07:12.1 --> 1:07:18.3
+like an on-chain transaction or it's doing this uh thing right so until we get the beach v2 trade
+
+1:07:18.3 --> 1:07:21.4
+protocol up and running which is totally on lightning and after you know we have to build
+
+1:07:21.4 --> 1:07:25.6
+all the stuff then we have to make the app really slick and make it on the same level i mean these
+
+1:07:25.6 --> 1:07:30.6
+guys are vc funded right bis can't get vc funding to hire a whole team of developers because if we
+
+1:07:30.6 --> 1:07:35.0
+had to get vc funding we'd have to make a company and then we wouldn't be censorship resistant so
+
+1:07:35.0 --> 1:07:43.3
+we have to make all these sacrifices to just you know be able to uh not have to comply with all
+
+1:07:43.3 --> 1:07:49.4
+these evil kyc government regulations and um it'll take us a while to do it but yeah we will we will
+
+1:07:49.4 --> 1:07:55.0
+build the infrastructure that will power the next generation of basically how the world runs
+
+1:07:55.0 --> 1:08:00.0
+the internet was this founding layer and next it's going to be bitcoin then lightning and
+
+1:08:00.0 --> 1:08:06.2
+maybe basically even be like layer three by then right um if bisque runs on top of lightning
+
+1:08:06.2 --> 1:08:12.6
+instead of layer one bitcoin you know it's just building up the stack yeah yeah i envision like
+
+1:08:12.6 --> 1:08:18.2
+a total future where where everyone's running like either raspberry pi or even just an iphone
+
+1:08:18.2 --> 1:08:23.5
+or some Android phone where they have a Bitcoin full node, a Lightning full node, a BISC full
+
+1:08:23.5 --> 1:08:27.9
+node, and a BTC pay server so they can do merchant processing. Maybe like a few other apps like a
+
+1:08:27.9 --> 1:08:32.4
+Block Explorer, Mempool, Visualizer. Like these would all just be apps on a phone, right? And it
+
+1:08:32.4 --> 1:08:36.6
+would be so simple to just, oh yeah, install these 10 apps and you have financial self-sovereignty.
+
+1:08:36.8 --> 1:08:40.9
+You don't need any banks. You don't need any government ID. You don't need to pay taxes. You
+
+1:08:40.9 --> 1:08:45.9
+don't need to do any of this legacy stuff. You know, it's like going to the post office and
+
+1:08:45.9 --> 1:08:49.8
+putting a stamp on a letter just to communicate with someone you have to pay like 50 cents per
+
+1:08:49.8 --> 1:08:54.2
+message it's kind of it's kind of hilarious now but that is literally how the world ran for
+
+1:08:54.2 --> 1:09:00.5
+hundreds of years right thousands of years even i don't know yeah yeah sounds like a dream do you
+
+1:09:00.5 --> 1:09:07.0
+think we'll we'll benefit from uh this vision scene out to fruition or do you think uh that'll
+
+1:09:07.0 --> 1:09:12.4
+be a generation or two after us i don't know we always think engineers always think we can build
+
+1:09:12.4 --> 1:09:17.0
+it in like probably one third of the time it actually takes right you know um and i think
+
+1:09:17.0 --> 1:09:21.9
+that's why like a lot of bitcoin early adopters were like over bullish even me with my own like
+
+1:09:21.9 --> 1:09:27.0
+bitcoin mining business i was like way you know a way too over leveraged on the miners or something
+
+1:09:27.0 --> 1:09:33.2
+like this and uh you know but eventually um we learn we make them we make the hard mistakes we
+
+1:09:33.2 --> 1:09:37.7
+learn the lessons the hard way and then we keep at it you know cypherpunks don't really give up
+
+1:09:37.7 --> 1:09:41.8
+they just kind of keep writing this code i mean how long did it take this like five years to get
+
+1:09:41.8 --> 1:09:46.9
+to this point it's going to take another five years to get to the next milestone of everyone
+
+1:09:46.9 --> 1:09:50.6
+has bisque in their pocket or something i don't know right yeah i mean how long has bitcoin been
+
+1:09:50.6 --> 1:09:56.2
+around about 11 years now almost and uh still like what one maybe maybe there's some more
+
+1:09:56.2 --> 1:10:01.3
+common apps like cash app or something now that has more bitcoin stuff but it's like very slowly
+
+1:10:01.3 --> 1:10:07.2
+getting into like this mainstream disclaimer cash is a sponsor of the podcast that's a joke we do
+
+1:10:08.2 --> 1:10:09.7
+They are a sponsor of the podcast.
+
+1:10:10.7 --> 1:10:13.8
+I tried to use the app, but I guess you need a government ID to use it,
+
+1:10:13.8 --> 1:10:14.4
+so I couldn't use it.
+
+1:10:14.8 --> 1:10:15.5
+And it's U.S. only.
+
+1:10:15.5 --> 1:10:16.8
+Wait, so you don't have a government ID?
+
+1:10:16.9 --> 1:10:17.8
+Well, not from the U.S.
+
+1:10:17.9 --> 1:10:19.0
+Yeah, it's U.S. only.
+
+1:10:19.6 --> 1:10:22.4
+You need a driver's license, and I don't have a driver's license here.
+
+1:10:22.6 --> 1:10:27.6
+But both Cash App and Bisc play important roles in mainstream adoption
+
+1:10:27.6 --> 1:10:30.2
+in completely opposite ways, right?
+
+1:10:30.3 --> 1:10:33.8
+Like the idea that you could have the number one finance app
+
+1:10:33.8 --> 1:10:39.8
+on the app store accepting bitcoin and allowing you to buy bitcoin and allowing you to spend
+
+1:10:39.8 --> 1:10:47.5
+bitcoin with their like credit card debit card you know processing uh is a game changer and
+
+1:10:47.5 --> 1:10:56.5
+then being able to trade without any permission or without any uh kyc is an absolute game changer
+
+1:10:56.5 --> 1:11:02.6
+on the other end right yeah yeah attacking it from both angles but as the conversation of this
+
+1:11:02.6 --> 1:11:10.8
+episode has been uh around like how like obviously ideally the non-custodial non-kyc aml solutions
+
+1:11:10.8 --> 1:11:16.6
+are probably best for the individual um it's how do we how do we make that more popular and there's
+
+1:11:16.6 --> 1:11:21.9
+trade-offs right i mean you can trade some of your security privacy and freedom for convenience and
+
+1:11:21.9 --> 1:11:25.8
+currently the whole world does this when they use a credit card or when they use a bank account
+
+1:11:27.0 --> 1:11:32.7
+they're you know it's like a common uh thing that bitcoiners will tweet on twitter they'll say yeah
+
+1:11:32.7 --> 1:11:36.0
+when you put money in the bank it's not your money anymore you're just a creditor of the bank
+
+1:11:36.0 --> 1:11:42.3
+and it's true you're just trading all of your uh basically individual rights for this yeah a little
+
+1:11:42.3 --> 1:11:46.4
+bit of convenience but i'm confident well i like that convenience but i'm also confident in the
+
+1:11:46.4 --> 1:11:50.9
+ability to sort of hide your trail off the app right are you confident in that ability or
+
+1:11:50.9 --> 1:11:58.1
+Or how would you recommend people using these centralized systems act after they move their Bitcoin from them?
+
+1:11:58.3 --> 1:11:59.3
+Or does it even matter?
+
+1:11:59.7 --> 1:12:08.8
+I mean, like I use this, I found one app where I can charge like a prepaid Visa card anonymously without KYC, but using Bitcoin.
+
+1:12:10.1 --> 1:12:14.2
+And eventually it like hits some limit and then you have to delete it and then reinstall the app and make a new one.
+
+1:12:14.9 --> 1:12:18.0
+But because it's anonymous, you can just make infinite number of them, right?
+
+1:12:18.3 --> 1:12:19.8
+So that's kind of like a loophole I found.
+
+1:12:20.9 --> 1:12:25.0
+um like in japan there's just another loophole i found where you can actually do anonymous bank
+
+1:12:25.0 --> 1:12:30.0
+transfers in japan up to a hundred thousand yen which is like a thousand dollars and um you can
+
+1:12:30.0 --> 1:12:34.4
+do an infinite amount of those obviously so um this is this is one thing i want to bake into
+
+1:12:34.4 --> 1:12:39.3
+bisque is where um i actually we added the japan bank transfer payment method into bisque but i
+
+1:12:39.3 --> 1:12:45.5
+want to add this like uh you know anonymous bank transfer so you would know the bank info of the
+
+1:12:45.5 --> 1:12:50.2
+maker but you wouldn't know the who's buying it from you right because you would just get this
+
+1:12:50.2 --> 1:12:55.0
+money deposited in your account and they would put the bisque trade ideas their name and then
+
+1:12:55.0 --> 1:12:58.8
+they and you would send bitcoin to their address and you would have no idea who you transacted
+
+1:12:58.8 --> 1:13:07.5
+with right so there'd be a bunch of 999 yen pretty much yeah pretty much yeah um damn man
+
+1:13:07.5 --> 1:13:12.0
+what um what else do we got here it's been fascinating conversation thank you for all
+
+1:13:12.0 --> 1:13:16.3
+you've done for bitcoin over the i haven't said thank you yet and the space over the years so i
+
+1:13:16.3 --> 1:13:26.3
+guess let's talk about the the altcoins since like so do you think um any of them have merit
+
+1:13:26.3 --> 1:13:30.0
+like i'm going to talk about ethereum in particular ethereum going to eth 2.0 like people seem very
+
+1:13:30.0 --> 1:13:37.0
+bullish on it i've been talking to people more recently who are looking at the uh the specs of
+
+1:13:37.0 --> 1:13:43.0
+what it's going to take to run a fully validating node on eth 2.0 and validating the shards across
+
+1:13:43.0 --> 1:13:46.4
+each other. If you're really like an exchange or something, you're probably going to have to run
+
+1:13:47.0 --> 1:13:51.8
+five or six nodes to validate the shards across each other. And some people are crunching the
+
+1:13:51.8 --> 1:14:01.9
+numbers saying the node cost may be upwards of like $10,000 to $20,000 a month. And if that's
+
+1:14:01.9 --> 1:14:06.1
+the case... It's just security theater, right? I mean, at the end of the day, if you want
+
+1:14:06.1 --> 1:14:11.0
+censorship resistance, it has to be decentralized. And to be decentralized, you have to have very
+
+1:14:11.0 --> 1:14:16.8
+small blocks and very you can't charge ten thousand dollars a month to run a full node so
+
+1:14:17.5 --> 1:14:23.9
+i don't know i mean why are they doing this you know why what is the real goal here is it to
+
+1:14:24.6 --> 1:14:29.9
+help corporations do blockchain stuff they don't really need a blockchain for a lot of this stuff
+
+1:14:29.9 --> 1:14:34.2
+right it's just they could use a centralized database like they've been using for years and
+
+1:14:34.2 --> 1:14:39.2
+years. It's just a lot of it I feel is not really justified.
+
+1:14:39.5 --> 1:14:42.3
+It's, it's like this Rube Goldberg machine, right? You
+
+1:14:42.3 --> 1:14:45.7
+make this highly complicated blockchain, but for what you
+
+1:14:45.7 --> 1:14:47.6
+don't really gain any like, look, look at the, you know, the
+
+1:14:47.6 --> 1:14:50.8
+DAO bailout was a good example, right? If it was really
+
+1:14:50.8 --> 1:14:53.2
+decentralized, then you wouldn't have been able to bail out the
+
+1:14:53.2 --> 1:14:53.5
+DAO.
+
+1:14:55.0 --> 1:14:56.0
+Yeah, and but
+
+1:14:56.7 --> 1:15:01.6
+It persists today and then that shocked me and that's what like I was interested in theory I'm a little bit up
+
+1:15:01.6 --> 1:15:06.9
+I thought a theorem is is kind of dying now. I mean, what's the price is pumping, right?
+
+1:15:07.4 --> 1:15:09.1
+according to Udi Tron is
+
+1:15:09.1 --> 1:15:14.8
+I mean apparently a tether on a theorem is a big use case now
+
+1:15:14.8 --> 1:15:22.0
+I think there's there's a metaphor here or an analogy. I don't know the difference between those two but uh between
+
+1:15:23.1 --> 1:15:25.4
+like bisque and all these so-called
+
+1:15:25.4 --> 1:15:31.2
+uh decentralized exchanges that literally just slap the word decentralized in front of it and
+
+1:15:31.2 --> 1:15:35.4
+they just say like oh we're a decentralized exchange but it's just a marketing term to them
+
+1:15:35.4 --> 1:15:40.4
+well it's like it's like an atomic swap right it's very it's like trivially easy to swap two
+
+1:15:40.4 --> 1:15:45.5
+tokens on the same blockchain you just have a smart contract that does this right so is that
+
+1:15:45.5 --> 1:15:49.6
+an exchange or is that more of a swap right but i'm just saying like they're not even they have
+
+1:15:49.6 --> 1:15:53.7
+centralized market makers they have centralized this or that they're not actually trying to
+
+1:15:53.7 --> 1:15:59.7
+prioritize censorship resistance, they're taking VC funding, they have a, you know, like a board
+
+1:15:59.7 --> 1:16:05.2
+that's like managing the token and all this stuff, but they just slap it on for marketing. There's
+
+1:16:05.2 --> 1:16:10.3
+no actual drive there to prioritize censorship resistance, right? And that's what we see with
+
+1:16:10.3 --> 1:16:15.7
+Bitcoin is, is the value prop is the censorship resistance. It's the immutability, right? So if
+
+1:16:15.7 --> 1:16:20.4
+you don't prioritize that, like you lose it. And it's, yeah, it's about long-term priorities.
+
+1:16:20.4 --> 1:16:26.7
+yeah um Steve haven't heard from you in a bit man what what drove you to this space dude
+
+1:16:28.1 --> 1:16:31.9
+um so I actually have a background that's probably the polar opposite of whiz
+
+1:16:31.9 --> 1:16:37.3
+I kind of in terms of the early days like through school and my first jobs I was uh
+
+1:16:38.7 --> 1:16:41.6
+always on the traditional path of like do well in school and get a good job
+
+1:16:41.6 --> 1:16:46.1
+and I got out got my first job and like within the first month or two I was like
+
+1:16:46.6 --> 1:16:50.3
+this is it and like I started learning like I had so much free time at work
+
+1:16:50.3 --> 1:16:55.1
+just bored not doing anything that I started to look at some of the more fringe financial sites
+
+1:16:55.1 --> 1:17:00.3
+and discovered Mises.org and Zero Hedge and all these places and it was just like a storm like
+
+1:17:00.3 --> 1:17:05.5
+what is going on nothing is the way I thought it was and so that's what eventually led me to
+
+1:17:05.5 --> 1:17:11.4
+Bitcoin and uh this whole space and questioning everything I had a very similar path I was
+
+1:17:11.4 --> 1:17:15.5
+sitting yeah I mean I love the people I work with and it was a great experience working for
+
+1:17:15.5 --> 1:17:19.3
+the fun that I did but I was sitting there I was like again bored most of the day like reading
+
+1:17:19.3 --> 1:17:24.1
+about bitcoin and then having to dress up in khakis and a button up and sit there for eight
+
+1:17:24.1 --> 1:17:29.2
+hours straight it's like i physically like had an aversion to it i had to actually quit on my
+
+1:17:29.2 --> 1:17:37.9
+birthday because nobody said happy birthday to me um no but it's crazy and it's crazy that
+
+1:17:38.5 --> 1:17:43.8
+it always surprised me i've done 115 episodes of the show tales from the crypt we hear people's
+
+1:17:43.8 --> 1:17:49.7
+tails it's crazy how many people have very similar tails and it seems that this is almost common
+
+1:17:49.7 --> 1:17:57.3
+sense especially if you have a an understanding of how the system works and it's um it's something
+
+1:17:57.3 --> 1:18:01.7
+that makes me more confident bitcoin moving to the future and i wish we could just make more
+
+1:18:01.7 --> 1:18:06.6
+people realize this quicker right so that's why we do this that's actually like one of the biggest
+
+1:18:06.6 --> 1:18:12.5
+fears and uh greg maxwell said this recently like the biggest threat to bitcoin is that nobody will
+
+1:18:12.5 --> 1:18:19.0
+understand why censorship resistance is valuable and uh that pretty much sums it up right like any
+
+1:18:19.0 --> 1:18:23.4
+of the ethereum versus ethereum classic debate really prove this to be true is that most people
+
+1:18:23.4 --> 1:18:28.8
+have no clue um why bitcoin is valuable in fact if i if i just tweet it out right now like why
+
+1:18:28.8 --> 1:18:33.9
+is bitcoin valuable you probably see some really wild answers um you know you really have to study
+
+1:18:33.9 --> 1:18:38.6
+like uh siphoning's doing this course right now like the principles of economics and he's talking
+
+1:18:38.6 --> 1:18:43.7
+about like the hardness of money and all these things and it's like once you start studying
+
+1:18:43.7 --> 1:18:50.2
+money you're like oh my god this is so obviously like fucked up yeah like why would anyone do this
+
+1:18:50.2 --> 1:18:56.3
+fiat money system right it's just horrible and then you learn that gold was the hardest money
+
+1:18:56.8 --> 1:19:01.7
+for thousands of years for all these very logical reasons and once you understand that reasoning
+
+1:19:01.7 --> 1:19:06.2
+then you'll see why bitcoin is going to be even better and why everyone will eventually move back
+
+1:19:06.2 --> 1:19:11.1
+to it right and yeah you just you just got to study a tiny little bit and then you're you're
+
+1:19:11.1 --> 1:19:15.8
+red-pilled you're woke right how do we get stop people from being apathetic that's my biggest
+
+1:19:15.8 --> 1:19:21.8
+fear too is apathy and again we've talked about this with they'll be forced to not be apathetic
+
+1:19:21.8 --> 1:19:27.1
+um here in america in particular because again another driving theme is like i had a boss when
+
+1:19:27.1 --> 1:19:31.0
+i was working at that fun i was again i love the people i work with dimitri he was born and raised
+
+1:19:31.0 --> 1:19:37.5
+in the USSR, immigrated to the US in the 90s, and he was the one who really, like, spooked
+
+1:19:37.5 --> 1:19:37.7
+me.
+
+1:19:37.8 --> 1:19:43.1
+He was like, Marty, ever since, like, the Patriot Act, this is slowly turning into what I ran
+
+1:19:43.1 --> 1:19:49.6
+away from, like, in the 90s, and it's frogs boiling in water, but people are just used
+
+1:19:49.6 --> 1:19:56.0
+to convenience and the culture in America right now is, like, drinking MuSig about doing
+
+1:19:56.0 --> 1:19:56.8
+drugs and shit like that.
+
+1:19:56.8 --> 1:19:58.7
+It doesn't seem like we have, like, long-term goals to build.
+
+1:19:58.8 --> 1:19:59.9
+There's no space race right now.
+
+1:19:59.9 --> 1:20:06.8
+That's why I'm into Bitcoin because I think Bitcoin is like analogous to like a space race, something bigger than the individuals involved.
+
+1:20:07.3 --> 1:20:16.6
+I think the doomsday scenarios are certainly there for like the big like socialist, communist kinds of things that people have run away from in the past.
+
+1:20:16.7 --> 1:20:23.0
+But I think in this country, some of the motivators might be on a smaller scale.
+
+1:20:23.3 --> 1:20:27.6
+So I remember like a few months ago, I came across this guy who produced comic books.
+
+1:20:28.1 --> 1:20:30.6
+And for some dumb reason, he was kicked off PayPal.
+
+1:20:30.8 --> 1:20:35.3
+And he had nowhere else he could, no other way to accept money for his comic books.
+
+1:20:35.3 --> 1:20:36.2
+And he was like, oh, I found Bitcoin.
+
+1:20:36.2 --> 1:20:39.1
+And it was like the perfect thing because nobody can kick me off of that.
+
+1:20:39.7 --> 1:20:41.5
+And I've seen a couple other cases like that.
+
+1:20:41.5 --> 1:20:45.1
+And I think a few more of those happen at scale.
+
+1:20:45.4 --> 1:20:47.8
+I mean, these companies are known to be kind of unpredictable.
+
+1:20:48.1 --> 1:20:49.0
+Just happened to Pornhub.
+
+1:20:49.8 --> 1:20:50.1
+Yeah.
+
+1:20:52.4 --> 1:20:52.8
+Yeah.
+
+1:20:53.0 --> 1:20:56.4
+I mean, that could certainly be a way, a motivator.
+
+1:20:56.8 --> 1:20:57.0
+Yeah.
+
+1:20:57.7 --> 1:21:03.5
+No, it's it's just it's almost like the people in control of the incumbent system are sowing its own demise
+
+1:21:03.5 --> 1:21:07.1
+Right, they're pushing people to the edge to a point. You know, like gun sales
+
+1:21:07.1 --> 1:21:11.2
+I think like Bank of America or Citigroup one of those people announced that they were not going to allow
+
+1:21:12.6 --> 1:21:17.5
+Those vendors to use their products. Yeah, and legal weed has this issue
+
+1:21:17.5 --> 1:21:19.7
+Yeah, we see it all over the place. Exactly
+
+1:21:20.4 --> 1:21:26.1
+People get burned and then they learn and but it's very much a social movement and people have to be vigilant and
+
+1:21:26.7 --> 1:21:29.1
+active and contribute and yeah
+
+1:21:29.1 --> 1:21:36.7
+Yeah, you don't realize that you're a slave to the system until the system cuts you out and you have no other
+
+1:21:36.7 --> 1:21:42.8
+Choice but Bitcoin and imagine just 11 years ago. You did not even have Bitcoin as a choice
+
+1:21:42.8 --> 1:21:46.0
+You were just in this total Terry and banking system
+
+1:21:47.2 --> 1:21:51.5
+It's a real it's a real eye-opener when you see it like that. Yeah, yeah
+
+1:21:52.3 --> 1:21:53.2
+It's um
+
+1:21:53.2 --> 1:21:57.8
+again I'm excited to be on the front lines with you gentlemen is there anything uh I don't want
+
+1:21:57.8 --> 1:22:01.4
+to force anything like is there anything else you guys want to touch on in particular Matt
+
+1:22:03.1 --> 1:22:07.9
+I was actually kind of a little bit random but I had this in my back of my head uh
+
+1:22:09.0 --> 1:22:14.2
+how does like if there's a new market how does that get decided on bisque like if you
+
+1:22:14.7 --> 1:22:21.1
+if you want to add like a new fiat pair or something like that like how does that proposal
+
+1:22:21.1 --> 1:22:26.4
+work does that go to the dow does it get voted on or yeah that's a good question um we get a lot of
+
+1:22:26.9 --> 1:22:32.8
+ico scams that want to add their token to bisque and bisque has like a no ico policy and a no bcash
+
+1:22:32.8 --> 1:22:39.2
+policy so basically no scams and um you know because it's actually like it would make bisque
+
+1:22:39.2 --> 1:22:44.0
+look really bad if some scammers were selling their tokens on bisque and then they you know
+
+1:22:44.0 --> 1:22:50.4
+the regulators are saying oh bisque is enabling these people to lose money right um yeah so how
+
+1:22:50.4 --> 1:22:50.9
+How does that work?
+
+1:22:51.0 --> 1:22:52.1
+How does that process work?
+
+1:22:52.3 --> 1:22:52.9
+Who's deciding?
+
+1:22:53.5 --> 1:22:53.7
+Yeah.
+
+1:22:53.8 --> 1:22:59.1
+I mean, people make a pull request on GitHub to add their either asset or payment method.
+
+1:23:00.0 --> 1:23:03.5
+Assets are a lot easier to add than payment methods.
+
+1:23:03.6 --> 1:23:06.2
+Payment methods, you usually have to do quite a bit of work.
+
+1:23:06.3 --> 1:23:12.4
+You have to make like the UI where you can, you know, but assets, I mean, how many assets
+
+1:23:12.4 --> 1:23:13.6
+get added every month?
+
+1:23:13.8 --> 1:23:14.2
+Would you say?
+
+1:23:14.4 --> 1:23:17.7
+Probably like at least three or four with each new release.
+
+1:23:17.7 --> 1:23:22.3
+So that aspect is a little, that approval process is still a little bit centralized, no?
+
+1:23:23.1 --> 1:23:31.9
+No, I mean, the communities, yeah, the maintainers kind of, we have like a policy that the dow um you know DAO, you know, voted on some at some time in the past.
+
+1:23:32.1 --> 1:23:34.1
+And then the maintainers just kind of enforce that policy.
+
+1:23:34.7 --> 1:23:34.9
+Got it.
+
+1:23:35.1 --> 1:23:40.5
+So, yeah, so the adding an asset is pretty much up to the maintainers and then removing an asset would be where the DAO would come in.
+
+1:23:40.7 --> 1:23:40.8
+True.
+
+1:23:40.8 --> 1:23:51.2
+So, if for some reason, some asset that was really controversial or became really controversial, then you could put up a request to remove an asset in the DAO as a proposal.
+
+1:23:52.0 --> 1:23:52.1
+Fair.
+
+1:23:52.6 --> 1:23:54.0
+Why no Bcash in particular?
+
+1:23:54.7 --> 1:23:55.6
+Because it's a scam.
+
+1:23:56.3 --> 1:23:59.4
+There were some legal concerns, too.
+
+1:23:59.6 --> 1:24:06.1
+Because I think sometime about a year ago, there were some exchanges being sued for, I don't know the exact reasons.
+
+1:24:06.7 --> 1:24:10.1
+So, there was some concern that BISC would attract the wrong kind of attention.
+
+1:24:10.4 --> 1:24:10.6
+Yeah.
+
+1:24:10.8 --> 1:24:12.5
+That was the origin of it, but of course.
+
+1:24:12.9 --> 1:24:19.5
+No, I mean, they were marketing Bitcoin Cash as the real Bitcoin, which is an obvious lie, and it's a scam.
+
+1:24:19.8 --> 1:24:20.0
+Yeah.
+
+1:24:20.7 --> 1:24:22.1
+That's actually why we're on this topic.
+
+1:24:22.2 --> 1:24:28.7
+What do you think happens once Bitcoin Cash and Bitcoin SV, I guess, too, hit their halving?
+
+1:24:30.9 --> 1:24:33.0
+They're, what, 5,000 blocks ahead of Bitcoin?
+
+1:24:33.4 --> 1:24:35.5
+Would that be the end of these chains, you think, of halving?
+
+1:24:36.5 --> 1:24:37.1
+I don't know.
+
+1:24:37.1 --> 1:24:43.3
+there's uh you know there's some coins that have been around for a long time um you know the well
+
+1:24:43.3 --> 1:24:49.6
+the nature of shot 256 mining too right like when those miners still i mean yeah they could get 51
+
+1:24:49.6 --> 1:24:54.5
+percent attacked any day now it's weird it hasn't happened yet right i've been surprised i want more
+
+1:24:54.5 --> 1:25:01.3
+chain attacks well you know yeah it's interesting right because there was all this bcash like um
+
+1:25:01.3 --> 1:25:06.2
+conspiracy theories that blockstream was trying to kill bcash and now they could literally do it
+
+1:25:06.2 --> 1:25:12.5
+like whenever they wanted but blockstream has like such a great reputation like as you know
+
+1:25:12.5 --> 1:25:17.3
+like why would they even want to burn their own reputation just to destroy this scam coin that's
+
+1:25:17.3 --> 1:25:22.7
+just going to die out on its own natural course right let's makes no sense and um you know they
+
+1:25:22.7 --> 1:25:26.0
+have a lot of they have like big pockets right they have a big budget supporting it they have
+
+1:25:26.0 --> 1:25:32.4
+market maker bots to do this they have like a huge marketing team all kinds of sponsored content on
+
+1:25:32.4 --> 1:25:39.2
+You know be cash. Yeah. Yeah, I mean it's just and it's a liquid so it's easy to try and prop up the
+
+1:25:39.2 --> 1:25:46.2
+Forced hard forks in right. I have no idea. It's all too much be cash conversation. Yeah, pretty much
+
+1:25:47.5 --> 1:25:51.1
+Who cares? I was just really surprised because I was I remember when it was
+
+1:25:52.1 --> 1:25:58.3
+The game theory of Bitcoin mining and running a node and stuff is like one of my favorite aspects of Bitcoin
+
+1:25:58.3 --> 1:26:04.0
+um i get really excited just thinking about it and running through scenarios and i just
+
+1:26:04.8 --> 1:26:12.6
+i was completely wrong about um i thought bitcoin cash and sv would have gotten attacked
+
+1:26:12.6 --> 1:26:20.0
+way long ago and i'm short it and then attack it and make some huge profits and i'm sure there are
+
+1:26:20.0 --> 1:26:25.3
+some uh you know crypto anarchists out there that that will eventually do it one day yeah because
+
+1:26:25.3 --> 1:26:30.9
+asics are getting more and more powerful every day you know people are building uh huge mining farms
+
+1:26:30.9 --> 1:26:38.1
+every day it's it's only a matter of time yeah do you monocoin in japan got a block withholding
+
+1:26:38.1 --> 1:26:43.9
+attack and a few other like minor like small chains um had these like block withholding attacks
+
+1:26:44.7 --> 1:26:50.6
+which is actually very easy to do you don't need 51 you only need like 10 and then you can try it
+
+1:26:50.6 --> 1:26:56.3
+in secret and you just try it like 10 times and your 10% of hash power will just by pure luck
+
+1:26:57.5 --> 1:27:02.1
+solve like 50% of the blocks in this short time and you can do a block withholding attack on an
+
+1:27:02.1 --> 1:27:07.4
+exchange and basically rip off the exchange. So, you know, the only real defense against that is
+
+1:27:07.4 --> 1:27:11.9
+just increasing the number of confirmations, but at some point they're going to realize like there's
+
+1:27:11.9 --> 1:27:18.5
+no number of confirmations that would make these cryptocurrencies secure, right? You can't really
+
+1:27:18.5 --> 1:27:23.1
+have more than one with the same mining algorithm, ASIC, out there.
+
+1:27:23.2 --> 1:27:25.2
+It's funny how many times you have to learn this lesson, right?
+
+1:27:25.3 --> 1:27:28.6
+Because Namecoin was probably the first to learn this lesson, right?
+
+1:27:28.7 --> 1:27:29.0
+That's true.
+
+1:27:29.0 --> 1:27:29.7
+Ryan Shea and...
+
+1:27:30.2 --> 1:27:30.5
+Feathercoin.
+
+1:27:31.1 --> 1:27:31.2
+Yeah.
+
+1:27:31.5 --> 1:27:34.3
+Wasn't like AuroraCoin, too, got like forked into a building?
+
+1:27:34.4 --> 1:27:36.8
+There was like five hard forks all at the same time or something like that?
+
+1:27:37.4 --> 1:27:37.7
+Yeah.
+
+1:27:38.2 --> 1:27:38.3
+Yeah.
+
+1:27:38.7 --> 1:27:39.4
+No, it's...
+
+1:27:40.4 --> 1:27:41.1
+That's actually...
+
+1:27:41.1 --> 1:27:44.9
+That was actually one of the first Bitcoin events I went to was here in the city to hear
+
+1:27:44.9 --> 1:27:50.3
+ryan shea present on why namecoin didn't work out in the end because they were sharing shot 256
+
+1:27:51.1 --> 1:27:55.6
+um essentially and like but that was a real shame because satoshi was like really behind namecoin
+
+1:27:56.2 --> 1:28:01.9
+yeah because it was like i was trying to do dns or something no right just he didn't want to have
+
+1:28:01.9 --> 1:28:07.2
+all the uh the domain like the namespace mixed in with the money right because because that's
+
+1:28:07.2 --> 1:28:12.4
+the end of the day like you can only have like one um hard money which is obviously bitcoin right
+
+1:28:12.4 --> 1:28:20.1
+Right. So all these other like Litecoin or Bcash or all these just basically copycats that copy Bitcoin and tweak a few things and say we're better.
+
+1:28:20.9 --> 1:28:22.8
+That's not really how hard money works. Right.
+
+1:28:23.9 --> 1:28:27.0
+It's about the hardness of the money and the underlying economic things.
+
+1:28:27.1 --> 1:28:34.0
+And then you have the security of it, which we're talking about now is like you're going to put all your life savings in Bcash or in risk of 51 percent attack.
+
+1:28:34.1 --> 1:28:38.6
+Or are you going to put it in Bitcoin where, you know, it's like very safe that it's going to hold its value over time.
+
+1:28:38.6 --> 1:28:42.7
+And all these offshoots that pitch themselves based off of technical details
+
+1:28:42.7 --> 1:28:47.3
+really uh under or uh undervalue the social aspect of it,
+
+1:28:47.3 --> 1:28:51.7
+all the social layer of Bitcoiners running the network and stuff like that.
+
+1:28:51.8 --> 1:28:54.1
+Yeah, marketing works, you know,
+
+1:28:54.5 --> 1:28:58.4
+like uninformed masses will go to the shitcoin casinos
+
+1:28:58.4 --> 1:29:04.0
+and they'll FOMO and they'll gamble and they will, you know,
+
+1:29:04.4 --> 1:29:05.1
+they'll learn the hardware.
+
+1:29:05.6 --> 1:29:06.8
+Gotta touch the stove.
+
+1:29:07.3 --> 1:29:10.2
+is this a lesson that's gonna happen into perpetuity or do you see like shit
+
+1:29:10.2 --> 1:29:17.5
+coinery fading out I don't know it it became easier and easier every iteration
+
+1:29:17.5 --> 1:29:21.6
+of shit coins remember in the beginning there was like you had to actually copy
+
+1:29:21.6 --> 1:29:27.4
+Bitcoin and rename it and do mining you actually had to make like some proof of
+
+1:29:27.4 --> 1:29:31.4
+work algorithm and then you had like feather coin that was like the first
+
+1:29:31.4 --> 1:29:37.7
+iteration of altcoins right right multi-script mining stuff like oh yeah there's like 10
+
+1:29:37.7 --> 1:29:41.4
+different algorithms in one and all these things and then those all that i mean there's even stuff
+
+1:29:41.4 --> 1:29:49.1
+like hawaii coin and like stuff you'd never zeta coin yeah and then became like the ethereum erc20
+
+1:29:49.1 --> 1:29:53.3
+tokens was i think like the next big wave right so it became like much easier you could literally
+
+1:29:53.3 --> 1:29:56.1
+just click a button and deploy a smart contract
+
+1:29:56.6 --> 1:30:01.6
+uh and and do it and now maybe the next wave will be like bitcoin side chains or something like this
+
+1:30:01.6 --> 1:30:06.6
+where you have some kind of uh virtual assets they're probably not going to go after the the
+
+1:30:06.6 --> 1:30:11.6
+hard money argument because by that time it'll probably be more obvious to the uninformed
+
+1:30:11.6 --> 1:30:16.4
+masses that bitcoin is the hard money they'll probably try and do some other like what ethereum
+
+1:30:16.4 --> 1:30:19.8
+is trying to do now where they're trying to move away i don't know is it money or is it not they
+
+1:30:19.8 --> 1:30:26.3
+i don't know what they're going to market it as seem conflicted yeah i mean at some point they
+
+1:30:26.3 --> 1:30:31.2
+have to admit unstoppable applications world computer yeah torn complete it'll run on a
+
+1:30:31.2 --> 1:30:38.7
+raspberry pi right i think like that was one of the big things about the 2017 altcoin pump was that
+
+1:30:38.7 --> 1:30:44.5
+was the flippening narrative right so i feel like that flippening narrative will subside like people
+
+1:30:44.5 --> 1:30:50.8
+won't believe that that you could replace bitcoin but they'll still obviously be shit coins going
+
+1:30:50.8 --> 1:30:56.2
+around and people trading them and being greedy and gambling on it it's like one of the the primary use cases of bitcoin whether you're primary
+
+1:30:56.2 --> 1:30:59.0
+or a use case is a Bitcoin, whether you like it or not.
+
+1:30:59.2 --> 1:31:00.6
+Yeah, everyone's a scammer.
+
+1:31:00.8 --> 1:31:01.4
+Beware, freaks.
+
+1:31:03.2 --> 1:31:06.5
+Did you ever, were i mean bisque is a I mean, BISC is a big trading platform.
+
+1:31:06.6 --> 1:31:09.5
+Do you guys, like, trade personally, markets, or no?
+
+1:31:11.3 --> 1:31:12.0
+I don't know.
+
+1:31:12.2 --> 1:31:13.0
+I don't know.
+
+1:31:13.2 --> 1:31:13.8
+Well, I don't know.
+
+1:31:13.9 --> 1:31:16.0
+I mean, this is a privacy-oriented platform.
+
+1:31:16.5 --> 1:31:16.8
+That's true.
+
+1:31:16.8 --> 1:31:17.8
+Ah, that's true.
+
+1:31:18.0 --> 1:31:18.8
+See, nobody knows.
+
+1:31:19.6 --> 1:31:20.5
+That's the whole point.
+
+1:31:20.9 --> 1:31:24.9
+But if you ask CZ at Binance, he could tell you your whole trading history.
+
+1:31:25.1 --> 1:31:25.4
+Yeah.
+
+1:31:25.4 --> 1:31:29.0
+We'll give you a picture of yourself holding your passport right back to you, too.
+
+1:31:29.6 --> 1:31:30.4
+ID selfie.
+
+1:31:31.5 --> 1:31:34.9
+Yeah, I made a joke on our internal chat channel the other day.
+
+1:31:36.4 --> 1:31:37.0
+Feedback here.
+
+1:31:37.2 --> 1:31:37.8
+Sorry, freeze.
+
+1:31:38.3 --> 1:31:39.0
+There we go.
+
+1:31:40.1 --> 1:31:42.2
+Yeah, I made a joke on our internal chat the other day.
+
+1:31:42.9 --> 1:31:45.8
+I said, oh, no, someone in person made me on the chat,
+
+1:31:45.8 --> 1:31:49.4
+and they told Steve to send all the customer holdings to this scammer,
+
+1:31:49.5 --> 1:31:51.9
+and they stole all the customer holdings off of BISC.
+
+1:31:52.0 --> 1:31:54.2
+And one of the guys in the chat was like, what, really?
+
+1:31:54.6 --> 1:31:57.9
+And I was like, no, dude, like, BISC doesn't hold any customer funds.
+
+1:31:57.9 --> 1:32:00.6
+All the money is on your hardware, on your private keys.
+
+1:32:00.7 --> 1:32:01.8
+Like, that's the whole point.
+
+1:32:01.9 --> 1:32:05.0
+It's often they're like, oh, and then the whole, you know, everyone was like, LOL and stuff.
+
+1:32:06.2 --> 1:32:12.2
+It's like once you realize that this is a better system, you know, there's no risk of this ID selfie leak.
+
+1:32:12.4 --> 1:32:14.5
+There's no risk of passports being leaked.
+
+1:32:14.6 --> 1:32:19.8
+It's just you solve all those problems by avoiding it entirely by working around it.
+
+1:32:20.0 --> 1:32:22.2
+Do you think we get a lot of pushback from governments?
+
+1:32:22.2 --> 1:32:25.9
+This is going to be a long, drawn-out battle, or are you thinking?
+
+1:32:26.2 --> 1:32:28.3
+You know, not so much because I live in Japan,
+
+1:32:28.4 --> 1:32:31.2
+and I think the biggest concern of at least the Japanese government
+
+1:32:31.2 --> 1:32:33.6
+is they don't want Japanese people to lose money
+
+1:32:33.6 --> 1:32:36.3
+because they want another Mt. Gox situation, right?
+
+1:32:36.4 --> 1:32:41.1
+They had Mt. Gox, Coincheck, Zyfe, Bitpoint.
+
+1:32:41.4 --> 1:32:43.0
+All of these Japanese exchanges were hacked.
+
+1:32:43.1 --> 1:32:46.0
+I mean, there's only like 20-something licensed, and four of them were hacked.
+
+1:32:46.4 --> 1:32:48.6
+So it's not like, you know, the best record.
+
+1:32:49.6 --> 1:32:56.7
+and um yeah anyway the point is because bisque doesn't hold any funds there's no risk of this
+
+1:32:56.7 --> 1:33:00.4
+and more importantly even if you wanted to regulate bisque you couldn't because it's just
+
+1:33:00.4 --> 1:33:04.2
+this open source software that everyone runs right so you can't show up at the bisque corporate
+
+1:33:04.2 --> 1:33:10.3
+headquarters with you know uh police or something and and uh demand it because we're not we don't
+
+1:33:10.3 --> 1:33:14.3
+have to abide by any jurisdiction because we're not a company we're just this community of
+
+1:33:14.3 --> 1:33:18.2
+individuals and that's so powerful right well i feel like the way you would do it is you would
+
+1:33:19.4 --> 1:33:25.3
+you would like insert undercover agents into one side of the trade right like that's kind of what
+
+1:33:25.3 --> 1:33:31.6
+they did with local bitcoins in america at least uh is is you would be trading with someone and
+
+1:33:31.6 --> 1:33:37.2
+that person was an undercover agent and then once you hit a certain amount uh they would like hit
+
+1:33:37.2 --> 1:33:41.9
+you with money laundering or something like that i think that was a big uh scare tactic by like
+
+1:33:41.9 --> 1:33:46.0
+some kind of propaganda government propaganda they probably did it like once yeah and then
+
+1:33:46.0 --> 1:33:50.2
+you scare the shit out of everyone that's the key and then you you scare them into compliance
+
+1:33:50.2 --> 1:33:54.4
+the u.s government is very good at this fear tactic that the system will get you if you do
+
+1:33:54.4 --> 1:33:59.1
+anything bad so you better conform you better pay your taxes citizen you know no thought but i like
+
+1:33:59.1 --> 1:34:03.7
+see that attack vector coming like that's like that's the move they make is is they like say
+
+1:34:03.7 --> 1:34:07.4
+you have to disclose your bitcoin like not even just in bisque like oh you have to disclose your
+
+1:34:07.4 --> 1:34:12.4
+bitcoin and then they pick like one or two people uh they throw the book at them and then scare
+
+1:34:12.4 --> 1:34:15.1
+They're 70%, 80% into compliance, stuff like that, right?
+
+1:34:15.3 --> 1:34:16.6
+I mean, we can improve the privacy.
+
+1:34:16.8 --> 1:34:18.6
+You know, cypherpunks will adapt.
+
+1:34:19.0 --> 1:34:23.5
+At the end of the day, the cypherpunks will always win over the statists, the governments of the world.
+
+1:34:23.6 --> 1:34:23.8
+I don't know.
+
+1:34:23.8 --> 1:34:24.4
+Steve, what do you think?
+
+1:34:24.9 --> 1:34:25.5
+I agree.
+
+1:34:25.7 --> 1:34:27.6
+I mean, I think the account signing is a great example of this.
+
+1:34:27.8 --> 1:34:34.9
+I mean, you would think that if you can't solve the problem of fraud with the traditional KYC,
+
+1:34:35.2 --> 1:34:36.3
+like, it's not a solved problem.
+
+1:34:36.3 --> 1:34:48.0
+Like exchanges and all kinds of financial institutions can't solve the problem with all of these overly sophisticated KYC measures.
+
+1:34:48.2 --> 1:34:52.0
+How would a super highly private network do that?
+
+1:34:52.4 --> 1:34:54.3
+Well, we found a way with account signing.
+
+1:34:54.5 --> 1:34:56.2
+And it's just going to become better and better over time.
+
+1:34:57.3 --> 1:35:02.4
+And so, yeah, I mean, I'm pretty confident whatever obstacles, we'll find a way.
+
+1:35:02.4 --> 1:35:06.6
+right if your account is signed it shows it shows the account age like oh this account six months
+
+1:35:06.6 --> 1:35:11.5
+old and he's posted a bond so he's putting his own money up to stake it's like yeah this right
+
+1:35:11.5 --> 1:35:16.0
+this guy's not going to scam you can feel relatively confident right why would this why
+
+1:35:16.0 --> 1:35:20.3
+would this why would a scammer like work for six months and put his own money on the line just to
+
+1:35:20.3 --> 1:35:24.3
+to you know uh screw me over like a thousand dollars or something he could have like ten
+
+1:35:24.3 --> 1:35:28.3
+thousand or maybe some whale market makers would put a huge amount of stake on there just so that
+
+1:35:28.3 --> 1:35:33.8
+they would have the highest reputation score you know i mean this is this is uh this is basically
+
+1:35:33.8 --> 1:35:39.2
+it right kyc it doesn't actually solve the security problem it just invades everyone's privacy so that
+
+1:35:39.2 --> 1:35:44.6
+it kind of uh maybe reduces it a little bit but if you actually make a secure system then you don't
+
+1:35:44.6 --> 1:35:50.8
+need kyc and this is so obvious to the cypherpunks right yeah well and then as more and more of these
+
+1:35:50.8 --> 1:35:57.2
+dumps happen like it just becomes like kyc it's number one it seems so stupid then you're like
+
+1:35:57.2 --> 1:36:00.8
+obviously this is so stupid like and then you start thinking like are there
+
+1:36:00.8 --> 1:36:06.4
+alternative motives for this like is it evil right like intentionally evil you
+
+1:36:06.4 --> 1:36:11.2
+ever use was I think we chat pay in China this is this is the worst thing I've
+
+1:36:11.2 --> 1:36:14.6
+ever seen and if you ask any person in China they'll say you cannot live
+
+1:36:14.6 --> 1:36:21.4
+without WeChat in Japan or in Korea these like cacao or neighbor and in Japan
+
+1:36:21.4 --> 1:36:25.6
+they use line in USA they use like Facebook and whatsapp like you tell the
+
+1:36:25.6 --> 1:36:28.8
+average american like yeah delete your facebook delete your whatsapp they're like oh no i use
+
+1:36:28.8 --> 1:36:33.6
+that to talk to everyone but it's obviously backdoored by the government and uh you know
+
+1:36:33.6 --> 1:36:40.0
+they're doing this mass surveillance if if the government has this much of a uh you know a
+
+1:36:40.0 --> 1:36:44.6
+stronghold in all of your personal connections all of your financial transactions they can just
+
+1:36:44.6 --> 1:36:54.2
+seize your account anytime i mean i don't know we have to we have to educate the masses we have to
+
+1:36:54.2 --> 1:37:00.2
+really free the slaves you know it's it just that's what we're trying to do here like is there
+
+1:37:00.2 --> 1:37:06.8
+any like god damn it it's fucking feedback i don't know what it is i think it's one of the
+
+1:37:06.8 --> 1:37:12.8
+new that's you know what it is it's this um but um fuck what was i gonna say i just lost track
+
+1:37:13.5 --> 1:37:21.5
+because of the feedback um what was your last comment there china wechat facebook oh china
+
+1:37:21.5 --> 1:37:27.5
+a WeChat and you so uh that's something I actually wrote about earlier this week is that uh prototype
+
+1:37:27.5 --> 1:37:33.2
+that was proven on the lightning network what's that um so you can build you can basically build
+
+1:37:33.2 --> 1:37:39.0
+a WeChat on top of Bitcoin right like they built like a messaging system I don't think that's the
+
+1:37:39.0 --> 1:37:47.4
+correct usage of like Bitcoin is kind of like this um payment network if you want to build like a
+
+1:37:47.4 --> 1:37:49.3
+censorship resistant chat app
+
+1:37:50.2 --> 1:37:51.5
+probably Tor is the correct
+
+1:37:51.5 --> 1:37:53.1
+network to build that on
+
+1:37:53.1 --> 1:37:54.7
+not Bitcoin. Bitcoin is like
+
+1:37:55.2 --> 1:37:57.4
+a totally different use case. It's going to be extremely
+
+1:37:57.4 --> 1:37:59.5
+expensive. I'm not sure why
+
+1:37:59.5 --> 1:38:01.6
+you would build a chat network on top of a payment
+
+1:38:01.6 --> 1:38:01.9
+network.
+
+1:38:03.9 --> 1:38:05.5
+It was interesting. You could
+
+1:38:05.5 --> 1:38:07.2
+send messages via lightning.
+
+1:38:07.4 --> 1:38:08.8
+This guy was doing it without
+
+1:38:09.6 --> 1:38:10.5
+spending any money.
+
+1:38:12.5 --> 1:38:13.6
+Yeah, Tor is free.
+
+1:38:14.1 --> 1:38:15.4
+One of the things I think is cool
+
+1:38:15.4 --> 1:38:21.4
+is that you can use like a lightning public key as a uh like an identity system or like a
+
+1:38:21.4 --> 1:38:25.3
+reputation system but you don't have to actually run the actual messages through the network
+
+1:38:25.3 --> 1:38:30.0
+to do that yeah tor has an identity system the onion addresses the public key hash yeah
+
+1:38:31.4 --> 1:38:35.8
+um yeah i don't understand that i thought what was interesting i would just wanted to go back
+
+1:38:35.8 --> 1:38:41.1
+a little bit is that uh you mentioned earlier and then it kind of went off in a tangent and
+
+1:38:41.1 --> 1:38:42.8
+And I've seen you mention it on Twitter, too.
+
+1:38:43.3 --> 1:38:45.8
+And it's a strategy that I prescribe to as well.
+
+1:38:46.0 --> 1:38:53.4
+In this intermediate gap where, you know, you might need to use WhatsApp or you might need to use WeChat or something, it's important.
+
+1:38:54.0 --> 1:38:58.2
+A good strategy to use is to basically have two different devices.
+
+1:38:58.2 --> 1:39:03.0
+You have, like, your KYC device, and then you have your private more, you know.
+
+1:39:04.6 --> 1:39:06.7
+Yeah, there's some loopholes you can do.
+
+1:39:06.7 --> 1:39:13.2
+um you might want to have like an iphone that's totally kyc'd and a graphene os which is a
+
+1:39:13.2 --> 1:39:19.8
+privacy oriented fork of android um device for your lockdown apps and just kind of separate the
+
+1:39:19.8 --> 1:39:25.2
+two because it's it's basically free to make a new online identity right yeah i don't know there's a
+
+1:39:25.2 --> 1:39:31.8
+lot of loopholes you can exploit um i i'm obviously like you know against using any uh backdoored app
+
+1:39:31.8 --> 1:39:36.0
+But a lot of people will use them for some purposes.
+
+1:39:36.6 --> 1:39:38.3
+I mean, we use Twitter, right?
+
+1:39:38.6 --> 1:39:40.4
+Yeah, on my iPhone, but not on my Android.
+
+1:39:41.0 --> 1:39:43.4
+That's the key is that separation, the isolation.
+
+1:39:44.4 --> 1:39:49.9
+Yeah, it's just, it depends on your, you know, any security depends on your threat model.
+
+1:39:50.1 --> 1:39:51.8
+And you've got to have like a multi-layered solution.
+
+1:39:52.3 --> 1:39:54.8
+I guess that's a whole conversation in itself.
+
+1:39:55.2 --> 1:40:01.6
+I mean, are you worried about the government seeing who you talk to online?
+
+1:40:01.6 --> 1:40:05.6
+are you worried about the government seeing your financial transactions you know you have to take
+
+1:40:05.6 --> 1:40:13.0
+that specific threat model and either mix your coins or you know use key base or some other uh
+
+1:40:13.0 --> 1:40:16.1
+privacy oriented chat app i mean there's different things you can do
+
+1:40:18.6 --> 1:40:23.9
+depends on the exact problem and there's a lot of nuance sure i mean it's not like
+
+1:40:23.9 --> 1:40:29.0
+use signal use tour and then that solves all your problems right it's privacy will never be do you
+
+1:40:29.0 --> 1:40:36.1
+think like privacy will never be uh the most convenient option just because of the trade-offs
+
+1:40:36.1 --> 1:40:43.4
+no it can be it's just that it's always easier to implement uh you know like an un-private
+
+1:40:43.4 --> 1:40:48.8
+right uh system it's always easier it's always easier to just say all right everyone put all
+
+1:40:48.8 --> 1:40:54.8
+their money in this uh box right and if someone steals the box oh well versus um if you actually
+
+1:40:54.8 --> 1:40:59.6
+make a secure system, then, you know, you would never do something silly. So yeah, it's like a
+
+1:40:59.6 --> 1:41:04.7
+lot of work and people like to take shortcuts and they like to sacrifice security and privacy and
+
+1:41:04.7 --> 1:41:09.8
+freedom because they don't value it or they don't appreciate it as much or they trust people they
+
+1:41:09.8 --> 1:41:15.2
+shouldn't trust, right? It's like the more business deals you do, the more conflicts you have, the more
+
+1:41:15.2 --> 1:41:21.8
+you realize that a trustless system is probably a better way for the world to interact with each
+
+1:41:21.8 --> 1:41:27.4
+other like imagine how much money is is scammed every day off credit cards and if you pay with
+
+1:41:27.4 --> 1:41:33.1
+cash you're kind of subsidizing this fraud because uh you don't get like a three percent discount if
+
+1:41:33.1 --> 1:41:41.3
+you pay cash right so you you know there's a lot of uh trade-off systems no it was speaking of the
+
+1:41:41.3 --> 1:41:45.2
+credit card fraud like that was like a vice documentary that they actually took down because
+
+1:41:45.2 --> 1:41:50.1
+i think it was so powerful and showing how to easily pull off credit card fraud they were using
+
+1:41:50.1 --> 1:41:55.0
+bitcoin on the dark web to buy basically credit cards oh yeah cards and millions of credit card
+
+1:41:55.0 --> 1:42:00.8
+companies don't want you to know about about this i think it was um myth busters also did a an
+
+1:42:00.8 --> 1:42:06.7
+episode about how easy it was to hack credit cards and like they said like the general counsel of
+
+1:42:06.7 --> 1:42:10.9
+like visa mastercard american express like just called them up and was like yo you are not going
+
+1:42:10.9 --> 1:42:15.1
+to do this episode we're going to sue you and you know of course they're like a tv network they're
+
+1:42:15.1 --> 1:42:21.4
+okay you know back down immediately so yeah i mean those the scare tactic works they have a lot to
+
+1:42:21.4 --> 1:42:26.3
+lose um it's like multi-billion dollar industry really if you're taking it's like a tax right
+
+1:42:26.3 --> 1:42:30.5
+so you take like three percent of every credit card transaction in the whole world every day
+
+1:42:31.1 --> 1:42:38.3
+and uh yeah they don't want that machine to stop no no and it's i mean again bitcoin being a push
+
+1:42:38.3 --> 1:42:44.7
+system solves this and that's something actually the company i work for is an online uh ad platform
+
+1:42:44.7 --> 1:42:48.3
+and they deal with a lot of publishers
+
+1:42:48.3 --> 1:42:52.2
+and had a huge credit card chargeback problem
+
+1:42:52.2 --> 1:42:54.1
+and started accepting Bitcoin in like 2014
+
+1:42:54.1 --> 1:42:55.7
+because of that specifically.
+
+1:42:56.1 --> 1:42:57.2
+So it does work.
+
+1:42:57.4 --> 1:42:59.3
+You ever try to use your credit card for something
+
+1:42:59.3 --> 1:43:00.6
+and then the bank blocks it
+
+1:43:00.6 --> 1:43:03.4
+because they suspect you're like a fraudulent transaction
+
+1:43:03.4 --> 1:43:05.0
+and then you just pay with Bitcoin instead
+
+1:43:05.0 --> 1:43:06.6
+and of course it works perfectly fine.
+
+1:43:06.7 --> 1:43:07.5
+Oh, I wish I could do that.
+
+1:43:07.6 --> 1:43:08.9
+Nobody accepts Bitcoin in the city again.
+
+1:43:09.0 --> 1:43:10.8
+This happened to me three times in the last month
+
+1:43:10.8 --> 1:43:13.1
+and I'm sitting there trying to pay a bill
+
+1:43:13.1 --> 1:43:14.8
+at a bar or something looking like an asshole
+
+1:43:14.8 --> 1:43:17.1
+and like waiting for that text from my bank
+
+1:43:17.1 --> 1:43:19.4
+so I can reply yes, I'm using my card.
+
+1:43:21.2 --> 1:43:23.8
+If they had provided a QR code,
+
+1:43:23.8 --> 1:43:24.6
+I would have gladly played.
+
+1:43:24.7 --> 1:43:25.6
+You know the other payment method
+
+1:43:25.6 --> 1:43:28.0
+that cannot get declined is cash.
+
+1:43:28.2 --> 1:43:29.3
+Yes, I'm a big cash guy.
+
+1:43:29.6 --> 1:43:31.0
+I've always got a lot of cash on me.
+
+1:43:31.1 --> 1:43:31.5
+That's what actually,
+
+1:43:32.4 --> 1:43:35.6
+I was introduced to money via cash.
+
+1:43:35.6 --> 1:43:38.8
+I worked at a hot dog stand in South Jersey every summer
+
+1:43:38.8 --> 1:43:40.7
+starting at age 13 to 21
+
+1:43:40.7 --> 1:43:42.4
+and I got paid out in cash every day.
+
+1:43:42.4 --> 1:43:47.2
+So I have a very big emotional affinity to cash there.
+
+1:43:48.1 --> 1:43:48.6
+It's good.
+
+1:43:48.6 --> 1:43:50.9
+It feels good to have, like, a wad of cash and just be able to pull it out.
+
+1:43:50.9 --> 1:43:53.4
+And when did you get your first paycheck and notice that they took half?
+
+1:43:55.4 --> 1:44:00.4
+When I started working at a bar during the school year, my senior year of high school.
+
+1:44:00.6 --> 1:44:01.3
+That's when that happened.
+
+1:44:01.5 --> 1:44:05.2
+I heard that in USA, like, bartenders make most of their money off of the tips.
+
+1:44:05.2 --> 1:44:05.8
+Tips, yeah.
+
+1:44:05.9 --> 1:44:09.4
+And, like, they usually just paid on the books, like, minimum wage or something to, like.
+
+1:44:09.4 --> 1:44:10.3
+Less than minimum wage.
+
+1:44:10.3 --> 1:44:14.0
+like you get paid three bucks an hour and you depend on tips how could i do less than minimum
+
+1:44:14.0 --> 1:44:20.1
+wage it's it's a weird loop and there's a carve out for the service industry as long as your tips
+
+1:44:20.1 --> 1:44:25.4
+pass the minimum wage like broken down yeah yeah might as well not even get the the minimum wage
+
+1:44:25.4 --> 1:44:31.5
+then and just yeah exactly yeah but now it's actually a problem because most people are
+
+1:44:31.5 --> 1:44:39.2
+paying with credit cards right um like we i've i've seen in this city uh the move to cashlessness
+
+1:44:39.7 --> 1:44:42.4
+and it hasn't even been pushed by the government.
+
+1:44:42.8 --> 1:44:44.3
+It's a better UX.
+
+1:44:44.5 --> 1:44:45.6
+It's pushed by the coffee shops.
+
+1:44:45.8 --> 1:44:46.6
+Yeah, it's pushed by the...
+
+1:44:46.6 --> 1:44:47.3
+You bought this coffee.
+
+1:44:47.4 --> 1:44:48.1
+You can't use cash there.
+
+1:44:48.2 --> 1:44:49.1
+Yeah, I couldn't use cash.
+
+1:44:49.4 --> 1:44:49.6
+Yeah.
+
+1:44:49.9 --> 1:44:52.3
+It's legal tender for all debts, public and private.
+
+1:44:52.5 --> 1:44:53.6
+It says on the bank now.
+
+1:44:53.7 --> 1:44:56.6
+That's why I'm actually pumped to be from Philadelphia
+
+1:44:56.6 --> 1:44:59.7
+where historically a very liberal city
+
+1:45:00.7 --> 1:45:03.2
+made it illegal for companies or businesses
+
+1:45:03.2 --> 1:45:04.2
+not to accept cash.
+
+1:45:04.8 --> 1:45:07.0
+So if they try to go credit card-less, they can't.
+
+1:45:07.0 --> 1:45:09.0
+But even the places that accept cash,
+
+1:45:09.2 --> 1:45:14.9
+Like, people have a desire to pay with their Apple Pay or their, you know, their credit card or whatever.
+
+1:45:15.4 --> 1:45:16.1
+Think about it.
+
+1:45:16.3 --> 1:45:18.7
+It's like you have to count out all these bills and coins.
+
+1:45:18.9 --> 1:45:19.2
+And change.
+
+1:45:19.5 --> 1:45:20.4
+It's like dirty money.
+
+1:45:20.6 --> 1:45:22.6
+And, oh, yeah, I just tap my phone.
+
+1:45:22.6 --> 1:45:24.4
+And it's so easy and so cool.
+
+1:45:24.4 --> 1:45:25.8
+And I get some points, you know.
+
+1:45:25.9 --> 1:45:27.0
+And they give you all these.
+
+1:45:27.1 --> 1:45:31.1
+You should have seen how fast this motherfucker fell into the face ID.
+
+1:45:31.5 --> 1:45:34.1
+Like, they picked up a knife.
+
+1:45:34.2 --> 1:45:39.0
+Well, I'm fucking the fact that there's no fingerprint is ridiculous.
+
+1:45:39.2 --> 1:45:42.0
+This is that there's no fingerprint reader on the fucking iPhone.
+
+1:45:42.4 --> 1:45:45.9
+But yeah, I just bought my first iPhone through my work.
+
+1:45:46.1 --> 1:45:46.8
+They provided it.
+
+1:45:47.6 --> 1:45:52.1
+And now I'm experimenting with graphene on an Android,
+
+1:45:52.3 --> 1:45:53.7
+basically like fully lock it down.
+
+1:45:53.9 --> 1:45:55.6
+It has the fingerprint sensor on the back.
+
+1:45:55.7 --> 1:45:56.0
+Really cool.
+
+1:45:56.5 --> 1:45:57.1
+Well, I'm what?
+
+1:45:57.5 --> 1:45:59.4
+Oh, I have a 3A, which is a Pixel.
+
+1:46:00.2 --> 1:46:00.9
+Yeah, exactly.
+
+1:46:02.6 --> 1:46:06.8
+Yeah, I like to, you know, I think you turn off the biometric
+
+1:46:06.8 --> 1:46:12.0
+when you're, like, going through, like, border crossings, stuff like that.
+
+1:46:12.1 --> 1:46:15.5
+And you also just try and, like, keep it, you know, you keep it separate.
+
+1:46:15.6 --> 1:46:17.6
+You try and keep everything isolated.
+
+1:46:17.6 --> 1:46:19.6
+But there's no perfect solution here.
+
+1:46:19.7 --> 1:46:24.2
+You don't want to enter your, you know, your 20-digit passphrase, like, in front of people.
+
+1:46:24.5 --> 1:46:24.6
+Yeah.
+
+1:46:25.2 --> 1:46:25.9
+So, like.
+
+1:46:26.3 --> 1:46:28.1
+Android has that really cool, like, pattern.
+
+1:46:28.4 --> 1:46:28.7
+Yeah.
+
+1:46:28.7 --> 1:46:34.0
+Which is actually, like, if you make, well, it depends on if you make it stupid or make it hard to guess, right?
+
+1:46:34.0 --> 1:46:41.6
+But, yeah, if you make a cool Android pattern, that could actually be, like, mathematically much harder to crack than a number, I think, even, right?
+
+1:46:41.8 --> 1:46:43.6
+You can make the grid, like, 8 by 8.
+
+1:46:43.8 --> 1:46:44.0
+Right.
+
+1:46:44.4 --> 1:46:45.0
+Or something crazy.
+
+1:46:45.2 --> 1:46:45.4
+Yeah.
+
+1:46:46.6 --> 1:46:47.0
+But.
+
+1:46:47.9 --> 1:46:49.8
+You can make it mathematically harder.
+
+1:46:49.9 --> 1:46:50.7
+It makes sense, right?
+
+1:46:51.2 --> 1:46:51.8
+Random connection.
+
+1:46:52.0 --> 1:46:59.5
+Because if you think about, like, how many possible chess moves are there, it's like, you know, you need, like, some kind of quantum computer to calculate this.
+
+1:46:59.8 --> 1:47:02.8
+But how many numbers can you put in on, like, 8 digits?
+
+1:47:02.8 --> 1:47:04.8
+Well, yeah, it's only like, what, $100 million?
+
+1:47:08.4 --> 1:47:08.8
+Fascinating.
+
+1:47:09.0 --> 1:47:09.8
+This has been incredible.
+
+1:47:10.1 --> 1:47:10.9
+Almost two hours.
+
+1:47:11.2 --> 1:47:11.7
+Fuck, man.
+
+1:47:12.8 --> 1:47:15.1
+I can't believe you flew to New York to come speak to us.
+
+1:47:15.3 --> 1:47:18.8
+We don't deserve that type of love, man.
+
+1:47:19.7 --> 1:47:21.7
+Oh, yeah, well, you guys are cool.
+
+1:47:23.9 --> 1:47:27.7
+American Hodel also flew to meet you guys, too, right?
+
+1:47:27.7 --> 1:47:28.2
+Yeah, yeah.
+
+1:47:28.4 --> 1:47:29.2
+Shorter flight, though.
+
+1:47:29.9 --> 1:47:30.5
+Shorter flight.
+
+1:47:30.6 --> 1:47:31.5
+Oh, don't dox him now.
+
+1:47:31.5 --> 1:47:32.9
+I'm not going to, but it was shorter.
+
+1:47:33.4 --> 1:47:35.5
+Most places are shorter than where you came from.
+
+1:47:38.2 --> 1:47:38.8
+It's fun.
+
+1:47:39.0 --> 1:47:42.6
+It's crazy being able to meet people I've been following online
+
+1:47:42.6 --> 1:47:45.3
+and admiring from afar for a while now.
+
+1:47:45.6 --> 1:47:49.8
+Again, thank you for what you're doing, Steve, for working on BISC.
+
+1:47:49.9 --> 1:47:51.8
+BISC is incredibly – let's send it on BISC.
+
+1:47:52.8 --> 1:47:55.2
+It's an incredibly important project in this space.
+
+1:47:56.0 --> 1:47:57.1
+How can people help?
+
+1:47:59.0 --> 1:48:07.1
+oh just follow the project on github uh join our key base and just get a pulse for what's going on
+
+1:48:07.1 --> 1:48:13.3
+and where you can possibly help we i think it's a common misconception that we only need developers
+
+1:48:13.3 --> 1:48:18.9
+developers are certainly very important and we could use more but uh we can use help across a
+
+1:48:18.9 --> 1:48:24.5
+whole number of functions so no matter what you do there's probably a way you can fit in we don't
+
+1:48:24.5 --> 1:48:32.3
+need uh developers we need cypherpunks we need bitcoiners we need the real um crypto anarchists
+
+1:48:32.3 --> 1:48:35.6
+who want to be part of this really cool thing because you know you look at bitcoin they have
+
+1:48:35.6 --> 1:48:40.2
+all the vc funding of hundreds of developers working on bitcoin and lightning you know there's
+
+1:48:40.2 --> 1:48:46.0
+like three different implementations all vc backed but bisque is like totally bootstrapped from the
+
+1:48:46.0 --> 1:48:52.6
+community directly and uh you know if you're used to like a like a steady paycheck every month
+
+1:48:52.6 --> 1:48:59.8
+this is um this is like a big change right because now you're basically making you're
+
+1:48:59.8 --> 1:49:05.0
+setting your own salary uh submitting to the dow for compensation and you know trading on this
+
+1:49:05.0 --> 1:49:10.7
+purely uh private and free exchange like if you're a real cypherpunk you will just fall in love with
+
+1:49:10.7 --> 1:49:17.4
+bisque and even if you're just a bitcoiner you'll love trading on bisque and uh yeah it's just i
+
+1:49:17.4 --> 1:49:19.1
+I think it's the coolest project to work on right now.
+
+1:49:19.9 --> 1:49:20.2
+Read.
+
+1:49:21.4 --> 1:49:22.8
+Got anything to end it on here, Matthew?
+
+1:49:23.2 --> 1:49:23.8
+Fuck yes.
+
+1:49:23.9 --> 1:49:24.6
+Bisc is awesome.
+
+1:49:26.8 --> 1:49:28.1
+Again, thank you for your time, guys.
+
+1:49:28.3 --> 1:49:29.2
+It's been a pleasure.
+
+1:49:29.4 --> 1:49:30.3
+Peace and love, freaks.
+
+1:49:30.8 --> 1:49:31.2
+Take care.

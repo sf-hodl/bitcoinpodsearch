@@ -1,0 +1,2351 @@
+0:00:00.8 --> 0:00:22.9
+Well, hey there freaks, it's your boy Marty Ben here to introduce this week's episode of Tales from the Crit with Trace Mayer, an incredible Bitcoiner, had an incredible time, met him in Soho, we sat down, talked about what's going on in Wyoming and the laws being made there, we gave a little update on the seven network effects of Bitcoin,
+
+0:00:22.9 --> 0:00:35.3
+We also talked about the importance of Bitcoin's assurances, particularly when it comes to freedom, speech, and the power to empower individuals.
+
+0:00:35.8 --> 0:00:38.6
+This episode of Tales from the Crypt is brought to you by our friends at Casa.
+
+0:00:39.2 --> 0:00:41.4
+Freaks, how confident are you in your key security?
+
+0:00:41.7 --> 0:00:43.7
+Does your key setup have a single point of failure?
+
+0:00:43.9 --> 0:00:45.8
+How protected are your seed phrases?
+
+0:00:46.1 --> 0:00:51.1
+How protected are your keys from disasters, physical attacks, and yourself, most importantly, yourself?
+
+0:00:52.1 --> 0:00:53.5
+our friends at Casa have drummed up
+
+0:00:53.5 --> 0:00:55.4
+one of the smartest and most secure ways to hold
+
+0:00:55.4 --> 0:00:57.7
+your Bitcoin, no KYC
+
+0:00:57.7 --> 0:00:59.5
+no altcoins, no percentage fees on your
+
+0:00:59.5 --> 0:01:01.4
+Bitcoin, no standing between you
+
+0:01:01.4 --> 0:01:03.6
+and your keys, no one standing between you and your keys
+
+0:01:03.6 --> 0:01:05.8
+excuse me, use the promo code TFTC
+
+0:01:05.8 --> 0:01:07.4
+to get the $250 off your
+
+0:01:07.4 --> 0:01:09.7
+Casa membership or hit up their team directly
+
+0:01:10.7 --> 0:01:11.6
+at membership
+
+0:01:11.6 --> 0:01:13.8
+at team.casa for a free demo
+
+0:01:13.8 --> 0:01:15.5
+or to put them to the test with your
+
+0:01:15.5 --> 0:01:17.4
+hardest offset questions, you can email them directly
+
+0:01:17.4 --> 0:01:19.2
+or go check out their packages
+
+0:01:19.2 --> 0:01:22.8
+at keys.casa slash keymaster.
+
+0:01:23.0 --> 0:01:24.9
+All memberships come with a full set of hardware wallets
+
+0:01:24.9 --> 0:01:28.3
+for your multi-sig plus Casa Fullnode and Faraday bags.
+
+0:01:28.7 --> 0:01:32.3
+You're going to get first access to any future Casa products.
+
+0:01:32.8 --> 0:01:37.5
+And then on top of that, if you're in the diamond and platinum packages,
+
+0:01:37.5 --> 0:01:42.4
+you're going to get 24-7 VIP service, a custom onboarding, and OPSEC plan.
+
+0:01:43.0 --> 0:01:43.9
+So go check them out.
+
+0:01:44.0 --> 0:01:46.9
+Use the code TFDC, up to $250 off.
+
+0:01:49.2 --> 0:01:53.4
+casa go check them out this episode of tales from the crypt is also brought to you by the cash app
+
+0:01:53.4 --> 0:01:57.8
+as you know the cash app is the simplest way to spend spend you can spend money on it but you
+
+0:01:57.8 --> 0:02:01.7
+could also send money on it and save money and now it's the simplest way for you to try to grow
+
+0:02:01.7 --> 0:02:09.2
+your money introducing cash app invest we can now stack slivers of shares by the seychelles
+
+0:02:09.2 --> 0:02:13.4
+unlike investing tools that only let you buy entire shares of the stock cash app lets you
+
+0:02:13.4 --> 0:02:18.1
+instantly invest in as little or as much as you want this way when your favorite company stock is
+
+0:02:18.7 --> 0:02:21.7
+is just a little bit too expensive for you to buy a whole stock.
+
+0:02:21.7 --> 0:02:26.0
+You can buy a little sliver of that share, as little as a dollar.
+
+0:02:26.3 --> 0:02:28.6
+Because Cash App is directly connected to your bank account,
+
+0:02:28.7 --> 0:02:32.0
+there are no four-to-five-day waiting periods for inbound transfers,
+
+0:02:32.0 --> 0:02:33.2
+so you can start investing today.
+
+0:02:33.7 --> 0:02:36.3
+Brokered services are provided by Cash App Investing,
+
+0:02:36.4 --> 0:02:39.3
+a subsidiary of Square, and member SIPC.
+
+0:02:39.5 --> 0:02:41.6
+And, of course, you can do all the great things with Bitcoin.
+
+0:02:41.6 --> 0:02:43.1
+You can still stack sats on the app.
+
+0:02:43.2 --> 0:02:46.2
+They actually just updated the UI with the new stack functionality,
+
+0:02:46.2 --> 0:02:48.5
+and it's actually a much better experience.
+
+0:02:48.5 --> 0:02:50.8
+You can see your buys and your sells,
+
+0:02:51.0 --> 0:02:53.4
+how much sats you've been stacking throughout time,
+
+0:02:53.4 --> 0:02:57.6
+and it really drives home the ethos of stacking sats,
+
+0:02:57.7 --> 0:02:59.6
+being able to see all the sats that you stacked
+
+0:02:59.6 --> 0:03:01.7
+throughout the years on the Cash App.
+
+0:03:01.7 --> 0:03:05.1
+So as always, when you sign up, use the code STACKINGSATS.
+
+0:03:05.1 --> 0:03:07.1
+That's one word, STACKINGSATS.
+
+0:03:07.2 --> 0:03:09.3
+You're going to get $10 when you sign up,
+
+0:03:09.4 --> 0:03:13.4
+and the Cash App is going to send $10 to Owls Lacrosse.
+
+0:03:16.0 --> 0:03:22.2
+not that dirtbag owls organization owls o-w-l-s lacrosse is going to get ten dollars
+
+0:03:22.2 --> 0:03:25.9
+um so use the code stacking sats download the cash app today from the app store
+
+0:03:25.9 --> 0:03:32.3
+or the google google or the google store play google google store play no it's the google play
+
+0:03:32.3 --> 0:03:39.9
+store all right uh end in the week uh with a little of a little bit of word mush here hope
+
+0:03:39.9 --> 0:03:45.2
+you freaks enjoy this episode with trace mayor epic bitcoiner we had a great time i think you
+
+0:03:45.2 --> 0:04:00.8
+guys are gonna like it what is up freaks welcome back to tales from the crypt it's your boy marty
+
+0:04:00.8 --> 0:04:05.7
+bent here in a very foreign studio uh somewhere in new york an undisclosed location sitting down
+
+0:04:05.7 --> 0:04:10.4
+with a man who needs no introduction this is a long time coming i'd like to introduce you freaks
+
+0:04:10.4 --> 0:04:14.7
+to trace mayor trace welcome to the podcast oh thanks so much for having me well thanks for
+
+0:04:14.7 --> 0:04:20.3
+coming man it's uh it's incredible to see how open you are how how quickly you were able to
+
+0:04:20.3 --> 0:04:25.6
+throw this interview together on quick notice and how uh hospital hospitable you are uh thank you
+
+0:04:25.6 --> 0:04:31.8
+for having me in well you you made the effort uh coming over here short notice but yeah get it done
+
+0:04:31.8 --> 0:04:36.7
+I mean, it's very important what we do in this battlefield of the marketplace of ideas.
+
+0:04:37.1 --> 0:04:45.3
+And, you know, it's very important for us to help perpetuate the ethos of sovereign money, monetary sovereignty.
+
+0:04:45.6 --> 0:04:47.7
+So thanks for everything you do with that.
+
+0:04:47.9 --> 0:04:51.7
+Oh, well, it's humbling coming from you.
+
+0:04:51.8 --> 0:04:52.7
+Thank you for everything you've done.
+
+0:04:52.9 --> 0:04:55.5
+If you freaks haven't checked it out yet, go check out the Bitcoin Knowledge Podcast,
+
+0:04:55.7 --> 0:05:01.6
+one of the greatest resources in the space and helped me out a lot as I was getting my bearings in this space.
+
+0:05:02.3 --> 0:05:03.6
+And we have a lot to catch up on.
+
+0:05:03.7 --> 0:05:05.8
+We're just going, not to catch up on a talk about.
+
+0:05:05.9 --> 0:05:08.5
+We were just going through the topics that we could talk about.
+
+0:05:08.6 --> 0:05:10.1
+You were at a conference this week.
+
+0:05:10.1 --> 0:05:11.2
+There's a lot going on in Wyoming.
+
+0:05:11.2 --> 0:05:14.2
+We have a proof of keys initiative in the works right now.
+
+0:05:14.7 --> 0:05:15.9
+Let's start with proof of keys.
+
+0:05:16.0 --> 0:05:20.8
+And I think that was an important pre-interview note that you mentioned,
+
+0:05:20.8 --> 0:05:24.8
+that it's more about the individual, right?
+
+0:05:24.9 --> 0:05:28.1
+And it's about taking control of your human capital, as you said.
+
+0:05:28.1 --> 0:05:34.9
+yeah you know we so many people get get distracted and focus on things that are outside of them and
+
+0:05:34.9 --> 0:05:38.8
+outside of their control i mean think about it some people think that they can control the weather
+
+0:05:38.8 --> 0:05:44.2
+on this planet i mean how deluded is that they can't even control their own mind like and they
+
+0:05:44.2 --> 0:05:49.0
+think they're going to control like the weather and like save the planet or whatever i mean sure
+
+0:05:49.0 --> 0:05:52.3
+we can make a difference and you shouldn't abuse nature because you're going to pay the price if
+
+0:05:52.3 --> 0:06:01.0
+you do but like control yourself you know first and you know so we look at the bitcoin ecosystem
+
+0:06:01.0 --> 0:06:07.3
+we look at the crypto ecosystem we have bad players mount gox uh last year quadriga cx
+
+0:06:07.3 --> 0:06:13.6
+got decapitated by proof of keys um last week einstein was it yeah einstein a canadian another
+
+0:06:13.6 --> 0:06:23.3
+Canadian player, uh, had $13 million or $60 million or whatever. Um, you know, everybody
+
+0:06:23.3 --> 0:06:30.1
+like trust, but verify and proof of keys. You know, this is a, this is a way that we
+
+0:06:30.1 --> 0:06:36.3
+can just individually develop our own human capital, participate in the ethos of Bitcoin,
+
+0:06:36.7 --> 0:06:42.9
+monetary sovereignty, uh, running a full node, holding your own private keys, withdrawing
+
+0:06:42.9 --> 0:06:49.1
+all of your bitcoins yourself i mean satoshi gave us a great gift you know and the technology got
+
+0:06:49.1 --> 0:06:56.4
+it out there you know on january 3rd 2009 for monetary sovereignty everybody being able to run
+
+0:06:56.4 --> 0:07:02.9
+a full node verifying all the transactions immutability provable scarcity holding your
+
+0:07:02.9 --> 0:07:08.8
+own private keys uh being able to transfer value over communications channel that's a great gift
+
+0:07:08.8 --> 0:07:14.4
+you know the technology got it out there but political will is what keeps it there
+
+0:07:15.0 --> 0:07:21.6
+and in order for the political will to be there you gotta you gotta like flex those muscles
+
+0:07:21.6 --> 0:07:28.3
+sometimes and so why don't we as a community just celebrate the gift that we have and flex the
+
+0:07:28.3 --> 0:07:34.6
+muscles and withdraw all of our crypto bitcoin like coins whatever whatever thing you got
+
+0:07:35.1 --> 0:07:39.7
+withdraw it all to a wallet where you control it and run your own full node I
+
+0:07:39.7 --> 0:07:45.9
+mean it's really simple it doesn't cost anything maybe a couple bucks right and
+
+0:07:46.4 --> 0:07:51.5
+yet you can learn so much from the exercise you learn how to run your own
+
+0:07:51.5 --> 0:07:56.4
+nodes you learn how to secure your own keys you learn how to do transactions I
+
+0:07:56.4 --> 0:07:59.3
+mean there are a lot of new people in the space like how many transactions
+
+0:07:59.3 --> 0:08:02.6
+have they sent you ever sent a transaction where you've run your own
+
+0:08:02.6 --> 0:08:07.4
+full node you ever received a transaction where you've run your own full node to validate that
+
+0:08:07.4 --> 0:08:12.2
+you know so it's a learning experience and in that process you develop human capital
+
+0:08:12.2 --> 0:08:16.6
+you get more comfortable with the asset class you have more confidence in it you have more
+
+0:08:16.6 --> 0:08:20.5
+confidence in yourself and your ability to interact with it like where's the downside
+
+0:08:20.5 --> 0:08:27.7
+you know and if we are all doing it on january 3rd we get to talk about it we get to help new
+
+0:08:27.7 --> 0:08:34.5
+people we get to point them to resources like glacier protocol or smart smart custody.com
+
+0:08:34.5 --> 0:08:39.5
+you know i have a i have a lot of these things on proof of keys.com you know to help people
+
+0:08:39.5 --> 0:08:44.4
+kind of know what they need to do and how to do it and be safe and secure and all this stuff
+
+0:08:44.4 --> 0:08:51.9
+but you know it's an internal thing like you think you're a bitcoiner like you know a real
+
+0:08:51.9 --> 0:08:56.6
+bitcoiner has run his own full node and holds their own private keys otherwise that's how
+
+0:08:56.6 --> 0:09:03.5
+you're a first class citizen in bitcoin nation you start moving out of that you're you can get
+
+0:09:03.5 --> 0:09:07.9
+taken for a ride you know you can totally get taken for a ride because somebody else is running
+
+0:09:07.9 --> 0:09:14.6
+the node someone else is holding the keys trace you're demanding extreme ownership well can that
+
+0:09:14.6 --> 0:09:18.6
+exist in today's day and age so the concept of human capital let's dive more into that like
+
+0:09:18.6 --> 0:09:24.0
+what's behind it how should people benchmark against it and work towards an ideal yeah i mean
+
+0:09:24.0 --> 0:09:33.5
+we we live in a phenomenal day and age you can literally do or be anything you want to do or be
+
+0:09:33.5 --> 0:09:39.5
+and it doesn't matter what your skin color is or your gender it doesn't really even matter where
+
+0:09:39.5 --> 0:09:47.2
+you were born because you know the internet and and the ability to travel and all of this stuff
+
+0:09:47.2 --> 0:09:54.1
+like you you get to choose you know so so what you're gonna do you're gonna choose
+
+0:09:55.9 --> 0:10:00.2
+happiness you're gonna just be miserable like you get to choose your thoughts you get to choose what
+
+0:10:00.2 --> 0:10:04.6
+you do you get to choose all of this stuff you know so many people they whine and complain
+
+0:10:05.4 --> 0:10:10.2
+drudgery going to work stuck in traffic they don't like what they're doing wah wah wah wah
+
+0:10:10.2 --> 0:10:19.1
+like you chose it you chose it you know every everybody like we we've never like in all of
+
+0:10:19.1 --> 0:10:27.1
+human history we've never really had this type of just freedom what do we do with it you know
+
+0:10:27.1 --> 0:10:34.0
+and if you choose to not be running your own full node and not be holding your own private keys
+
+0:10:35.2 --> 0:10:42.5
+you're choosing to not be monetarily sovereign right like you're choosing to be a slave
+
+0:10:43.6 --> 0:10:49.2
+you know because like a master slave relationship you're relying on someone else's full node
+
+0:10:49.2 --> 0:10:56.5
+you're letting someone else hold private keys like it's a master slave relationship like that's
+
+0:10:56.5 --> 0:11:03.6
+how we describe it in terms of computers and servers and stuff right like so i mean you can
+
+0:11:03.6 --> 0:11:09.9
+choose to be a slave or you can choose to be a first class monetary sovereignty bitcoin citizen
+
+0:11:09.9 --> 0:11:17.5
+or second class or third class you know we have different gradations and you get to choose which
+
+0:11:17.5 --> 0:11:26.5
+one you want to be so you know this is very much an internal uh form of human action and and what
+
+0:11:26.5 --> 0:11:34.0
+you're choosing you know what you think about what you have strong feelings about you know
+
+0:11:34.0 --> 0:11:42.4
+your actions your choices these all have consequences having freedom is a consequence
+
+0:11:43.6 --> 0:11:49.0
+right of action taken correct yeah you got to take action yeah you know and you we have all
+
+0:11:49.0 --> 0:11:55.6
+the opportunity to do it you know happiness is also a consequence you know you want a flower
+
+0:11:55.6 --> 0:11:57.0
+You are in control of your own happiness.
+
+0:11:57.0 --> 0:11:59.2
+That's one of my favorite quotes my dad's told me in my life.
+
+0:11:59.3 --> 0:12:00.4
+Yeah, I mean, for real.
+
+0:12:00.7 --> 0:12:05.8
+Like, you know, people want to, oh, I'm unhappy because of, and it's always something outside of them.
+
+0:12:06.6 --> 0:12:16.6
+And, I mean, if you want flowers, it's about soil and manure and fertilizer and shovels and stuff.
+
+0:12:16.6 --> 0:12:19.1
+And the consequence is a flower.
+
+0:12:19.9 --> 0:12:23.0
+I was actually talking about this with Dan Tapiero yesterday.
+
+0:12:23.0 --> 0:12:29.2
+today uh it's interesting how uh a lot of people in the u.s in particular view bitcoin considering
+
+0:12:29.2 --> 0:12:34.6
+i would consider it uh the white paper and the source code implementation on par with the
+
+0:12:34.6 --> 0:12:39.7
+declaration of independence like bitcoin as a technology is something that is american at its
+
+0:12:39.7 --> 0:12:44.9
+essence it's freedom liberty and yet there's a lot of pushback here which is interesting yeah i was
+
+0:12:44.9 --> 0:12:51.8
+talking with uh with some people a couple days ago on this very topic uh you know and i mean
+
+0:12:51.8 --> 0:12:56.7
+they're they're immigrants to america their parents literally like fled with the shirt on
+
+0:12:56.7 --> 0:13:02.9
+their back uh you know when they were little kids came over like boat people right and uh
+
+0:13:02.9 --> 0:13:09.5
+you know and now they're you know they've they've really claimed a lot of that monetary sovereignty
+
+0:13:09.5 --> 0:13:16.1
+they're multi-millionaires um you know we're we're talking about this and just you know we're
+
+0:13:16.1 --> 0:13:24.7
+taking america into cypher space like that's what we're doing right like the idea of america the
+
+0:13:24.7 --> 0:13:30.6
+idea of the declaration of independence the i the the implementation through the constitution
+
+0:13:30.6 --> 0:13:38.3
+and some of your most important clauses in the constitution are the monetary clauses because
+
+0:13:38.3 --> 0:13:42.8
+gold and silver they're not just barbarous relics but they're essential checks and balances in the
+
+0:13:42.8 --> 0:13:47.1
+political machinery. They belong in the same class as constitutions and bills of right,
+
+0:13:47.1 --> 0:13:51.3
+as Mises says, because they protect against despotic inroads on the part of governments.
+
+0:13:52.2 --> 0:13:59.0
+They protect you from having your wealth siphoned off through inflation, which is a form of taxation
+
+0:13:59.0 --> 0:14:06.2
+without representation or due process of law. When unelected bureaucrats, monetary elites at
+
+0:14:06.2 --> 0:14:13.2
+the federal reserve are able to confiscate wealth that way they circumvent the the checks and
+
+0:14:13.2 --> 0:14:18.6
+balances of how congress who has power over the purse is supposed to be able to get these revenues
+
+0:14:19.7 --> 0:14:26.4
+so i mean all like this is such an american idea you know people it's freedom of speech
+
+0:14:26.4 --> 0:14:33.2
+you know cryptography of speech as the u.s supreme court has held um freedom of association freedom
+
+0:14:33.2 --> 0:14:42.9
+of contract uh private keys you know criminal procedure no no you know i mean fourth fifth and
+
+0:14:42.9 --> 0:14:50.4
+sixth amendments rights against seizures encryption i mean all of this stuff like is just so american
+
+0:14:50.4 --> 0:14:58.2
+you know and so like what what you gonna do you know are you gonna are you gonna are you gonna
+
+0:14:58.2 --> 0:15:01.6
+to like claim your monetary sovereignty hold
+
+0:15:01.6 --> 0:15:07.9
+hold your own private keys run your own full node that's how you fight the war today you don't have
+
+0:15:07.9 --> 0:15:13.7
+you don't like you got all these people running around like picking up tear gas stuff in hong kong
+
+0:15:13.7 --> 0:15:21.4
+or venezuela or like all of these political protests across the planet and yet they don't
+
+0:15:21.4 --> 0:15:30.0
+protest with the thing that has the most power to protest with it wasn't the marches that changed
+
+0:15:30.0 --> 0:15:36.5
+the civil rights for black people in america it was the protests with people like rosa parks
+
+0:15:37.2 --> 0:15:44.3
+that's how martin luther king primarily strategized was the protest the bus protests
+
+0:15:44.3 --> 0:15:53.4
+you know like why are you feeding your oppressor like take those resources in and starve them to
+
+0:15:53.4 --> 0:16:00.0
+death you have the ability to like you have the ability to do that for real like you know so
+
+0:16:00.0 --> 0:16:03.6
+So you're going to whine and complain about the political process, but you're not going
+
+0:16:03.6 --> 0:16:05.9
+to, you're not going to vote with your money.
+
+0:16:08.0 --> 0:16:09.0
+Like, wow.
+
+0:16:09.4 --> 0:16:12.1
+Well, can you blame people too?
+
+0:16:12.3 --> 0:16:15.1
+Do you think they've been lulled into a false sense of security?
+
+0:16:15.6 --> 0:16:20.2
+And I think there may be a conservative effort not to educate people about how the monetary
+
+0:16:20.2 --> 0:16:24.1
+system works and maybe don't even know how they can fix their problem more.
+
+0:16:24.3 --> 0:16:26.5
+Oh, that's, that's, that's definitely a problem.
+
+0:16:26.5 --> 0:16:45.2
+And why, you know, when I'm saying like you're stepping onto the battlefield of ideas and it's important, like there's only one profession that is protected in the U.S. Constitution, the freedom of the press, because ideas can only be overcome by other ideas.
+
+0:16:45.5 --> 0:16:48.3
+Power and force are impotent against the power of ideas.
+
+0:16:48.3 --> 0:16:55.8
+So, I mean, of course, like, you know, that's always been the totalitarian's resort.
+
+0:16:56.2 --> 0:17:00.4
+Silence the truth teller, you know, stick Galileo on house arrest.
+
+0:17:01.7 --> 0:17:07.9
+I mean, but, you know, you build this tube with some glass in it and you're like, hey, look in here.
+
+0:17:08.1 --> 0:17:09.4
+Whoa, whoa, what's up there?
+
+0:17:09.7 --> 0:17:13.6
+I mean, like, Bitcoin is that, you know?
+
+0:17:13.8 --> 0:17:17.9
+Like, this is science and this is math.
+
+0:17:18.3 --> 0:17:21.5
+Like applied cryptography, applied financial cryptography.
+
+0:17:21.7 --> 0:17:22.6
+That's what we're doing here.
+
+0:17:23.1 --> 0:17:34.0
+And what it yields for us is it yields a tool that is just so powerful and so force, like it's such a force multiplier.
+
+0:17:35.8 --> 0:17:38.5
+And it's so important to it.
+
+0:17:38.5 --> 0:17:44.8
+So this morning in Marty's Ben, I wrote about the effects of inflationary policy on family formation and stuff like that.
+
+0:17:44.8 --> 0:17:54.2
+So not only should we be fighting this for freedom, but like literally the fabric of society depends on the ability to accumulate and save capital over time.
+
+0:17:54.3 --> 0:18:06.7
+And we've seen over the last five decades, single worker homes go to double worker homes, go to one, go to both parents working two jobs, not everywhere.
+
+0:18:06.7 --> 0:18:13.8
+but again birth rates are going down people are delaying family formation and a lot of people
+
+0:18:13.8 --> 0:18:19.8
+would point at debt accumulation and the incentives that our system currently incentivizes yeah there
+
+0:18:19.8 --> 0:18:26.8
+was recently an article on muses on the same topic right and you know the truth of matter is
+
+0:18:26.8 --> 0:18:34.9
+is like individuals, communities, and nations that attack
+
+0:18:34.9 --> 0:18:40.2
+or otherwise set up incentives that attack the institution of the family,
+
+0:18:40.4 --> 0:18:48.1
+they will pay the price because the family is the natural order of things.
+
+0:18:49.5 --> 0:18:55.3
+And that's how, I mean, you know, a lot of women think like,
+
+0:18:55.3 --> 0:19:02.9
+oh like i want to go become a whatever at a wherever you know managing director at goldman
+
+0:19:02.9 --> 0:19:10.3
+sax they think that's important like some title something outside of themselves i mean the hand
+
+0:19:10.3 --> 0:19:18.4
+that rocks the cradle is the hand that rules the world like there is no more important and
+
+0:19:18.4 --> 0:19:26.6
+and fundamentally rewarding uh activity that one can be engaged in than you know motherhood
+
+0:19:26.6 --> 0:19:34.3
+and fatherhood and which is why we're all here i mean that's how we got here right yeah like
+
+0:19:34.3 --> 0:19:40.9
+eight billion of seven billion of us or eight billion of us and you know fiat money fiat
+
+0:19:40.9 --> 0:19:51.3
+families sound money sound families and like the disintegration of the family worldwide across
+
+0:19:51.3 --> 0:20:01.6
+socioeconomic classes as well cry like we're like how happy are you guys like right i mean for real
+
+0:20:01.6 --> 0:20:08.9
+like you know it doesn't matter how much money you have if you're not happy like you know and
+
+0:20:08.9 --> 0:20:16.7
+more money more problems and so you know it fiat like safety and rights in the bitcoin standard
+
+0:20:16.7 --> 0:20:21.6
+you got fiat money you get fiat food you get fiat art you get you get all of these negative
+
+0:20:21.6 --> 0:20:26.6
+consequences to society because at the end of the day you're not respecting property rights
+
+0:20:26.6 --> 0:20:35.6
+which is uh how we acute it's the fruits of our labor from what we chose in the past you know
+
+0:20:35.6 --> 0:20:43.0
+which you know you you need to have agency in the present so no habeas you know habeas corpus is
+
+0:20:43.0 --> 0:20:48.7
+protects that shouldn't be murdering people you know that's right to life that's our agency in
+
+0:20:48.7 --> 0:20:57.1
+the future and you know Mises talks about the creative genius where you're doing the work
+
+0:20:57.1 --> 0:21:01.7
+because it's intrinsically fulfilling not necessarily to like make some money out of it
+
+0:21:01.7 --> 0:21:13.4
+right and you know what what other occupation or activity can you be engaged in where you're going
+
+0:21:13.4 --> 0:21:19.9
+to be able to be doing this creative genius type of work that is just intrinsically fulfilling
+
+0:21:19.9 --> 0:21:30.5
+than the institution of the family and and so yeah I mean people just they just get so distracted
+
+0:21:30.5 --> 0:21:37.5
+and confused they think that like their little dog is their kid for real well i actually had a
+
+0:21:37.5 --> 0:21:42.3
+conversation about this yesterday this exact topic uh a friend of mine was walking down the street
+
+0:21:42.3 --> 0:21:47.8
+and then a woman was walking two dogs and uh one of them was taking up most of the sidewalk and
+
+0:21:48.3 --> 0:21:53.1
+a man in front of her him asked her if she could move the dog and she immediately freaked out like
+
+0:21:53.1 --> 0:21:58.7
+he was attacking the dog got triggered yeah or whatever her quote-unquote kids yeah no those
+
+0:21:58.7 --> 0:22:05.0
+are dogs those aren't humans humans have the capacity for emotion and feeling and they have
+
+0:22:05.0 --> 0:22:10.6
+the capacity for thought and reason and that's what distinguishes a human or a human type of
+
+0:22:10.6 --> 0:22:17.8
+mind from an animal well and this is i mean this is probably the third episode in a row i brought
+
+0:22:17.8 --> 0:22:24.0
+up kanye but uh it's funny his his latest i don't know i haven't followed his latest level he's
+
+0:22:24.0 --> 0:22:27.9
+sort of turning his back on the culture and it's it's funny we talk about these family values and
+
+0:22:27.9 --> 0:22:33.2
+what does the culture um brings up the question what is the culture and what values is culture
+
+0:22:33.8 --> 0:22:38.6
+expounding on on society today and if you look at MuSig and pop culture in particular
+
+0:22:38.6 --> 0:22:45.5
+my people my age and uh below and you're incentivized to go fuck as many bitches as
+
+0:22:45.5 --> 0:22:50.3
+possible hit tinder as hard as possible and all the MuSig's about perks and stuff like that
+
+0:22:50.3 --> 0:22:55.4
+you really think that's going to bring you happiness i don't certainly not no i mean even
+
+0:22:55.4 --> 0:22:59.5
+And it's a rhetorical question of the person on the other side of the interview, right?
+
+0:22:59.6 --> 0:23:00.7
+That's like listening to that.
+
+0:23:01.0 --> 0:23:03.4
+Like, what do you think is really going to bring happiness?
+
+0:23:04.4 --> 0:23:06.9
+You know, and happiness, you want the flower?
+
+0:23:07.2 --> 0:23:08.8
+You got to, it's about soil.
+
+0:23:09.1 --> 0:23:09.8
+It's about manure.
+
+0:23:10.3 --> 0:23:12.4
+It's about like weed in the garden.
+
+0:23:13.6 --> 0:23:17.8
+Like the consequence is the flower, right?
+
+0:23:17.8 --> 0:23:31.6
+and uh you're the the the way the human mind is structured like the highest form of that intrinsic
+
+0:23:31.6 --> 0:23:39.2
+reward for the creative genius is going to be in that institution between a male and a female
+
+0:23:39.2 --> 0:23:44.3
+that's just the that's how the the physics of the human mind are structured
+
+0:23:46.7 --> 0:23:52.8
+and you know you can you can have a black lab and like paint it white it doesn't make it a
+
+0:23:52.8 --> 0:24:00.7
+dalmatian for real like you're just gonna wreck yourself and uh and so you know i think a lot of
+
+0:24:00.7 --> 0:24:06.8
+people just get themselves very confused uh they're they're making choices that make them
+
+0:24:06.8 --> 0:24:14.2
+miserable misery loves company so they all get together have their own echo chamber you'll notice
+
+0:24:14.2 --> 0:24:21.1
+that, you know, when you start to change your life and live a better life, you will, you
+
+0:24:21.1 --> 0:24:29.1
+will no longer, uh, be associating with people that were living a previous type of life.
+
+0:24:29.2 --> 0:24:30.4
+Have you experienced this yourself?
+
+0:24:31.5 --> 0:24:35.8
+Yeah, a little bit, I suppose, you know, I mean, just as you go through life and you
+
+0:24:35.8 --> 0:24:39.5
+have different friends come into your life and different friends kind of fade away.
+
+0:24:40.9 --> 0:24:48.2
+you know we gravitate naturally towards people who have things in common with us where we where
+
+0:24:48.2 --> 0:24:55.5
+we love the same thing you know we just naturally segregate ourselves you know go look at meetup
+
+0:24:55.5 --> 0:24:59.7
+you got meetup groups for people with boston terriers and german shepherds and cats and
+
+0:24:59.7 --> 0:25:05.3
+parrots and like everybody's got different things that they love and that's how you you end up
+
+0:25:05.3 --> 0:25:13.0
+segregating yourself. And so, um, as you begin to try and change those things that you love and
+
+0:25:13.0 --> 0:25:18.0
+value and how you're allocating your time and your attention and your emotional energy, um,
+
+0:25:18.8 --> 0:25:23.7
+you're going to naturally start changing the communities of people that you're interacting
+
+0:25:23.7 --> 0:25:29.7
+with. Yeah, no, it's, it's powerful. And you're somebody who's actively trying to change our
+
+0:25:29.7 --> 0:25:33.9
+reality via Bitcoin. You're hard at work in Wyoming in particular. I think this is a great
+
+0:25:33.9 --> 0:25:38.8
+segue to what you guys are doing in Wyoming. You have to put yourself forward and act. And it seems
+
+0:25:38.8 --> 0:25:45.8
+like Wyoming is the ground zero for Bitcoin action in American law right now. Oh yeah. I mean, what
+
+0:25:45.8 --> 0:25:52.4
+we're doing in Wyoming is a huge deal. I mean, this is a special purpose depository bank. So what
+
+0:25:52.4 --> 0:25:59.0
+does this mean? It's a bank. Like that's a big deal regulated by the banking commissioner. Well,
+
+0:25:59.0 --> 0:26:05.3
+first we started with a massive jurisdictional land grab uh with property rights defining property
+
+0:26:05.3 --> 0:26:11.0
+rights for digital assets you know so that sets up potential constitutional challenges that the feds
+
+0:26:11.0 --> 0:26:15.4
+try to like do something different because states are in charge of property rights not the fed
+
+0:26:15.4 --> 0:26:22.1
+they can deal with copyrights and patents but not with not with this stuff and uh yeah so we you
+
+0:26:22.1 --> 0:26:28.8
+know we started there we've uh we got a bank to like custody this type of property so special
+
+0:26:28.8 --> 0:26:36.4
+purpose repository depository depository depository yeah it's not a github repo no it's a depository
+
+0:26:36.4 --> 0:26:41.9
+so what does that mean is it special uh so they hold they they can take deposits but they can't
+
+0:26:41.9 --> 0:26:49.9
+lend okay so it's 100 bailment you know they'll custody the digital assets and then once you know
+
+0:26:49.9 --> 0:26:56.6
+once they're once we have custodianship like this built on a solid legal protocol solid legal
+
+0:26:56.6 --> 0:27:03.8
+foundation uh then you know we're able to have like pension money come into the space you know
+
+0:27:03.8 --> 0:27:10.6
+we're able to have funds and big institutions so you know this is all prerequisite for that type of
+
+0:27:10.6 --> 0:27:17.7
+uh for that type of activity and yeah and being a full-fledged bank i mean that comes with all
+
+0:27:17.7 --> 0:27:24.5
+the rights and benefits that attach to being a bank and so when you're trying to get the this
+
+0:27:24.5 --> 0:27:30.4
+legal structure set in order this base set in order um how are you are you trying to make the
+
+0:27:30.4 --> 0:27:34.2
+attack surface as small as possible how are you thinking about the precedent that you guys are
+
+0:27:34.2 --> 0:27:39.6
+setting with these laws yeah so i mean we one of the bills actually sets up a chancery court for
+
+0:27:39.6 --> 0:27:46.5
+uh digital asset disputes you know so we'll be you know in terms of precedent like you know just
+
+0:27:46.5 --> 0:27:52.6
+like delaware has a lot of uh precedent for corporate law we'd have the same type of thing
+
+0:27:52.6 --> 0:28:01.9
+going on in wyoming with blockchain law right um yeah the the bills all really dovetail in on each
+
+0:28:01.9 --> 0:28:08.4
+other uh we passed five last year eight this year another five just passed committee and hopefully
+
+0:28:08.4 --> 0:28:15.4
+it'll get passed in uh the next legislative session early 2020 so that'll be 18 laws total
+
+0:28:15.4 --> 0:28:17.3
+that are now
+
+0:28:17.3 --> 0:28:19.4
+that are all working
+
+0:28:19.4 --> 0:28:21.2
+in harmony with each other
+
+0:28:21.2 --> 0:28:23.2
+and there's like a
+
+0:28:23.7 --> 0:28:25.3
+like a innovation
+
+0:28:25.3 --> 0:28:27.4
+sandbox you know so that you can
+
+0:28:27.4 --> 0:28:29.4
+do a startup without having to worry
+
+0:28:29.4 --> 0:28:31.1
+about filling out a 3500 page
+
+0:28:31.1 --> 0:28:32.4
+bit license application
+
+0:28:34.5 --> 0:28:35.3
+one of them is
+
+0:28:35.3 --> 0:28:36.7
+going to be code of speech
+
+0:28:36.7 --> 0:28:39.4
+and so no criminal prosecution for writing
+
+0:28:39.4 --> 0:28:41.2
+code that's huge
+
+0:28:41.2 --> 0:28:43.4
+I mean that's going to be a nice
+
+0:28:43.4 --> 0:28:43.9
+safe haven
+
+0:28:43.9 --> 0:28:50.7
+uh which you know that's one of the things i really wanted because one of my friends who's
+
+0:28:50.7 --> 0:28:57.7
+bitcoin core developer you know back when bitcoin back in like early 2011 he put 500 000 into a
+
+0:28:57.7 --> 0:29:04.4
+client trust account with an attorney so that just in case like he would get prosecuted for
+
+0:29:04.4 --> 0:29:11.0
+contributing to bitcoin uh bitcoin core bitcoin qt at the time right so there's a lot of opportunity
+
+0:29:11.0 --> 0:29:21.1
+costs there for him uh what uh what precedent does the the 90s pgp war precedent have yeah i mean that
+
+0:29:21.1 --> 0:29:27.9
+helps a ton too because uh it establishes cryptography as freedom of speech and so you
+
+0:29:27.9 --> 0:29:34.6
+know that's that's very helpful protected by first amendment uh used to be illegal to export
+
+0:29:34.6 --> 0:29:40.8
+cryptography under the munitions act um you know imagine if we imagine if github had to take down
+
+0:29:40.8 --> 0:29:45.4
+the repo you know or or things like this they're starting to do that for certain for certain
+
+0:29:45.4 --> 0:29:51.1
+countries yeah which you know maybe we need to be moving things to something a little bit more
+
+0:29:51.1 --> 0:29:56.6
+reliable i think people are talking about that yeah git lab or something you know various things
+
+0:29:56.6 --> 0:30:00.1
+but um yeah the
+
+0:30:00.8 --> 0:30:07.7
+Another one of the laws, so we're going to be basically repealing a bunch of money transmission laws.
+
+0:30:07.9 --> 0:30:08.8
+Not all of them.
+
+0:30:08.9 --> 0:30:14.6
+We wanted to do all of them, but take as much territory as you can reasonably be taking, right?
+
+0:30:15.7 --> 0:30:22.0
+Another one's a digital asset amendment, so it's basically a cleanup bill for the previous bills that we've passed.
+
+0:30:22.0 --> 0:30:28.6
+you know because you get this stuff passed but maybe they're it doesn't work exactly as intended
+
+0:30:28.6 --> 0:30:33.5
+and you had more eyes looking at it and seeing how it would work so yeah let's like clean it up a
+
+0:30:33.5 --> 0:30:40.1
+little bit right the law is kind of like writing code it's just legal code right um there's a
+
+0:30:40.1 --> 0:30:48.0
+another one of the the bills would be a sbdi amendment for retail so that would be good
+
+0:30:49.3 --> 0:30:56.9
+um no we talked about no no criminal prosecution just for writing code and then another one that
+
+0:30:56.9 --> 0:31:06.2
+i i really wanted is no compelled disclosure of private keys in a civil administrative or
+
+0:31:06.2 --> 0:31:14.4
+legislative proceeding so and we we wanted to have even judicial but one of the senators made
+
+0:31:14.4 --> 0:31:21.1
+us kind of carve out criminal prosecutions could require the compelling of a private key but that's
+
+0:31:21.1 --> 0:31:27.1
+kind of the only only exception area so if we can get that passed i think that would be really good
+
+0:31:27.1 --> 0:31:34.4
+um because with hierarchical deterministic wallets if you have a if you have a child private
+
+0:31:34.4 --> 0:31:41.0
+key in a in a parent public key you can derive like parent private keys right so i mean that
+
+0:31:41.0 --> 0:31:45.5
+could just create a huge disaster for custodians if they're having to disclose private keys
+
+0:31:45.5 --> 0:31:52.8
+um that's not to say that a court couldn't order you to transfer the bitcoin they just couldn't
+
+0:31:52.8 --> 0:31:57.8
+require you to disclose the private key it's probably good for civil asset forfeiture too
+
+0:31:57.8 --> 0:32:04.6
+i would imagine uh yeah i mean as a protection against it yeah it helps helps as a protection
+
+0:32:05.7 --> 0:32:10.2
+you don't necessarily want to get in a situation where you're like well i lost it in a boating
+
+0:32:10.2 --> 0:32:16.7
+accident you know because the judge doesn't believe you you might have a problem on your hands
+
+0:32:16.7 --> 0:32:24.6
+um but yeah especially under like 526 of the bankruptcy code you know that that could be a
+
+0:32:24.6 --> 0:32:30.4
+real problem why is that well you could be held in civil contempt okay so he could throw you in
+
+0:32:30.4 --> 0:32:34.8
+the pokey indefinitely not able to challenge your detention if he thinks you have the keys
+
+0:32:35.9 --> 0:32:40.2
+um yeah so like craig wright for example i mean there's a judgment against him
+
+0:32:40.2 --> 0:32:47.2
+and he represented that he had the funds so they entered into settlement negotiations and then he
+
+0:32:47.2 --> 0:32:55.5
+comes and says oh i lost him in a boating accident like if the judge like if he tries to declare
+
+0:32:55.5 --> 0:33:01.9
+bankruptcy can hold him in contempt or yeah the judge might because the judge might be like you
+
+0:33:01.9 --> 0:33:07.7
+know what you you said you had these keys you represented yourself as satoshi and that you
+
+0:33:07.7 --> 0:33:12.0
+represented yourself as having these keys you entered into settlement negotiations and now
+
+0:33:12.0 --> 0:33:15.9
+you're saying you don't have them well i don't believe you so i'm going to hold you in contempt
+
+0:33:15.9 --> 0:33:22.4
+to court put you in jail until you move the bitcoin so craig wright may possibly sit in jail
+
+0:33:22.4 --> 0:33:28.2
+forever yeah i mean we have precedent for this with the there the the real dangerous nexus here
+
+0:33:28.2 --> 0:33:36.1
+are the offshore asset protection trust cases and so like there was one case uh where the person
+
+0:33:36.1 --> 0:33:42.5
+created an offshore trust and wired the money into it to get away from a creditor a fraudulent
+
+0:33:42.5 --> 0:33:48.8
+conveyance and the judge was like well tell the trustee to wire the money back and he was like
+
+0:33:48.8 --> 0:33:56.2
+well i don't have any powers over the trustee and the and the judge was like well i don't believe
+
+0:33:56.2 --> 0:34:04.8
+you so he held him in civil contempt put him in jail and eventually a new judge got assigned to
+
+0:34:04.8 --> 0:34:11.4
+the case and let him out of jail 14 years later oh my gosh so he didn't give in he didn't move
+
+0:34:11.4 --> 0:34:17.4
+the money over 14 years maybe maybe he really didn't have the power to or maybe he just really
+
+0:34:17.4 --> 0:34:23.7
+didn't like the ex-wife or whoever the other side of the the case was but uh you know that's kind of
+
+0:34:23.7 --> 0:34:31.4
+scary scary um so are you looking at this wyoming legal framework as something that can be
+
+0:34:31.4 --> 0:34:37.2
+form fit across states across the country well are you going to get the political will in all
+
+0:34:37.2 --> 0:34:42.3
+these states to pass bills like this i mean some states have already copied and passed a bill here
+
+0:34:42.3 --> 0:34:49.6
+or bill there but none of like passed the comprehensive set and and it's really
+
+0:34:50.9 --> 0:34:58.2
+it's going to take a lot to get some of these states there it was hard to get wyoming there
+
+0:34:58.2 --> 0:35:04.6
+and wyoming really wants this type of stuff you know the the banking lobby is very strong in a
+
+0:35:04.6 --> 0:35:11.1
+lot of these states the uniform uh law commission the uniform commercial code because we're dealing
+
+0:35:11.1 --> 0:35:18.2
+with like right property rights and definitions of that and like all types of stuff so um
+
+0:35:18.9 --> 0:35:24.4
+you know finding that political will might be difficult let alone like it's already passed in
+
+0:35:24.4 --> 0:35:29.4
+wyoming why don't you just go set up shop there yeah so i mean you're a bank you're a bank and
+
+0:35:29.4 --> 0:35:35.3
+you like banks can do interstate banking so how do you how do you envision uh if these laws are
+
+0:35:35.3 --> 0:35:41.9
+past wyoming a bitcoin blockchain world uh blossoming in wyoming yeah that's the that's
+
+0:35:41.9 --> 0:35:47.9
+the hope you know uh caitlin was at the football game and saw the governor a couple days ago and
+
+0:35:47.9 --> 0:35:52.9
+he was like where are my applications you know so the governor's like i i want you know i want the
+
+0:35:52.9 --> 0:35:59.0
+the kraken the mighty krakens of the world and the coin bases and the you know the the other
+
+0:35:59.0 --> 0:36:04.9
+companies to be filing these applications for speedy banks uh he wants them you know and the
+
+0:36:04.9 --> 0:36:10.5
+banking commissioner wants them and the legislature wants them like they want jobs to come to wyoming
+
+0:36:10.5 --> 0:36:14.8
+with these things what kind of advantage could this afford wyoming if they're the first to do it
+
+0:36:14.8 --> 0:36:22.2
+Oh, I mean, you're, you're on the forefront of this just global changing technology.
+
+0:36:23.7 --> 0:36:29.9
+You know, Wyoming already wants to compete with LLCs and corporate formations and trusts
+
+0:36:29.9 --> 0:36:30.9
+and stuff like that.
+
+0:36:31.1 --> 0:36:35.8
+So, you know, being able to weave all of this stuff in with the secretary of state and business
+
+0:36:35.8 --> 0:36:41.2
+entities, you know, they're, they're competing with Delaware and in Nevada.
+
+0:36:41.4 --> 0:36:41.6
+Right.
+
+0:36:41.6 --> 0:36:52.4
+And so, you know, having this type of legal landscape in place just helps them be a much more competitive jurisdiction in a lot of those regards.
+
+0:36:52.8 --> 0:36:59.4
+You know, and costs are going to be tremendously lower for institutions that come to Wyoming.
+
+0:37:00.1 --> 0:37:08.1
+In a lot of cases, you're like Delaware or California, you know, you're paying income tax, you're paying franchise taxes, you're paying.
+
+0:37:08.1 --> 0:37:13.4
+you might if you're a crypto exchange you might be paying taxes on the total amount of customer
+
+0:37:13.4 --> 0:37:18.4
+assets you're holding you know in wyoming is going to be drastically drastically lower
+
+0:37:19.5 --> 0:37:26.4
+in terms of overall tax burden you know for for companies to move over there and yet with
+
+0:37:26.4 --> 0:37:30.6
+commerce clause under the u.s constitution and some of the acts that congress has passed
+
+0:37:30.6 --> 0:37:37.4
+you'll still be able to service customers outside of wyoming so you know if you're doing it all
+
+0:37:37.4 --> 0:37:42.8
+right and correct so so people are going to be uh dismayed that they've gone all the way through
+
+0:37:42.8 --> 0:37:47.6
+the bit license process only to find that uh they should have domiciled in wyoming well
+
+0:37:48.2 --> 0:37:55.4
+in their defense it wyoming didn't exist yeah when they went like the bit license came out but
+
+0:37:55.4 --> 0:38:05.2
+it's like it's kind of just a hodgepodge like duct tape together right like this is this is
+
+0:38:05.2 --> 0:38:11.1
+statute that's been enacted by a legislature and signed by a governor it's not just like
+
+0:38:11.1 --> 0:38:16.8
+administrative rules or something it's not the department of finance just yeah the dfs yeah um
+
+0:38:16.8 --> 0:38:24.4
+i mean this is like this is signed by the governor into law after being passed by both houses in
+
+0:38:24.4 --> 0:38:32.3
+wyoming 18 you know 13 bills so far another five coming up they all dovetail together you know and
+
+0:38:34.6 --> 0:38:43.1
+the governor is the commander-in-chief of wyoming like he's wyoming is a sovereign entity just like
+
+0:38:43.1 --> 0:38:48.9
+the u.s government is or just like california is or just like germany is so i mean this is
+
+0:38:48.9 --> 0:38:54.8
+this is serious like legislation would you ever imagine this happening this fast five years ago
+
+0:38:55.9 --> 0:39:04.2
+no um no not really i mean the speed at which this industry is moving is just unbelievable
+
+0:39:04.2 --> 0:39:10.0
+yeah that's why i think it's a good time to segue into the update on the uh seven network effects
+
+0:39:10.0 --> 0:39:17.3
+and oh yeah i i know a thing or two about that yeah well like so what do you like we've we still
+
+0:39:17.3 --> 0:39:22.8
+been like in a bear market if you will we're still haven't reached last all-time highs for a while
+
+0:39:22.8 --> 0:39:28.3
+but it seems like we have four-year cycles right yeah plan b's how is this cycle compared to the
+
+0:39:28.3 --> 0:39:39.5
+last one uh bear market of 20 uh 18 2019 to 2015 20 2014 2016 yeah i mean the the previous one was
+
+0:39:39.5 --> 0:39:51.0
+just brutal um like a kraken you know we i uh hummingbird and i led that round in early 2014
+
+0:39:52.7 --> 0:40:01.6
+we lay jesse had to lay off like 65 of the staff so he was down to like 10 or 12 employees or
+
+0:40:01.6 --> 0:40:07.1
+something like that and then hummingbird and i didn't did and some other investors like
+
+0:40:07.1 --> 0:40:11.8
+funded a an extension round they kept cracking alive
+
+0:40:13.6 --> 0:40:18.3
+thank god they're thriving right now it seems what's that so they're thriving right now it's
+
+0:40:18.3 --> 0:40:25.7
+mighty kraken yeah i mean got like 800 employees or something like that uh and have a pot and and
+
+0:40:25.7 --> 0:40:31.4
+even in the bear market they've had a a significant operating margin you know making money cash flow
+
+0:40:31.4 --> 0:40:39.4
+positive in the bear market like totally different um the infrastructure companies you know the
+
+0:40:39.4 --> 0:40:46.7
+industry as a whole the strength the cash that's flowing the the gdp of the uh crypto economy uh
+
+0:40:46.7 --> 0:40:50.8
+Just the amount of wealth that's in it, the security of the network.
+
+0:40:51.5 --> 0:40:52.8
+Look at the hash rate.
+
+0:40:53.5 --> 0:40:58.4
+Like, I mean, we're just way, way, way far ahead.
+
+0:40:58.6 --> 0:41:04.3
+You were mentioning at the conference that you went to yesterday, they were saying $100 billion notional?
+
+0:41:05.1 --> 0:41:05.8
+No, no.
+
+0:41:06.2 --> 0:41:08.5
+This was a capstone.
+
+0:41:08.7 --> 0:41:13.1
+They did a conference for a bunch of, like, macro people in New York.
+
+0:41:13.1 --> 0:41:20.1
+so like goldman and morgan and uh a bunch of funds and stuff were there but they were someone
+
+0:41:20.1 --> 0:41:24.9
+was taught gave a presentation on the derivatives market and there was a there's about a billion
+
+0:41:24.9 --> 0:41:30.4
+dollars a month of notional uh happening in the derivatives markets so the puts and calls
+
+0:41:30.4 --> 0:41:38.5
+not necessarily swaps like bitmax but like puts and calls and so yeah i mean it's all getting
+
+0:41:38.5 --> 0:41:46.6
+built out you know be like we have we have bit licenses we have speedy banks we have you know
+
+0:41:46.6 --> 0:41:52.2
+they're going to start getting approved and licenses we've got yeah so if we want to go
+
+0:41:52.2 --> 0:41:57.8
+down the network effects you know first network effect of speculation you need you need uh the
+
+0:41:57.8 --> 0:42:04.5
+ability to custody bitcoins you know previously that that's why i funded armory right i mean now
+
+0:42:04.5 --> 0:42:11.6
+we've got we've got speedy banks like like fidelity can custody like legally
+
+0:42:11.6 --> 0:42:16.2
+with a with a an arisa fiduciary can custody with with one of these speedy
+
+0:42:16.2 --> 0:42:23.0
+banks you know that's huge just such a huge difference you know it puts the
+
+0:42:23.0 --> 0:42:31.0
+asset class in play after you custodian like we need exchanges you know used to
+
+0:42:31.0 --> 0:42:37.4
+mount gox and you know kraken almost died in the last bear market what exchanges do we have now
+
+0:42:38.0 --> 0:42:45.6
+the mighty kraken's like crushing it coinbase is crushing it uh we got hundreds of exchanges
+
+0:42:45.6 --> 0:42:51.0
+that do a billion a month of volume or more uh whether they're all coin exchanges or just
+
+0:42:51.0 --> 0:42:56.2
+across the board we got we have all these different exchanges that cater to to different
+
+0:42:56.2 --> 0:43:06.2
+markets like btc turk in turkey or australia or wherever we've got otc is huge um you know kraken's
+
+0:43:06.2 --> 0:43:12.0
+otc desk is one of the largest that they seem to be out competing like you know the cumberlands or
+
+0:43:12.0 --> 0:43:17.7
+the circles or whatever taking business from them so that's getting highly competitive uh the the
+
+0:43:17.7 --> 0:43:25.2
+otc desk we we have market makers and algorithmic trading and arbitraging that's happening across
+
+0:43:25.2 --> 0:43:30.2
+the industry we have volumes happening on lots and lots of different exchanges it's not like we
+
+0:43:30.2 --> 0:43:35.7
+just have one exchange you know we got lots of them and then we got derivatives exchanges we've
+
+0:43:35.7 --> 0:43:41.4
+got backed and we've got bitmax and we've got ledger x and we've got aris exchange and like
+
+0:43:41.4 --> 0:43:47.2
+you know there's just so much more infrastructure built you know and so this is all first network
+
+0:43:47.2 --> 0:43:51.7
+effect stuff yeah we're gonna have that's what i'm interested to see next bull run are we gonna
+
+0:43:51.7 --> 0:43:56.7
+to have a coin base not being functional when people are trying to buy like i think i can see
+
+0:43:56.7 --> 0:44:01.5
+there being so many on and off ramps now that that might be mitigated yeah what difference is it
+
+0:44:01.5 --> 0:44:07.0
+going to make like you got square app right and square apps i mean square apps taking down
+
+0:44:07.9 --> 0:44:14.7
+11 of the bitcoin the bitcoin block rewards every quarter every quarter i mean that's how much
+
+0:44:14.7 --> 0:44:19.6
+they're selling yeah right i mean like this is this and then we're going to cut that in half
+
+0:44:19.6 --> 0:44:25.7
+like with the happening and yeah i mean we've got we've got major players in there now like square
+
+0:44:25.7 --> 0:44:32.3
+and everything so yeah i mean previously you know you get you get a crazy you get crazy market
+
+0:44:32.3 --> 0:44:37.5
+momentum and coinbase and cracking go down you know because you just can't handle it well guess
+
+0:44:37.5 --> 0:44:43.8
+what they've all built their systems in the last couple years they're ready for a big influx you
+
+0:44:43.8 --> 0:44:50.0
+You know, they can probably handle 20x more than what they were able to handle the last cycle.
+
+0:44:50.8 --> 0:44:54.4
+Plus, we've got a lot of other providers out there, too.
+
+0:44:54.6 --> 0:44:59.6
+So the overall capacity of the ecosystem is greatly increased, in my opinion.
+
+0:44:59.9 --> 0:45:04.3
+Do you ever worry that the infrastructure is outpacing the, uh, the protocol or second
+
+0:45:04.3 --> 0:45:05.1
+layers on top of it?
+
+0:45:06.6 --> 0:45:08.6
+Um, I, not really.
+
+0:45:08.6 --> 0:45:10.7
+I mean, that's fifth network effect, right?
+
+0:45:11.3 --> 0:45:15.4
+Um, so we'll get there eventually or second network effect.
+
+0:45:15.6 --> 0:45:20.7
+Uh, we saw that in the previous run, you know, transaction fees got pretty expensive.
+
+0:45:21.1 --> 0:45:27.0
+Maybe there was some self dealing with, with Bitmain or, or other favorite actors in the
+
+0:45:27.0 --> 0:45:27.4
+space. Right.
+
+0:45:27.6 --> 0:45:36.6
+um but look at lightning network it's going on down the road uh i think it's getting a lot more
+
+0:45:36.6 --> 0:45:41.9
+usage the usage is happening where we can't necessarily observe it because you know we
+
+0:45:41.9 --> 0:45:46.8
+have onion routing built in and we have different types of nodes and creative use cases are emerging
+
+0:45:46.8 --> 0:45:51.3
+like what's that did you see that last week yeah what's that i i mean that's really cool imagine
+
+0:45:51.3 --> 0:45:57.0
+if we could have like a decentralized censorship resistant twitter or type function take it even
+
+0:45:57.0 --> 0:46:01.6
+further alipay wechat like you can yeah right you can do everything in a censorship resistant
+
+0:46:01.6 --> 0:46:08.1
+fashion with satellites right all satellites are so cool um yeah so i mean that's second
+
+0:46:08.1 --> 0:46:13.4
+and third network effects of merchants and consumers uh you know backed is going to be
+
+0:46:13.4 --> 0:46:20.3
+launching a retail app app that uh starting off with starbucks uh microsoft maybe they'll weave
+
+0:46:20.3 --> 0:46:26.2
+it into fortnight or something they have a competitor now with a late night yeah yeah you
+
+0:46:26.2 --> 0:46:32.5
+got all you got like these uh these games being built on lightning network and uh so i mean that
+
+0:46:32.5 --> 0:46:40.4
+second third network effects fourth network effect of the miners uh i think we're you know so
+
+0:46:40.4 --> 0:46:47.4
+there's three billion dollars a year of revenue for miners and so you know that's a highly
+
+0:46:47.4 --> 0:46:52.7
+competitive industry and what have they been doing they've been uh rushing to the physical
+
+0:46:52.7 --> 0:46:59.8
+limits on asics and then uh that gets commoditized out horizontally across lots of different players
+
+0:46:59.8 --> 0:47:06.4
+so they then the game becomes like the lowest operating costs and there actually are a ton of
+
+0:47:06.4 --> 0:47:12.0
+steel power uh coal power plants in wyoming that miners are looking at you know because because
+
+0:47:12.0 --> 0:47:16.7
+they want to shut these uh coal power plants down but the legislators don't want to lose all those
+
+0:47:16.7 --> 0:47:22.1
+jobs and the miners are like whoa we got cheap electricity like i can use that stuff um
+
+0:47:22.1 --> 0:47:29.0
+You know, and then there's like off-flaring that could be done or like something I'm actually looking at.
+
+0:47:29.2 --> 0:47:41.7
+You would literally have, I mean, we could like one of the things I'm looking at, we'll be able to deploy millions and millions of ASICs and have no operational expenses.
+
+0:47:42.4 --> 0:47:43.1
+How's this?
+
+0:47:43.4 --> 0:47:50.6
+Well, I'm not going to say, but no, I mean, we won't have rent.
+
+0:47:50.6 --> 0:47:56.6
+we won't have electricity costs nothing so interesting um yeah so you know that that'll
+
+0:47:56.6 --> 0:48:02.2
+be really interesting when you know when they're when we're able to be you know because i think
+
+0:48:02.2 --> 0:48:09.9
+this next phase the the last last winter you know with the mining it was it was rushing to the
+
+0:48:09.9 --> 0:48:15.8
+physical limits of the asics now that we're kind of there this next phase of mining we're rushing
+
+0:48:15.8 --> 0:48:24.2
+to get the lowest operational costs but you know we're going to be finding creative ways to have
+
+0:48:24.2 --> 0:48:30.0
+zero operational costs or maybe even negative operational costs and so then that's going to
+
+0:48:30.0 --> 0:48:36.5
+introduce a an entirely different dynamic into the mining industry oh go ahead how does that
+
+0:48:36.5 --> 0:48:42.2
+change the dynamic the what how would that change the dynamic in your opinion well now we have to
+
+0:48:42.2 --> 0:48:49.2
+figure out how to you know if it's not like if if you're operating like if right now it's all about
+
+0:48:49.2 --> 0:48:57.3
+cost per kilowatt right but what happens when like it's not a factor it's zero like your your
+
+0:48:57.3 --> 0:49:03.6
+kilowatts are zero and you don't have any rent expense or facility expense or insurance expense
+
+0:49:03.6 --> 0:49:10.5
+or whatever like no operational expenses so then it's just a matter of how many asic chips can you
+
+0:49:10.5 --> 0:49:16.5
+ship out you know so and so that's just a different you know that changes and and then
+
+0:49:16.5 --> 0:49:20.8
+i'm very intrigued right now what's that very intrigued right now yeah yeah talking about
+
+0:49:20.8 --> 0:49:26.3
+trade seekers on a podcast that's a great idea right um cut this out if you want no no no i
+
+0:49:26.3 --> 0:49:31.9
+think it's uh you know it's a good tease i think i think jihon and mickrey are having a lot of fun
+
+0:49:31.9 --> 0:49:35.0
+together well that's what i was gonna say maybe i'm just rattling their cage right
+
+0:49:36.6 --> 0:49:43.2
+what is going on there i have no jihon went into the company and turned it upside down when mccree
+
+0:49:43.2 --> 0:49:49.3
+was out of town i have no idea there's drama in texas right now so much drama it's a confusing
+
+0:49:49.3 --> 0:49:53.9
+ongoing saga you know isn't it great isn't it great that like the bitcoin network just doesn't
+
+0:49:53.9 --> 0:50:01.4
+care yeah i've uh i've i've uh labeled bitmain the icarus of early bitcoin too close to the sun
+
+0:50:01.4 --> 0:50:07.5
+no that's ross albert but you think so he's never getting out you don't think so
+
+0:50:08.2 --> 0:50:12.7
+he lost his appeal yeah the only way he'll get out is a presidential pardon
+
+0:50:14.0 --> 0:50:16.7
+good luck with that we need to get a bitcoin or an office
+
+0:50:17.9 --> 0:50:24.6
+good luck with that maybe it might happen someday you know well um do you do you subscribe to the
+
+0:50:24.6 --> 0:50:31.4
+sovereign individual thesis that uh will break up into smaller nation states and this uh that's
+
+0:50:31.4 --> 0:50:37.0
+sure is what it's looking like right now you know like independence movement in catalan uh
+
+0:50:37.9 --> 0:50:44.2
+you know tim draper wants to break california up it's all fun and games while you can print
+
+0:50:45.0 --> 0:50:53.2
+money you know but when money gets much harder and sounder and funding all this stuff gets more
+
+0:50:53.2 --> 0:51:01.0
+difficult you know that's when politics like really like gets supercharged and like last
+
+0:51:01.0 --> 0:51:08.9
+night I was at an event with Mike Novogratz and he was talking about you know he was at Goldman
+
+0:51:08.9 --> 0:51:15.9
+in the late 90s and the 2000s and like globalism's just full steam ahead and like all this stuff and
+
+0:51:15.9 --> 0:51:22.2
+then you know the financial crisis happens and like nationalism flares up and then like Trump
+
+0:51:22.2 --> 0:51:31.6
+punches you in the larynx you know and Xi Jinping and I mean so you know it's all fun and games
+
+0:51:31.6 --> 0:51:38.2
+until the the money gets tight you know and stuff stops working for people and globalism hasn't
+
+0:51:38.2 --> 0:51:44.5
+really worked for the American people very well it sure worked well for China you know but like
+
+0:51:44.5 --> 0:51:51.4
+you know Trump's kind of putting an end to that and bringing the money home and I've been reading
+
+0:51:51.4 --> 0:51:57.9
+a book on bureaucracy by mises and the the big problem that bureaucracies have is the ability
+
+0:51:57.9 --> 0:52:02.5
+to perform economic calculation to allocate resources to the economic calculation problem
+
+0:52:03.3 --> 0:52:14.1
+and america better than other places is able to do economic calculation uh and so you know bitcoin
+
+0:52:15.5 --> 0:52:26.0
+is going to as as we as we make money much harder and scarcer and that causes realignments in all
+
+0:52:26.0 --> 0:52:35.6
+types of human action behavior america will just like flare up uh in its dominance because it's
+
+0:52:35.6 --> 0:52:41.0
+going to be able to be doing economic calculation in this process whereas other places are not going
+
+0:52:41.0 --> 0:52:46.1
+to be able to do that as well interesting so we're more agile in your mind way more agile
+
+0:52:46.1 --> 0:52:49.9
+do you think it's just because it's american values and the idea behind entrepreneurship
+
+0:52:49.9 --> 0:52:54.9
+and stuff yeah i mean like my friend that i talked about his parents like were boat people
+
+0:52:54.9 --> 0:53:05.2
+and refugees like everyone in america came here seeking something better you know whereas all
+
+0:53:05.2 --> 0:53:09.1
+the other parts of the world like you know people have been there thousands and thousands of years
+
+0:53:09.1 --> 0:53:14.6
+right uh and they have particular cultures and ways of thinking and everything but americans
+
+0:53:14.6 --> 0:53:24.2
+it's the only country that's like cohesive around an idea you know the declaration and the
+
+0:53:24.2 --> 0:53:32.7
+constitution um and you make money a lot harder and tighter and that's gonna just get like taken
+
+0:53:32.7 --> 0:53:39.8
+up a notch right and it'll actually be interesting to see because again analogizing the the source
+
+0:53:39.8 --> 0:53:43.4
+code and white paper to the declaration of independence the the founding fathers fucked
+
+0:53:43.4 --> 0:53:47.3
+up the money not too long after the revolution right and now we could have this revolution with
+
+0:53:47.3 --> 0:53:52.8
+the good money coinciding with well yeah the you had the continental dollar um you had the
+
+0:53:52.8 --> 0:53:58.0
+continental dollar that collapsed uh but that's why they put these clauses into the articles of
+
+0:53:58.0 --> 0:54:03.7
+confederation and then into the constitution you know and that's what made america great was the
+
+0:54:03.7 --> 0:54:09.4
+sound money and so if you really are going to make america great again you're going to have to use
+
+0:54:09.4 --> 0:54:16.1
+sound money to do that yeah um be respectful of your time we're 50 minutes in so i guess we got
+
+0:54:16.1 --> 0:54:21.3
+like 20 minutes or whatever left oh yeah um this is incredible i'm having a lot of fun yeah we are
+
+0:54:21.3 --> 0:54:24.8
+having fun aren't we free ranging should we get back to the network effects or you want to harp
+
+0:54:24.8 --> 0:54:30.8
+on america uh yeah yeah yeah well this is you know we're talking about um we just we finished
+
+0:54:30.8 --> 0:54:37.5
+fourth network effects of mining and security uh and fifth network effect is you know developers
+
+0:54:37.5 --> 0:54:44.0
+and i would add accountants attorneys legislators regulators you know professionals really and
+
+0:54:44.0 --> 0:54:49.3
+that's what we're talking about like wyoming look at look at what we're getting done there
+
+0:54:49.3 --> 0:55:06.5
+You know, look at BitLicense and CFTC, like the U.S. is really, you know, kind of on the forefront of laying the legislative foundation that allows this type of industry to be built on top of it.
+
+0:55:06.6 --> 0:55:10.2
+Plus, we have freedom of speech and stuff like that in America.
+
+0:55:11.0 --> 0:55:15.5
+Like, how are you going to be able to peer review code in China?
+
+0:55:17.4 --> 0:55:23.2
+sounds like a great idea to me right right the great way to end up in the in the gulag
+
+0:55:23.2 --> 0:55:28.8
+yeah the bcep is going to be completely open source don't worry um their new uh staple coin
+
+0:55:28.8 --> 0:55:38.2
+but that is interesting right like so um with america being in this position like do you find
+
+0:55:38.2 --> 0:55:45.4
+this bitcoin in particular as like a national security um issue moving forward that's okay
+
+0:55:46.8 --> 0:55:53.4
+yeah i mean it's critical for national security because this is the most potent this is the
+
+0:55:53.4 --> 0:56:00.6
+strongest monetary tool that the human race has ever come up with well we haven't convinced
+
+0:56:00.6 --> 0:56:07.3
+enough people of that yet have we trace uh it's you know we got probably 400 000 hodlers of last
+
+0:56:07.3 --> 0:56:15.0
+resort you know so that's a good solid critical mass and like in the bitcoin standard
+
+0:56:16.5 --> 0:56:22.4
+if you're the last to adopt whoever whoever's first to adopt the superior monetary tool has
+
+0:56:22.4 --> 0:56:32.6
+a huge competitive advantage over others so you know there we go um so this is an issue of national
+
+0:56:32.6 --> 0:56:38.7
+security oh definitely yeah i mean it's uh it's definitely an issue of national security
+
+0:56:40.4 --> 0:56:47.3
+alan greenspan testified twice before congress that central banks plural stand ready to lease
+
+0:56:47.3 --> 0:56:55.7
+gold in increasing quantities should the price rise so manipulating the the currencies has
+
+0:56:55.7 --> 0:57:04.1
+always been a major modus operandi of the nation state and the u.s government's been engaged in
+
+0:57:04.1 --> 0:57:10.4
+this gold price suppression scheme for decades you know if you own a lot of something why run
+
+0:57:10.4 --> 0:57:15.0
+a cartel to keep its price down and it's because their power to issue what we use as currency
+
+0:57:15.0 --> 0:57:20.4
+is infinitely more valuable than the price of a portfolio asset and the rising price of gold
+
+0:57:22.4 --> 0:57:29.7
+shows problems just like a fever shows that there are problems with the body and so you know why do
+
+0:57:29.7 --> 0:57:35.0
+they engage in the the gold price suppression scheme to suppress the evidence that something's
+
+0:57:35.0 --> 0:57:40.6
+wrong and now we got negative interest rates like globally and even more acutely like the fed is
+
+0:57:40.6 --> 0:57:45.9
+supposed to be a private entity uh apolitical and separate from the government yet you have
+
+0:57:45.9 --> 0:57:51.1
+donald trump tweeting directly at the fed head to uh lower interest rates and almost dictate policy
+
+0:57:51.1 --> 0:57:58.7
+via twitter oh yeah i mean it's uh the money is getting politicized and you know bitcoin
+
+0:57:59.5 --> 0:58:05.1
+man it just got thrown right into the politicization of money with wikileaks in its
+
+0:58:05.1 --> 0:58:10.8
+infancy and somehow survived right so i mean that's wild that's actually another question
+
+0:58:10.8 --> 0:58:14.7
+i asked dan yesterday i'd be interested to hear hear your thoughts like how much of bitcoin is a
+
+0:58:14.7 --> 0:58:22.3
+black swan on the monetary or global monetary um stage right like how do you think it's all
+
+0:58:22.3 --> 0:58:27.7
+there i mean countries like russia and china have been stockpiling gold for the last two decades do
+
+0:58:27.7 --> 0:58:31.2
+you think they had certain plans in place and bitcoin came to be you might throw a wrench in
+
+0:58:31.2 --> 0:58:36.7
+that plan oh yeah bitcoin throws a massive wrench because because the physical gold bullion is the
+
+0:58:36.7 --> 0:58:43.0
+achilles heel of the gold price suppression scheme and you know okay so you suppress the price of gold
+
+0:58:43.0 --> 0:58:51.8
+but there's still a monetary premium embedded in the gold price and once the chinese and russians
+
+0:58:51.8 --> 0:58:56.5
+like figure out the game of course they're going to start stockpiling the physical gold
+
+0:58:56.5 --> 0:59:04.3
+as a geopolitical tool or weapon and you have this monetary premium that's in there too but
+
+0:59:04.3 --> 0:59:09.6
+you know they have they can they can be milking the system while we're going along but yeah then
+
+0:59:09.6 --> 0:59:15.8
+bitcoin comes out they might get they might be the one stuck holding the bags right because if the
+
+0:59:15.8 --> 0:59:22.8
+value trans if if going forward it's bitcoin is the world reserve settlement currency and we
+
+0:59:22.8 --> 0:59:29.9
+finish the fifth network effects right six network effects or financialization backed well ledger x
+
+0:59:29.9 --> 0:59:37.0
+got approved back uh is is approved in trading errors exchange uh to trade derivatives on this
+
+0:59:37.0 --> 0:59:43.7
+stuff you know seven network effects world reserve settlement currency so i mean we've got we've got
+
+0:59:43.7 --> 0:59:50.9
+serious players on all the network effects now like how long is it going to take to to change
+
+0:59:50.9 --> 0:59:57.3
+stuff the gentleman from crypto voices put together their uh third quarter monetary base uh review
+
+0:59:57.3 --> 0:59:58.2
+and
+
+0:59:58.2 --> 0:59:59.8
+And launched it earlier this week, I believe.
+
+0:59:59.9 --> 1:00:04.3
+Bitcoin is the 11th biggest base money in the world right now.
+
+1:00:05.0 --> 1:00:18.4
+Yeah, give it about 18 months based on highly correlated, co-integrated data that predicts it's going to hit 100,000 by December 2021.
+
+1:00:19.0 --> 1:00:21.3
+Or that invalidates the model, right?
+
+1:00:21.6 --> 1:00:24.0
+Like, that's crazy.
+
+1:00:24.0 --> 1:00:32.6
+i mean now we're we'd be talking you know a top five yeah right could you imagine well oh my gosh
+
+1:00:32.6 --> 1:00:37.9
+i mean well i like to daydream about that but yeah well let's jump this is you're alluding to
+
+1:00:37.9 --> 1:00:44.5
+the stock to flow model yeah plan b stock to flow model i because i and i put a tweet out a few days
+
+1:00:44.5 --> 1:00:51.7
+ago um where i had a screen capture of a 2015 tweet where i was talking about how you can't
+
+1:00:51.7 --> 1:00:59.5
+price in the happening because of transactional demand and stock to flow you know so I mean I've
+
+1:00:59.5 --> 1:01:06.0
+been talking about stock to flow for years and then Safedine you know adds a lot of academic
+
+1:01:06.0 --> 1:01:11.9
+rigor with his book you know probably the book I should have wrote but just too lazy to do it
+
+1:01:13.0 --> 1:01:20.2
+and Safedine's better at it than me anyways so like I mean it's just a phenomenal book to kind
+
+1:01:20.2 --> 1:01:27.9
+of outline where we came from where we're probably going and why you know so okay we have good
+
+1:01:27.9 --> 1:01:35.4
+intellectual foundation and theory and stuff there we have theory and logic but man you plan b brings
+
+1:01:35.4 --> 1:01:43.7
+the data so we have theory logic and data 99.5 percent correlated and co-integrated the this
+
+1:01:43.7 --> 1:01:49.6
+bitcoin price uh scarcity uh model for pricing you're saying you saw someone speak who confirmed
+
+1:01:49.6 --> 1:01:54.7
+this data too yesterday correct well they yeah i mean they just replicated the they just replicated
+
+1:01:54.7 --> 1:02:01.3
+it he he is a serious econometrician uh that presented at this macro conference and he had
+
+1:02:01.3 --> 1:02:09.0
+he had uh you know replicated the the process that plan b went through so plan b hasn't fudged
+
+1:02:09.0 --> 1:02:14.2
+his math according to these guys and other people have replicated plan b's math on it too
+
+1:02:14.2 --> 1:02:23.0
+um so the math is good now the implications of that are really kind of scary because i mean
+
+1:02:23.0 --> 1:02:29.5
+but is it any scarier than like ten dollar bitcoin to thirteen hundred dollar bitcoin or
+
+1:02:29.5 --> 1:02:36.2
+from two hundred dollar bitcoin to twenty thousand dollar bitcoin no not really i guess like i think
+
+1:02:36.2 --> 1:02:43.0
+it's it could just really blow people's hair back like i mean because you're calling the shot
+
+1:02:43.0 --> 1:02:52.2
+in such a precise way you know because i mean yeah i i had stock to flow and this stuff and
+
+1:02:52.2 --> 1:02:58.9
+i mean our previous our previous bear it hit around two hundred dollars you know and then
+
+1:02:58.9 --> 1:03:04.4
+we were at a similar time as now and it's six hundred dollars and i started making the interview
+
+1:03:04.4 --> 1:03:09.9
+circuit saying the next bull bitcoin bull run has started it's going to go to three thousand bucks
+
+1:03:09.9 --> 1:03:16.4
+uh and the previous all-time high was 1300 you know go read the comments on some of those
+
+1:03:16.4 --> 1:03:20.4
+interviews like with jeff berwick and future money trends and some of the other shows that
+
+1:03:20.4 --> 1:03:24.9
+i went and did that with you know go find them on youtube like search trace mayor 3000 bucks
+
+1:03:24.9 --> 1:03:31.2
+go read those comments and then compare those comments with the comments that people are saying
+
+1:03:31.2 --> 1:03:38.4
+about like plan b stuff and you know a hundred thousand dollar bitcoin in this fourth bitcoin
+
+1:03:38.4 --> 1:03:47.1
+bull run well this next one that we're gonna have and yeah i mean it's just i understated it
+
+1:03:47.1 --> 1:03:54.9
+at 3 000 bucks and why'd i understate it by 6x 7x yeah why'd i understate it i understated it
+
+1:03:54.9 --> 1:04:07.0
+because i didn't bring the type of rigor with the data that plan b has brought well that's that's
+
+1:04:07.0 --> 1:04:12.2
+why what would you say to somebody uh who can make a harder digital currency with a better
+
+1:04:12.2 --> 1:04:21.2
+stock to flow than bitcoin and this model um sort of backward looking and not uh can be applied to
+
+1:04:21.2 --> 1:04:25.5
+it doesn't work on other quote-unquote scarce cryptocurrency well it doesn't work on the other
+
+1:04:25.5 --> 1:04:36.3
+altcoins and like i think i think that's where myself and safe the dean we're right you know
+
+1:04:36.3 --> 1:04:42.8
+my seven network effect thesis you've got because Mises Mises says that you
+
+1:04:42.8 --> 1:04:48.6
+can't know anything new from mathematics you can only know stuff that you
+
+1:04:48.6 --> 1:04:55.8
+already know and so my seven network effect thesis like why people hire
+
+1:04:55.8 --> 1:05:01.2
+Bitcoin Saifedean's book the Bitcoin standard that provides the fundamental
+
+1:05:01.2 --> 1:05:10.1
+analysis and then we have historical pricing data that's taking into account billions of
+
+1:05:10.1 --> 1:05:17.0
+transactions by millions of individuals so it's teasing out knowledge from the marketplace which
+
+1:05:17.0 --> 1:05:27.2
+is what prices do and helps us understand like very large scale action patterns of action
+
+1:05:27.2 --> 1:05:34.2
+uh you know because i do think we can get a lot of value from statistics and statistical
+
+1:05:34.2 --> 1:05:39.6
+probabilities and stuff like that but i don't think that we can draw the conclusion that
+
+1:05:40.4 --> 1:05:44.8
+really high stock to flow is the cause of agent like that's not
+
+1:05:46.5 --> 1:05:54.3
+all we're all we're able to see is that the this the stock the stock to flow is showing us
+
+1:05:54.3 --> 1:06:00.9
+there there is a relationship between price and stock to flow but we don't necessarily know why
+
+1:06:00.9 --> 1:06:08.2
+that is the the math just shows us that that is the case and it's not the case with necessarily
+
+1:06:08.2 --> 1:06:13.0
+every other asset you know it's not the case with litecoin it's not the case with dogecoin
+
+1:06:13.0 --> 1:06:17.4
+saw yesterday with stellar they cut their supply in half and then yeah i mean like
+
+1:06:19.0 --> 1:06:28.2
+you know so so it the stock to flow is not the causative agent necessarily i mean i'm not going
+
+1:06:28.2 --> 1:06:36.4
+to rule out that it isn't but just because there is the math shows us this it doesn't it doesn't
+
+1:06:36.4 --> 1:06:46.8
+divine for us what people's subjective value uh and comparative goods uh actions are revealing
+
+1:06:46.8 --> 1:06:57.2
+in that price data right but i but i do find it so insightful to show us what people in a large
+
+1:06:57.2 --> 1:07:05.6
+amount are are voting with their money so that's how i kind of find it helpful no i agree i think
+
+1:07:06.9 --> 1:07:13.7
+the stock to flow works only if the seven network effects are in place that you're describing right
+
+1:07:13.7 --> 1:07:17.7
+you have to have the network effect around the network to push it into place
+
+1:07:17.7 --> 1:07:18.0
+almost.
+
+1:07:18.8 --> 1:07:19.4
+Well,
+
+1:07:19.5 --> 1:07:19.6
+the,
+
+1:07:19.6 --> 1:07:24.2
+the seven network effects help us understand why people subjectively value
+
+1:07:24.2 --> 1:07:24.7
+Bitcoin.
+
+1:07:28.2 --> 1:07:28.8
+It,
+
+1:07:29.5 --> 1:07:30.0
+I,
+
+1:07:30.0 --> 1:07:32.6
+I think we have an error in our reasoning that,
+
+1:07:32.8 --> 1:07:41.7
+that like the stock to flow is what's driving the Bitcoin price or even the
+
+1:07:41.7 --> 1:07:47.6
+seven network effects are what's driving the stock to flow you know that i i don't know that
+
+1:07:47.6 --> 1:07:53.8
+we can necessarily make those conclusions but we can make the conclusion that based on billions of
+
+1:07:53.8 --> 1:08:00.6
+of price data points coming from millions of people and a lot of human action this is how
+
+1:08:00.6 --> 1:08:06.1
+people are valuing stuff you know it's like when you go to go to value real estate you don't know
+
+1:08:06.1 --> 1:08:13.7
+why people paid the price they paid for, for the particular building. But you just know that based
+
+1:08:13.7 --> 1:08:20.8
+on all the comparables, like you can, you can hone in on what a value is for a particular piece of
+
+1:08:20.8 --> 1:08:28.9
+real estate, you know, like, and we, and we have real estate like appraisers and they, and they
+
+1:08:28.9 --> 1:08:37.4
+have standards that they follow and and all that stuff now could somebody come in and value things
+
+1:08:37.4 --> 1:08:43.0
+completely differently yeah look at what mark zuckerberg did in his little neighborhood right
+
+1:08:43.0 --> 1:08:47.1
+like he bought up all five of the houses or whatever and and the last one he bought up he
+
+1:08:47.1 --> 1:08:52.5
+paid like 14 million dollars for like a 700 000 house because the people were holding out i saw
+
+1:08:52.5 --> 1:08:57.8
+him walking down the street i'm like i'm gouging this motherfucker yeah exactly you know because
+
+1:08:57.8 --> 1:09:04.8
+of the elasticity of demand and and actually i like probably don't have time to get into it but
+
+1:09:04.8 --> 1:09:13.2
+i've been uh talking with plan b about how it's impossible to price in the transactional demand
+
+1:09:13.2 --> 1:09:20.5
+component of bitcoin that is a result of the supply shock from the havings and you know prices
+
+1:09:20.5 --> 1:09:25.8
+are set at the margins so when you have that supply shock it takes a few months for the market
+
+1:09:25.8 --> 1:09:33.4
+to readjust to the new equilibria of transactional supply of bitcoin and and i think that's part of
+
+1:09:33.4 --> 1:09:43.4
+what causes these large uh you know different cycles with bitcoin yeah and i think satoshi
+
+1:09:43.4 --> 1:09:49.2
+did it intentionally too yeah you better get some just in case it catches on yeah exactly
+
+1:09:49.2 --> 1:09:56.0
+right it boy is it caught it's the dog that caught the car isn't it so if it is the boy that caught
+
+1:09:56.0 --> 1:10:01.3
+that we'll end it on this if it is uh the dog that caught the car yeah the dog that cut the car it's
+
+1:10:01.3 --> 1:10:06.8
+like bit onto the bumper and car's going like a million miles an hour now if this is the case
+
+1:10:06.8 --> 1:10:11.8
+what should we be focused on moving forward where are proof of keys obviously yeah i mean i think
+
+1:10:11.8 --> 1:10:16.8
+proof of keys just slices through so much of what people should be concerned about like a hot knife
+
+1:10:16.8 --> 1:10:23.4
+through butter you need to develop the human capital to claim your monetary sovereignty
+
+1:10:25.0 --> 1:10:32.9
+like as simple as that it's that simple and you know you need to be concerned about return
+
+1:10:32.9 --> 1:10:37.1
+of capital not necessarily return on capital
+
+1:10:39.3 --> 1:10:44.1
+right you want to make sure that you got the the asset you hold it it's a bearer asset right
+
+1:10:44.1 --> 1:10:51.8
+yeah i mean any assets you got dull food shares you know like the dull foods case where we have
+
+1:10:51.8 --> 1:10:56.8
+36 million authorized and 48 million facially valid on brokerage statements like you think
+
+1:10:56.8 --> 1:11:03.4
+you own something like you know this isn't just the gold price suppression scheme and it's collapse
+
+1:11:03.4 --> 1:11:11.1
+isn't just a garden rate exchange rate adjustment this is the collapse of a worldwide monetary
+
+1:11:11.1 --> 1:11:17.0
+system and there's going to be a lot up for grabs all at once and so much of it's going to be
+
+1:11:17.0 --> 1:11:25.7
+what you actually have possession of and bitcoin it's easy to possess you know and you don't have
+
+1:11:25.7 --> 1:11:34.0
+to manage it very much so like figure out how to do that in a safe secure way and flex your muscles
+
+1:11:34.0 --> 1:11:40.5
+you know and and make sure that you've claimed your monetary sovereignty because the value that's
+
+1:11:40.5 --> 1:11:48.6
+in a that's in a chicago apartment might evaporate pretty quick salt deduction huge contingent
+
+1:11:48.6 --> 1:11:55.9
+liabilities and pension liabilities raising property taxes driving business out you know
+
+1:11:55.9 --> 1:12:05.0
+we're in a time of a lot of change and it's very very perilous for holders of capital and so
+
+1:12:05.6 --> 1:12:10.7
+you know figuring out how to how to hold your own private keys and claim your own monetary
+
+1:12:10.7 --> 1:12:16.8
+sovereignty and run your own full node i mean there might be tungsten in your gold bars you
+
+1:12:16.8 --> 1:12:22.3
+know china's flooding the market with fake gold and silver you know how much does it cost to run
+
+1:12:22.3 --> 1:12:29.0
+a gold full node way more than bitcoin quite a bit you know so being able to verify the quantity
+
+1:12:29.0 --> 1:12:35.8
+and the quality of the asset and take possession of it and then you know when when those costs are
+
+1:12:35.8 --> 1:12:42.3
+very low then the transactional costs of moving around that asset are much lower also you know
+
+1:12:42.3 --> 1:12:47.5
+you you make it you make it very difficult to run a gold full node it makes it so that the
+
+1:12:47.5 --> 1:12:54.8
+transaction costs of gold increase significantly yeah and the tools at which you can make this
+
+1:12:54.8 --> 1:12:59.8
+happen exist today and they're only getting better by the day and there's more and more tools being
+
+1:12:59.8 --> 1:13:06.4
+on top uh being built on top of this base layer as well yeah and and you know gold gold's a bunch
+
+1:13:06.4 --> 1:13:15.0
+of atoms but bitcoin that's software cold that's software code that is extensible and you can build
+
+1:13:15.0 --> 1:13:21.5
+on top of it with things like lightning network etc you know open dimes how cool are those
+
+1:13:21.5 --> 1:13:28.3
+frankly cool even things like kraken i would argue is yeah kraken uh open dimes uh
+
+1:13:29.3 --> 1:13:39.1
+you know lightning network chamian uh type applications state chains state change
+
+1:13:39.1 --> 1:13:46.8
+uh you know i want one thing i think bitcoin's gonna kind of perhaps have a little bit of
+
+1:13:46.8 --> 1:13:53.0
+competition from will be memble wimble you know because memble wimble scalable private
+
+1:13:53.0 --> 1:14:01.2
+and increased fungibility uh and and currently it would have to be a hard fork to get it
+
+1:14:01.2 --> 1:14:09.8
+implemented into bitcoin so you know that opens up the opportunity for for like a memble wimble
+
+1:14:09.8 --> 1:14:17.3
+type solution because because bitcoin we we're gonna have to figure out how to how to fix the
+
+1:14:17.3 --> 1:14:24.4
+fungibility issue and then on top of that like what is enough fungibility what is there absolute
+
+1:14:24.4 --> 1:14:30.9
+fungibility at the base layer what if you can't uh audit the supply though yeah that is one of
+
+1:14:30.9 --> 1:14:39.1
+the problems right like zcash or whatever um but memble wimble right yeah so um yeah and and you
+
+1:14:39.1 --> 1:14:45.2
+also have to make sure it's able to be secure because we don't have a formal proof uh that we
+
+1:14:45.2 --> 1:14:51.5
+need so we kind of have to choose between fungibility and limited and amountness uh in
+
+1:14:51.5 --> 1:14:58.9
+terms of the fundamental proofs so you know but but mimble wimble you know i think we there that
+
+1:14:58.9 --> 1:15:03.8
+that that could be a potential challenge to bitcoin you know or or things like that but
+
+1:15:03.8 --> 1:15:11.7
+then we've got snore signatures taproot graphroot uh a lot of you know lightning helps with privacy
+
+1:15:11.7 --> 1:15:17.3
+as well and fungibility um yeah lightning but i mean look at litecoin they they think they they
+
+1:15:17.3 --> 1:15:24.6
+want to implement mimble wimble right but like it's got to be at the base layer like it's not
+
+1:15:24.6 --> 1:15:32.8
+good if it's optional like because guess what new york dfs is going to require like deposits to come
+
+1:15:32.8 --> 1:15:41.0
+in not blinded right zcash has proven this yeah exactly so so it's gonna have to be in the base
+
+1:15:41.0 --> 1:15:47.2
+layer or you're not really gonna have it and even if it's in the base layer like the exchange might
+
+1:15:47.2 --> 1:15:53.5
+not be able to list it so then so then what happens we'll build atomic swaps into the clients
+
+1:15:53.5 --> 1:15:57.9
+that way you're running your own full node holding your own private keys and you're able to do atomic
+
+1:15:57.9 --> 1:16:04.0
+swaps with other cryptocurrencies you know which could help cut audit trails on bitcoins or whatever
+
+1:16:04.0 --> 1:16:11.5
+right yeah yeah i'm actually very optimistic about the fungibility and privacy issue moving
+
+1:16:11.5 --> 1:16:18.7
+forward i think bitcoiners have proven to be very creative and uh resourceful up to this point and
+
+1:16:18.7 --> 1:16:23.2
+i do think things like pdep pay to endpoint i know there's some drawbacks with having to be
+
+1:16:23.2 --> 1:16:27.6
+online but if you're able to make every coin excuse me every transaction a coin join and
+
+1:16:27.6 --> 1:16:31.2
+stuff like that i think that will certainly help it's certainly not perfect or anywhere near
+
+1:16:31.2 --> 1:16:37.0
+perfect right now trace it's been uh an immense pleasure it's been a long time coming i really
+
+1:16:37.0 --> 1:16:41.6
+appreciate you taking an hour and 15 out of your day to sit down uh i think the freaks are gonna
+
+1:16:41.6 --> 1:16:46.4
+love this one yeah well glad to be here glad to do it it's been a lot of fun where uh where can
+
+1:16:46.4 --> 1:16:52.9
+we where do you want to point us after this yeah there's uh there's bitcoin knowledge podcast so
+
+1:16:52.9 --> 1:16:55.0
+www.bitcoin.kn
+
+1:16:55.0 --> 1:16:56.7
+and on Twitter
+
+1:16:56.7 --> 1:16:57.6
+Trace Mayer
+
+1:16:57.6 --> 1:16:59.4
+kind of have fun there
+
+1:16:59.4 --> 1:17:00.0
+occasionally
+
+1:17:00.0 --> 1:17:02.5
+I enjoy watching you
+
+1:17:02.5 --> 1:17:03.0
+have fun there
+
+1:17:03.0 --> 1:17:03.4
+occasionally
+
+1:17:04.7 --> 1:17:05.7
+that's all we got
+
+1:17:05.7 --> 1:17:06.5
+for this week freaks
+
+1:17:06.5 --> 1:17:07.2
+peace and love
+
+1:17:07.2 --> 1:17:07.9
+okay
