@@ -1,0 +1,4034 @@
+0:00:00.0 --> 0:00:04.8
+Well, hey there, freaks. It's your boy, Marty, here to introduce this week's episode of Tales
+
+0:00:04.8 --> 0:00:12.1
+from the Crypt. An incredibly interesting conversation I had with Brian Bishop about
+
+0:00:12.1 --> 0:00:19.3
+Bitcoin vaults and many other Bitcoin-related topics in the first quarter to half of the
+
+0:00:19.3 --> 0:00:25.3
+episode. But then about halfway through, we were joined by Brian's friend, Joe Jackson
+
+0:00:25.3 --> 0:00:28.4
+from the biotechandbeyond.com.
+
+0:00:28.4 --> 0:00:33.0
+It's a life science incubator in North San Diego.
+
+0:00:33.4 --> 0:00:37.6
+And the conversation shifted from Bitcoin to transhumanism.
+
+0:00:37.9 --> 0:00:41.5
+I have never really approached the subject of transhumanism.
+
+0:00:42.1 --> 0:00:46.5
+And it seems that Brian and Joe have been enthusiasts for years.
+
+0:00:46.8 --> 0:00:51.8
+So they educated me about what's going on in the transhumanism world,
+
+0:00:51.9 --> 0:00:55.2
+what it could potentially do, and their thoughts on that subject.
+
+0:00:55.3 --> 0:00:59.6
+So definitely stick to the end of the episode because it is very interesting.
+
+0:01:01.0 --> 0:01:04.2
+And I guess you'll learn a little bit more than just Bitcoin.
+
+0:01:04.6 --> 0:01:07.7
+But before we get started, I have to give a shout out to the Cash App.
+
+0:01:07.9 --> 0:01:09.7
+You freaks already know all about them.
+
+0:01:09.8 --> 0:01:10.9
+They're helping us stack sats.
+
+0:01:11.2 --> 0:01:15.2
+They're helping us save money at merchants out there with their boost program.
+
+0:01:15.5 --> 0:01:19.3
+For those of you who don't know about the boost program, it's the coolest thing since sliced bread.
+
+0:01:20.0 --> 0:01:22.1
+You get a personalized card.
+
+0:01:22.2 --> 0:01:23.3
+You put a little signature on it.
+
+0:01:23.3 --> 0:01:24.0
+It's a black card.
+
+0:01:24.0 --> 0:01:28.6
+it looks hot when you're out spending it at merchants people take a second look at you like
+
+0:01:28.6 --> 0:01:33.1
+whoa what kind of card is this and then you initiate a boost depending on where you want to go
+
+0:01:33.1 --> 0:01:38.9
+whether that's uh chick-fil-a whole foods door dash coffee shops i know we're sad about the
+
+0:01:38.9 --> 0:01:44.0
+coffee shop boost uh being uh less effective than it was a few weeks ago but hey it's still there
+
+0:01:44.0 --> 0:01:48.7
+still able to use it after five tries you'll be begin saving dollars at your local coffee shops
+
+0:01:48.7 --> 0:01:53.0
+excuse me, saving $1 at a time at local coffee shops.
+
+0:01:53.7 --> 0:01:56.4
+And then on top of that, of course, they have the Bitcoin capabilities.
+
+0:01:56.4 --> 0:01:58.6
+You can buy and sell Bitcoin on the Cash app.
+
+0:01:58.7 --> 0:02:01.9
+You can send it off the app, and you can send Bitcoin to the app as well.
+
+0:02:02.6 --> 0:02:05.7
+Sending off the app is BEC32 compatible at this point,
+
+0:02:05.8 --> 0:02:08.5
+and they have a beautiful UI that makes it very easy to buy Bitcoin.
+
+0:02:08.8 --> 0:02:10.1
+There's only one Bitcoin to buy.
+
+0:02:10.3 --> 0:02:13.3
+They're not confusing with many options of different forks.
+
+0:02:13.5 --> 0:02:15.7
+It's the one and only, the true Bitcoin.
+
+0:02:16.6 --> 0:02:18.3
+Use the code STACKINGSATS.
+
+0:02:18.3 --> 0:02:24.6
+that's one word stacking sats s-t-a-c-i-n-g-s-a-t-s when you first download you're going to
+
+0:02:24.6 --> 0:02:29.0
+get five dollars and then five dollars is going to get al's lacrosse which is charity near and
+
+0:02:29.0 --> 0:02:36.8
+dear to our heart here at tftc i hope you guys enjoy this episode i know i did we we uh recorded
+
+0:02:36.8 --> 0:02:42.8
+in the the lobby of a hotel so if there's some background noise too bad i think the background
+
+0:02:42.8 --> 0:02:48.5
+ambience is it's pretty nice actually um i haven't listened to the audio before recording
+
+0:02:48.5 --> 0:02:52.3
+this podcast or excuse me this ad but i'm hoping it's okay i don't think it should be too bad
+
+0:02:52.3 --> 0:02:55.5
+but learn about bitcoin and transhumanism enjoy
+
+0:03:07.2 --> 0:03:12.4
+what is up freaks welcome back to tales from the crypt it's your boy marty bent here
+
+0:03:12.4 --> 0:03:19.7
+in a hotel lobby 45 minutes late for this interview i uh booked this on google calendar
+
+0:03:19.7 --> 0:03:26.1
+on the east coast thinking the time would would stay steady across time zones but that's not the
+
+0:03:26.1 --> 0:03:31.0
+case the time zones are really an archaic concept they're completely broken we need to get down the
+
+0:03:31.0 --> 0:03:34.5
+block time that's right and uh you freaks have just been introduced to this week's guest it's
+
+0:03:34.5 --> 0:03:39.1
+brian bishop brian welcome to the podcast hey thanks thanks for having me here aka conjure
+
+0:03:39.1 --> 0:03:49.8
+on twitter uh prolific transcriber uh has worked at ledger x recently um released a proposal for
+
+0:03:49.8 --> 0:03:55.5
+bitcoin vaults which is something i'm insanely interested in and fascinated by um but before
+
+0:03:55.5 --> 0:04:02.1
+we get into all the nitty-gritty of the details we're going to talk about brian the way this
+
+0:04:02.1 --> 0:04:08.2
+podcast works out is we usually uh get the tale how did you find bitcoin what drew you towards
+
+0:04:08.2 --> 0:04:14.9
+Bitcoin and how did you find it basically so I actually found out about
+
+0:04:14.9 --> 0:04:20.6
+Bitcoin very early on I found out on January 2009 January 10th 2009 holy
+
+0:04:20.6 --> 0:04:24.1
+shit yeah well I was subscribed to the one of the mailing lists that Satoshi
+
+0:04:24.1 --> 0:04:29.7
+Nakamoto sent his original emails to he had sent a few earlier in like 2008 or
+
+0:04:29.7 --> 0:04:34.2
+something to Perry Metzger's cryptography mailing list but I was actually on
+
+0:04:34.2 --> 0:04:41.7
+Mitchell Baldwin's peer-to-peer foundation mailing list. And at the time, though, I actually made a
+
+0:04:41.7 --> 0:04:47.8
+public comment about Bitcoin when I looked at it. And I said, quote, this is yet another piece of
+
+0:04:47.8 --> 0:04:53.7
+crap. Boss. And the reason why I said that was because at the time, Bitcoin only ran on Microsoft
+
+0:04:53.7 --> 0:04:59.7
+Windows. And as a programmer, I basically felt that you can't be serious about a financial
+
+0:04:59.7 --> 0:05:03.1
+revolution if you're only running on Windows. That just didn't seem legitimate to me.
+
+0:05:03.6 --> 0:05:08.5
+what were the responses to that comment like oh uh i got i i had some agreement i guess
+
+0:05:09.1 --> 0:05:14.6
+yeah and what what um so so anyway it wasn't until a few years later that i got uh very deeply
+
+0:05:14.6 --> 0:05:19.0
+involved in bitcoin development and things like that yeah so you but you were a young buck coming
+
+0:05:19.0 --> 0:05:24.3
+on that uh yeah at the time i was i was 19 yeah is that um what's it like being on this mailing
+
+0:05:24.3 --> 0:05:28.9
+list at a young age like oh i mean first of all on the internet no one knows you're a dog so it
+
+0:05:28.9 --> 0:05:32.3
+It totally doesn't matter, and everyone just wants you to do great work,
+
+0:05:32.3 --> 0:05:33.8
+and if you don't, they yell at you.
+
+0:05:35.8 --> 0:05:37.6
+Does that take getting used to, the yelling at?
+
+0:05:38.5 --> 0:05:40.3
+Oh, it's sort of a personality detail.
+
+0:05:40.5 --> 0:05:42.0
+I mean, it's not really yelling.
+
+0:05:42.1 --> 0:05:43.2
+Some people interpret it as yelling.
+
+0:05:43.2 --> 0:05:46.5
+I personally don't, but I can easily see how some people might.
+
+0:05:46.8 --> 0:05:50.0
+Yeah, and we were doing a little pre-interview talk here.
+
+0:05:50.1 --> 0:05:54.6
+The way you got into programming is actually something that resonates well with me.
+
+0:05:55.0 --> 0:05:58.2
+Pokemon Red, or was it Fire and Water or Red and Blue?
+
+0:05:58.2 --> 0:05:59.0
+It was just red and blue.
+
+0:05:59.2 --> 0:06:00.8
+It was red and blue.
+
+0:06:02.1 --> 0:06:04.1
+And it was back when I was in middle school.
+
+0:06:04.2 --> 0:06:07.4
+And I was using something called the GameShark device.
+
+0:06:07.4 --> 0:06:12.4
+And this was a cheating device that allowed you to access the RAM of the game in progress.
+
+0:06:12.6 --> 0:06:17.2
+And actually beyond the RAM, you could also modify the source code or the code as well.
+
+0:06:18.9 --> 0:06:22.1
+And essentially my interest in programming evolved out of that.
+
+0:06:23.0 --> 0:06:36.3
+In fact, in around 2012, I started working with a few people online on a project that has since become the, in my opinion, the second largest video game reverse engineering project in the world.
+
+0:06:36.5 --> 0:06:36.9
+Whoa.
+
+0:06:36.9 --> 0:06:38.6
+And it's the source code to the Pokemon games.
+
+0:06:39.0 --> 0:06:39.2
+Really?
+
+0:06:39.4 --> 0:06:39.6
+Yeah.
+
+0:06:39.9 --> 0:06:41.6
+You are the one who put that online?
+
+0:06:41.9 --> 0:06:45.0
+Well, I mean, there was a few, like, two other primary people with me.
+
+0:06:45.3 --> 0:06:45.8
+But, yeah.
+
+0:06:46.0 --> 0:06:47.5
+What's the community like that like now?
+
+0:06:47.7 --> 0:06:49.2
+Oh, it's actually really interesting.
+
+0:06:49.2 --> 0:06:57.0
+I mean, there's still, like, a large fan base that is interested in, like, modifying these games and just seeing what they can do and learning about programming and things like that.
+
+0:06:57.1 --> 0:07:09.7
+And, you know, in 2012, I went back to that to look at that and get the source code because I was just curious to see, you know, now that I know a lot more about programming, you know, I'm not in middle school anymore and I actually know what a pointer is or something.
+
+0:07:09.7 --> 0:07:12.5
+So, you know, what can I do now that I wasn't able to do then?
+
+0:07:13.4 --> 0:07:15.9
+And, you know, being able to get source code out of this
+
+0:07:15.9 --> 0:07:20.4
+and being able to comment it and get good variable names and function names
+
+0:07:21.0 --> 0:07:21.8
+was really interesting.
+
+0:07:22.0 --> 0:07:23.2
+I mean, there was all sorts of things in there.
+
+0:07:23.4 --> 0:07:26.8
+Like one of the myths on the school playground is that, like,
+
+0:07:26.8 --> 0:07:28.9
+if you pressed one of the buttons fast enough,
+
+0:07:28.9 --> 0:07:32.2
+it would, like, cause your catch rate to go up or something.
+
+0:07:33.1 --> 0:07:33.6
+Yeah, yeah.
+
+0:07:33.8 --> 0:07:35.7
+Or more damage while you're in a fight or something.
+
+0:07:35.8 --> 0:07:36.2
+Yeah, exactly.
+
+0:07:36.8 --> 0:07:38.3
+It turns out that's not true.
+
+0:07:39.3 --> 0:07:40.1
+I checked.
+
+0:07:40.4 --> 0:07:41.5
+I was one of those kids.
+
+0:07:43.7 --> 0:07:44.9
+Kids are so gullible.
+
+0:07:46.8 --> 0:07:49.4
+There's a beauty to that gullibility also.
+
+0:07:49.7 --> 0:07:55.2
+But so what is like the most fascinating thing you've seen somebody build with this open source?
+
+0:07:55.4 --> 0:07:59.5
+Oh, so the most fascinating is something called the ROM hack.
+
+0:07:59.7 --> 0:08:04.4
+It's a completely custom game made by a pseudonymous individual named Cool Boy Man.
+
+0:08:05.7 --> 0:08:11.2
+And this game took him, I think it was over somewhere between four and seven years to make.
+
+0:08:13.2 --> 0:08:15.6
+And it was finally released.
+
+0:08:15.6 --> 0:08:19.2
+And upon release, where he gave it away for free to the world,
+
+0:08:19.6 --> 0:08:24.3
+Nintendo, of course, sent him a cease and desist letter, as they do.
+
+0:08:26.1 --> 0:08:28.5
+And did he have to shut it down or was it like open source at that point?
+
+0:08:28.5 --> 0:08:29.8
+Oh, yeah, he took that offline, yeah.
+
+0:08:29.9 --> 0:08:30.1
+Oh, yeah.
+
+0:08:30.1 --> 0:08:39.5
+But anyway, it was just amazing what basically one guy, and then eventually a few other people joined him, but what one guy could get done on his own.
+
+0:08:39.6 --> 0:08:40.4
+It was just really impressive.
+
+0:08:40.7 --> 0:08:42.2
+So what were the types of things that he was doing?
+
+0:08:42.3 --> 0:08:44.6
+Was he making the game?
+
+0:08:44.8 --> 0:08:50.1
+It was essentially an entirely new game, but with the same style of graphics and the same game engine.
+
+0:08:50.4 --> 0:08:50.6
+Okay.
+
+0:08:51.5 --> 0:08:53.1
+Was that 8-bit graphics?
+
+0:08:53.4 --> 0:08:53.9
+Or, nah?
+
+0:08:55.1 --> 0:08:55.2
+Yeah.
+
+0:08:56.0 --> 0:08:57.5
+So, all right.
+
+0:08:57.6 --> 0:08:58.2
+Back to Bitcoin.
+
+0:08:58.7 --> 0:09:00.7
+You made this comment on the mailing list,
+
+0:09:00.8 --> 0:09:03.0
+and you said it took you a few more years to get back into it.
+
+0:09:03.1 --> 0:09:04.7
+What sort of dragged you back in?
+
+0:09:05.0 --> 0:09:08.4
+So what dragged me into Bitcoin, actually, was the developers.
+
+0:09:08.8 --> 0:09:11.3
+Or more accurately, it was programming in general.
+
+0:09:12.2 --> 0:09:16.8
+I was quite skeptical about banking and money.
+
+0:09:18.2 --> 0:09:22.3
+If money didn't exist, and there was a startup that came around,
+
+0:09:22.4 --> 0:09:25.5
+and they started to say, hey, here's little green pieces of paper.
+
+0:09:25.6 --> 0:09:26.4
+It's called money.
+
+0:09:26.4 --> 0:09:29.8
+everyone would laugh them out of the room because the concept's completely ridiculous
+
+0:09:30.4 --> 0:09:35.5
+and i saw in bitcoin i was like oh wait this is like code there's like real code here it actually
+
+0:09:35.5 --> 0:09:40.5
+does something uh and this is something i can understand and contribute to and and that's how
+
+0:09:40.5 --> 0:09:47.0
+i just got sucked into it where was the first place you started contributing um i i remember
+
+0:09:47.0 --> 0:09:53.8
+that i was primarily like it started with i i was talking with like bitcoin core developers on irc
+
+0:09:53.8 --> 0:10:01.3
+and i was complaining about like like uh there was these um uh altcoin projects or not even
+
+0:10:01.3 --> 0:10:04.9
+altcoins like a few were like file storage services or something and they were making
+
+0:10:04.9 --> 0:10:08.6
+all these preposterous claims on the internet and i was going to like i remember i was going
+
+0:10:08.6 --> 0:10:11.9
+to like greg maxwell and saying this is wrong isn't it how can these people just say wrong
+
+0:10:11.9 --> 0:10:15.8
+things on the internet and he just laughed and said welcome to the welcome to bitcoin
+
+0:10:18.6 --> 0:10:23.1
+so how how's your understanding of bitcoin change since you first got into it
+
+0:10:28.3 --> 0:10:35.2
+and sort of what well i suppose what's interesting about bitcoin um in terms of my journey
+
+0:10:35.2 --> 0:10:41.7
+is that uh i was not originally exposed to any of the uh monetary economic theories actually i was
+
+0:10:41.7 --> 0:10:47.9
+uh completely greenfield when it came to the to that subject um so that that was certainly
+
+0:10:47.9 --> 0:10:51.1
+something interesting to learn and one of the other interesting things to observe is
+
+0:10:51.6 --> 0:10:55.5
+that early on in Bitcoin, a lot of people were claiming that Bitcoin was completely anonymous.
+
+0:10:55.9 --> 0:11:01.9
+But the truth is that it isn't. And what happened was that people who adopted Bitcoin early on,
+
+0:11:02.1 --> 0:11:06.7
+some people were not developers and did not read the source code, just simply didn't know what
+
+0:11:06.7 --> 0:11:12.8
+this thing actually does. And so as a result, we had like for quite a while, very significant just
+
+0:11:12.8 --> 0:11:17.4
+falsities floating around. And honestly, that's really harmful for someone to use Bitcoin and
+
+0:11:17.4 --> 0:11:21.2
+think it's completely private and it's not that's that's actively dangerous and harmful
+
+0:11:21.2 --> 0:11:30.3
+yeah no it's probably probably the biggest cause if there is impediment of bitcoin's
+
+0:11:30.3 --> 0:11:34.9
+progress which is debatable like it has made a lot of progress over the last decade but
+
+0:11:34.9 --> 0:11:41.4
+narrative wise like the the fast and free transactions that are made anonymously was
+
+0:11:42.1 --> 0:11:47.3
+was a trope that was treaded out for years.
+
+0:11:47.7 --> 0:11:49.4
+Yeah, that's another one, free transactions.
+
+0:11:49.7 --> 0:11:50.7
+I mean, they're not free.
+
+0:11:50.8 --> 0:11:51.9
+There's actually a transaction fee.
+
+0:11:51.9 --> 0:11:54.6
+There is literally something in the protocol called the transaction fee.
+
+0:11:55.6 --> 0:11:57.7
+And why is that necessary in your mind?
+
+0:11:57.9 --> 0:12:02.9
+Well, the transaction fee is necessary for paying miners for their work.
+
+0:12:02.9 --> 0:12:07.3
+And the idea is that eventually the Bitcoin system will be completely powered by the fee market
+
+0:12:07.3 --> 0:12:11.1
+instead of the Bitcoin subsidy, which is rapidly decreasing over time.
+
+0:12:11.4 --> 0:12:16.3
+Are you confident in Bitcoin's ability to survive on a fee market?
+
+0:12:16.8 --> 0:12:18.2
+Well, yes, I am.
+
+0:12:18.4 --> 0:12:23.0
+And in particular, the reason why I'm confident about this is that I actually believe that in the future,
+
+0:12:23.2 --> 0:12:26.2
+when Bitcoin is even more successful than it already is,
+
+0:12:26.5 --> 0:12:31.9
+that people will be willing to pay obscene amounts of money to pay for a Bitcoin transaction fee.
+
+0:12:33.1 --> 0:12:33.9
+Why is this?
+
+0:12:34.2 --> 0:12:36.6
+Well, because what Bitcoin provides is just so valuable.
+
+0:12:38.5 --> 0:12:40.9
+And what is the value in your mind?
+
+0:12:41.4 --> 0:12:46.9
+I mean, the value is that Bitcoin, these transaction fees are securing your access and ability to move Bitcoin.
+
+0:12:47.0 --> 0:12:53.8
+And Bitcoin is one of the few asset classes that you have that is just completely alien and unique in the financial world.
+
+0:12:54.1 --> 0:12:55.7
+I tend to agree.
+
+0:12:56.2 --> 0:13:03.9
+That's one of my favorite pieces of FUD to come back because, for one, everybody's saying that we need to add a tail emission already.
+
+0:13:05.6 --> 0:13:08.1
+A tail emission, like more supply to the end.
+
+0:13:08.1 --> 0:13:22.8
+Like, I just, I find the whole argument around, I find the whole argument that people try to make that we should add tail emission now pretty dumb because we haven't even, we haven't really tested the fee market out in mass yet.
+
+0:13:23.1 --> 0:13:24.4
+Well, let's call it what it is.
+
+0:13:24.5 --> 0:13:25.3
+That sounds like inflation.
+
+0:13:25.7 --> 0:13:26.5
+Yeah, exactly.
+
+0:13:27.3 --> 0:13:29.2
+And I didn't get into this for inflation.
+
+0:13:29.2 --> 0:13:44.6
+But, I mean, going back to Greg Maxwell, he was popping champagne during the last bull run when I believe the fee reward matched a block reward or a block subsidy at some point in the 2017 run up.
+
+0:13:46.2 --> 0:13:56.0
+And then do you believe in like Jevin's paradox and in things that provide utility on top of the protocol level like lightning will drive demand for fees as well?
+
+0:13:56.0 --> 0:14:01.1
+Or do you think it could survive purely on a protocol layer?
+
+0:14:01.4 --> 0:14:05.4
+I think it's totally possible for Lightning to increase demand for Bitcoin fee.
+
+0:14:05.8 --> 0:14:10.5
+But honestly, I mean, Lightning is a service for payments.
+
+0:14:10.9 --> 0:14:13.6
+And it works.
+
+0:14:13.6 --> 0:14:18.3
+And I am very interested in Lightning as a payment service provider, as a payment protocol.
+
+0:14:19.1 --> 0:14:22.3
+However, you know, I'm not in this for payments.
+
+0:14:22.7 --> 0:14:24.2
+That's not my personal mission.
+
+0:14:24.2 --> 0:14:26.0
+And, you know, that's someone else's mission, I guess.
+
+0:14:26.3 --> 0:14:28.4
+What would you say your mission is?
+
+0:14:28.5 --> 0:14:31.5
+Oh, I'm much more interested in the store of value perspective, I suppose.
+
+0:14:32.7 --> 0:14:34.4
+And, okay.
+
+0:14:35.3 --> 0:14:44.0
+Like the difference between me being able to issue a million transactions and like 100 million transactions doesn't particularly excite me.
+
+0:14:44.1 --> 0:14:48.7
+I can't really think of any use cases where I need that particular scale jump for me personally.
+
+0:14:48.9 --> 0:14:53.3
+Now, in terms of like other users adopting it and using it and using these payments regularly.
+
+0:14:53.3 --> 0:14:58.9
+yeah i mean look that's great uh and it's going to happen um it just uh it's not my battle
+
+0:14:59.2 --> 0:15:15.1
+Well, you've been fighting a strong battle most recently. You made a proposal on the Bitcoin mailing list. The first written proposal of concepts referred to as covenants and your proposal is Bitcoin vaults.
+
+0:15:15.1 --> 0:15:20.7
+And this is something I'm fascinated by and definitely want to spend a lot of time talking about here
+
+0:15:20.7 --> 0:15:29.6
+because in my mind, just reading the proposal conceptually creates a far superior UX for hodlers
+
+0:15:29.6 --> 0:15:32.2
+who are worried about their coins being stolen.
+
+0:15:33.0 --> 0:15:40.1
+So the Bitcoin vaults in Covenant's original Covenant's proposal, or one of them, was actually in 2016.
+
+0:15:40.6 --> 0:15:43.3
+And they called their proposal Bitcoin vaults.
+
+0:15:43.3 --> 0:15:58.7
+And it involved a proposed, well, at least a proposed soft fork, but they called for a hard fork to introduce a new opcode to the Bitcoin system for covenants where you can check whether the script of an output matches certain expectations that you pre-program.
+
+0:16:00.3 --> 0:16:01.7
+Unfortunately, this required that fork.
+
+0:16:02.0 --> 0:16:06.0
+And so if it requires a fork, it becomes really hard to get this introduced into the network.
+
+0:16:07.1 --> 0:16:10.4
+I was looking at that recently as part of another project I'm doing.
+
+0:16:11.2 --> 0:16:14.0
+It's a broader project around cold storage.
+
+0:16:14.3 --> 0:16:15.6
+Basically, someone asked me the question,
+
+0:16:15.9 --> 0:16:17.6
+what is the best way to do cold storage?
+
+0:16:17.8 --> 0:16:20.5
+And it's this huge old project, I guess.
+
+0:16:22.7 --> 0:16:25.0
+Anyway, so I was thinking about this,
+
+0:16:25.0 --> 0:16:27.3
+and the solution that I came up with
+
+0:16:27.3 --> 0:16:28.9
+was based on pre-signed transactions
+
+0:16:28.9 --> 0:16:30.8
+and relative time lock,
+
+0:16:30.8 --> 0:16:34.6
+where you can have pre-signed recovery options
+
+0:16:34.6 --> 0:16:35.6
+that can work immediately.
+
+0:16:36.1 --> 0:16:38.9
+And then the attacker or the owner
+
+0:16:38.9 --> 0:16:45.4
+can only spend from a hotkey if they wait for the relative timeout to occur.
+
+0:16:46.6 --> 0:16:53.4
+The actual proposal that got written up in the media turns out to be slightly broken, actually.
+
+0:16:53.6 --> 0:16:58.1
+And this is the benefit of publishing ideas for peer review, so that other people can
+
+0:16:58.1 --> 0:16:59.8
+look at it and tell you why it's broken.
+
+0:17:01.5 --> 0:17:08.0
+And in particular, the attack is, well, an attacker shouldn't be stupid enough to broadcast
+
+0:17:08.0 --> 0:17:14.4
+this delay period transaction and instead they'll just wait for the user to broadcast that
+
+0:17:14.4 --> 0:17:19.3
+thereby bypassing the way that you notified the user that their key was stolen.
+
+0:17:20.3 --> 0:17:26.5
+So in response to that, the setup can be partly modified
+
+0:17:31.1 --> 0:17:39.9
+by instead of having a just a delay period and then either all the coins are stolen or they're
+
+0:17:39.9 --> 0:17:44.2
+not stolen what you can do is you can make a bitcoin transaction with one input and then
+
+0:17:44.2 --> 0:17:49.5
+100 outputs each with one percent of the value and each of these output scripts have an instant
+
+0:17:49.5 --> 0:17:53.8
+recovery option where you can immediately spend a pre-signed transaction to send it back into a
+
+0:17:53.8 --> 0:18:00.4
+vault or they each have a relative time lock where the attacker key can spend it but what you do is
+
+0:18:00.4 --> 0:18:05.0
+that for each output you increase the relative time lock so each one has an increasing time lock
+
+0:18:05.9 --> 0:18:12.6
+and what that allows you to do is that you first have the first the first output expire or unlock
+
+0:18:12.6 --> 0:18:17.6
+and you can spend it but if the attacker spends it you know that the key is compromised and you
+
+0:18:17.6 --> 0:18:24.7
+run the recovery route on all the other outputs and so you have to do it by an individual output
+
+0:18:24.7 --> 0:18:30.5
+basis in this that's right so so what this does and allows you to do is you can limit the total
+
+0:18:30.5 --> 0:18:35.1
+amount that you fund your attacker to only like one percent or something you can actually do less
+
+0:18:35.1 --> 0:18:39.1
+than one percent but it increases the amount of bitcoin fees that you pay so it gets a bit
+
+0:18:39.1 --> 0:18:47.5
+complicated and what do you see this being adopted more by institutional users but regular users
+
+0:18:47.5 --> 0:18:50.6
+I mean, I'm still investigating this and still testing it myself.
+
+0:18:50.6 --> 0:18:54.2
+But, I mean, it might be something that almost everyone might want to consider doing.
+
+0:18:54.4 --> 0:18:57.2
+And you can set it up in a way where it's like a multi-sig transaction.
+
+0:18:57.2 --> 0:19:02.2
+You have a friend across somewhere in the world or a family member, and you say,
+
+0:19:02.2 --> 0:19:05.7
+hey, this delay period is going off, and I didn't initiate it,
+
+0:19:05.7 --> 0:19:09.0
+and I need you to sign this multi-sig with me to stop it.
+
+0:19:09.2 --> 0:19:09.6
+Absolutely.
+
+0:19:09.9 --> 0:19:12.4
+You can, in fact, you can have the same idea from, like, Lightning.
+
+0:19:12.6 --> 0:19:15.4
+You have watchtowers, these nodes that are online, always monitoring.
+
+0:19:15.9 --> 0:19:17.4
+All sorts of things are possible like that.
+
+0:19:18.9 --> 0:19:20.2
+Yeah, yeah. Take your time.
+
+0:19:21.2 --> 0:19:21.9
+16, 12.
+
+0:19:25.0 --> 0:19:26.1
+Completely fleshed out.
+
+0:19:26.2 --> 0:19:29.5
+How do you see this vault's proposal helping Bitcoin and Bitcoiners?
+
+0:19:29.7 --> 0:19:30.0
+Like what?
+
+0:19:31.3 --> 0:19:33.9
+Bitcoin overall and then Bitcoiners individually.
+
+0:19:34.3 --> 0:19:34.9
+Like what is?
+
+0:19:35.2 --> 0:19:39.6
+Well, so one of the problems with Bitcoin is that if it gets stolen, that's it.
+
+0:19:39.7 --> 0:19:40.4
+You're done.
+
+0:19:41.0 --> 0:19:43.8
+There's very little chance of being able to recover that money.
+
+0:19:45.0 --> 0:19:50.9
+being able to minimize your losses to a certain percentage is a huge deal and i think that that's
+
+0:19:50.9 --> 0:19:58.2
+really worth looking into yeah um and i i completely agree and one of the core aspects
+
+0:19:58.2 --> 0:20:04.5
+of this is pre-signed transaction broadcast correct and let's dive into this i've i was at
+
+0:20:04.5 --> 0:20:11.6
+a bit devs and andrew chow presented this to us but it was a very thorough presentation but i think
+
+0:20:11.6 --> 0:20:13.4
+for the freaks out there, for my audience.
+
+0:20:13.6 --> 0:20:15.5
+I don't think we've ever gone over
+
+0:20:16.1 --> 0:20:17.9
+pre-signed transaction broadcast here.
+
+0:20:18.1 --> 0:20:20.4
+Well, pre-signed transactions are kind of interesting.
+
+0:20:21.0 --> 0:20:23.7
+And in particular, when I talk about pre-signed transactions here,
+
+0:20:23.8 --> 0:20:26.4
+I'm actually talking about having a private key,
+
+0:20:26.9 --> 0:20:30.0
+signing a transaction, and then deleting the private key.
+
+0:20:30.4 --> 0:20:31.6
+And this is kind of dangerous.
+
+0:20:31.9 --> 0:20:33.9
+And what it does is it locks you into
+
+0:20:33.9 --> 0:20:36.1
+only having that single transaction as valid.
+
+0:20:36.2 --> 0:20:38.1
+If you did not sign another transaction,
+
+0:20:38.4 --> 0:20:41.3
+then that is the only transaction that will ever be valid
+
+0:20:41.3 --> 0:20:46.1
+for that key. And what's the problem there? You could have signed it with a low fee or something
+
+0:20:46.1 --> 0:20:51.1
+like that and you get stuck in purgatory or? Yeah, that could be the problem or maybe the
+
+0:20:51.1 --> 0:20:55.7
+blockchain state ends up in a situation where, you know, you don't want to broadcast that single
+
+0:20:55.7 --> 0:21:00.3
+transaction and you would have rather had something else. There's another variation of
+
+0:21:00.3 --> 0:21:04.9
+this technique where you can do multi-party pre-signed transactions. And the way this works
+
+0:21:04.9 --> 0:21:10.3
+is that it's basically in-event multi-sig where you require the same number of signers as the
+
+0:21:10.3 --> 0:21:15.2
+number of keys in the multi-sig setup and what you do is everyone promises to
+
+0:21:15.2 --> 0:21:19.4
+delete the key and as long as there's one honest user you can you can make
+
+0:21:19.4 --> 0:21:25.7
+sure it's locked mm-hmm yeah because you would need M of M to in a bin I'd say a
+
+0:21:25.7 --> 0:21:31.0
+number I thought was like five of five yeah yeah yeah yeah yeah interesting
+
+0:21:31.0 --> 0:21:34.2
+there's there's other aspects to it too like you in your proposal you said you
+
+0:21:34.2 --> 0:21:38.6
+could make like a nuke option if you wanted to and just burn the funds oh yes
+
+0:21:38.6 --> 0:21:58.8
+So what the vault proposal that I put forward does is that in the event that you know that an attacker has your key and he's still operating, perhaps, what you do is you send the coins basically back into the vault over and over and over again.
+
+0:21:58.9 --> 0:22:06.1
+And the way this works is that you've pre-signed a huge chain of transactions that are pushed out into the future using relative time locks.
+
+0:22:07.0 --> 0:22:11.2
+And the problem with this is that it requires you to be online for a number of years.
+
+0:22:12.2 --> 0:22:15.7
+And if your attacker is online for a number of years, you're going to be doing this for the next 50 years.
+
+0:22:16.1 --> 0:22:21.9
+Because in the proposal, you pre-sign up to like 150 years in the future, which isn't that many transactions.
+
+0:22:21.9 --> 0:22:30.4
+Like if you do exponential back off or something, you know, you can get away with like one transaction a year for the rest of Bitcoin's expected lifespan or something.
+
+0:22:30.9 --> 0:22:39.1
+So the problem with that, though, is like, okay, you're doing this and you're paying for these watchtowers to constantly monitor this and constantly broadcast these transactions and store all this data.
+
+0:22:39.3 --> 0:22:43.0
+And it's like 20 years into this and you're like, this really sucks.
+
+0:22:43.3 --> 0:22:48.3
+Well, what you can do is you just say, you know what, I'm just going to do my nuclear abort option.
+
+0:22:48.5 --> 0:22:52.2
+I'm going to just wipe out all the coins and now neither of us can have it.
+
+0:22:52.5 --> 0:22:52.6
+Yeah.
+
+0:22:52.8 --> 0:22:58.5
+If I'm going to spend all this time and it's eventually going to eat all these coins, like, might as well just nuke it now.
+
+0:22:58.8 --> 0:22:59.5
+It's crazy.
+
+0:22:59.5 --> 0:23:01.1
+It's crazy that you can do that with Bitcoin.
+
+0:23:01.6 --> 0:23:03.4
+Well, you probably want to do that a few years out.
+
+0:23:03.6 --> 0:23:05.5
+Maybe that's not an immediate option.
+
+0:23:05.8 --> 0:23:05.9
+No.
+
+0:23:06.3 --> 0:23:07.4
+Give yourself some time.
+
+0:23:08.4 --> 0:23:10.4
+Actually, I just had something jump in my head here,
+
+0:23:10.4 --> 0:23:14.2
+like talking about within Bitcoin,
+
+0:23:14.3 --> 0:23:15.2
+within the Bitcoin network,
+
+0:23:15.4 --> 0:23:17.8
+having future events happen based off block time.
+
+0:23:18.2 --> 0:23:19.6
+How do you sort of bring that in?
+
+0:23:19.7 --> 0:23:21.8
+Like we were shitting on clock time earlier
+
+0:23:21.8 --> 0:23:24.0
+and the time zones and stuff like that.
+
+0:23:24.4 --> 0:23:28.3
+Like you're saying you can delay this
+
+0:23:28.3 --> 0:23:29.2
+until years ahead,
+
+0:23:29.2 --> 0:23:34.4
+but really it's end blocks ahead right and so i guess the question i'm trying to get at is like
+
+0:23:34.4 --> 0:23:42.0
+how good is uh equating an amount of blocks with amount of time into the future i mean honestly i
+
+0:23:42.0 --> 0:23:46.8
+think it's uh pretty good and uh that's probably as as you commented that's probably what we should
+
+0:23:46.8 --> 0:23:54.2
+be um calibrating ourselves to is block time not uh not wall clock yeah why like so how accurate
+
+0:23:54.2 --> 0:23:57.8
+is this because don't aren't block times like they're not necessarily exactly 10 minutes
+
+0:23:58.4 --> 0:24:02.1
+nine and a half up to this i mean look there's all sorts of conditions on the blockchain that
+
+0:24:02.1 --> 0:24:06.1
+might be able to manipulate the the time uh the time stamp
+
+0:24:09.0 --> 0:24:14.3
+but i'm not particularly worried about it at the moment i mean part of the problem here is
+
+0:24:14.3 --> 0:24:18.2
+that there's actually no universal time there's no universal clock in the real world there's no
+
+0:24:18.2 --> 0:24:23.8
+way to know what time is it like there's no like time variable you have access to or something it's
+
+0:24:23.8 --> 0:24:29.0
+just all it's all relative is the bitcoin blockchain that is the bitcoin blockchain that
+
+0:24:29.0 --> 0:24:32.7
+the bitcoin blockchain is as close as you're going to get to a reference clock
+
+0:24:34.0 --> 0:24:41.1
+um speaking on time time stamps though this is uh a problem i get yelled at by developers for
+
+0:24:41.1 --> 0:24:45.0
+bringing up because they think it's trivial but one that fascinates me is the 2038 bug
+
+0:24:45.0 --> 0:24:51.1
+and how that that uh influences bitcoin or may influence bitcoin in the future
+
+0:24:51.1 --> 0:24:52.3
+So can we go over that?
+
+0:24:53.2 --> 0:24:54.3
+No, not worth it.
+
+0:24:54.4 --> 0:24:56.2
+See, I piss off a lot of developers talking about this.
+
+0:24:56.4 --> 0:24:57.6
+Why do I piss you guys off?
+
+0:24:57.8 --> 0:24:59.0
+No, you're not pissing us off.
+
+0:24:59.0 --> 0:24:59.6
+It's just boring.
+
+0:24:59.8 --> 0:25:00.5
+Why is it boring?
+
+0:25:01.4 --> 0:25:02.0
+You know what?
+
+0:25:02.1 --> 0:25:05.6
+So many people have already described solutions for the 2038 problem.
+
+0:25:06.3 --> 0:25:10.4
+And, you know, probably why a lot of other people don't want to talk about it
+
+0:25:10.4 --> 0:25:14.7
+is because they probably remember rewriting a lot of code for the Y2K bug.
+
+0:25:15.1 --> 0:25:17.0
+And, you know, some of that was bogus.
+
+0:25:17.8 --> 0:25:18.2
+Yeah.
+
+0:25:18.2 --> 0:25:24.2
+so it's in the long run it's probably a non problem right in your mind yeah I
+
+0:25:24.2 --> 0:25:33.4
+would say so yeah we're about to jump into transhumanism I hear we've got a
+
+0:25:33.4 --> 0:25:38.1
+guest joining us at the table here I'm Marty Joseph nice to meet you thanks for
+
+0:25:38.9 --> 0:25:43.0
+having me join in here for a second well well Brian said you were gonna join us
+
+0:25:43.0 --> 0:25:50.1
+and we should talk about transhumanism when you get here.
+
+0:25:50.3 --> 0:25:52.3
+That's one thing I don't know if you freaks know,
+
+0:25:52.4 --> 0:25:55.3
+but Brian is a transhumanism enthusiast?
+
+0:25:56.3 --> 0:25:57.1
+I'm sure.
+
+0:25:57.3 --> 0:25:58.3
+I'm an enthusiast,
+
+0:25:58.4 --> 0:26:01.8
+and also I'm somewhat active in developing technologies
+
+0:26:01.8 --> 0:26:03.2
+and funding different technologies.
+
+0:26:03.4 --> 0:26:06.0
+Yeah, you have a lot of YouTube videos online about transhumanism.
+
+0:26:07.2 --> 0:26:08.7
+What's your website again?
+
+0:26:10.2 --> 0:26:11.1
+AskBrian.com?
+
+0:26:11.2 --> 0:26:11.7
+What's your website?
+
+0:26:11.9 --> 0:26:12.6
+Your website?
+
+0:26:13.1 --> 0:26:20.7
+your website which one which one the one in your um when your twitter bio oh hey brian that's what
+
+0:26:20.7 --> 0:26:26.6
+it's heybrian.org yeah i'm gonna go to heybrian.org and watch a lot of videos on transhumanism and
+
+0:26:26.6 --> 0:26:31.4
+also get some bitcoin knowledge so what is transhumanism transhumanism is just a concept
+
+0:26:31.4 --> 0:26:36.2
+of human enhancement the idea that you can use technology to improve human conditions in some
+
+0:26:36.2 --> 0:26:44.1
+way and is it so when i hear transhumanism i hear the combination of technology and people like
+
+0:26:44.1 --> 0:26:49.0
+getting chipped and stuff like that is that is that that could be one part of it i i personally
+
+0:26:49.0 --> 0:26:57.0
+find um basic um chip implants like either finger magnets or rfid to be somewhat boring but uh other
+
+0:26:57.0 --> 0:27:01.6
+people seem to be very much entertained by it just looking at joe right now what do you what
+
+0:27:01.6 --> 0:27:05.7
+do you find exciting in the transhumanism realm uh well i mean lately i've been focusing on biotech
+
+0:27:05.7 --> 0:27:11.4
+really uh find biotech very interesting it's basically a form of programming um like crispr
+
+0:27:11.4 --> 0:27:16.1
+and stuff like that or oh all sorts of things yeah i mean crispr is just one of the newer versions of
+
+0:27:16.1 --> 0:27:21.2
+genetic engineering but there's all sorts of other techniques available and what particular
+
+0:27:22.7 --> 0:27:27.0
+about the combination of like technology and humans like what would you like to do
+
+0:27:27.0 --> 0:27:32.2
+with transhumanist technologies is that well i mean i mean one thing that i've been looking at
+
+0:27:32.2 --> 0:27:35.0
+is the genetic modification of human embryos.
+
+0:27:35.4 --> 0:27:38.2
+If we have this ability to change genes
+
+0:27:38.2 --> 0:27:40.3
+or to choose particular genes,
+
+0:27:41.0 --> 0:27:42.4
+then we should do that
+
+0:27:42.4 --> 0:27:44.4
+instead of playing the genetic lottery, in my opinion.
+
+0:27:45.1 --> 0:27:45.3
+Yeah?
+
+0:27:45.6 --> 0:27:48.1
+Do you get a lot of pushback of who are you to play God?
+
+0:27:49.5 --> 0:27:51.3
+It's not so much who are you to play God.
+
+0:27:51.4 --> 0:27:53.6
+It's that people are just scared of this
+
+0:27:53.6 --> 0:27:56.2
+and they don't know how to think about it yet.
+
+0:27:56.2 --> 0:27:59.0
+And it's just so new that it's just painful.
+
+0:27:59.4 --> 0:28:00.7
+Why shouldn't we be scared
+
+0:28:00.7 --> 0:28:02.1
+and how should we think about it in your mind?
+
+0:28:02.2 --> 0:28:08.5
+um look i mean we use all sorts of technologies to improve the human condition we've been doing
+
+0:28:08.5 --> 0:28:13.0
+that for tens of thousands of years you know hundreds of thousands of years from the very
+
+0:28:13.0 --> 0:28:22.2
+first stone tool to the modern microprocessor we naturally use technologies to better ourselves
+
+0:28:22.2 --> 0:28:26.8
+and that's totally okay that's fine and also you don't have to you can choose not to
+
+0:28:28.1 --> 0:28:32.4
+you can choose not to well i'm like it scares the shit out of me that would be straight up it
+
+0:28:32.4 --> 0:28:35.5
+scares the shit out of me it's like oh my god what are we going to do are we creating a
+
+0:28:36.5 --> 0:28:40.6
+nefarious future that we don't even know what to expect but i also will recognize that it's
+
+0:28:40.6 --> 0:28:45.4
+probably inevitable because if it's possible somebody's going to do it well on that note i
+
+0:28:45.4 --> 0:28:54.2
+mean uh joseph here runs a a community lab a paid community lab uh in biotech where people can rent
+
+0:28:54.2 --> 0:29:01.3
+out lab space to work on biotech projects let's hear learn more about this yeah yeah so i guess
+
+0:29:01.3 --> 0:29:08.2
+we should point out there's kind of a continuum of uh this sort of biohackers um we started about
+
+0:29:08.2 --> 0:29:16.8
+a decade ago actually 2008 was kind of the first meetings of this group in boston um well i met
+
+0:29:16.8 --> 0:29:22.5
+brian originally on some other mailing lists in around that same time because you were on the
+
+0:29:22.5 --> 0:29:24.6
+open manufacturing lists and all these other, yeah.
+
+0:29:24.9 --> 0:29:28.5
+Actually, both Joseph and I were on the same mailing list
+
+0:29:28.5 --> 0:29:30.7
+where Satoshi's email got sent, actually, yeah.
+
+0:29:31.4 --> 0:29:32.0
+That's right.
+
+0:29:32.0 --> 0:29:34.6
+We were all part of this peer-to-peer foundation group.
+
+0:29:34.8 --> 0:29:37.2
+Michelle Bowens, it started in, like, 2005.
+
+0:29:37.4 --> 0:29:41.6
+He's a philosopher who kind of observed all of these trends
+
+0:29:41.6 --> 0:29:44.3
+in the early 2000s around peer-to-peer systems.
+
+0:29:44.3 --> 0:29:47.2
+We were all inspired by Napster, a lot of us originally.
+
+0:29:48.5 --> 0:29:53.1
+and he's been a kind of focal point for different philosophies and thinkers
+
+0:29:53.1 --> 0:29:57.4
+who are looking at how we completely change capitalism
+
+0:29:57.4 --> 0:29:58.7
+to a new sort of
+
+0:29:59.0 --> 0:30:05.5
+economic system that can come next and supplant you know do better than capitalism in many ways
+
+0:30:05.5 --> 0:30:12.2
+some of the drawbacks of capitalism um and we see this happening now of course with the rise of all
+
+0:30:12.2 --> 0:30:17.3
+the you know socialism in the u.s yeah well that's a backlash do we really do we really want to
+
+0:30:17.3 --> 0:30:21.2
+supplant capitalism or do we want to bring pure capitalism back because i would argue that there's
+
+0:30:21.2 --> 0:30:25.4
+the law this is a whole bunch of can of worms on the history of economics and political philosophy
+
+0:30:25.4 --> 0:30:32.4
+I myself am an anarchist, and there's a big tradition of sort of left anarchism and right anarchism.
+
+0:30:33.2 --> 0:30:38.9
+And you've got sort of the anarcho-capitalist that spun off of this, which many people think is a contradiction in terms,
+
+0:30:39.0 --> 0:30:42.2
+because you can't really have anarcho-capitalism. It's sort of inconsistent.
+
+0:30:42.4 --> 0:30:50.4
+But basically, I always point out to this for people, I try to say there's such a thing as free market anti-capitalist.
+
+0:30:50.5 --> 0:30:53.7
+So markets are not equivalent to capital and capitalism.
+
+0:30:53.7 --> 0:31:14.5
+And I arrived at this after many years. So there's a bunch of, this goes back to the 1800s, there was a whole school of thinkers around mutualism. And there's a tradition in Europe and in the United States, we had Benjamin Tucker, the modern kind of proponent of this is named Kevin Carson. He's on some of the same mailing list, I believe.
+
+0:31:14.5 --> 0:31:19.9
+So he's kind of written a bunch of books about this idea of free markets but not capitalism.
+
+0:31:20.9 --> 0:31:23.6
+But again, you end up almost at the same end result.
+
+0:31:24.0 --> 0:31:25.5
+Isn't that what capitalism is, though, free markets?
+
+0:31:25.6 --> 0:31:31.6
+Well, there is a long school of political theory that says capitalism actually destroys markets
+
+0:31:31.6 --> 0:31:35.1
+and ends up capturing all the markets and becoming monopoly.
+
+0:31:35.3 --> 0:31:41.1
+So if you're going to continue to have free markets, you have to have distributed, decentralized production.
+
+0:31:41.1 --> 0:31:48.5
+production and the means of production can't be captured by any one big entity. So there's a whole
+
+0:31:48.5 --> 0:31:55.0
+kind of rabbit hole on that. But as far as I'm assuming you're a Bitcoiner. Yeah, exactly. So
+
+0:31:55.0 --> 0:32:01.2
+but I was kind of late to that party, unfortunately. But we dismissed it. Brian saw the light faster
+
+0:32:01.2 --> 0:32:06.5
+than I did. But at the time I was like many, you know, you think you're too smart, too clever
+
+0:32:07.2 --> 0:32:11.8
+for your own good. And you're like, oh, this is not going to be the money of the future because
+
+0:32:11.8 --> 0:32:19.7
+it's X, Y, Z, right? And no one could think that it would catch on, obviously. So I have a lot of
+
+0:32:19.7 --> 0:32:24.1
+regret over this, obviously. I'm trying to forgive myself. You better get some just in case it
+
+0:32:24.1 --> 0:32:28.8
+catches on. I've made up for lost time as best I could. You're here now, you're still early.
+
+0:32:29.1 --> 0:32:34.4
+Yeah, I'm obsessed now and I'm hodling and accumulating anytime I can. I'm constantly
+
+0:32:34.4 --> 0:32:40.0
+tithing into Bitcoin to stack my sats and get any bit that I can.
+
+0:32:40.3 --> 0:32:41.3
+Welcome to the front lines.
+
+0:32:41.4 --> 0:32:41.7
+Thank you.
+
+0:32:41.8 --> 0:32:42.6
+Glad to have you here.
+
+0:32:42.9 --> 0:32:46.6
+But yeah, so a decade ago, we started this kind of biotech movement.
+
+0:32:46.9 --> 0:32:52.3
+And basically, since then, there's been dozens and dozens of groups in different cities and
+
+0:32:52.3 --> 0:32:55.5
+around the world who kind of start their own lab.
+
+0:32:55.8 --> 0:33:00.3
+Some of them are just a clubhouse model, and others are more sophisticated.
+
+0:33:00.3 --> 0:33:08.6
+We actually convinced the city government to give me an old, unused building in north of San Diego, in Carlsbad.
+
+0:33:09.2 --> 0:33:14.1
+And we were able to take that over, turn it into a lab for about five years, and then renewed our agreement.
+
+0:33:14.8 --> 0:33:21.2
+So we had a total of seven years, and now I'm finally purchasing a building to move for our permanent location.
+
+0:33:21.7 --> 0:33:23.7
+So what are most people experimenting with?
+
+0:33:23.8 --> 0:33:27.6
+I mean, my crowd is much more like established, older scientists.
+
+0:33:27.6 --> 0:33:30.4
+They're more startups rather than like biohackers.
+
+0:33:30.6 --> 0:33:34.6
+If you look at the different projects, you'll see ones that get a lot of publicity.
+
+0:33:34.7 --> 0:33:38.8
+Sometimes they're kind of stunts more so than serious research.
+
+0:33:38.9 --> 0:33:45.6
+I remember it was a very long range of years in Bitcoin years, but between 2014 and 2016,
+
+0:33:45.6 --> 0:33:52.1
+I think I remember somebody putting like a hardware wallet into their hand and they were able to like, into their hand.
+
+0:33:52.6 --> 0:33:54.3
+Oh, they can plant it, a wallet.
+
+0:33:54.5 --> 0:33:55.4
+There's other biometric stuff.
+
+0:33:55.4 --> 0:33:58.9
+I mean, there seem to be a few popular things that are always coming up.
+
+0:33:59.0 --> 0:34:05.2
+There's myostatin doping for some reason because people are obsessed with this idea of getting muscles without working out.
+
+0:34:06.1 --> 0:34:08.1
+It's not really going to work that way.
+
+0:34:08.2 --> 0:34:08.5
+Exactly.
+
+0:34:08.8 --> 0:34:14.1
+Existing performance-enhancing drugs are probably better than any gene hack that you could do at this time.
+
+0:34:14.1 --> 0:34:21.3
+So just learn how to use the existing enhancement tools that are out there already before, you know, I find it amusing.
+
+0:34:21.3 --> 0:34:25.2
+I actually am a bodybuilder myself, so I've done this for many years and competed.
+
+0:34:26.0 --> 0:34:31.4
+But no, I mean, we are pretty much, you know, there's different aspects to this biohacking movement.
+
+0:34:31.6 --> 0:34:34.8
+I started this idea of open science was my inspiration.
+
+0:34:34.8 --> 0:34:41.8
+The idea that we would bring principles from open source software into life sciences and into the scientific field.
+
+0:34:41.8 --> 0:34:45.7
+Because since the 1980s, it's become really competitive.
+
+0:34:46.0 --> 0:34:47.7
+Academia is broken.
+
+0:34:48.1 --> 0:34:50.9
+Everyone's miserable, pretty much, at universities.
+
+0:34:50.9 --> 0:34:57.0
+and it's inefficient as they basically spend all the grant money on these administrative overhead
+
+0:34:57.0 --> 0:35:02.4
+costs and then you have a bunch of phds with no positions nowhere for them to go
+
+0:35:02.4 --> 0:35:09.3
+and they are miserable for six years like in the lab slaving to the the big name professor and then
+
+0:35:09.3 --> 0:35:15.6
+they basically you know you're cut loose if you can't make that cut you've got to go out and you
+
+0:35:15.6 --> 0:35:20.8
+know figure out what to do next so yeah and so that's been part of it as a diy and then
+
+0:35:20.8 --> 0:35:26.5
+some of these other spaces you know again it's not all just hackers there's many independent
+
+0:35:26.5 --> 0:35:34.4
+inventors that need a space to go outside of you know a corporate big lab or a university
+
+0:35:34.4 --> 0:35:41.1
+and a place to do science what are i'm sure the main breakthroughs do you see coming coming
+
+0:35:41.1 --> 0:35:48.6
+through transhumanism well i mean it usually clusters around these big categories of life
+
+0:35:48.6 --> 0:35:56.0
+extension longevity so radically increasing the human lifespan and reversing aging nanotechnology
+
+0:35:56.0 --> 0:36:01.6
+which has been since the 90s but it's always you know 30 years away but you know the idea of post
+
+0:36:01.6 --> 0:36:07.9
+scarcity being able to replicate any thing that you want on demand so you can just print out
+
+0:36:07.9 --> 0:36:14.2
+whatever abundant you know material resources artificial intelligence of course this is on
+
+0:36:14.2 --> 0:36:19.8
+you know the whole thing of greater than human intelligence and then what what happens at that
+
+0:36:19.8 --> 0:36:27.8
+point yes it's one of my favorite uh buzz phrases i like to throw out there about like human
+
+0:36:27.8 --> 0:36:32.2
+longevity i don't know if this is true i think i heard it somebody somewhere and i've just been
+
+0:36:32.2 --> 0:36:37.3
+parroting it for a couple years now i think you two gentlemen will have more insight into this
+
+0:36:37.3 --> 0:36:42.4
+than i i do but i've been saying that the first person to ever live to be 250 years old has
+
+0:36:42.4 --> 0:36:47.0
+already been born well this is something that's been bandied about i'm not sure if i'm convinced
+
+0:36:47.0 --> 0:36:52.4
+of that um aubry de gray and others use this kind of phrase and it's very attention grabbing but
+
+0:36:52.4 --> 0:36:57.8
+it's unclear where the cutoff point is going to be i would think it's more like people born right
+
+0:36:57.8 --> 0:37:04.0
+now that are one or something you know if they're then they probably they may have a chance i'm not
+
+0:37:04.0 --> 0:37:10.6
+sure anybody who's 20 years old i'm pessimistic about this okay because i've i mean i've been
+
+0:37:10.6 --> 0:37:16.3
+watching it and i'm in the industry it's just so slow and people are not organized properly but
+
+0:37:16.3 --> 0:37:23.5
+um i don't know but yeah we'll see do you see it improving at all over time like the yeah i mean
+
+0:37:23.5 --> 0:37:29.3
+we're getting there it's just frustratingly slow um people that aren't you know from the outside
+
+0:37:29.3 --> 0:37:34.9
+looking in you can be deceived with this idea of false progress and remember everyone has an
+
+0:37:34.9 --> 0:37:40.1
+incentive to oversell what they're doing so there's a bunch of well-funded longevity companies
+
+0:37:40.1 --> 0:37:45.0
+recently who are hyping up all this stuff and this one is this category of senolytics
+
+0:37:45.0 --> 0:37:50.4
+which refers to a type of just different compounds, drugs, peptides, other agents we're going
+
+0:37:50.4 --> 0:37:54.2
+to administer to basically kill off your old cells.
+
+0:37:54.4 --> 0:37:58.9
+We have a lot of old cells in the body hanging around that we accumulate and they then throw
+
+0:37:58.9 --> 0:38:03.4
+off this inflammasome, a bunch of cascading signals of damage.
+
+0:38:03.6 --> 0:38:08.2
+So if we can do this and program them, program cell death because they lose the mechanism
+
+0:38:08.2 --> 0:38:13.0
+to get the signal that they should die, then the idea is you'll clear that out
+
+0:38:13.0 --> 0:38:15.2
+and it kind of reboots your system to some degree.
+
+0:38:15.4 --> 0:38:19.7
+I think they're really overhyped and it's only going to get you like five years of this
+
+0:38:19.7 --> 0:38:23.0
+and then basically the old cell population builds up again.
+
+0:38:23.6 --> 0:38:24.5
+So are blood boys better?
+
+0:38:25.2 --> 0:38:30.6
+Well, that could be one of, it's going to be a whole combination of therapies and strategies.
+
+0:38:30.8 --> 0:38:33.6
+That blood boy model is obviously not a very scalable one,
+
+0:38:33.6 --> 0:38:43.0
+which is why they're trying to isolate those factors of which blood protein factors and other signaling molecules are present in the young blood
+
+0:38:43.0 --> 0:38:46.5
+and see if we could just produce that at scale and infuse you with it.
+
+0:38:46.6 --> 0:38:48.2
+It's going to probably be hard to do.
+
+0:38:48.3 --> 0:38:57.0
+I think we're going to need a bunch of other advances, right, like better mechanical blood recirculating devices, right,
+
+0:38:57.0 --> 0:39:00.4
+because the animal experiments are over 100 years old that did this,
+
+0:39:00.4 --> 0:39:10.8
+And it really relied on stitching the old and young animal together, and the old one gets rejuvenated while the younger one gets damaged, basically.
+
+0:39:11.0 --> 0:39:17.2
+But it's not clear it's going to work outside of that type of thing, and it may be a transient effect.
+
+0:39:17.8 --> 0:39:21.2
+You know, it's interesting, actually.
+
+0:39:21.2 --> 0:39:26.4
+There's actually been a lot of recent advancements in blood conversion technologies to convert one blood type to another.
+
+0:39:26.9 --> 0:39:27.4
+What?
+
+0:39:27.7 --> 0:39:28.0
+Yeah.
+
+0:39:28.2 --> 0:39:29.2
+How can you do that?
+
+0:39:29.4 --> 0:39:30.3
+Well, it's science.
+
+0:39:31.6 --> 0:39:33.0
+what is it just the iron in the blood
+
+0:39:34.1 --> 0:39:35.3
+no it's not
+
+0:39:35.3 --> 0:39:37.5
+it's not just iron in the blood it's all sorts of
+
+0:39:37.5 --> 0:39:39.3
+antibodies and other markers
+
+0:39:39.3 --> 0:39:41.4
+that need to be switched over
+
+0:39:41.4 --> 0:39:43.4
+or translated to be compatible with
+
+0:39:43.4 --> 0:39:44.4
+other blood types basically
+
+0:39:45.5 --> 0:39:47.4
+again so this is you're talking to
+
+0:39:47.4 --> 0:39:49.4
+somebody who this scares the shit out of like
+
+0:39:49.4 --> 0:39:51.4
+are we like again
+
+0:39:51.4 --> 0:39:53.4
+it scares the shit out of me but I also think it's
+
+0:39:53.4 --> 0:39:55.3
+inevitable well you know
+
+0:39:56.7 --> 0:39:57.5
+alright so
+
+0:39:57.5 --> 0:39:59.4
+keeping to the namesake of the show
+
+0:40:00.2 --> 0:40:14.4
+So back in 2011 and 2012, I think, many of us in the biohacking community were invited to the FBI conference on basically biohacking and stuff like that.
+
+0:40:14.7 --> 0:40:29.3
+And this was actually put on by the FBI Weapons of Mass Destruction Division because they were terrified that these biohackers were creating viruses that were going to wipe out humanity or a certain part of humanity, like all the stupids or something.
+
+0:40:30.6 --> 0:40:34.6
+um and like yeah i mean it was interesting because like when i got there i noticed that um
+
+0:40:34.6 --> 0:40:38.9
+the way they seated everyone was like at this it was a conference but they had like planned seating
+
+0:40:38.9 --> 0:40:44.7
+and they had like agent biohacker agent biohacker agent biohacker and your buddy got buddied up with
+
+0:40:44.7 --> 0:40:49.2
+an agent no we really did they said look to your right this is your agent you will be reporting to
+
+0:40:49.2 --> 0:40:58.1
+him in your home city uh for a while what really yeah yeah i mean i'm still talking to your buddy
+
+0:40:58.1 --> 0:41:02.6
+No, eventually they realized that I was harmless and I'm not actually planning to kill all the stupids.
+
+0:41:03.0 --> 0:41:03.8
+Thank God.
+
+0:41:04.5 --> 0:41:05.9
+What are you planning to do?
+
+0:41:06.0 --> 0:41:07.6
+Like, how do you want to use this?
+
+0:41:08.1 --> 0:41:11.2
+Seriously, like, longevity, is that your mentality?
+
+0:41:11.8 --> 0:41:16.9
+I know you guys are saying you cannot inject muscles into somebody.
+
+0:41:17.1 --> 0:41:18.6
+My main priority is life extension.
+
+0:41:18.6 --> 0:41:21.4
+That needs to be the focus and the eyes on the prize.
+
+0:41:22.0 --> 0:41:28.8
+a lot of the other enhancement technologies are kind of people are sort of frivolous sometimes
+
+0:41:28.8 --> 0:41:33.8
+in what they're trying um you know i've done bodybuilding for such a long time it's like it's
+
+0:41:33.8 --> 0:41:40.2
+silly you should just use the existing technologies that are not uh well applied you know what we need
+
+0:41:40.2 --> 0:41:46.4
+for this because when i bring this up when i bring up the uh the the hype fact of the first
+
+0:41:46.4 --> 0:41:50.6
+person to live to ever be 250 everybody's like oh i don't want to live to be that long i'll never be
+
+0:41:50.6 --> 0:41:55.5
+able to retire or like i'll have to work well that's a common thing most people fall into these
+
+0:41:55.5 --> 0:42:00.6
+usual traps and they all regurgitate the exact same critiques the reality is you're not going
+
+0:42:00.6 --> 0:42:05.7
+to know how you're going to feel at that age if you survey people that are 80 and they're not in
+
+0:42:05.7 --> 0:42:11.0
+really debilitating bad chronic pain and other degenerative conditions they're going to say they
+
+0:42:11.0 --> 0:42:15.3
+want to be 81 and then you ask them again at 81 they're going to say they want to be 82 you don't
+
+0:42:15.3 --> 0:42:20.4
+just become decrepit these people either lack imagination or they're already so bored with
+
+0:42:20.4 --> 0:42:24.9
+their life. They can't imagine. This is not a problem except for people that don't have
+
+0:42:24.9 --> 0:42:30.1
+imagination, essentially. So I have a slightly different perspective. I'm definitely interested
+
+0:42:30.1 --> 0:42:36.0
+in longevity and even in mortality. However, I'm of the opinion that it's going to be incredibly
+
+0:42:36.0 --> 0:42:43.2
+difficult to fix aging in people who are already aged or are already aging. I actually believe that
+
+0:42:43.2 --> 0:42:48.6
+if we are to have any solutions to these problems, it will occur before birth, actually, in your
+
+0:42:48.6 --> 0:42:55.2
+genome oh thank you sir i just had a beer delivered by crypto brekkie thank you
+
+0:42:57.2 --> 0:43:03.4
+boss so so that's where things get hairy like should we be messing with embryos of course we
+
+0:43:03.4 --> 0:43:08.4
+should the idea of playing the genetic lottery on your children is just completely abhorrent to me
+
+0:43:09.0 --> 0:43:13.8
+abhorrent yes it is wrong and in a hundred years we're going to look back on this and say oh my
+
+0:43:13.8 --> 0:43:18.4
+god we were doing what what about the beauty and the miracle of life that's gotten us to this
+
+0:43:18.4 --> 0:43:25.6
+point the beauty and miracle of life is they're independent of what we are doing expand on that
+
+0:43:25.6 --> 0:43:31.2
+a little bit what do you mean i mean you someone isn't any less of a miracle just because uh you
+
+0:43:31.2 --> 0:43:38.2
+know he happens to have an iq of 200 are you saying we could we could modify embryos to make
+
+0:43:38.2 --> 0:43:44.0
+that happen well i mean that's certainly what a lot of people are working on i'm actually of the
+
+0:43:44.0 --> 0:43:46.0
+opinion that IQ isn't necessarily
+
+0:43:46.0 --> 0:43:47.9
+the sole target. I mean, I'm very interested
+
+0:43:47.9 --> 0:43:49.9
+in intelligence. What does the world look like this, though?
+
+0:43:51.2 --> 0:43:52.0
+I'm very interested
+
+0:43:52.0 --> 0:43:53.9
+in intelligence, but actually the thing that I think to
+
+0:43:53.9 --> 0:43:55.4
+really go after is actually memory.
+
+0:43:56.8 --> 0:43:58.0
+Having better memory is so
+
+0:43:58.0 --> 0:43:59.8
+important, and that's, in my opinion,
+
+0:43:59.9 --> 0:44:01.6
+it's just such a huge factor of intelligence.
+
+0:44:01.9 --> 0:44:03.9
+Yeah, we were talking about this before we hit record. I've had
+
+0:44:03.9 --> 0:44:05.3
+six pretty bad concussions,
+
+0:44:05.8 --> 0:44:07.8
+and that's why I write... You know
+
+0:44:07.8 --> 0:44:10.0
+those are bad. You're not supposed to... I know, I know, I know.
+
+0:44:10.0 --> 0:44:11.7
+Seek those out. That's why I stopped after my last one.
+
+0:44:11.8 --> 0:44:13.2
+That's enough. That's enough playing sports.
+
+0:44:14.0 --> 0:44:19.1
+But that's not why I write every day, but writing every day helps me with my memory.
+
+0:44:19.2 --> 0:44:23.3
+And this is actually a good segue into the topic of your transcription practices.
+
+0:44:24.6 --> 0:44:27.0
+Do you do this for memory reasons as well?
+
+0:44:28.3 --> 0:44:31.9
+Well, I originally started writing all these transcripts.
+
+0:44:32.0 --> 0:44:33.5
+I guess I should describe what this is first.
+
+0:44:33.9 --> 0:44:37.6
+I'm somewhat well known in the community for writing transcripts very quickly.
+
+0:44:38.1 --> 0:44:42.3
+You had our panel discussion online already before we left that place.
+
+0:44:42.3 --> 0:44:47.5
+Yeah. I have a very quick publishing process as well. I'm just simply a very fast typist.
+
+0:44:47.8 --> 0:44:54.2
+And the way I became so fast was by arguing on the Internet, where if you want to win an argument on the Internet, you just have to type faster than anyone else.
+
+0:44:55.2 --> 0:45:04.6
+So that so that honed my skills. But originally, the interest in doing all these transcripts was started back in high school where I was really fed up with the school system.
+
+0:45:04.8 --> 0:45:05.6
+And I
+
+0:45:05.6 --> 0:45:12.9
+I was like, if I actually recorded what these lectures are, I think people would look at them and realize this is, like, complete bonkers to be forcing people to do.
+
+0:45:13.0 --> 0:45:14.5
+This is just crap, crap, crap.
+
+0:45:14.8 --> 0:45:21.4
+My idea was that, okay, I'll do a transcript for every class in my high school and for every single day of the school year.
+
+0:45:21.8 --> 0:45:25.8
+And I'll, you know, give the booklet to, like, the principal at the end of the school year.
+
+0:45:26.3 --> 0:45:27.5
+It turns out they don't care.
+
+0:45:28.3 --> 0:45:31.3
+But, I mean, like, I had documented evidence that this is just crap.
+
+0:45:31.5 --> 0:45:32.5
+Like, here you go.
+
+0:45:32.6 --> 0:45:34.0
+Like, you're wasting my time with this.
+
+0:45:35.0 --> 0:45:40.4
+But then it evolved into things like, well, if I'm going to be sitting here listening to this presentation at a conference,
+
+0:45:40.9 --> 0:45:46.6
+it sort of makes sense that instead of having people watch a video later, wouldn't it be faster if they could just read it?
+
+0:45:46.8 --> 0:45:49.1
+I mean, that's what makes sense to me.
+
+0:45:50.7 --> 0:45:53.9
+It makes, I mean, thank you for doing it because it's incredible.
+
+0:45:54.1 --> 0:45:58.9
+Like at these conferences, you're able to just go to your, what is it, Dysphil transcript?
+
+0:45:59.4 --> 0:46:00.2
+D-I-S-P-H-Y.
+
+0:46:00.7 --> 0:46:01.8
+D-I-Y-H plus.
+
+0:46:02.0 --> 0:46:03.0
+D-I-Y-H plus, yeah.
+
+0:46:03.0 --> 0:46:04.1
+That's where you host it.
+
+0:46:05.0 --> 0:46:05.4
+Yeah.
+
+0:46:06.0 --> 0:46:08.5
+You go there and you get it right away.
+
+0:46:09.6 --> 0:46:10.0
+Yeah.
+
+0:46:10.2 --> 0:46:14.7
+So I recently did some stats on this and there's over 600 transcripts from the last 10 years. um i think a few like a
+
+0:46:16.1 --> 0:46:18.5
+I think like a million words or something.
+
+0:46:18.7 --> 0:46:19.0
+I don't know.
+
+0:46:19.1 --> 0:46:20.2
+I had a tweet somewhere.
+
+0:46:20.3 --> 0:46:21.8
+It's just a lot of content basically.
+
+0:46:22.1 --> 0:46:22.2
+Yeah.
+
+0:46:22.7 --> 0:46:23.8
+A lot of valuable content.
+
+0:46:24.1 --> 0:46:24.6
+Yeah, absolutely.
+
+0:46:24.8 --> 0:46:31.1
+I mean, in particular, I also do this like when the Bitcoin core developers meet up and stuff like that.
+
+0:46:31.1 --> 0:46:37.0
+I mean, there's a lot of arcane knowledge that would otherwise get lost, and no one would have ever heard of these ideas, basically.
+
+0:46:37.2 --> 0:46:41.0
+And so that's part of why I do it, is to capture all these fleeting ideas.
+
+0:46:41.3 --> 0:46:48.2
+No, it's people like you and David Harding who do an incredible job of documenting stuff and articulating it to the laymen.
+
+0:46:48.4 --> 0:46:49.8
+So, again, thank you for your service.
+
+0:46:50.0 --> 0:46:53.2
+And it is something I've watched you at Riga last year.
+
+0:46:53.5 --> 0:46:54.9
+That's where we should have first met.
+
+0:46:55.0 --> 0:46:59.2
+I went up to introduce myself, but you were typing away, and I did not want to interrupt at all.
+
+0:47:01.9 --> 0:47:04.6
+I got to see you in action, and it is impressive.
+
+0:47:08.5 --> 0:47:09.8
+You going to hop in, Joe?
+
+0:47:09.9 --> 0:47:10.4
+Yeah, no.
+
+0:47:10.5 --> 0:47:13.9
+Well, Brian transcribed some of my conferences I hosted years ago.
+
+0:47:14.0 --> 0:47:17.0
+We had a couple of these summits about open science
+
+0:47:17.0 --> 0:47:20.4
+and the future of collaboration in biotech,
+
+0:47:21.0 --> 0:47:22.7
+and Brian was there typing away.
+
+0:47:22.9 --> 0:47:25.3
+Well, to bring this back to the beginning of the transcription,
+
+0:47:25.5 --> 0:47:26.4
+does this help with your memory?
+
+0:47:28.5 --> 0:47:29.1
+Oh, sure.
+
+0:47:29.1 --> 0:47:31.4
+I mean, it's always better to have an accurate representation.
+
+0:47:32.4 --> 0:47:38.0
+I mean, I happen to have an okay memory myself, but, you know, more is always better.
+
+0:47:38.5 --> 0:47:39.7
+I would argue, yes.
+
+0:47:41.3 --> 0:47:46.1
+See, that's like, I have very vivid childhood memories, but because of my concussions, my
+
+0:47:46.1 --> 0:47:50.9
+short-term memory is not the best, which is actually funny when you think about it.
+
+0:47:51.0 --> 0:47:57.9
+Like, I can remember vivid dreams from when I was like four or five years old, and I can't
+
+0:47:57.9 --> 0:48:03.6
+remember why i walked into a room and what i was trying to do like sometimes not all the time but
+
+0:48:03.6 --> 0:48:08.3
+uh it is something you think why the transhumanism thing is sort of appeasing to me i'm like damn can
+
+0:48:08.3 --> 0:48:13.8
+i fix my brain it's been bruised a lot um is there hope for people with a lot of concussions
+
+0:48:14.6 --> 0:48:19.9
+i mean currently one of the interesting things out there are certain brain implants that are
+
+0:48:19.9 --> 0:48:26.2
+meant to help with people who have memory loss and uh i've seen some promising things um i'm
+
+0:48:26.2 --> 0:48:29.6
+I'm very interested in seeing Elon's Neuralink move forward.
+
+0:48:29.7 --> 0:48:30.4
+I think that'll be fun.
+
+0:48:33.2 --> 0:48:36.8
+Yeah, I have one friend that had a severe brain injury.
+
+0:48:37.0 --> 0:48:37.8
+He was almost killed.
+
+0:48:38.0 --> 0:48:40.1
+The guy, somebody assaulted him with a crowbar.
+
+0:48:40.6 --> 0:48:43.1
+And then he was in a coma for like three weeks.
+
+0:48:43.3 --> 0:48:44.3
+He finally came out of it.
+
+0:48:44.5 --> 0:48:51.4
+I was pretty impressed at how well he has functioned now because he somehow, you know,
+
+0:48:51.5 --> 0:48:56.1
+he was in his 30s, I guess, but he still had enough neuroplasticity.
+
+0:48:56.2 --> 0:49:00.1
+But, I mean, there's different drugs that people are experimenting with now.
+
+0:49:00.4 --> 0:49:03.3
+There's a lot of forums you can look at for brain injury.
+
+0:49:03.9 --> 0:49:09.1
+And some of these are the same nootropics and other cognitive-enhancing drugs
+
+0:49:09.1 --> 0:49:11.5
+that other people are using that don't have brain injury
+
+0:49:11.5 --> 0:49:13.2
+but are just trying to enhance performance.
+
+0:49:14.9 --> 0:49:20.1
+One is this nicotinic riboside, NR, stuff, which is also used for anti-aging.
+
+0:49:20.1 --> 0:49:22.0
+It's a big-time supplement that people push in.
+
+0:49:22.0 --> 0:49:24.3
+But you use a nasal spray version of that.
+
+0:49:24.3 --> 0:49:34.8
+And there's one doctor I corresponded with like a couple years ago who treats people with Alzheimer's and veterans with brain injury from Iraq and stuff.
+
+0:49:35.0 --> 0:49:39.6
+And he's using this blend of a ginseng plus this NR compound.
+
+0:49:39.6 --> 0:49:41.9
+You can get it ordered from a compounding pharmacy.
+
+0:49:42.1 --> 0:49:46.5
+And there's a couple of peptides used out of Russia usually is where they pioneered stuff.
+
+0:49:46.7 --> 0:49:47.9
+And people use this one.
+
+0:49:48.0 --> 0:49:48.8
+I have another friend.
+
+0:49:48.8 --> 0:49:53.6
+She's like in her 40s and has some memory loss because of some other concussion or car accident.
+
+0:49:53.6 --> 0:49:59.9
+it and she's used in this one called c max and then she measures herself on a some kind of
+
+0:49:59.9 --> 0:50:05.2
+computer program memory test thing and then uses this spray i mean it's an inhalable usually deliver
+
+0:50:05.2 --> 0:50:12.4
+these peptides through the nose because it's the best way for the bioavailability i feel like you
+
+0:50:12.4 --> 0:50:19.0
+generally know more about this than i so after my last concussion in college it's been god it's hard
+
+0:50:19.0 --> 0:50:23.7
+to admit it's been almost seven years but that was my last concussion i took a biology of the
+
+0:50:23.7 --> 0:50:28.6
+brain class to sort of learn what was going on i don't know if i had a quack teacher but he said
+
+0:50:29.6 --> 0:50:35.6
+cannabinoids cannabis can can help too because like if your brain's bruised and your synapses
+
+0:50:35.6 --> 0:50:40.0
+aren't firing cannabinoids serve to make your cells work better is that true yeah i mean that
+
+0:50:40.0 --> 0:50:46.5
+would make sense the cannabinoids are a gigantic bunch of receptors we have all these different
+
+0:50:46.5 --> 0:50:53.2
+things in the in our system the opioids obviously this opioid epidemic that class of compounds was
+
+0:50:53.2 --> 0:50:57.7
+targeted against this set of receptors and the cannabinoids are distributed in all sorts of
+
+0:50:57.7 --> 0:51:05.3
+tissue types right so you've got all your bros in the cannabis field pimping it for everything you
+
+0:51:05.3 --> 0:51:11.0
+can have a cream for xyz any condition right then you also have serious pharmaceutical companies
+
+0:51:11.0 --> 0:51:17.1
+developing a version of it for seizures for example that's one of the first ones that's
+
+0:51:17.1 --> 0:51:22.1
+being approved for childhood charlotte's web right for kids that have seizures yeah so i mean
+
+0:51:22.1 --> 0:51:26.9
+it's just it's hard because these things have so many effects it's hard to pinpoint it and
+
+0:51:26.9 --> 0:51:31.2
+you can use so many different compounds but you're basically just trying to influence inflammation
+
+0:51:31.2 --> 0:51:37.3
+in some way well that's a great segue into a pushback here there's so many effects like
+
+0:51:37.3 --> 0:51:46.2
+Like, with what we're doing with experimenting with genome and embryos, like, if you had to give a devil's advocate for what the worst effects could be, what do you think it would be?
+
+0:51:47.8 --> 0:52:04.5
+I mean, look, what I usually say is, I mean, everything is, like, there's no really philosophically good way to define a side effect or an off-target effect from an external target because, you know, one person's side effect might be the other person's desired result.
+
+0:52:04.5 --> 0:52:10.4
+you're going to have certain limiting things and ultimately the embryo is not going to be viable
+
+0:52:10.4 --> 0:52:17.6
+probably if it's too weird of an edit it won't implant and it won't go to term there is a chance
+
+0:52:17.6 --> 0:52:23.4
+that yes we could create a new rare disease there's already about seven to eight thousand
+
+0:52:23.4 --> 0:52:31.1
+rare diseases on the planet and and they may have 12 kids that have it to about 2 000 so the
+
+0:52:31.1 --> 0:52:35.6
+populations between like a few a dozen up to a couple thousand people on the planet that have
+
+0:52:35.6 --> 0:52:41.4
+been identified and and they and they're discovering new uh these ones all the time because we can
+
+0:52:41.4 --> 0:52:46.9
+sequence people now for the first time cheaply so this is a problem for the industry because we have
+
+0:52:46.9 --> 0:52:52.9
+not had an economic model that can develop drugs and cures for rare diseases because our model is
+
+0:52:52.9 --> 0:52:58.4
+usually a blockbuster drug and you want to make it you know sell it to a few billion people and
+
+0:52:58.4 --> 0:53:02.9
+And when it comes to developing it for like 100,000 person or less population,
+
+0:53:03.4 --> 0:53:06.2
+now they provide these incentives for orphan drugs,
+
+0:53:06.2 --> 0:53:09.1
+but it usually ends up being a million dollars a drug for each patient,
+
+0:53:09.1 --> 0:53:10.8
+which is a broken business model.
+
+0:53:11.7 --> 0:53:12.5
+I can see that.
+
+0:53:12.6 --> 0:53:14.7
+For sufficiently desperate, very ill people,
+
+0:53:14.9 --> 0:53:18.7
+it becomes very appealing, the idea of biohacking and just do it yourself.
+
+0:53:19.0 --> 0:53:19.2
+Right.
+
+0:53:19.3 --> 0:53:21.5
+Because if these drugs cost a million dollars,
+
+0:53:21.8 --> 0:53:24.6
+do you have any idea how much lab space a million dollars can buy you?
+
+0:53:24.7 --> 0:53:26.7
+Like, the economics don't really add up here.
+
+0:53:26.7 --> 0:53:30.9
+Well, the other thing they usually will do is you go and look at existing old drugs,
+
+0:53:31.0 --> 0:53:34.3
+generic drugs and things that have been out there for 30 years,
+
+0:53:34.3 --> 0:53:37.9
+and most of the time you can repurpose them and reposition it, it's called,
+
+0:53:38.1 --> 0:53:42.4
+and use one of them that was approved decades ago for some other thing,
+
+0:53:42.4 --> 0:53:47.7
+and it turns out it has some efficacy, some action against your target, your gene target.
+
+0:53:47.9 --> 0:53:51.8
+And that can actually be done cheaply if the red tape is cut.
+
+0:53:52.0 --> 0:53:54.8
+But unfortunately, the insurance companies, FDA,
+
+0:53:54.8 --> 0:54:00.2
+and all of them act like you've got to go back and run a multi-million dollar study for a 30-year-old
+
+0:54:00.2 --> 0:54:05.2
+drug that's already safely used in this disease over here for like gastric reflux or something,
+
+0:54:05.3 --> 0:54:09.7
+for example, right? But if you're going to call it this for your, and it's crazy because then a
+
+0:54:09.7 --> 0:54:14.5
+company will go and they'll actually sponsor that trial and then they'll earn the right to sell
+
+0:54:14.5 --> 0:54:21.0
+the exact same drug, but just do a label on it for the orphan disease and charge $50,000 for the
+
+0:54:21.0 --> 0:54:26.2
+drug that costs like five dollars basically to make and has already been sold as like you know
+
+0:54:26.2 --> 0:54:30.4
+antacid or something over here like at the pharmacy but that's all the game the system
+
+0:54:30.4 --> 0:54:34.7
+gets rigged by monopolies right what you're talking about yeah the the pharma industry
+
+0:54:34.7 --> 0:54:40.2
+is completely captured the regulatory apparatus and the insurance company it's mostly in the
+
+0:54:40.2 --> 0:54:45.1
+united states other countries actually negotiate with them and have the usually the government's
+
+0:54:45.1 --> 0:54:49.3
+negotiating pricing in some way so as we're fighting for free competitive money you're also
+
+0:54:49.3 --> 0:54:53.5
+fighting for free competitive health care well this is one thing i've been trying to advocate
+
+0:54:53.5 --> 0:54:59.3
+actually sort of like a silk road for medicines so it's like we build this next silk road 2.0 for
+
+0:54:59.3 --> 0:55:03.8
+essential drugs we're having this problem in insulin in this country insulin has been around
+
+0:55:03.8 --> 0:55:09.0
+more than 90 years and they keep raising the prices for the last 10 years you can actually
+
+0:55:09.0 --> 0:55:13.6
+go in martin shirkelly to do well he was we was doing it for some other drugs he wasn't an insulin
+
+0:55:13.6 --> 0:55:19.7
+but he's one of like dozens of these pirate like well these freaking monopolist pricks who do this
+
+0:55:19.7 --> 0:55:24.5
+so what i'm saying is we could basically you can go in and people do it now where they order their
+
+0:55:24.5 --> 0:55:30.4
+own drugs from india we can import it for your own personal use i've been trying to see if how we
+
+0:55:30.4 --> 0:55:35.5
+could organize buyers clubs to do that the problem is then you become a target for enforcement action
+
+0:55:35.5 --> 0:55:41.8
+ultimately the dea could get you if you're distributing medicines though you're trying to
+
+0:55:41.8 --> 0:55:47.0
+basically form a co-op or a collective that's obtaining it for their own use but there's ways
+
+0:55:47.0 --> 0:55:52.0
+to do this and ultimately you know it comes down to i have a whole like long-term plan for like
+
+0:55:52.0 --> 0:55:57.2
+creating generics drug company that we would you know the patients could fund finance and obtain
+
+0:55:57.2 --> 0:56:01.9
+their own factories to essentially produce the supply they need and become their own pharmacy
+
+0:56:02.5 --> 0:56:07.8
+that would be beautiful so this is really one of the trends that's behind medical tourism
+
+0:56:07.8 --> 0:56:12.1
+This idea that if you want good health care at a low price, go overseas.
+
+0:56:12.2 --> 0:56:12.8
+Go to Germany.
+
+0:56:13.1 --> 0:56:14.0
+Kobe, go to Germany.
+
+0:56:15.4 --> 0:56:17.0
+Medical tourism is going to be huge.
+
+0:56:17.3 --> 0:56:20.6
+Brian, this is fascinating because I feel like there's a lot of parallels here
+
+0:56:20.6 --> 0:56:23.8
+between the Bitcoin community and this transhumanism.
+
+0:56:24.7 --> 0:56:25.5
+Yeah, exactly.
+
+0:56:25.7 --> 0:56:31.2
+So one of my next missions has been to go out and start talking to all the Bitcoiners
+
+0:56:31.2 --> 0:56:34.1
+about this biotech anti-aging.
+
+0:56:34.3 --> 0:56:37.7
+Again, because you get a long time preference, a long time horizon.
+
+0:56:37.8 --> 0:56:40.0
+suddenly when you realize you could be alive 200 years.
+
+0:56:40.0 --> 0:56:41.3
+Well, that's what I was going to say earlier.
+
+0:56:41.6 --> 0:56:46.4
+Like, is the world that you envision via transhumanism
+
+0:56:46.4 --> 0:56:49.9
+only enabled via a currency like Bitcoin
+
+0:56:49.9 --> 0:56:51.7
+that allows you to make long-term investments?
+
+0:56:51.7 --> 0:56:54.4
+Yeah, that is what has started to click for me.
+
+0:56:54.5 --> 0:56:56.7
+And I've become obsessed with this in the beginning.
+
+0:56:56.7 --> 0:56:58.7
+I didn't understand the significance of Bitcoin.
+
+0:56:58.7 --> 0:57:01.4
+And then I realized, well, we're going to need this
+
+0:57:01.4 --> 0:57:04.4
+as our base layer for a different kind of civilization
+
+0:57:04.4 --> 0:57:11.2
+can propel us to a type 1 Kardashev-scale energy civilization. one Kardashev scale energy civilization because we'll actually have
+
+0:57:11.2 --> 0:57:16.4
+basically a price always for this renewable energy that otherwise wasn't going to be competitive
+
+0:57:16.4 --> 0:57:20.6
+with fossil fuels and then if you've got people that have a bunch of bitcoin and they're going
+
+0:57:20.6 --> 0:57:25.4
+to want to be around 500 years now they have a motive to do all of this stuff to ensure that
+
+0:57:25.4 --> 0:57:31.0
+future but we've got to get the word out and we're going to have to bring them over to because i'll
+
+0:57:31.0 --> 0:57:35.5
+tell you that our transhumanist community is kind of dysfunctional and not very mature and not very
+
+0:57:35.5 --> 0:57:41.1
+built out it needs a lot of uh you know better engineering talent and people that aren't i mean
+
+0:57:41.1 --> 0:57:44.9
+this is a whole other thing but you basically have a division of labor between like evangelists and
+
+0:57:44.9 --> 0:57:49.0
+people that come early that are good at like prophesizing stuff and people that can actually
+
+0:57:49.0 --> 0:57:54.1
+get shit done and we lack that in most of the anti-aging cryonics all of these fields
+
+0:57:55.6 --> 0:58:01.9
+one of the interesting parallels between bitcoin and transhumanism is actually uh one of the
+
+0:58:01.9 --> 0:58:08.3
+original philosophies of transhumanism was called extropy uh yeah extropy the opposite of entropy
+
+0:58:08.3 --> 0:58:13.8
+in particular uh that actually started from a group of libertarians uh so yes there is a lot
+
+0:58:13.8 --> 0:58:19.3
+of overlap um although i was totally unfamiliar with that until bitcoin um and in particular one
+
+0:58:19.3 --> 0:58:21.0
+of the prominent members there was Hal Finney.
+
+0:58:21.7 --> 0:58:22.7
+Yeah, Hal
+
+0:58:22.7 --> 0:58:25.1
+had very, very... Who some
+
+0:58:25.1 --> 0:58:27.0
+might suspect might have been Satoshi.
+
+0:58:28.7 --> 0:58:29.5
+I think...
+
+0:58:30.6 --> 0:58:31.4
+I don't
+
+0:58:31.4 --> 0:58:33.2
+like to... I don't like
+
+0:58:33.2 --> 0:58:35.1
+to throw my Satoshi, but if I'm going to put
+
+0:58:35.1 --> 0:58:36.9
+money behind anybody, it's Hal as a part of it.
+
+0:58:37.1 --> 0:58:39.0
+At least at some point. At one level,
+
+0:58:39.1 --> 0:58:41.0
+one other level of speculation here is
+
+0:58:41.0 --> 0:58:43.1
+as you might know, Hal is currently
+
+0:58:43.1 --> 0:58:45.0
+stored at Alcor. Yeah, he's Crya.
+
+0:58:45.2 --> 0:58:47.2
+That's right. And some people speculate
+
+0:58:47.2 --> 0:58:49.0
+that perhaps he has the
+
+0:58:49.0 --> 0:58:54.3
+passphrase memorized for satoshi's coins and this is the ultimate bug bounty to go develop this
+
+0:58:54.3 --> 0:59:00.7
+technology to be able to resuscitate brain matter to to read memory you know that would be crazy
+
+0:59:00.7 --> 0:59:04.5
+the other now that's now that's just speculation keeping no it's speculation i've also heard
+
+0:59:04.5 --> 0:59:10.4
+speculation that satoshi's coins are a huge quantum computer alarm system because they're
+
+0:59:10.4 --> 0:59:16.2
+paid a pub have you been hanging out with vitalik no no i have not john newberry actually told me
+
+0:59:16.2 --> 0:59:20.6
+this i hung out with john newberry told me this because it's like pay to pub key it's not pay to
+
+0:59:20.6 --> 0:59:28.3
+pub key hash so they are more susceptible to a quantum attack than most addresses so if satoshi's
+
+0:59:28.3 --> 0:59:33.8
+coins move you'll know it's likely a quantum computer or craig wright just got bored and
+
+0:59:33.8 --> 0:59:39.4
+wanted to move some coins right kidding obviously there but sticking on the parallels between
+
+0:59:40.0 --> 0:59:44.8
+the bitcoin and the transhumanism is you in particular brian like i feel like you got to
+
+0:59:44.8 --> 0:59:52.0
+have like a lot of like you're pulling a lot of information from one vertical and bring it to the
+
+0:59:52.0 --> 0:59:57.1
+other like it feels like there's a lot of again parallels here well so that make you more well
+
+0:59:57.1 --> 1:00:00.8
+rounded than many people might so so the interesting thing here is like
+
+1:00:01.9 --> 1:00:16.6
+Okay. So one perspective is some people know me for writing transcripts very quickly. I'm a very fast typist, but I actually have other skills. It turns out I'm a really good programmer. That's actually what my whole career has been. It's been software development. I'm quite good at it. Ask my agent.
+
+1:00:16.6 --> 1:00:22.5
+plus and um then on the other hand there's all this biotech stuff and you know at one level i
+
+1:00:22.5 --> 1:00:29.7
+mean biology is a technology and dna is a form of programming now biologists will cringe when they
+
+1:00:29.7 --> 1:00:34.1
+hear that because though they'll say well i mean you can't program it as precisely as you can
+
+1:00:34.1 --> 1:00:39.6
+program a computer but it is still a form of programming it just it just happens to suck but
+
+1:00:39.6 --> 1:00:44.2
+i mean it's there and it's a form of molecular nanotechnology which all the transhumanists were
+
+1:00:44.2 --> 1:00:49.0
+wanting back in the 80s this is a real form of molecular nanotechnology that is available
+
+1:00:49.0 --> 1:00:57.0
+right now so again let's i'm just hearing people scream right now like you can never fight mother
+
+1:00:57.0 --> 1:01:03.1
+nature but it's not about fighting mother nature but isn't even the editing of genes we are part
+
+1:01:03.1 --> 1:01:10.4
+of nature like if we come to this conclusion logically by ourselves is that nature well
+
+1:01:10.4 --> 1:01:12.4
+Well, again, this always comes up for some reason.
+
+1:01:12.5 --> 1:01:16.5
+People have a very cognitive trap on this.
+
+1:01:16.6 --> 1:01:18.2
+Look, there is just nature.
+
+1:01:18.4 --> 1:01:19.1
+That's all there is.
+
+1:01:19.2 --> 1:01:21.3
+There's no artificial or non-natural.
+
+1:01:21.4 --> 1:01:23.9
+You can't have anything that exists be non-natural.
+
+1:01:24.1 --> 1:01:29.7
+If it exists under the laws of nature in this universe that we're inhabiting, it is part of nature.
+
+1:01:29.8 --> 1:01:34.9
+Whether it's arsenic, HIV, Ebola, virus, all of that is, quote, natural.
+
+1:01:34.9 --> 1:01:43.3
+Now, you can have things that are organic or inorganic, or you can have things that are random or they have some purpose behind it, so they're designed.
+
+1:01:43.5 --> 1:01:50.4
+Or you can have this term of synthetic, which implies it has been designed or made into an artifact in some way.
+
+1:01:50.5 --> 1:01:58.4
+So this is the whole pipe of synthetic biology says that we do not have to just accept biology how it is.
+
+1:01:58.4 --> 1:02:02.4
+we're going to be able to start engineering it and refactoring it
+
+1:02:02.4 --> 1:02:06.6
+so that you have modularized gene circuits or whatever, if you will.
+
+1:02:06.8 --> 1:02:11.0
+They took inspiration from semiconductors and the microelectronics industry
+
+1:02:11.0 --> 1:02:14.8
+and said in just the way that you have these transistors and capacitors,
+
+1:02:15.0 --> 1:02:16.7
+resistors that were standardized parts,
+
+1:02:16.8 --> 1:02:21.0
+we're going to configure biological systems to behave in that way.
+
+1:02:21.1 --> 1:02:23.2
+And that's a very big engineering challenge.
+
+1:02:23.6 --> 1:02:28.1
+We're only like a few decades into this since the early 2000s, right?
+
+1:02:28.4 --> 1:02:41.0
+And then that's where you start to build different natural systems or you refactor existing pathways to try to do something economically useful in a way that's better for the environment than our petroleum-based industry, for example.
+
+1:02:41.4 --> 1:02:43.9
+Are we going to end up like the characters in Prometheus?
+
+1:02:44.2 --> 1:02:46.8
+Like, is that – we're just going to be like huge jackball guys?
+
+1:02:46.8 --> 1:02:47.7
+The engineers from Prometheus.
+
+1:02:48.8 --> 1:02:49.5
+I don't know.
+
+1:02:49.6 --> 1:02:51.3
+I mean, there's a bunch of science fiction, obviously.
+
+1:02:51.3 --> 1:02:53.9
+Do we send this out to the galaxies or –
+
+1:02:53.9 --> 1:02:59.9
+Well, there are some theories that say we already are some PAM sperma or something that landed on Earth, and that's where we came from.
+
+1:03:00.1 --> 1:03:01.8
+Yeah, what is it, the Tanuki or whatever?
+
+1:03:02.4 --> 1:03:05.5
+Well, there's all these, yeah, stuff of how life originated.
+
+1:03:05.7 --> 1:03:15.1
+But I think basically to get to Mars or do anything, you're going to have to have very good synthetic biology because we can't uplift a bunch of mass and matter and stuff up there to do it.
+
+1:03:15.1 --> 1:03:28.9
+So the idea is you would send the instructions to Mars and then, you know, with the bioprinters, the DNA synthesizers, you can then start to extrude the raw input materials you need to bootstrap your base there.
+
+1:03:29.1 --> 1:03:30.0
+All right, Mike, back to Brian.
+
+1:03:30.2 --> 1:03:34.8
+This is a parallel with sending like radio waves of Bitcoin transactions to space, too.
+
+1:03:34.9 --> 1:03:41.9
+Like you could hypothetically send Bitcoin via radio waves similar to what you just described to space, correct?
+
+1:03:42.0 --> 1:03:43.1
+And we're already doing that.
+
+1:03:43.1 --> 1:03:46.4
+But, I mean, there's already the satellite, yeah.
+
+1:03:46.8 --> 1:03:51.7
+What do you think of the satellite's first killer app in the sat node?
+
+1:03:53.3 --> 1:03:54.4
+I don't know.
+
+1:03:55.0 --> 1:03:59.2
+I mean, so you're asking what will the first killer app be of satellites?
+
+1:03:59.3 --> 1:04:00.5
+Oh, I think we found it already.
+
+1:04:00.7 --> 1:04:03.8
+It's anonymous messages sent via lightning.
+
+1:04:04.4 --> 1:04:04.9
+Maybe.
+
+1:04:05.1 --> 1:04:09.2
+I mean, there's other possible use cases, though, that I've been quite interested in.
+
+1:04:09.2 --> 1:04:15.0
+And, like, first of all, in one sense, a satellite is actually kind of an ultimate form of cold storage.
+
+1:04:15.6 --> 1:04:16.3
+Why do you say that?
+
+1:04:16.5 --> 1:04:17.9
+Well, it's extremely hard to access.
+
+1:04:18.1 --> 1:04:21.8
+And the point of cold storage is to be extremely hard to access.
+
+1:04:22.6 --> 1:04:26.1
+So you're saying we could hide private keys in the satellite in some way?
+
+1:04:26.2 --> 1:04:34.4
+You could, but, I mean, if it was a business, then the problem is you have to trust the business to not have a copy of the secret on the planet.
+
+1:04:35.3 --> 1:04:37.1
+So as the individual, how would you do this?
+
+1:04:37.3 --> 1:04:39.0
+Well, you'd have to have your own satellite.
+
+1:04:39.6 --> 1:04:40.9
+And there are ways to do that.
+
+1:04:41.0 --> 1:04:42.8
+There's CubeSat and a few other options.
+
+1:04:43.3 --> 1:04:43.7
+But, yeah.
+
+1:04:44.8 --> 1:04:51.0
+I think that the Consensus or something bought up that asteroid mining company.
+
+1:04:51.6 --> 1:04:53.0
+The Ethereum Consensus?
+
+1:04:53.3 --> 1:05:00.0
+Yeah, the Consensus guys bought up this one called Planetary Resources that James Cameron or a bunch of these people were involved in.
+
+1:05:00.1 --> 1:05:01.5
+But it kind of all went bankrupt.
+
+1:05:01.5 --> 1:05:04.3
+How can you buy asteroids that you have no access to?
+
+1:05:04.3 --> 1:05:07.2
+That company was totally premature, as usual.
+
+1:05:07.2 --> 1:05:09.3
+and they came up with this speculative business plan.
+
+1:05:09.5 --> 1:05:11.6
+It's like 30 years or more too soon.
+
+1:05:11.8 --> 1:05:15.9
+So as soon as they went defunct, I think the consensus people bought them
+
+1:05:15.9 --> 1:05:19.0
+because they had some satellites, micro-satellite or something.
+
+1:05:20.2 --> 1:05:22.0
+I'm just remembering this from 2018.
+
+1:05:23.6 --> 1:05:27.5
+Brian, I don't think I've ever seen you speak publicly about this or mention it,
+
+1:05:27.6 --> 1:05:30.5
+but what are your thoughts on Ethereum and that whole project?
+
+1:05:30.9 --> 1:05:32.1
+I'm trying to stay away.
+
+1:05:32.8 --> 1:05:36.9
+You know, I was asked once by a company I worked for to integrate Ethereum.
+
+1:05:38.2 --> 1:05:47.7
+And without revealing too much, my biggest problem was getting a node to stay synchronized and not crash and being able to do all the business integration I needed to do.
+
+1:05:47.8 --> 1:05:56.7
+Because I wrote about this yesterday and I got a lot of pushback from the Ethereum community because I said Eric Wall, he used to write for Bitcoin.com.
+
+1:05:56.7 --> 1:05:57.6
+Luckily, he doesn't anymore.
+
+1:05:58.0 --> 1:06:00.5
+He has written stuff for the Human Rights Foundation.
+
+1:06:00.5 --> 1:06:10.6
+But he's going through the process of downloading a fully validating full state uh uh storing node storing node from scratch for Ethereum.
+
+1:06:10.8 --> 1:06:12.4
+I think he's on day seven right now.
+
+1:06:12.5 --> 1:06:14.5
+And he's probably like two or three weeks out.
+
+1:06:15.0 --> 1:06:21.2
+But the Ethereum fanboys will push back and be like, oh, you should download a FastSync version.
+
+1:06:21.4 --> 1:06:22.9
+Like, that's just as good as a full node.
+
+1:06:23.3 --> 1:06:26.8
+And my question is, and I'm not technical enough to answer this,
+
+1:06:26.9 --> 1:06:29.9
+and I've never gotten a straight answer out of an Ethereum developer.
+
+1:06:30.3 --> 1:06:36.0
+If all the nodes storing the full state and state changes fall off the network,
+
+1:06:36.2 --> 1:06:40.7
+don't those FastSync implementations have nothing to reference?
+
+1:06:41.2 --> 1:06:42.6
+Am I wrong in saying that?
+
+1:06:43.5 --> 1:06:48.3
+Look, I mean, a lot of these blockchains, these competitor blockchains,
+
+1:06:48.3 --> 1:06:54.3
+have all sorts of weird ideas for how they're going to maintain the blockchain and get state.
+
+1:06:54.5 --> 1:06:59.4
+I mean, honestly, a lot of them have said that the solution is going to be just phone a friend
+
+1:06:59.4 --> 1:07:00.9
+to get the information you need.
+
+1:07:01.3 --> 1:07:05.4
+And honestly, I'm okay with that as long as those projects are honest about that.
+
+1:07:05.8 --> 1:07:10.5
+And it just happens to not be what Bitcoin needs.
+
+1:07:11.2 --> 1:07:17.9
+Interesting note, Vitalik is a disciple of Eliezer Yudkowsky, who is a prominent transhumanist.
+
+1:07:18.3 --> 1:07:20.1
+So, interesting connection there.
+
+1:07:20.3 --> 1:07:21.8
+The transhumanists you guys agree with?
+
+1:07:23.5 --> 1:07:26.6
+Well, there's a bunch of factions in the transhumanist movement.
+
+1:07:26.6 --> 1:07:27.3
+I can't even imagine.
+
+1:07:27.5 --> 1:07:31.7
+Okay, and then there's some that are AI-obsessed and they're all about the singularity.
+
+1:07:31.9 --> 1:07:34.4
+So, that's a whole offshoot of singularitarianism.
+
+1:07:35.0 --> 1:07:38.9
+Then you've got others that are more focused on biotech hacking.
+
+1:07:39.0 --> 1:07:44.4
+I'm kind of on this end because I think we're biological life forms.
+
+1:07:44.4 --> 1:07:51.6
+So you've got to, in some way, bet on carbon-based life form rather than digitized, you know, the machines, everything.
+
+1:07:51.9 --> 1:07:53.8
+And we don't know how it's going to coexist.
+
+1:07:53.8 --> 1:07:54.1
+I'm on Team Carbon.
+
+1:07:54.4 --> 1:07:54.8
+Right, yeah.
+
+1:07:54.9 --> 1:08:00.8
+Because we're carbon, I think we have to prioritize our source code and figure out how to master that.
+
+1:08:01.0 --> 1:08:03.3
+And then I don't know what's going to happen.
+
+1:08:03.3 --> 1:08:08.1
+The machines may be hostile to us or we'll merge with them, some sort of combination thing.
+
+1:08:08.2 --> 1:08:10.3
+Or you'll have biology finds a way.
+
+1:08:10.3 --> 1:08:18.0
+So some other form of our genes may go somewhere else and mutate into another organism or something, you know, pulling out your inner Jeff Goldblum there.
+
+1:08:18.5 --> 1:08:23.4
+Yeah. No, I mean, Jeffy G. Yeah. I mean, genetics is the most powerful force on the planet.
+
+1:08:23.6 --> 1:08:26.5
+That's quote straight from Jurassic Park. It's completely true.
+
+1:08:27.1 --> 1:08:30.5
+So I agree with Joseph here. I mean, that's that's my perspective as well.
+
+1:08:31.1 --> 1:08:34.4
+Eliezer, on the other hand, is more of the oh, my God, AI is going to kill us all.
+
+1:08:34.6 --> 1:08:40.0
+We need to do something about this. Do you do you agree that most AI right now is just he's not even.
+
+1:08:40.0 --> 1:08:42.1
+Maybe eloquent if-and functions, if anything.
+
+1:08:42.3 --> 1:08:45.1
+Remember this for the Rocco's Basilisk thing?
+
+1:08:45.4 --> 1:08:49.0
+This is the most ridiculous meme or thing of Facebook.
+
+1:08:49.3 --> 1:08:49.6
+I don't know.
+
+1:08:49.7 --> 1:08:51.0
+It was on Facebook or something one time, right?
+
+1:08:51.1 --> 1:08:55.2
+There's this one particular AI researcher guy that's part of that same group
+
+1:08:55.2 --> 1:09:01.6
+who got completely angry at everyone because of this scenario.
+
+1:09:01.7 --> 1:09:06.1
+It was proposed where you would have to work for the future AI,
+
+1:09:06.1 --> 1:09:09.0
+will come back in time and torture your past self
+
+1:09:09.0 --> 1:09:12.6
+if you don't do everything there is to bring it about, bring about its existence.
+
+1:09:12.8 --> 1:09:17.0
+And this became known as this basilisk, I guess it's a Harry Potter reference.
+
+1:09:17.2 --> 1:09:21.5
+There's a whole lot of Harry Potter nerd fanaticism in this subculture as well.
+
+1:09:22.5 --> 1:09:26.7
+Eliezer wrote an entire bunch of books of fan fiction on Harry Potter
+
+1:09:26.7 --> 1:09:30.6
+that explains the principles of Bayesian reasoning and rationality.
+
+1:09:30.8 --> 1:09:34.0
+So this is like for kids, I guess, for children's books.
+
+1:09:34.2 --> 1:09:36.2
+Yeah, so that's one of my criticisms of him.
+
+1:09:36.2 --> 1:09:38.6
+I mean, look, I mean, those books were good for fan fiction.
+
+1:09:39.3 --> 1:09:44.2
+However, I mean, if you're really trying to bring about the development of artificial intelligence technologies,
+
+1:09:44.8 --> 1:09:47.5
+maybe writing Harry Potter fan fiction isn't the right thing to be doing.
+
+1:09:47.7 --> 1:09:54.2
+It's always like the shades of gray for, you know, for transhumanist AI nerds or something.
+
+1:09:54.4 --> 1:09:55.1
+Fifty Shades of Gray.
+
+1:09:55.1 --> 1:09:57.9
+It's basically porn for rationality fetish freaks.
+
+1:09:58.5 --> 1:10:04.8
+So would you agree with me that, like, AI is nothing but, like, somewhat sophisticated if-and functions,
+
+1:10:04.8 --> 1:10:07.4
+and it's not really as fleshed out as people think it is?
+
+1:10:07.5 --> 1:10:09.3
+There's actually two different versions of AI.
+
+1:10:09.6 --> 1:10:14.4
+There's artificial intelligence, which is the stuff that drives your car
+
+1:10:14.4 --> 1:10:17.5
+or answers your emails and plays Go, I guess.
+
+1:10:17.6 --> 1:10:17.9
+I don't know.
+
+1:10:18.3 --> 1:10:20.1
+And then there's artificial general intelligence,
+
+1:10:20.1 --> 1:10:25.9
+which is more like on the level of either a dog or a human,
+
+1:10:26.5 --> 1:10:29.9
+where it is generally capable of figuring things out
+
+1:10:29.9 --> 1:10:32.8
+in a way that computers currently aren't able to do.
+
+1:10:33.8 --> 1:10:37.2
+um i think the big problem is that we don't know how to do that and that's why i fall
+
+1:10:37.2 --> 1:10:43.4
+on the other side towards biology because we do have humans that are somewhat uh intelligent or
+
+1:10:43.4 --> 1:10:47.5
+they have brains that seem to be doing something interesting i'm not really sure how or why
+
+1:10:48.5 --> 1:10:55.6
+um and and that's what we should be working from in my opinion i agree because it if i had to pick
+
+1:10:55.6 --> 1:11:00.6
+a dog in the fight of biology versus ai i definitely would pick biology because again
+
+1:11:00.6 --> 1:11:05.1
+Homer here I like humans I like being a carbon-based being I like having
+
+1:11:05.1 --> 1:11:11.0
+individual thoughts if they are individual who knows but that's again
+
+1:11:11.0 --> 1:11:19.0
+like one thing it scares me like am I a bad person if I get my wife pregnant
+
+1:11:19.0 --> 1:11:24.8
+naturally like that's what you're like well the answer is once the future
+
+1:11:24.8 --> 1:11:29.7
+technology is at a certain standard yes it's not moral for you to do un
+
+1:11:29.7 --> 1:11:35.0
+augmented reproduction because it's not a very good it's i mean you're giving them a bunch of
+
+1:11:35.0 --> 1:11:40.4
+bad traits we all have bad genes for heart disease we're all vulnerable to these eczema
+
+1:11:40.4 --> 1:11:46.6
+right and we're going to like it becomes as technology it's just like it was not responsible
+
+1:11:46.6 --> 1:11:53.5
+to not have a child vaccinated once we have child immunizations and that technology now means that
+
+1:11:53.5 --> 1:12:00.1
+it's immoral and irresponsible not to give your kid the mumps measles shot because we have it and
+
+1:12:00.1 --> 1:12:06.3
+if you're a technophobia one of these anti-vaxxers same thing is going to apply to these enhancement
+
+1:12:06.3 --> 1:12:14.1
+embryo editing technologies it will become immoral not to give the cardio protective heart you know
+
+1:12:14.1 --> 1:12:20.4
+upgrade g not the the alzheimer's protection dementia package to protect your future you know
+
+1:12:20.4 --> 1:12:26.8
+offspring against cognitive decline. And that will be a sliding scale that evolves, you know,
+
+1:12:27.0 --> 1:12:31.2
+over time. And then you'll have other things that are not necessarily therapeutically
+
+1:12:31.2 --> 1:12:34.6
+protective, but might be just a matter of taste and preference.
+
+1:12:35.1 --> 1:12:42.6
+So taste and preference. Yeah. So it's important to note that we are both staunch advocates of
+
+1:12:42.6 --> 1:12:47.6
+personal choice here. It's up to the parents. And this is actually a clear distinction from
+
+1:12:47.6 --> 1:12:52.5
+what people you usually call this eugenics but the difference is that
+
+1:12:52.5 --> 1:12:57.2
+eugenics is usually government mandated it's where government intervenes and
+
+1:12:57.2 --> 1:13:00.9
+human reproductive choices and makes decisions for you yeah that is all about
+
+1:13:00.9 --> 1:13:04.4
+like pouring acid on people's body parts and shit like that I mean that that's
+
+1:13:04.4 --> 1:13:08.8
+not what we're advocating for here the idea is that this is a choice yeah yeah
+
+1:13:08.8 --> 1:13:13.2
+I mean the reality is everyone is reproducing constantly willy-nilly and
+
+1:13:13.2 --> 1:13:16.5
+most of them probably shouldn't be so it's like how are you gonna start now
+
+1:13:16.5 --> 1:13:21.8
+imposing some standards on this it's ridiculous you either got to be in the business of sort of
+
+1:13:21.8 --> 1:13:27.1
+legislating who can and can't reproduce and you know look at what a nightmare our politics is now
+
+1:13:27.1 --> 1:13:33.2
+over stuff with immigration or you've got to be hands off and let people make decisions to whom
+
+1:13:33.2 --> 1:13:38.3
+they already want to have sex with that's how people choose now mate selection is already a
+
+1:13:38.3 --> 1:13:43.6
+form of eugenics that always has been how people pick traits based on you know and we have the
+
+1:13:43.6 --> 1:13:49.2
+competition between men and women basically because you have different evolutionary strategies
+
+1:13:49.2 --> 1:13:54.5
+and you've got people trying to fake their signals that's just a good parallel to bitcoin
+
+1:13:54.5 --> 1:14:00.0
+bitcoin is the only thing that's actually honest proof of work you have some of that in nature
+
+1:14:00.0 --> 1:14:05.9
+because you've got costly signals testosterone high testosterone actually is a disadvantage
+
+1:14:05.9 --> 1:14:12.1
+because your immune system is weakened and only the more robust specimens the alpha males can
+
+1:14:12.1 --> 1:14:17.8
+actually sustain that extra muscle mass all these things are a big burden it's proof of work right
+
+1:14:17.8 --> 1:14:22.1
+so we do have this in nature now with fitness signaling right now we have instagram and a
+
+1:14:22.1 --> 1:14:27.1
+bunch of technologies that let people subvert these honest signals so you can now use makeup
+
+1:14:27.1 --> 1:14:32.4
+cosmetics and other technology to fake your jeans so you're actually a beta but you're making you
+
+1:14:32.4 --> 1:14:37.2
+know putting on things to deceive and women are very good at this with the mate trap um and of
+
+1:14:37.2 --> 1:14:41.4
+course with men it's different because women are looking more at status and stuff right but
+
+1:14:41.9 --> 1:14:46.3
+So I see a great, you know, Bitcoin is the only kind of thing that's still an objective.
+
+1:14:46.8 --> 1:14:49.1
+The only objective truth in the universe right now.
+
+1:14:49.5 --> 1:14:52.6
+Exactly. But the point is, I think it's going to sort itself out.
+
+1:14:52.7 --> 1:15:00.0
+We want to be able to democratize this technology so it's not just rich people that have access to enhancing their children.
+
+1:15:00.4 --> 1:15:03.8
+And when we can do this, it's just like fashion.
+
+1:15:04.0 --> 1:15:05.5
+It's like different clothing choices.
+
+1:15:05.9 --> 1:15:08.1
+Everyone can choose different types of styles of dress.
+
+1:15:08.2 --> 1:15:09.9
+Well, that's what's so scary to people, right?
+
+1:15:10.1 --> 1:15:15.1
+It's like, what is, like, how do you design a perfect baby?
+
+1:15:15.3 --> 1:15:16.0
+And what is.
+
+1:15:16.3 --> 1:15:19.9
+I mean, no, it's going to be, there's not going to be, it's a moving target, right?
+
+1:15:20.0 --> 1:15:23.6
+You're going to want to, some things are going to be uncontroversial that you're going to
+
+1:15:23.6 --> 1:15:26.6
+agree on certain types of disease vulnerability.
+
+1:15:26.6 --> 1:15:32.7
+The other problem, though, is that most diseases are not, we don't all have the same cause of heart disease.
+
+1:15:33.0 --> 1:15:34.8
+Your heart disease is not my heart disease.
+
+1:15:34.9 --> 1:15:39.6
+It turns out these population studies have disproved the common variance thesis,
+
+1:15:40.2 --> 1:15:43.4
+which thought that most of our chronic diseases are all from the same.
+
+1:15:43.6 --> 1:15:49.6
+Actually, it's a bunch of different long-tail distributions that it ends up that your heart disease is one set of genes,
+
+1:15:49.7 --> 1:15:52.6
+this other guy's population is a different set of underlying genes.
+
+1:15:52.8 --> 1:15:54.6
+How much did Theranos set you guys back?
+
+1:15:54.6 --> 1:16:00.6
+Well, Theranos is like one of several of these high-profile fraudulent things.
+
+1:16:00.6 --> 1:16:02.0
+I've been watching it for years.
+
+1:16:02.0 --> 1:16:04.3
+I knew it was BS from the very beginning.
+
+1:16:04.3 --> 1:16:05.8
+I feel like this has to piss you guys off.
+
+1:16:05.8 --> 1:16:09.0
+It pisses me off primarily because they raised all this money.
+
+1:16:09.1 --> 1:16:12.4
+I tried to raise a little bit of money years ago for a DNA testing thing.
+
+1:16:12.6 --> 1:16:13.9
+Couldn't raise any money.
+
+1:16:14.3 --> 1:16:19.9
+These guys got hundreds of millions of dollars and then implode after 15 years of fraud.
+
+1:16:20.6 --> 1:16:24.5
+Yeah, that's one of the things here is in this area of venture capitalists,
+
+1:16:24.6 --> 1:16:26.3
+They don't do due diligence.
+
+1:16:26.4 --> 1:16:27.5
+It just doesn't happen.
+
+1:16:28.5 --> 1:16:29.3
+And, yeah.
+
+1:16:29.4 --> 1:16:32.2
+Yeah, the biggest thing, I can't understand Tim Draper,
+
+1:16:32.4 --> 1:16:34.5
+how he still, like, defends this,
+
+1:16:34.5 --> 1:16:37.2
+except that his daughter was friends with Elizabeth Holmes.
+
+1:16:37.5 --> 1:16:38.6
+Wasn't he one of the first ones out?
+
+1:16:38.7 --> 1:16:40.6
+And he was invested in it,
+
+1:16:40.6 --> 1:16:43.7
+and it's like he has a complete cognitive sunk cost fallacy
+
+1:16:43.7 --> 1:16:44.4
+or something in that.
+
+1:16:44.5 --> 1:16:45.6
+But it's like, I don't get that.
+
+1:16:45.7 --> 1:16:46.6
+People are really weird,
+
+1:16:46.6 --> 1:16:49.0
+and they're, like, selectively insane about stuff.
+
+1:16:49.3 --> 1:16:49.9
+No, I agree.
+
+1:16:50.8 --> 1:16:53.5
+But, yeah, I mean, I can't stand it
+
+1:16:53.5 --> 1:16:56.3
+because there's so little money to go around in the biotech world,
+
+1:16:56.3 --> 1:16:59.0
+and then you get these bad actors that soak up the funds
+
+1:16:59.0 --> 1:17:00.9
+and then have this chilling effect.
+
+1:17:01.2 --> 1:17:03.7
+But that's what I'm afraid is going to happen in the aging thing
+
+1:17:03.7 --> 1:17:04.9
+because there's several related.
+
+1:17:05.2 --> 1:17:09.6
+There's a few startups like that that are kind of trying to be unicorns for anti-aging.
+
+1:17:09.7 --> 1:17:13.5
+I think they're super overhyped, and it's not going to have dramatic success in humans.
+
+1:17:13.5 --> 1:17:14.2
+Let's name names so we can.
+
+1:17:14.3 --> 1:17:16.7
+Well, the one that I'm going to piss some people off, I guess,
+
+1:17:16.8 --> 1:17:19.9
+I'm probably not really listening to this, Unity is the one.
+
+1:17:19.9 --> 1:17:25.4
+unity therapeutics uh jeff bezos is one of the investors because they they always trot that out
+
+1:17:25.4 --> 1:17:29.6
+because he's the huge name right i mean he did like an early angel round or something in that but
+
+1:17:29.6 --> 1:17:35.5
+um i think their senolytic thing is they don't even have it in the clinic yeah they've got like
+
+1:17:35.5 --> 1:17:40.1
+a lead candidate and they have this crazy valuation i hate to see that kind of stuff
+
+1:17:40.1 --> 1:17:47.6
+because that's really that's the what's wrong with our bio medical system it rewards these
+
+1:17:47.6 --> 1:17:52.4
+companies that don't even have a treatment in the clinic yet and they get these high speculative
+
+1:17:52.4 --> 1:17:57.7
+valuations. That's why we have to change the process to open up the data earlier and have
+
+1:17:57.7 --> 1:18:04.9
+more of a prediction market type system. Mostly these companies get to IPO stage and they still
+
+1:18:04.9 --> 1:18:10.4
+haven't even had success with their therapeutic drug. It just gets unloaded to the public market.
+
+1:18:10.4 --> 1:18:15.4
+It fails and they've all cashed out or gone on to the next thing. There's no discipline and there's
+
+1:18:15.4 --> 1:18:20.7
+no learning i mean david sinclair is another one he's a huge name in anti-aging he's at harvard for
+
+1:18:20.7 --> 1:18:26.8
+like 20 years he sold one drug that was based on this resveratrol molecule resveratrol was all the
+
+1:18:26.8 --> 1:18:32.4
+hype in the late 90s and 2000s the red wine molecule responsible for the french effect of
+
+1:18:32.4 --> 1:18:36.7
+why the french people can eat all this crappy high fat cheese stuff and still live a long time
+
+1:18:36.7 --> 1:18:41.7
+well it turned out the whole thing failed after he sold it for 700 million dollars to glass
+
+1:18:41.7 --> 1:18:47.2
+glasgow smith klein they abandoned it no consequences for him he's on to the next thing
+
+1:18:47.2 --> 1:18:52.1
+this nad compound and he's still raising tons of venture money but it's like you look at it none of
+
+1:18:52.1 --> 1:18:57.4
+his stuff ever like had great success in the marketplace for patients and i don't want i mean
+
+1:18:57.4 --> 1:19:01.6
+george church is not quite as bad but he's a similar phenomenon where it's like he's attached
+
+1:19:01.6 --> 1:19:08.4
+to every single company in the genomic space like there's no real commercial metric of success
+
+1:19:08.4 --> 1:19:11.6
+There's not a marketplace success for these things, whether they fail or not.
+
+1:19:12.1 --> 1:19:16.4
+So you get these, I mean, church is kind of just like a technology factory, right?
+
+1:19:16.5 --> 1:19:19.8
+But what we're lacking is like a real feedback mechanism.
+
+1:19:19.9 --> 1:19:24.0
+There's no discipline because there's never any marketplace effects.
+
+1:19:24.6 --> 1:19:27.7
+So for those in this community who don't know George Church,
+
+1:19:27.9 --> 1:19:31.5
+the best way that I would describe him is he's the Greg Maxwell of synthetic biology.
+
+1:19:32.5 --> 1:19:34.0
+The biggest hard-ass in the world?
+
+1:19:34.4 --> 1:19:37.5
+Well, no, I just mean he's the graybeard, the resident graybeard.
+
+1:19:37.5 --> 1:19:43.1
+I mean the gray beard slash hard ass that knows it all super prolific but what I'd say is like
+
+1:19:43.1 --> 1:19:47.5
+this the pipeline it's all dysfunctional because we don't have a good mechanism for
+
+1:19:47.5 --> 1:19:54.3
+spotting winners and losers they get into like you know 15 years down the line and it all turned
+
+1:19:54.3 --> 1:19:59.1
+out to be built on foundations of sand and then you're back at starting over and that's how the
+
+1:19:59.1 --> 1:20:03.6
+pharma industry is for the last 40 years well you're talking to somebody from Philadelphia
+
+1:20:03.6 --> 1:20:05.3
+the mecca of the pharma industry
+
+1:20:05.3 --> 1:20:07.6
+in many people's eyes we've got Glasgow
+
+1:20:07.6 --> 1:20:09.6
+SmithKline, a bunch of other
+
+1:20:09.6 --> 1:20:11.2
+medical companies within the city and
+
+1:20:11.2 --> 1:20:13.6
+a trend I've been
+
+1:20:13.6 --> 1:20:15.1
+following because economics
+
+1:20:16.0 --> 1:20:17.6
+and the economic state of our
+
+1:20:17.6 --> 1:20:19.5
+country in particular will lead you towards
+
+1:20:19.5 --> 1:20:21.5
+these externality trends
+
+1:20:21.5 --> 1:20:23.4
+one of which being like the opioid addiction
+
+1:20:23.4 --> 1:20:25.2
+I think people are turning to opioids
+
+1:20:25.2 --> 1:20:27.5
+one because they're very cheap, they're very accessible via
+
+1:20:27.5 --> 1:20:29.6
+the current
+
+1:20:29.6 --> 1:20:30.9
+pharmaceutical industry
+
+1:20:30.9 --> 1:20:32.8
+and then two there's
+
+1:20:33.8 --> 1:20:38.7
+a lack of mission out there there's lack of mission driven people out there so they turn
+
+1:20:38.7 --> 1:20:44.2
+to these opioids pretty easily and the pharmaceutical companies are there to basically
+
+1:20:44.2 --> 1:20:48.8
+provide them with these and i think just and for you freaks out there this is my first intro to
+
+1:20:48.8 --> 1:20:54.5
+transhumanism like hardcore conversation ever and i'm loving it so far and i think and just like
+
+1:20:54.5 --> 1:21:01.4
+being exposed to these uh arguments for the first time i i have to imagine that the biggest hurdle
+
+1:21:01.4 --> 1:21:05.3
+for you guys is getting people to break away from traditional pharma companies.
+
+1:21:05.8 --> 1:21:10.7
+So part of the problem with transhumanism is that you're basically asking people to do a lot of hard
+
+1:21:10.7 --> 1:21:14.1
+work, which is kind of the same with Bitcoin. You're asking people to do a lot of hard work.
+
+1:21:14.3 --> 1:21:15.3
+Stream ownership, right?
+
+1:21:15.3 --> 1:21:17.0
+Yeah. I mean, that's what it comes with. Yeah.
+
+1:21:17.1 --> 1:21:23.4
+Yeah. And on that, I'll point out, only Bitcoin has this thing built in where you
+
+1:21:23.4 --> 1:21:28.7
+use greed to harness people to learn to do that work. And then you get economically rewarded.
+
+1:21:28.7 --> 1:21:38.4
+But the reason why we're failing in transhumanism and anti-aging stuff, there is no mechanism that rewards you for that, which is why I don't see a good path forward for us.
+
+1:21:38.4 --> 1:21:40.6
+I'm not sure how to hack the incentive problem.
+
+1:21:40.7 --> 1:21:46.2
+Bitcoin somehow ingeniously did this mechanism where it's built in to the protocol.
+
+1:21:46.4 --> 1:21:51.5
+If you do the work now, it goes up in value and you're holding it and you're rewarded for being a hodler.
+
+1:21:52.1 --> 1:21:55.7
+Well, I mean, that goes back to the idea that with Bitcoin and sound money,
+
+1:21:55.9 --> 1:21:58.8
+you can possibly have a long time frame and investment preference.
+
+1:21:59.0 --> 1:21:59.9
+Exactly. That's what I was going to say.
+
+1:22:00.0 --> 1:22:02.9
+Maybe Bitcoin is a prerequisite to the future that you envision.
+
+1:22:02.9 --> 1:22:03.4
+It's one way to do it.
+
+1:22:03.5 --> 1:22:07.0
+But the problem that comes back is like how many people do we need to be on board
+
+1:22:07.0 --> 1:22:10.8
+supporting this idea of anti-aging research if we're going to, you know,
+
+1:22:10.9 --> 1:22:15.0
+at what point do I have to persuade 10 people to go along with this research program
+
+1:22:15.0 --> 1:22:18.6
+or I'm going to die of old age if they don't agree?
+
+1:22:18.6 --> 1:22:28.2
+And it's a question of, you know, how do we motivate people, harness people, the taxpayers that said, like the war on cancer was a bad failure because we started that in the 1970s.
+
+1:22:28.4 --> 1:22:39.4
+A lot of the tools were not here. We didn't have a big data, all this infrastructure to actually successfully carry out a war on cancer from the 1970s when that was funded.
+
+1:22:39.4 --> 1:22:44.7
+And still today we're making some good progress with the immunotherapy and some new approaches.
+
+1:22:44.7 --> 1:22:53.0
+But I can see us for 30 years having this problem against anti-aging and not making meaningful progress for life extension
+
+1:22:53.0 --> 1:22:57.8
+because we're simply not properly organized and the infrastructure was not mature.
+
+1:22:58.0 --> 1:23:01.2
+You have to have these background pieces there.
+
+1:23:01.4 --> 1:23:04.8
+People tried digital currencies in the 80s and 90s.
+
+1:23:04.8 --> 1:23:10.4
+all of that was not ready until this one event you know 2008 and then suddenly finally that
+
+1:23:10.4 --> 1:23:16.0
+iteration of it pulled all the pieces together and somehow managed to last 10 years right so
+
+1:23:16.0 --> 1:23:22.2
+can't take this for granted like anti-aging may be the same thing where it's like 2050 before all
+
+1:23:22.2 --> 1:23:27.4
+the pieces kind of had congealed and suddenly it's now you can roll this out and it's gonna
+
+1:23:27.4 --> 1:23:32.5
+be deployed successfully switch to brian here i wonder if you could use like
+
+1:23:32.5 --> 1:23:38.6
+and lock time verify to incentivize this right oh there's all sorts of uh funding contracts that
+
+1:23:38.6 --> 1:23:44.7
+have been proposed like mutual assurance contracts and uh uh all sort uh i'm sure like robin anson
+
+1:23:44.7 --> 1:23:50.7
+probably has a few things up his sleeve all sorts of stuff um for mechanism design um i don't know
+
+1:23:50.7 --> 1:23:58.2
+i i still think um that if there is a a smart contract solution for funding really advanced
+
+1:23:58.2 --> 1:24:03.4
+technologies that we don't currently know how to fund. I mean, they might be out there, but
+
+1:24:04.0 --> 1:24:08.6
+they haven't been invented yet. And in the meantime, I think that just the shifting of
+
+1:24:08.6 --> 1:24:12.2
+time preference with Bitcoin savings might be a strong enough effect.
+
+1:24:12.8 --> 1:24:17.5
+Yeah. I mean, that's one huge thing is the time preference shift. That's probably taking another
+
+1:24:17.5 --> 1:24:22.5
+10 years before there's critical mass of people who've all bought into this. But the early
+
+1:24:22.5 --> 1:24:27.9
+adopters are going to need to come together and somehow create a fund or structure, something
+
+1:24:27.9 --> 1:24:32.5
+with incentives where we can really it's all about open source technology development this
+
+1:24:32.5 --> 1:24:37.6
+is something i've wrestled with for 15 years i originally connected to brian and the patents
+
+1:24:37.6 --> 1:24:43.6
+and all the secrecy and intellectual property is basically the single biggest damaging factors to
+
+1:24:43.6 --> 1:24:49.0
+humanity's success because it's holding us back from innovating at an exponential rate only in a
+
+1:24:49.0 --> 1:24:56.0
+few cases of linux and a few other massive breakthrough success areas did we create these
+
+1:24:56.0 --> 1:25:02.2
+open platforms commons for technology development and bitcoin itself being an open source code
+
+1:25:02.2 --> 1:25:07.6
+so how do we do that for the hard sciences and areas where they've been accustomed to these
+
+1:25:07.6 --> 1:25:14.3
+crazy um you know models where you build a giant wall around your intellectual property and it's
+
+1:25:14.3 --> 1:25:19.1
+super capital intensive or only intel or whoever can be a chip maker and you only have a couple
+
+1:25:19.1 --> 1:25:24.2
+those in the world now in that case there still was competition between these chip fabs so it's
+
+1:25:24.2 --> 1:25:29.5
+actually been good for the consumer and mostly made chip prices be enough of a commodity to where
+
+1:25:29.5 --> 1:25:34.6
+we haven't been subject to a total monopoly like we are in the pharma industry. So we've got to
+
+1:25:34.6 --> 1:25:39.9
+come together and come up with a new way to finance these big open source technologies in
+
+1:25:39.9 --> 1:25:47.4
+biotech, nanotech, the big key enablers. So interesting observation here. Many software
+
+1:25:47.4 --> 1:25:52.1
+developers or even just movie enthusiasts, torrenting enthusiasts might remember that
+
+1:25:52.1 --> 1:25:57.4
+Video codecs for a long time were patent encumbered, and they still continue to be.
+
+1:25:57.6 --> 1:26:00.9
+And we had to expend a lot of effort to work around them.
+
+1:26:01.1 --> 1:26:01.8
+Patent encumbered?
+
+1:26:01.9 --> 1:26:04.2
+In particular, through the MPEG Alliance.
+
+1:26:04.9 --> 1:26:09.8
+An interesting note is that the MPEG Alliance is now doing similar patent pools for CRISPR.
+
+1:26:10.6 --> 1:26:10.8
+Really?
+
+1:26:10.8 --> 1:26:14.0
+And since it didn't work out for us last time, maybe we shouldn't do it this time.
+
+1:26:14.0 --> 1:26:14.7
+I don't know.
+
+1:26:14.8 --> 1:26:17.5
+So how do we prevent it from happening again, in your opinion?
+
+1:26:18.7 --> 1:26:20.5
+I mean, it's really hard.
+
+1:26:20.5 --> 1:26:21.8
+I think you just got to build a war.
+
+1:26:21.8 --> 1:26:23.5
+Do you need a Satoshi-like figure to create?
+
+1:26:23.5 --> 1:26:24.8
+You need something like that.
+
+1:26:24.8 --> 1:26:26.0
+I don't know what the equivalent is.
+
+1:26:26.0 --> 1:26:34.6
+I've been dealing with this for like 15 years about what is open source biology, what's the equivalent to Linux in genomic data and genomic technologies.
+
+1:26:34.9 --> 1:26:43.6
+A few people have tried to release, quote, open source licenses or open source equivalents of biological parts and repositories.
+
+1:26:43.6 --> 1:26:52.5
+It hasn't like caught on in the same way because it's so hard to do all the cultivation, the documentation and to be a steward of these systems.
+
+1:26:52.7 --> 1:26:58.3
+We have all these biobanks around the world that take patient samples and tissues and cell lines.
+
+1:26:58.5 --> 1:27:04.2
+And most of them are owned by different like nonprofits or different groups that license out and do materials transfer agreements.
+
+1:27:04.4 --> 1:27:06.9
+They all have different competing business models.
+
+1:27:07.5 --> 1:27:17.1
+And even when they're like nonprofit, a lot of times it becomes like captured where they have the biggest data set and the biggest bunch of tissues from all the patients.
+
+1:27:17.1 --> 1:27:22.4
+And then they're going to charge you on their terms for being able to get access to those samples.
+
+1:27:24.0 --> 1:27:29.9
+Yeah. Speaking of monopolies like that, another big one that people aren't entirely aware of is the library monopoly.
+
+1:27:31.2 --> 1:27:31.6
+OCLC?
+
+1:27:31.9 --> 1:27:33.9
+Yeah, all the libraries are part of a monopoly.
+
+1:27:34.5 --> 1:27:38.7
+The whole interlibrary loan system is completely corrupt and controlled by this organization.
+
+1:27:38.9 --> 1:27:39.8
+There's an interlibrary loan system?
+
+1:27:40.0 --> 1:27:40.4
+Yeah.
+
+1:27:40.6 --> 1:27:41.5
+What are they loaning?
+
+1:27:42.5 --> 1:27:43.4
+What are they loaning?
+
+1:27:43.9 --> 1:27:44.3
+Books.
+
+1:27:44.5 --> 1:27:44.7
+Oh.
+
+1:27:45.0 --> 1:27:45.1
+Yeah.
+
+1:27:45.3 --> 1:27:49.4
+I mean, like you go to a library, they don't have the book, and they get a loan for a book from another library.
+
+1:27:49.5 --> 1:27:51.4
+That's all managed through a single system.
+
+1:27:52.3 --> 1:27:55.5
+Yeah, anyway, libraries aren't as entirely free as we'd like to think.
+
+1:27:55.5 --> 1:28:00.8
+Even the Dewey Decimal System is patented, and libraries pay fees for the Dewey Decimal System.
+
+1:28:01.0 --> 1:28:06.9
+It's just completely ridiculous that our entire intellectual capacity of our civilization is just so corrupted.
+
+1:28:07.1 --> 1:28:08.4
+It's just completely ridiculous.
+
+1:28:08.5 --> 1:28:11.3
+Does Bitcoin give you hope that we'll break out of that structure?
+
+1:28:12.0 --> 1:28:15.8
+You know what? I am opting out of our current system and using Bitcoin.
+
+1:28:16.0 --> 1:28:17.0
+That's how I think of it.
+
+1:28:17.2 --> 1:28:18.9
+Brian, I'm going to put you in a tough position right now.
+
+1:28:19.0 --> 1:28:24.1
+If you had to choose to work on Bitcoin or transhumanism in perpetuity going forward, what would it be?
+
+1:28:24.9 --> 1:28:29.2
+oh don't do that to me i just did it to you oh man you have to choose why you have to do me like
+
+1:28:29.2 --> 1:28:36.6
+that um gosh um you know honestly i would probably pick transhumanism um because i see it as a
+
+1:28:36.6 --> 1:28:43.5
+superset really um i'm not like fundamentally like just committing your entire life to money
+
+1:28:43.5 --> 1:28:49.0
+is sort of weird to me like like i remember this event i went to once and it was a bunch of um
+
+1:28:49.0 --> 1:28:53.8
+i guess it was libertarian event or something i'm and i wasn't previously exposed to this community
+
+1:28:53.8 --> 1:28:58.9
+and it was this like economic forum or something and i started to look around at everyone in that
+
+1:28:58.9 --> 1:29:02.9
+room and i realized that the only common denominator was that we all liked money and i was
+
+1:29:02.9 --> 1:29:07.5
+like this is not a group that i want to be a part of well that's that's actually what entices me
+
+1:29:07.5 --> 1:29:11.4
+about bitcoin a lot because bitcoin i feel like if we get it to a point where it's ossified it's
+
+1:29:11.4 --> 1:29:16.2
+sort of like a common mission you come together for a couple decades to make sure it can work
+
+1:29:16.2 --> 1:29:21.9
+and get off the ground and then boom you create a new money and yes a lot of people want to get
+
+1:29:21.9 --> 1:29:27.0
+wealthy from it but i i agree with you i never want like i consciously try to tell myself like
+
+1:29:27.0 --> 1:29:34.1
+don't get enamored with the concept of money for money's sake and no i mean i mean look money is
+
+1:29:34.1 --> 1:29:39.0
+very important greed is not bad self-interest is very important to the extent that you have
+
+1:29:39.0 --> 1:29:44.6
+self-interest you should also have self-interest and things beyond money right no no but i think
+
+1:29:44.6 --> 1:29:53.2
+but i think there's there's a special nuance to our particular current condition where money is
+
+1:29:53.2 --> 1:29:57.5
+so broken that we need to fix it and like we're the generation tasked with like all right we're
+
+1:29:57.5 --> 1:30:03.1
+the assholes that to fix money and then hopefully our future children and their children don't have
+
+1:30:03.1 --> 1:30:08.9
+to worry about this they can worry about extending their lives and stuff like that i i i really hope
+
+1:30:08.9 --> 1:30:14.5
+that we can get to work much faster than that i do as well well i think we're all on our way there
+
+1:30:14.5 --> 1:30:15.3
+We're a decade in.
+
+1:30:15.4 --> 1:30:16.0
+Bitcoin works.
+
+1:30:16.6 --> 1:30:19.7
+So I talked to Matt Corallo about a year and a half ago.
+
+1:30:19.9 --> 1:30:28.4
+And I asked him to put a percentage that Bitcoin would succeed in its endeavor to become a sovereign currency, digital currency.
+
+1:30:29.3 --> 1:30:33.2
+He put it at 5% in November of 2017.
+
+1:30:33.2 --> 1:30:34.5
+So it's almost two years ago now.
+
+1:30:35.9 --> 1:30:37.8
+What would you put it at right now?
+
+1:30:37.9 --> 1:30:39.4
+I guess I don't really understand the question.
+
+1:30:39.5 --> 1:30:41.2
+I mean, Bitcoin already works, as you just mentioned.
+
+1:30:41.6 --> 1:30:42.9
+Either it does or it doesn't.
+
+1:30:42.9 --> 1:30:54.8
+Do you think it? All right. Probability that Bitcoin works and is not cajoled by the state a decade from now.
+
+1:30:55.2 --> 1:31:01.3
+How about this? How about what is the likelihood that the network effect ends and starts to even reduce or something?
+
+1:31:01.5 --> 1:31:02.8
+You're better at asking questions than I am.
+
+1:31:02.8 --> 1:31:08.9
+And I would say that it's quite unlikely that the network effect is going to just fizzle out and even be inverted or anything like that.
+
+1:31:09.0 --> 1:31:10.3
+I really doubt that.
+
+1:31:11.2 --> 1:31:12.1
+That's what I like to hear.
+
+1:31:12.4 --> 1:31:14.4
+Is there, I mean, we're an hour and a half in here.
+
+1:31:15.0 --> 1:31:16.9
+This is now a transhumanism podcast.
+
+1:31:17.7 --> 1:31:18.6
+Tales from the Crypt.
+
+1:31:19.0 --> 1:31:21.0
+How to bring people back from the crypt.
+
+1:31:23.6 --> 1:31:25.4
+We've got a dinner to get to in 40 minutes.
+
+1:31:25.8 --> 1:31:27.3
+It's going to take a while to get there.
+
+1:31:27.9 --> 1:31:29.3
+Do we have any parting notes, gentlemen?
+
+1:31:29.5 --> 1:31:30.9
+Like anything you want to touch on before we end?
+
+1:31:31.3 --> 1:31:34.5
+The combination of Bitcoin and transhumanism is very fascinating to me.
+
+1:31:34.6 --> 1:31:38.1
+So I'm planning an event that I'm trying to start to get the word out
+
+1:31:38.1 --> 1:31:42.1
+and see if i can get enough high influencers everybody on board with this concept that we
+
+1:31:42.1 --> 1:31:48.1
+will do this bitcoin party at these different price levels i was going to say 50 000 would be
+
+1:31:48.1 --> 1:31:52.0
+the first one but it could be 100 it's hard to know because it might go 50k and shoot to 100
+
+1:31:52.0 --> 1:31:56.9
+like really fast but we'd have the first one of these parties and then do it every five or ten
+
+1:31:56.9 --> 1:32:00.9
+years at different price levels like the first one then the next one would be half a million and then
+
+1:32:00.9 --> 1:32:05.9
+at one million and each one would have a theme of these long-term civilizational challenges so
+
+1:32:05.9 --> 1:32:12.8
+The first event, we'd have it on longevity and kind of introducing the Bitcoiners to radical life extension
+
+1:32:12.8 --> 1:32:18.8
+and try to get everybody, you know, I'm going to invite the leading groups from the anti-aging community
+
+1:32:18.8 --> 1:32:20.1
+and then the Bitcoiners together.
+
+1:32:20.4 --> 1:32:25.2
+Maybe the next second party at $500,000 would be about space and private space flight
+
+1:32:25.2 --> 1:32:28.8
+and how to mobilize Bitcoin around getting us off planet to Mars.
+
+1:32:29.0 --> 1:32:30.9
+So that is the tentative plan.
+
+1:32:30.9 --> 1:32:33.7
+I'm going to put this thing together in some sort of countdown clock.
+
+1:32:33.7 --> 1:32:37.1
+Look, I'm saying maybe it's like May 2020, somewhere in that.
+
+1:32:37.3 --> 1:32:41.5
+I'm planning to rent Catalina Island, the ballroom up in Catalina Island,
+
+1:32:41.5 --> 1:32:44.9
+and have like a theme of the Gilded Age, the new whatever thing.
+
+1:32:45.0 --> 1:32:51.1
+And I have all the big names in the space come out to sort of learn about life extension and human longevity.
+
+1:32:51.2 --> 1:32:51.8
+It's good timing.
+
+1:32:51.9 --> 1:32:53.5
+It's right around the next having.
+
+1:32:53.8 --> 1:32:54.8
+Yeah, I don't know.
+
+1:32:55.0 --> 1:32:57.0
+I mean, it's just going to be kind of like a notice.
+
+1:32:57.0 --> 1:33:02.7
+As soon as it hits 50K, we're going to announce the party within this couple weeks.
+
+1:33:02.7 --> 1:33:05.8
+I'll have the venue kind of ready, reserved on status.
+
+1:33:06.0 --> 1:33:09.8
+And then, you know, everyone converged from around the world to, you know,
+
+1:33:09.8 --> 1:33:12.0
+come to this Bitcoin celebration.
+
+1:33:12.2 --> 1:33:13.7
+Well, I will be there if invited.
+
+1:33:15.2 --> 1:33:21.8
+Brian, thank you for introducing me to Joe and sitting down with me after being an hour late.
+
+1:33:22.1 --> 1:33:22.6
+Oh, absolutely.
+
+1:33:22.9 --> 1:33:26.4
+Yeah, Joseph can be found online at biotechandbeyond.com.
+
+1:33:26.6 --> 1:33:30.3
+And I can be found on twitter.com slash K-A-N-Z-U-R-E.
+
+1:33:31.1 --> 1:33:32.0
+At Kanjer. At Kanjur. Kanjur, right?
+
+1:33:32.1 --> 1:33:32.7
+Kanjer, right?
+
+1:33:34.2 --> 1:33:39.8
+And gentlemen, I think this was actually as tangential as this podcast got.
+
+1:33:40.0 --> 1:33:42.9
+And we went from Bitcoin to transhumanism, Bitcoin to transhumanism.
+
+1:33:43.0 --> 1:33:44.4
+I think they're very intertwined.
+
+1:33:44.6 --> 1:33:45.3
+Oh, absolutely.
+
+1:33:45.5 --> 1:33:46.7
+I think they're very intertwined.
+
+1:33:46.8 --> 1:33:48.5
+I think you may need one to do the other.
+
+1:33:49.7 --> 1:33:51.8
+Brian, do you have any parting notes on Bitcoin in particular?
+
+1:33:53.1 --> 1:33:54.5
+Anything you want to shout out?
+
+1:33:55.8 --> 1:34:00.6
+You know, I mean, I guess one thing that I keep repeating is if you really want to know how Bitcoin works,
+
+1:34:00.6 --> 1:34:07.5
+If you really want to figure out what all of this is, because like like from one level, like if you're new to Bitcoin, some of this sounds like a complete scam.
+
+1:34:07.7 --> 1:34:09.4
+This is like complete like horse crap.
+
+1:34:09.9 --> 1:34:12.0
+The thing to do is go read the Bitcoin source code.
+
+1:34:12.1 --> 1:34:14.4
+There is real technology here that is actually doing something.
+
+1:34:16.3 --> 1:34:18.3
+And that that's where you can get your knowledge.
+
+1:34:18.3 --> 1:34:21.0
+Like if you don't trust people, trust code.
+
+1:34:21.2 --> 1:34:26.9
+Yeah, that's what actually I talked with James Chang, who's at the chain code residency this week.
+
+1:34:26.9 --> 1:34:27.8
+And that's how he learned.
+
+1:34:27.9 --> 1:34:30.7
+He read all of the Bitcoin to teach himself Bitcoin.
+
+1:34:30.7 --> 1:34:32.6
+It was like, oh, this actually works.
+
+1:34:33.2 --> 1:34:36.4
+So that's, from what I hear, a good strategy to learn in Bitcoin.
+
+1:34:37.4 --> 1:34:41.8
+Gentlemen, this far exceeded my expectations.
+
+1:34:42.9 --> 1:34:45.6
+This is now a transhumanism podcast.
+
+1:34:46.0 --> 1:34:47.6
+Thank you so much for sitting down with us.
+
+1:34:48.0 --> 1:34:49.0
+Brian, thank you for your time, man.
+
+1:34:49.0 --> 1:34:49.7
+I've had a lot of fun. Thank you.
+
+1:34:50.4 --> 1:34:51.2
+Peace and love, freaks.

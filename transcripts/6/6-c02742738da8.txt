@@ -1,0 +1,4424 @@
+0:00:00.9 --> 0:00:05.9
+Well hey there freaks, it's your boy Marty Bent here to introduce this week's episode
+
+0:00:05.9 --> 0:00:10.5
+with Eric Voskule, an incredibly interesting man who's been working on Bitcoin for years,
+
+0:00:10.6 --> 0:00:13.8
+particularly the LibBitcoin implementation.
+
+0:00:14.6 --> 0:00:19.1
+Matt O'Dell and I sat down with Eric a couple weeks ago, talked about LibBitcoin, Austrian
+
+0:00:19.1 --> 0:00:24.1
+economics, being a Bitcoin realist, Eric's time in the Navy, and a bunch of other stuff.
+
+0:00:24.3 --> 0:00:25.8
+So you guys are going to enjoy it.
+
+0:00:25.9 --> 0:00:28.0
+Before you do enjoy it, hear me out.
+
+0:00:28.0 --> 0:00:33.0
+all right we got our our sponsor the cash app if you freaks are in the u.s and you have not
+
+0:00:33.0 --> 0:00:38.4
+downloaded the cash app yet what are you waiting for go do it go to your local app store download
+
+0:00:38.4 --> 0:00:43.1
+the cash app use the code stacking sats you're gonna get free money right here stacking sats
+
+0:00:43.1 --> 0:00:50.2
+that's one word s-t-a-c-k-i-n-g-s-a-t-s a bit of a mouthful but if you do that upon downloading the
+
+0:00:50.2 --> 0:00:56.0
+app you're gonna get five dollars and five dollars is gonna go to owls lacrosse uh charity teaching
+
+0:00:56.0 --> 0:01:03.2
+boys and girls in the chicago area leadership skills via the sport of lacrosse so you're going
+
+0:01:03.2 --> 0:01:06.8
+to get five dollars you're going to donate to a good cause you're going to feel good about yourself
+
+0:01:06.8 --> 0:01:10.4
+and then on top of that you're going to get the beautiful functionalities that come with
+
+0:01:10.4 --> 0:01:15.4
+the cash app which allows you to stack sats you can buy and sell bitcoin on the app you can also
+
+0:01:15.4 --> 0:01:20.8
+send bitcoin from the app to a personal wallet or from a personal wallet to the app whatever you see
+
+0:01:20.8 --> 0:01:26.2
+fit and they've also got the incredible boost program on the other side where you uh tie up
+
+0:01:26.2 --> 0:01:30.6
+your cash app to a debit card that you can personalize and then you can go to merchants
+
+0:01:30.6 --> 0:01:35.4
+that are partnered with boost and save money when those boosts are enabled so go to your local app
+
+0:01:35.4 --> 0:01:40.8
+store today download the cash app use the code stacking sats get that five dollars get five
+
+0:01:40.8 --> 0:01:47.0
+dollars every day hours and then uh yeah start buying start stacking sats on the app i think
+
+0:01:47.0 --> 0:01:51.4
+you guys are going to enjoy this episode with eric i know i certainly did okay
+
+0:02:02.7 --> 0:02:06.7
+what is up freaks welcome back to tales from the crypt it's your boy marty bent here on a
+
+0:02:06.7 --> 0:02:12.9
+tuesday afternoon sitting down with two fine gentlemen very very excited for uh this conversation
+
+0:02:12.9 --> 0:02:21.1
+today uh we have eric vascual in the house uh maintainer of le bitcoin software developer
+
+0:02:21.1 --> 0:02:28.5
+ex-navy pilot navy seal pilot or just navy pilot just navy pilot they don't have seal pilots i
+
+0:02:28.5 --> 0:02:35.5
+think maybe maybe they pilot some mini subs yeah my bad um no thanks for coming we got mad
+
+0:02:35.5 --> 0:02:41.0
+in the house as well sub freaks uh yeah i was just explaining eric forgot about this conversation
+
+0:02:41.0 --> 0:02:46.5
+But I was a part of he was a part of one of my favorite conversations of 2018 last year at Riga.
+
+0:02:47.4 --> 0:02:54.2
+We were standing outside just talking about Bitcoin, your thoughts on Bitcoin, your thoughts on economics, which I'm very fond of.
+
+0:02:54.3 --> 0:02:56.2
+I come from an economics background as well.
+
+0:02:56.9 --> 0:03:03.6
+Very excited for this conversation because Matt and I are two Bitcoin cheerleaders and Eric is a Bitcoin realist.
+
+0:03:03.7 --> 0:03:05.8
+And we're going to get to that's a new one.
+
+0:03:05.9 --> 0:03:07.2
+I haven't heard Bitcoin realist yet.
+
+0:03:07.6 --> 0:03:12.1
+that's what i that's what i got like again like i i was telling you i listened to like a few pods
+
+0:03:12.1 --> 0:03:16.5
+that you've been on this morning i drove up from south jersey i feel like i've been talking to you
+
+0:03:16.5 --> 0:03:21.2
+for like four hours now at this point uh and that yeah like i'd like to believe that you view
+
+0:03:21.2 --> 0:03:27.6
+yourself as a realist is that fair to say i don't know if the traditional term you know realism from
+
+0:03:27.6 --> 0:03:34.1
+whatever philosophy school that came from is uh is fully descriptive but uh yeah i i tend to look
+
+0:03:34.1 --> 0:03:39.2
+at things from a very rational perspective rationalist maybe I don't know but uh yeah
+
+0:03:39.2 --> 0:03:47.4
+labels are hard um I when it comes to what I say that I know I have to be able to prove it or I
+
+0:03:48.4 --> 0:03:56.1
+you know considered opinion and um so I you know I looked I seek to prove things um using rational
+
+0:03:56.1 --> 0:04:02.7
+economics um the code's different it's much easier to prove something you can verify um
+
+0:04:02.7 --> 0:04:13.3
+Before we jump into the crux of everything we want to talk about, we don't have to rehash too much, but how did you come to find and work on Bitcoin in particular, on LibBitcoin in particular?
+
+0:04:14.5 --> 0:04:22.4
+So I guess it starts back in the early mid-90s when I got, I guess I discovered around 91 that I was libertarian.
+
+0:04:22.5 --> 0:04:29.0
+I was a card-carrying party member for probably 25 years until I finally decided that I was an anarchist.
+
+0:04:29.0 --> 0:04:32.8
+But that got me into privacy.
+
+0:04:35.0 --> 0:04:38.2
+I was interested in Phil Zimmerman's work, PGP.
+
+0:04:38.6 --> 0:04:42.7
+And then I found David Chome and the work on DigiCash.
+
+0:04:43.6 --> 0:04:48.1
+I read the patents and found my own name on one of the patents that was interesting.
+
+0:04:48.5 --> 0:04:49.3
+I'm Dutch.
+
+0:04:49.4 --> 0:04:50.7
+And so they were in Amsterdam.
+
+0:04:50.7 --> 0:04:51.9
+And I contacted them.
+
+0:04:52.4 --> 0:04:53.6
+I never got a response.
+
+0:04:53.6 --> 0:04:57.0
+But there was a guy literally with my name working on the project.
+
+0:04:58.3 --> 0:05:02.7
+I met David Choam the other night and I mentioned that to him and he was he was curious what happened to that guy
+
+0:05:05.3 --> 0:05:07.0
+so I had some interest in it
+
+0:05:08.3 --> 0:05:12.2
+you know did the cash didn't really work out I was in the Navy was busy I kept writing software
+
+0:05:12.2 --> 0:05:14.2
+I was computer science major in college
+
+0:05:15.6 --> 0:05:20.6
+and so when I got out I got out to do a software company I did a couple that were successful
+
+0:05:20.6 --> 0:05:23.6
+I did another one that wasn't and the day that I shut that down
+
+0:05:23.6 --> 0:05:31.4
+So I had kind of ignored Bitcoin and other things like it for years because of DigiCash, essentially.
+
+0:05:31.5 --> 0:05:33.0
+And it's funny, I actually told David that.
+
+0:05:34.3 --> 0:05:40.3
+But then I decided to pick up Forbes magazine Silk Road article by Andy Greenberg.
+
+0:05:40.4 --> 0:05:45.5
+And I read that and immediately went to the Bitcoin white paper, read that and realized, you know, this was different.
+
+0:05:45.7 --> 0:05:46.9
+And I've been working on it ever since.
+
+0:05:47.1 --> 0:05:52.8
+Within, I don't know, a day, I found the Bitcoin.
+
+0:05:52.8 --> 0:06:04.7
+I looked for a software project that I could work on, contribute to, whatever, and found Libitcoin, got together with one of my multi-company friends, employees, and we sat down and decided to start working on it, and we've both been working on it ever since.
+
+0:06:06.3 --> 0:06:11.6
+What, in particular, was the impetus to push you from being a libertarian to an anarchist?
+
+0:06:12.1 --> 0:06:12.5
+Rothbard.
+
+0:06:12.8 --> 0:06:13.2
+Rothbard?
+
+0:06:13.2 --> 0:06:21.0
+Yeah, when I finally, I'd studied economics for years along with, you know, this politics and economics are deeply intertwined.
+
+0:06:21.2 --> 0:06:25.3
+And so it leads you to a study of, you know, various things.
+
+0:06:25.4 --> 0:06:29.4
+So I found all the Austrian school guys, which I tended to gravitate towards.
+
+0:06:31.6 --> 0:06:36.3
+But eventually I decided to really formalize my understanding.
+
+0:06:36.3 --> 0:06:40.9
+And I read Man, Economy, and the State by Rothbard with Power Market, the whole big thing, you know.
+
+0:06:41.0 --> 0:06:42.6
+And I read it like I was going to school.
+
+0:06:42.6 --> 0:06:51.0
+So if I couldn't follow his proof on something, I would read it, you know, sometimes all day, just a couple of pages, you know, until I really fully understood it.
+
+0:06:51.2 --> 0:06:57.1
+And then I got to the end and I had always I'd already been kind of on the edge anyway.
+
+0:06:57.1 --> 0:07:03.4
+But then I just realized it just I couldn't deal with the contradiction of small state, you know.
+
+0:07:04.2 --> 0:07:08.8
+So that's kind of when I made the decision that I just really am an anarchist and not a libertarian.
+
+0:07:10.4 --> 0:07:13.1
+do you think anarchy is possible in today's world
+
+0:07:14.1 --> 0:07:22.7
+um so i i i don't look at anarchy as a person who is trying to overthrow or disrupt or anything
+
+0:07:22.7 --> 0:07:30.1
+like that it's more it's more for me a personal philosophy um non-participation right to the
+
+0:07:30.1 --> 0:07:34.3
+extent possible um so in other words you don't have to see it you don't have to see the state
+
+0:07:34.3 --> 0:07:40.4
+as a social good um just because you live in it and just because you can't avoid it doesn't mean
+
+0:07:40.4 --> 0:07:49.0
+you can't be an anarchist right um so for me it's more about how i live my life um than
+
+0:07:50.1 --> 0:07:55.0
+than trying to get rid of it right and that's funny because you were in the navy flying jets
+
+0:07:55.0 --> 0:08:02.3
+how do you uh like line up your your belief in anarchy with with well i wasn't always a libertarian
+
+0:08:02.3 --> 0:08:09.5
+or an anarchist and it was during that time probably 90 i joined the navy in 86 i was working
+
+0:08:09.5 --> 0:08:14.9
+at ibm on a co-op uh cooperative you know employment thing during college and uh it was
+
+0:08:14.9 --> 0:08:18.6
+during that time i was i got if i'd gone somewhere else my life would be very different but i got
+
+0:08:18.6 --> 0:08:23.7
+kind of bored and i realized i just like liked riding my motorcycle up around the catskills and
+
+0:08:25.1 --> 0:08:28.6
+playing softball on the weekends so i decided it was something i you know i needed to do something
+
+0:08:28.6 --> 0:08:35.3
+a little bit more um engaging and so i think i picked up hunt for red october tom clancy book
+
+0:08:35.3 --> 0:08:41.3
+and bookstore i was like ah great i'll be a submarine guy you know yeah i actually rode to
+
+0:08:41.3 --> 0:08:48.8
+the recruiter you know uh and uh they talked they talked me into being a pilot so they thought that
+
+0:08:48.8 --> 0:08:55.7
+i guess they thought my personality was was right for it so um yeah that's how i got in the navy and
+
+0:08:58.1 --> 0:09:03.7
+And it wasn't until 91 that I started to become kind of more politically.
+
+0:09:03.7 --> 0:09:07.4
+I actually got a poli-sci minor, but it didn't amount to much.
+
+0:09:08.0 --> 0:09:14.6
+But, yeah, I started to get more interested in things, and that led me to libertarianism.
+
+0:09:15.0 --> 0:09:17.5
+And that led me to just keep reading and learning.
+
+0:09:17.6 --> 0:09:19.7
+And I find the stuff very interesting, especially the economic stuff.
+
+0:09:19.7 --> 0:09:21.2
+I find the politics a lot less interesting.
+
+0:09:21.4 --> 0:09:24.0
+There's really not much to it, but the economics.
+
+0:09:24.0 --> 0:09:31.5
+yeah politics is more exhausting than interesting if anything yeah it's just a it's just a battle of
+
+0:09:31.5 --> 0:09:39.8
+opinions and and uh you know i don't know it's it's not uh you know there's no
+
+0:09:41.1 --> 0:09:50.2
+how would you say it's not rational right it's more emotional and i find you know i can't really
+
+0:09:50.7 --> 0:09:54.1
+I can't get really interested in making these emotional arguments about things.
+
+0:09:54.3 --> 0:09:55.4
+I want to know what's true.
+
+0:09:55.6 --> 0:09:56.4
+I want to know what is.
+
+0:09:57.0 --> 0:09:59.4
+So I gravitate towards the economic side of things.
+
+0:10:00.1 --> 0:10:01.1
+I do as well.
+
+0:10:01.5 --> 0:10:08.1
+And staying on being a pilot, do you think that experience helps frame how you approach Bitcoin development
+
+0:10:08.1 --> 0:10:13.3
+and thinking of security and attack vectors and such?
+
+0:10:14.2 --> 0:10:20.8
+Well, you know, I had a long background in programming as well, which, again, is kind of purely rational.
+
+0:10:20.9 --> 0:10:24.0
+It's just symbolic logic, and the machine does what you tell it.
+
+0:10:28.4 --> 0:10:34.0
+But also my experience with physical security, you know, I mean, you can't really, well, not very high level as a pilot,
+
+0:10:34.1 --> 0:10:42.1
+but you get to see things and understand how big organizations, the state, you know, tends to think and how it tends to work.
+
+0:10:42.1 --> 0:10:45.2
+And so that does inform some of my opinion.
+
+0:10:45.3 --> 0:10:50.9
+Like people underestimate the capability of states and people that work in them, right?
+
+0:10:51.3 --> 0:10:55.8
+Yeah, you said that on the Crypto Voices podcast, and I am one of those people.
+
+0:10:55.8 --> 0:10:58.6
+I'm one of those people that believe that state may be too incompetent to.
+
+0:10:59.2 --> 0:11:00.3
+Yeah, that's a mistake.
+
+0:11:01.1 --> 0:11:02.5
+State's not incompetent.
+
+0:11:02.6 --> 0:11:04.0
+It just has different motivations in everybody.
+
+0:11:04.0 --> 0:11:06.0
+So it looks like it's doing stupid things.
+
+0:11:06.1 --> 0:11:10.4
+But it's doing things in its own interest that are not necessarily the interest of individuals.
+
+0:11:12.4 --> 0:11:18.5
+But, you know, it can be very effective and, you know, certainly very powerful.
+
+0:11:18.8 --> 0:11:25.9
+So, and the people I worked with were amazing, capable, smart, um creative um and driven creative, and driven.
+
+0:11:26.2 --> 0:11:39.1
+And so, you know, it's not maybe that way everywhere, but, you know, if you had a problem, you had a threat, tactical problem, whatever you wanted to solve, the creative solutions that people come up with are kind of amazing, you know.
+
+0:11:39.2 --> 0:11:40.8
+And I taught tactics for years.
+
+0:11:40.8 --> 0:11:53.5
+I evaluated people's tactics and modeled the threat, you know, got in an airplane and pretended to be a Russian whatever and showed people that, you know, it's not as easy as it looks.
+
+0:11:53.7 --> 0:11:57.6
+You can't just assume you're going to kind of walk in there and do what you want.
+
+0:11:59.3 --> 0:12:10.6
+So looking realistically at threats is something that, you know, I have experience with and also the understanding that all security comes down to human beings taking some risk.
+
+0:12:10.8 --> 0:12:12.5
+and machines don't provide security.
+
+0:12:12.6 --> 0:12:13.5
+They're tools for people.
+
+0:12:14.8 --> 0:12:18.5
+And I also spent a long time, I still do, practice martial arts,
+
+0:12:18.5 --> 0:12:22.8
+and that's another case where you just, people make assumptions about, you know,
+
+0:12:23.0 --> 0:12:25.6
+the adversary that don't always hold up so well.
+
+0:12:26.8 --> 0:12:30.5
+And so it tends to make you more realistic about modeling the threat.
+
+0:12:31.3 --> 0:12:34.9
+What do you think, I guess we're going to jump into it now,
+
+0:12:35.0 --> 0:12:39.3
+what do you think are some threats that apply to Bitcoin today
+
+0:12:39.3 --> 0:12:42.1
+that maybe some of us cheerleaders are overlooking?
+
+0:12:44.7 --> 0:12:47.9
+Well, the state is the threat to Bitcoin.
+
+0:12:48.1 --> 0:12:50.4
+That's, to me, without question,
+
+0:12:50.6 --> 0:12:51.8
+it's the, you know,
+
+0:12:51.8 --> 0:12:53.8
+if the state wasn't taking control of money,
+
+0:12:54.6 --> 0:12:56.3
+then people would do what they wanted with money.
+
+0:12:58.6 --> 0:13:00.9
+And, you know, Bitcoin wouldn't really be necessary.
+
+0:13:00.9 --> 0:13:01.9
+It wouldn't be necessary.
+
+0:13:03.2 --> 0:13:04.7
+So there's, you know,
+
+0:13:04.7 --> 0:13:06.5
+there's two kind of levels of threat model.
+
+0:13:06.5 --> 0:13:14.2
+There's, you know, securing your wallet from the random thief or from your own incompetence, which is probably more scary.
+
+0:13:15.4 --> 0:13:19.4
+And then, you know, the system-level security is how I refer to it, right?
+
+0:13:19.7 --> 0:13:23.5
+The model that Satoshi laid out in the white paper is all system security.
+
+0:13:23.5 --> 0:13:27.4
+It's not talking about how to secure your keys or things like that.
+
+0:13:28.5 --> 0:13:32.9
+And so the threat is the state, right?
+
+0:13:32.9 --> 0:13:38.2
+If you don't have that, then the security model would be very different.
+
+0:13:41.1 --> 0:13:46.1
+And so in the conversations I was listening to this morning, you think we're still in the honeymoon period.
+
+0:13:46.4 --> 0:13:50.4
+When do you think the state begins paying attention and seeing Bitcoin as a threat to it?
+
+0:13:50.6 --> 0:13:54.7
+Well, if you look at the state as a rational actor, which it is, with different motivations,
+
+0:13:55.0 --> 0:14:01.3
+you realize that there's no reason to spend the money to do something about it until there's a cost.
+
+0:14:01.3 --> 0:14:08.3
+you know that that is exceeding the the enforcement cost and there's really not it's too small
+
+0:14:13.1 --> 0:14:17.0
+so if if you just look at it from that perspective when bitcoin starts making
+
+0:14:17.0 --> 0:14:20.7
+enough of a difference in other words effectively taking away enough tax revenue
+
+0:14:20.7 --> 0:14:26.0
+which is what it's saving people presumably right it's allowing them to move money across borders
+
+0:14:26.0 --> 0:14:32.6
+save money without sinurage, transact in ways that aren't allowed, right? That's all about
+
+0:14:32.6 --> 0:14:39.0
+saving people money as opposed to alternatives. And that means that's money that's not flowing
+
+0:14:39.0 --> 0:14:43.2
+into the state, right? Through foreign exchange controls, enforcement of other tax laws through
+
+0:14:43.2 --> 0:14:49.9
+sinurage. And when that becomes enough to make it worth enforcement, then presumably they'll
+
+0:14:50.6 --> 0:14:55.2
+start enforcing. And you see this already starting. It's little dribs and drabs here,
+
+0:14:55.2 --> 0:14:57.9
+and it would never be, you know, complete and comprehensive.
+
+0:14:57.9 --> 0:14:58.7
+That's not the point.
+
+0:14:58.9 --> 0:15:03.2
+It's just a question of whether it starts becoming an issue um for bitcoin um for
+
+0:15:03.2 --> 0:15:12.5
+for Bitcoin. But most arguments I see come down to, well, it's either going to be so popular they
+
+0:15:12.5 --> 0:15:20.6
+can't do that, which to me reduces to the status quo, right? If gold was popular, money in general
+
+0:15:20.6 --> 0:15:23.9
+is popular, why do we let them do these things with dollars, right? Why do we have foreign exchange
+
+0:15:23.9 --> 0:15:29.2
+controls? If it's so popular to not have them, why can't we program money? I mean, PayPal tried
+
+0:15:29.2 --> 0:15:35.3
+that it was a nightmare i programmed in the paypal apis for a long time and uh it's a nightmare it's
+
+0:15:35.3 --> 0:15:43.7
+all these things that they don't want to do they have to do so you know the the the arguments uh
+
+0:15:43.7 --> 0:15:47.7
+about security tend to come down to things that just don't really make any you know majority of
+
+0:15:47.7 --> 0:15:53.1
+them don't make any sense right we'll just it'll be popular and we'll vote for it right i uh i mean
+
+0:15:53.1 --> 0:15:59.2
+i also think that the state is you know should be the main focus uh in terms of you know network
+
+0:15:59.2 --> 0:16:06.2
+level security particularly the american government but would you say that that you expected
+
+0:16:06.2 --> 0:16:12.2
+a you know the reaction seems to be more downplayed than i would have expected would you agree with
+
+0:16:12.2 --> 0:16:17.9
+that well i don't know i don't know what you expected but um like i thought i thought at this
+
+0:16:17.9 --> 0:16:24.3
+point when like i i started like focusing on bitcoin like 2012 2013 i thought by this point
+
+0:16:24.3 --> 0:16:30.3
+it would be basically illegal in america at least self-custody um it seems like the reaction has
+
+0:16:30.3 --> 0:16:36.7
+been way less aggressive uh so far than i would have anticipated otherwise well the impact so
+
+0:16:36.7 --> 0:16:42.6
+far is probably way less more way less than you expected as well but that would that's what that
+
+0:16:42.6 --> 0:16:47.7
+would be my response right the the impact that bitcoin is having on tax revenues is not high
+
+0:16:47.7 --> 0:16:54.1
+enough for the state to carry it i've actually heard uh regulators like ecb regulators uh not
+
+0:16:54.1 --> 0:16:59.5
+too long ago say this you know on a panel i think at oxford well like yeah we're keeping an eye on
+
+0:16:59.5 --> 0:17:06.7
+it but really it's not big enough for us to care yet yet right yeah and i know you don't like to
+
+0:17:06.7 --> 0:17:10.6
+think about the future but do you think we ever get to a point where they do care i think about
+
+0:17:10.6 --> 0:17:15.1
+the future all the time i mean you know it's the only place where things happen um or the present
+
+0:17:15.1 --> 0:17:25.9
+i guess so um do we ever get to that point um possibly is it knowable no right um but we work
+
+0:17:25.9 --> 0:17:32.1
+on it because we think it's possible and we think it's possible to defend against state controls
+
+0:17:32.1 --> 0:17:36.8
+otherwise what would be the point you know you would go work on r3 or something and have a rage
+
+0:17:36.8 --> 0:17:43.9
+quit if you didn't believe that was possible yeah and do you do you think so as you're building like
+
+0:17:45.2 --> 0:17:50.8
+libbitcoin out and maintaining that implementation in particular like what mindset do you have like
+
+0:17:50.8 --> 0:17:54.2
+are you trying to fortify the system or simply make it more useful
+
+0:17:56.0 --> 0:18:04.2
+libbitcoin um you know it's a developer um a miracle a toolkit right uh it's a set of libraries
+
+0:18:04.2 --> 0:18:11.3
+that make it easy to build uh actual bitcoin stuff right as opposed to like building on web
+
+0:18:11.3 --> 0:18:17.7
+service APIs which tend to be very easy to take down and control so it doesn't
+
+0:18:17.7 --> 0:18:23.6
+really tend to advance you know new innovations new new things and it
+
+0:18:23.6 --> 0:18:30.2
+tends to absorb them as they as they come along and its objective is to
+
+0:18:30.2 --> 0:18:36.1
+provide a full stack set of libraries that is readable understandable well
+
+0:18:36.1 --> 0:18:43.3
+maintained, um, reliable, um, in both to help people understand how the code actually works,
+
+0:18:43.3 --> 0:18:49.5
+but also to deploy their own applications around it. And that is so that people can
+
+0:18:49.5 --> 0:18:58.5
+build actual Bitcoin stuff that can operate, um, locally at small scale and, um, and provide
+
+0:18:58.5 --> 0:19:04.2
+a more securable environment for Bitcoin. Right. So I, I, my, I always said that the,
+
+0:19:04.2 --> 0:19:11.2
+The role of a core developer is advantaging the individual or disadvantaging the state, right?
+
+0:19:11.2 --> 0:19:15.2
+If you're working on something that doesn't do that, then you're not doing core development.
+
+0:19:15.3 --> 0:19:18.4
+So things like privacy are important, right?
+
+0:19:19.0 --> 0:19:21.5
+We tend not to work on new privacy tech.
+
+0:19:21.7 --> 0:19:25.5
+We absorb the stuff that people have developed once it starts getting used.
+
+0:19:26.5 --> 0:19:33.0
+But we work on making it easier to build and more reliable to build things that people can use,
+
+0:19:33.0 --> 0:19:34.7
+which is, you know, part of that,
+
+0:19:34.8 --> 0:19:36.7
+advantaging individuals.
+
+0:19:37.7 --> 0:19:39.4
+Yeah, and let's dive into, like,
+
+0:19:39.5 --> 0:19:41.2
+the differences between Libitcoin
+
+0:19:41.2 --> 0:19:43.9
+and the Bitcoin Core implementation.
+
+0:19:44.3 --> 0:19:46.3
+Because you came to BitDes,
+
+0:19:46.3 --> 0:19:47.3
+I believe it was last summer,
+
+0:19:48.3 --> 0:19:49.6
+and presented Libitcoin.
+
+0:19:49.9 --> 0:19:52.0
+And it was the first time I was aware
+
+0:19:52.0 --> 0:19:53.5
+that you guys have, like,
+
+0:19:53.6 --> 0:19:54.9
+a different transaction model
+
+0:19:54.9 --> 0:19:57.6
+than the UTXO model that Core is using.
+
+0:19:58.0 --> 0:19:59.1
+Yeah, I mean, the model,
+
+0:19:59.2 --> 0:20:00.9
+the abstraction is the same, right?
+
+0:20:00.9 --> 0:20:02.2
+It is what it is.
+
+0:20:02.2 --> 0:20:04.2
+but the implementation is very different.
+
+0:20:06.8 --> 0:20:08.0
+It's evolved over time.
+
+0:20:08.1 --> 0:20:09.6
+It's probably started out, you know,
+
+0:20:09.6 --> 0:20:12.2
+and it did start out closer to the Satoshi,
+
+0:20:12.5 --> 0:20:14.0
+what I call the Satoshi prototype, right?
+
+0:20:14.5 --> 0:20:18.9
+But Amir was very aggressive in redesigning things,
+
+0:20:18.9 --> 0:20:20.7
+and then I continued that.
+
+0:20:21.7 --> 0:20:24.9
+So, yeah, the implementation has different objectives.
+
+0:20:24.9 --> 0:20:25.8
+It's a library.
+
+0:20:27.6 --> 0:20:31.1
+It has, you know, full node and, you know, client side.
+
+0:20:32.7 --> 0:20:37.3
+command line tools, so, you know, we can actually see it in operation.
+
+0:20:38.2 --> 0:20:44.7
+But the objective is, you know, the Satoshi client tends to be, in all its various variations,
+
+0:20:45.6 --> 0:20:46.7
+it's an application.
+
+0:20:47.1 --> 0:20:53.1
+And so people chop it up or connect to it using, you know, some fairly clunky APIs.
+
+0:20:56.5 --> 0:20:59.4
+and, you know, our objective is to kind of open it up
+
+0:21:00.1 --> 0:21:06.6
+and factor it so that people can build on these pieces directly, right?
+
+0:21:08.6 --> 0:21:10.9
+So it's just a different engineering approach,
+
+0:21:11.0 --> 0:21:12.7
+the conceptual model is the same.
+
+0:21:12.8 --> 0:21:17.6
+But, for example, we don't have a separate store of UTXOs.
+
+0:21:17.9 --> 0:21:19.4
+We just store the transactions.
+
+0:21:20.1 --> 0:21:22.0
+The transactions have the UTXOs,
+
+0:21:22.0 --> 0:21:27.3
+And we want the transactions because we want to be able to allow people to obtain the chain.
+
+0:21:28.4 --> 0:21:29.9
+So why store them twice?
+
+0:21:30.1 --> 0:21:35.2
+All you really need is some metadata that says, you know, at what height was this output spent?
+
+0:21:35.4 --> 0:21:41.4
+And that's sufficient to know that it's either spent or unspent in the current strong chain.
+
+0:21:43.5 --> 0:21:45.6
+Another thing we don't have is a mempool.
+
+0:21:45.6 --> 0:21:53.5
+You know, people talk about the UTXO set and the mempool as if they're actual necessary aspects of Bitcoin, but they're not.
+
+0:21:54.0 --> 0:22:00.6
+There's a transaction pool, which is a term we use for the set of unconfirmed transactions that are confirmable.
+
+0:22:06.0 --> 0:22:07.6
+There's weak blocks, right?
+
+0:22:07.7 --> 0:22:13.1
+There are blocks that could be confirmable if they were in a longer chain that are otherwise valid.
+
+0:22:14.2 --> 0:22:19.5
+and there's unspent outputs but these are all just transactions and headers that's all they are
+
+0:22:19.5 --> 0:22:26.4
+right so we have a store of transactions we have a store of headers and they're well indexed so we
+
+0:22:26.4 --> 0:22:32.8
+get constant time retrieval no matter how big the chain gets how is it maintaining this and
+
+0:22:33.3 --> 0:22:37.9
+trying to get developers to come help you work on this when obviously bitcoin core is
+
+0:22:38.6 --> 0:22:42.3
+the lead and not lead implementation i don't know what the correct phrasing is the most
+
+0:22:42.3 --> 0:22:49.8
+downloaded implementations. It's the biggest, by far the most used. So it's very easy to get
+
+0:22:49.8 --> 0:22:54.5
+people to want to come work on the Bitcoin. There's a line of people who want to work full
+
+0:22:54.5 --> 0:23:01.4
+time on the Bitcoin. And there's some that put in a lot of time voluntarily. And we've had some
+
+0:23:01.4 --> 0:23:08.7
+generous contributions from community people directly to developers to work full time for
+
+0:23:09.4 --> 0:23:16.7
+uh years um which is great that you know during the last uh price disruption that that kind of
+
+0:23:16.7 --> 0:23:23.2
+you know took a hit and uh that hit a lot of people i think as well um so uh as a result of
+
+0:23:23.2 --> 0:23:28.5
+that uh myself and tom bachia who's a new york bitcoin kind of money guy here you probably know
+
+0:23:28.5 --> 0:23:33.7
+him right we uh i'm not sure if i know i have met in person but i know i know from like twitter
+
+0:23:33.7 --> 0:23:39.0
+yeah he was he was at fidelity for a while ran their their bitcoin blockchain stuff and then
+
+0:23:39.0 --> 0:23:47.5
+came out and has his own um fund in in progress and so he uh he's done a lot of work to um set up a
+
+0:23:47.5 --> 0:23:53.5
+um non-profit that that'll uh allow people to donate to lebitcoin without you know and get
+
+0:23:53.5 --> 0:24:00.7
+the tax benefit basically um so we uh we're calling that the lebitcoin institute right so
+
+0:24:00.7 --> 0:24:06.6
+So just a way to help facilitate getting money to developers so they can work full-time.
+
+0:24:06.7 --> 0:24:11.5
+But it's a small team, and I expect it to remain a small team, and I kind of prefer that.
+
+0:24:11.7 --> 0:24:16.1
+I couldn't imagine having hundreds if not thousands of people trying to jam stuff into the code base.
+
+0:24:16.3 --> 0:24:17.1
+It would just be a nightmare.
+
+0:24:18.1 --> 0:24:19.1
+Why would you want that?
+
+0:24:19.2 --> 0:24:24.4
+Just go make your own if you've got that many people who want to do something.
+
+0:24:24.7 --> 0:24:26.4
+So it is a challenge to get money.
+
+0:24:26.4 --> 0:24:28.4
+It's not really a challenge to get people who want to work on it.
+
+0:24:28.8 --> 0:24:30.3
+It's a very elegant code base.
+
+0:24:31.0 --> 0:24:37.7
+it's rewarding people love it when they start working on it but yeah anybody out there that's
+
+0:24:37.7 --> 0:24:44.2
+listening throw us some cash and we'll make even more what would you say to somebody who thinks
+
+0:24:44.2 --> 0:24:51.1
+that multiple implementations is stupid what they're out there there are multiple implementations
+
+0:24:51.1 --> 0:24:56.7
+you know it's inevitable so you can you can say it but i mean i just kind of ignore it it's like
+
+0:24:57.4 --> 0:25:02.6
+you know there's there's multiple implementations of the satoshi client running on the
+
+0:25:02.6 --> 0:25:06.6
+bitcoin network right every time they make a change it's a new implementation
+
+0:25:07.2 --> 0:25:14.7
+and those changes lead to the problems that they tend to describe so it's not it's not possible
+
+0:25:15.6 --> 0:25:19.7
+well i guess you could you could freeze at the original satoshi implementation and have everybody
+
+0:25:19.7 --> 0:25:25.4
+run that and it would never change right that's the only way you get one implementation yeah so
+
+0:25:25.4 --> 0:25:26.1
+So it's certainly not feasible.
+
+0:25:26.6 --> 0:25:30.9
+And the nature of competition, you know, makes things better.
+
+0:25:31.2 --> 0:25:32.2
+And I've seen this.
+
+0:25:32.4 --> 0:25:45.7
+I've seen things that we've done be more aggressively adopted or things be more focused on in other nodes because, you know, we're making improvements in some areas that people want to be competitive with.
+
+0:25:45.8 --> 0:25:48.7
+So it's a good thing in many ways.
+
+0:25:50.0 --> 0:25:59.9
+um but yeah the the idea that um that there could only be one implementation is false and and that's
+
+0:25:59.9 --> 0:26:04.8
+i mean even what was it even last year at riga was like the day that they they announced they
+
+0:26:04.8 --> 0:26:11.8
+had introduced into the code base a hard fork right so it happens and it's you know it's it's
+
+0:26:11.8 --> 0:26:16.4
+inevitable and the idea that it can't happen was right there shown to be false and there's a lot
+
+0:26:16.4 --> 0:26:21.3
+of people that were withdrawing their commentary and well-known people who said this will never
+
+0:26:21.3 --> 0:26:27.6
+happen right because so well tested i'm a software guy this happens right yeah and then you have
+
+0:26:27.6 --> 0:26:33.3
+instances like what was it a few weeks ago where maybe a month ago now where a miner tried to give
+
+0:26:33.3 --> 0:26:38.8
+himself uh like an extra bitcoin in the block reward in the coinbase transaction and every
+
+0:26:38.8 --> 0:26:44.6
+implementation denied it so it's a good as a bitcoin or seeing that libitcoin yeah yeah i'd
+
+0:26:44.6 --> 0:26:51.7
+be pretty, I mean, it's pretty rare for consensus forks to be surfaced. I think some tend to get
+
+0:26:51.7 --> 0:26:56.6
+found before they cause problems like that one we were just talking about. And I've, you know,
+
+0:26:56.7 --> 0:27:01.5
+I think at about the same rate that, you know, Satoshi client has discovered these kinds of
+
+0:27:01.5 --> 0:27:06.0
+things, either in the code or in, in live operation, we've discovered them as well.
+
+0:27:06.1 --> 0:27:09.6
+Different things though, you know, like we didn't have that bug. We didn't have the inflation
+
+0:27:10.3 --> 0:27:16.6
+consensus bug i was on a flight when it got tweeted out and i was like you know trying to get
+
+0:27:16.6 --> 0:27:20.3
+into the code base to see and i was pretty sure that we didn't because the design is different
+
+0:27:20.3 --> 0:27:25.7
+and and i was like no we didn't you know we don't and then uh had some had somebody add a few test
+
+0:27:25.7 --> 0:27:29.6
+cases because we didn't have full coverage on that section and and uh the reason i think i
+
+0:27:29.6 --> 0:27:33.6
+mentioned this when i was speaking at riga and and he came back and i'm still on the flight and
+
+0:27:33.6 --> 0:27:37.4
+he says hey we have we have an issue and i'm like what you know we don't have that bug we get
+
+0:27:37.4 --> 0:27:40.6
+something else well it turned out it was just you just you know quickly put together these test
+
+0:27:40.6 --> 0:27:47.5
+cases and the test case was was incorrect but but yeah so um we didn't have a chance of having that
+
+0:27:47.5 --> 0:27:53.3
+problem because we didn't have the the same design that they have yeah it's an example that highlights
+
+0:27:53.3 --> 0:27:58.7
+maybe the the benefit of multiple implementations yeah i don't know i mean benefit benefit to whom
+
+0:27:58.7 --> 0:28:02.5
+right like the community it's the individual who's running the node i don't know i mean i just
+
+0:28:02.5 --> 0:28:04.2
+There are multiple implementations.
+
+0:28:04.4 --> 0:28:09.8
+They do tend to have positive and negative, you know, consequences,
+
+0:28:09.8 --> 0:28:16.1
+but they're inevitable, and with or without independent teams, right?
+
+0:28:16.1 --> 0:28:18.6
+Even with just one code base, it's inevitable.
+
+0:28:18.9 --> 0:28:22.4
+And, you know, just switching some feature, like the database implementation,
+
+0:28:22.5 --> 0:28:24.9
+caused a consensus bug, a significant one, right?
+
+0:28:24.9 --> 0:28:32.6
+um just having third having third-party dependencies like um open ssl caused a dependent
+
+0:28:32.6 --> 0:28:37.3
+caused a consensus bug without even changing your code base right so we worked very hard to remove
+
+0:28:37.3 --> 0:28:42.4
+as many external dependencies as we could including open ssl we had actually gotten rid of it before
+
+0:28:44.2 --> 0:28:52.3
+um become core did um using their own libsec libsec library which they didn't feel was ready yet
+
+0:28:54.0 --> 0:29:10.7
+But, yeah, so, you know, we take that engineering approach to try to simplify the code as much as we can, make it as readable as we can, expose the consensus rules in a very visible, rational way, and, you know, minimize dependencies, do all these things that make it easier to verify the code.
+
+0:29:10.8 --> 0:29:16.5
+And there's very few people that can actually go into the Satoshi client and actually look at the code and go, well, that's right or that's wrong, right?
+
+0:29:16.7 --> 0:29:17.9
+And testing's not enough.
+
+0:29:18.0 --> 0:29:19.4
+You know, it's insufficient.
+
+0:29:20.7 --> 0:29:22.0
+Yeah, I certainly can.
+
+0:29:22.6 --> 0:29:24.4
+read and understand what's going on there.
+
+0:29:24.6 --> 0:29:26.4
+I mean, I think the biggest argument would be
+
+0:29:26.4 --> 0:29:28.5
+that people should be running multiple
+
+0:29:28.5 --> 0:29:30.6
+nodes with multiple implementations, especially
+
+0:29:30.6 --> 0:29:32.5
+if you're like a large service, like if you're like
+
+0:29:32.5 --> 0:29:34.4
+a Coinbase or something like that. Would you
+
+0:29:34.4 --> 0:29:35.7
+not agree with that?
+
+0:29:36.8 --> 0:29:38.1
+Well, it wouldn't hurt, I guess.
+
+0:29:39.4 --> 0:29:40.5
+It's an additional
+
+0:29:40.5 --> 0:29:41.0
+cost.
+
+0:29:43.6 --> 0:29:44.5
+But, you know,
+
+0:29:44.5 --> 0:29:46.4
+most other nodes are just
+
+0:29:46.9 --> 0:29:48.5
+I mean, all nodes are difficult to
+
+0:29:48.5 --> 0:29:50.5
+run and maintain, especially if you're running a service over
+
+0:29:50.5 --> 0:29:52.1
+them. It's really not
+
+0:29:52.1 --> 0:29:59.9
+designed for that what would you say it's designed for desktop app yeah I'm
+
+0:29:59.9 --> 0:30:04.4
+tell it was designed right and you know it threw on this JSON RPC API which
+
+0:30:04.4 --> 0:30:06.9
+which is not designed for network use, right?
+
+0:30:07.1 --> 0:30:08.0
+It's not securable.
+
+0:30:09.1 --> 0:30:10.4
+It's not scalable.
+
+0:30:11.7 --> 0:30:14.1
+It's not very highly performant,
+
+0:30:14.1 --> 0:30:16.5
+but it's fine for wallet desktop use.
+
+0:30:16.6 --> 0:30:19.7
+So people tend to build infrastructure over that, companies,
+
+0:30:19.8 --> 0:30:23.0
+and they make big investments in building, for example,
+
+0:30:23.3 --> 0:30:25.2
+database applications that suck all the data,
+
+0:30:25.4 --> 0:30:26.2
+suck the chain out of there.
+
+0:30:26.2 --> 0:30:27.9
+They just use it as a way to get the chain, right,
+
+0:30:27.9 --> 0:30:28.8
+a node on the network.
+
+0:30:30.0 --> 0:30:33.3
+Pull it all into some other store and then query over that,
+
+0:30:33.3 --> 0:30:40.2
+you know um so you know if it was designed for that you would you wouldn't be doing that or
+
+0:30:40.2 --> 0:30:44.8
+miners you know build layers over it as well where they're really not doing anything unusual
+
+0:30:44.8 --> 0:30:50.9
+that they should need that complexity yeah no that's a good segue into a concept that i want
+
+0:30:50.9 --> 0:30:56.2
+to talk about after hearing and expand upon after hearing it uh you talked about on the crypto
+
+0:30:56.2 --> 0:31:01.2
+voices podcast this morning was the the idea of scaling versus on there this morning no i was
+
+0:31:01.2 --> 0:31:05.4
+listening to it this morning it was like a year and a half ago go check that out i'm more bug
+
+0:31:05.4 --> 0:31:11.0
+maddie uh maddie magingsis uh has the best voice uh in all of bitcoin and and does a hell of an
+
+0:31:11.0 --> 0:31:15.2
+interview and that was a good two-part series that uh eric did so i believe that came out
+
+0:31:15.2 --> 0:31:21.0
+january of last year but is the first time i heard this is this uh framing of scaling versus layering
+
+0:31:22.2 --> 0:31:27.3
+um and and understanding that bitcoin at the protocol layer doesn't scale and being okay with
+
+0:31:27.3 --> 0:31:32.4
+that yeah bitcoin is perfectly non-scalable right it doesn't matter how much heart i mean
+
+0:31:32.4 --> 0:31:36.7
+so from a product from a computer science standpoint or from an engineering standpoint
+
+0:31:36.7 --> 0:31:41.5
+i should say scalability is the idea that you you add more hardware you get a linear increase in
+
+0:31:41.5 --> 0:31:47.8
+throughput right you can't add any more hardware to bitcoin to get more transactions through if
+
+0:31:47.8 --> 0:31:51.2
+that's the aspect of scaling we're talking about right more transaction throughput
+
+0:31:52.3 --> 0:31:56.3
+There's a, you know, it's perfectly non-scalable.
+
+0:31:56.6 --> 0:32:03.8
+But, you know, there's no limit to what you can do in terms of layering, in terms of throughput.
+
+0:32:05.5 --> 0:32:10.1
+Well, yeah, I mean, I'll just say that there's, you know, that's fairly unlimited.
+
+0:32:10.2 --> 0:32:13.5
+There's no limit to the amount of money you can push through in a transaction.
+
+0:32:13.7 --> 0:32:14.4
+Put it that way.
+
+0:32:14.4 --> 0:32:22.1
+If you can get together, you know, the money and in few enough outputs, you can push through as much money as you want up to the, you know, the coin limit.
+
+0:32:22.3 --> 0:32:27.1
+So that's not really scalability either, right?
+
+0:32:27.2 --> 0:32:28.9
+It doesn't take any more hardware to do that.
+
+0:32:29.6 --> 0:32:32.2
+So you call that like infinitely scalable, right?
+
+0:32:32.3 --> 0:32:34.2
+There's no amount of hardware required.
+
+0:32:34.3 --> 0:32:35.2
+You can do as much as you want.
+
+0:32:36.4 --> 0:32:41.4
+So when we talk about scaling, it's an interesting question from an engineering standpoint.
+
+0:32:41.4 --> 0:32:43.0
+What are we really talking about?
+
+0:32:43.7 --> 0:32:49.4
+and those get into to me those are not engineering questions because the
+
+0:32:49.4 --> 0:32:52.8
+engineering is fairly straightforward right it's either perfectly non-scalable
+
+0:32:52.8 --> 0:32:58.7
+and transaction throughput is infinitely scalable and in monetary throughput when
+
+0:32:58.7 --> 0:33:02.8
+we talk about being able to run a node on a piece of hardware that those are
+
+0:33:02.8 --> 0:33:08.0
+scalability questions right like if you if you double the RAM if you double the
+
+0:33:08.0 --> 0:33:14.6
+number of cores that you have you know cpus that you have do you get a doubling improvement in
+
+0:33:14.6 --> 0:33:20.9
+terms of speed of validation or speed of query and that and lebitcoin is designed for that that
+
+0:33:20.9 --> 0:33:26.8
+was those are some of the decisions that amir made that that continue to be effective the query speed
+
+0:33:26.8 --> 0:33:32.4
+on lebitcoin is phenomenal constant time lookup data can be if you have enough memory the entire
+
+0:33:32.4 --> 0:33:39.2
+chain just sits in memory using up, you know, free memory with a memory map file. And the
+
+0:33:39.2 --> 0:33:44.3
+files are, you know, indexed in such a way that no matter what you're looking for, you're
+
+0:33:44.3 --> 0:33:51.0
+going to get a constant time response. Passed through a very low overhead networking interface,
+
+0:33:51.2 --> 0:33:58.8
+0MQ, much lower overhead than web-based interfaces, JSON, stuff like that. So the query performance
+
+0:33:58.8 --> 0:34:03.1
+is extraordinary and if you increase the memory you get an increase in performance you increase
+
+0:34:03.1 --> 0:34:07.3
+the number of threads you have available you get a linear increase in performance up to some limit
+
+0:34:07.3 --> 0:34:12.5
+which is always the case then something else becomes the bottleneck and you try to make that
+
+0:34:12.5 --> 0:34:19.2
+linear right right now it's my when i do it it's my network when i it can connect with bitcoin
+
+0:34:20.1 --> 0:34:25.5
+up to thousands of peers and you know download in parallel and store in parallel same time
+
+0:34:25.5 --> 0:34:31.4
+but then my router crashes because it's just a home router so the network becomes the limiting
+
+0:34:31.4 --> 0:34:35.4
+issue and your ability to do that kind of stuff so it's kind of so that's that's the difference
+
+0:34:35.4 --> 0:34:41.4
+between scalability and when we're talking about scalability from a conceptual standpoint we're
+
+0:34:41.4 --> 0:34:48.7
+not talking about those things right we're talking about ultimately how useful can the money be and
+
+0:34:48.7 --> 0:34:53.3
+those are economic questions and i find those very interesting as well seeing it's a combination of
+
+0:34:53.3 --> 0:34:57.9
+how useful can the money be for how many people or do you think it just needs to be useful for a
+
+0:34:57.9 --> 0:35:04.5
+small subset well the more people the money is useful for the more useful it is for any given
+
+0:35:04.5 --> 0:35:09.6
+person yeah right i mean the more people that accept the money the more useful the money is
+
+0:35:09.6 --> 0:35:17.5
+more value it has to you how do we get more people accepting this money how do we get that
+
+0:35:17.5 --> 0:35:24.9
+um well we get that because it's a uh the money has value to them right so more people accept it
+
+0:35:24.9 --> 0:35:31.1
+more valuable becomes to other people more people accept it so but the money has a cost of use and
+
+0:35:31.1 --> 0:35:37.5
+that is an offsetting factor i'm not just talking about fees those are potentially the most
+
+0:35:37.5 --> 0:35:46.2
+significant factor but um even now with essentially you know no no fee issue at all um because of low
+
+0:35:46.2 --> 0:35:52.8
+usage, you have other offsetting factors. It's complex to work with. So, you know, we work on
+
+0:35:52.8 --> 0:35:56.4
+making that easier for people, making it easier for people to build applications that make it
+
+0:35:56.4 --> 0:36:05.8
+easier for people, right? There's risk involved, right? You know, there's taxes, right? It's in the
+
+0:36:05.8 --> 0:36:11.6
+US, Bitcoin is treated as a commodity tax-wise. So when the dollar drops and you spend your
+
+0:36:11.6 --> 0:36:18.1
+Bitcoin you incur a tax right capital gains tax so that's I mean if the
+
+0:36:18.1 --> 0:36:23.0
+dollar is dropped because of monetary inflation then that's sign your itch
+
+0:36:23.0 --> 0:36:27.4
+transferred to Bitcoin not at the same rate but but a bit of in proportion
+
+0:36:27.4 --> 0:36:35.0
+right so if people want the advantages of Bitcoin they have to be willing to do
+
+0:36:35.0 --> 0:36:45.0
+it if it's not legal right um and uh so getting more people adopted when it's very easy to make
+
+0:36:45.0 --> 0:36:51.8
+it uh criminal to use is itself a challenge right yeah and that's my biggest worry for bitcoin in
+
+0:36:51.8 --> 0:36:57.3
+the long term is a combination of that and apathy people not caring and not being strong-willed
+
+0:36:57.3 --> 0:37:06.7
+enough to make illegal transactions that may not be unethical but are just defined as illegal by
+
+0:37:06.7 --> 0:37:14.0
+the state? Sure. You know, I use the term moral. It's not a religious concept. It's a philosophical
+
+0:37:14.0 --> 0:37:20.8
+concept. So dealing with economics, economics is kind of morally agnostic, right? It just
+
+0:37:20.8 --> 0:37:26.6
+doesn't, it just describes how things, at least we talk about rational economics, Austrian
+
+0:37:26.6 --> 0:37:32.5
+in economics um it's a system of proof based on some simple axioms um and it doesn't make a
+
+0:37:32.5 --> 0:37:37.1
+judgment about those things then you can add a judgment on in terms of what is moral and what
+
+0:37:37.1 --> 0:37:43.0
+is not and i i do that with a very simple uh principle the non-aggression principle um which
+
+0:37:43.0 --> 0:37:52.0
+defines you know what people want to do or what they're compelled to do um and so i i you know
+
+0:37:52.0 --> 0:37:56.9
+to me that that's the moral distinction if people want to go you know buy their illegal drugs with
+
+0:37:56.9 --> 0:38:02.5
+their with their bitcoin that's not not you know that's their choice um you're not stealing from
+
+0:38:02.5 --> 0:38:09.7
+anybody so uh but there's a limit to people's willingness and ability to do that but ultimately
+
+0:38:09.7 --> 0:38:17.2
+bitcoin security model doesn't provide any protection whatsoever against um the state
+
+0:38:17.2 --> 0:38:22.1
+right it's not it helps people high but it doesn't stop the state from passing
+
+0:38:22.1 --> 0:38:26.5
+a law right and people have come up with all kinds of ways to try to rationalize
+
+0:38:26.5 --> 0:38:35.5
+that especially people invested in white market Bitcoin industry and you have to
+
+0:38:35.5 --> 0:38:38.9
+understand that that the Bitcoin security model is entirely designed
+
+0:38:38.9 --> 0:38:45.3
+around people being able to operate anonymously so that they can hide from
+
+0:38:45.3 --> 0:38:53.3
+people trying to enforce law this law is trivially easy to create um and even if it's not that does
+
+0:38:53.3 --> 0:38:59.4
+it's irrelevant right it's if we wanted a money that was always lawful we would just use the
+
+0:38:59.4 --> 0:39:04.3
+dollar right because that is the that is the money that has the set of laws applied to it that people
+
+0:39:04.3 --> 0:39:10.4
+have seemed to have accepted um politically so and i you know and i'm and i'm referring to pretty
+
+0:39:10.4 --> 0:39:16.0
+much every other money around the world state money so you know in order to get the advantages
+
+0:39:16.0 --> 0:39:21.8
+out of it that the security model provides you have to be willing and able to use it when you
+
+0:39:21.8 --> 0:39:25.9
+want to even if it's not allowed permissionless right that's the whole point of permissionless
+
+0:39:28.4 --> 0:39:34.8
+so you can have escape advocate for large-scale white market adoption but in the end that's kind
+
+0:39:34.8 --> 0:39:41.6
+of counterproductive because what does it do it just creates a big target you know what do you
+
+0:39:41.6 --> 0:39:46.2
+mean by large-scale white market adoption well what i just draw this i just use the term white
+
+0:39:46.2 --> 0:39:52.2
+market black market to draw the line between um what is allowed you know and what is not allowed
+
+0:39:52.2 --> 0:39:59.9
+by some states always relative to some authority right so um if if you use the u.s as the canonical
+
+0:39:59.9 --> 0:40:04.0
+example of the authority and it's certainly not the only one that gets benefit from making its
+
+0:40:04.0 --> 0:40:08.3
+own money. But if you use that as an example, well, if the U.S. just passed a law, it says,
+
+0:40:08.4 --> 0:40:13.9
+you know, accepting Bitcoin is money laundering, including mining, which is accepting Bitcoin,
+
+0:40:14.1 --> 0:40:22.4
+right? Then Bitcoin itself, right? The doing of it, accepting it is unlawful. And so it's
+
+0:40:22.4 --> 0:40:27.6
+black market activity. Now, you might be able to do it under certain conditions, right? You get,
+
+0:40:27.7 --> 0:40:31.4
+you know, you accept a little rule change that allows a state to create units of its own money.
+
+0:40:31.4 --> 0:40:37.1
+now it has monetary policy, you accept a restriction on what can be mined,
+
+0:40:37.5 --> 0:40:39.9
+only approved transactions, now you have censorship.
+
+0:40:40.1 --> 0:40:42.4
+And with those two changes, it's perfectly good state money.
+
+0:40:43.5 --> 0:40:45.7
+And I call that FedCoin, right?
+
+0:40:45.8 --> 0:40:48.3
+So if you're willing to accept FedCoin, you can remain in the white market,
+
+0:40:48.3 --> 0:40:49.6
+but otherwise you're a money launderer.
+
+0:40:49.7 --> 0:40:51.7
+And that's very easy to envision, right?
+
+0:40:51.8 --> 0:40:55.5
+You can't predict it will happen, but either we stay in this honeymoon phase
+
+0:40:56.1 --> 0:40:58.5
+or we don't, and that's likely what happens.
+
+0:40:59.4 --> 0:41:01.5
+And that likely won't work.
+
+0:41:01.8 --> 0:41:03.5
+I mean, people still keep doing it, some people.
+
+0:41:03.7 --> 0:41:07.5
+And so now you get into enforcement, which is the next logical phase.
+
+0:41:07.5 --> 0:41:09.7
+If it's important enough, it'll start enforcing.
+
+0:41:10.5 --> 0:41:14.0
+Bitcoin has this inherent weakness that no other thing has,
+
+0:41:14.1 --> 0:41:18.1
+that it can be, compliance can be enforced from one point on the earth,
+
+0:41:18.2 --> 0:41:22.2
+most effectively, right, through mining majority.
+
+0:41:23.8 --> 0:41:26.1
+So Bitcoin has unique advantages.
+
+0:41:26.1 --> 0:41:27.2
+It has unique disadvantages.
+
+0:41:27.2 --> 0:41:34.4
+And it's the only thing in the world that when you transfer it to somebody else, you pay a fee.
+
+0:41:34.5 --> 0:41:38.8
+That's a function not of what you're transferring, but how many other people are doing the same thing.
+
+0:41:39.7 --> 0:41:40.6
+That's very unique.
+
+0:41:41.0 --> 0:41:49.4
+And it's also very unique in the fact that it can be controlled from one point of the earth with sufficient capital.
+
+0:41:50.1 --> 0:41:57.9
+and the way that we would beat the state in this scenario would be to to pay higher fees to
+
+0:41:58.4 --> 0:42:03.3
+yeah somebody has to somebody has to pay for higher hash power to overcome the censor right
+
+0:42:03.3 --> 0:42:09.5
+and the only way that that happens uh in an economical rash economically rational ways the
+
+0:42:09.5 --> 0:42:14.3
+people who are trying to transact who have value in getting those transactions through pay more to
+
+0:42:14.3 --> 0:42:19.8
+get them through um you know uh economically irrational would be the idea that people just
+
+0:42:19.8 --> 0:42:23.6
+donate their money to this you know donate more tax right you're already paying the tax for the
+
+0:42:23.6 --> 0:42:29.7
+hash power uh that's offsetting the the higher fees but now you donate more tax to to pay for
+
+0:42:29.7 --> 0:42:34.0
+other people to transact you know possible certainly would happen to some extent but it's
+
+0:42:34.0 --> 0:42:38.9
+not economically rational therefore not provable so i i think really the only way and the reason
+
+0:42:38.9 --> 0:42:44.1
+bitcoin has a censorship resistance property is because when fees don't when transactions don't
+
+0:42:44.1 --> 0:42:47.9
+it confirmed people raise their fees and as they raise their fees it incensed more hash power people
+
+0:42:47.9 --> 0:42:55.0
+to accept them unlawfully and potentially preventing or overcoming a um a sensor with
+
+0:42:55.0 --> 0:43:03.7
+hash power are you optimistic about uh your fellow humans uh having the will to to transact
+
+0:43:06.5 --> 0:43:14.8
+illegally yeah but but certainly or I wouldn't work on it and but it's not
+
+0:43:14.8 --> 0:43:18.6
+knowable right it's it's it's an assumption we make right like it's it's
+
+0:43:18.6 --> 0:43:23.4
+the axiom that I add to the to the to the axiomatic system that I call
+
+0:43:23.4 --> 0:43:29.8
+crypto economics right it's it's you know Bitcoin which I which I consider
+
+0:43:29.8 --> 0:43:32.8
+anything that conforms to the security model that Satoshi laid out which is
+
+0:43:32.8 --> 0:43:38.7
+basically three principles which i call crypto dynamic principles the forces that make the
+
+0:43:38.7 --> 0:43:47.5
+crypto you know work anything that conforms to those i consider bitcoin and um there's an
+
+0:43:47.5 --> 0:43:54.5
+these are based these principles are based on math probability theory which is not math um
+
+0:43:54.5 --> 0:43:59.4
+and economic theory rational economic theory and those are all axiomatic systems right there's
+
+0:43:59.4 --> 0:44:02.9
+some assumptions they're very simple if you accept those assumptions you can make you can prove
+
+0:44:02.9 --> 0:44:09.5
+things even mathematics but bitcoin has one additional assumption which is that that's
+
+0:44:09.5 --> 0:44:15.1
+possible right it's possible for people to to continue to use it in the face of you know the
+
+0:44:15.1 --> 0:44:20.2
+state but it's not provable because value is subjective we don't know how much value people
+
+0:44:20.2 --> 0:44:26.4
+will place in their getting their transactions confirmed or how much value the state will place
+
+0:44:26.4 --> 0:44:31.4
+in preventing it, or how much people will resist the taxation required to do it.
+
+0:44:32.1 --> 0:44:36.7
+But it's not as much, it's not as expensive as people assume, right?
+
+0:44:36.8 --> 0:44:38.9
+It's not the total amount of hash power.
+
+0:44:39.3 --> 0:44:40.3
+Mining's profitable.
+
+0:44:40.8 --> 0:44:42.7
+Being a majority miner is even more profitable.
+
+0:44:42.8 --> 0:44:47.5
+It's the most profitable way to mine because of the benefit, the advantages.
+
+0:44:47.9 --> 0:44:49.9
+There's two advantages to being a majority miner.
+
+0:44:50.1 --> 0:44:54.1
+You have lowest variance, and you have lowest latency.
+
+0:44:55.1 --> 0:45:01.3
+so you you could be a majority hash power miner at something less certainly than majority hash rate
+
+0:45:02.6 --> 0:45:03.1
+um
+
+0:45:03.3 --> 0:45:05.2
+And so, and it's happened, right?
+
+0:45:05.2 --> 0:45:07.5
+People can get to that level and be perfectly profitable.
+
+0:45:07.5 --> 0:45:09.2
+So that's not a cost, right?
+
+0:45:09.5 --> 0:45:12.0
+It's an investment that returns.
+
+0:45:12.6 --> 0:45:19.8
+It's the cost comes when that 51% miner starts censoring.
+
+0:45:20.0 --> 0:45:21.6
+Up until that point, nobody cares, right?
+
+0:45:22.2 --> 0:45:23.7
+It's fine, right?
+
+0:45:23.9 --> 0:45:28.3
+But when it starts censoring, now transactions aren't getting through and the fees have to rise.
+
+0:45:28.3 --> 0:45:38.5
+So the difference between the kind of market transaction fee that's being accepted and the ones that aren't being accepted, they call that the fee premium, that difference is what is securing the money.
+
+0:45:38.7 --> 0:45:41.0
+It's preventing the sensor, right, or not.
+
+0:45:41.5 --> 0:45:49.4
+And that's much smaller than the cost of total hash rate consumption in energy and stuff.
+
+0:45:49.4 --> 0:45:59.4
+It's very, you know, could be so trivial that it can't, people aren't willing, people may not be willing to pay enough, right, to overcome the censor.
+
+0:45:59.5 --> 0:46:02.6
+It's hard to say, but we assume it's possible.
+
+0:46:04.3 --> 0:46:16.7
+Yeah, it's, as a cheerleader here, and somebody who likes to talk optimistically about the future of Bitcoin, it's always sobering to put these scenarios into perspective.
+
+0:46:16.7 --> 0:46:23.7
+And I think that's what I love most about the Bitcoin Wiki is your section on crypto economics.
+
+0:46:23.8 --> 0:46:32.0
+I feel like you're trying to educate people about, again, to think about Bitcoin rationally and understand its limitations very, very clearly.
+
+0:46:32.7 --> 0:46:33.8
+Yeah, it's become that.
+
+0:46:34.0 --> 0:46:45.5
+It started out as a way just for me to put my thoughts down on paper so they would stop floating around in my head and then or to just stop repeatedly responding in the same to the same questions, you know, Twitter speed.
+
+0:46:45.5 --> 0:46:51.2
+so um but it you know just a couple topics originally and just grew i think i did 93 yesterday
+
+0:46:52.0 --> 0:46:57.2
+93 rats but again it's just stuff floating around my head and i can't describe it very
+
+0:46:57.2 --> 0:47:00.7
+well until i write it and then i write it and i find maybe sometimes i find things that aren't
+
+0:47:00.7 --> 0:47:05.7
+quite right or somebody points out something that's not quite right i've had uh james chang
+
+0:47:05.7 --> 0:47:12.2
+who you had on here recently um um was reviewing my crypto economics wiki and found uh two errors
+
+0:47:12.2 --> 0:47:19.8
+you know real errors and uh and i the the consequence was unchanged change but the argument
+
+0:47:19.8 --> 0:47:25.6
+was was not correct and it led to much better argument and uh clarifications and uh you know
+
+0:47:25.6 --> 0:47:31.0
+we had a good talk about that yesterday so it helps getting it out there too to get peer review
+
+0:47:31.0 --> 0:47:38.4
+um but but now it's become like it is interesting to educate people on things um because they want
+
+0:47:38.4 --> 0:47:45.3
+to know and there's just not a lot of um more objective more rational analysis of these things
+
+0:47:45.3 --> 0:47:50.8
+out there yeah and i think i forget which podcast it was i listened to this morning but you were um
+
+0:47:52.1 --> 0:47:59.3
+well what exactly were you saying that uh shit i lost my train of thought here that um
+
+0:48:01.0 --> 0:48:04.3
+we're talking about getting information out there for people yeah getting it out there for people
+
+0:48:04.3 --> 0:48:12.6
+but uh i forget exactly but that's one thing and just forgot that train of thought onto the next
+
+0:48:12.6 --> 0:48:16.2
+one educating people i think that's important and that's what that's what you're saying like
+
+0:48:16.2 --> 0:48:24.7
+people don't care uh you said at the beginning of this conversation like if why why hasn't the
+
+0:48:24.7 --> 0:48:29.6
+world coalesced on a free money uh that they exist like gold exists silver exists like if
+
+0:48:29.6 --> 0:48:36.4
+they really cared about it why haven't we call less on a on a free free market money right now
+
+0:48:36.4 --> 0:48:40.6
+why aren't we call less around a free market money and i think it's partly because of a lack
+
+0:48:40.6 --> 0:48:45.0
+of education people really don't understand what money is and that's why i think your crypto
+
+0:48:45.0 --> 0:48:55.3
+economics page yeah it's it's a hard topic i mean money is economics is one thing money is like all
+
+0:48:55.3 --> 0:49:01.0
+of that and more you know and um in one in some sense it's very simple in other other ways it's
+
+0:49:01.0 --> 0:49:07.1
+very complex and you know it's it took me a long time to get to the point where i felt like i i
+
+0:49:07.1 --> 0:49:13.4
+really understood it and now i've gotten to the point where i think i find i tend to say tend i
+
+0:49:13.4 --> 0:49:20.9
+found errors in what people consider settled austrian economics and i you know there's there's
+
+0:49:21.8 --> 0:49:30.3
+it's a hard topic and um what are some examples of these areas well uh the simplest one and and
+
+0:49:30.3 --> 0:49:37.1
+it's um it's um easier to explain so i'll use a simpler one before at first and it's not quite
+
+0:49:37.1 --> 0:49:42.4
+as important but the mysis is regression theorem right so i look at regression theorem and i'm
+
+0:49:42.4 --> 0:49:47.8
+like well it just doesn't really make sense to me on its face if you look at the austrian his
+
+0:49:47.8 --> 0:49:52.0
+oxygen economics is based on rationality, right? It's an axiomatic system. He's very clear about
+
+0:49:52.0 --> 0:49:56.2
+that. It's not based on observation. And it accepts the idea that value is subjective,
+
+0:49:56.9 --> 0:50:01.9
+which is not an axiom. It's an exclusion of everything that we can't know, right? So you
+
+0:50:03.3 --> 0:50:08.3
+have the axiom of human action, and you have the axiom of time preference, and then you have this
+
+0:50:08.3 --> 0:50:17.8
+exclusion of objective value um and and so from that we should be able to derive this regression
+
+0:50:17.8 --> 0:50:23.3
+theorem and it was an attempt to settle the you know the circularity problem and where does the
+
+0:50:23.3 --> 0:50:27.9
+value of money come from and it tended to be circular and Mises said well no it's because
+
+0:50:28.7 --> 0:50:34.3
+you know we value money today because what we were able to obtain yesterday we remember there's
+
+0:50:34.3 --> 0:50:40.4
+Even though value is subjective, there's just some aspect of it that's objectively from previous use, right?
+
+0:50:41.0 --> 0:50:44.2
+So if you can accept that, which is not really provable, right?
+
+0:50:44.5 --> 0:50:46.8
+It's a contradiction of the subjective theory of value.
+
+0:50:47.4 --> 0:50:50.4
+Then regress back, and you see this infinite regression, right?
+
+0:50:50.4 --> 0:50:51.3
+Yesterday, the day before.
+
+0:50:51.4 --> 0:50:55.2
+And you get to the point where the money was used in barter.
+
+0:50:56.3 --> 0:50:58.3
+And, well, why did it have barter value?
+
+0:50:58.9 --> 0:51:01.9
+So you keep regressing back to the point where it had use value.
+
+0:51:02.6 --> 0:51:04.0
+And he's very explicit.
+
+0:51:04.0 --> 0:51:09.9
+he says industrial use value right this was a commodity that people held and they used in
+
+0:51:09.9 --> 0:51:13.4
+production and they made these things and they and then they you know then it progressed to
+
+0:51:13.4 --> 0:51:18.1
+barter and then it progressed to money and he's he's really in in a in a lot of passages he's
+
+0:51:18.1 --> 0:51:24.7
+really just trying to find ways to condemn state money right which may have evolved from that but
+
+0:51:24.7 --> 0:51:29.3
+had no use has no use value which is what a fiat is which by the way bitcoin has no use value so
+
+0:51:29.3 --> 0:51:34.8
+it's also fiat um that's literally what it means right it's just it doesn't have any use aside from
+
+0:51:34.8 --> 0:51:39.6
+money not any material use right so he's trying to he's trying to regress back and then has to
+
+0:51:39.6 --> 0:51:45.9
+terminate this regression right at use value but that's irrational right how did it get use value
+
+0:51:46.8 --> 0:51:52.4
+how did that come about somebody had to at some point look at this thing and go i think i can use
+
+0:51:52.4 --> 0:51:56.4
+that for something it was entirely subjective right like it could no way to remember it from
+
+0:51:56.4 --> 0:52:03.1
+the day before so the original use of the thing that he's regressed back to was entirely subjective
+
+0:52:03.1 --> 0:52:09.2
+which implies right a contradiction saying that it can't be money unless it evolved from objective
+
+0:52:09.2 --> 0:52:16.9
+use right but obviously it can it had to evolve from subjective use originally and therefore
+
+0:52:16.9 --> 0:52:22.7
+anything could be money right and so basically the the theorem doesn't make any sense anything
+
+0:52:22.7 --> 0:52:26.6
+can be money so i mean satoshi decided he wanted to make a money made a money and on day one it
+
+0:52:26.6 --> 0:52:31.0
+was a money right he was very clear about that but you know so there's really no reason for this
+
+0:52:31.0 --> 0:52:37.6
+regression theorem except to try to condemn state money but that you you can condemn that rationally
+
+0:52:37.6 --> 0:52:45.3
+in a number of ways that don't have this logical error right yeah but there's i agree completely
+
+0:52:45.3 --> 0:52:50.1
+but then the concept that we've been talking a lot more recently last few months uh with some
+
+0:52:50.1 --> 0:52:56.2
+guess is the intersubjectivity of money so like some monetary goods have have better uh
+
+0:52:56.2 --> 0:53:01.4
+characteristics of fulfilling the the use of a monetary good certain certain commodities have
+
+0:53:01.4 --> 0:53:06.8
+better monetary use than others right you know there's a long list of or a short list i guess of
+
+0:53:06.8 --> 0:53:12.2
+useful properties of money um you know paper money has useful properties that that commodity
+
+0:53:12.2 --> 0:53:16.8
+monies don't for example it doesn't decay right you just replace it with a new one and you know
+
+0:53:16.8 --> 0:53:20.6
+so you don't have the coin clipping problem you know other things like that it's funny people
+
+0:53:20.6 --> 0:53:24.9
+people tend to say that dollars are more portable than gold which i think is kind of funny because
+
+0:53:24.9 --> 0:53:30.2
+if you try to move a billion dollars in gold versus a billion dollars in hundred dollar bills
+
+0:53:30.2 --> 0:53:36.6
+the biggest bill you look at the volume and the weight it's not even close right you got pallets
+
+0:53:36.6 --> 0:53:41.1
+of these these hundred dollar bills right um that weigh much more than the gold so i always find
+
+0:53:41.1 --> 0:53:45.9
+that curious this is why people say it's more portable um you think they're arguing from like a
+
+0:53:45.9 --> 0:53:53.6
+more portable via the wiring system that exists or the wiring well wiring money well that's not
+
+0:53:53.6 --> 0:53:58.8
+money that's credit yeah so you know uh we're just talking about settlement right you move
+
+0:53:58.8 --> 0:54:02.9
+money around between banks internationally it's actually physically moved right dollars
+
+0:54:02.9 --> 0:54:11.3
+do actually you know provide the money for the existing financial system and um anyway it's just
+
+0:54:11.3 --> 0:54:16.2
+It's an interesting observation, I guess, about portability.
+
+0:54:16.7 --> 0:54:18.3
+You said Bitcoin has no use value,
+
+0:54:18.3 --> 0:54:22.4
+but what about the ability to pay fees to get transactions, sir?
+
+0:54:22.5 --> 0:54:22.7
+Is that?
+
+0:54:23.7 --> 0:54:26.8
+Well, that's the use of the money, right?
+
+0:54:27.0 --> 0:54:28.1
+But the money has...
+
+0:54:28.1 --> 0:54:30.9
+So Bitcoin does have marginal use value.
+
+0:54:31.0 --> 0:54:32.1
+I mean, depending on...
+
+0:54:32.1 --> 0:54:33.2
+Some people might think it's really important,
+
+0:54:33.2 --> 0:54:34.8
+but you can use it for time stamping, right?
+
+0:54:35.0 --> 0:54:36.7
+Paper money has marginal use value.
+
+0:54:36.8 --> 0:54:37.9
+You can burn it for energy.
+
+0:54:38.5 --> 0:54:39.7
+So it's not...
+
+0:54:39.7 --> 0:54:40.8
+There's never an absolute...
+
+0:54:40.8 --> 0:54:42.2
+These are conceptual distinctions, right?
+
+0:54:42.5 --> 0:54:46.1
+So generally you consider gold not a fiat
+
+0:54:46.1 --> 0:54:49.4
+because it has use value that's more significant, right?
+
+0:54:49.5 --> 0:54:51.6
+It can be used for all kinds of interesting things.
+
+0:54:53.2 --> 0:54:55.7
+Whereas fiat, you know, people don't generally burn it
+
+0:54:55.7 --> 0:54:56.9
+for heat, but they might if they had to.
+
+0:54:57.1 --> 0:54:59.0
+Sometimes they roll it up and use it for a straw.
+
+0:54:59.3 --> 0:55:02.4
+You know, there are definitely uses
+
+0:55:02.4 --> 0:55:04.2
+and Bitcoin does have some of that as well.
+
+0:55:04.3 --> 0:55:08.8
+But we consider those to be fairly marginal.
+
+0:55:08.8 --> 0:55:33.8
+And so primarily dollars are fiat. They have no, you know, important use value. And Bitcoin is the same thing. The difference between Bitcoin. So before Bitcoin, there was no other fiat than state money. So people get in the habit of referring to, you know, an unbacked piece of paper as fiat. And then they're hesitant to apply that same term to Bitcoin because it's different. But it is different. It's not monopoly money, right?
+
+0:55:33.8 --> 0:55:39.8
+Monopoly meaning the production of it is not controlled by any counterfeiting laws.
+
+0:55:40.1 --> 0:55:40.7
+Monopoly production.
+
+0:55:41.0 --> 0:55:43.4
+So when you have monopoly production, you can charge any price you want
+
+0:55:43.4 --> 0:55:45.3
+or any price that the market will bear.
+
+0:55:45.6 --> 0:55:48.8
+So you can obtain a price premium, which is what signage is.
+
+0:55:49.5 --> 0:55:54.3
+Bitcoin doesn't have, unless it's under a successful censorship attack,
+
+0:55:54.9 --> 0:55:56.3
+it doesn't have monopoly production.
+
+0:55:56.5 --> 0:56:01.6
+Therefore, the cost of producing it equals the value to the miner of what they obtain.
+
+0:56:01.6 --> 0:56:07.4
+the dollar costs about 5.5 cents for one for a one dollar bill the treasury charges the fed
+
+0:56:07.4 --> 0:56:13.5
+that amount the difference right that's signage um and that's only possible because nobody else
+
+0:56:13.5 --> 0:56:18.6
+can make them right if everybody could make dollars that that would the price of the dollar
+
+0:56:18.6 --> 0:56:23.5
+the purchasing power of the dollar could come down to about 5.5 cents or less right um but the
+
+0:56:23.5 --> 0:56:26.9
+problem is now portability you'd have to carry around way too many of them and it wouldn't be
+
+0:56:26.9 --> 0:56:31.2
+very useful but it would be then a perfectly it would be a commodity money at that point
+
+0:56:31.8 --> 0:56:32.0
+Right.
+
+0:56:32.9 --> 0:56:38.9
+I'm still, because I've been following your writing around Bitcoin as fiat, too.
+
+0:56:39.2 --> 0:56:40.9
+So what is your definition of fiat?
+
+0:56:41.0 --> 0:56:42.5
+Is it something that's decreed?
+
+0:56:42.7 --> 0:56:42.9
+No.
+
+0:56:43.1 --> 0:56:47.9
+So this is something I actually had to look up and study for a bit because that's what I assumed, right?
+
+0:56:48.1 --> 0:56:48.9
+A while back.
+
+0:56:49.0 --> 0:56:50.8
+It's like the value is decreed.
+
+0:56:51.1 --> 0:56:54.5
+That's not what declared by fiat actually meant.
+
+0:56:54.9 --> 0:56:57.5
+It meant it was declared as a money.
+
+0:56:57.7 --> 0:56:59.7
+The value is driven by the market.
+
+0:57:01.5 --> 0:57:07.1
+And so what fiat, so there was, because there was no Bitcoin, there was no alternative,
+
+0:57:07.3 --> 0:57:13.2
+they tended to go hand in hand, the ability to declare any value.
+
+0:57:13.3 --> 0:57:14.3
+It's not declaring, right?
+
+0:57:14.3 --> 0:57:19.0
+You're just restricting supply so that you can raise the price through monopoly.
+
+0:57:20.1 --> 0:57:24.6
+So that's the effect of fiat money when it's controlled by the state, which was the only
+
+0:57:24.6 --> 0:57:27.1
+way to have a fiat money before Bitcoin.
+
+0:57:27.3 --> 0:57:28.5
+So that went hand in hand.
+
+0:57:28.6 --> 0:57:30.9
+But fiat actually meant declared to be a money.
+
+0:57:31.2 --> 0:57:32.6
+It did evolve as a money.
+
+0:57:33.0 --> 0:57:35.3
+Somebody had to declare it and control it for it to work.
+
+0:57:36.2 --> 0:57:39.1
+But what it really means is it has no use value.
+
+0:57:40.0 --> 0:57:42.3
+That's the economic definition of fiat.
+
+0:57:42.9 --> 0:57:47.3
+And when you look at Bitcoin, to the same type of degree, it has no use value.
+
+0:57:47.5 --> 0:57:48.4
+It's a money.
+
+0:57:48.6 --> 0:57:54.0
+And the difference, again, is that its production is not monopolized.
+
+0:57:54.1 --> 0:57:55.8
+Anybody can go out and mine it.
+
+0:57:55.8 --> 0:58:05.6
+And so, therefore, you have competition for mining, which basically brings profit of mining down to the cost of capital or return on mining to the cost of capital.
+
+0:58:06.1 --> 0:58:19.0
+So, there's nothing wrong with that, you know, and I tend not to emphasize it because people weird out on, you know, but you get interesting consequences from using the right concepts in the right terms, right?
+
+0:58:19.0 --> 0:58:25.3
+So, I wrote a money taxonomy topic, you know, commodity money, fiat, et cetera.
+
+0:58:25.3 --> 0:58:30.5
+But you have to draw a distinction between Bitcoin and state money if they're both fiat.
+
+0:58:30.6 --> 0:58:33.3
+And that distinction is simply monopoly, monopoly on the production.
+
+0:58:34.2 --> 0:58:40.2
+And then you can, you know, over time come to other conclusions like, well, is monopoly production of Bitcoin possible?
+
+0:58:40.3 --> 0:58:42.7
+And this is actually a topic that I wrote up yesterday.
+
+0:58:44.9 --> 0:58:52.3
+You probably heard Nick Szabo's term, unforgeable cost.
+
+0:58:53.0 --> 0:58:53.5
+Costliness.
+
+0:58:53.9 --> 0:58:54.6
+Costliness, yeah.
+
+0:58:54.6 --> 0:58:56.7
+I call it proof of cost, right?
+
+0:58:56.8 --> 0:59:01.1
+Unforgeable means it's provable, and costliness is cost.
+
+0:59:01.2 --> 0:59:02.2
+So you have proof of cost, right?
+
+0:59:02.2 --> 0:59:06.4
+The Bitcoin is a proof that the cost was market-driven, right?
+
+0:59:06.5 --> 0:59:11.3
+But that's only if it's not under a monopoly control, right?
+
+0:59:11.3 --> 0:59:16.0
+Once it's under monopoly control, you could charge as much in fees as you want
+
+0:59:16.0 --> 0:59:18.6
+and not put them on chain even, right?
+
+0:59:18.7 --> 0:59:20.0
+They can be completely invisible,
+
+0:59:21.1 --> 0:59:26.9
+and therefore extract a premium from producing the money or the transactions or the blocks, right?
+
+0:59:27.0 --> 0:59:30.7
+And so you could achieve the same result, sign your rich, through the money.
+
+0:59:32.4 --> 0:59:34.3
+So what's the proof telling you?
+
+0:59:34.8 --> 0:59:36.0
+It's not telling you that, right?
+
+0:59:36.1 --> 0:59:38.7
+There's no proof of the cost of producing Bitcoin.
+
+0:59:38.7 --> 0:59:40.0
+There's only proof of work.
+
+0:59:40.0 --> 0:59:41.4
+That's not even proof of energy.
+
+0:59:41.9 --> 0:59:43.4
+Energy costs vary, right?
+
+0:59:43.6 --> 0:59:49.1
+Or the amount of energy efficiency to produce the computations necessary to prove the work
+
+0:59:49.1 --> 0:59:55.8
+vary somewhat so you really Satoshi you know use the right term right we're it's
+
+0:59:55.8 --> 0:59:59.6
+just proving that probabilistically these number of computations were
+
+0:59:59.6 --> 1:00:03.8
+performed it's not proof of cost so
+
+1:00:03.8 --> 1:00:20.5
+So, anyway, it was important to point that out, but what that led to, and this, again, goes back to the proper understanding of the difference between monopoly money and market money, fiat versus Bitcoin, is in the monopoly.
+
+1:00:21.1 --> 1:00:26.1
+And then you look at it closely and you realize, well, what if Bitcoin could be monopolized?
+
+1:00:26.2 --> 1:00:29.0
+And then that's what led me to the conclusion that, yeah, it could be.
+
+1:00:29.0 --> 1:00:34.0
+Just, you know, so if the fees are on chain, right, any miner can go out and capture those fees.
+
+1:00:34.2 --> 1:00:37.1
+And everybody assumes that all the money that a miner is making is on chain.
+
+1:00:37.2 --> 1:00:38.7
+But there's absolutely no reason it has to be.
+
+1:00:39.1 --> 1:00:40.0
+What do you mean by that?
+
+1:00:43.2 --> 1:00:50.2
+So when people pay fees in transactions to miners, that achieves anonymity, right?
+
+1:00:50.4 --> 1:00:54.0
+Any miner can grab the fees without knowing who the transactor is.
+
+1:00:54.1 --> 1:00:55.1
+But it's not necessary.
+
+1:00:55.3 --> 1:00:57.1
+It's just beneficial, right?
+
+1:00:57.1 --> 1:01:00.0
+So, and we know miners do this, right?
+
+1:01:00.1 --> 1:01:01.7
+They make arrangements with...
+
+1:01:01.7 --> 1:01:03.7
+We saw it publicly during the fee crisis.
+
+1:01:03.9 --> 1:01:07.0
+They were accepting credit card payments to boost fees and stuff like that.
+
+1:01:07.0 --> 1:01:07.4
+Absolutely.
+
+1:01:07.5 --> 1:01:07.7
+Really?
+
+1:01:08.4 --> 1:01:08.6
+Yeah.
+
+1:01:08.7 --> 1:01:12.3
+So these, but you have to understand that's what I call side fees.
+
+1:01:12.4 --> 1:01:15.2
+That doesn't have any impact on actual people using the money.
+
+1:01:15.2 --> 1:01:17.2
+It doesn't change the amount of money the miner makes.
+
+1:01:18.0 --> 1:01:20.4
+A miner can put, if a miner mines his own transaction,
+
+1:01:20.4 --> 1:01:23.2
+he can put any fee in the block that he wants for that transaction.
+
+1:01:23.4 --> 1:01:24.9
+It has no impact on his return.
+
+1:01:25.4 --> 1:01:28.7
+Put a huge fee, just capture it back, right?
+
+1:01:28.8 --> 1:01:31.5
+Put zero fee, get it on the side, makes no difference.
+
+1:01:31.8 --> 1:01:35.5
+You're still using the same amount of energy and netting the same amount of money, right?
+
+1:01:35.7 --> 1:01:41.7
+So the fees tend to be useful and interesting, but they're not proof of the amount of money that the miner's making.
+
+1:01:42.9 --> 1:01:46.3
+So we get to that situation where fees start to matter and people start doing these things.
+
+1:01:46.4 --> 1:01:49.6
+Well, that actually, you know, I actually wrote about that a while ago.
+
+1:01:49.7 --> 1:01:51.5
+I mean, coming up with fee arrangements.
+
+1:01:51.5 --> 1:01:53.6
+Let's say you're Coinbase or somebody, right?
+
+1:01:53.6 --> 1:01:54.9
+You make a fee arrangement with some miner.
+
+1:01:55.4 --> 1:01:59.0
+We're actually raising the cost of getting your transactions mined
+
+1:02:00.4 --> 1:02:03.0
+because, you know, you're directing them towards this one miner.
+
+1:02:03.2 --> 1:02:05.2
+So they're taking longer to get confirmed, right?
+
+1:02:07.0 --> 1:02:08.7
+I actually don't remember all the details,
+
+1:02:08.8 --> 1:02:12.1
+but there's several things that add to your cost, right?
+
+1:02:12.1 --> 1:02:15.5
+You're better off just letting the market handle the transactions
+
+1:02:15.5 --> 1:02:16.4
+and pay the market fee
+
+1:02:16.4 --> 1:02:18.3
+because you're going to pay at least the market fee anyway.
+
+1:02:18.6 --> 1:02:20.6
+Either that or the miner's donating to you
+
+1:02:20.6 --> 1:02:22.1
+or you're donating to the miner, right?
+
+1:02:22.1 --> 1:02:23.0
+So you have this inefficiency.
+
+1:02:23.9 --> 1:02:25.5
+But it's hard to know what the market fee is
+
+1:02:25.5 --> 1:02:27.0
+if it's not on the chain, right?
+
+1:02:27.2 --> 1:02:29.7
+So you just keep raising your fee until somebody takes it.
+
+1:02:29.9 --> 1:02:32.0
+But that's how business works, right?
+
+1:02:32.0 --> 1:02:34.3
+You walk into a store and you want to buy something
+
+1:02:34.3 --> 1:02:36.7
+and a lot of parts, well, you just make an offer
+
+1:02:36.7 --> 1:02:39.2
+until both parties agree and then you settle.
+
+1:02:41.0 --> 1:02:44.4
+So without the fee being, without the true fee,
+
+1:02:44.7 --> 1:02:47.1
+the true reward to the miner being fully reflected
+
+1:02:47.1 --> 1:02:49.0
+in the chain, how do you know
+
+1:02:49.0 --> 1:02:55.2
+how much it's actually costing to produce the block you don't and you know
+
+1:02:55.2 --> 1:02:59.2
+you could certainly see a system where you have this kind of sensor demanding
+
+1:02:59.2 --> 1:03:04.4
+people get authorization to confirm right and that authorization comes to the fee
+
+1:03:04.4 --> 1:03:11.0
+that you pay you know someone somehow else and you wouldn't see that and other
+
+1:03:11.0 --> 1:03:15.9
+miners wouldn't be able to potentially pick it up in those transactions and
+
+1:03:15.9 --> 1:03:19.2
+Does this play also into your theory of, like, waste heat?
+
+1:03:20.6 --> 1:03:29.1
+Could that play into this scenario, too, where they're profiting from the waste heat produced by the miners or the generators running the miners?
+
+1:03:30.3 --> 1:03:35.8
+I would – offhand, I don't have a way to connect that to what we're talking about.
+
+1:03:36.7 --> 1:03:44.0
+I did write one or two topics on that a while ago, and I got some good input from some waste miner producers and, you know, positive.
+
+1:03:44.0 --> 1:03:51.5
+I think I think we have it right but in the end so just just comment on waste
+
+1:03:51.5 --> 1:03:57.0
+energy mining I mean what you're doing is you're you're not you're not reducing
+
+1:03:57.0 --> 1:04:02.8
+the amount of energy consumed right you know you're using a different source so
+
+1:04:02.8 --> 1:04:06.2
+presumably the same amount but by removing that removing the consumption
+
+1:04:06.2 --> 1:04:09.4
+take all Bitcoin mining and you move it to waste energy mining stuff that would
+
+1:04:09.4 --> 1:04:13.5
+just be vented right so well it's still being consumed it's either being vented
+
+1:04:13.5 --> 1:04:16.6
+or it's being turned into ones and zeros, but it's still being consumed.
+
+1:04:17.5 --> 1:04:24.4
+But now you have this less being demanded in the market for, you know, marketable energy.
+
+1:04:25.0 --> 1:04:31.1
+Well, lower demand, you're going to reduce the cost, right, which is now going to increase demand.
+
+1:04:31.1 --> 1:04:36.0
+So you're probably, you know, because energy is a factor in production of everything.
+
+1:04:37.4 --> 1:04:44.2
+So likely the going price of energy maintains itself pretty constant over time, right?
+
+1:04:44.2 --> 1:04:47.7
+So you move everybody else somewhere else, and now more energy gets consumed.
+
+1:04:48.1 --> 1:04:50.1
+So what happens is there's greater wealth, right?
+
+1:04:50.2 --> 1:04:54.6
+More stuff is getting produced than before for the same amount of energy being consumed.
+
+1:04:55.1 --> 1:05:01.4
+So, yeah, you're tapping a new energy source, and, you know, the same amount of energy is being consumed, and people are getting wealthier.
+
+1:05:01.5 --> 1:05:01.8
+Great.
+
+1:05:01.8 --> 1:05:10.3
+right yeah um but that that doesn't pot uh that doesn't tie into like the profit of like
+
+1:05:11.0 --> 1:05:15.5
+so that's tech yeah so there's not like a fee off-chain fee that they're they're also getting
+
+1:05:15.5 --> 1:05:20.8
+but it is like a different profit well so if you can if you can tap a cheaper energy source than
+
+1:05:20.8 --> 1:05:26.8
+your competitors now you can make a greater profit and therefore the uh opportunity cost
+
+1:05:26.8 --> 1:05:30.0
+now accrues to your competitors and they move to that same energy source and you know people
+
+1:05:30.0 --> 1:05:35.4
+recognize this is this is a transitional um advantage you move move there take advantage
+
+1:05:35.4 --> 1:05:41.8
+of it everybody else eventually has to move there um or the reduction in cost of the primary
+
+1:05:41.8 --> 1:05:46.2
+marketable source of energy now benefits your competitors right your cost is going to start
+
+1:05:46.2 --> 1:05:50.6
+going up people start charging you for this energy right why wouldn't they right it's now
+
+1:05:50.6 --> 1:05:55.2
+got demand and and the cost of the market energy is going down because supplies demand is being
+
+1:05:55.2 --> 1:06:02.0
+removed from it so eventually it equals out right this is um but there's there's this
+
+1:06:02.0 --> 1:06:07.6
+entrepreneurial opportunity to go and take advantage of it in the interim yeah do you do
+
+1:06:07.6 --> 1:06:12.1
+you think that that's a factor that will help distribute mining long term because i i would
+
+1:06:12.1 --> 1:06:17.2
+imagine it's hard to find you know the cheapest energy in the world all in one place for the
+
+1:06:17.2 --> 1:06:25.6
+amount of energy capacity that bitcoin is going to need right uh well the more more places you
+
+1:06:25.6 --> 1:06:30.1
+can find energy the more highly distributed you know in small scale bitcoin mining can be
+
+1:06:30.1 --> 1:06:37.2
+presumably um i mean i don't know if what we're talking about is actually more distributed from
+
+1:06:37.2 --> 1:06:40.7
+the sense of being able to hide which is what we're really talking about right i can run a mine
+
+1:06:40.7 --> 1:06:47.8
+and it's illegal to mine can i do it hiding you know next to some you know oil well well i would
+
+1:06:47.8 --> 1:06:52.7
+say like the big one is excess hydro right this is where a lot of the focus has been um because
+
+1:06:52.7 --> 1:06:58.7
+during the during the down times of of energy consumption around these dams yeah uh the price
+
+1:06:58.7 --> 1:07:04.5
+of electricity goes down tremendously uh but they all have capacity issues in different areas right
+
+1:07:04.5 --> 1:07:10.3
+so it would naturally distribute around the world uh because you can't power all the miners just at
+
+1:07:10.3 --> 1:07:10.7
+One dam.
+
+1:07:10.9 --> 1:07:13.0
+Well, the problem with hydro is it's not portable.
+
+1:07:13.4 --> 1:07:16.6
+So, you know, I mean, dams tend to be fairly large,
+
+1:07:16.7 --> 1:07:19.7
+and it's usually the ones you're going to run a Bitcoin mine off of excess hydropower.
+
+1:07:20.2 --> 1:07:21.5
+So they don't hide very well.
+
+1:07:21.6 --> 1:07:26.5
+But the other problem with what we call renewables, right, solar, hydro, wind,
+
+1:07:26.7 --> 1:07:35.1
+is that the capital cost of your mining hardware starts to way exceed your energy advantage
+
+1:07:35.6 --> 1:07:37.4
+because of intermittency of the power.
+
+1:07:37.4 --> 1:07:40.3
+I looked at this, you know, pretty closely while it just didn't make sense.
+
+1:07:40.4 --> 1:07:43.0
+If you can't have 24-7 power, you're struggling.
+
+1:07:43.7 --> 1:07:47.0
+Yeah, that's what James Chang and I actually talked about for a little bit.
+
+1:07:47.2 --> 1:07:53.0
+He was big in the solar industry and optimistic at one point, but optimistic about it at one point.
+
+1:07:53.2 --> 1:07:57.9
+But you can have a stretch of cloudy days, a stretch of windless days.
+
+1:07:58.2 --> 1:08:04.3
+I have a good friend who was big in the wind industry, did a wind startup, sold it to Con Ed or something.
+
+1:08:04.4 --> 1:08:06.4
+You know, it was big billion-dollar stuff.
+
+1:08:06.4 --> 1:08:10.7
+and very excited about the fact that we can get negative energy cost, right?
+
+1:08:10.8 --> 1:08:15.1
+You can actually get energy that they pay you to take certain times of the day.
+
+1:08:15.1 --> 1:08:16.9
+And it sounds very exciting to a Bitcoiner,
+
+1:08:17.0 --> 1:08:19.6
+but when you look at the times that you get it
+
+1:08:19.6 --> 1:08:21.6
+and the amount of idle time you have on your hardware,
+
+1:08:21.9 --> 1:08:24.9
+you realize that the depreciation of your hardware is rapid enough
+
+1:08:24.9 --> 1:08:28.4
+to far outweigh the advantage of even free or negative cost energy.
+
+1:08:28.8 --> 1:08:31.6
+But shouldn't that improve over time as well, right?
+
+1:08:31.8 --> 1:08:32.6
+ASIC life cycles?
+
+1:08:34.0 --> 1:08:35.6
+Modification of ASICs and stuff like that.
+
+1:08:35.6 --> 1:08:43.7
+Well, that's basically the assumption that we reach some kind of limit in computational speed, which in human history has not happened, right?
+
+1:08:44.1 --> 1:08:47.0
+And if you've read, there's a paper on it.
+
+1:08:47.1 --> 1:08:56.0
+It's a very theoretical paper that's way beyond my ability to fully understand, but the thermodynamic limit of computing power.
+
+1:08:56.4 --> 1:09:01.6
+And that's basically the, you know, once you've reached this limit, it's not possible to get any smarter, right?
+
+1:09:02.1 --> 1:09:03.3
+And it does exist.
+
+1:09:03.3 --> 1:09:04.2
+It's very interesting.
+
+1:09:04.2 --> 1:09:10.4
+It has to do with, you know, speed of light and distance and computational ability as a consequence of that.
+
+1:09:10.7 --> 1:09:14.0
+And, okay, so we're not even close to that, right?
+
+1:09:14.5 --> 1:09:18.7
+So, yeah, there may not be innovations that we see that are going to improve computation.
+
+1:09:18.8 --> 1:09:28.8
+But I think it's a fairly reasonable assumption to assume that we'll keep moving towards that theoretical limit over time as we have throughout the entirety of human history.
+
+1:09:28.8 --> 1:09:36.7
+um so yeah if if nobody could make anything that went any faster eventually you know the the the
+
+1:09:36.7 --> 1:09:41.8
+the hardware that does the computations would just get cheaper and cheaper and cheaper and
+
+1:09:41.8 --> 1:09:49.0
+um you know in terms of real cost and yeah that would your depreciation of your hardware would
+
+1:09:49.0 --> 1:09:53.8
+start to become less important in relation to the cost of your energy right now it's a major factor
+
+1:09:53.8 --> 1:10:00.2
+um so yeah asics are akin to driving a car off the car dealership lot they start depreciating
+
+1:10:00.2 --> 1:10:06.8
+right away is that fair to say i don't know if it's quite the same because that's just like this
+
+1:10:06.8 --> 1:10:11.8
+this cliff immediately right it's more of a continuous right uh depreciation but it is
+
+1:10:11.8 --> 1:10:17.5
+pretty rapid i don't i mean i'm not i did a little bit of mining years ago but um
+
+1:10:19.3 --> 1:10:23.3
+it's just a period of i think a couple years where you go from you know the full cost down
+
+1:10:23.3 --> 1:10:28.9
+to zero um you know and there are times when you can bring it back online uh becomes worth it but
+
+1:10:29.4 --> 1:10:35.4
+yeah that's a that's a that's a very prohibitive thing i think in terms of renewables now um and
+
+1:10:35.4 --> 1:10:43.4
+for probably ever but um yeah if you could compute with no hardware cost then yeah cheaper energy is
+
+1:10:43.4 --> 1:10:47.6
+all that matters but there's and it's not just hardware cost we use that as a kind of a summing
+
+1:10:47.6 --> 1:10:53.2
+up of all the costs aside from the pure energy costs of mining and there's there's security and
+
+1:10:53.2 --> 1:10:59.4
+And there's network and, you know, there's also the cost of latency and variants that are kind of inherent in the protocol.
+
+1:11:00.1 --> 1:11:06.2
+But the other costs, you know, are not immaterial.
+
+1:11:06.6 --> 1:11:08.8
+And people kind of figured this out.
+
+1:11:11.2 --> 1:11:17.4
+But the more sources you can tap and the more, you know, the smaller you can make your minds,
+
+1:11:17.5 --> 1:11:21.0
+the better it is in terms of security at a system mobile.
+
+1:11:21.3 --> 1:11:21.7
+Yeah.
+
+1:11:22.4 --> 1:11:27.3
+that just makes sense right and i think it's the economics of the
+
+1:11:29.0 --> 1:11:35.3
+uh stranded energy alone like i think it makes sense that bitcoin mining will be distributed in
+
+1:11:35.3 --> 1:11:42.9
+the future but it's unknowable right now um i think uh i think once you get oil producers
+
+1:11:42.9 --> 1:11:47.0
+to sort of realize this that's one thing that's sort of fascinated me a decade in is that oil
+
+1:11:47.0 --> 1:11:53.8
+producers don't sort of realize this this uh additional monetization they can have via bitcoin
+
+1:11:53.8 --> 1:11:58.9
+mining if they were to right if you're sitting on an oil hoard right and you're just waiting for the
+
+1:11:58.9 --> 1:12:03.1
+price to get where you think it's going to be optimal for you to sell it you know you're you're
+
+1:12:03.1 --> 1:12:07.4
+that's depreciating right there's a cost for storing it like anything else and there's an
+
+1:12:07.4 --> 1:12:11.9
+opportunity cost that accumulates over time for not having the capital invested in you know in
+
+1:12:11.9 --> 1:12:17.2
+earning interest um in some production so it's just sitting there is inventory and and at some
+
+1:12:17.2 --> 1:12:24.3
+point it makes sense to to convert it to capital and and uh you know so but i i you know i haven't
+
+1:12:24.3 --> 1:12:29.8
+done the math on um what those costs and trade-offs are for people that store you know huge volumes of
+
+1:12:29.8 --> 1:12:39.0
+oil you know i don't know um let me see what i got here yeah so what do you think we need to
+
+1:12:39.0 --> 1:12:45.2
+focus on right now like uh as people building building on bitcoin like what what is most
+
+1:12:45.2 --> 1:12:53.8
+imperative in your mind to to fortify like we had the the arabis attack vector was uh brought to the
+
+1:12:54.5 --> 1:13:00.0
+brought to people's consciousness a few weeks ago where isps can sort of uh just the way that
+
+1:13:00.0 --> 1:13:05.0
+bitcoin core the way that nodes connect with each other and isp can attack and partition off
+
+1:13:05.0 --> 1:13:09.3
+particular nodes if they wanted to and that seems like a pretty big attack vector but what do you
+
+1:13:09.3 --> 1:13:16.8
+think we need to focus on as a network right now i think the most important aspect that that we need
+
+1:13:16.8 --> 1:13:24.0
+to resolve is privacy um you know bitcoin is very transparent and that's problematic if you
+
+1:13:24.0 --> 1:13:31.8
+you know if you envision using it in the way it's envisioned uh working so um i always applaud the
+
+1:13:31.8 --> 1:13:37.6
+efforts of you know core devs that are working on real privacy technology you know um and mixing
+
+1:13:37.6 --> 1:13:45.2
+only goes so far not far enough and um there's there's issues with you know true anonymity as
+
+1:13:45.2 --> 1:13:52.8
+well inflation things like that right provability so uh those are hard problems but i'm hopeful
+
+1:13:52.8 --> 1:13:58.6
+that they are surmountable problems and we can get you know better privacy in terms of
+
+1:13:58.6 --> 1:14:03.4
+delinking transactions or not having them visibly linked.
+
+1:14:04.4 --> 1:14:07.2
+I think that's the most important issue in Bitcoin.
+
+1:14:07.9 --> 1:14:12.6
+What do you think it's something that could be on the horizon that could contribute to that?
+
+1:14:12.7 --> 1:14:14.4
+Are you interested in Schnorr signatures?
+
+1:14:15.2 --> 1:14:16.1
+It's all interesting.
+
+1:14:16.6 --> 1:14:24.2
+I mentioned before online here that I tend not to comment too much on the specifics of things that I haven't written myself.
+
+1:14:24.2 --> 1:14:28.7
+I just don't know them well enough to be able to make an informed judgment.
+
+1:14:29.0 --> 1:14:34.0
+But from what I've seen, you know, there's good work and it makes sense.
+
+1:14:34.2 --> 1:14:41.9
+And I'm hopeful that we'll make enough progress to be able to have that, you know, delinking capability.
+
+1:14:41.9 --> 1:14:45.5
+But in terms of what's going to make it happen, it's not entirely clear to me yet.
+
+1:14:45.8 --> 1:14:50.1
+And once something does start to, you know, look effective and working and people are using it,
+
+1:14:50.1 --> 1:14:58.1
+Then, you know, we'll bring it into the Bitcoin and make it try to try to make it easier for people to use.
+
+1:14:59.3 --> 1:15:03.4
+And then another thing you were talking about before we hit record here.
+
+1:15:03.8 --> 1:15:05.7
+Did you say you don't believe Bitcoin's scarce?
+
+1:15:08.4 --> 1:15:11.7
+That's not really what I mean.
+
+1:15:12.1 --> 1:15:15.1
+What I mean is that people overblow the importance of scarcity.
+
+1:15:15.5 --> 1:15:17.8
+Like value comes from scarcity.
+
+1:15:18.4 --> 1:15:22.0
+Well, there's two concepts of scarcity in economics.
+
+1:15:22.2 --> 1:15:24.8
+There's property, all of which is scarce.
+
+1:15:25.8 --> 1:15:30.6
+It's not infinitely available at no cost to retrieve.
+
+1:15:31.5 --> 1:15:33.1
+But it's not a relative thing.
+
+1:15:33.1 --> 1:15:37.4
+it's just an absolute concept it's either scarce or it isn't right and anything that we consider
+
+1:15:37.4 --> 1:15:42.6
+property has to have that aspect otherwise it's just not property it's freely freely given nature
+
+1:15:42.6 --> 1:15:51.9
+given as the austrians would say um and then there's scarcity as it's used um kind of generally
+
+1:15:51.9 --> 1:15:59.7
+in uh in discussion on you know what the markets are doing you know so that's just a that's really
+
+1:15:59.7 --> 1:16:03.9
+just a euphemism for price, right? There's more available on the market. There's less available
+
+1:16:03.9 --> 1:16:08.5
+on the market. There's more demand for it. There's less demand for it. So as demand increases, you
+
+1:16:08.5 --> 1:16:13.0
+know, it becomes more scarce. And as supply increases, it becomes less scarce. But those
+
+1:16:13.0 --> 1:16:17.6
+are relative terms. There's no absolute scarcity in any of those things. Gold doesn't have absolute
+
+1:16:17.6 --> 1:16:25.5
+scarcity, right? It just changes in price because demand and supply vary. So the importance of,
+
+1:16:25.5 --> 1:16:32.6
+you know, scarcity is important for something to be property, but the idea that something is
+
+1:16:32.6 --> 1:16:38.9
+better at being a money because it has higher scarcity is not even a rational statement. It
+
+1:16:38.9 --> 1:16:46.3
+doesn't make any sense. And I think, so I was mentioning a couple errors in Austrian economics
+
+1:16:46.3 --> 1:16:54.9
+earlier, and I think maybe one of these propagates from an era that persists, that gold is
+
+1:16:54.9 --> 1:17:02.7
+inflationary, whether Bitcoin's inflationary under the issuance schedule, right? So it's kind of,
+
+1:17:02.8 --> 1:17:07.1
+you know, it's technical economic speak, but basically the money relation, which is what
+
+1:17:07.1 --> 1:17:11.0
+we're talking about when we talk about supply, inflation, right? This is really what we're
+
+1:17:11.0 --> 1:17:16.0
+talking about. And Austrians refer to this as the money relation, the amount, the number of units
+
+1:17:16.0 --> 1:17:20.2
+of the money, right? Whatever that, however that's described, ounces of gold, if you want,
+
+1:17:21.3 --> 1:17:25.5
+in proportion to the goods demanded in the money, right?
+
+1:17:25.8 --> 1:17:29.1
+Which is equivalent to saying demand for the money, right?
+
+1:17:29.1 --> 1:17:30.5
+I need the money so I can get the goods.
+
+1:17:31.7 --> 1:17:33.9
+So you have a certain amount of money.
+
+1:17:34.1 --> 1:17:35.9
+You have a certain amount of demand for goods in the money.
+
+1:17:36.0 --> 1:17:37.4
+That ratio is the money relation.
+
+1:17:37.6 --> 1:17:40.5
+And if that ratio doesn't change, right,
+
+1:17:40.6 --> 1:17:42.8
+either through a change in supply of the money
+
+1:17:42.8 --> 1:17:44.6
+or change in demand for goods in the money,
+
+1:17:44.8 --> 1:17:48.8
+then it's kind of just a tautology.
+
+1:17:48.9 --> 1:17:50.1
+The ratio hasn't changed.
+
+1:17:50.2 --> 1:17:56.3
+In other words, there's no inflation as a consequence of either of those things, right?
+
+1:17:56.3 --> 1:17:59.3
+There could be inflation for other reasons that prices change, right?
+
+1:17:59.4 --> 1:18:05.7
+But not as a consequence of either increasing the supply of money or, say, changing demand for goods, right?
+
+1:18:05.8 --> 1:18:10.6
+So that's what we're talking about when we're talking about the importance of scarcity.
+
+1:18:11.5 --> 1:18:20.5
+And it's very clear, you know, that the money relation changes when there's, say, an introduction of supply.
+
+1:18:20.6 --> 1:18:30.4
+So we look at the dollar and, you know, we introduced a trillion dollars at 94.5%, you know, percent discount.
+
+1:18:30.6 --> 1:18:33.0
+It's not quite that because the $100 bills have a different cost.
+
+1:18:33.1 --> 1:18:40.2
+But, you know, we introduced this supply with a very tiny consumption of goods to produce the supply.
+
+1:18:41.0 --> 1:18:42.7
+So that changes the money relation.
+
+1:18:42.9 --> 1:18:48.0
+But when you mine gold, or when you make any money in a competitive market, one that's not monopoly controlled,
+
+1:18:50.8 --> 1:18:56.3
+the fact of competition ensures that you consume as much in goods as you produce in money.
+
+1:18:56.7 --> 1:19:04.2
+The gold miner buys, consumes, depreciates his property in producing the gold.
+
+1:19:05.0 --> 1:19:07.2
+And that's a trade. He's traded one for the other.
+
+1:19:07.3 --> 1:19:10.0
+To him, it's worth the trade.
+
+1:19:11.5 --> 1:19:16.6
+So in Austrian economics, that's pretty well recognized.
+
+1:19:16.7 --> 1:19:18.4
+But at the same time, there's a contradiction
+
+1:19:18.4 --> 1:19:21.5
+because that introduction of gold is seen as inflationary,
+
+1:19:21.5 --> 1:19:24.7
+which it's not because the money relation is unchanged.
+
+1:19:25.5 --> 1:19:28.7
+As soon as you remove those goods, you destroy them, right,
+
+1:19:28.8 --> 1:19:29.8
+in the production of the gold.
+
+1:19:31.3 --> 1:19:32.8
+The miner doesn't have them anymore.
+
+1:19:32.9 --> 1:19:34.9
+And he gets the gold and now has to go buy them.
+
+1:19:35.0 --> 1:19:37.0
+So now the demand for the goods have been reduced,
+
+1:19:37.2 --> 1:19:39.2
+but now they're increased again with the money, right?
+
+1:19:39.2 --> 1:19:43.2
+So the money relation remains unchanged in a market-supplied money.
+
+1:19:45.4 --> 1:19:52.3
+So the error that the introduction of that gold is inflationary propagates into other things like Bitcoin.
+
+1:19:52.6 --> 1:19:54.0
+Now, we introduce more Bitcoin.
+
+1:19:54.1 --> 1:19:55.1
+It's inflationary.
+
+1:19:55.3 --> 1:19:55.8
+No, it's not.
+
+1:19:56.1 --> 1:19:57.6
+It doesn't change the money relation at all.
+
+1:19:57.7 --> 1:20:02.2
+The miner has consumed as much goods that were demanded in the money as he has produced in money.
+
+1:20:02.7 --> 1:20:07.2
+And then he goes and spends that money to get the goods that he no longer has, right?
+
+1:20:07.3 --> 1:20:08.5
+That's so new demand.
+
+1:20:10.9 --> 1:20:13.6
+So, creation of a market money is not inflationary.
+
+1:20:13.8 --> 1:20:18.0
+And so, it doesn't matter if the supply of it is fixed or not, right?
+
+1:20:19.0 --> 1:20:23.5
+The creation of, well, the cap ultimately exists.
+
+1:20:23.6 --> 1:20:26.5
+As long as you're creating more Bitcoin, you're not changing the money relation at all.
+
+1:20:27.0 --> 1:20:29.3
+You're creating more gold, you're not changing the money relation at all.
+
+1:20:30.0 --> 1:20:31.2
+And that's true for all goods.
+
+1:20:31.5 --> 1:20:34.9
+You create more goods, you've destroyed as much in producing the goods as you've created, right?
+
+1:20:34.9 --> 1:20:38.5
+including the opportunity cost that the goods would have provided for you which
+
+1:20:38.5 --> 1:20:43.8
+is where the return the profit comes from right that's the amount that the
+
+1:20:43.8 --> 1:20:48.0
+producer makes is the opportunity cost that he spent by destroying those goods
+
+1:20:48.9 --> 1:20:53.1
+so yeah I know I'm getting all the technical about economics but this idea
+
+1:20:53.1 --> 1:20:59.9
+that like there's more or less scarcity it just doesn't make any sense right it
+
+1:20:59.9 --> 1:21:05.4
+doesn't matter how much there is or that more is being produced what matters is
+
+1:21:05.4 --> 1:21:12.4
+that it's produced by a market versus monopoly controlled how's it not
+
+1:21:12.4 --> 1:21:18.8
+inflationary if I if there were ever to be more Bitcoin issued than the 21
+
+1:21:18.8 --> 1:21:23.0
+million that are now defined in the protocol how's that not inflation it
+
+1:21:23.0 --> 1:21:27.7
+costs you as much to make the new Bitcoin as you get in Bitcoin that cost
+
+1:21:27.7 --> 1:21:31.6
+is destruction of goods that were demanded in the money.
+
+1:21:31.8 --> 1:21:34.1
+But that's for the miners, right?
+
+1:21:34.2 --> 1:21:35.4
+But what about like just somebody...
+
+1:21:35.4 --> 1:21:37.2
+Those miners have destroyed...
+
+1:21:37.2 --> 1:21:39.1
+So say they make a $100,000 block.
+
+1:21:39.4 --> 1:21:40.5
+Sorry for using dollars.
+
+1:21:41.1 --> 1:21:44.0
+And they've destroyed $100,000 in their own capital
+
+1:21:44.0 --> 1:21:45.6
+to make that block, right?
+
+1:21:45.7 --> 1:21:49.9
+That capital, that was capital that was demanded in the money, right?
+
+1:21:49.9 --> 1:21:53.4
+Now there's less of that capital demanded in the money, right?
+
+1:21:53.5 --> 1:21:54.1
+So, I'm sorry.
+
+1:21:54.3 --> 1:21:56.2
+Now there's an equivalent amount
+
+1:21:56.2 --> 1:21:59.0
+because once they once they obtain the hundred thousand dollar block what do
+
+1:21:59.0 --> 1:22:02.1
+they what do they do with it right eventually that that money becomes
+
+1:22:02.1 --> 1:22:04.9
+demand for the goods that they no longer have that they spent they get their
+
+1:22:04.9 --> 1:22:09.6
+investment back right so that's new demand for stuff that's been destroyed
+
+1:22:09.6 --> 1:22:13.1
+right doesn't exist anymore the so the money relation does not change and this
+
+1:22:13.1 --> 1:22:16.8
+is why you observe gold having a fairly constant purchasing power over time
+
+1:22:16.8 --> 1:22:22.9
+despite continual inflation of the money right not of the money not a net
+
+1:22:22.9 --> 1:22:28.9
+change to the money relation so it nets out over time it nets out instantly yeah right i mean i
+
+1:22:28.9 --> 1:22:34.4
+have to go and and take my own capital and destroy it in order to make anything and then i get back
+
+1:22:34.4 --> 1:22:41.1
+what i destroyed no change to the ratio right and if you that is how this theory about inflation
+
+1:22:41.7 --> 1:22:46.9
+that is what it means it's asked it's the money relation right so it's very easy to show that
+
+1:22:46.9 --> 1:22:53.0
+the money relation doesn't change when you produce new goods right it doesn't take anything from
+
+1:22:53.0 --> 1:22:57.7
+anybody right the the miner destroys his own property and produces some new property of
+
+1:22:57.7 --> 1:23:02.1
+the same value to him right could you argue that it takes the purchasing power of other
+
+1:23:02.1 --> 1:23:06.5
+bitcoin holders or no that but that's the that's exactly the point right it doesn't that's what
+
+1:23:06.5 --> 1:23:10.5
+purchasing power is it's the it's the rate purchasing power of money is this ratio of
+
+1:23:10.5 --> 1:23:16.8
+the amount of money to the goods demanded in the money right so if that ratio doesn't change
+
+1:23:16.8 --> 1:23:24.3
+you can't say that the inflation the the creation of new money is causing a loss of purchasing power
+
+1:23:24.3 --> 1:23:29.5
+because the purchasing power definition has not changed at all right and again we can observe
+
+1:23:29.5 --> 1:23:36.1
+this over long periods of time with gold now the the production of gold is not controlled by some
+
+1:23:36.1 --> 1:23:41.7
+inherent property of gold it's controlled by demand for it right more demand more supply and
+
+1:23:41.7 --> 1:23:45.3
+so people look at gold and say well it's you know only grows at about two three percent per year
+
+1:23:45.3 --> 1:23:51.7
+something like that 1% to 3% per year. one to three percent per year well okay so if you look at the supply of goods in
+
+1:23:51.7 --> 1:23:59.2
+the world that exist growing over time we call that growth capital growth capital growth is a
+
+1:23:59.2 --> 1:24:05.7
+consequence of what really time preference so interest you earn what the products you make
+
+1:24:05.7 --> 1:24:11.0
+and sell right those products that get sold that's the return on your investment that is the interest
+
+1:24:11.0 --> 1:24:18.1
+right the new products so interest is the growth is the creation of new stuff right but while you're
+
+1:24:18.1 --> 1:24:22.0
+while you're making this new stuff you're destroying old stuff all the stuff that exists
+
+1:24:22.0 --> 1:24:28.3
+depreciates the depreciation rate for stuff globally you know is a fairly consistent number
+
+1:24:28.3 --> 1:24:32.4
+right if people get poor they tend to make things last longer but stuff depreciates at a certain
+
+1:24:32.4 --> 1:24:37.1
+rate stuff is produced at a certain rate the interest rate around 10% historically right so
+
+1:24:37.1 --> 1:24:41.7
+we have a depreciation that's say around six seven percent depending on what you know buildings
+
+1:24:41.7 --> 1:24:48.6
+depreciate it maybe four or five percent factories maybe seven eight percent food you know 100% so
+
+1:24:48.6 --> 1:24:52.3
+so this is there's it but this is constant depreciation of everything that exists and
+
+1:24:52.3 --> 1:24:55.8
+there's this constant production of new things what's the difference between that that's growth
+
+1:24:55.8 --> 1:25:00.2
+that's what remains you know that's the that's the net accumulation of stuff over time and that
+
+1:25:00.2 --> 1:25:08.7
+tends to be around two three percent so this growth of stuff demanded in the money right
+
+1:25:08.7 --> 1:25:13.7
+causes an increase in the amount of money because otherwise money would become infinitely
+
+1:25:13.7 --> 1:25:19.2
+profitable to make right and a lot of opportunity cost for not mining it so yeah gold gets produced
+
+1:25:19.2 --> 1:25:25.4
+at the rate of economic growth not surprising but there's a difference there with gold total supply
+
+1:25:25.4 --> 1:25:31.0
+and bitcoin total supply and and how it's how it's provable how much there is right like because
+
+1:25:31.0 --> 1:25:35.1
+there's no way to actually tell how much gold there is in the world or the universe or whatever
+
+1:25:35.1 --> 1:25:39.8
+you want to measure that on so we're talking specifically about creation of new bitcoin and
+
+1:25:39.8 --> 1:25:44.5
+creation of new gold when you stop creating new bitcoin you have a different situation right i'm
+
+1:25:44.5 --> 1:25:48.0
+talking about the new the introduction of new units works just like with gold right it doesn't
+
+1:25:48.0 --> 1:25:52.3
+cause a change in purchasing power because it doesn't cause a change in the money relation
+
+1:25:52.7 --> 1:25:57.0
+But then if you stop producing it, so in other words, if it got more, if there was more and
+
+1:25:57.0 --> 1:26:00.8
+more goods demanded in the money all the time, the price of the cost and therefore the value
+
+1:26:00.8 --> 1:26:02.7
+of producing new units goes up with that.
+
+1:26:03.0 --> 1:26:04.8
+If that goes down, the same thing happens, right?
+
+1:26:04.8 --> 1:26:05.3
+It becomes cheaper.
+
+1:26:05.4 --> 1:26:08.5
+So you're always producing it at a cost that doesn't change the money relation.
+
+1:26:08.7 --> 1:26:11.3
+But when you stop being able to produce it, now you can produce none.
+
+1:26:11.3 --> 1:26:12.0
+What happens?
+
+1:26:12.5 --> 1:26:17.3
+Well, more and more goods are demanded in the money and the money doesn't increase, right?
+
+1:26:17.3 --> 1:26:20.6
+What you have is an increase in the purchasing power of the money.
+
+1:26:20.7 --> 1:26:21.6
+It changed the money relation.
+
+1:26:21.6 --> 1:26:26.4
+So this is a different situation when Bitcoin transitions into this no more being produced, right?
+
+1:26:27.6 --> 1:26:31.4
+But what's causing that increase in demand for goods and the money?
+
+1:26:31.6 --> 1:26:35.0
+If Bitcoin was the only money, it would be growth, right?
+
+1:26:35.2 --> 1:26:38.0
+And growth is around 2% to 3% per year.
+
+1:26:38.5 --> 1:26:42.8
+And it's a consequence of people investing in production, not holding, right?
+
+1:26:42.9 --> 1:26:45.7
+Actually getting interest from their money.
+
+1:26:46.1 --> 1:26:52.9
+So in that sense, I mean, a deflationary money in this sense, right, has never existed before.
+
+1:26:53.0 --> 1:26:54.6
+Deflationary anything has never existed before.
+
+1:26:54.7 --> 1:26:57.6
+And it has certain consequences that people don't really look at very closely.
+
+1:26:59.6 --> 1:27:06.9
+The consequence, so you can imagine, say, you have this monetization period where people stop using one money, start using another.
+
+1:27:07.1 --> 1:27:08.8
+Like what's happening with Bitcoin, right?
+
+1:27:08.8 --> 1:27:10.1
+They use one instead of the other.
+
+1:27:10.2 --> 1:27:12.7
+So now more and more goods are getting demanded in the money.
+
+1:27:12.7 --> 1:27:18.3
+the money is appreciating in purchasing power as a consequence of that right and it's still being
+
+1:27:18.3 --> 1:27:24.0
+produced at no change in purchasing power and then it stops and it continues to get monetized
+
+1:27:24.0 --> 1:27:31.4
+right but what there's a and as a result you're going to have increase in purchasing power as
+
+1:27:31.4 --> 1:27:37.4
+long as that monetization continues but then you hit another limit which again is unique to bitcoin
+
+1:27:37.4 --> 1:27:41.8
+bitcoin is unique in more than one way more than fixed supply it's unique in that it has fees
+
+1:27:42.4 --> 1:27:44.4
+and a fixed rate of transaction.
+
+1:27:44.6 --> 1:27:48.4
+And that has consequences which gold doesn't have.
+
+1:27:48.6 --> 1:27:49.7
+Nothing else has.
+
+1:27:50.7 --> 1:27:58.2
+So while you can expect a growth rate of appreciation
+
+1:27:58.2 --> 1:27:59.6
+of the purchasing power,
+
+1:27:59.7 --> 1:28:04.2
+that also produces a limit to the usability of the money.
+
+1:28:07.2 --> 1:28:10.4
+Because some transactions will just be too small to send?
+
+1:28:10.7 --> 1:28:11.5
+Well, they are already.
+
+1:28:11.8 --> 1:28:19.6
+yeah right we call it dust yeah right so it's an interesting idea like so um the proper analogy
+
+1:28:19.6 --> 1:28:24.2
+when you look at gold you don't look at it as okay the smallest transactable unit of gold is
+
+1:28:24.2 --> 1:28:29.6
+the atom right we never use that term we use dust but in bitcoin people tend to look at divisibility
+
+1:28:30.3 --> 1:28:36.4
+as the satoshi the satoshi is the atom right it's not the divisibility limit the divisibility limit
+
+1:28:36.4 --> 1:28:42.9
+is dust just like it is with gold you can't divide you can't spend it on something if it's
+
+1:28:42.9 --> 1:28:50.5
+below that limit that limit like gold is not a hard and fast number right it's more of it becomes
+
+1:28:50.5 --> 1:28:56.4
+unusable at some point right so if the dust limit is i don't know you know like if the dust limit
+
+1:28:56.4 --> 1:29:00.5
+becomes the point where you you can't buy coffee anymore only some people would some people wouldn't
+
+1:29:00.5 --> 1:29:03.9
+but it's right there on that that line right but then it moves up now you can't buy a car anymore
+
+1:29:04.4 --> 1:29:06.4
+Now you can't buy a business anymore, right?
+
+1:29:07.9 --> 1:29:10.2
+You're excluding all of the transactability,
+
+1:29:10.2 --> 1:29:13.4
+all the things that could be demanded in the money below that level,
+
+1:29:13.4 --> 1:29:14.3
+just like gold, right?
+
+1:29:14.4 --> 1:29:16.1
+You can't transact those things in gold.
+
+1:29:16.4 --> 1:29:19.7
+So now you can aggregate transactions, right?
+
+1:29:19.8 --> 1:29:22.7
+Start layering, like happens with gold, happened with gold, right?
+
+1:29:23.1 --> 1:29:26.3
+But the interesting thing about gold is that dust limit doesn't tend to move
+
+1:29:26.3 --> 1:29:30.7
+because as more demand accrues for the money, more gets created.
+
+1:29:30.7 --> 1:29:33.8
+So the dust limit tends to stay right around the same level
+
+1:29:33.8 --> 1:29:42.0
+roughly, right? So with Bitcoin, that doesn't happen because as the dust limit moves up,
+
+1:29:43.0 --> 1:29:47.8
+you're increasing the fee ratio, right? Well, the fee ratio is the dust limit. So if you reach the
+
+1:29:47.8 --> 1:29:58.1
+point where you've got a limit, it can't transact anymore because it's, you know, 10% of my transaction
+
+1:29:58.1 --> 1:30:02.8
+is going to fees. Well, I start aggregating and I do a lot of transactions, you know,
+
+1:30:02.8 --> 1:30:05.0
+off-chain essentially, and then I settle,
+
+1:30:05.3 --> 1:30:10.9
+I'm still paying 10%, you know, of everything that I have left in fees.
+
+1:30:12.0 --> 1:30:15.0
+So the aggregation process doesn't change that.
+
+1:30:15.1 --> 1:30:18.6
+It just moves up the size of the minimum transaction, right?
+
+1:30:18.7 --> 1:30:19.9
+I call it the utility threshold.
+
+1:30:20.2 --> 1:30:24.2
+Instead of being, you know, a $1 transaction is the smallest you can do in Bitcoin.
+
+1:30:24.2 --> 1:30:26.8
+It's now a 10 or 100 or 1,000 or a million.
+
+1:30:28.0 --> 1:30:34.5
+But as you move up, there's fewer and fewer types of transactions that you can do for goods, right, at those higher levels.
+
+1:30:34.5 --> 1:30:38.3
+can't buy coffee, can't buy cars, can't buy these things. So you've excluded all this demand for
+
+1:30:38.3 --> 1:30:44.7
+goods while you've now moved that threshold up. So there's this proportional relationship between
+
+1:30:46.5 --> 1:30:50.9
+the utility threshold, right, and the value that can be represented by the money. I mean,
+
+1:30:51.1 --> 1:30:56.4
+the more that goes up, you increase larger transactions and you remove smaller transactions,
+
+1:30:56.4 --> 1:31:00.7
+but there's a lot more smaller transactions, right? And there's this proportionality that
+
+1:31:00.7 --> 1:31:03.6
+you can assume between the size of transactions and the total amount of
+
+1:31:03.6 --> 1:31:08.2
+value represented by them say like for example there's ten times as many ten
+
+1:31:08.2 --> 1:31:11.3
+thousand dollar transactions as there are a hundred thousand dollar
+
+1:31:11.3 --> 1:31:14.3
+transactions right so you've excluded all ten thousand dollar transactions
+
+1:31:14.3 --> 1:31:16.7
+when you move and you know everything up to a hundred thousand when you've moved
+
+1:31:16.7 --> 1:31:23.7
+the utility threshold up to that point so basically what what what that means is
+
+1:31:23.7 --> 1:31:29.6
+you've as a consequence of fees hitting the point where people can't transact
+
+1:31:29.6 --> 1:31:36.2
+You can you can aggregate you move things up kind of centralized right all these lightning hubs or whatever
+
+1:31:36.2 --> 1:31:39.2
+You know settling for people, but you can't represent more
+
+1:31:39.7 --> 1:31:40.8
+utility in the money
+
+1:31:41.4 --> 1:31:43.2
+right the money the Bitcoin still
+
+1:31:44.3 --> 1:31:47.9
+You know again it can move up by excluding other stuff, but it can't take on more
+
+1:31:48.7 --> 1:31:49.2
+so
+
+1:31:50.7 --> 1:31:54.7
+Some people will say that well, we can you know, we can just keep everything
+
+1:31:56.1 --> 1:32:01.2
+off-chain, right, and do all these low-cost transactions, but that's not really very rational
+
+1:32:01.2 --> 1:32:06.1
+because if you can't settle, you have no security. So, you know, we have a channel, but I can't
+
+1:32:06.1 --> 1:32:11.6
+settle because it's 100% of the cost of what I have to open or close that channel, so I can't
+
+1:32:11.6 --> 1:32:18.4
+close it, so you can just rip me off. There's no consequence. It's not a realistic solution for me
+
+1:32:18.4 --> 1:32:22.5
+to settle and close the channel if the cost of closing the channel wipes out, you know, years of
+
+1:32:22.5 --> 1:32:31.2
+gains um even 10 even a 10 fee level wipes out a full year of investment gains and you have to
+
+1:32:31.2 --> 1:32:37.7
+open and close so 10 fee level wipes out two years of investment gains right so do you do you see
+
+1:32:37.7 --> 1:32:44.1
+this as like a huge limiting factor of bitcoin success potentially in the future or no i see it
+
+1:32:44.1 --> 1:32:51.6
+as something that if understood it leads to certain inevitable outcomes right so once you reach
+
+1:32:53.0 --> 1:32:55.2
+a proportion of fees to,
+
+1:32:56.1 --> 1:32:58.1
+and this is certainly what you would do
+
+1:32:58.1 --> 1:33:00.1
+if you had the usage that people imagine, right?
+
+1:33:00.2 --> 1:33:01.4
+The fee level, there's only,
+
+1:33:01.6 --> 1:33:03.5
+you only get like five or 6,000 transactions
+
+1:33:03.5 --> 1:33:05.7
+through the chain every 10 minutes, right?
+
+1:33:05.8 --> 1:33:06.9
+And they can be high value,
+
+1:33:07.1 --> 1:33:08.7
+again, excluding everything below it, right?
+
+1:33:08.7 --> 1:33:09.9
+But once you get to the proportion
+
+1:33:09.9 --> 1:33:11.3
+that people will no longer accept,
+
+1:33:11.5 --> 1:33:13.0
+say it's, I mean, say it's 100%,
+
+1:33:13.0 --> 1:33:14.5
+that's fairly easy, right?
+
+1:33:14.7 --> 1:33:16.4
+I think, you know, even if you say 10%,
+
+1:33:16.4 --> 1:33:17.1
+that's pretty high.
+
+1:33:17.2 --> 1:33:18.2
+That's about the highest you see
+
+1:33:18.2 --> 1:33:19.7
+in terms of remittances and other things
+
+1:33:19.7 --> 1:33:21.8
+that people will actually pay to use the money.
+
+1:33:22.9 --> 1:33:25.8
+And again, 10% is about a year's worth of investment gains.
+
+1:33:25.8 --> 1:33:29.2
+So that's two years wiped out for an opening and closing a channel.
+
+1:33:29.5 --> 1:33:30.3
+That's pretty high.
+
+1:33:30.4 --> 1:33:32.5
+So let's say, you know, we get to 10% fees.
+
+1:33:33.4 --> 1:33:36.5
+Now you can't represent any more demand for goods in the money.
+
+1:33:36.6 --> 1:33:40.0
+The more you move up, the more you exclude proportionally.
+
+1:33:40.1 --> 1:33:46.2
+So what happens is you have this money that's, you know, usable to that extent,
+
+1:33:46.2 --> 1:33:48.4
+but no more demand can be represented.
+
+1:33:48.4 --> 1:33:49.7
+I can't represent any more goods.
+
+1:33:49.8 --> 1:33:52.4
+I can't take on any more economic value.
+
+1:33:52.5 --> 1:33:54.0
+So demand moves somewhere else, right?
+
+1:33:54.8 --> 1:33:59.2
+But another unique thing about Bitcoin, unlike gold, for example,
+
+1:33:59.4 --> 1:34:02.1
+is you can make another one that's exactly the same, right?
+
+1:34:02.3 --> 1:34:04.6
+Exactly the same in the technology, right?
+
+1:34:04.6 --> 1:34:08.1
+In the way it operates, not in the history of it.
+
+1:34:08.8 --> 1:34:10.3
+But you can't do that with gold.
+
+1:34:10.5 --> 1:34:11.3
+You can't make another gold.
+
+1:34:11.4 --> 1:34:13.6
+But then again, you don't need to because you always just mine more
+
+1:34:13.6 --> 1:34:15.7
+and you don't have this dust problem, right?
+
+1:34:15.7 --> 1:34:16.7
+This divisibility problem.
+
+1:34:16.7 --> 1:34:32.0
+So I think what it inevitably leads to is at that point when it's too expensive to use the money for, you know, all these things, you end up with just another one that looks just like it with lower security, lower transaction values.
+
+1:34:32.4 --> 1:34:35.9
+As it gets monetized, right, you could reach the same limit and do it again.
+
+1:34:36.5 --> 1:34:40.5
+You could just create another exactly the same copy, just another Genesis block and do it again.
+
+1:34:41.1 --> 1:34:45.5
+It doesn't happen now because of Thier's Law.
+
+1:34:45.7 --> 1:34:46.6
+You use the better money, right?
+
+1:34:46.7 --> 1:34:48.7
+Low fees, better security, use that one.
+
+1:34:48.7 --> 1:34:49.6
+Why would you use another one?
+
+1:34:49.9 --> 1:34:52.4
+But when you get to the point where you can't, right,
+
+1:34:52.4 --> 1:34:55.7
+it becomes more costly to use what was presumably the better money.
+
+1:34:55.9 --> 1:34:57.8
+Now you use something else.
+
+1:34:58.5 --> 1:35:00.9
+So substitutes, and people just ignore, you know, substitutes.
+
+1:35:00.9 --> 1:35:03.7
+You know, there's all this maximalism and shitcoiners and all this stuff.
+
+1:35:04.1 --> 1:35:06.9
+But, you know, this is how Bitcoin evolved, right?
+
+1:35:07.0 --> 1:35:11.2
+And doing it again would make sense in the case where it becomes too expensive to use.
+
+1:35:11.3 --> 1:35:12.9
+And there's nothing wrong with that, right?
+
+1:35:12.9 --> 1:35:21.9
+Would that create a scenario where that new chain just helps Bitcoin, as it is now, find an equilibrium and lower the fee ratio for that?
+
+1:35:22.0 --> 1:35:30.1
+Well, it would be lower on the new chain, and presumably some activity that's on the other chain that could be moved to the lower fee chain would, but it maybe doesn't have to, right?
+
+1:35:30.2 --> 1:35:34.9
+The higher value transactions are being transacted on the chain that has a higher level of security.
+
+1:35:35.1 --> 1:35:40.1
+And people will arbitrage security for cost, right?
+
+1:35:40.2 --> 1:35:41.3
+They don't want that level of security.
+
+1:35:41.4 --> 1:35:42.2
+They use a lower cost.
+
+1:35:42.9 --> 1:35:46.1
+But there is no reason to do that now, right?
+
+1:35:46.2 --> 1:35:47.0
+So it doesn't happen.
+
+1:35:47.2 --> 1:35:48.7
+It can't ever get off the ground
+
+1:35:48.7 --> 1:35:52.0
+because there's a better money.
+
+1:35:53.8 --> 1:35:56.3
+But so what people imagine,
+
+1:35:56.3 --> 1:35:59.3
+this perpetual increase in price
+
+1:36:00.1 --> 1:36:03.0
+because of fixed supply ignores the effect of fees,
+
+1:36:03.3 --> 1:36:04.5
+just completely ignores it.
+
+1:36:05.2 --> 1:36:08.3
+Fixed supply is unique to Bitcoin, but so are fees, right?
+
+1:36:08.8 --> 1:36:11.2
+And that can't be ignored.
+
+1:36:11.2 --> 1:36:22.6
+it so this this kind of like we all sit around do nothing and make money off of off of speculating
+
+1:36:22.6 --> 1:36:29.6
+on people using bitcoin more and more um has a limit right it's monetization you know okay we're
+
+1:36:29.6 --> 1:36:34.6
+we're you know the money's being monetized but but bitcoin can becomes at some point fully monetized
+
+1:36:34.6 --> 1:36:40.5
+gold never becomes fully monetized there's always new gold being produced and you know as in response
+
+1:36:40.5 --> 1:36:49.4
+to economic growth um so that that new demand would not accrue its value to existing holders
+
+1:36:49.4 --> 1:36:53.5
+as it accrues on another chain and that's the thing that you know hodler community wouldn't
+
+1:36:53.5 --> 1:36:58.5
+like to hear but it doesn't hurt bitcoin at all it's exactly what you would want you would want
+
+1:36:58.5 --> 1:37:04.0
+the money to continue to be useful you can see mac getting triggered over here i mean isn't it
+
+1:37:04.0 --> 1:37:08.3
+it would basically it would basically end up being like an unpegged i try not to trigger too much
+
+1:37:08.3 --> 1:37:10.9
+It would be a side chain with, like, an unpegged utility token.
+
+1:37:10.9 --> 1:37:11.7
+No, just another chain.
+
+1:37:11.9 --> 1:37:12.8
+But if you...
+
+1:37:12.8 --> 1:37:14.1
+It can't be a side chain.
+
+1:37:14.4 --> 1:37:14.8
+Why not?
+
+1:37:15.4 --> 1:37:19.7
+Because that implies greater demand in the money itself, right?
+
+1:37:22.8 --> 1:37:26.4
+So, side chains are essentially, if you look at money and credit in the abstract, right,
+
+1:37:26.5 --> 1:37:28.1
+side chains are credit, right?
+
+1:37:28.3 --> 1:37:32.7
+Lightning, it's credit that's fully offset by the lockup of the money, right?
+
+1:37:32.8 --> 1:37:33.9
+So, it's a one-to-one credit.
+
+1:37:34.2 --> 1:37:36.5
+But it has to be settled in the money.
+
+1:37:36.8 --> 1:37:38.2
+Credit is always settled in the money.
+
+1:37:38.3 --> 1:37:40.0
+Side chains settle in the money.
+
+1:37:40.1 --> 1:37:42.4
+Lightning settles in Bitcoin, right?
+
+1:37:42.6 --> 1:37:47.5
+And that ability to settle is essential to the security of those credit systems, right?
+
+1:37:47.7 --> 1:37:53.4
+And as I described before, that ability to settle starts to go away when you reach this threshold.
+
+1:37:53.6 --> 1:38:04.3
+But you would have, theoretically, you would have like multiple chains with different security models that could swap in between, settle back to Bitcoin in like a trust-minimized manner.
+
+1:38:05.0 --> 1:38:09.6
+Settling back to Bitcoin would cost you that high fee level that you're trying to avoid, right?
+
+1:38:10.1 --> 1:38:14.6
+So, no, to me, it's like not hard to imagine.
+
+1:38:14.8 --> 1:38:20.7
+I don't know why it tends to be hard for people to imagine, but you can imagine Bitcoin as this set of chains, right?
+
+1:38:20.8 --> 1:38:28.0
+Where once one gets fully monetized and it becomes expensive to use, now there's potential for another to actually take on value.
+
+1:38:28.0 --> 1:38:30.9
+and as that starts to happen yet another
+
+1:38:30.9 --> 1:38:34.8
+until you've represented as much in value
+
+1:38:34.8 --> 1:38:38.3
+that people will demand in the money. um i mean there's got
+
+1:38:39.1 --> 1:38:42.0
+I mean, there is some limit to that, right?
+
+1:38:42.1 --> 1:38:44.5
+The amount of all goods in the world, for example,
+
+1:38:44.8 --> 1:38:47.4
+or the black market fraction of them or something.
+
+1:38:47.5 --> 1:38:51.3
+And it may be true that there's never enough demand
+
+1:38:51.3 --> 1:38:55.0
+in one chain for that to ever happen, right?
+
+1:38:55.0 --> 1:39:00.3
+We never get to a fee level that is high enough that people care.
+
+1:39:00.4 --> 1:39:03.8
+But, you know, we've already gotten to a fee level that's high enough that people don't do some things.
+
+1:39:03.9 --> 1:39:17.9
+But it's not reached the, I should say, you can mitigate that through layering and continue to move up on-chain the size of the transaction, the minimum size of the transaction that you can do.
+
+1:39:18.3 --> 1:39:24.8
+But as you create enough demand, even through lightning or sidechains, right, as you create more and more demand to settle, right,
+
+1:39:24.8 --> 1:39:32.0
+You're going to increase the fee cost of settling to the point where now it's not secure anymore because you can't settle in a cost-effective way.
+
+1:39:32.5 --> 1:39:42.4
+I mean, you know, even to just buy one thing, right, even if you want to open a channel, close it, settle, or you expect you might need to close it because the other person may be not so trustworthy.
+
+1:39:43.1 --> 1:39:49.5
+So if you're spending a 50% fee, you know, just to open and close, you've wiped out 100% of the money you put in the channel.
+
+1:39:50.2 --> 1:39:56.0
+So there is a fee level at which point the money becomes unusable,
+
+1:39:56.0 --> 1:39:58.0
+even in layering situations.
+
+1:39:58.8 --> 1:40:01.0
+What do you think about, like, dust holidays?
+
+1:40:01.4 --> 1:40:02.3
+Have you ever heard that concept?
+
+1:40:02.4 --> 1:40:03.5
+No, it sounds like fun.
+
+1:40:03.8 --> 1:40:09.0
+Where miners allow users with dust to consolidate UTXOs
+
+1:40:09.0 --> 1:40:11.2
+to get over that fee ratio that you're alluding to.
+
+1:40:13.8 --> 1:40:16.9
+Allow meaning miners donate to people.
+
+1:40:16.9 --> 1:40:29.8
+So you can see it as donate or in your scenario where another chain were to start, they could also see that their capital they've invested in the miners on the main chain may become less valuable if people move over to this other chain.
+
+1:40:29.8 --> 1:40:37.8
+It's a classic example of an economically irrational proposal because it's individual cost, socialized gain.
+
+1:40:38.4 --> 1:40:42.1
+Yeah, there's some value to me, but it's the same as the value to everybody else.
+
+1:40:42.1 --> 1:40:47.3
+Right. So it's it's it's very economically irrational, even though people might do it.
+
+1:40:47.4 --> 1:40:50.3
+Right. You can't say that they won't because value is subjective.
+
+1:40:50.8 --> 1:40:57.8
+But if you're looking at just purely economic and not just the financial gain.
+
+1:40:57.8 --> 1:41:03.1
+Right. But the projected financial gain of it, it's not rational.
+
+1:41:03.3 --> 1:41:05.3
+It's similar to something that somebody pointed out the other day.
+
+1:41:06.7 --> 1:41:10.5
+um bishop i think he said he said hey what if somebody attacks the money by
+
+1:41:11.5 --> 1:41:17.0
+stealing and burning coins that they steal you know so reducing supply right of things
+
+1:41:17.0 --> 1:41:22.8
+demandable in the money um and yeah but it's economically irrational right like i'm going
+
+1:41:22.8 --> 1:41:26.5
+to take on all the cost of doing this plus the opportunity that i could actually spend the money
+
+1:41:26.5 --> 1:41:30.3
+maybe i don't want to take the risk of spending it right but i took the risk of stealing it and
+
+1:41:30.3 --> 1:41:34.5
+then i burn it and everybody gets the same benefit that i get right brian was the one who said that
+
+1:41:34.5 --> 1:41:38.8
+right yeah twitter yeah yeah we yeah we talked about a little bit on twitter and and i think he
+
+1:41:38.8 --> 1:41:44.8
+sees that it's just an interesting idea i guess the argument was is that like using bitcoin privately
+
+1:41:44.8 --> 1:41:49.5
+is extremely difficult right now so they would skip that hurdle right so that yeah the malware
+
+1:41:49.5 --> 1:41:55.2
+would just be like burn and once we see it's a certain amount gets burned to this address then
+
+1:41:55.2 --> 1:41:59.3
+we if you can write some machine to go do it right then you know the only cost to you is the machine
+
+1:41:59.3 --> 1:42:03.4
+and you know people do that stuff just for fun certainly feasible but like somebody going out
+
+1:42:03.4 --> 1:42:06.5
+and just stealing somebody's money and then throwing it away, right?
+
+1:42:07.0 --> 1:42:11.5
+It's like go rob the Fed and burn some dollars or something, right?
+
+1:42:12.3 --> 1:42:13.6
+It's socialized gain.
+
+1:42:13.8 --> 1:42:15.4
+It's a common problem, right?
+
+1:42:15.4 --> 1:42:19.4
+You have socialized benefit and individual cost or whatever.
+
+1:42:20.9 --> 1:42:23.7
+So I don't see those kind of things as economically rational.
+
+1:42:23.9 --> 1:42:27.6
+It's just like the idea that people would donate hash power against a 51% attack
+
+1:42:27.6 --> 1:42:30.0
+and just pay their own money to help out the community.
+
+1:42:30.5 --> 1:42:31.0
+Possible.
+
+1:42:31.2 --> 1:42:32.7
+Might even happen to some extent.
+
+1:42:32.7 --> 1:42:42.5
+But you can't make an argument that that's security because at least I don't, because it's if it's not economically rational and you can't expect it to happen.
+
+1:42:43.1 --> 1:42:44.9
+Yeah, that's fascinating.
+
+1:42:45.5 --> 1:42:48.5
+I can I can hear the freaks getting some freaks getting triggered out there.
+
+1:42:49.0 --> 1:42:51.5
+But these are again, like these are realities.
+
+1:42:51.9 --> 1:42:59.9
+And I mean, there's no the only people that would get triggered by anything I just said, presumably are people that are speculating and see perpetual price increases.
+
+1:42:59.9 --> 1:43:03.5
+There's not a negative to Bitcoin, not at all, right?
+
+1:43:03.7 --> 1:43:06.8
+This is a proposed solution to a problem that's inevitable
+
+1:43:06.8 --> 1:43:08.1
+if there's enough adoption.
+
+1:43:08.5 --> 1:43:08.8
+Great.
+
+1:43:09.0 --> 1:43:11.2
+Now, because you said, well, do you see it just not working?
+
+1:43:11.3 --> 1:43:12.8
+I said, no, it can work like this.
+
+1:43:13.6 --> 1:43:14.7
+What's the problem with that?
+
+1:43:14.8 --> 1:43:15.6
+There is no problem with that.
+
+1:43:16.1 --> 1:43:20.3
+Not in terms of the money doing what Satoshi envisioned
+
+1:43:20.3 --> 1:43:21.5
+or what people imagined doing,
+
+1:43:21.6 --> 1:43:23.0
+which is providing a stateless money.
+
+1:43:23.9 --> 1:43:29.1
+So the whole community tends to get driven by speculation,
+
+1:43:29.1 --> 1:43:33.9
+right i mean it's not investment first of all right investment is when you lend your money
+
+1:43:33.9 --> 1:43:39.3
+to somebody else for production speculation is betting that the price will go up or down based on
+
+1:43:40.2 --> 1:43:46.4
+future demand for goods and the money um and you know all prices are speculatory to some extent
+
+1:43:46.4 --> 1:43:52.0
+but interest is predictable right there is time preference and if there is if everybody has high
+
+1:43:52.0 --> 1:43:57.9
+enough time preference no goods get produced no goods get produced then people pay more for money
+
+1:43:57.9 --> 1:44:01.9
+right and then even people with high time preference will lend that money so
+
+1:44:01.9 --> 1:44:07.7
+it's it's interesting economic growth is predictable right if you have economic
+
+1:44:07.7 --> 1:44:10.1
+and people tend to look at these things it's like we have growth and we have
+
+1:44:10.1 --> 1:44:13.5
+contraction and they're kind of offsetting it's not growth is perpetual
+
+1:44:13.5 --> 1:44:19.9
+and predictable recession is an anomaly it's an exception right in other words
+
+1:44:19.9 --> 1:44:24.9
+what it means is that the depreciation of goods has now exceeding the production
+
+1:44:24.9 --> 1:44:28.9
+of goods things are getting used up faster than they're getting produced so there's less and less
+
+1:44:28.9 --> 1:44:34.0
+goods you know over time and what happens when there's less and less stuff people pay more for
+
+1:44:34.0 --> 1:44:40.0
+stuff right therefore people pay more for money to make the stuff interest rates rise stuff gets
+
+1:44:40.0 --> 1:44:46.1
+produced people conserve they don't use up stuff as fast depreciation schedules slow down so you
+
+1:44:47.0 --> 1:44:53.3
+there's there's a natural aspect of growth which is a consequence of people wanting things and
+
+1:44:53.3 --> 1:45:00.0
+and of time preference so um i don't know i can't remember where i got on the tangent of
+
+1:45:00.0 --> 1:45:03.1
+of growth being you know kind of natural but um
+
+1:45:04.5 --> 1:45:05.6
+Bitcoin's going to pump forever.
+
+1:45:06.0 --> 1:45:09.1
+That was the tangent.
+
+1:45:09.7 --> 1:45:16.6
+Yeah, I mean, doing nothing and making money, speculating on what's predictable is completely irrational in my mind, right?
+
+1:45:16.6 --> 1:45:18.8
+Like, if it's predictable, you can't speculate on it.
+
+1:45:18.8 --> 1:45:19.5
+It's already priced in.
+
+1:45:20.3 --> 1:45:22.4
+So what you're doing is you're guessing, you're gambling.
+
+1:45:22.5 --> 1:45:24.7
+And sometimes, you know, that's a good gamble.
+
+1:45:25.3 --> 1:45:26.1
+Sometimes it's not.
+
+1:45:26.2 --> 1:45:28.7
+But it's not, this is a point I was making, right?
+
+1:45:29.1 --> 1:45:30.7
+Speculation is inherently not predictable.
+
+1:45:30.8 --> 1:45:31.8
+It's what it means, right?
+
+1:45:31.8 --> 1:45:34.5
+It's the part that's not known or, you know, provable.
+
+1:45:35.4 --> 1:45:59.2
+So the people who believe that there's this perpetual, not predictable, but predictable, perpetual growth in price for Bitcoin are assuming things that just don't necessarily hold up.
+
+1:45:59.2 --> 1:46:01.9
+I mean, there is growth in the case of monetization, right?
+
+1:46:02.0 --> 1:46:03.7
+People moving from one money to another.
+
+1:46:04.2 --> 1:46:09.5
+But it's impossible to say whether that has already been fully factored in, right?
+
+1:46:09.8 --> 1:46:11.7
+So I did a little computation.
+
+1:46:12.0 --> 1:46:15.2
+I mean, people do crazy computations on trying to estimate price.
+
+1:46:15.5 --> 1:46:18.0
+Like, if we're speculating on price, what is it we're speculating?
+
+1:46:18.2 --> 1:46:22.1
+What's the demand that's going to eventually exist, you know, for use of the money?
+
+1:46:22.4 --> 1:46:26.4
+And some people will take, like, total amount of bank money in the world and say,
+
+1:46:26.4 --> 1:46:31.3
+well, if Bitcoin substituted that, well, when I say bank money, I mean credit, right? Bank accounts.
+
+1:46:32.1 --> 1:46:36.8
+Well, Bitcoin's not credit, it's money, so that's not rational to substitute that. There will be
+
+1:46:36.8 --> 1:46:41.0
+credit in Bitcoin as well, otherwise there'll be no production, unless it's in some other money,
+
+1:46:41.1 --> 1:46:47.8
+right? So you take the total amount of money in the world, say state money, and look at Bitcoin
+
+1:46:47.8 --> 1:46:52.5
+just replacing all of it, and then you realize, well, okay, if white market, you know, kind of
+
+1:46:52.5 --> 1:46:56.5
+goes away then you're left with 20 to 30 percent of the world's economy is black
+
+1:46:56.5 --> 1:47:04.6
+market and if Bitcoin was to represent all that fraction of the money and you
+
+1:47:04.6 --> 1:47:08.5
+would take the net present value of that say 10 years out right Bitcoin
+
+1:47:08.5 --> 1:47:16.0
+represents all of the black market you'd have a certain implied price and you
+
+1:47:16.0 --> 1:47:19.0
+know take into account some amount of loss of Bitcoin and things like that
+
+1:47:19.0 --> 1:47:29.5
+But at the current price, from what I was able, this is a very rough approximation, but at the current price, it implies about a 7% adoption of the black market.
+
+1:47:31.4 --> 1:47:31.8
+Okay.
+
+1:47:32.1 --> 1:47:32.7
+I mean, it's something.
+
+1:47:32.9 --> 1:47:33.3
+It's material.
+
+1:47:34.2 --> 1:47:35.4
+That's significant, right?
+
+1:47:35.7 --> 1:47:44.0
+I mean, it implies a future, a net present value of 7% 10 years in the future of 7% adoption of the black market.
+
+1:47:44.0 --> 1:47:51.7
+And if you imagine like it being only black market, it couldn't be the only money used in the black market because the black market tends to need things in the white market.
+
+1:47:51.8 --> 1:47:58.1
+Right. So that's why they're always trying to get, you know, there's money long is why dollars get used and not just some commodity like Coke or something.
+
+1:47:58.2 --> 1:48:02.3
+Right. So so there has to be white market money used by the black market, too.
+
+1:48:02.3 --> 1:48:08.4
+So you could really never in that scenario, I don't think you could ever really fully represent, you know, black market activity in Bitcoin.
+
+1:48:08.7 --> 1:48:11.1
+But some percentage, absolutely. And we already have that.
+
+1:48:11.8 --> 1:48:15.7
+But the vast majority of, well, I don't know, I can't say this.
+
+1:48:15.9 --> 1:48:18.0
+Again, this comes down to not provable.
+
+1:48:18.1 --> 1:48:29.4
+But there's presumably a significant portion of activity in Bitcoin that causes demand to transact and therefore price that's white market, right?
+
+1:48:29.6 --> 1:48:36.6
+And if you're speculating on full white market adoption, you're making a fully different set of assumptions.
+
+1:48:39.4 --> 1:48:40.0
+Yeah.
+
+1:48:40.9 --> 1:48:41.3
+fascinating
+
+1:48:41.3 --> 1:48:42.9
+it's been an incredible conversation
+
+1:48:42.9 --> 1:48:45.4
+we're an hour and 46 minutes in now
+
+1:48:46.1 --> 1:48:47.5
+we got a hard stop here
+
+1:48:47.5 --> 1:48:48.6
+in like 25 minutes
+
+1:48:48.6 --> 1:48:49.8
+but is there anything
+
+1:48:51.2 --> 1:48:52.6
+in particular you want to touch on
+
+1:48:52.6 --> 1:48:53.5
+before we wrap up here
+
+1:48:53.5 --> 1:48:55.5
+or anything that
+
+1:48:55.9 --> 1:48:56.7
+obviously we've been talking
+
+1:48:56.7 --> 1:48:57.2
+to the moon
+
+1:48:57.2 --> 1:48:58.0
+to the moon
+
+1:49:00.6 --> 1:49:01.7
+obviously we've been talking a lot
+
+1:49:01.7 --> 1:49:02.8
+orange coin go up
+
+1:49:02.8 --> 1:49:03.4
+I love this episode
+
+1:49:03.4 --> 1:49:04.5
+because we talked about
+
+1:49:04.5 --> 1:49:05.7
+we're talking about a lot of
+
+1:49:05.7 --> 1:49:07.1
+maybe blind spots
+
+1:49:07.1 --> 1:49:08.1
+that a lot of Bitcoiners
+
+1:49:08.1 --> 1:49:08.8
+including myself
+
+1:49:08.8 --> 1:49:12.3
+uh have when it comes to the limitations of the system
+
+1:49:14.5 --> 1:49:22.1
+yeah i maybe um what else is interesting i don't you ask i i have plenty of things i can talk about
+
+1:49:25.5 --> 1:49:29.9
+how uh so how's the the rebuilding of your motorcycle going
+
+1:49:30.6 --> 1:49:36.0
+uh well i managed to keep all my fingers um i got some bad cuts from the grinding wheel
+
+1:49:36.0 --> 1:49:42.3
+flap wheel um my uh my wheels are coming back when i get home in a couple days i'll be fully
+
+1:49:42.3 --> 1:49:48.4
+done and uh frames all welded up and got a lot of the parts so hoping to hoping to have it
+
+1:49:48.4 --> 1:49:52.0
+together by the end of the year what's that process like so when you're building like do
+
+1:49:52.0 --> 1:49:58.5
+you do that to not think about bitcoin and maybe refresh your mind a little bit or no i like i've
+
+1:49:58.5 --> 1:50:05.3
+had this bike since 1984 and uh i took it to college put a lot of miles on it and uh it's
+
+1:50:05.3 --> 1:50:11.3
+been sitting for about 25 years in my basement so my my daughter wanted to do a project with me
+
+1:50:11.3 --> 1:50:17.5
+for school and so she got me motivated to do it um but i ride a lot now i keep a bike down in
+
+1:50:17.5 --> 1:50:23.6
+los angeles um at a friend's house and go to mexico and the desert stuff um and i rent travel
+
+1:50:23.6 --> 1:50:29.4
+around the world i've been to 80 countries so far i like traveling um it gets harder and harder to
+
+1:50:29.4 --> 1:50:35.8
+get the new ones the more you get um why do you say that well just like stuff tends to happen in
+
+1:50:35.8 --> 1:50:42.3
+the same places i go back to riga i'm going to tel aviv i'm in you know tokyo whatever these
+
+1:50:42.3 --> 1:50:48.1
+places i've been to before so i did a give you an example i rented a bike uh in june and i um
+
+1:50:48.1 --> 1:50:54.7
+by myself in london and i went out to the channel and i did i did a conference in amsterdam and a
+
+1:50:54.7 --> 1:51:00.7
+meet up and then i did i did nine countries in europe and i got one new country lichtenstein
+
+1:51:01.3 --> 1:51:06.1
+and i had to go out of my way to get to lichtenstein um and so it's it's just getting it
+
+1:51:06.1 --> 1:51:12.4
+gets harder um but uh i gotta i gotta hit eastern europe i think next summer on a bike and get
+
+1:51:12.4 --> 1:51:16.8
+10 new countries and i'll be done with all the major european countries this is gonna be
+
+1:51:16.8 --> 1:51:21.9
+embarrassing to say but i think i've only been like five five or six better than most people
+
+1:51:21.9 --> 1:51:27.1
+other countries 80s and is awesome that's that's impressive i've only met one person that's been
+
+1:51:27.1 --> 1:51:30.3
+to more i mean i know there's a lot of people been to more but i've only actually met one person
+
+1:51:30.3 --> 1:51:34.0
+that was like so disappointed like really you've been more than me i mean how many total countries
+
+1:51:34.0 --> 1:51:41.1
+are there 220 it depends on how you count but my app i think it's around 250 yeah right his tone
+
+1:51:41.1 --> 1:51:47.1
+is the only one who's been to more places i don't know i don't i don't know andreas is doing pretty
+
+1:51:47.1 --> 1:51:52.9
+well you know yeah um but i don't i think he's in the 60s probably hey well traveling let's all
+
+1:51:52.9 --> 1:51:58.2
+travel more i want to travel more absolutely um well eric thank you again for coming by dude
+
+1:51:58.2 --> 1:52:02.1
+this is uh sure my pleasure thanks for having me it's been an immense pleasure for me as well
+
+1:52:02.1 --> 1:52:06.8
+matt do you have any i really enjoyed this one yeah thank you for coming i always appreciate
+
+1:52:06.8 --> 1:52:14.7
+your work yeah thank you so much yeah um where can we find you uh twitter eve oscule uh
+
+1:52:15.9 --> 1:52:20.2
+Yeah, we'll put the link to LibetCoin Crypto Economics.
+
+1:52:20.5 --> 1:52:25.8
+Yeah, github.com slash LibetCoin slash LibetCoin dash system slash wiki is where all the economic stuff is.
+
+1:52:26.5 --> 1:52:27.9
+You mentioned donations.
+
+1:52:27.9 --> 1:52:28.8
+How do people donate?
+
+1:52:29.5 --> 1:52:30.8
+Send your money to me.
+
+1:52:33.3 --> 1:52:39.8
+No, you can contact me or Tom Pachia and I get the details.
+
+1:52:40.4 --> 1:52:41.9
+the organization that
+
+1:52:41.9 --> 1:52:44.1
+we're just working on a final
+
+1:52:44.1 --> 1:52:45.0
+IRS kind of, you know, letter.
+
+1:52:46.5 --> 1:52:47.1
+letter
+
+1:52:47.9 --> 1:52:50.2
+but the organization
+
+1:52:50.2 --> 1:52:52.2
+is formed, it's called LeBitcoin Institute
+
+1:52:52.2 --> 1:52:54.3
+and it's basically just a way for us
+
+1:52:54.3 --> 1:52:56.2
+to fund development and
+
+1:52:56.2 --> 1:52:58.0
+education through LeBitcoin
+
+1:52:59.3 --> 1:52:59.8
+and
+
+1:52:59.8 --> 1:53:02.0
+if somebody wants to take advantage of that
+
+1:53:02.0 --> 1:53:02.9
+just contact me or Tom
+
+1:53:02.9 --> 1:53:05.0
+and we can hook you up
+
+1:53:05.0 --> 1:53:08.0
+hell yeah, alright, that's all we got this week freaks
+
+1:53:08.0 --> 1:53:08.8
+peace and love
+
+1:53:08.8 --> 1:53:10.0
+Take care.

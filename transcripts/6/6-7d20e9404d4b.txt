@@ -1,0 +1,3041 @@
+0:00:00.5 --> 0:00:04.5
+What is up, freaks? It's your boy Marty here to introduce you to this week's episode.
+
+0:00:05.2 --> 0:00:10.1
+Matt O'Dell and I sat down with Rodolfo Novak from Coinkite and had an incredible conversation
+
+0:00:10.1 --> 0:00:14.6
+while we were at the BitBlockBoom conference. Rodolfo is an incredible person who I was
+
+0:00:14.6 --> 0:00:18.6
+very pumped to meet for the first time while we were at that conference. An incredible
+
+0:00:18.6 --> 0:00:22.3
+conversation, far-ranging. Talked about the history of Coinkite, the iterations that's
+
+0:00:22.3 --> 0:00:28.6
+gone through ham radios and airplanes. It was a fun one. This week's episode is brought
+
+0:00:28.6 --> 0:00:32.5
+to you by the cash app you freaks already know all about them and if you don't here's some info
+
+0:00:32.5 --> 0:00:36.5
+you know the cash app they're they're helping you stack sats they're helping you save money at
+
+0:00:36.5 --> 0:00:41.2
+merchants and they do this in a really cool way so you can buy and sell bitcoin on the cash app
+
+0:00:41.2 --> 0:00:45.8
+on top of that you can withdraw your coins to a personal wallet not your keys not your coins
+
+0:00:46.7 --> 0:00:53.2
+and then you can send bitcoin to your cut your cash app wallet when you need to if you have to
+
+0:00:53.2 --> 0:00:57.5
+dump sats which we never like to do but sometimes people have to do that you can do that on the
+
+0:00:57.5 --> 0:01:01.6
+cash app sending from a personal wallet to the cash app on top of that their boost program
+
+0:01:01.6 --> 0:01:06.4
+you're going to get a personalized boost card you do it up your signature you make it all cool you
+
+0:01:06.4 --> 0:01:10.8
+can put a little bitcoin sign a little lightning bolt whatever fancies you never tickles your fancy
+
+0:01:10.8 --> 0:01:16.1
+there we go that's what i should have said um and yeah so use the code stacking sats
+
+0:01:17.3 --> 0:01:21.1
+uh when you're downloading the app if you haven't already you're going to get five dollars and five
+
+0:01:21.1 --> 0:01:25.5
+dollars is going to go to owls lacrosse an incredible charity uh that that's based out of
+
+0:01:25.5 --> 0:01:30.6
+chicago helping uh young boys and girls learn leadership skills through the sport of lacrosse
+
+0:01:30.6 --> 0:01:35.4
+uh so again stacking sats you're gonna get five dollars al's is gonna get five dollars
+
+0:01:35.4 --> 0:01:41.3
+download the cash app today and guess what freaks we got a new sponsor on board with tftc
+
+0:01:41.3 --> 0:01:45.6
+pumped to have these guys on uh casa you already know all about them if you've been listening to
+
+0:01:45.6 --> 0:01:50.5
+this podcast for a while we've had jeremy welsh on before matt and i talk about their node setup and
+
+0:01:50.5 --> 0:01:56.8
+what they're doing a lot on RHR, and now they're officially on board. So how confident are you in
+
+0:01:56.8 --> 0:02:02.2
+your security? What keeps you up at night with your personal ops sec? Our friends at Casa have
+
+0:02:02.2 --> 0:02:06.9
+drummed up one of the smartest, most secure ways to hodl your Bitcoin. No KYC, no altcoins, no
+
+0:02:06.9 --> 0:02:12.2
+percentage fees on your Bitcoin. No one's standing between you and your keys. From Jameson Lopp and
+
+0:02:12.2 --> 0:02:17.6
+one of the most trusted teams in Bitcoin security, including the co-creator of the Glacier Protocol
+
+0:02:17.6 --> 0:02:20.7
+and Alina Vernova, founder of Trezor,
+
+0:02:21.5 --> 0:02:23.0
+comes peace of mind with your stash uh with the world
+
+0:02:23.0 --> 0:02:26.6
+with one of the world's most secure multi-sigs.
+
+0:02:26.9 --> 0:02:28.6
+Use the promo code TFTC
+
+0:02:28.6 --> 0:02:31.5
+to get up to $250 off your CASA membership
+
+0:02:32.3 --> 0:02:34.5
+or hit their team up membership
+
+0:02:34.5 --> 0:02:37.6
+at team.casa for a free demo
+
+0:02:37.6 --> 0:02:39.7
+or to put them to the test
+
+0:02:39.7 --> 0:02:41.1
+with your hardest offset questions.
+
+0:02:41.4 --> 0:02:42.7
+Let them know that we sent you.
+
+0:02:43.2 --> 0:02:44.8
+Tell them that TFTC,
+
+0:02:45.7 --> 0:02:47.3
+you heard about them on TFTC
+
+0:02:47.3 --> 0:02:50.8
+and you're here to learn more, you're going to get up to $250 off.
+
+0:02:50.9 --> 0:02:53.5
+Again, that's membership at team.casa.
+
+0:02:53.8 --> 0:02:56.8
+If you want to email them directly, if you just want to check out the product,
+
+0:02:56.9 --> 0:03:01.5
+you can go to keys.casa and check out their whole process, what they're doing.
+
+0:03:01.8 --> 0:03:05.4
+Full suite, they have packages, all memberships come with a full set of hardware wallets
+
+0:03:05.4 --> 0:03:10.2
+for your multi-sig, plus the Casa node, Faraday bags, early access to future Casa products.
+
+0:03:10.4 --> 0:03:14.3
+And even for you serious hodlers who are thinking very long-term, very low time preference,
+
+0:03:14.3 --> 0:03:24.0
+They have diamond and platinum membership levels that net you 24-7 VIP service, dedicated client advisor, and custom onboarding and OPSEC plan.
+
+0:03:24.2 --> 0:03:25.1
+They're going to walk you through all that.
+
+0:03:25.6 --> 0:03:27.4
+So, again, shout out to CASA.
+
+0:03:27.5 --> 0:03:33.4
+Use the promo code TFTC or let them know that we sent you at membership at team.casa.
+
+0:03:33.9 --> 0:03:37.4
+And you're going to get up to $250 off your CASA membership.
+
+0:03:37.8 --> 0:03:39.3
+I hope you guys enjoyed this episode.
+
+0:03:39.5 --> 0:03:42.5
+I know Matt and I had an incredible time sitting down with Rodolfo.
+
+0:03:42.6 --> 0:03:43.3
+What a legend.
+
+0:03:53.8 --> 0:03:58.8
+do we need a tiktok no we do not need a tiktok are we getting a twitch we definitely need a
+
+0:03:58.8 --> 0:04:05.6
+twitch though uh i haven't gamed in a while are you i i can't play games man you know i suck at
+
+0:04:05.6 --> 0:04:12.5
+even solitary i would be down for twitch just to shoot the shit with the uh with the streamers
+
+0:04:12.5 --> 0:04:14.2
+We're not the streamers, the people watching the stream.
+
+0:04:14.3 --> 0:04:17.2
+We need to get a young gun, otherwise we're screwed.
+
+0:04:17.3 --> 0:04:18.2
+We're not young guns anymore?
+
+0:04:19.4 --> 0:04:21.8
+No, we're old-timers in terms of video games.
+
+0:04:22.3 --> 0:04:24.7
+Andrew Chow is doing Twitch now, too.
+
+0:04:24.9 --> 0:04:29.0
+He's doing a cold review or whatever on Twitch for Bitcoin Core.
+
+0:04:29.4 --> 0:04:31.0
+I don't know how long that's going to last.
+
+0:04:31.3 --> 0:04:33.0
+That's actually a good medium to do it by.
+
+0:04:33.5 --> 0:04:35.9
+Because what, John Newberry is doing it in IRC, correct?
+
+0:04:36.9 --> 0:04:37.3
+Yes.
+
+0:04:37.8 --> 0:04:41.2
+For you freaks out there, we just hit record because we're having a fun conversation.
+
+0:04:41.9 --> 0:04:46.4
+Matt O'Dell and I are in Dallas sitting down with Rodolfo Novak from Cold Card.
+
+0:04:47.9 --> 0:04:50.2
+What is the overarching company?
+
+0:04:50.6 --> 0:04:51.1
+Quinkite, right?
+
+0:04:51.2 --> 0:04:52.1
+Quinkite, that's right.
+
+0:04:52.4 --> 0:04:54.5
+Yeah, that's the Master Umbrella Corporation.
+
+0:04:55.0 --> 0:04:56.9
+Yes, Quinkite is the Master Umbrella Corporation.
+
+0:04:58.0 --> 0:05:01.1
+Created Open Dime, which is great for nature's pocket.
+
+0:05:01.3 --> 0:05:03.4
+Cold Card, which is great for your cold storage.
+
+0:05:04.4 --> 0:05:06.5
+And we've been having a fun time here in Dallas.
+
+0:05:06.8 --> 0:05:08.2
+We shut down the bar last night.
+
+0:05:08.2 --> 0:05:08.8
+How are you feeling?
+
+0:05:08.8 --> 0:05:20.3
+um i hope i will speed up my brain again uh the southern uh um folks here are very nice
+
+0:05:20.3 --> 0:05:27.1
+everybody was very kind and uh we were fed and given a lot of booze i didn't wind up eating
+
+0:05:27.1 --> 0:05:31.6
+last night yeah you didn't eat that much you like came over and you you only ate because
+
+0:05:31.6 --> 0:05:36.9
+rodolfo ordered more meat thank you for ordering more meat oh man i i was like still like hungry
+
+0:05:37.5 --> 0:05:39.0
+I still haven't eaten.
+
+0:05:39.2 --> 0:05:39.6
+I'm starving.
+
+0:05:40.2 --> 0:05:41.3
+I'm ready for lunch.
+
+0:05:41.5 --> 0:05:42.2
+Intermittent fasting.
+
+0:05:42.4 --> 0:05:43.4
+It's a lifestyle.
+
+0:05:45.2 --> 0:05:46.6
+Yeah, so we just hit record.
+
+0:05:46.6 --> 0:05:47.7
+We're rolling into this.
+
+0:05:48.0 --> 0:05:49.2
+This is Tales from the Crypt.
+
+0:05:49.5 --> 0:05:50.8
+I guess we should get serious here.
+
+0:05:52.8 --> 0:05:55.1
+Rodolfo, how did you come to find Bitcoin?
+
+0:05:55.3 --> 0:05:56.9
+You're creating all this dope hardware.
+
+0:05:57.7 --> 0:05:59.6
+You're contributing to the space,
+
+0:06:00.2 --> 0:06:02.2
+both with hardware and with memeware.
+
+0:06:02.8 --> 0:06:04.2
+How did you find Bitcoin?
+
+0:06:04.3 --> 0:06:05.3
+What drew you towards it?
+
+0:06:05.3 --> 0:06:11.2
+and yeah let's start there yeah i mean i was watching congressional hearings and i heard about
+
+0:06:11.2 --> 0:06:25.3
+bitcoin and uh no i'm kidding um yeah i i uh i think was peter uh bumping no in 2010 the slash
+
+0:06:25.3 --> 0:06:30.8
+dot article which i hardly i really regret not saying something very stupid on the comments
+
+0:06:30.8 --> 0:06:35.7
+because they closed down that thread like they took a while for them to close that thread
+
+0:06:36.3 --> 0:06:42.9
+but um yeah it was interesting thing kind of did not really think was probably going to work
+
+0:06:43.5 --> 0:06:49.9
+just because of the scale that you need to get to for that thing to work and uh but to me the
+
+0:06:49.9 --> 0:06:55.6
+the main moment was when i made a first transaction i was like fuck like when was that what were you
+
+0:06:55.6 --> 0:07:00.2
+doing uh no it was just sending between like me and peter like we bought some and we were just
+
+0:07:00.2 --> 0:07:06.2
+sending around and we're like like seriously like holy shit like i can literally send money
+
+0:07:06.2 --> 0:07:13.0
+from my computer and the money is in the computer files are in the computer yeah like it's like it's
+
+0:07:13.0 --> 0:07:21.2
+in the computer you know for kids that can't read good right but it's like it it's a paradigm shift
+
+0:07:21.2 --> 0:07:27.4
+i mean like never before the money was in the computer i mean it was in the bank balance sheets
+
+0:07:27.4 --> 0:07:32.1
+and all that stuff or or it was the gold on your desk and then every time you
+
+0:07:32.1 --> 0:07:36.6
+went to send money on through the computer somebody was clearing that or
+
+0:07:36.6 --> 0:07:40.6
+sort of being a middleman on that like was literally impossible to send money
+
+0:07:40.6 --> 0:07:44.3
+originally but with Bitcoin it's like a digital bearer assets the first like
+
+0:07:44.3 --> 0:07:49.1
+actual digital bear assets we've ever had so when I saw that value there like
+
+0:07:49.1 --> 0:07:54.1
+it's just I couldn't stop thinking about this stuff what were you doing
+
+0:07:54.1 --> 0:08:02.3
+before um i i at that time i think i was working in the startup where we're making a time series
+
+0:08:02.3 --> 0:08:12.5
+data search engine uh and uh and uh i had some other businesses going on and we're making some
+
+0:08:12.5 --> 0:08:19.6
+iphone apps on the side and i'm just always doing a bunch of stuff uh and so you found bitcoin did
+
+0:08:19.6 --> 0:08:21.6
+you drop everything right away or did it take you some time
+
+0:08:21.6 --> 0:08:22.5
+to dive in?
+
+0:08:23.9 --> 0:08:25.6
+No, it was like I kind of
+
+0:08:25.6 --> 0:08:26.6
+carried that on the side
+
+0:08:27.5 --> 0:08:29.2
+and then we built
+
+0:08:29.2 --> 0:08:32.0
+a btclook.com
+
+0:08:32.9 --> 0:08:33.8
+By the way
+
+0:08:33.8 --> 0:08:34.7
+the block
+
+0:08:35.9 --> 0:08:37.6
+data, all the block data
+
+0:08:37.6 --> 0:08:39.5
+was about like I think four
+
+0:08:39.5 --> 0:08:41.5
+or eight gigabytes at a time
+
+0:08:42.0 --> 0:08:43.6
+so we built this
+
+0:08:43.6 --> 0:08:45.5
+very cool block explorer
+
+0:08:45.5 --> 0:08:47.5
+that had like bubbles and stuff
+
+0:08:47.5 --> 0:08:48.7
+and like
+
+0:08:49.3 --> 0:08:56.1
+it was like the whole block data was in ram so like was redis on a single computer you know and
+
+0:08:56.1 --> 0:09:00.1
+it could transverse the whole thing was pretty awesome we closed that project once we couldn't
+
+0:09:00.1 --> 0:09:08.6
+fit in like affordable ram uh server uh that was uh so we built that to sort of try to understand
+
+0:09:08.6 --> 0:09:16.8
+bitcoin right like the best way to understand bitcoin is to build a block explorer what do you learn when you're building
+
+0:09:16.8 --> 0:09:22.0
+start just understanding the concept of like you try to understand like the
+
+0:09:22.0 --> 0:09:26.1
+concept of like you know the UTXOs and sort of like how this whole thing
+
+0:09:26.1 --> 0:09:33.8
+actually works and then we're like okay this is cool let's it's money so let's
+
+0:09:33.8 --> 0:09:43.6
+make payment terminals and that was a little bit early and so in 2013 we
+
+0:09:43.6 --> 0:09:50.2
+launched the bitcoin uh payment terminals through Coinkite through Coinkite exactly and we made
+
+0:09:50.2 --> 0:09:56.9
+the the the first bitcoin debit cards uh i actually have one here and you had like there was a wallet
+
+0:09:56.9 --> 0:10:05.0
+service there too right yeah so have you guys seen this like there was not in a while so we made the
+
+0:10:05.0 --> 0:10:08.9
+the debit machines but we couldn't trust really the wallets that were around like blockchain
+
+0:10:08.9 --> 0:10:16.6
+dot info was garbage and why is the shit coin on the back so back in the day like there was no real
+
+0:10:16.6 --> 0:10:22.9
+alternative to doing like a faster settlement unless you accept zero conf right there was no
+
+0:10:22.9 --> 0:10:31.5
+sort of solution yet and my liability was real so um i actually thought that litecoin was a fairly
+
+0:10:31.5 --> 0:10:40.6
+reasonable solution for faster confirmations for sort of like retail so you could use you know
+
+0:10:40.6 --> 0:10:46.5
+bitcoin to actually do real settlements but you could use like litecoin for little stuff yeah
+
+0:10:46.5 --> 0:10:56.1
+um so then uh yeah so then we we couldn't trust the wallet so we built Coinkite.com as an actual
+
+0:10:56.1 --> 0:11:04.4
+wallet and and then we built the multi-sig stuff and and then all that stuff that came after that
+
+0:11:04.4 --> 0:11:09.6
+what i thought was interesting about the Coinkite wallet was wasn't the the business model
+
+0:11:09.6 --> 0:11:16.2
+it was a percentage fee right you charged yeah so when we launched we were charging i think three
+
+0:11:19.8 --> 0:11:27.1
+remaking the credit card exactly no but like you know that's like how like silly my understandings
+
+0:11:27.1 --> 0:11:34.4
+of the economics of a company like that were right like i mean once you kind of get into it
+
+0:11:34.4 --> 0:11:40.7
+you understand the kind of cost that a payment sort of process or manager like that it's very
+
+0:11:40.7 --> 0:11:47.9
+expensive to maintain money safe and to actually help people do this stuff and you know users don't
+
+0:11:47.9 --> 0:11:53.1
+like to pay for anything so but surprisingly enough we got a lot of users paying us three
+
+0:11:53.1 --> 0:11:57.5
+percent for like a little while and then we kept on dropping the fee right like every month we
+
+0:11:57.5 --> 0:12:03.0
+would drop the fee to see if we get more users and we would so end up we ended up changing the
+
+0:12:03.0 --> 0:12:08.9
+complete business model from like percentage to then like just monthly fees kind of thing and
+
+0:12:08.9 --> 0:12:15.6
+and like standard bank right like you pay them to keep your money safe um and we had the multi-sig
+
+0:12:15.6 --> 0:12:22.4
+stuff which makes it harder for us to take our percentage to because they could just not give us
+
+0:12:24.7 --> 0:12:28.9
+and it's interesting like you're learning about the economics of these systems on the way
+
+0:12:28.9 --> 0:12:34.7
+so were you driven i mean you were talking about like it's money in the computer earlier but like
+
+0:12:34.7 --> 0:12:42.3
+Were you fascinated by money before Bitcoin, economics, or did you sort of come to understand the economics after?
+
+0:12:42.3 --> 0:12:44.0
+No, I came from the tech side.
+
+0:12:44.6 --> 0:12:46.2
+I learned economics later.
+
+0:12:48.5 --> 0:12:52.4
+The arts degree did not give me a very good economic education.
+
+0:12:54.3 --> 0:12:59.8
+And so I came in line with the story of CoinKai, like the iterations with the card.
+
+0:13:01.0 --> 0:13:02.6
+So how did that lead to Open Dime?
+
+0:13:02.6 --> 0:13:05.6
+Like, what made you do hardware from cards?
+
+0:13:05.8 --> 0:13:10.6
+So, we got to a point that we were holding, like, a lot of Bitcoin, like, a lot.
+
+0:13:11.5 --> 0:13:21.3
+And we were fairly quiet in those days, like, in social media and stuff because, you know, we were kind of scared of, like, publicizing too much security concerns, right?
+
+0:13:24.2 --> 0:13:27.2
+And we sort of, like, decided to close it.
+
+0:13:27.3 --> 0:13:28.8
+I'm like, this is not what I want to do in my life.
+
+0:13:28.9 --> 0:13:30.9
+I don't want to hold people's bags.
+
+0:13:31.1 --> 0:13:32.2
+It's a pain in the ass.
+
+0:13:33.1 --> 0:13:38.5
+And we closed it down, disbursed all the funds within like three, four weeks.
+
+0:13:40.2 --> 0:13:45.9
+And then I'm like, okay, let's just go back to hardware, just do hardware.
+
+0:13:46.1 --> 0:13:49.0
+Because we had built the HSMs to run Coinkite.
+
+0:13:49.2 --> 0:13:51.1
+For the actual terminal thing too, right?
+
+0:13:51.2 --> 0:13:52.5
+Yes, we built the terminals too.
+
+0:13:53.0 --> 0:13:56.9
+We essentially, every time we sort of like come up with something, we build the thing to support it.
+
+0:13:58.3 --> 0:14:06.9
+um so yeah so so i wanted to build the complete opposite of coincai.com like the literal opposite
+
+0:14:06.9 --> 0:14:12.9
+and open dime is the ultimate point solution as opposed to you know a connected solution right
+
+0:14:12.9 --> 0:14:19.3
+um so it took us a little while we played with like metal bars we played with like aluminum
+
+0:14:19.3 --> 0:14:27.0
+unfolding things and paper and all kinds of stuff and like but we we couldn't like until sort of
+
+0:14:28.7 --> 0:14:34.6
+we sorted out that you know no like the user doesn't know the private key and we need a safe
+
+0:14:34.6 --> 0:14:41.3
+way of doing that and we also need to appease all the cypher punks we're gonna say that we know the
+
+0:14:41.3 --> 0:14:46.9
+private key so we figure out hey you know let's get the user to initiate the device give some
+
+0:14:46.9 --> 0:14:52.6
+entropy from themselves into the device and then we can prove that we don't know
+
+0:14:52.6 --> 0:14:58.4
+the private key and the user can prove that he doesn't know the private key
+
+0:14:58.8 --> 0:15:01.5
+And the receiver can verify all that too.
+
+0:15:02.4 --> 0:15:05.0
+And that's sort of like, that's that's how open time how OpenDime happened.
+
+0:15:05.3 --> 0:15:09.8
+Let's unpack this a little bit, because I think it's pretty cool how you do the OpenDime entropy.
+
+0:15:12.1 --> 0:15:16.4
+So the idea is that you basically drag a file onto the OpenDime,
+
+0:15:16.4 --> 0:15:19.5
+and then that's used as the entropy, like a user-provided file, right?
+
+0:15:19.5 --> 0:15:19.9
+Exactly.
+
+0:15:20.2 --> 0:15:20.9
+So it's just random data.
+
+0:15:21.0 --> 0:15:21.9
+It's just random data.
+
+0:15:22.1 --> 0:15:27.9
+But random data okay but because you know in that sort of mindset of doing the complete opposite of what we were doing before,
+
+0:15:27.9 --> 0:15:34.7
+He said, we never want to support an app, a website, or like API ever again.
+
+0:15:36.4 --> 0:15:38.9
+We just, we don't want to build apps, period.
+
+0:15:39.9 --> 0:15:43.1
+And so Open Dime was birthed out of laziness almost?
+
+0:15:43.7 --> 0:15:44.3
+Pretty much.
+
+0:15:44.9 --> 0:15:46.3
+Like all good things, right?
+
+0:15:47.1 --> 0:15:48.3
+You shouldn't say laziness.
+
+0:15:48.7 --> 0:15:49.6
+I think it's interesting.
+
+0:15:49.8 --> 0:15:57.2
+Because like Coinkite, you guys have basically, you went through the same process that almost everyone who enters Bitcoin goes through, right?
+
+0:15:57.2 --> 0:16:00.4
+Right. Which is like, oh, this is cool. Like merchants should use this.
+
+0:16:00.6 --> 0:16:02.4
+This is going to be like a merchant processing thing.
+
+0:16:02.6 --> 0:16:07.0
+Oh, no, let's the business model here is to hold people's Bitcoin for them.
+
+0:16:07.1 --> 0:16:09.6
+Right. And then you realize there's not really much money to be made.
+
+0:16:09.8 --> 0:16:10.9
+There's a fucking headache.
+
+0:16:11.1 --> 0:16:15.3
+And then you come all the way full circle to user controls their own keys.
+
+0:16:15.7 --> 0:16:18.8
+We just make the hardware for them and we don't have to touch any of that.
+
+0:16:18.9 --> 0:16:22.6
+Exactly. Bitcoin hates on middlemen.
+
+0:16:23.0 --> 0:16:26.5
+So trying to be a middleman in Bitcoin, you're going to have to pay it somehow.
+
+0:16:26.5 --> 0:16:32.4
+right you're gonna pay through security concerns and then there's all the costs
+
+0:16:32.4 --> 0:16:39.1
+around that it's very tricky and everybody eventually finds that out
+
+0:16:39.1 --> 0:16:44.0
+unless you're an institution right so if we're talking about institutional
+
+0:16:44.7 --> 0:16:50.0
+holdings for Bitcoin now you want to defer the liability to somebody else
+
+0:16:50.0 --> 0:16:54.3
+right because you need to cover your ass that's what like investment funds
+
+0:16:54.3 --> 0:16:57.2
+whatever it will do, they will find some other company to hold the bag
+
+0:16:57.2 --> 0:17:00.1
+and put insurance on it so that they can tell their board,
+
+0:17:00.3 --> 0:17:01.7
+look, you know, it's all insured.
+
+0:17:01.8 --> 0:17:02.5
+We check the boxes.
+
+0:17:02.9 --> 0:17:03.2
+Exactly.
+
+0:17:04.7 --> 0:17:09.4
+And so obviously it's the complete opposite of what you're pushing
+
+0:17:09.4 --> 0:17:11.6
+with the hardware where users take control of their own keys.
+
+0:17:11.7 --> 0:17:15.4
+And what's fascinating to me about the hardware that you've produced
+
+0:17:15.4 --> 0:17:17.9
+is just how transparent and open it is.
+
+0:17:18.1 --> 0:17:22.0
+And that's actually a topic that we talk about a lot on Rabbit Hole Recap
+
+0:17:22.0 --> 0:17:24.3
+is the fickleness of hardware wallets in particular.
+
+0:17:24.6 --> 0:17:27.5
+And you can give advice on a hardware wallet one day
+
+0:17:27.5 --> 0:17:29.4
+and then six months later, it's bad advice.
+
+0:17:29.9 --> 0:17:32.7
+So how does that factor into what you guys are building?
+
+0:17:32.9 --> 0:17:35.8
+So, I mean, so we closed down Coinkite.
+
+0:17:35.9 --> 0:17:37.3
+We needed something for ourselves, right?
+
+0:17:37.5 --> 0:17:39.7
+And I was fairly unsatisfied.
+
+0:17:40.4 --> 0:17:43.2
+I think it's the best, most polite way to put it
+
+0:17:45.0 --> 0:17:47.3
+about the current available solutions
+
+0:17:48.7 --> 0:17:51.2
+because, you know, we do have a background in hardware.
+
+0:17:51.2 --> 0:17:55.2
+So we sort of understood, like, what was missing and what we wanted to do.
+
+0:17:56.8 --> 0:17:58.4
+So we made it.
+
+0:17:59.0 --> 0:18:04.1
+So we made CodeCard, which sort of sits – it solves a bit of the problem.
+
+0:18:04.3 --> 0:18:06.8
+So security is always a set of trade-offs, right?
+
+0:18:07.2 --> 0:18:11.6
+In hardware, you also have the trade-off in terms of being able to manufacture it.
+
+0:18:12.0 --> 0:18:15.5
+It's not just come up with some idea for an app and make it, right?
+
+0:18:15.5 --> 0:18:17.7
+You also need to find the economics to manufacture it.
+
+0:18:17.7 --> 0:18:24.7
+you need to make sure the parts that you want are available to you um and and so yeah it gets
+
+0:18:24.7 --> 0:18:30.3
+it's like it's fairly tricky right it's like a puzzle you have to put together yeah so you know
+
+0:18:30.3 --> 0:18:38.0
+there was one solution that sort of like was open source the fairly old one and uh but but you know
+
+0:18:38.0 --> 0:18:44.4
+there's no physical security whatsoever on it uh and and i noticed the shift in their marketing
+
+0:18:44.4 --> 0:18:49.5
+which used to be secure to now it's sort of like oh there is no such thing as security
+
+0:18:50.2 --> 0:18:54.3
+we're talking about the treasure right you know i'm not gonna name competitors
+
+0:18:56.6 --> 0:19:02.6
+everybody knows which wallets are what um and then the other one it's like you know those guys are
+
+0:19:02.6 --> 0:19:09.6
+actually pros um you know maybe their software is not like what people love but you know the
+
+0:19:09.6 --> 0:19:16.2
+actual hardware is fairly safe. It's fairly good. And it's a very old way of doing security,
+
+0:19:16.8 --> 0:19:22.2
+right? You have a secure element and you put all the stuff in it. But the problem is it needs to
+
+0:19:22.2 --> 0:19:27.2
+be closed source because those vendors are not going to let you open source. So let's expound
+
+0:19:27.2 --> 0:19:31.1
+upon the secure enclave. Like what is it exactly? How does it work in the device?
+
+0:19:31.1 --> 0:19:45.8
+Yes. Imagine like this, right? So you have a standard MCU, like one of them, and this MCU was just designed to sort of like, you know, work on your toaster, you know, work your microwave, you know, do things like that.
+
+0:19:46.0 --> 0:19:53.6
+I mean, nowadays we're sort of starting to care about security in these things, but, you know, these chips were not designed to do any security, right?
+
+0:19:53.7 --> 0:19:59.9
+So you can peel it very easily, you can throw radio at it and make it do things that it's not supposed to, which is one of the attacks.
+
+0:20:01.1 --> 0:20:07.1
+you can read its power to read its calculations so the thing essentially is just sort of like
+
+0:20:07.9 --> 0:20:14.5
+not designed to keep anything safe uh and then a secure enclave or secure
+
+0:20:14.5 --> 0:20:24.0
+element what it does is it has like say uh you have like layers actual physical layers on it
+
+0:20:24.0 --> 0:20:29.9
+that prevent you from doing attacks of peeling very easily anything is doable but the cost to
+
+0:20:29.9 --> 0:20:33.9
+attack that is substantially higher and you can destroy it in the process too so
+
+0:20:33.9 --> 0:20:38.9
+you protect the power reading so you can't so it doesn't leak memory sorry
+
+0:20:38.9 --> 0:20:44.4
+it doesn't leak any calculations through the power you have like monotonic
+
+0:20:44.4 --> 0:20:49.5
+counters these are essentially one-way counters they're verifiable and it's
+
+0:20:49.5 --> 0:20:53.9
+pretty cool because for example when you when you do your math for pin attempts
+
+0:20:53.9 --> 0:20:57.5
+for example right like you can't cheat that because it's inside the monotonic
+
+0:20:57.5 --> 0:21:08.2
+counter um and that's how you keep the data safe um and then you will um you prevent you from from
+
+0:21:08.2 --> 0:21:15.2
+from doing the radio stuff on it um not everything but some of it point is it's designed to do this
+
+0:21:15.2 --> 0:21:21.5
+stuff now the problem is they also have closed source uh for example crypto accelerators right
+
+0:21:21.5 --> 0:21:30.8
+Right. That means you don't have to actually like use a function like a code function to, say, do a cryptographic calculation.
+
+0:21:31.1 --> 0:21:35.4
+You use the actual hardware that already has the curve in it and it will do for you.
+
+0:21:35.6 --> 0:21:41.9
+Right. I don't believe any have any secure element at the moment have a Bitcoin curve on them.
+
+0:21:43.2 --> 0:21:48.0
+But you can use those for other kinds of encryptions that you would do in a device like that.
+
+0:21:49.3 --> 0:22:03.7
+But the problem is, when you do Bitcoin, you really want the code that does Bitcoin calculations to be open, right? Other parts of it, not as important.
+
+0:22:05.7 --> 0:22:11.3
+so essentially in bitcoin we were presented with two these two options right the fully closed
+
+0:22:11.3 --> 0:22:17.9
+the fully open they both extreme sets of trade-offs right so we decided to sort of build
+
+0:22:17.9 --> 0:22:23.9
+something in the middle what we did was we used a general purpose mcu that's not designed for
+
+0:22:23.9 --> 0:22:28.0
+security even though ours has a firewall on it i wouldn't trust with my life
+
+0:22:30.2 --> 0:22:34.7
+to do the open sort of calculations that we need, right?
+
+0:22:34.9 --> 0:22:40.0
+And then we use a very dumb but very secure element
+
+0:22:40.9 --> 0:22:43.6
+just to keep seed secure.
+
+0:22:44.2 --> 0:22:46.6
+It also comes with a TRNG,
+
+0:22:46.8 --> 0:22:49.1
+which is a true random number generator
+
+0:22:49.1 --> 0:22:52.3
+that's verified by, say, NIST kind of thing.
+
+0:22:52.7 --> 0:22:54.7
+So you get those features for free
+
+0:22:54.7 --> 0:23:01.3
+and we don't use any of its crypto to do bitcoin stuff so it's separated exactly it's separate
+
+0:23:01.3 --> 0:23:06.9
+however uh we did convince the manufacturer to let us put the spec out of that chip and
+
+0:23:06.9 --> 0:23:12.5
+the firmware that we load on that chip is also open source okay and there is by the way there
+
+0:23:12.5 --> 0:23:18.8
+is no such thing as open source chips that's a bs marketing uh essentially all the chips you buy
+
+0:23:18.8 --> 0:23:24.6
+our closed source it's just that you can show that the code you're running on
+
+0:23:24.6 --> 0:23:30.4
+those chips is open source there is a few projects out there trying to do
+
+0:23:30.4 --> 0:23:35.5
+open source micros and stuff but in my opinion is hopeless be just a patent
+
+0:23:35.5 --> 0:23:40.4
+stuff patenting hardware is a real thing right like software people get more away
+
+0:23:40.4 --> 0:23:44.9
+with stuff but good luck trying to break those patterns or to do stuff around it
+
+0:23:44.9 --> 0:23:54.6
+And it also costs, right, to make a micro cost, you know, depending on, like, something simple that's not even secure, you know, costs just, you know, $10 million. dollars and then what you're still gonna end up
+
+0:23:55.6 --> 0:24:03.8
+And then you're still going to end up with something that all the same people use, so now you don't have any diversity, you know.
+
+0:24:04.4 --> 0:24:05.3
+It's a problem.
+
+0:24:05.3 --> 0:24:16.5
+Yeah, it's no, it's a fascinating problem and one that is specifically speaking of hardware while it's in leaking data and their security in particular.
+
+0:24:16.7 --> 0:24:21.4
+It's do you think it's close to being solved at all or will ever be solved or.
+
+0:24:22.0 --> 0:24:26.4
+No, you'll never be solved because security is always going to be a set of trade offs.
+
+0:24:28.4 --> 0:24:34.5
+And I think we can still improve the UX on like Bitcoin security substantially.
+
+0:24:38.4 --> 0:24:48.2
+But, you know, it's possible that some of these manufacturers will eventually do chips that can do a little bit better for Bitcoin, for our needs.
+
+0:24:51.2 --> 0:24:53.3
+I mean, Multisig is interesting here, right?
+
+0:24:53.4 --> 0:24:56.3
+Because you can combine hardware that takes different trade-offs.
+
+0:24:56.6 --> 0:24:56.8
+Yes.
+
+0:24:56.9 --> 0:25:03.7
+And you kind of cover your ass in all the different, in most of the different threat vectors, right?
+
+0:25:03.7 --> 0:25:07.0
+Yeah, so multi-sig is tricky.
+
+0:25:09.7 --> 0:25:19.6
+I think the issue, like one of the main issues with Bitcoin security is that most people screw themselves out of their money than getting hacked.
+
+0:25:20.9 --> 0:25:30.9
+So every time you increase complexity on something that like, you know, sort of your last resort thing or whatever, it gets very, it's very dangerous.
+
+0:25:30.9 --> 0:25:36.6
+like you can you can lose your money because you don't have the redeem script because multi-sig now
+
+0:25:37.8 --> 0:25:38.7
+it's essentially
+
+0:25:40.4 --> 0:25:44.5
+i guess the simplest way you could say is like it's kind of like it's not bitcoin anymore
+
+0:25:44.5 --> 0:25:49.9
+it's like you're creating extra complexity on the bitcoin signing of that uh and then you're
+
+0:25:49.9 --> 0:25:56.1
+just telling the network that you signed the transaction right and it's valid but the scripts
+
+0:25:56.8 --> 0:26:05.0
+for the multi-sig setup are very, very custom. I mean, they're made by the people who made the
+
+0:26:05.0 --> 0:26:10.1
+wallet, right? And those, there's no standards on that. I mean, there's some, but it's not like
+
+0:26:10.1 --> 0:26:16.2
+something that, you know, so people can screw themselves that way. So every time you're making
+
+0:26:16.2 --> 0:26:21.9
+your multi-sig setup, make sure you also have a backup of your redeem script. Otherwise you're
+
+0:26:21.9 --> 0:26:28.6
+screwed it's very good advice and now imagine like you die right and then your family has you know
+
+0:26:28.6 --> 0:26:36.8
+this box under you know some mountain you know they take it out it's like you know my crazy cuckoo
+
+0:26:36.8 --> 0:26:43.4
+you know husband left me this box with like these devices that all look ridiculous what are all
+
+0:26:43.4 --> 0:26:49.2
+these calculators exactly right and like how do i redeem this stuff or like how do i take the money
+
+0:26:49.2 --> 0:26:54.4
+out uh and then you're gonna have to what use a consultant that might rob you you know like it
+
+0:26:54.4 --> 0:27:02.7
+gets very tricky so simplicity goes a long way i think that you should you should only increase
+
+0:27:02.7 --> 0:27:08.3
+the complexity of your setup as you learn enough to do it right so like
+
+0:27:10.4 --> 0:27:16.3
+go as far as you personally can and feel comfortable and then slowly increase that right
+
+0:27:16.3 --> 0:27:29.0
+It's not just, like, a smart person goes on some podcast or whatever and sort of, like, says, oh, dude, you know, like, there's all these problems, you know, maybe you should, you know, use it this way or that way.
+
+0:27:30.0 --> 0:27:36.3
+That's great, but that person has extreme understanding of the trade-offs and the setup, yeah.
+
+0:27:36.7 --> 0:27:37.1
+Exactly.
+
+0:27:37.4 --> 0:27:44.0
+It's, I think, that's why I love having Matt O'Dell as a co-host here because he helps handhold me through this stuff.
+
+0:27:44.0 --> 0:27:50.8
+he's uh you're definitely more adept at at setting this stuff up than i am and but it is like again
+
+0:27:50.8 --> 0:27:54.6
+like going back to the fact of trying to educate people about this stuff it is hard it's like
+
+0:27:54.6 --> 0:28:02.0
+it's super intimidating it is very intimidating yeah i i get i get anxious almost yeah no it's
+
+0:28:02.0 --> 0:28:08.4
+this stuff is not easy like i mean and you know like it's there's a reason why you know ethereum
+
+0:28:08.4 --> 0:28:13.6
+devs build javascript crap you know what i mean because like that's easy
+
+0:28:14.9 --> 0:28:18.8
+you know like building harder stuff and like actually working through these problems
+
+0:28:18.8 --> 0:28:23.0
+it's not easy so what's what's the brainstorming of coming up with these solutions like are you
+
+0:28:23.0 --> 0:28:27.8
+like whiteboarding it or are you just like deep in thought you know we have our uh scrum morning
+
+0:28:27.8 --> 0:28:35.8
+meetings you know no no we normally just sort of like you know uh we either meet like downtown or
+
+0:28:35.8 --> 0:28:42.2
+like in toronto or like because we both work from home and uh we normally just skype or whatever
+
+0:28:42.2 --> 0:28:49.2
+and uh you know we chat about things we want to make we have like piles and piles of ideas and
+
+0:28:49.2 --> 0:28:53.5
+we have like we write them down like in those documents we just keep on listing listing them
+
+0:28:53.5 --> 0:28:58.7
+and like sometimes we sort of investigate them slightly more like further to see if they're
+
+0:28:58.7 --> 0:29:03.9
+like economically viable because we harder like you you have to think like okay how much is this
+
+0:29:03.9 --> 0:29:09.0
+going to cost how much it's going to cost to make and then like what are the hidden costs in this
+
+0:29:09.0 --> 0:29:16.5
+you know shipping of that and all that all that stuff um but oftentimes we actually make the stuff
+
+0:29:16.5 --> 0:29:22.7
+at least one offs kind of thing so like i have like boxes in my basement of like crap we played
+
+0:29:22.7 --> 0:29:30.3
+with or tried to do so like how many how many iterations it depends i mean like open time like
+
+0:29:30.3 --> 0:29:35.5
+we had a lot of iterations it's kind of funny but the first version of the open
+
+0:29:35.5 --> 0:29:39.7
+diamond was actually something that more resembles the cold card really yeah we
+
+0:29:39.7 --> 0:29:45.5
+had a screen on it we had a QR camera on it it was going to be sort of this more
+
+0:29:45.5 --> 0:29:49.4
+harder wallet thing but then we sort of gave up that for a while and then sort
+
+0:29:49.4 --> 0:29:56.8
+of became what it is yeah I mean it's a
+
+0:29:57.3 --> 0:30:02.6
+So you go through a lot of iterations until you sort of sort out, especially for the manufacturing.
+
+0:30:03.7 --> 0:30:07.5
+And when you have epiphanies about like what's going to work and what's not, like how does that happen?
+
+0:30:07.5 --> 0:30:11.8
+Does it happen through use or are you like somewhere random and you're like, ah, this is what I need to do?
+
+0:30:12.2 --> 0:30:15.3
+Yeah, and oftentimes it's really solve your own problems.
+
+0:30:15.6 --> 0:30:18.2
+It's like, God damn it, I can't do this.
+
+0:30:18.3 --> 0:30:19.2
+Okay, can we make this?
+
+0:30:23.6 --> 0:30:27.2
+So, I mean, I think that the cold card is the best wallet on the market right now.
+
+0:30:27.3 --> 0:30:29.1
+I think it was an absolute game changer.
+
+0:30:29.1 --> 0:30:33.4
+It was a huge step improvement from the existing hardware wallets.
+
+0:30:34.2 --> 0:30:35.8
+But nothing's perfect, right?
+
+0:30:36.1 --> 0:30:42.2
+So as the creator of the cold card wallet, what do you think are the major weaknesses that it has right now?
+
+0:30:42.3 --> 0:30:47.5
+So there is a known attack vector that security researcher exploited.
+
+0:30:47.7 --> 0:30:50.9
+We wrote a blog post about it in the first, first version.
+
+0:30:51.6 --> 0:30:59.2
+uh we improved the so we made it much harder uh for him to to get to the secure element bus
+
+0:31:00.7 --> 0:31:07.2
+so essentially what you could do is you could you could you could try to rom dump the mcu
+
+0:31:07.7 --> 0:31:13.0
+and then unencrypt some stuff and then take the pairing secret that you need to talk to the secure
+
+0:31:13.0 --> 0:31:20.0
+element and then you can disorder the secure element out uh put it in a little rig that
+
+0:31:20.0 --> 0:31:24.9
+reads those but you could break it in the process of doing that too and then once you do that you
+
+0:31:24.9 --> 0:31:33.2
+can try to brute force the pin um but now we have we have a better bus there so we can't attach
+
+0:31:33.2 --> 0:31:41.5
+wires to it and we also uh cover now the secure element of epoxy on this version okay um so the
+
+0:31:41.5 --> 0:31:47.9
+thing is there is even with a secure element like like the ultimate sort of secure element right
+
+0:31:47.9 --> 0:31:53.4
+There is still, like, the time is ticking if somebody has physical control of it, right?
+
+0:31:53.6 --> 0:32:02.7
+So I'd say, like, you know, one week, it's pretty doable with most secure elements.
+
+0:32:02.8 --> 0:32:07.9
+You can send to the right facility, they'll peel it, they'll do whatever, you know, done.
+
+0:32:07.9 --> 0:32:19.4
+uh now um with uh with the next version of code card uh we're we're upgrading the sc the secure
+
+0:32:19.4 --> 0:32:27.0
+element to the next version of it um we plan on storing the stuff inside the sc encrypted as well
+
+0:32:27.0 --> 0:32:32.5
+because there's going to be more room so that so even if you dump that you're not going to be able
+
+0:32:32.5 --> 0:32:38.7
+to know what's inside yeah so like essentially like the idea with security is always security
+
+0:32:38.7 --> 0:32:44.8
+in depth right like so you keep on making the attacker spend more money right so we make the
+
+0:32:44.8 --> 0:32:50.2
+money bags that's what the bag that the cold card comes in you know it costs for them to make a fake
+
+0:32:50.2 --> 0:32:56.0
+bag right and then we add the the serial numbers so the serial number is also in the bag and inside
+
+0:32:56.0 --> 0:33:02.2
+the secure element so they can't just use any bag right and then we use the clear cases and the case
+
+0:33:02.2 --> 0:33:07.7
+you can actually inspect the device and then the case is also sealed so you'd have to break the
+
+0:33:07.7 --> 0:33:14.7
+case to change something inside and then on top of that we do the the you have the two words in
+
+0:33:14.7 --> 0:33:19.3
+between the first part of the pin and second part of the pin so somebody did manage to do a fairly
+
+0:33:19.3 --> 0:33:25.1
+advanced attack to replace to try to fish your pin out we didn't even have to be that advanced
+
+0:33:25.1 --> 0:33:29.4
+right they could just switch the device exactly right but they'd have to make it one that would
+
+0:33:29.4 --> 0:33:33.2
+look fairly similar right and and then the retrieval of that information is hard too
+
+0:33:33.2 --> 0:33:37.4
+to have to have radio on it or something um but then you know you stop because the pin
+
+0:33:37.4 --> 0:33:42.5
+is going to show you the words it's not there this is fairly old anti-phishing tactic right
+
+0:33:42.5 --> 0:33:46.6
+like remember like some banks used to actually put a picture that you have to recognize before
+
+0:33:46.6 --> 0:33:53.1
+you put your password yes yep so mine was an apple yep and then you can load your own firmware
+
+0:33:54.4 --> 0:33:56.7
+and you blast it, you sign it with your pin.
+
+0:33:57.6 --> 0:33:59.6
+So, you know, keep on increasing the cost
+
+0:33:59.6 --> 0:34:02.1
+and making the competition sweat is fun too.
+
+0:34:02.5 --> 0:34:03.3
+Yeah, know that.
+
+0:34:03.4 --> 0:34:05.5
+And then there's also like weird ways
+
+0:34:05.5 --> 0:34:09.9
+through which your privacy and security can be compromised.
+
+0:34:09.9 --> 0:34:12.0
+And like the original cold card, right,
+
+0:34:12.0 --> 0:34:12.6
+it was like the buttons,
+
+0:34:12.7 --> 0:34:14.2
+like you could see if you're putting your pin in
+
+0:34:14.2 --> 0:34:15.6
+and like the buttons were wearing down,
+
+0:34:15.8 --> 0:34:17.5
+you'd be able to sort of be like,
+
+0:34:17.5 --> 0:34:19.2
+all right, these four numbers are part of the pin
+
+0:34:19.2 --> 0:34:20.9
+and some combination of this.
+
+0:34:20.9 --> 0:34:26.4
+And it's like something that maybe most people don't think about, but it's like there's small things like that factor into this.
+
+0:34:26.6 --> 0:34:29.4
+It's, you know, there's no perfect solution, right?
+
+0:34:30.2 --> 0:34:36.2
+And at the end of the day, somebody can sort of still put a gun to your head and say, give me, right?
+
+0:34:36.3 --> 0:34:36.8
+Give it to me.
+
+0:34:37.0 --> 0:34:37.2
+Exactly.
+
+0:34:37.2 --> 0:34:37.7
+Hand it over.
+
+0:34:38.2 --> 0:34:41.2
+And that's when you use your brick me pin and you say, I don't have it anymore.
+
+0:34:42.2 --> 0:34:42.7
+Shoot me.
+
+0:34:42.9 --> 0:34:44.3
+I went boating last week, dude.
+
+0:34:44.3 --> 0:34:45.5
+You would call it me at a bad time.
+
+0:34:47.9 --> 0:34:50.3
+So this is a question I have.
+
+0:34:50.3 --> 0:34:56.2
+like i don't like this is a well-known fact on this show i don't like moving bitcoin at all um
+
+0:34:56.2 --> 0:35:02.2
+that's the best sort of solution for it right it's just don't move it right but so what would
+
+0:35:02.2 --> 0:35:07.0
+you recommend like as you're putting out newer iterations of the cold card and newer versions
+
+0:35:08.9 --> 0:35:14.6
+uh do you recommend people move their storage to new stuff so so but the way we do it is you
+
+0:35:14.6 --> 0:35:18.7
+don't have to move the coins right it's just you just move the seed yeah we
+
+0:35:18.7 --> 0:35:23.7
+actually preferably use the encrypted backup solution and then you know
+
+0:35:23.7 --> 0:35:28.4
+restore yes wipe your SD card exactly what your current device exactly no you
+
+0:35:28.4 --> 0:35:33.2
+put your tin foil hat properly your tin foil outfit tin foil underwear you know
+
+0:35:33.2 --> 0:35:37.3
+you get in your Faraday cage if your Faraday tent you know you can buy those
+
+0:35:37.3 --> 0:35:43.4
+and you know you transfer the seed from one to the other and then you know you
+
+0:35:43.4 --> 0:35:50.4
+take your old cold car to the range and you show a good time so you do recommend as new cold cars
+
+0:35:50.4 --> 0:35:55.4
+come out people pour their seats to the new one yeah like and the thing is i i find that like
+
+0:35:55.4 --> 0:36:02.4
+around the hundred dollar price point right uh it's fairly like reasonable for you to to to sort
+
+0:36:02.4 --> 0:36:09.0
+of upgrade to to the newest and greatest because you know you're trying to hold like substantial
+
+0:36:09.0 --> 0:36:16.8
+money uh and you know like just look at your banking fees i mean like you know like how much
+
+0:36:16.8 --> 0:36:21.9
+a bank takes from you to do this stuff and then you have this little device that cost 100 bucks
+
+0:36:21.9 --> 0:36:28.1
+that you have your wealth on you know like it's like yeah upgrade it you know and also by buying
+
+0:36:28.1 --> 0:36:37.9
+stuff you make us sort of validate and sort of uh uh put the time and the money to keep on improving
+
+0:36:37.9 --> 0:36:44.4
+it right it's like because we're not charging a membership right so if you want upgrades it's
+
+0:36:44.4 --> 0:36:49.4
+like buy the newer stuff so we can keep on making the upgrades right or the even the firmware stuff
+
+0:36:51.0 --> 0:36:57.8
+um yeah yeah it's good it makes makes sense but it is like i mean i have eight cold cards right
+
+0:36:57.8 --> 0:37:01.8
+now yeah i think it's like kind of an issue i kind of have a problem and then i saw that you
+
+0:37:01.8 --> 0:37:07.8
+were you you put epoxy on them now now i just want to get more that's right yeah serial hoarder
+
+0:37:07.8 --> 0:37:14.8
+over here whether it's bitcoin cold cards urls uh i love my hardware too though it's uh it's fun
+
+0:37:14.8 --> 0:37:20.1
+to play these little devices i mean like it's kind of weird that's what i i'm actually banking
+
+0:37:20.1 --> 0:37:26.4
+on like a collection of hardware making me some satoshis in the future yeah like the 21 computer
+
+0:37:26.4 --> 0:37:33.9
+uh original treasure and stuff like that and i think like the most important security thing
+
+0:37:33.9 --> 0:37:40.4
+you could ever do is privacy just don't talk about it no or like even worse like don't ever
+
+0:37:40.4 --> 0:37:46.1
+connect like the device to anything that's connected to the internet right so like because
+
+0:37:46.1 --> 0:37:52.7
+you know if your hardware wallet vendor forces you to connect to their servers to activate the
+
+0:37:52.7 --> 0:37:58.6
+wallet you're essentially saying hey this is my serial number you know i know you promised not
+
+0:37:58.6 --> 0:38:03.4
+to keep the information but the information is out yeah let's talk about that because i mean
+
+0:38:03.4 --> 0:38:10.1
+the out of the three big hardware wallet vendors you being one of them you're the only guys that
+
+0:38:10.1 --> 0:38:15.9
+like the other hardware wallets work with other software but you're the only guys who don't have
+
+0:38:15.9 --> 0:38:20.0
+your own software you've just chosen to opt out of that situation in the first place right like
+
+0:38:20.0 --> 0:38:24.4
+if you're connecting through like a ledger or trezor through their their built-in software
+
+0:38:24.4 --> 0:38:29.3
+their web wallet or ledger live now has like a separate app that they use um like everything
+
+0:38:29.3 --> 0:38:34.8
+is getting sent to their servers no it's privacy bad privacy by default which i don't subscribe to
+
+0:38:34.8 --> 0:38:43.0
+it's terrible um you know both those walls can be used with uh with like say electrum or you know
+
+0:38:43.0 --> 0:38:48.5
+now hwi but if you have to activate the device and most people are lazy they're going to just
+
+0:38:48.5 --> 0:38:57.0
+use the web stuff anyways it's like kind of like what's the point yeah i mean you know that was the
+
+0:38:57.0 --> 0:39:01.2
+main thing behind like making a device that doesn't need to be connected to a computer right
+
+0:39:01.2 --> 0:39:05.8
+like you just use the microsd if you you can connect it right if you wanted to yeah or especially
+
+0:39:05.8 --> 0:39:10.3
+maybe it's your warm wallet you know your warm wallet sits on your desk is connected who cares
+
+0:39:10.3 --> 0:39:17.5
+right but for real hodling like you know the stuff should be done cold you know because again there
+
+0:39:17.5 --> 0:39:22.9
+is no perfect solution so you don't know if there is some radios like attack now some side channel
+
+0:39:22.9 --> 0:39:30.0
+attack that's new and great and actually works and it works remote so the best thing you can do is
+
+0:39:30.0 --> 0:39:37.0
+just opt out so i mean on that tangent one of the things i thought was really cool about the cold
+
+0:39:37.0 --> 0:39:42.8
+card is that you you use the sd card as like a like a ferry you like you're you're moving data
+
+0:39:42.8 --> 0:39:48.5
+back and forth between the computer um but there is a privacy risk there right because you have this
+
+0:39:48.5 --> 0:39:53.3
+the skeleton wallet that you're moving onto your computer if someone gets access to that skeleton
+
+0:39:53.3 --> 0:39:59.9
+wallet um then they have all your addresses all your past and future addresses yes uh yeah depends
+
+0:39:59.9 --> 0:40:06.1
+on how you set up but yes so and is that that's unavoidable right like how do you avoid that no
+
+0:40:06.1 --> 0:40:12.0
+ish so because what you could do is you could have you can have a a an air gap computer right
+
+0:40:12.0 --> 0:40:16.5
+like a laptop that you sort of like drilled out the microphones and you did your proper
+
+0:40:16.5 --> 0:40:23.7
+sanitation of the laptop um and you have the laptop have the actual wallet so like you have
+
+0:40:23.7 --> 0:40:32.3
+a lectern on it you have your full node on it or something um and on that laptop you you do the you
+
+0:40:32.3 --> 0:40:38.1
+create the transactions right and then uh you sign it with a code card and then you broadcast it on
+
+0:40:38.1 --> 0:40:42.5
+another computer right right that's the best way to do it exactly so it's not very user friendly
+
+0:40:42.5 --> 0:40:54.7
+Exactly. And because if you are using your own node and you have, say, Electrum pointed to it, right, you're not broadcasting to anybody your addresses.
+
+0:40:55.1 --> 0:40:57.4
+So you have way more privacy that way.
+
+0:40:59.2 --> 0:41:02.8
+And then you can also use, say, Wasabi to anonymize your stuff.
+
+0:41:05.2 --> 0:41:09.2
+But, yeah, again, it's one of those things where you have to pick your tradeoffs.
+
+0:41:09.2 --> 0:41:15.2
+and i think like one thing that maybe it's not talked enough uh it's like fun segregation like
+
+0:41:15.2 --> 0:41:22.7
+you know create your your cold bio one cold bio two your warm one your warm two you know you're
+
+0:41:22.7 --> 0:41:30.9
+hot you know and then do coin selection right like select which utxo you're gonna use to send
+
+0:41:30.9 --> 0:41:37.8
+money out um and with those very basic things that you know those are available to pretty much
+
+0:41:37.8 --> 0:41:45.0
+any normal user as opposed to super complicated stuff uh you already do a great job of privacy
+
+0:41:45.0 --> 0:41:51.1
+right just not commingling stuff because you know a bad guy can only take away what he knows he can
+
+0:41:51.1 --> 0:41:58.2
+take away right if he doesn't know he exists like he can't take away yeah no it's again the nuance
+
+0:41:58.2 --> 0:42:04.9
+to all this is i don't want to say perplexing it's like it's daunting it's very daunting the
+
+0:42:04.9 --> 0:42:09.3
+nuance to it and so do you see this nuance getting better over time or do you think this is the price
+
+0:42:09.3 --> 0:42:14.3
+we have to pay for this yeah it's a little bit depressing you know it's kind of like buddy you
+
+0:42:14.3 --> 0:42:20.2
+want to be your own bank toughen up yeah you know like i see bitcoin is like wells fargo crossing
+
+0:42:20.2 --> 0:42:26.4
+us with shotguns you know like it really is like that's being your own bank yeah being your own
+
+0:42:26.4 --> 0:42:31.3
+bank will never be the easiest no it'll never be as easy there is a cost and remember right like
+
+0:42:31.3 --> 0:42:36.8
+there's all these institutions that started by offering services to keep your stuff safe i mean
+
+0:42:36.8 --> 0:42:45.1
+they kind of screw up through the through the way through the years but uh but you know this cost
+
+0:42:45.1 --> 0:42:51.3
+that you used to defer to somebody else now it's on you right um and and education really is
+
+0:42:51.3 --> 0:42:59.8
+everything um it's uh it's one of my yeah it's one of my dot experience i guess like are people
+
+0:42:59.8 --> 0:43:04.6
+willing to learn will they be willing to learn and i mean it's we're at the bitblock boom conference
+
+0:43:04.6 --> 0:43:11.5
+and uh bitstein just went on a great tear uh about me more affair but like lowering time
+
+0:43:11.5 --> 0:43:17.6
+preference was part of it and does bitcoin fix everything the fact like if you're if you're
+
+0:43:17.6 --> 0:43:23.0
+thinking about bitcoin and saving money for the future then you're more inclined to learn about
+
+0:43:23.0 --> 0:43:28.5
+how to secure it and then you just become smarter and by knowing how to use more stuff like does
+
+0:43:28.5 --> 0:43:35.0
+bitcoin fix everything does it create the incentive to learn more i'm asking you're asking
+
+0:43:35.0 --> 0:43:40.8
+me yeah i don't know i mean i i it's it's it obviously doesn't literally fix everything but
+
+0:43:40.8 --> 0:43:46.8
+it fixes a lot of things and it helps set up a better mindset to life in general um and i i mean
+
+0:43:46.8 --> 0:43:50.3
+in terms of bitcoin storage like the longer you're in bitcoin the more bitcoin you hold
+
+0:43:50.3 --> 0:43:55.9
+like the the more you have to learn so you're compelled you're compelled to learn um in terms
+
+0:43:55.9 --> 0:44:02.2
+of like simplicity like like really the path to go to as simple and as secure as possible is is
+
+0:44:02.2 --> 0:44:08.0
+probably through the creation of of solid hardware right so the way i like to say it's like see
+
+0:44:08.0 --> 0:44:13.6
+passwords right like for websites and things it's still all crap right we still haven't even solved
+
+0:44:13.6 --> 0:44:19.9
+that problem i mean look at even yubi key got owned and disastrous situation so like bluetooth
+
+0:44:19.9 --> 0:44:25.4
+it's just gonna it's it's it's this is this is i don't think this is a like a a fully solvable
+
+0:44:25.4 --> 0:44:31.9
+problem um and i think that you know we are fortunate that we get to just do bitcoin all
+
+0:44:31.9 --> 0:44:39.1
+day so we get to also know all this stuff right but like you know your average no coiner goes
+
+0:44:39.1 --> 0:44:48.3
+and buys a few coins of course he he's gonna keep it on on the lead coinbase um or cash app
+
+0:44:48.3 --> 0:44:57.4
+um and shout out cash out yeah no it's and and and you kind of should initially i think
+
+0:44:57.8 --> 0:45:07.2
+I think we can't, like, force and we shouldn't force people to go to punch above their weight until they're ready because, you know, their stuff depends on it, right?
+
+0:45:07.3 --> 0:45:14.9
+Like, I mean, if we keep on telling people to just do more complicated stuff without, like, getting them there, they're going to screw themselves out of their money.
+
+0:45:14.9 --> 0:45:30.4
+That's why I like a shout to Corey Clifston coming out with giving Bitcoin where you give somebody Bitcoin, but for them to access it, they have to go through the process of learning what a private public key pair is, what a private key is, how to secure it, how to secure a seed phrase.
+
+0:45:30.6 --> 0:45:36.5
+And then once you've proved that you have at least a base knowledge, then you can get the UTXO sent to you.
+
+0:45:36.9 --> 0:45:40.5
+Yeah, it's and I think we'll get better.
+
+0:45:40.5 --> 0:45:49.1
+I think, like, because I don't think it's fixable, like, fully fixable, but it doesn't mean it won't get much better.
+
+0:45:49.3 --> 0:45:55.3
+Yeah, and the UX, again, like, the UX surrounding, like, services like that where it's like, all right, you want to hold Bitcoin?
+
+0:45:55.8 --> 0:46:04.0
+Here, here's a beginner's guide to learning what you're going to need to know when you're custodying your own stuff.
+
+0:46:04.4 --> 0:46:08.2
+I think the issue is, like, the incentives are not there for the UX stuff.
+
+0:46:08.7 --> 0:46:12.4
+like they really aren't i mean you know you look at even bitcoin aren't they though
+
+0:46:12.4 --> 0:46:17.8
+no make it make it easier for people to hold bitcoin therefore yeah sure the circular economy
+
+0:46:17.8 --> 0:46:25.9
+yeah like i i that in that i agree but because it's not directly related to the ux um i think
+
+0:46:25.9 --> 0:46:30.1
+the incentives are simply not there because otherwise we would already have seen it's been
+
+0:46:30.1 --> 0:46:37.6
+10 years we've already we would be seeing like better easier to use and we see that on the on
+
+0:46:37.6 --> 0:46:43.9
+the custodial stuff and on the like the the closed source stuff because then the incentive is there
+
+0:46:43.9 --> 0:46:48.9
+the business model isn't really there exactly there's no business model for you to keep a wallet
+
+0:46:49.4 --> 0:46:56.9
+you know right now i mean it's essentially like a lot of you know on the sort of like on the cold
+
+0:46:56.9 --> 0:47:03.4
+side on the security side or on like on the consensus side yes the incentive is there for
+
+0:47:03.4 --> 0:47:12.1
+you to keep bitcoin going so your bag keeps on going too right but on the more user level there
+
+0:47:12.1 --> 0:47:19.0
+really is no incentive for somebody to put all the time doing the ux ui for some you know some
+
+0:47:19.0 --> 0:47:24.3
+security setup uh because you know what he's not gonna get paid it's gonna be and you know what
+
+0:47:24.3 --> 0:47:30.9
+donation or something exactly donationware has limits right uh eventually like people
+
+0:47:30.9 --> 0:47:35.3
+when i get paid or and they should like i mean you should make money out of the stuff you make
+
+0:47:35.3 --> 0:47:39.6
+no i wholeheartedly agree that's like the fact that's actually something i've been thinking a
+
+0:47:39.6 --> 0:47:44.5
+lot about lately is like people trying to come to grip or not being able to come to grips that
+
+0:47:44.5 --> 0:47:49.4
+this is all open source software and you should be contributing to that open source effort and
+
+0:47:49.4 --> 0:47:53.7
+by doing that you're sharing your work with the world and again it can be forked and stuff like
+
+0:47:53.7 --> 0:47:59.5
+that and i do think there's a mental block not a mental block but a lot of people are
+
+0:48:00.2 --> 0:48:05.0
+trying to monetize this stuff and it's like oh you can open source it and it's it's
+
+0:48:06.2 --> 0:48:11.2
+again i i just find like there's this like weird area we find ourselves in 10 years in
+
+0:48:11.2 --> 0:48:16.1
+where people are trying to monetize the open source nature of it and it's not easy it's not
+
+0:48:16.1 --> 0:48:20.6
+maybe it's not possible and how do you how do you break i mean look at the asymmetry right
+
+0:48:20.6 --> 0:48:25.8
+even on Coinkite.com you know you had people like keeping millions millions worth of bitcoin
+
+0:48:25.8 --> 0:48:32.5
+right and like paying us say 30 bucks a month it's like and that was already on the higher
+
+0:48:32.5 --> 0:48:39.3
+account kind of stuff and like and complaining it's like buddy you're paying me 30 million sorry
+
+0:48:39.3 --> 0:48:45.4
+30 dollars a month to do you know this now if your institution you go pay biggo and biggo had big goal and big goal had
+
+0:48:45.4 --> 0:48:50.3
+to change their business model too they they charge their basis point or whatever on transactions
+
+0:48:50.3 --> 0:48:55.6
+because there really is no other way is that what their business model is now i think it is
+
+0:48:55.6 --> 0:49:00.8
+i don't know the last time i check was probably a couple years ago don't really pay attention to
+
+0:49:00.8 --> 0:49:06.8
+uh i think they yeah they charge like percentage essentially the interesting one is i would say
+
+0:49:06.8 --> 0:49:12.8
+like the reverse of that is that both wasabi and samurai are kind of figuring out a way to
+
+0:49:12.8 --> 0:49:19.2
+to take a profit off of the privacy aspect right i mean like wasabi is probably the most user
+
+0:49:19.2 --> 0:49:24.1
+friendly software wallet we've had like the best ux i mean it still needs a long way to go
+
+0:49:24.1 --> 0:49:28.6
+but like they're making a decent sized profit like you can track like how much they're making
+
+0:49:28.6 --> 0:49:35.8
+from the mixing services yeah i but see that's a value add service right that's not the the wallet
+
+0:49:35.8 --> 0:49:42.7
+itself right so now you're just making that service subsidize the wallet right but eventually
+
+0:49:43.4 --> 0:49:49.4
+you know maybe not maybe they would just keep on and go because it's fun but the incentive for them
+
+0:49:49.4 --> 0:49:55.5
+is going to be to offer just a mixing service as it gets more complicated more people more support
+
+0:49:55.5 --> 0:49:59.3
+and all this stuff like look at joint markets right you can make money on joint markets
+
+0:49:59.9 --> 0:50:07.1
+by just being a maker exactly market making right so but there is no ui there is nothing right that's
+
+0:50:07.1 --> 0:50:15.0
+the service right there uh so you know it is tricky uh maybe on the phone is a little different
+
+0:50:15.0 --> 0:50:22.7
+with samurai for example right because now the stuff is on the phone uh so you need that wallet
+
+0:50:22.7 --> 0:50:29.0
+that ui on the phone so you force them to keep on improving the ui on the phone so that they can
+
+0:50:29.0 --> 0:50:33.9
+make their money from the mix it's like a funnel into their you know they they also like they sell
+
+0:50:33.9 --> 0:50:38.8
+a node and then they they have the the app and everything and all of it funnels into their value
+
+0:50:38.8 --> 0:50:43.7
+add services while the whole thing is still open source and it's harder to fork out something like
+
+0:50:43.7 --> 0:50:49.0
+that because there's such a network effect in terms of liquidity and and whatnot i mean i feel
+
+0:50:49.0 --> 0:50:54.5
+like that's kind of got to be to to bring the most security and sovereignty to like the average
+
+0:50:54.5 --> 0:51:01.7
+person like you kind of need like a full stack of of hardware and and software where like they're
+
+0:51:01.7 --> 0:51:08.7
+like handheld kind of through the whole process yeah i think i i still think i keep on trying
+
+0:51:08.7 --> 0:51:17.0
+to convince adam back to just uh uh make a sort of set up a set up setup a setup box you know for the satellite so
+
+0:51:17.0 --> 0:51:21.7
+like you know you have this box that's what i want you know like it's like it has ethernet on it
+
+0:51:21.7 --> 0:51:26.9
+it's connected to the internet it also has a satellite in the roof it has hard drive on it
+
+0:51:26.9 --> 0:51:31.4
+it has like decent process so it's essentially running a full node taking the feed from the
+
+0:51:31.4 --> 0:51:37.0
+satellite for like extra checking or in case you lose the internet uh and then like that's your
+
+0:51:37.0 --> 0:51:42.1
+home node everybody has a home node it's connecting to the satellite you know and then it's running
+
+0:51:42.1 --> 0:51:47.7
+maybe electrum uh electrum uh private server on it or something and then you have your laptop that
+
+0:51:47.7 --> 0:51:53.0
+connects your own node and and you know you know it's self-validation really if you're not self
+
+0:51:53.0 --> 0:52:01.0
+validating you're not doing bitcoin and uh and then you know like you can use this laptop for
+
+0:52:01.0 --> 0:52:08.5
+to the signing to create the psbt transactions right um but like this is a huge paradigm shift
+
+0:52:08.5 --> 0:52:16.5
+for the average consumer world to move into right it's gonna take a long time yeah a very long time
+
+0:52:16.5 --> 0:52:21.7
+and i'm happy you brought the satellites because that's just like an another interesting part of
+
+0:52:21.7 --> 0:52:26.0
+bitcoin it's like hey uh yeah you can send transactions via the internet which the layman
+
+0:52:26.0 --> 0:52:29.0
+probably doesn't even understand to begin with it's like oh yeah you can actually send transactions
+
+0:52:29.0 --> 0:52:34.1
+via satellite as well and this is something i love about you is that you're fascinated with ham
+
+0:52:34.1 --> 0:52:40.3
+radio and you sent private keys via ham radio to sam patterson correct yeah i sent i sent uh
+
+0:52:40.3 --> 0:52:49.8
+to sam it was a private key uh was a three word brain wallet yeah but i did send the salt over a
+
+0:52:49.8 --> 0:52:56.8
+different channel i think was going to and then i did it anyways uh and then i i sent uh then i
+
+0:52:56.8 --> 0:52:59.7
+I sent, I think, Elaine a transaction for her to broadcast for me.
+
+0:53:00.4 --> 0:53:03.3
+And then we did a lightning transaction, too.
+
+0:53:06.3 --> 0:53:12.9
+It's kind of a weird, like, ham is, like, the most useless and most useful hobby you'll ever have.
+
+0:53:13.0 --> 0:53:14.1
+How did you get into it?
+
+0:53:16.5 --> 0:53:17.7
+Peter had a license.
+
+0:53:18.5 --> 0:53:20.0
+And I used to, like...
+
+0:53:20.0 --> 0:53:20.8
+Your partner, Peter.
+
+0:53:20.9 --> 0:53:21.0
+Yeah.
+
+0:53:21.3 --> 0:53:24.9
+I used to have, like, a boat license back in Brazil.
+
+0:53:24.9 --> 0:53:30.9
+and i had like you know radios and stuff i've always sort of been into radios uh but i decided
+
+0:53:30.9 --> 0:53:38.3
+to actually get a license so i could do more interesting stuff um you know it's an unfortunate
+
+0:53:38.9 --> 0:53:44.6
+place where most of the hams are like boot leakers uh but because they're
+
+0:53:45.1 --> 0:53:49.8
+but leakers yeah yeah they're very afraid of losing the spectrum you know so yeah so what's
+
+0:53:49.8 --> 0:53:54.7
+let's talk about so what's the deal you have to get a license to send messages on a certain frequency
+
+0:53:54.9 --> 0:54:01.1
+yeah okay and and essentially like in most countries uh hams are actually allocated
+
+0:54:01.6 --> 0:54:07.6
+uh a decent chunk of spectrum on pretty much every band like including bands for cell phones
+
+0:54:07.6 --> 0:54:12.1
+and all this like we have bands and almost everything all the way to like 10 giga gigahertz
+
+0:54:12.1 --> 0:54:17.1
+kind of thing it's pretty crazy that's what uh it was crazy learning from richard myers who's working
+
+0:54:17.1 --> 0:54:24.0
+on uh the mesh network why can't why is it escaping me right now it's just like um go to
+
+0:54:24.0 --> 0:54:24.3
+Lot 49.
+
+0:54:24.5 --> 0:54:26.2
+Yeah, Lot 49, GoTana, TXTana.
+
+0:54:28.0 --> 0:54:29.1
+Conceptually, it's a crazy thing.
+
+0:54:29.2 --> 0:54:34.6
+There's just, like, different frequencies of radio waves that are all around us at all times that you can connect to and send messages from.
+
+0:54:34.7 --> 0:54:37.4
+And how the hell does that become, like, a license thing?
+
+0:54:37.4 --> 0:54:38.2
+You're talking about physics.
+
+0:54:38.5 --> 0:54:44.5
+Yeah, well, so, like, you know, like, before there was, like, commercial, military, or state radio.
+
+0:54:44.6 --> 0:54:48.8
+It was actually, like, amateur people talking to each other, like Marconi kind of deal, right?
+
+0:54:48.8 --> 0:54:59.3
+uh and you can do a lot of damage with with like uh radio stuff right you have a lot of power
+
+0:54:59.3 --> 0:55:04.8
+you could like stop flights like really yeah like you could you could jam
+
+0:55:06.1 --> 0:55:11.9
+flights like the radio uh on all this stuff how would you do that would you jam just their
+
+0:55:11.9 --> 0:55:16.8
+communication tools yeah you can you could totally do it uh you know they have very sophisticated
+
+0:55:16.8 --> 0:55:21.7
+the tools to find you and then take you to jail but but you could cause like some damage kind of
+
+0:55:21.7 --> 0:55:28.4
+like how people can nowadays drive a drone into an airplane right like um but so so that's sort
+
+0:55:28.4 --> 0:55:32.5
+of like where it came from right like this idea that like you know at least we want to know the
+
+0:55:32.5 --> 0:55:38.2
+people doing this stuff want to make sure they they're like reasonably trained no but they're
+
+0:55:38.2 --> 0:55:42.4
+reasonably trained because you don't want somebody just pressing transmit right like you want to
+
+0:55:42.4 --> 0:55:49.3
+make sure they know like not to encroach on this or that that kind of stuff um i'm not a huge fan
+
+0:55:49.3 --> 0:55:55.5
+personally of licensing systems but this one is tricky uh because there's a lot of externality
+
+0:55:55.5 --> 0:56:03.2
+right um but yeah so i just and then there's all the people who do like like pirate radios and all
+
+0:56:03.2 --> 0:56:07.1
+kinds of stuff like radio is pretty cool i i recommend getting a license because you learn
+
+0:56:07.1 --> 0:56:13.3
+the actual attack it's not like a stupid like test like you have to actually understand the
+
+0:56:13.3 --> 0:56:18.1
+stuff to take the test so any and that process to start to the test you actually learn the stuff
+
+0:56:18.1 --> 0:56:24.2
+do you think it's a more efficient means of communication um so the cool thing about radio
+
+0:56:24.2 --> 0:56:27.7
+is that doesn't matter which frequency you're in you're speeding you're sending stuff at the speed
+
+0:56:27.7 --> 0:56:35.4
+of light right and and if you're talking on the lower bands that have lower bandwidth they actually
+
+0:56:35.4 --> 0:56:42.4
+bounce on the ion sphere and it can get them to go across the earth like very little power that's
+
+0:56:42.4 --> 0:56:47.0
+what uh zabo and elaine are working on right i don't know if they're actually working on that
+
+0:56:47.0 --> 0:56:54.2
+but no they propose it it's not uh none of the stuff is new to radio people let's put it this
+
+0:56:54.2 --> 0:56:59.7
+way like it's like kind of being able to send bitcoin transactions yeah i mean that's already
+
+0:56:59.7 --> 0:57:05.8
+is possible like this that's that's that's what i did with sam patterson right like i with elaine
+
+0:57:05.8 --> 0:57:11.0
+too essentially we use lower bands and get them to bounce off the ion sphere and get to the other
+
+0:57:11.0 --> 0:57:17.0
+side because the earth is round right so is this if you sense are you sure yeah i know hey don't
+
+0:57:17.0 --> 0:57:21.5
+say controversial stuff on this podcast oh it's gonna be great we're gonna get that flat earthers
+
+0:57:21.5 --> 0:57:27.8
+to to hit a bow i have a flat earther uh fan it was always in my inbox whenever on the bent
+
+0:57:27.8 --> 0:57:30.8
+Whenever he says, like, around the globe or something like that,
+
+0:57:30.9 --> 0:57:32.4
+he always gets a response from the flat Earth.
+
+0:57:32.6 --> 0:57:32.7
+Oh, that's amazing.
+
+0:57:33.2 --> 0:57:38.8
+So, like, the radio waves won't go straight on the flat Earth.
+
+0:57:40.7 --> 0:57:43.3
+So you have to get them to bounce back, right?
+
+0:57:43.5 --> 0:57:46.8
+And higher frequencies get absorbed, so they fade away.
+
+0:57:47.0 --> 0:57:48.4
+But lower ones kind of come back.
+
+0:57:48.6 --> 0:57:50.6
+The flat Earth conspiracy has just been debunked.
+
+0:57:50.8 --> 0:57:52.5
+You can prove it with radio waves.
+
+0:57:53.2 --> 0:57:54.0
+Sorry, freaks.
+
+0:57:54.9 --> 0:57:56.4
+This is now a Bitcoin podcast.
+
+0:57:56.4 --> 0:58:02.5
+we're no longer a flat earth podcast yeah it'd be pretty weird how like the physics of a flat earth
+
+0:58:03.3 --> 0:58:08.7
+yeah like what's like i mean no it's just like because gravity makes if you believe in planet
+
+0:58:08.7 --> 0:58:12.8
+and that's kind of roundy you should just skip flat earth and go straight to simulation like
+
+0:58:12.8 --> 0:58:16.4
+if you believe that flat i'm okay like you know if you want to say we're in a simulation the earth
+
+0:58:16.4 --> 0:58:26.1
+is flat fine i i can accept that yeah um we got off a little bit of tangent here um i guess what's
+
+0:58:26.1 --> 0:58:31.8
+what's exciting you right now in the hardware space and bitcoin in particular so i mean we're
+
+0:58:31.8 --> 0:58:35.9
+pretty pumped about sort of working on the next version because i do want to close some
+
+0:58:35.9 --> 0:58:44.2
+some of the trade-off loops there um we we might make another block clock
+
+0:58:45.7 --> 0:58:52.4
+um let's talk about the block clock how did you make that so bitcoin was going to be 10 years old
+
+0:58:52.4 --> 0:59:00.1
+right and i wanted to make like a more artistic object that represented bitcoin right it had to
+
+0:59:00.1 --> 0:59:08.8
+be like something that made a noise and sort of like very very physical to sort of represent this
+
+0:59:08.8 --> 0:59:15.0
+thing that's completely not physical almost analog exactly the analog of it and you know we all care
+
+0:59:15.0 --> 0:59:23.7
+about the bitcoin price uh even though we say we don't and and i like seeing to me at least it's a
+
+0:59:23.7 --> 0:59:30.6
+very like zen thing to just look at bitcoin happening so like i i like to see like how long
+
+0:59:30.6 --> 0:59:36.7
+since the last block and like in which block height we're in kind of thing so you know this
+
+0:59:36.7 --> 0:59:41.9
+thing is just sitting you know in my office looking at me you know like sort of like uh cycling
+
+0:59:41.9 --> 0:59:49.3
+through you know bitcoin information so it gives me like the the block height and then he also does
+
+0:59:49.3 --> 0:59:54.2
+the price and you know we put some sales on it for ourselves because you can put your own api on it
+
+0:59:55.3 --> 0:59:57.7
+um and it's like electro mechanic
+
+0:59:58.2 --> 1:00:03.8
+digits uh we actually sourced so there's this one less company in the world that makes
+
+1:00:03.8 --> 1:00:09.8
+like professional digits this guy's it's a company in poland that makes digits for train stations
+
+1:00:09.8 --> 1:00:15.2
+yeah yeah basically it's like the old train station and airplane yeah so i wouldn't i wanted
+
+1:00:15.2 --> 1:00:19.5
+to use the flippy ones right but i couldn't find the supplier that could make that in any affordable
+
+1:00:19.5 --> 1:00:25.4
+way and nobody makes them anymore in in mass quantity right uh so we settled for the the
+
+1:00:25.4 --> 1:00:31.6
+seven digit electromechanic one and those actually are still used in some some places uh they're
+
+1:00:31.6 --> 1:00:42.1
+rated for 250 million cycles so it's gonna take a little while uh for them to uh to wear off and uh
+
+1:00:42.1 --> 1:00:47.6
+so yeah it's just just nice to have this thing clicking away in my office you know and we found
+
+1:00:47.6 --> 1:00:53.1
+like a the we we did of course in our company aesthetics you know you can see the whole pcb
+
+1:00:53.1 --> 1:01:02.2
+has 10 years of Bitcoin on it and we found like this this cool like there's
+
+1:01:02.2 --> 1:01:07.0
+this this framing shop that does frames for the art gallery the main art gallery
+
+1:01:07.0 --> 1:01:11.5
+of Ontario and that we got them to to make the frames and we put plexi on it
+
+1:01:11.5 --> 1:01:16.6
+and yeah it's just nice object and it's not cheap no it costs a lot of shit for
+
+1:01:16.6 --> 1:01:20.8
+that when you first release it I think it cost a Bitcoin that's true that's
+
+1:01:20.8 --> 1:01:24.5
+true i remember seeing i was like this is the most badass thing ever then i clicked the link and i
+
+1:01:24.5 --> 1:01:30.3
+was like nope you know this is the problem bitcoiners right time preference and like frugal
+
+1:01:30.3 --> 1:01:37.4
+crowd it's amazing uh we sold a few like there's quite a few out there uh and we're gonna we're
+
+1:01:37.4 --> 1:01:43.8
+only making 500 of them forever like how many have you already made the 500 or no no no we're we make
+
+1:01:43.8 --> 1:01:50.7
+them small batches uh how many are out already i don't know 50 100 something like that it freaks
+
+1:01:50.7 --> 1:01:55.2
+go to tftc.io slash contribute and give us a bitcoin so we can buy a block clock thank you
+
+1:01:55.7 --> 1:02:00.3
+well now it's just now it's just half half a bitcoin it gets cheaper every day exactly
+
+1:02:01.4 --> 1:02:07.2
+um it's just unfortunately that project i can't really make it cheaper like it's just cost a lot
+
+1:02:07.2 --> 1:02:11.5
+of money to make yeah it's a physical device it's just one of those like flex projects you know
+
+1:02:11.5 --> 1:02:16.6
+you're just like you're just flexing because you can it's just cool yeah like that's you know like
+
+1:02:17.3 --> 1:02:22.7
+at some point i need to turn off the utilitarian mind you know like it's like i need like when i
+
+1:02:22.7 --> 1:02:27.2
+make fun exactly just make something fun right is this fun are you having fun are you more stressed
+
+1:02:27.2 --> 1:02:32.7
+out are you more uh i love it see i actually i get stressed out if the price go up yeah that that
+
+1:02:32.7 --> 1:02:36.6
+sort of that's very uncomfortable especially when it goes then you have to think about it
+
+1:02:36.6 --> 1:02:43.8
+yeah i don't want to think about it right i want to just like live you know like and i mean
+
+1:02:43.8 --> 1:02:51.1
+And, you know, I say to people, you know, like, it's cool and all to stack the stats all the time.
+
+1:02:51.2 --> 1:02:52.7
+But, like, don't forget to live your life.
+
+1:02:53.0 --> 1:02:53.1
+Yeah.
+
+1:02:53.2 --> 1:02:55.3
+It's like, you know, you could get hit by a bus.
+
+1:02:55.6 --> 1:02:55.7
+Right.
+
+1:02:55.9 --> 1:02:57.1
+You know, like, so, you know.
+
+1:02:57.5 --> 1:02:59.7
+So what is living your life to you?
+
+1:02:59.8 --> 1:03:00.9
+What do you like to do outside of Bitcoin?
+
+1:03:02.5 --> 1:03:04.9
+Obviously, I backcountry canoe.
+
+1:03:05.8 --> 1:03:06.5
+I hunt.
+
+1:03:07.5 --> 1:03:08.7
+I shoot guns.
+
+1:03:10.8 --> 1:03:12.1
+I barbecue a lot.
+
+1:03:13.8 --> 1:03:20.9
+a shit post is that twitter i guess i don't know i've been really enjoying learning economics
+
+1:03:22.2 --> 1:03:27.2
+yeah i mean you know like i have a baby you know baby things you seem like you haven't figured out
+
+1:03:27.2 --> 1:03:30.9
+your pictures when you're when you're paddling in your canoe it's like damn that seems very
+
+1:03:30.9 --> 1:03:37.5
+peaceful yeah i mean that's why i like i like keeping the business a little bit more
+
+1:03:37.5 --> 1:03:44.4
+like independent and stuff like you know it's nice to make more money it's nice to do stuff
+
+1:03:44.4 --> 1:03:49.3
+but like at some point you have to think about like the cost benefit of making more money too
+
+1:03:49.3 --> 1:03:56.0
+because oftentimes you can't have time and money at the same time you know um
+
+1:03:57.4 --> 1:04:04.7
+and i don't know i just i like to simplify the life a bit you know not like making minimalist
+
+1:04:04.7 --> 1:04:10.0
+home and shit like that but just sort of like try to like not have things in
+
+1:04:10.0 --> 1:04:17.4
+life that complicate your life yeah I can I can get down with that and this is
+
+1:04:17.4 --> 1:04:21.6
+a this is something we got on topic last night when we were closing down that bar
+
+1:04:21.6 --> 1:04:25.4
+but let's talk a little bit about your move from Brazil to Canada if you're
+
+1:04:25.4 --> 1:04:34.5
+if you're comfortable with that yeah so when I was nine 19 yeah so I was
+
+1:04:34.5 --> 1:04:40.3
+looking at like i had my shares of like different schools and things like that and then i kind of
+
+1:04:40.3 --> 1:04:46.2
+finally got my like high school diploma and then and i did college at night when i was 15
+
+1:04:47.0 --> 1:04:54.3
+uh yeah like school was not exactly working out for me so i then got an arts degree um and
+
+1:04:56.4 --> 1:05:01.9
+i sort of like wanted to go sort of study somewhere else in the world after that and
+
+1:05:01.9 --> 1:05:10.0
+And I kind of came to, I don't know, for whatever reasons, multiple reasons, I ended up going
+
+1:05:10.0 --> 1:05:14.5
+to Canada to do this college course there because it was interesting.
+
+1:05:16.0 --> 1:05:19.5
+And then I sort of fell in love with the city and decided to stay.
+
+1:05:20.3 --> 1:05:24.1
+The college course turned out to be crap, total crap.
+
+1:05:24.4 --> 1:05:27.7
+But I still needed the points to have enough points to apply for citizenship.
+
+1:05:28.7 --> 1:05:31.2
+Applied for citizenship and sort of like never laughed.
+
+1:05:33.3 --> 1:05:39.6
+do you ever think about going back to brazil or no i i love brazil but like it's i don't know
+
+1:05:39.6 --> 1:05:46.3
+it's just like the way my brain works and the way the culture there works just doesn't pass i i like
+
+1:05:46.3 --> 1:05:53.8
+simple uncomplicated so you feel like you found a home yeah yeah although like you know the way
+
+1:05:53.8 --> 1:05:58.8
+the country's sort of going more like socialist and more like less freedom and stuff it's very
+
+1:05:58.8 --> 1:06:06.5
+unsettling so like we're brazil or canada canada um it's mostly a function i mean like this is
+
+1:06:06.5 --> 1:06:12.2
+a country that's like an ex-colony that sort of had the umbilical cord for too long so like you
+
+1:06:12.2 --> 1:06:18.0
+never be sort of like you know what you we're getting out of this this deal kind of deal right
+
+1:06:18.0 --> 1:06:26.4
+so um i don't know but you know have family there now my wife my my kid so like i'm not moving
+
+1:06:27.1 --> 1:06:28.2
+she won't move
+
+1:06:28.9 --> 1:06:29.5
+yeah
+
+1:06:30.5 --> 1:06:31.6
+moving's never fun
+
+1:06:31.6 --> 1:06:34.0
+moving is probably my least
+
+1:06:34.0 --> 1:06:34.6
+enjoyable
+
+1:06:36.7 --> 1:06:38.0
+activity in the world
+
+1:06:38.0 --> 1:06:39.6
+I've moved many times in my life
+
+1:06:39.6 --> 1:06:41.6
+moving houses is just like
+
+1:06:41.6 --> 1:06:44.2
+it's like borderline insanity
+
+1:06:44.2 --> 1:06:46.3
+like packing all the crap
+
+1:06:46.3 --> 1:06:48.4
+and you know I have lots of tools
+
+1:06:48.4 --> 1:06:49.3
+and the whole lab
+
+1:06:49.3 --> 1:06:51.8
+just thinking about it
+
+1:06:51.8 --> 1:06:53.2
+it stresses me out
+
+1:06:54.6 --> 1:06:59.7
+yeah it's not fun at all even if you move like three blocks away that's especially not fun if
+
+1:06:59.7 --> 1:07:05.1
+this is the case but let's bring this back to bitcoin uh a gentleman sitting to my right here
+
+1:07:05.1 --> 1:07:10.9
+matt odell is running a cold card demo in a few weeks here in new york city do you have any advice
+
+1:07:10.9 --> 1:07:21.0
+for him um yeah so i'm gonna try to come out there say hi um i i think it's like just
+
+1:07:23.0 --> 1:07:28.3
+just empower people to sort of do the stuff themselves, you know, and like not don't push
+
+1:07:28.3 --> 1:07:35.0
+complexity. Really? It's like take people to the comfortable space. One step at a time. Exactly.
+
+1:07:35.2 --> 1:07:40.4
+You know, like let them play with Bitcoin without going full sort of tinfoil. Right. You get there.
+
+1:07:40.6 --> 1:07:45.3
+Everybody gets there. It's just don't don't put them there. It's like trying to find the right
+
+1:07:45.3 --> 1:07:50.0
+balance of tinfoil. Exactly. I mean, just just make sure they don't get robbed. There's there's a lot
+
+1:07:50.0 --> 1:07:53.6
+of people want to learn about cold cards i think sold out real quick there's like some people who
+
+1:07:53.6 --> 1:07:57.8
+say like you're doing it wrong if you're not using like cubes like it's impossible for like
+
+1:07:57.8 --> 1:08:02.8
+the average person to ever use fucking cubes like that's a ridiculous threshold to set you know i
+
+1:08:02.8 --> 1:08:08.2
+don't even like i just ignore like that kind of stuff because you know it's completely unrealistic
+
+1:08:08.2 --> 1:08:14.2
+like it's very easy to go you know on like twitter and say oh you should do it that way
+
+1:08:14.9 --> 1:08:20.9
+make the product that work that way i want to see it right no it's yeah it's almost like a
+
+1:08:21.4 --> 1:08:25.3
+a weird humble brag from people when they're saying that shit it's like i mean it's great
+
+1:08:25.3 --> 1:08:31.4
+like people should do it if they can yeah great but the average person is never going to do that
+
+1:08:32.2 --> 1:08:37.8
+unlikely yeah uh it doesn't mean we shouldn't like teach people more exciting sort of more
+
+1:08:37.8 --> 1:08:42.1
+complex stuff but you know people have limitations and people also have other shit in their lives
+
+1:08:42.1 --> 1:08:47.8
+i mean we are just in bitcoin all the time but like you know people have other stuff you know
+
+1:08:47.8 --> 1:08:52.6
+somebody has to like design airplanes you know they can't just shit post on twitter all day
+
+1:08:52.6 --> 1:08:55.9
+about bitcoin well we definitely need more airplane designers because they're fucking
+
+1:08:55.9 --> 1:09:06.6
+up pretty bad these days exactly i was the uh the i think we were talking about this last i don't
+
+1:09:06.6 --> 1:09:11.8
+remember if we were talking about this exactly but i think it was you but the the screens on
+
+1:09:11.8 --> 1:09:18.1
+the back of the seats like i flew american here to dallas and like you could tell like there was a
+
+1:09:18.1 --> 1:09:22.5
+cursor on the screen you could tell there's like some shitty software there you're flying like 300
+
+1:09:22.5 --> 1:09:28.0
+people through the air and like you can connect to that that device with the usb and it's like
+
+1:09:28.0 --> 1:09:31.5
+it just seems like the most hackable thing and like the worst oh yeah i don't i mean the worst
+
+1:09:31.5 --> 1:09:37.0
+design as far as i understand the entertainment system is fully separated it's supposed to be
+
+1:09:37.0 --> 1:09:41.2
+exactly but you never know right i mean one guy there connects the wrong thing to the wrong thing
+
+1:09:41.2 --> 1:09:46.2
+and then like yay you know you have full control of the airplane yeah didn't somebody do that
+
+1:09:46.2 --> 1:09:51.2
+somebody used yeah i think i think so somebody used one of those things just to like change
+
+1:09:51.2 --> 1:09:54.3
+like the temperature of the plate or something like that like hacked into it you wouldn't
+
+1:09:54.3 --> 1:10:00.6
+surprise me if the cabin stuff like the the entertainment system and other cabin sort of
+
+1:10:00.6 --> 1:10:05.5
+environmental stuff is like together lighting and stuff like that yeah it probably is as long
+
+1:10:05.5 --> 1:10:11.2
+as like the flight control shit isn't connected to it no and it's kind of crazy right but
+
+1:10:11.2 --> 1:10:20.2
+Because, like, planes now are so, like, complex and the airspace is so busy and stuff that, like, you know, you really can't have humans flying planes anymore.
+
+1:10:20.6 --> 1:10:22.4
+I mean, a human doesn't fly a plane anymore.
+
+1:10:23.0 --> 1:10:26.1
+It's all automated, like, for, like, quite some time.
+
+1:10:27.2 --> 1:10:29.8
+They have the pilots there, I guess, just to make everybody feel great.
+
+1:10:30.0 --> 1:10:30.9
+Just take off and land.
+
+1:10:31.0 --> 1:10:40.8
+And then, look, I mean, you know, when the MAX had the issue, you know, like, the reality is, you know, the airlines chipping out on the education of the pilots or didn't buy the extra.
+
+1:10:41.5 --> 1:10:42.4
+safety feature
+
+1:10:42.4 --> 1:10:42.8
+or whatever
+
+1:10:42.8 --> 1:10:44.2
+and as soon as
+
+1:10:44.2 --> 1:10:45.1
+the pilot stick his
+
+1:10:45.1 --> 1:10:46.2
+greasy fingers
+
+1:10:46.2 --> 1:10:47.6
+on the page
+
+1:10:47.6 --> 1:10:48.1
+and poof
+
+1:10:50.3 --> 1:10:51.1
+no it's
+
+1:10:51.9 --> 1:10:52.4
+flying
+
+1:10:52.4 --> 1:10:53.8
+whenever I get on a flight
+
+1:10:53.8 --> 1:10:54.8
+I just submit myself
+
+1:10:54.8 --> 1:10:56.2
+to the fact that
+
+1:10:56.2 --> 1:10:56.9
+I may die
+
+1:10:56.9 --> 1:10:57.6
+you know
+
+1:10:57.6 --> 1:10:59.0
+this could be the one
+
+1:10:59.0 --> 1:11:00.5
+there's nothing I can do about it
+
+1:11:00.5 --> 1:11:00.8
+yeah exactly
+
+1:11:00.8 --> 1:11:01.8
+you just gotta submit yourself
+
+1:11:01.8 --> 1:11:03.3
+planes are fucking safe
+
+1:11:03.3 --> 1:11:04.5
+like it's like
+
+1:11:04.5 --> 1:11:05.6
+crazy safe
+
+1:11:05.6 --> 1:11:06.0
+yeah
+
+1:11:06.0 --> 1:11:06.7
+like when you look at
+
+1:11:06.7 --> 1:11:07.6
+the statistic of this stuff
+
+1:11:07.6 --> 1:11:08.9
+compared to cars and trains
+
+1:11:08.9 --> 1:11:10.6
+it's insanely safe
+
+1:11:10.6 --> 1:11:11.6
+like
+
+1:11:13.6 --> 1:11:14.2
+anyways
+
+1:11:14.2 --> 1:11:16.6
+sorry for fear mongering freaks
+
+1:11:16.6 --> 1:11:19.2
+no but I mean it's one of the few situations
+
+1:11:19.2 --> 1:11:20.8
+in our life where you don't have
+
+1:11:20.8 --> 1:11:22.4
+you have like zero control
+
+1:11:22.4 --> 1:11:25.0
+so even though it is extremely safe
+
+1:11:25.0 --> 1:11:25.7
+it's by the odds
+
+1:11:26.6 --> 1:11:28.1
+you're in someone else's hands
+
+1:11:28.1 --> 1:11:30.7
+you're completely letting yourself
+
+1:11:30.7 --> 1:11:32.1
+into someone else's hands
+
+1:11:32.1 --> 1:11:33.2
+if you think that that's bad
+
+1:11:33.2 --> 1:11:35.2
+see I don't think enough people put
+
+1:11:36.4 --> 1:11:38.2
+thinking into being in the highway
+
+1:11:39.2 --> 1:11:47.2
+like you're going at you know like 100 kilometers an hour 60 right in uh in american i drive too
+
+1:11:47.2 --> 1:11:54.5
+uh you know of course more for some people but you know whatever and like every imbecile who is
+
+1:11:54.5 --> 1:12:00.0
+like who you consider an imbecile is driving at the same speed as you it's crazy very near you
+
+1:12:00.0 --> 1:12:04.7
+no i just think about how angry i get in a car and then like i'm a very
+
+1:12:06.2 --> 1:12:12.3
+i do not like traffic or other drivers you're literally trusting everybody else it's the most
+
+1:12:12.3 --> 1:12:17.8
+ridiculous like if you think about it like now it's the most ridiculous mode of transportation
+
+1:12:17.8 --> 1:12:24.5
+like let's let's just have all these people just trust them driving one ton yeah vehicles around
+
+1:12:24.5 --> 1:12:28.8
+just hope that they don't fuck and if one person fucks it up it's not even that it's dangerous you
+
+1:12:28.8 --> 1:12:33.3
+could just have traffic for hours isn't traffic accidents like the highest killing like thing
+
+1:12:33.3 --> 1:12:38.2
+that there is for humans it's like it's essentially like like people concerned about guns and things
+
+1:12:38.2 --> 1:12:43.9
+like that's like no car skill yeah cars kill more people and then people are are concerned trolling
+
+1:12:43.9 --> 1:12:49.5
+about uh self-driving cars they're like oh we can't we can't go to a full self-driving car system
+
+1:12:49.5 --> 1:12:55.0
+because so many organ donations come from car accidents that we yeah but drunk uncle uncle
+
+1:12:55.0 --> 1:13:04.2
+called joe can right like it's like uh i hope we get to uh an autonomous self-driving car future
+
+1:13:04.2 --> 1:13:11.6
+i think it won't happen for a long time it's just like just thinking about like you know how
+
+1:13:11.6 --> 1:13:17.2
+like legislation for that stuff works and but i think we will see delivery i think delivery will
+
+1:13:17.2 --> 1:13:23.0
+move into like autonomous autonomous for sure yeah like that to me is like where it's gonna go
+
+1:13:23.0 --> 1:13:25.3
+And not even for the semi-trucks on the highway and stuff.
+
+1:13:25.4 --> 1:13:26.7
+I'm talking about, like, Amazon.
+
+1:13:27.2 --> 1:13:32.1
+Like, Amazon is going to just – and it's going to be, like, a small little car.
+
+1:13:32.6 --> 1:13:35.5
+And it's going to beep, and you go outside and take it out of the thing.
+
+1:13:35.8 --> 1:13:39.5
+And I see, like, Uber could be, like, a pretty big stepping stone,
+
+1:13:39.5 --> 1:13:42.8
+especially if you have certain lanes and stuff that are just only autonomous
+
+1:13:42.8 --> 1:13:48.4
+because then everything gets – a lot of the issues and the drawbacks get taken care of
+
+1:13:48.4 --> 1:13:50.1
+if all of the vehicles in that particular area.
+
+1:13:50.1 --> 1:13:56.0
+It's going to be tricky in like cities that are dense and stuff like, but, you know, rural deliveries and things like that.
+
+1:13:56.0 --> 1:13:58.6
+I mean, it's pretty simple, I guess.
+
+1:13:59.5 --> 1:14:00.7
+Yeah, I don't know who it was.
+
+1:14:00.8 --> 1:14:13.1
+It was either FedEx or UPS, but like two days ago they came out and they've been they've been uh uh discreetly testing uh discreetly testing in Arizona autonomous delivery vehicles.
+
+1:14:13.1 --> 1:14:14.6
+And it's supposedly been going really well.
+
+1:14:14.7 --> 1:14:16.8
+It's like kind of like green energies in a way.
+
+1:14:16.8 --> 1:14:28.7
+It's like, it's very hard to tell when it's just a marketing exercise or, you know, I guess like every time it's like if he has a PR angle to it, it's like, you know, that's probably not even the model that the engineers are working on.
+
+1:14:28.8 --> 1:14:30.4
+That's the one that fits bigger sticker.
+
+1:14:34.4 --> 1:14:36.2
+So many problems to solve here, gentlemen.
+
+1:14:36.5 --> 1:14:37.6
+I know Bitcoin solves everything.
+
+1:14:38.0 --> 1:14:38.2
+Right.
+
+1:14:39.0 --> 1:14:40.1
+Lower that time preference.
+
+1:14:41.5 --> 1:14:43.8
+Car accidents may be the one thing Bitcoin can't solve.
+
+1:14:43.9 --> 1:14:44.9
+Bitcoin can solve that.
+
+1:14:45.2 --> 1:14:45.4
+How?
+
+1:14:47.9 --> 1:14:52.6
+You could take like Bitcoin security deposits and you could take their Bitcoin if they get into a car accident.
+
+1:14:52.8 --> 1:14:53.3
+There you go.
+
+1:14:54.1 --> 1:14:55.2
+People have a bond.
+
+1:14:55.5 --> 1:14:57.0
+You want to drive a car, you have a bond.
+
+1:14:57.1 --> 1:14:58.4
+If you get an accident,
+
+1:14:58.9 --> 1:15:02.2
+the person that you hit automatically gets the bitcoin connected to your car
+
+1:15:02.9 --> 1:15:07.9
+problem solved see bitcoin solves everything i want to pay people in bitcoin to move out of my
+
+1:15:07.9 --> 1:15:13.7
+way when there's traffic why not right i mean i mean that would be like amazing like just creating
+
+1:15:13.7 --> 1:15:17.2
+an economy on the highway like that could you imagine the bidding that would go on for that
+
+1:15:17.2 --> 1:15:21.3
+that would be expensive yeah they would get like blade level expensive at some point but see if
+
+1:15:21.3 --> 1:15:24.5
+you're a bitcoiner you don't have a problem you don't have you don't want to get anywhere
+
+1:15:24.5 --> 1:15:29.1
+because of the amount of fucking good episodes on podcasts
+
+1:15:29.1 --> 1:15:30.3
+that you're going to hear on your car.
+
+1:15:30.9 --> 1:15:33.2
+So, like, seriously, it's like this thing is eating my life.
+
+1:15:33.4 --> 1:15:36.9
+So, like, you know, you're going to sit in the car
+
+1:15:37.6 --> 1:15:41.2
+and you're going to earn sats to listen to podcasts
+
+1:15:41.2 --> 1:15:42.9
+and get out of the way of other people.
+
+1:15:42.9 --> 1:15:44.0
+Maybe that is the solution.
+
+1:15:44.1 --> 1:15:46.1
+Maybe people are better, more patient drivers.
+
+1:15:46.1 --> 1:15:46.8
+That's the Uber of the future.
+
+1:15:46.8 --> 1:15:49.2
+You just go by yourself and, like, hey, I'm going to hold up traffic
+
+1:15:49.2 --> 1:15:50.6
+and you assholes have to pay me to move.
+
+1:15:50.6 --> 1:15:56.1
+yeah i mean the car is the best place to listen to podcasts and audiobooks it's amazing
+
+1:15:56.7 --> 1:16:02.7
+i need to uh upgrade my car because i'm still riding on analog radio no but it's i like i
+
+1:16:02.7 --> 1:16:06.6
+actually like when i listen to podcasts in the car like having one ear button yeah i think it's
+
+1:16:06.6 --> 1:16:12.0
+it's a better experience than having come through the speakers really yeah the speakers suck at
+
+1:16:12.0 --> 1:16:17.4
+voice i mean unless you have a good MuSig unless you have like a fancy car stereo like the speakers
+
+1:16:17.4 --> 1:16:23.1
+are not great for voice it's interesting never knew that yeah because i've been actually i started
+
+1:16:23.1 --> 1:16:27.2
+i've been commuting by car a lot more lately and that's how i always do my podcast it's always one
+
+1:16:27.2 --> 1:16:33.3
+ear but in my in my ear does it make the drive go faster and you're more patient you're enjoying
+
+1:16:33.3 --> 1:16:37.0
+the drive more you know you but i think you're probably a better driver when you have when
+
+1:16:37.0 --> 1:16:41.8
+you're listening to a nice a nice bitcoin podcast or when you're tweeting no i'm joking
+
+1:16:44.3 --> 1:16:47.7
+don't tweet and drive people please do not tweet and drive that's actually one thing that
+
+1:16:49.2 --> 1:16:54.0
+really pisses me off when i see people texting like on the road and you're going 80 miles an
+
+1:16:54.0 --> 1:17:00.6
+hour it's like please stop um so when are you guys coming to visit canada well i was there
+
+1:17:00.6 --> 1:17:06.2
+a few weeks ago really in montreal uh montreal um i do need to get toronto that was my first
+
+1:17:06.2 --> 1:17:10.6
+time in canada come by toronto let's go have steak i would love to let's all the bitcoiners
+
+1:17:10.6 --> 1:17:15.1
+come by we go for maybe we should do a toronto live show i'd be down there you go i think we
+
+1:17:15.1 --> 1:17:21.9
+get some people to go to that how's the bitcoin community in toronto so toronto had a very old
+
+1:17:21.9 --> 1:17:28.1
+bitcoin community there a lot of bitcoiners there uh and then ethereum happened yeah they're all
+
+1:17:28.1 --> 1:17:31.2
+shit corners didn't ask me the oreo by like the tallest building or something like that
+
+1:17:31.2 --> 1:17:37.0
+you think he bought a penthouse penthouse yeah so like the the early ethereum people really made it
+
+1:17:37.0 --> 1:17:44.1
+like good chunk of cash uh but they so we used to have a bitcoin dev meetup uh in toronto like
+
+1:17:45.1 --> 1:17:51.7
+back before ethereum existed in the very early days uh and then we started getting
+
+1:17:51.7 --> 1:17:56.6
+shitcoiners coming in to try to peddle their stuff and then we just stopped it that's why
+
+1:17:56.6 --> 1:18:02.4
+everybody needs to adopt the bit devs model of bitcoin meetups and just have no mercy for
+
+1:18:02.4 --> 1:18:18.1
+No, because our meetups were kind of like not very so the way we ran it was I'd buy a few cases of beer, put it on the room and then people come and then we ask if anybody had a project they wanted to show.
+
+1:18:18.3 --> 1:18:29.8
+They could show the project and then we would essentially just sort of like have like people just in kind of like standing circles sort of talking about stuff and arguing about Bitcoin stuff or economics.
+
+1:18:29.8 --> 1:18:36.8
+uh so it was a very easy to get infected by shitcoiners trying to push their crap because
+
+1:18:36.8 --> 1:18:41.4
+we were not controlling who's coming or that kind of stuff yeah no it's hard well the way
+
+1:18:41.4 --> 1:18:46.9
+bitdubs does it is it's like socratic style yeah um so like if someone asks a question that's
+
+1:18:46.9 --> 1:18:52.0
+obviously shitcoin focused and they get ostracized right and also what i like about bitdubs is they
+
+1:18:52.0 --> 1:18:57.4
+also have beer which is great it's like a nice relaxing environment and uh and they have no
+
+1:18:57.4 --> 1:19:02.5
+photos i think that's it's super underrated that that i think you know somebody pulls out their
+
+1:19:02.5 --> 1:19:06.2
+phone to take a picture of bit devs they get i want to have a gold i want to have a bitcoin
+
+1:19:06.2 --> 1:19:11.5
+conference that there's no photos oh bitcoin uh like breaking bitcoin is like that really yeah
+
+1:19:11.5 --> 1:19:16.1
+you can't take unless you have permission from the person like you can't take crowd photos or
+
+1:19:16.1 --> 1:19:19.0
+things like that i think that should be more common because i always feel self-conscious
+
+1:19:19.0 --> 1:19:22.6
+when i'm at these conferences and then i keep getting hit on camera and stuff like yeah some
+
+1:19:22.6 --> 1:19:24.0
+Someone was just taking, like, a panorama video.
+
+1:19:24.0 --> 1:19:24.8
+I just tweeted a picture of you.
+
+1:19:25.0 --> 1:19:25.7
+There you go.
+
+1:19:25.8 --> 1:19:26.1
+Exactly.
+
+1:19:27.2 --> 1:19:28.2
+Rodolfo's part of the problem.
+
+1:19:28.5 --> 1:19:29.5
+We're all part of the problem.
+
+1:19:29.6 --> 1:19:30.6
+You know, I kind of, yeah.
+
+1:19:30.8 --> 1:19:35.0
+I mean, the privacy stuff, unfortunately, I didn't think Bitcoin was going to happen this much.
+
+1:19:36.4 --> 1:19:40.3
+So, I kind of, like, doxed myself in the early days and sort of.
+
+1:19:40.5 --> 1:19:41.5
+You're going to have to shave your beard.
+
+1:19:42.2 --> 1:19:42.5
+Yeah.
+
+1:19:42.9 --> 1:19:43.9
+It's always the bear market.
+
+1:19:44.0 --> 1:19:49.8
+You know, all the podcasts use the, like, picture of me from, like, I don't know, like, 10 years ago.
+
+1:19:49.8 --> 1:19:56.1
+they're like i'm like looking like like a decent person it's kind of weird hey don't sell yourself
+
+1:19:56.1 --> 1:20:01.6
+short you look pretty decent right now i know but like sec yeah so i guess it's kind of good yes
+
+1:20:01.6 --> 1:20:06.0
+please keep on using that picture and i'll slowly get older and have a bigger beard
+
+1:20:09.4 --> 1:20:14.3
+um speaking of beards mine's growing here we've been here for almost an hour and a half gentlemen
+
+1:20:14.3 --> 1:20:18.7
+is there anything else that you want to touch on in particular i mean i'm ready to eat some lunch
+
+1:20:18.7 --> 1:20:24.1
+yeah i'm pretty hungry i'm starving we're all hungover and hangry yes that's uh do you have
+
+1:20:24.1 --> 1:20:31.7
+a parting note you actually you know what am i doing fasting today uh maybe maybe maybe i'll
+
+1:20:31.7 --> 1:20:35.7
+wait for dinner we'll see do you have a parting note for the freaks out there anything you want
+
+1:20:35.7 --> 1:20:41.4
+to say anything you want to shill anything um wisdom you want to impart no i mean like you
+
+1:20:41.4 --> 1:20:49.2
+know you guys do a great job podcasting and i i think it's it's i don't think it's under
+
+1:20:49.2 --> 1:20:58.6
+under appreciated anymore but i think education is like a huge huge part of developing a new system
+
+1:20:58.6 --> 1:21:06.6
+um and like podcasts that sort of like take the time and sort of like introduce the concepts and
+
+1:21:06.6 --> 1:21:12.0
+things to people are great uh and and it's nice that a lot of the podcasters have a lot of
+
+1:21:12.0 --> 1:21:18.0
+integrity and don't bring shit coiners or like things that validate or could be perceived as
+
+1:21:18.0 --> 1:21:25.6
+validation um so like you know like thanks for educating people yeah well thank you that was
+
+1:21:25.6 --> 1:21:29.6
+unexpected compliment and thank you for building stuff that we can actually talk about on this
+
+1:21:29.6 --> 1:21:34.8
+podcast yeah thank you very much and also on that note we do if you go to our youtube uh channel we
+
+1:21:34.8 --> 1:21:41.5
+have a wasabi plus cold card demonstration oh that video was great one take yeah no that video
+
+1:21:41.5 --> 1:21:46.2
+was fantastic i mean keep on making those videos because every time somebody asked the same question
+
+1:21:46.2 --> 1:21:52.8
+for the i know right 100th time i just i just normally send them a link to our tfm and then i
+
+1:21:52.8 --> 1:21:57.8
+send a link to one of the videos that somebody made that's good for the topic yeah it's actually
+
+1:21:57.8 --> 1:22:02.7
+on the horizon for tfdc more quote-unquote evergreen content that we can point people to
+
+1:22:02.7 --> 1:22:08.9
+guides and videos and written guides and classes and courses yeah all the above and you know
+
+1:22:08.9 --> 1:22:14.0
+whenever you guys need hardware just let us know you know if you're if you're making educational
+
+1:22:14.0 --> 1:22:20.2
+material for us you get free harder i mean like and and uh we might have like a like a
+
+1:22:21.1 --> 1:22:26.6
+pseudo affiliate thing where we might be able to at least like give educators or something like some
+
+1:22:27.2 --> 1:22:31.2
+money back for sending people our way or something i feel like people need to get paid
+
+1:22:32.1 --> 1:22:37.1
+yeah i mean a cold card membership so they just get new hardware gets shipped to my house you
+
+1:22:37.1 --> 1:22:43.2
+know that's not a bad idea maybe we're gonna work out on that uh i would pay up front every year for
+
+1:22:43.2 --> 1:22:49.0
+that that's that's really not a bad idea uh and you know we can send like some of the other stuff
+
+1:22:49.0 --> 1:22:54.7
+we make and maybe the micro sds and all that yeah it's a nice incentive alignment yeah no i i like
+
+1:22:54.7 --> 1:23:00.4
+that and and then we have like some like expectation too of like what kind of revenue we're gonna get
+
+1:23:00.4 --> 1:23:06.2
+so it's a lot easier to plan that way uh because harder is like totally up front right you have to
+
+1:23:06.2 --> 1:23:11.2
+literally pay for production you have to buy the parts some parts like six months in advance
+
+1:23:12.2 --> 1:23:17.7
+before you even manufacturing to then put it for sale this is so it's like it's very upfront capital
+
+1:23:17.7 --> 1:23:24.3
+heavy yeah it's a very extended timeline too yeah it seems yeah well thank you for building all the
+
+1:23:24.3 --> 1:23:28.2
+dope that you have and we'll continue to build well thanks for having me thanks for sitting down
+
+1:23:28.2 --> 1:23:35.5
+this is uh i don't think we can stand up hangover as we are this was awesome i had such a good this
+
+1:23:36.0 --> 1:23:39.8
+i was looking forward to this conversation it's great to finally meet you too i know right it's
+
+1:23:39.8 --> 1:23:44.9
+like finally meeting in person it's great and you're uh just as hilarious and awesome in person
+
+1:23:44.9 --> 1:23:49.0
+as i expected peace and love freaks stay humble stack sets

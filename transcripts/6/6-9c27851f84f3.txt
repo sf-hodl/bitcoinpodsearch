@@ -1,0 +1,2330 @@
+0:00:00.0 --> 0:00:04.3
+Well, hey there, freaks. It's your boy, Marty, here to introduce this week's episode with
+
+0:00:04.3 --> 0:00:11.4
+Elekai Turkle, who participated in the Chaincode Labs summer residency this summer. Elekai's
+
+0:00:11.4 --> 0:00:16.8
+incredibly intelligent and talented young mind in Bitcoin. We talk a lot about Schnorr
+
+0:00:16.8 --> 0:00:21.9
+signatures, like pay to contract and what you can do with sidechains, the multi-sig
+
+0:00:22.6 --> 0:00:26.9
+functionalities that will be enabled, protecting hardware wallets and a bunch of other stuff,
+
+0:00:28.0 --> 0:00:33.3
+including cryptography papers and how they're poorly written or not poorly written just too
+
+0:00:33.3 --> 0:00:38.3
+heady for some some people attempting to understand the subject this episode details from the crypt is
+
+0:00:38.3 --> 0:00:43.2
+brought to you by the cash app you freaks already know all about them and if you don't let me tell
+
+0:00:43.2 --> 0:00:49.8
+you a little bit about them the cash app is an incredible app it's number one finance app in the
+
+0:00:49.8 --> 0:00:55.5
+app store for the last two years probably more at this point and cash app allows you to do a bunch
+
+0:00:55.5 --> 0:00:59.9
+of things including buy and sell bitcoin so you can buy bitcoin right from the cash app start
+
+0:00:59.9 --> 0:01:04.7
+stacking stats today you can also send your bitcoin off in exchange to a private wallet
+
+0:01:04.7 --> 0:01:10.8
+straight to wasabi if you'd like and you can also send bitcoin to the cash app now and on top of
+
+0:01:10.8 --> 0:01:16.3
+that they have an incredible boost program where you get a personalized debit card put your
+
+0:01:16.3 --> 0:01:20.9
+signature on it a little bitcoin sign lightning thing whatever you so feel and you go to partnering
+
+0:01:20.9 --> 0:01:25.3
+merchants that are in the boost program you turn on the boost for example i went to whole foods
+
+0:01:25.3 --> 0:01:32.0
+I just bought a few steaks over the weekend, turned on my Whole Foods booze, saved 5% while shopping at Whole Foods.
+
+0:01:32.2 --> 0:01:33.8
+So go check out the Cash app today.
+
+0:01:33.9 --> 0:01:38.9
+And when you download it, if you haven't done so already, make sure you use the promo code STACKINGSATS.
+
+0:01:39.0 --> 0:01:43.7
+That's one word, STACKINGSATS, S-T-A-C-K-I-N-G-S-A-T-S.
+
+0:01:43.9 --> 0:01:51.5
+You're going to get $5, and $5 is going to go to Al's Across, a charity very near and dear to our hearts here at TFTC.
+
+0:01:51.9 --> 0:01:54.2
+I hope you enjoyed this episode with Elekai.
+
+0:01:54.2 --> 0:02:00.9
+And I know I had an incredible time sitting down and talking about all Bitcoin stuff with him.
+
+0:02:01.1 --> 0:02:01.4
+So enjoy.
+
+0:02:10.1 --> 0:02:11.6
+Tales from the Crypt.
+
+0:02:12.8 --> 0:02:13.9
+What is up, freaks?
+
+0:02:14.1 --> 0:02:15.2
+Welcome back to Tales from the Crypt.
+
+0:02:15.3 --> 0:02:21.4
+It's your boy Marty Bent here on a Friday morning sitting down with a guest who I feel terrible.
+
+0:02:21.4 --> 0:02:26.4
+the roundabout way he had to get here this morning,
+
+0:02:26.8 --> 0:02:29.3
+mixing up the address and went to a different part of Brooklyn,
+
+0:02:29.8 --> 0:02:31.4
+but is now here, luckily.
+
+0:02:32.0 --> 0:02:33.3
+Called him an Uber, he's here now.
+
+0:02:33.5 --> 0:02:35.6
+We're going to learn a lot about Schnoor,
+
+0:02:36.6 --> 0:02:39.5
+what he's been working on this summer at the Chaincode Residency,
+
+0:02:40.1 --> 0:02:41.2
+and how he got into Bitcoin.
+
+0:02:41.2 --> 0:02:43.1
+I'd like to introduce you freaks to Elekai Turkle.
+
+0:02:43.4 --> 0:02:44.6
+Elekai, welcome to the podcast.
+
+0:02:45.2 --> 0:02:45.6
+Thank you.
+
+0:02:45.8 --> 0:02:46.7
+Honored to be here, Marty.
+
+0:02:47.6 --> 0:02:48.9
+I'm pumped to have you here.
+
+0:02:48.9 --> 0:02:54.3
+it was uh we met uh i believe it was the first day of the residency this summer when you
+
+0:02:54.3 --> 0:02:59.5
+you guys all went to bit devs and we went to the bar after i think it was it was definitely the
+
+0:02:59.5 --> 0:03:07.0
+first week maybe the second or third day but yeah it was it was a good bit yeah you were uh you were
+
+0:03:07.0 --> 0:03:14.7
+an inspired person when we met that night uh very very enthused about taproot and schnor um and a
+
+0:03:14.7 --> 0:03:18.8
+bunch of other things but before we dive into what you've been working on this summer we've been uh
+
+0:03:18.8 --> 0:03:22.4
+we've been rapping here for like the last 15-20 minutes you have a very interesting story
+
+0:03:22.4 --> 0:03:27.3
+uh you're the youngest member of the residency this summer uh so let's talk about how you got
+
+0:03:27.3 --> 0:03:32.7
+into your very cryptography focus correct yeah yes i love the cryptography side of bitcoin yeah
+
+0:03:32.7 --> 0:03:36.7
+so let's talk about how you got into cryptography and then found your way to bitcoin as well
+
+0:03:37.3 --> 0:03:45.7
+um well i i started learning programming at ninth grade and and then like i learned about this
+
+0:03:45.7 --> 0:03:51.3
+cryptography thing that you could encrypt something that not even you can decrypt it but only the
+
+0:03:51.3 --> 0:03:57.0
+recipient which is awesome and like signing without the ability to fake signatures and
+
+0:03:57.0 --> 0:04:02.8
+like I fell in love with the cryptography and then I learned about a coin called bitcoin which
+
+0:04:02.8 --> 0:04:09.7
+utilizes this cryptography to create like a whole world of how market can work and how coins work
+
+0:04:09.7 --> 0:04:17.1
+like that was crazy for me and since then i don't think i like i never left bitcoin and uh
+
+0:04:18.1 --> 0:04:24.4
+so we're talking about this before we hit record so you uh you sort of align with bitcoin's uh
+
+0:04:25.0 --> 0:04:29.7
+political nature and the fact that it's a freedom enabling tool uh censorship resists and peer-to-peer
+
+0:04:29.7 --> 0:04:35.1
+distributed why uh why do you like these these attributes of bitcoin in particular yeah i
+
+0:04:35.1 --> 0:04:40.2
+personally believe that the economy is too complicated to try to manipulate and control
+
+0:04:40.2 --> 0:04:46.3
+and the only way to get like close to optimized economy is by having a free market and no one is
+
+0:04:46.3 --> 0:04:53.2
+trying to manipulate or or to force incentives or anything just let it be and either it works
+
+0:04:53.2 --> 0:05:00.5
+the best or we'll see yeah and um no yeah and like if not only a free market but like a free
+
+0:05:00.5 --> 0:05:07.2
+market for money where people can coalesce on on a hard money that that is borderless and you're
+
+0:05:07.2 --> 0:05:12.7
+able to to trade create a metric system for value is what uh what we've been trying to to get across
+
+0:05:12.7 --> 0:05:18.8
+here on this yeah so bitcoin takes i think the idea of free market market a step forward like
+
+0:05:18.8 --> 0:05:25.8
+usual free markets only talk about products but bitcoin says let's take even the coin to a free
+
+0:05:25.8 --> 0:05:31.9
+market like there shouldn't be a controlling entity that creates coins and manipulate them
+
+0:05:31.9 --> 0:05:38.9
+and does like manual inflation because some guy decided we need more inflation or less inflation
+
+0:05:38.9 --> 0:05:44.8
+bitcoin says like we should have a strict rules that no one can really manipulate in a
+
+0:05:44.8 --> 0:05:51.3
+non-negligible way and everything should be free market other than that yeah so you became
+
+0:05:51.3 --> 0:05:56.4
+enamored with uh with bitcoin pretty quickly once you found out there was cryptography related to
+
+0:05:56.4 --> 0:06:01.1
+and like so what happened after you discovered it and sort of became enamored with it how did you
+
+0:06:01.1 --> 0:06:06.7
+start working in or around bitcoin were you just in the background lurking uh building stuff or
+
+0:06:06.7 --> 0:06:11.4
+were you just like an enthusiast for a certain amount of time yeah so i was in high school
+
+0:06:11.4 --> 0:06:17.7
+so most of the things i was like i didn't really even have a computer i had a shitty old
+
+0:06:17.7 --> 0:06:25.6
+laptop that couldn't run almost anything. So we didn't have any GUI. It was like arch with nothing
+
+0:06:25.6 --> 0:06:32.2
+other than a terminal. So I built, like I compiled the Bitcoin core node and ran it and I tried
+
+0:06:32.2 --> 0:06:39.6
+mining but it was too late really for mining on laptops. And then for a while I got really into
+
+0:06:39.6 --> 0:06:46.6
+double spending. How does like unconfirmed double spending, how does the standard rules work and
+
+0:06:46.6 --> 0:06:52.5
+And how could you use them and use miners' rules to manipulate transactions and create double spends?
+
+0:06:53.3 --> 0:06:58.6
+And, like, I did a lot of work, like, around and, like, some tools here and there.
+
+0:06:58.7 --> 0:07:03.4
+But the residency gave me the opportunity to really dive into the code code.
+
+0:07:03.8 --> 0:07:08.5
+So what was your – so obviously you've been at the ChainCode residency all summer.
+
+0:07:08.5 --> 0:07:15.8
+What was your experience applying and then getting in, like, what did you send with your application, if you're willing to disclose?
+
+0:07:16.6 --> 0:07:25.2
+Yeah, so actually I also applied last year, but last year they didn't have a formal application.
+
+0:07:25.3 --> 0:07:35.4
+You just had to send an email to send an email, and I literally just sent chain code an email saying I want to be at a residency, and that's it.
+
+0:07:35.6 --> 0:07:40.8
+So they obviously ignored that email, but this year they had a formal application,
+
+0:07:40.8 --> 0:07:43.8
+and I actually sent, I think, the CV
+
+0:07:43.8 --> 0:07:46.8
+and some explanation of why I'm an enthusiast.
+
+0:07:47.0 --> 0:07:50.3
+And one thing, I want to thank Carl Dunn,
+
+0:07:50.3 --> 0:07:53.1
+which I knew working on Rust Bitcoin.
+
+0:07:53.8 --> 0:07:56.2
+And he's in ChenCode and he helped me
+
+0:07:56.2 --> 0:08:00.0
+to make sure that people actually look at the application
+
+0:08:00.0 --> 0:08:01.8
+because there was hundreds of applications.
+
+0:08:02.4 --> 0:08:03.2
+Shout out to Carl.
+
+0:08:04.5 --> 0:08:06.6
+Incredible person working on Bitcoin Core.
+
+0:08:07.2 --> 0:08:08.4
+Everybody looking at Geeks.
+
+0:08:10.8 --> 0:08:16.3
+you want to make bitcoin bootstrapable and uh what's the uh what's the what's the
+
+0:08:16.3 --> 0:08:23.0
+the uh slogan he likes to throw out there i don't remember the exact slogan but geeks is
+
+0:08:23.0 --> 0:08:29.7
+very awesome and i think it's important to work for bitcoin yeah um and so yeah so you alluded
+
+0:08:29.7 --> 0:08:37.4
+to it there you you are drawn to to the rust bitcoin implementation yes um i one thing that
+
+0:08:37.4 --> 0:08:43.2
+I really think could be useful is that Rust is basically a language that is
+
+0:08:43.2 --> 0:08:47.7
+supposed to be very similar to C and performance wise to C but without like
+
+0:08:47.7 --> 0:08:54.0
+the dangerous of undefined behavior and memory locations which I think is like
+
+0:08:54.0 --> 0:08:59.0
+it can take a lot of the security aspects of Bitcoin a step forward but
+
+0:08:59.0 --> 0:09:04.1
+it's still a young language so we shouldn't run to change and stuff but I
+
+0:09:04.1 --> 0:09:18.6
+I think Andrew Polstra and Carl and Matt Corallo are doing great work, great work and related to starting to build some stuff in Rust for Bitcoin, which I think hopefully in the future is going to be exciting.
+
+0:09:19.1 --> 0:09:30.3
+Yeah. So what is it particularly about Rust that is attracting the talent of developers? Is it just easier to work with or more compact?
+
+0:09:30.3 --> 0:09:35.9
+Yeah, I think it's mostly because it's a very ergonomic language,
+
+0:09:35.9 --> 0:09:37.7
+but it doesn't have a garbage collector.
+
+0:09:37.9 --> 0:09:42.8
+So you don't have the overhead of something trying to manage the memory for you.
+
+0:09:43.2 --> 0:09:49.0
+So it's an ergonomic language that doesn't have the dangeresses of C
+
+0:09:49.0 --> 0:09:53.7
+with the dangling pointers and free after free and all of those stuff.
+
+0:09:54.0 --> 0:09:57.2
+But it also doesn't have a garbage collector.
+
+0:09:57.2 --> 0:10:02.3
+It just gives you a very strict rules of what they call lifetimes.
+
+0:10:02.9 --> 0:10:05.2
+So, like, how long should memory live?
+
+0:10:05.3 --> 0:10:07.6
+And it's all verified at compile time.
+
+0:10:07.8 --> 0:10:12.4
+So, there is nothing when the program, like, for example, in Java, when the program runs,
+
+0:10:12.6 --> 0:10:15.9
+there is some sort of, like, an engine called the garbage collector,
+
+0:10:15.9 --> 0:10:20.1
+which checks if you stopped using something, and then it removes it from memory.
+
+0:10:20.7 --> 0:10:21.1
+Okay?
+
+0:10:21.2 --> 0:10:26.5
+On the other hand, in C, you need to manually allocate and deallocate by yourself.
+
+0:10:27.2 --> 0:10:28.5
+RAT says something else.
+
+0:10:28.6 --> 0:10:31.2
+They say, let's have compile time rules
+
+0:10:31.2 --> 0:10:34.4
+of how long will every object live,
+
+0:10:34.6 --> 0:10:35.8
+and that's it.
+
+0:10:35.9 --> 0:10:39.7
+There is nothing to deallocate memory for you,
+
+0:10:39.7 --> 0:10:41.7
+and you don't need to deallocate yourself
+
+0:10:41.7 --> 0:10:43.8
+as long as you're using the rules correctly,
+
+0:10:44.4 --> 0:10:46.6
+and they can be all verified on compile time.
+
+0:10:46.9 --> 0:10:50.3
+So there is no dangerous stuff that could happen on runtime.
+
+0:10:51.2 --> 0:10:51.6
+Interesting.
+
+0:10:51.8 --> 0:10:53.1
+So you're setting parameters
+
+0:10:53.1 --> 0:10:55.8
+through which each function can run
+
+0:10:55.8 --> 0:10:56.8
+over a certain period of time?
+
+0:10:57.2 --> 0:11:07.1
+Right. So, like, for example, if you create, if you allocate, let's say, a vector of transactions inside a function, the second the function exits, this is automatically deallocated.
+
+0:11:07.2 --> 0:11:08.5
+You don't need to worry about it.
+
+0:11:08.6 --> 0:11:10.7
+Interesting. Yeah, so it seems more efficient, if anything.
+
+0:11:11.0 --> 0:11:22.4
+Yeah. So, in theory, and people actually did prove it, that even though Rust should be a bit less performant than C, because of that, because you don't need to manually do stuff,
+
+0:11:22.4 --> 0:11:24.4
+and it might even be more
+
+0:11:24.4 --> 0:11:26.1
+performant in some use cases
+
+0:11:26.1 --> 0:11:27.8
+and people actually showed it
+
+0:11:27.8 --> 0:11:28.6
+interesting
+
+0:11:30.8 --> 0:11:32.4
+it's fascinating I've talked to
+
+0:11:32.4 --> 0:11:34.1
+a lot of Matt and Carl
+
+0:11:34.1 --> 0:11:35.3
+in particular and Andrew
+
+0:11:35.9 --> 0:11:37.2
+who are Rust developers
+
+0:11:38.2 --> 0:11:40.0
+Rust is something that's
+
+0:11:41.6 --> 0:11:42.3
+fairly new
+
+0:11:42.3 --> 0:11:44.5
+to me as a concept in the last couple of years
+
+0:11:45.3 --> 0:11:46.3
+it's crazy how many
+
+0:11:46.3 --> 0:11:47.6
+different languages there are and how
+
+0:11:48.6 --> 0:11:50.3
+as an engineer you'd have
+
+0:11:50.3 --> 0:11:51.6
+to sort of
+
+0:11:54.3 --> 0:11:59.4
+understand each of them and the semantics within each of them and then adapt while you're coding
+
+0:11:59.4 --> 0:12:05.8
+it's just something my little brain cannot cannot handle i don't think yeah engineers really love
+
+0:12:05.8 --> 0:12:12.9
+their programming languages right yeah they get uh you want to talk about toxicity i mean there's
+
+0:12:12.9 --> 0:12:18.8
+some toxicity against the programming language communities you know yeah like if people are
+
+0:12:18.8 --> 0:12:23.5
+talking about toxicity in bitcoin like they should see the broader community how people
+
+0:12:23.5 --> 0:12:29.3
+can shame each other on using seashell or java or rust or a scale or whatever
+
+0:12:31.2 --> 0:12:35.7
+uh no it is um it's a fact i guess somebody's been an outside observer and
+
+0:12:35.7 --> 0:12:43.7
+i got into bitcoin via economics and finance and so that was my uh my focus of study until my
+
+0:12:43.7 --> 0:12:50.3
+early to mid 20s and then have sort of uh tried to learn more about the the engineering and
+
+0:12:50.3 --> 0:12:57.5
+and uh understanding the how apps and programs and software works and been fascinating learning
+
+0:12:57.5 --> 0:13:03.7
+there's a lot there's a strong history a lot of personality and uh a lot of uh a lot of intricacies
+
+0:13:03.7 --> 0:13:08.4
+and nuances that one has to understand like when when using an app and looking at a phone and stuff
+
+0:13:08.4 --> 0:13:14.0
+like that and different types of technology that it's magic to most people yeah it's pretty amazing
+
+0:13:14.0 --> 0:13:21.1
+the amount of like layers we have into everything that we use day to day and even engineers and like
+
+0:13:21.1 --> 0:13:27.8
+we don't really know most of the like we go on a train and as even as an engineer you don't really
+
+0:13:27.8 --> 0:13:34.2
+know how many layers are in to just making the train works and how many people are involved in
+
+0:13:34.2 --> 0:13:40.3
+that yeah and how interconnected and uh sort of dependent each system is on the other like we're
+
+0:13:40.3 --> 0:13:44.1
+finding out in the last couple weeks we were talking about earlier the arabis attacks um
+
+0:13:44.1 --> 0:13:50.5
+which uh which can target our isps can can pull off because of their access to data and
+
+0:13:50.5 --> 0:13:58.0
+um the power that they wield uh but that's something uh in my mind at least that has not
+
+0:13:58.0 --> 0:14:03.4
+been paid attention to like p2p network attacks um in bitcoin in particular has gotten not as
+
+0:14:03.4 --> 0:14:11.9
+much attention as as uh say 51 attacks and stuff like that um and uh yeah we a lot of time tend to
+
+0:14:11.9 --> 0:14:18.8
+forget that all of the new and cool stuff we have today like facebook and instagram in the end they
+
+0:14:18.8 --> 0:14:26.7
+all rely on this very old technology like old doesn't mean bad but very like primitive routing
+
+0:14:26.7 --> 0:14:32.5
+and all of that like all of this can be attacked and is being attacked all the time and like it's
+
+0:14:32.5 --> 0:14:38.6
+it's good to remember that there's all these layers and it's not magic in the end sadly it's
+
+0:14:38.6 --> 0:14:45.3
+very much not magic and but it does sometimes surprise me and sometimes scares me to think of
+
+0:14:45.3 --> 0:14:50.2
+the percentage of your world that doesn't understand the sort of like the layering of
+
+0:14:50.2 --> 0:14:54.8
+the technology stack that that makes our world possible today like what happens if all the
+
+0:14:54.8 --> 0:14:58.9
+engineers just leave and go to mars yeah there's a joke
+
+0:14:59.1 --> 0:15:05.0
+mountain engineers about the cobble languages that that's like an old language for mainframes
+
+0:15:05.0 --> 0:15:12.7
+yeah for banking system yeah exactly that no one is you knowing no knows this language today and
+
+0:15:12.7 --> 0:15:18.9
+like there's be one day there's only gonna be one engineer that knows cobble but all the banks are
+
+0:15:18.9 --> 0:15:24.8
+still gonna be built using that and he'll be like the only guy on earth that knows what the heck is
+
+0:15:24.8 --> 0:15:31.8
+going on it's a joke but it's true like yeah do you know anybody learning kobold personally no
+
+0:15:32.9 --> 0:15:38.5
+it's uh this is why we bitcoin freaks creating a creating an alternative system to
+
+0:15:38.5 --> 0:15:44.5
+this banking system built on kobold and easy money printing yeah and i think it's also connecting
+
+0:15:44.5 --> 0:15:50.1
+back to geeks like why do we want to be able to control all of the stack as much as we can
+
+0:15:50.1 --> 0:15:57.8
+And I think hopefully in the future, there is also a project called RISC-V, which we could use, which is open source hardware.
+
+0:15:58.4 --> 0:16:03.6
+Like geeks get us to the end of open source software that it's all bootstrappable.
+
+0:16:03.8 --> 0:16:07.6
+I think hopefully in the future, even the hardware could be bootstrappable.
+
+0:16:08.2 --> 0:16:10.7
+Was that Serv5?
+
+0:16:12.1 --> 0:16:12.9
+What did you call it?
+
+0:16:13.3 --> 0:16:14.0
+RISC-V.
+
+0:16:14.1 --> 0:16:14.6
+RISC-V.
+
+0:16:15.3 --> 0:16:15.6
+Yeah.
+
+0:16:15.6 --> 0:16:24.1
+yeah um it's similar to purism they're trying to yeah but purism is until like an end like in the
+
+0:16:24.1 --> 0:16:33.2
+end purism still uses as far as i know x86 intel cpus risk 5 is is creating a new instruction set
+
+0:16:33.2 --> 0:16:39.9
+with 100 open source hardware and it's pretty promising how do you think we transition the
+
+0:16:39.9 --> 0:16:44.4
+world to these types of systems uh do you think people will want them because they're harder to
+
+0:16:44.4 --> 0:16:52.4
+use now right yeah so currently they're pretty hard to use and expensive but hopefully in the
+
+0:16:52.4 --> 0:16:58.0
+future like it's gonna be a slow transition but even now people are talking about moving
+
+0:16:58.0 --> 0:17:04.4
+servers to use ARM which is the same processor we have on our phones which also by the way
+
+0:17:04.4 --> 0:17:09.9
+the processor on our phone and on the PC is totally different like that's ARM that's x86
+
+0:17:10.7 --> 0:17:16.8
+and yeah having a new instruction set is hard but hopefully that could control because it's
+
+0:17:16.8 --> 0:17:23.9
+open source and bootstrappable yeah and no it's the fact that it's open source and bootstrappable
+
+0:17:23.9 --> 0:17:30.1
+is i think something that uh we humans are just coming to grips with right because the the open
+
+0:17:30.1 --> 0:17:35.5
+source nature and the bootstrappable nature of these systems creates these feedback loops where
+
+0:17:35.5 --> 0:17:41.2
+if you're contributing like you're contributing to bitcoin core uh and you add value to the system
+
+0:17:41.2 --> 0:17:45.4
+and you have skin in the game in the system you you add value to yourself at the end of the day so
+
+0:17:45.4 --> 0:17:50.1
+we're incentives are aligned in these open source communities if they're if they're doing it
+
+0:17:50.1 --> 0:17:55.4
+correctly yeah and it gives us like more understanding of all of the stack like we
+
+0:17:55.4 --> 0:18:01.1
+don't know if our incentives and for example intel's incentives are aligned because they're
+
+0:18:01.1 --> 0:18:06.0
+doing the cpus in the end but the second it's all open source and we can control everything
+
+0:18:06.0 --> 0:18:13.5
+end-to-end the incentives are exactly more aligned and more like open and so was cryptography your
+
+0:18:13.5 --> 0:18:22.4
+first uh uh the first place where you dipped your toe in the open source community um yeah i think
+
+0:18:22.4 --> 0:18:30.2
+like yeah i think bitcoin was the bitcoin and and other cryptographic tools were the first things
+
+0:18:30.2 --> 0:18:38.8
+i've i've seen github and used and actually even at the start i used svn which is like the old
+
+0:18:38.8 --> 0:18:47.2
+the what was before git and i think with bitcoin i i need i learned about git and github and started
+
+0:18:47.2 --> 0:18:55.4
+using it so again you're the youngest resident at uh the residency this summer have you ever had
+
+0:18:55.4 --> 0:19:03.2
+like a job at like traditional software company yeah so i worked for the past year and a half
+
+0:19:03.2 --> 0:19:08.7
+in a company called enigma which they're actually in the ethereum ecosystem
+
+0:19:10.1 --> 0:19:18.7
+yeah i'm kidding i'm kidding um and and before that i consulted to a company for a while
+
+0:19:18.7 --> 0:19:25.8
+which called gap 600 for they're doing insurance against bitcoin double spends but that wasn't like
+
+0:19:25.8 --> 0:19:32.4
+a traditional job it was part-time consulting like i had one traditional job which was at enigma
+
+0:19:32.4 --> 0:19:41.9
+for a year and a half and was that like a product manager cto uh stand-up meetings every week
+
+0:19:41.9 --> 0:19:47.1
+type of job or was it were you able to work on like open source stuff yeah it's they're also
+
+0:19:47.1 --> 0:19:55.0
+open source yeah um like it's more like it was less like working at microsoft and more like
+
+0:19:55.0 --> 0:19:59.4
+working on a very very small startup yeah no that's what i'm trying to get at here like are
+
+0:19:59.4 --> 0:20:04.6
+you like you're this young like at chain code residency right now and are you do can you find
+
+0:20:04.6 --> 0:20:12.4
+yourself uh falling into like a not even a waterfall waterfall style like a development
+
+0:20:12.4 --> 0:20:20.5
+team but even an agile team with uh with a very uh uh clear target where bitcoin is not
+
+0:20:20.5 --> 0:20:24.3
+as clear i mean it's clear the end goal is clear but how to get there is not as clear
+
+0:20:25.2 --> 0:20:29.0
+um and and sort of just working on this open source technology is it
+
+0:20:29.7 --> 0:20:33.8
+is it better than working for like a company where you're being directed to what to work
+
+0:20:33.8 --> 0:20:39.4
+on so as we've said i've never worked in an enterprise so it's hard for me to say
+
+0:20:39.4 --> 0:20:47.1
+but yeah i personally really love the idea of open source and like the way that even if you
+
+0:20:47.1 --> 0:20:53.6
+work at a company with that which does open source you're more you have more freedom than usual
+
+0:20:53.6 --> 0:20:59.0
+enterprise because in the end it's all on github and everyone can see and comment so it gives you
+
+0:20:59.0 --> 0:21:06.0
+more freedom not unlike enterprise when like if the cto or the team leader decides something you
+
+0:21:06.0 --> 0:21:08.2
+don't have a lot to say
+
+0:21:08.2 --> 0:21:08.8
+in the matter
+
+0:21:09.4 --> 0:21:12.2
+I hope to still be an open
+
+0:21:12.2 --> 0:21:14.0
+source for the rest of my life because
+
+0:21:14.0 --> 0:21:15.6
+I love the ideology of it
+
+0:21:15.6 --> 0:21:18.1
+I think code should be free and
+
+0:21:18.1 --> 0:21:20.1
+open and I think it's
+
+0:21:20.1 --> 0:21:21.9
+proved itself over the years especially
+
+0:21:21.9 --> 0:21:24.0
+when it comes to security and cryptography
+
+0:21:24.0 --> 0:21:26.3
+closed source have been broken
+
+0:21:26.3 --> 0:21:27.1
+again and again
+
+0:21:28.2 --> 0:21:30.2
+also open source but less
+
+0:21:30.2 --> 0:21:32.1
+severely a good example
+
+0:21:32.1 --> 0:21:34.0
+would be there's been a research paper
+
+0:21:34.0 --> 0:21:35.1
+last year I think
+
+0:21:35.1 --> 0:21:38.5
+on the cryptography on hard drives, SSDs.
+
+0:21:38.7 --> 0:21:43.4
+And they found a couple of very major companies
+
+0:21:44.8 --> 0:21:47.6
+like Crusoe and other ones that,
+
+0:21:48.4 --> 0:21:49.5
+and even Samsung,
+
+0:21:50.0 --> 0:21:53.5
+that the encryption on the SSD was not really,
+
+0:21:53.9 --> 0:21:56.6
+some of them weren't even encrypted at all.
+
+0:21:56.8 --> 0:22:00.2
+They just used the password as authentication and that's it.
+
+0:22:00.4 --> 0:22:02.4
+And they were encrypting with a default.
+
+0:22:02.6 --> 0:22:03.3
+That's pretty bad.
+
+0:22:03.6 --> 0:22:04.4
+Yeah, it is.
+
+0:22:04.4 --> 0:22:06.8
+And no one knew about it because it's all closed source.
+
+0:22:07.0 --> 0:22:12.4
+And the research paper found it by reverse engineering the SSDs,
+
+0:22:12.6 --> 0:22:15.8
+which I think this would have been prevented in open sourcing it.
+
+0:22:16.0 --> 0:22:21.6
+And it probably wouldn't touch the margin of Samsung
+
+0:22:21.6 --> 0:22:25.1
+because they shouldn't care about the code that runs on their SSD.
+
+0:22:25.3 --> 0:22:26.5
+They're producing SSDs.
+
+0:22:26.8 --> 0:22:27.2
+Yeah.
+
+0:22:27.8 --> 0:22:30.5
+They should want them to be secure so they have a better product of push.
+
+0:22:30.7 --> 0:22:31.1
+Yeah.
+
+0:22:31.1 --> 0:22:38.7
+and if there were open source we probably would have found it so long ago well that's the uh
+
+0:22:38.7 --> 0:22:43.5
+the interesting thing about the particular time that we find ourselves living in right now because
+
+0:22:43.5 --> 0:22:53.8
+like cryptography uh military grade encryption and um open source as an ethos for building
+
+0:22:53.8 --> 0:22:59.5
+software and things online is so new like the internet is so new still like and we as a species
+
+0:22:59.5 --> 0:23:05.1
+are still adapting to this thing that is barged into our lives and we were talking around i was
+
+0:23:05.1 --> 0:23:08.5
+like holy crap it's crazy to see how young you are and how much you're contributing at this point
+
+0:23:08.5 --> 0:23:13.3
+you were like you should see the kids younger than me like what they're doing and like the so i think
+
+0:23:13.3 --> 0:23:19.1
+the the the uh the speed at which people can catch up to like the learning curve because of the
+
+0:23:19.1 --> 0:23:24.6
+access to information and the proliferation of open source in particular is is uh is helping
+
+0:23:24.6 --> 0:23:31.8
+people like uh be able to leverage the stuff faster at a younger age yeah i think we live in
+
+0:23:31.8 --> 0:23:38.8
+a very amazing era and i'm really excited to see how all of this is gonna turn up in 50 60 years
+
+0:23:38.8 --> 0:23:44.6
+so how like what are what are these kids doing that are surprising you these days what was that
+
+0:23:44.6 --> 0:23:51.8
+there was oh i actually that was that's not even new i i read yesterday about erdos he's a
+
+0:23:51.8 --> 0:24:01.9
+mathematician and he's like he had he proved that between every number and its square there is at
+
+0:24:01.9 --> 0:24:08.5
+least one prime number and that was he proved that at like 20 and that was a very open problem
+
+0:24:08.5 --> 0:24:16.4
+for a very long time and it's like there's always no matter what do you do there's always smarter
+
+0:24:16.4 --> 0:24:23.5
+people and there's always like this crazy like people doing and you can see for example benedict
+
+0:24:23.5 --> 0:24:30.0
+he's like so young and he just published like for the past two years so many papers like they're
+
+0:24:30.0 --> 0:24:35.3
+it's pretty awesome so many papers on what he published a paper on vrf
+
+0:24:36.7 --> 0:24:43.7
+and he did a lot of the bulletproofs you probably heard about bulletproofs which is a zero knowledge
+
+0:24:43.7 --> 0:24:50.4
+proof that is very cheap to do range proofs with and he together with i think andrew paulstra and
+
+0:24:50.4 --> 0:24:56.4
+peter willie they published like the bulletproofs papers and i'm not sure exactly how old is benedict
+
+0:24:56.4 --> 0:25:03.9
+but i think he's like 20 21 maybe 22 and but i don't count like i'm not sure exactly how old
+
+0:25:03.9 --> 0:25:09.4
+is he but he's very young and like bulletproof is amazing it's i think it's crazy to see like
+
+0:25:09.4 --> 0:25:14.9
+the age that goes lower and lower that in the past i think people were like before you're 40
+
+0:25:14.9 --> 0:25:21.9
+like no one cares about you yeah and today you can see very young people doing amazing stuff
+
+0:25:21.9 --> 0:25:26.6
+i mean uh matt corral is a great example somebody got into this stuff very young as well exactly
+
+0:25:26.6 --> 0:25:32.5
+and started contributing early and again that's i feel like the open source gives a lot of young
+
+0:25:32.5 --> 0:25:37.6
+developers confidence too because if they ever do build up the confidence to actually try to
+
+0:25:37.6 --> 0:25:42.6
+contribute and get feedback that happens to be good or bad it's like all right i went through
+
+0:25:42.6 --> 0:25:49.4
+this once and it just encourages participation right yeah i hope like i really hope that
+
+0:25:49.4 --> 0:25:55.2
+we're right and both open source and in general the scientific method gives us a way to be more
+
+0:25:55.2 --> 0:26:01.4
+objective about people's ages and reputation and this gives a very good like opportunity
+
+0:26:01.4 --> 0:26:06.9
+for young people to succeed and do a lot of awesome stuff yeah yeah so let's talk about
+
+0:26:06.9 --> 0:26:10.6
+the awesome stuff you've been working on this summer what have you been i mean i uh i've been
+
+0:26:10.6 --> 0:26:15.6
+watching i've watched your presentation that you gave last week at uh bit devs i'm sorry i haven't
+
+0:26:15.6 --> 0:26:20.9
+been showing up to the meetings i'm sorry um on on shnor explaining shnor and diving into a couple
+
+0:26:20.9 --> 0:26:25.2
+concepts that i want to talk about today in particular uh what you can do at multi-sig and
+
+0:26:25.2 --> 0:26:30.0
+then pay to contract and the things that uh you can do like protect hardware wallets and interact
+
+0:26:30.0 --> 0:26:38.5
+with side chains yeah so i think that schnor is pretty amazing and it's it's time that we switch
+
+0:26:38.5 --> 0:26:44.7
+to this because ecdsa is not the best thing yeah so um talking about the time to switch to it let's
+
+0:26:44.7 --> 0:26:50.8
+talk about schnor's history um and why satoshi didn't pick it uh when he was originally writing
+
+0:26:50.8 --> 0:26:56.8
+the source code yeah so sadly which this actually also connects to the ideology and open source that
+
+0:26:56.8 --> 0:27:02.4
+we've been talking about, Schnorr published his paper even before ECDSA was standardized,
+
+0:27:02.9 --> 0:27:08.7
+but he decided to patent it. I still personally don't understand how you can patent math,
+
+0:27:08.9 --> 0:27:17.2
+but that's the laws, and he patented it, and because of this, mostly because of this, ECDSA
+
+0:27:17.2 --> 0:27:26.1
+was very different than Schnorr, even though Schnorr is superior in any way known. And
+
+0:27:26.1 --> 0:27:33.6
+And yeah, so because of that, there was the idea of Schnorr, but there was no standard on how to use Schnorr and in which way and what.
+
+0:27:34.9 --> 0:27:43.5
+So Satoshi probably just chose the common thing that everybody used, which was eCDSA, because that was a standard and it was in OpenSSL.
+
+0:27:44.7 --> 0:27:48.6
+And yeah, I think it's mostly because of the patent, which is pretty sad.
+
+0:27:50.7 --> 0:27:55.8
+Yeah, especially when you consider the things that Schnorr enables that you described in your presentation.
+
+0:27:56.1 --> 0:28:05.3
+And now trying to figure out how to how to get it into Bitcoin is a headache we have to deal with now because of arguably because of the patent.
+
+0:28:06.0 --> 0:28:26.0
+Yeah. So now that the patent has expired in 2008, I think, and now thanks to Peter Willey, Jonas Nick, Andrew, all of the great cryptographers at Blackstream, we have a very good standard that has been highly vetted on how to use Schnell correctly.
+
+0:28:26.6 --> 0:28:34.3
+and how to protect against other attacks that could be and now that we have this standard we
+
+0:28:34.3 --> 0:28:40.4
+can start integrating snoring to bitcoin and get like the great stuff that we that i've talked about
+
+0:28:40.4 --> 0:28:44.4
+in the presentation and people have been talking about like pay to contract and all of those
+
+0:28:44.4 --> 0:28:49.9
+yeah so let's talk about this great stuff like what um what excites you about about snoring so
+
+0:28:49.9 --> 0:28:55.9
+and before we can get into what excites you like well how does it differ from ecdsa i guess is a
+
+0:28:55.9 --> 0:29:03.9
+place to start yeah so in ecdsa there is like if we i'll try to not talk about complicated math
+
+0:29:03.9 --> 0:29:10.8
+very like simple in ecdsa you have you need to divide the signature by something okay the problem
+
+0:29:10.8 --> 0:29:16.9
+in math in general the second you have division it's not it's you can do linear stuff meaning
+
+0:29:16.9 --> 0:29:23.5
+if i have something that is i have five and eight i can easily add them up but if i have five divided
+
+0:29:23.5 --> 0:29:29.9
+by three and eight divided by two, and these three and two are unknowns, it's very hard
+
+0:29:29.9 --> 0:29:37.2
+to add them up, okay? So in Schno, there's no division, or what's called modular inversion,
+
+0:29:37.5 --> 0:29:44.9
+which is a fancy word for division, but so because we don't have division, we can easily
+
+0:29:44.9 --> 0:29:49.5
+add things to the signature and remove things from the signatures and add two signatures
+
+0:29:49.5 --> 0:29:51.5
+app, which gives us a lot
+
+0:29:51.5 --> 0:29:53.6
+of very awesome stuff that we can't
+
+0:29:54.1 --> 0:29:55.2
+do at least
+
+0:29:55.2 --> 0:29:57.6
+not easy in ECTSA.
+
+0:29:58.0 --> 0:30:07.3
+Yeah, and this particularly pertaining to multi-sig and enabling sort of off-chain functionalities, correct?
+
+0:30:07.8 --> 0:30:14.6
+Yes, so in particular about multi-sig, there are ways to do multi-sig in eCTSA.
+
+0:30:14.8 --> 0:30:17.1
+The obvious one is what we're doing in Bitcoin currently.
+
+0:30:17.3 --> 0:30:23.0
+But that's you need to literally provide all of the public keys and all of the signatures and verify them like one by one.
+
+0:30:23.2 --> 0:30:24.7
+It's not really multi-sig.
+
+0:30:24.7 --> 0:30:29.5
+and papers that are proposing to do actual multi-sig in eCTSA
+
+0:30:29.5 --> 0:30:32.8
+are fairly complicated and involve some of them new assumptions
+
+0:30:32.8 --> 0:30:37.1
+and with Schnorr you can literally add up signatures and public keys
+
+0:30:37.1 --> 0:30:42.6
+and using the mu-sig, which was again published by Peter Willey, Andrew
+
+0:30:42.6 --> 0:30:49.2
+and all of their people, the mu-sig gives you a way to do it more safely
+
+0:30:49.2 --> 0:30:53.5
+and have a vetted, safe, proven protocol
+
+0:30:54.2 --> 0:30:59.0
+that is secure to just add public keys and signatures together
+
+0:30:59.0 --> 0:31:02.6
+and produce a multisig that looks exactly like pay-to-pubkey.
+
+0:31:03.0 --> 0:31:08.4
+Yeah, and this is a boon for privacy, efficiency,
+
+0:31:08.4 --> 0:31:13.0
+and again, more functionality out of scripting, correct?
+
+0:31:13.4 --> 0:31:16.6
+Yeah, so I think the second we use this linearity,
+
+0:31:16.8 --> 0:31:18.8
+as you said before, with off-chain,
+
+0:31:19.2 --> 0:31:25.0
+stuff we gain a lot both in privacy and in cost efficiency because for example in the multi
+
+0:31:25.0 --> 0:31:29.5
+signature scheme you don't need to provide all of the public keys and all of the signatures
+
+0:31:29.5 --> 0:31:35.9
+so a you don't need to pay for them because you don't provide them b no one even knows there's
+
+0:31:35.9 --> 0:31:41.0
+been a multi c it looks like pay to pub key and then it pays again and again no one knows that
+
+0:31:41.0 --> 0:31:46.9
+there's been multiple parties so for example a very it's very easy these days
+
+0:31:46.9 --> 0:31:52.3
+to see liquid payments for example because liquid uses a very big multi
+
+0:31:52.3 --> 0:31:56.4
+signature I don't remember exactly the numbers but it's very big and I don't
+
+0:31:56.4 --> 0:32:01.4
+think anyone else uses this big of a multi signature but with Schnorr and
+
+0:32:01.4 --> 0:32:07.0
+Musig they look exactly like my payments and yours no one would be able to know
+
+0:32:07.0 --> 0:32:09.7
+that this is liquid or this is Coinbase
+
+0:32:09.7 --> 0:32:12.4
+because they also, I assume, have some multisig.
+
+0:32:13.6 --> 0:32:14.2
+Yeah, keep going.
+
+0:32:14.4 --> 0:32:19.6
+Yeah, so, like, it gives us both privacy enhancements
+
+0:32:19.6 --> 0:32:21.7
+and cost efficiencies.
+
+0:32:22.0 --> 0:32:26.3
+And what type of use cases do you see this enabling
+
+0:32:26.3 --> 0:32:30.2
+or what use cases do you see this improving
+
+0:32:30.2 --> 0:32:32.6
+that are currently used other than multisig?
+
+0:32:32.8 --> 0:32:35.2
+Yeah, so now that we have...
+
+0:32:35.2 --> 0:32:41.0
+If the second we have Shno, we could do the stuff that we've talked about, like, for example, pay to contract.
+
+0:32:41.2 --> 0:32:53.0
+Pay to contract is a way to hide a script, a Bitcoin script, inside of the pub key that will only be exposed if it's used.
+
+0:32:53.1 --> 0:32:54.7
+So, for example, let's say Lightning.
+
+0:32:55.3 --> 0:33:04.7
+In Lightning, the usual transaction looks something like you pay to a two out of two multisig and to spend this output.
+
+0:33:05.2 --> 0:33:09.8
+you either have a pre-image reveal or a time lock, okay?
+
+0:33:10.2 --> 0:33:17.0
+All of this is visible, meaning you can see that the funding transaction is paying to a 2 out of 2,
+
+0:33:17.1 --> 0:33:21.0
+and you can see that the closing channel transaction has this complicated script.
+
+0:33:21.7 --> 0:33:25.6
+But if we use pay2contract, then first of all with the musig,
+
+0:33:25.9 --> 0:33:30.8
+no pay2contract, just musig, in the funding transaction, you don't see anything, okay?
+
+0:33:30.9 --> 0:33:35.0
+You just see pay2pubkey, you don't know it's two out of two 2 out of 2 because of what we've said.
+
+0:33:35.2 --> 0:33:44.4
+But then, even in the closing transaction, if it's been cooperatively closed, then using pay-to-contract, we can hide that there's been a script, okay?
+
+0:33:44.5 --> 0:33:46.5
+And it will look also like pay-to-pub-key.
+
+0:33:46.7 --> 0:33:54.3
+But if it's been uncooperatively closed, meaning that they need to actually use the pre-image or the time lock,
+
+0:33:54.5 --> 0:34:01.7
+then they will need to reveal a script, but we can take it, but then you, like, expose the privacy,
+
+0:34:02.0 --> 0:34:04.4
+and then Taproot takes it a step forward.
+
+0:34:04.4 --> 0:34:09.8
+It says, okay, let's merkelize, let's create a tree of different scripts, and then you
+
+0:34:09.8 --> 0:34:11.4
+just expose the correct path.
+
+0:34:13.3 --> 0:34:19.8
+Meaning that in the lightning scenario, when you have both the time lock and the pre-image,
+
+0:34:20.1 --> 0:34:22.0
+you only expose one of them.
+
+0:34:22.2 --> 0:34:26.5
+So someone can see there has been a pre-image, but he cannot see there has been also a time
+
+0:34:26.5 --> 0:34:26.8
+lock.
+
+0:34:27.0 --> 0:34:27.7
+It's hidden.
+
+0:34:27.7 --> 0:34:33.1
+And so this is also pretty much increases the amount of privacy.
+
+0:34:33.9 --> 0:34:34.4
+Yeah.
+
+0:34:36.6 --> 0:34:38.7
+It seems like a no-brainer to get implemented,
+
+0:34:38.8 --> 0:34:40.0
+but that's the big question.
+
+0:34:40.2 --> 0:34:44.8
+And something I'd be interested to get your thoughts on is how do you get this?
+
+0:34:45.2 --> 0:34:49.0
+So Peter will propose his BIP taproot,
+
+0:34:49.0 --> 0:34:51.9
+which includes a few of these things, not all of them, correct?
+
+0:34:53.4 --> 0:35:01.2
+um uh and no and it seems like to me at least that uh nobody wants to step forward and put
+
+0:35:01.2 --> 0:35:07.6
+together like a signaling uh path or something like that and i think there's a lot of a lot of
+
+0:35:07.6 --> 0:35:14.4
+scars from the uh segway 2x battle and uh uh from a couple years ago that people are are sort of like
+
+0:35:14.4 --> 0:35:20.4
+a little apprehensive to even put their neck out there to can uh uh uh what's the word i'm looking
+
+0:35:20.4 --> 0:35:28.5
+for propose how we would soft fork this in yeah so i think a lot of people are still pretty scared
+
+0:35:28.5 --> 0:35:35.3
+because of the segwit thing that we had i really hope that all of the community will understand
+
+0:35:35.3 --> 0:35:41.2
+this is pretty much a no-brainer and it will be integrated without too much of a hassle but still
+
+0:35:41.2 --> 0:35:46.6
+i think it's gonna require a discussion of how do we even signal do we want to use the same beep 9
+
+0:35:46.6 --> 0:35:51.6
+as segwit or maybe something else yeah so let's talk about the the downfalls of bip 9 so bip 9
+
+0:35:51.6 --> 0:35:56.7
+downfalls of BIP9 so BIP9 is the version bip signaling for miners correct where yes and it's binary they can signal whether
+
+0:35:56.7 --> 0:36:02.0
+or not they're ready they can signal if they're ready or if they're not ready and basically using
+
+0:36:02.0 --> 0:36:08.5
+that binary bit in in bip 9 and we found during the segwit wars that some mining pools were just
+
+0:36:08.5 --> 0:36:16.4
+playing with the mark and it didn't really turn out to be a a great uh sentiment indicator if you
+
+0:36:16.4 --> 0:36:23.9
+will yeah so i don't think anyone can really say what happened with segwit because it was really
+
+0:36:23.9 --> 0:36:34.4
+weird um but yeah we've seen that miners trying to influence the bip 9 deployments for no without
+
+0:36:34.4 --> 0:36:41.0
+some of them without having any valid like reasoning just i don't want to hypothesize
+
+0:36:41.0 --> 0:36:45.5
+why because i honestly don't know and i don't think anyone knows maybe other than the miner
+
+0:36:45.5 --> 0:36:52.8
+themselves but segwit wasn't like a very good activation and i think people are looking in
+
+0:36:52.8 --> 0:37:01.2
+ways in other ways to activate top route without requiring the beep 9 deployment what uh what would
+
+0:37:01.2 --> 0:37:07.4
+that entail do you think that's a good question i haven't looked too much into this but one thing
+
+0:37:07.4 --> 0:37:14.8
+that can come to mind is for example the uasf user activated software so for example users could
+
+0:37:16.0 --> 0:37:17.4
+add this to the code
+
+0:37:17.4 --> 0:37:19.4
+other thing could be
+
+0:37:19.4 --> 0:37:20.6
+maybe in theory
+
+0:37:20.6 --> 0:37:22.5
+signal through transactions
+
+0:37:22.5 --> 0:37:25.7
+so the transactions are going to signal instead of the miners
+
+0:37:25.7 --> 0:37:28.1
+and then if most of the transactions
+
+0:37:28.1 --> 0:37:29.5
+are signaling this
+
+0:37:29.5 --> 0:37:30.2
+then we activate
+
+0:37:31.3 --> 0:37:33.5
+would you have to force transactions on people
+
+0:37:33.5 --> 0:37:34.8
+like force people to transact
+
+0:37:36.8 --> 0:37:37.8
+what do you mean
+
+0:37:39.1 --> 0:37:39.6
+like
+
+0:37:39.6 --> 0:37:41.6
+would the miners be using
+
+0:37:41.6 --> 0:37:43.5
+the transactions they aggregate to signal
+
+0:37:43.5 --> 0:37:48.7
+or would individual users sending transactions signal while they make transactions?
+
+0:37:49.0 --> 0:37:54.4
+Yeah, so in the idea I talked about, which I'm not even sure anyone is proposing or working on,
+
+0:37:55.0 --> 0:37:59.4
+is that, yeah, users will signal themselves in the transactions,
+
+0:37:59.4 --> 0:38:05.2
+but then you could argue again that miners can choose not to include these transactions in block
+
+0:38:05.2 --> 0:38:06.9
+and that way to influence again.
+
+0:38:07.2 --> 0:38:11.1
+Well, and then think about the long-term hodlers who don't want to move their coins
+
+0:38:11.1 --> 0:38:16.2
+and don't want to transact like forcing an action on them could be could be weird as well right
+
+0:38:16.2 --> 0:38:24.3
+yeah that's right um i hope there's good proposals on how to do this i'm not sure there is a way to
+
+0:38:24.3 --> 0:38:30.7
+capture all of all of the bitcoin users like we hopefully we would want to know what the miners
+
+0:38:30.7 --> 0:38:35.7
+opinions and what the hodlers opinions and what the daily users and what the traders because all
+
+0:38:35.7 --> 0:38:42.5
+of them are part of bitcoin i'm not sure there is a one way to catch them all and but honestly
+
+0:38:43.1 --> 0:38:51.4
+like this is i don't think this requires too much like check check lock time verify got in
+
+0:38:51.4 --> 0:38:58.4
+without any discussion like i did i don't even think i i knew about the exact dates of bip 9
+
+0:38:58.4 --> 0:39:04.2
+for that like on segwit i knew and i like i knew everything about the usf and all of that
+
+0:39:04.2 --> 0:39:06.2
+but the check lock time
+
+0:39:06.2 --> 0:39:08.6
+verify it got in without too much.
+
+0:39:08.7 --> 0:39:09.6
+When was that?
+
+0:39:10.2 --> 0:39:13.5
+I think either right before Segwit
+
+0:39:13.5 --> 0:39:14.2
+or right after.
+
+0:39:14.2 --> 0:39:15.4
+I'm not really sure.
+
+0:39:16.6 --> 0:39:20.0
+But yeah, I hope Taproots and Schnorr
+
+0:39:20.0 --> 0:39:21.1
+would be something similar
+
+0:39:21.1 --> 0:39:24.6
+and we'll just get in without any community
+
+0:39:24.6 --> 0:39:27.7
+trying to prevent it and fork in and all of that.
+
+0:39:28.0 --> 0:39:28.8
+Yeah, just a steel man.
+
+0:39:29.0 --> 0:39:31.0
+What would an argument against it be?
+
+0:39:31.1 --> 0:39:32.2
+I can't think of one.
+
+0:39:32.6 --> 0:39:33.9
+One would be complexity.
+
+0:39:34.2 --> 0:39:39.4
+Because the way Bitcoin works, we don't remove support for old stuff.
+
+0:39:39.4 --> 0:39:40.7
+We just add and add and add.
+
+0:39:40.9 --> 0:39:44.9
+And this incremental thing is adding complexity every time.
+
+0:39:45.1 --> 0:39:49.2
+Even when we simplify stuff in actual code, it adds complexity
+
+0:39:49.2 --> 0:39:52.4
+because now we need to support the complex stuff in the past
+
+0:39:52.4 --> 0:39:56.0
+and the simple stuff in the future instead of just the complex.
+
+0:39:57.1 --> 0:40:00.5
+That's in general a very big problem, I think, in consensus code.
+
+0:40:01.2 --> 0:40:08.1
+and there's been ideas of something called the big the big consensus cleanup and stuff like that
+
+0:40:08.1 --> 0:40:14.8
+like let's simplify a lot of the code hopefully without breaking consensus but that's a problem
+
+0:40:14.8 --> 0:40:21.8
+with consensus yeah no it's a very very uh tricky problem we find ourselves in so do you uh are you
+
+0:40:21.8 --> 0:40:29.5
+partial towards ossification as soon as possible um or are you as close to ossification as soon as
+
+0:40:29.5 --> 0:40:36.3
+possible because obviously it will never uh get to a point where you stop stop uh tweaking it
+
+0:40:36.3 --> 0:40:45.5
+completely um i think we should start like most of the discussions are on top right now we're
+
+0:40:45.5 --> 0:40:53.2
+being only in mailing list what i want to do and i like other people are doing as well is trying to
+
+0:40:53.2 --> 0:40:59.0
+bring this discussion outside of the bitcoin devs and i think your podcast is helping with that
+
+0:40:59.0 --> 0:41:04.0
+like that the community should actually talk about it and then we can like we can know that
+
+0:41:04.0 --> 0:41:10.9
+everything is fine and everyone like the second if only developers talk about this like it's really
+
+0:41:10.9 --> 0:41:16.4
+hard to to sense what what's going on in the community yeah i'm gonna try and talk about as
+
+0:41:16.4 --> 0:41:22.0
+much as possible because i want this stuff i mean i think tristan and this is a huge topic on this
+
+0:41:22.0 --> 0:41:26.8
+podcast in particular is privacy and transacting privately on the network which is pretty hard
+
+0:41:26.8 --> 0:41:33.7
+right now it's not impossible and it's uh but it's pretty hard to to transact privately and i
+
+0:41:33.7 --> 0:41:39.0
+think schnor just would add to the incentives to transact privately with i know you have to have
+
+0:41:39.0 --> 0:41:45.5
+a node online at all times things like p to ep and stuff like that um and the aggregating of
+
+0:41:45.5 --> 0:41:52.6
+signatures that is possible with schnor just just helps for overall privacy and that is uh i think
+
+0:41:52.6 --> 0:41:55.7
+if we are going to fight the state
+
+0:41:55.7 --> 0:41:59.6
+and that is an obstacle we have to overcome in the future,
+
+0:41:59.9 --> 0:42:03.5
+I think being able to hide from chain analysis companies
+
+0:42:03.5 --> 0:42:05.0
+is pretty essential.
+
+0:42:06.0 --> 0:42:08.4
+Yeah, I think Taproot and Schnorr together
+
+0:42:08.4 --> 0:42:12.4
+are like a very big step towards a more private Bitcoin,
+
+0:42:13.3 --> 0:42:17.0
+especially private in the sense of chain analysis companies.
+
+0:42:18.4 --> 0:42:21.1
+Yeah, if we could hide most of the logic
+
+0:42:21.1 --> 0:42:27.5
+from the the public most of the logic in transactions it will be really hard to to
+
+0:42:27.5 --> 0:42:33.4
+differentiate between stuff and this together with wasabi wallet for example like you could open
+
+0:42:33.4 --> 0:42:40.9
+and potentially even close channels while mixing in wasabi yeah so that's another thing you were
+
+0:42:40.9 --> 0:42:47.4
+alluding to a paid a contract so the things you can do with uh what is it a p2sb or p2
+
+0:42:49.0 --> 0:42:55.5
+ptsb psbt psbt that's what it is and hardware wallets um you were alluding to that in your
+
+0:42:55.5 --> 0:43:02.8
+in your talk last week as well yeah so psbt is mostly a way to standardize how do we use
+
+0:43:02.8 --> 0:43:09.6
+transactions before we send them to be to the bitcoin network because in the past most of the
+
+0:43:09.6 --> 0:43:16.6
+transactions were started and finished inside of core but today we have hardware wallets we have
+
+0:43:16.6 --> 0:43:21.8
+mixers we have a lot of this stuff and we need to pass transactions that are
+
+0:43:21.8 --> 0:43:27.6
+either not signed or partially signed before we send them to the network and
+
+0:43:27.6 --> 0:43:32.9
+we had no standard for this PSBT is a way that we want to standardize this
+
+0:43:32.9 --> 0:43:40.8
+and it's also called partial partially signed Bitcoin transactions and so that
+
+0:43:40.8 --> 0:43:46.2
+if you for example have a mixer and a hardware wallet and something else like
+
+0:43:46.2 --> 0:43:51.7
+Like you could have a multi-sig with three hardware wallets, one Ledger, one Trezor, and
+
+0:43:51.7 --> 0:43:58.5
+one another company, and you have the Wasabi wallets as a mix cell, then you need to make
+
+0:43:58.5 --> 0:44:03.4
+sure that all of them can communicate together and it's fine, which currently I don't think
+
+0:44:03.4 --> 0:44:04.2
+that's the case.
+
+0:44:05.0 --> 0:44:10.7
+So PSBT says it's a way that if we standardize this and everyone is going to use the standard,
+
+0:44:11.0 --> 0:44:13.9
+then yeah, all of these wallets will be able to communicate.
+
+0:44:13.9 --> 0:44:27.1
+And no matter if the transactions contain a Taproot or contain a multisig or contain a Lightning funding channel or a closing channel, PSBT should support this and be able to do all of that.
+
+0:44:27.6 --> 0:44:33.6
+and it's uh it's fascinating seeing all these robust tools getting built on top of it because
+
+0:44:33.6 --> 0:44:39.6
+you were talking about MuSig earlier we've been talking about taproot um and now uh i always i
+
+0:44:39.6 --> 0:44:45.4
+always get a mix up psbt um uh and then on top of that things like miniscript that came out earlier
+
+0:44:45.4 --> 0:44:51.7
+this week it seems like uh a lot of people especially in the all coin world are focused on
+
+0:44:51.7 --> 0:44:54.4
+on building more robust protocols
+
+0:44:54.4 --> 0:44:57.6
+that can do everything at the protocol level.
+
+0:44:57.8 --> 0:44:58.4
+But it seems like
+
+0:44:58.7 --> 0:45:02.3
+over time especially this year i feel like this year has been like a boon for
+
+0:45:02.3 --> 0:45:07.0
+tools being built on top of bitcoin that just leverage the protocols assurances and
+
+0:45:07.0 --> 0:45:14.4
+and make it more robust yeah i personally really believe that the trustless and fully verifying
+
+0:45:14.4 --> 0:45:20.4
+nodes is like the way to go and that's not possible with a lot of those altcoins that
+
+0:45:20.4 --> 0:45:25.2
+try to do everything in the protocol like if you've ever tried to run an ethereum node
+
+0:45:25.2 --> 0:45:34.3
+i think we're close if not even over the one terabyte blockchain which is gonna feel like
+
+0:45:34.3 --> 0:45:40.5
+my laptop and like it's not probably like it doesn't make sense to have a fully verified node
+
+0:45:41.1 --> 0:45:47.2
+which i think is very important to the security of bitcoin i do too and it's funny seeing uh
+
+0:45:48.1 --> 0:45:53.4
+other projects not prioritize that because in my opinion it's like if you don't have that it's not
+
+0:45:53.4 --> 0:45:58.5
+worth building these distributed systems right um so seeing have you watched eric wall tried to uh
+
+0:45:58.5 --> 0:46:06.0
+download uh the full uh state change tracking ethereum node from scratch over the last 12 days
+
+0:46:06.0 --> 0:46:13.5
+i didn't watch it but i tried myself in the past and it always failed at some point i never got to
+
+0:46:13.5 --> 0:46:20.2
+have a full ethereum node end-to-end working you while you're working at enigma or um yeah and
+
+0:46:20.2 --> 0:46:27.4
+before like i'm not i don't have anything against other technologies i'm curious to see them and
+
+0:46:27.4 --> 0:46:32.5
+test them myself and then if i don't agree with their security assumptions and the way they do
+
+0:46:32.5 --> 0:46:38.4
+i wouldn't use them but i still think it's interesting to test them and so i tried and
+
+0:46:38.4 --> 0:46:46.2
+didn't work out well what what kind of hardware were you using um just pretty good laptop like
+
+0:46:46.2 --> 0:46:54.4
+not a not some monster computer but not something old like a very good laptop and it was like
+
+0:46:55.3 --> 0:47:01.5
+so much time and i think it always felt and i had to re-index and i tried both in geth and in parody
+
+0:47:01.5 --> 0:47:07.2
+and it never really worked out i don't think i've ever gotten to run a full ethereum node
+
+0:47:07.9 --> 0:47:13.8
+interesting now this is so what would you consider to be like your must-haves for
+
+0:47:13.8 --> 0:47:22.9
+uh a cryptocurrency in terms of uh uh very small attack vectors like full nodes are obviously
+
+0:47:22.9 --> 0:47:29.4
+um essential i would agree with you but like things like uh isp distribution too like we're
+
+0:47:29.4 --> 0:47:34.1
+finding out what the arabus attack again like what are the areas here's a better way to phrase
+
+0:47:34.1 --> 0:47:37.5
+the question what areas in bitcoin are most vulnerable do you think we need to work on
+
+0:47:37.5 --> 0:47:44.0
+Okay, so if we're looking at Bitcoin, I think one of the biggest vulnerabilities are mining
+
+0:47:44.0 --> 0:47:50.3
+pools, which Matt Corallo is doing a very great job with better hash to prevent that
+
+0:47:50.3 --> 0:47:58.6
+because currently there is very little security in the pools and you could steal hashing power
+
+0:47:58.6 --> 0:48:04.8
+and like if you're an ISP, for example, in China where most of the mining actually happens,
+
+0:48:04.8 --> 0:48:07.5
+you could steal a lot of the mining power
+
+0:48:07.5 --> 0:48:09.1
+and to manipulate Bitcoin.
+
+0:48:09.5 --> 0:48:11.4
+Well, the incentives of Bitcoin
+
+0:48:11.4 --> 0:48:13.1
+doesn't protect us against that
+
+0:48:13.1 --> 0:48:15.0
+because you don't have any skin in the game.
+
+0:48:15.0 --> 0:48:17.5
+You're literally stealing the mining power,
+
+0:48:18.4 --> 0:48:20.8
+which is, I think, a very big vulnerability.
+
+0:48:21.8 --> 0:48:22.9
+Yeah, no, I would agree.
+
+0:48:23.1 --> 0:48:24.2
+So like things like better hash which uh things like BetterHash,
+
+0:48:24.2 --> 0:48:26.8
+which allow individual miners
+
+0:48:26.8 --> 0:48:30.2
+to construct their own block templates,
+
+0:48:30.8 --> 0:48:33.3
+would, even if the ISP did have control
+
+0:48:33.3 --> 0:48:37.7
+of that physically located mining pool,
+
+0:48:37.7 --> 0:48:40.2
+they would not be able to dictate the block template
+
+0:48:40.2 --> 0:48:42.5
+and which transactions are included in those blocks, correct?
+
+0:48:43.6 --> 0:48:46.2
+Yes, BetterHash gives you the ability,
+
+0:48:46.4 --> 0:48:48.9
+both for individual miners, as you said,
+
+0:48:49.0 --> 0:48:50.5
+to create their own templates,
+
+0:48:50.7 --> 0:48:53.6
+and I think some optional encryption and authentication,
+
+0:48:54.1 --> 0:48:56.6
+at least authentication, with the pool
+
+0:48:56.6 --> 0:48:59.5
+that they know that what they got is actually from the pool
+
+0:48:59.5 --> 0:49:01.2
+and not from some men in the middle.
+
+0:49:01.2 --> 0:49:03.4
+and a lot of cool stuff
+
+0:49:03.4 --> 0:49:05.0
+that would hopefully make
+
+0:49:05.0 --> 0:49:07.1
+the mining pools more robust.
+
+0:49:07.8 --> 0:49:09.8
+And what would you consider
+
+0:49:09.8 --> 0:49:14.8
+an acceptable number of full nodes
+
+0:49:14.8 --> 0:49:15.5
+running in the world?
+
+0:49:15.7 --> 0:49:18.0
+Do you think 10,000 is enough right now?
+
+0:49:18.5 --> 0:49:20.4
+I don't think exact numbers
+
+0:49:20.4 --> 0:49:21.6
+are the way to measure it.
+
+0:49:21.9 --> 0:49:26.0
+I would hope that we have in the end
+
+0:49:26.0 --> 0:49:28.5
+between 5% to 10% of users
+
+0:49:28.5 --> 0:49:30.1
+running full nodes.
+
+0:49:30.1 --> 0:49:36.7
+i think more than that like in a i'm talking about like a world where everyone uses bitcoin
+
+0:49:36.7 --> 0:49:43.5
+i don't think my grandmother should ever run a full node and i don't think it's reasonable
+
+0:49:43.5 --> 0:49:50.4
+but i do hope that i do think that five to ten percent of the users should have full nodes
+
+0:49:51.9 --> 0:49:58.0
+yeah it's uh yeah so do you see like a future in which there's like a bitcoin expert in the
+
+0:49:58.0 --> 0:50:03.6
+family who runs the nodes and you can connect through through the family node if you must but
+
+0:50:03.6 --> 0:50:09.1
+there will always be that that family enthusiast who who contributes to the consensus i actually
+
+0:50:09.1 --> 0:50:14.2
+never thought of that but in theory yes like today i think every family have the one guy that
+
+0:50:14.2 --> 0:50:20.4
+actually knows how computers kind of work and helps everyone with their phone problems so
+
+0:50:20.4 --> 0:50:25.5
+potentially he would have a full node and the family would connect to that yeah that's interesting
+
+0:50:25.5 --> 0:50:31.9
+i can get down with that future yeah and and i think that's even better than what i imagine like
+
+0:50:31.9 --> 0:50:39.3
+with that you literally trust only your family relative with a which i think like with most
+
+0:50:39.3 --> 0:50:44.4
+families at least it's pretty good trust yeah it should be at least i hope so i hope you can trust
+
+0:50:44.4 --> 0:50:51.9
+trust your family out there i do yeah i hope so um no it's it's it's gonna be fat and that's
+
+0:50:51.9 --> 0:50:55.7
+that's the beauty of bitcoin right now why i think it's so exciting to be a part of it because
+
+0:50:55.7 --> 0:51:00.6
+we truly do not know how all this is going to unravel and the tendencies and the use cases that
+
+0:51:00.6 --> 0:51:05.6
+are going to be enabled and how people are going to interact with it but it is fun to uh to wax
+
+0:51:05.6 --> 0:51:10.8
+poetic and think about a future where where family members are running full nodes for other family
+
+0:51:10.8 --> 0:51:17.0
+members to connect to yeah and i think what's interesting is that not all of the community
+
+0:51:17.0 --> 0:51:18.9
+needs to agree on what the correct future
+
+0:51:18.9 --> 0:51:20.8
+and we can see it for example in Electrum
+
+0:51:20.8 --> 0:51:22.5
+Electrum is running their own
+
+0:51:22.5 --> 0:51:24.1
+different network protocol
+
+0:51:24.1 --> 0:51:26.6
+with different security assumptions
+
+0:51:26.6 --> 0:51:29.2
+for SPV or light wallets
+
+0:51:29.2 --> 0:51:31.0
+and some people
+
+0:51:31.0 --> 0:51:32.0
+are fine with it
+
+0:51:32.0 --> 0:51:34.8
+and we'll see in the future what's
+
+0:51:34.8 --> 0:51:37.0
+the best suitable for different
+
+0:51:37.0 --> 0:51:38.8
+kinds of people and we cannot control
+
+0:51:38.8 --> 0:51:40.4
+the future, I think that's good
+
+0:51:40.4 --> 0:51:42.6
+yeah, no and it also
+
+0:51:43.2 --> 0:51:44.9
+the fact that we don't know the future
+
+0:51:44.9 --> 0:51:46.8
+creates this opportunity to build
+
+0:51:46.8 --> 0:51:53.5
+uh build a future that we see fit for ourselves and uh again bitcoin's been this organic self
+
+0:51:53.5 --> 0:52:01.6
+organizing system between developers miners uh holders you name it there's like people organically
+
+0:52:01.6 --> 0:52:06.6
+coming together around this protocol uh over the last decade and that's that's the other thing like
+
+0:52:06.6 --> 0:52:10.2
+so how long do you see bitcoin persisting into the future do you see it as a system that's around
+
+0:52:10.2 --> 0:52:17.4
+for like millennia a couple centuries a couple decades like that's a hard question um
+
+0:52:19.9 --> 0:52:31.7
+i would say bitcoin as we know it i would give it a maximum of a few more decades because
+
+0:52:31.7 --> 0:52:39.4
+like looking at the history of cryptography for example discrete logs are gonna break
+
+0:52:39.4 --> 0:52:48.2
+like i don't i don't think any like cryptographic assumption was ever consisted more than a few
+
+0:52:48.2 --> 0:52:56.5
+hundred years and quantum computers are doing some like interesting developments not for this
+
+0:52:56.5 --> 0:53:03.6
+for anytime soon but yeah but maybe bitcoin would be able to adapt with like evolution
+
+0:53:03.6 --> 0:53:09.3
+and it's still gonna be bitcoin even in 200 years it's gonna be looking a bit different than today
+
+0:53:09.3 --> 0:53:14.4
+but it might still be bitcoin i don't know yeah no it's uh that's actually one of my favorite
+
+0:53:14.4 --> 0:53:19.8
+themes to follow on bitcoin is bitcoin as a living organism like ralph merkel talking about
+
+0:53:19.8 --> 0:53:24.6
+it replicating itself and stuff like that and then people like brandon quittam is who's written
+
+0:53:24.6 --> 0:53:31.2
+about bitcoin as a is a slime mold like a self-organizing system akin to slime mold fungi
+
+0:53:32.2 --> 0:53:37.4
+um and and many others have written about uh bitcoin as a living organism and it does adapt
+
+0:53:37.4 --> 0:53:40.1
+and it's because we're part of it, right?
+
+0:53:40.2 --> 0:53:40.8
+We're building it.
+
+0:53:41.5 --> 0:53:44.8
+Yeah, I think it's part of the open source idea
+
+0:53:44.8 --> 0:53:47.9
+that there's not a single entity that controls the code
+
+0:53:47.9 --> 0:53:50.2
+and it evolves over time.
+
+0:53:50.4 --> 0:53:55.0
+And even people that do criticize that in the end
+
+0:53:55.0 --> 0:53:59.0
+it's only a handful of people approving merges into GitHub,
+
+0:53:59.5 --> 0:54:01.3
+look today and five years ago,
+
+0:54:01.5 --> 0:54:03.2
+they were totally different people.
+
+0:54:04.0 --> 0:54:06.6
+That's the exciting thing about open source.
+
+0:54:06.6 --> 0:54:11.4
+today there is only a handful of people but five years from now it's totally different handful of
+
+0:54:11.4 --> 0:54:17.3
+people yeah it's like uh it's like human bodies like our blood cells regenerate and die and we
+
+0:54:17.3 --> 0:54:20.5
+don't have the same blood cells in our body that we did 10 years ago but we're the same person
+
+0:54:20.5 --> 0:54:25.5
+right yeah exactly we don't need more and more blood cells we just need them replaced yeah
+
+0:54:26.4 --> 0:54:31.2
+getting heady here we haven't even we haven't even ripped out the herbal enhancements
+
+0:54:31.2 --> 0:54:40.7
+uh for this one but um no i was uh i was stalking your twitter account and uh i saw that you were
+
+0:54:40.7 --> 0:54:48.9
+yelling at somebody for for uh uh for um excuse me that's what i'm looking for here i'm losing
+
+0:54:48.9 --> 0:54:58.2
+my words today somebody for um you yelled at somebody for recommending voting on blockchains
+
+0:54:58.2 --> 0:54:59.6
+Why can't we vote on blockchains?
+
+0:55:00.0 --> 0:55:07.9
+Their finality or their close to finality should be an assurance for voting systems, right?
+
+0:55:10.4 --> 0:55:12.2
+So I'll give you an example.
+
+0:55:12.5 --> 0:55:19.8
+The guy, I don't remember his name, but the guy who invented the laser said that the laser is a solution looking for a problem.
+
+0:55:20.0 --> 0:55:24.8
+Okay, but today we found problems that laser solves and it solves them great.
+
+0:55:24.8 --> 0:55:31.7
+but that's not usually especially when it comes to actually people because lasers was like a
+
+0:55:31.7 --> 0:55:37.3
+physics invention it didn't involve like affecting people life we shouldn't force solutions on top
+
+0:55:37.3 --> 0:55:43.8
+of problems okay voting is a very known problem that's been around for centuries and there's
+
+0:55:43.8 --> 0:55:49.7
+tons of research into it and it's a very very nuanced problem meaning as you said finality
+
+0:55:49.7 --> 0:55:51.8
+is something very wanted
+
+0:55:51.8 --> 0:55:53.7
+when it comes to
+
+0:55:53.7 --> 0:55:55.6
+voting, but it's
+
+0:55:55.6 --> 0:55:57.7
+hardly the only thing that
+
+0:55:57.7 --> 0:55:59.5
+you want. In voting, you want
+
+0:55:59.5 --> 0:56:01.6
+finality, you want privacy,
+
+0:56:02.1 --> 0:56:03.5
+you want something
+
+0:56:03.5 --> 0:56:05.6
+very different than what we
+
+0:56:05.6 --> 0:56:07.6
+call privacy, because in voting
+
+0:56:07.6 --> 0:56:08.7
+you want to be able
+
+0:56:08.7 --> 0:56:13.6
+to vote only once
+
+0:56:13.6 --> 0:56:15.5
+without anyone knowing what you voted
+
+0:56:15.5 --> 0:56:17.4
+for, but without you being
+
+0:56:17.4 --> 0:56:19.3
+able to prove what you voted
+
+0:56:19.3 --> 0:56:21.2
+for, which usual
+
+0:56:21.2 --> 0:56:23.2
+encryption doesn't give you, because the second
+
+0:56:23.2 --> 0:56:25.3
+usual encryption lets
+
+0:56:25.3 --> 0:56:27.4
+you prove what you voted for, which
+
+0:56:27.4 --> 0:56:28.9
+is a problem, because if you can prove
+
+0:56:28.9 --> 0:56:31.2
+who you voted for, you can be
+
+0:56:31.2 --> 0:56:32.5
+bribed, okay?
+
+0:56:33.0 --> 0:56:35.3
+So, voting is a very
+
+0:56:35.3 --> 0:56:36.2
+very nuanced
+
+0:56:37.2 --> 0:56:39.2
+subject with tons of research
+
+0:56:39.2 --> 0:56:41.1
+into and tons of different
+
+0:56:41.1 --> 0:56:43.1
+solutions, some of them cryptographic
+
+0:56:43.1 --> 0:56:44.4
+and some of them very
+
+0:56:45.3 --> 0:56:46.7
+old and primitive
+
+0:56:46.7 --> 0:56:52.5
+and these are great we shouldn't force this new cool thing called blockchain on top of it
+
+0:56:52.5 --> 0:56:58.4
+which personally i've didn't i didn't see a single blockchain solution that actually covers all of
+
+0:56:58.4 --> 0:57:05.6
+the nuances in voting yeah it's uh even like electric voting is something that we can't
+
+0:57:05.6 --> 0:57:09.9
+figure out like to think that we're gonna form fit a blockchain solution on top of
+
+0:57:09.9 --> 0:57:15.9
+the centuries old problem like you said is a bit naive to me and i guess that's another good
+
+0:57:15.9 --> 0:57:22.1
+topic to get into like what is a good use case for a blockchain in your opinion um is it only
+
+0:57:22.1 --> 0:57:28.5
+imperative for monetary goods in the digital age or their extensions of blockchains uh use cases
+
+0:57:28.5 --> 0:57:35.1
+that that will will see in the future yeah i think the exciting thing is to say i don't know
+
+0:57:35.9 --> 0:57:41.9
+but again we shouldn't force anything we should wait and see and we should have real discussions
+
+0:57:41.9 --> 0:57:55.8
+Like, there's a tendency for people, not even in blockchain, in general, when they have this new shiny thing, they want to use it everywhere they can, even when it's not reasonable, okay?
+
+0:57:57.0 --> 0:58:04.9
+Blockchains today are very, very inefficient, okay, as databases and as consensus mechanisms even.
+
+0:58:04.9 --> 0:58:08.3
+Like consensus is also, Satoshi didn't invent consensus.
+
+0:58:08.5 --> 0:58:12.3
+Consensus was talked about for, since the Byzantine problem.
+
+0:58:12.6 --> 0:58:20.8
+And the Byzantine problem is one of the first ones to actually standardize what is the consensus problem.
+
+0:58:21.0 --> 0:58:24.1
+But that's been talked about, again, for more than decades.
+
+0:58:25.0 --> 0:58:31.4
+There's different solutions for, and every consensus solution is appropriate for a specific problem.
+
+0:58:31.4 --> 0:58:38.5
+i think the block what we call blockchain is a very good solution for money i'm not sure
+
+0:58:38.5 --> 0:58:44.8
+what other stuff it's good solution to probably there are other stuff but not as much as we think
+
+0:58:45.6 --> 0:58:49.7
+yeah no it's actually one of my favorite people to have this conversation with is james o'burn
+
+0:58:49.7 --> 0:58:57.0
+from chain code and uh he does a very good job of explaining via negativa like why blockchains
+
+0:58:57.0 --> 0:59:03.1
+probably only makes sense for a few use cases but no that it does look like especially after 2017
+
+0:59:03.1 --> 0:59:11.1
+2016 2017 with the ICO craze of everybody trying to to take blockchain and form fitted on every
+
+0:59:11.1 --> 0:59:17.5
+advertising medical and travel company in the world I think we learned some hard lessons in
+
+0:59:17.5 --> 0:59:26.0
+that as as evidenced by the lack of products that have have been brought to market yeah and like we
+
+0:59:26.0 --> 0:59:31.2
+need to remember that even like the simplest requirement for a lot of use cases called
+
+0:59:31.2 --> 0:59:36.9
+privacy is not simple and it's very nuanced. Even the fact that you've been to the doctor
+
+0:59:36.9 --> 0:59:43.4
+might be something you don't want to disclose. And even in a future fully encrypted blockchain,
+
+0:59:44.7 --> 0:59:51.2
+fully homomorphic blockchain that no one can know what happens, you probably can still,
+
+0:59:51.2 --> 0:59:56.4
+at least as we see it today like correlates a person doing something and
+
+0:59:56.9 --> 1:00:01.4
+this might be for the medical use case still bad so like even the word
+
+1:00:01.4 --> 1:00:06.3
+privacy doesn't mean one single thing and it's very different per use case yeah
+
+1:00:06.3 --> 1:00:11.0
+no as you use Bitcoin you find that out pretty quickly like you can blow your
+
+1:00:11.0 --> 1:00:15.0
+privacy simply by going to a block Explorer and looking up an address or
+
+1:00:15.9 --> 1:00:20.4
+not using a VPN when you're sending it out there's many ways you could be on an
+
+1:00:20.4 --> 1:00:27.2
+isp that is spying on you and stuff like that um it's uh it's an intricate hard problem to solve
+
+1:00:27.2 --> 1:00:34.8
+uh but you have to get back to work here soon uh let's wrap it up with a few questions i was
+
+1:00:34.8 --> 1:00:39.1
+also stalking your twitter and saw that you're very angry with the state of cryptography papers
+
+1:00:39.1 --> 1:00:48.8
+and how hard they are to read what is going on yeah so there's this is something that is
+
+1:00:48.8 --> 1:00:56.8
+more like close to my heart i'm not an academic i've never been to academia i have no degree
+
+1:00:58.4 --> 1:01:05.7
+but i'm really interested in cryptography and a lot of number theory stuff which is a very there's
+
+1:01:05.7 --> 1:01:14.2
+a big barrier i don't know if it's on purpose or not but a lot of papers and and and even lectures
+
+1:01:14.2 --> 1:01:20.8
+online like there's a they don't explain the symbols they use they don't explain a lot of
+
+1:01:20.8 --> 1:01:27.1
+they don't give definitions to to ideas and it's really hard for someone outside of the academia
+
+1:01:27.1 --> 1:01:34.0
+to read those papers and actually understand them and i want to give a shout out to djb daniel j
+
+1:01:34.0 --> 1:01:41.4
+berenstein which a he has a lot of great work b i think the way he writes papers and i'm sure
+
+1:01:41.4 --> 1:01:49.4
+others also do this but a lot the way he writes is he usually gives appendixes and and definitions
+
+1:01:49.4 --> 1:01:55.0
+to almost everything so that when you come to a paper you can come like like almost from scratch
+
+1:01:55.0 --> 1:01:59.3
+almost saying like you still need to know algebra and you still need to know something
+
+1:01:59.3 --> 1:02:05.8
+but when you see the sigma symbol he usually gives at least in words an explanation of what
+
+1:02:05.8 --> 1:02:12.4
+does it mean? When he just says a finite field, he doesn't just say finite field. He gives
+
+1:02:12.4 --> 1:02:18.8
+an appendix explaining what is a finite field, which I think is very welcome to, like, to
+
+1:02:18.8 --> 1:02:24.9
+bridge the gap between the academia and the rest of the world, because algebra might look
+
+1:02:24.9 --> 1:02:32.4
+very frightening, but it's honestly not. But, like, there is a very big bridge you need
+
+1:02:32.4 --> 1:02:40.7
+to cross that even today for me it's hard to cross sometimes i can read a paper and like need to be
+
+1:02:40.7 --> 1:02:46.6
+to look up every single thing and a lot of this stuff can you can't even find on google so the
+
+1:02:46.6 --> 1:02:53.1
+good thing is we have ilc and people that love to give you answers but yeah that's sad i would love
+
+1:02:53.1 --> 1:03:01.2
+to see papers more self-explanatory do you ever have uh uh urges to go through the academic process
+
+1:03:01.2 --> 1:03:08.7
+and learn or do you think that's a waste of time yeah i'm still thinking of that um it's hard to
+
+1:03:08.7 --> 1:03:13.8
+make a good decision because i honestly don't know too like too much because i've never been
+
+1:03:13.8 --> 1:03:22.3
+in the academia of how and why and what we'll see yeah um i wish you well on that journey to
+
+1:03:22.3 --> 1:03:26.2
+figure out whether or not you want to go go on to academia or not thank you i hope you can avoid it
+
+1:03:26.2 --> 1:03:30.0
+because i think uh i think you're doing a good job without it at this point um
+
+1:03:31.2 --> 1:03:33.7
+i guess what do you what do you do outside of bitcoin like what
+
+1:03:33.7 --> 1:03:37.8
+uh interests you when you're not thinking about cryptography and how it applies to bitcoin
+
+1:03:39.2 --> 1:03:41.2
+mostly i think about bitcoin and cryptography
+
+1:03:43.4 --> 1:03:48.4
+yeah i'm the same way is there any uh any parting notes or words of wisdom you want
+
+1:03:48.4 --> 1:03:55.2
+to imbue on the freaks out there um don't be afraid i think like a lot of things are
+
+1:03:55.9 --> 1:03:57.4
+looks very scary on the
+
+1:03:57.4 --> 1:03:58.9
+outside, but they're not that scary.
+
+1:03:59.7 --> 1:04:01.4
+Like, neither does Bitcoin code code
+
+1:04:01.4 --> 1:04:03.6
+nor cryptography and a lot of other stuff.
+
+1:04:03.8 --> 1:04:04.6
+Don't be afraid.
+
+1:04:05.0 --> 1:04:07.5
+Some good words of wisdom. Jump into the fray.
+
+1:04:09.2 --> 1:04:09.6
+That's all
+
+1:04:09.6 --> 1:04:11.1
+we got for this week, freaks. Peace and love.
+
+1:04:12.0 --> 1:04:12.5
+Take care!

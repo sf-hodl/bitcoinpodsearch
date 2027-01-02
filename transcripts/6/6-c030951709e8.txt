@@ -1,0 +1,2477 @@
+0:00:00.0 --> 0:00:11.3
+Well, hey there, freaks. It's your boy, Marty Bent, here to introduce this week's episode of Tales from the Crypt with Carla Kirk-Cohen, who is the last of the Chain Code Lab summer residents to come through the studio.
+
+0:00:11.9 --> 0:00:19.1
+This year, we had an incredible conversation. For those of you that don't know, Carla is fascinated and working on the Lightning Network.
+
+0:00:19.4 --> 0:00:26.9
+She was part of the team at the Exchange Luno in South Africa that was the first exchange to implement Lightning Network into their services.
+
+0:00:27.6 --> 0:00:31.8
+she led that that initiative and we talked about it as well as her experience
+
+0:00:33.7 --> 0:00:39.1
+at the chain code summer residency this summer her thoughts on lightning what needs to be added
+
+0:00:39.1 --> 0:00:46.5
+to lightning and her experience growing grapes and making wine in south africa this episode of
+
+0:00:46.5 --> 0:00:51.1
+tales from the crypt is brought to you by the cash app freaks if you are in the united states and you
+
+0:00:51.1 --> 0:00:56.4
+have been listening to this podcast for the last year and you have not downloaded the cash app yet
+
+0:00:56.4 --> 0:00:58.1
+What the hell are you waiting for?
+
+0:00:58.5 --> 0:01:02.3
+It's the best app in the States that allows you to stack sats.
+
+0:01:02.5 --> 0:01:03.7
+You can sell sats.
+
+0:01:04.1 --> 0:01:06.1
+You can send sats to a personal wallet,
+
+0:01:06.1 --> 0:01:08.9
+or you can send sats from a personal wallet to the app
+
+0:01:08.9 --> 0:01:11.4
+to then do what you see fit with them.
+
+0:01:12.3 --> 0:01:13.8
+Use the code stacking sats.
+
+0:01:14.0 --> 0:01:16.8
+It's one word, S-T-A-C-K-I-N-G-S-A-T-S,
+
+0:01:17.0 --> 0:01:19.1
+upon download if you haven't done so already.
+
+0:01:19.3 --> 0:01:22.0
+And you're going to get $5, and $5 is going to go to Owls Across,
+
+0:01:22.0 --> 0:01:27.6
+lacrosse a great charity in chicago doing great work uh to help young boys and girls develop
+
+0:01:27.6 --> 0:01:32.3
+leadership skills through the sport of lacrosse so again use the code stacking sats download the
+
+0:01:32.3 --> 0:01:38.5
+cash app use the code you gotta download then use the code uh you're gonna get all that great
+
+0:01:38.5 --> 0:01:41.7
+bitcoin stuff and then on top of that you're gonna get the boost program where you get your
+
+0:01:41.7 --> 0:01:47.4
+personalized debit card with your hot uh signature you you turn on your boost whether it be whole
+
+0:01:47.4 --> 0:01:54.0
+foods coffee shop chick-fil-a door dash pick your poison you go you shop at those merchants and you
+
+0:01:54.0 --> 0:01:59.0
+save money so again use the code stacking sats get yourself five dollars send five dollars to owls
+
+0:01:59.0 --> 0:02:04.8
+and then start using the cash app and start stacking sats hope you guys enjoy this episode
+
+0:02:04.8 --> 0:02:20.7
+with carla i know i certainly did what is up freaks welcome back to tales from the crypt here
+
+0:02:21.4 --> 0:02:26.3
+from the studio for recording number two of the day sitting down with another uh
+
+0:02:26.9 --> 0:02:30.3
+well i didn't record with the chain code resident earlier today recorded with eric
+
+0:02:30.3 --> 0:02:34.6
+Baskul. You guys have probably heard that by now, but now sitting down with yet another
+
+0:02:35.9 --> 0:02:40.3
+summer resident at Chain Code Labs. I'd like to introduce you freaks to Carla Kirk Cohen. Carla,
+
+0:02:40.7 --> 0:02:45.0
+welcome to the podcast. Hey Marty, thanks for having me. Long time reader of the bent. Good
+
+0:02:45.0 --> 0:02:50.9
+to be here. Really? Yeah, long time. You just surprised me with that. Yeah. I hope I have to
+
+0:02:50.9 --> 0:02:57.6
+say something for the podcast. I hope my dumb words haven't made you dumber. Ah, never. Well,
+
+0:02:57.6 --> 0:02:59.0
+Well, how long have you been reading?
+
+0:02:59.9 --> 0:03:01.2
+Probably about a year and a half.
+
+0:03:01.5 --> 0:03:02.0
+Wow.
+
+0:03:02.4 --> 0:03:08.4
+When I started kind of digging deep into crypto Twitter, when I was like, yep, let's get on this messy bandwagon.
+
+0:03:08.4 --> 0:03:13.5
+I kind of came across you on Twitter and subscribed to The Bent and yeah, big fan.
+
+0:03:13.8 --> 0:03:14.6
+Well, thank you.
+
+0:03:14.8 --> 0:03:21.5
+I think you are officially considered Marty's Bent OG if you've been into it for 18 months at this point.
+
+0:03:22.5 --> 0:03:26.7
+But before you subscribed to The Bent, how did you find Bitcoin?
+
+0:03:26.7 --> 0:03:33.8
+How did you come to get to Chaincode Summer Residency and work on Bitcoin and Lightning?
+
+0:03:34.5 --> 0:03:36.1
+Yeah, so it was a bit of a journey.
+
+0:03:36.4 --> 0:03:38.9
+I studied computer science and economics.
+
+0:03:39.0 --> 0:03:41.3
+I finished up my studies about two years ago.
+
+0:03:41.7 --> 0:03:46.4
+And pretty shockingly, I didn't hear much about Bitcoin at all in my computer science years.
+
+0:03:46.7 --> 0:03:48.8
+We have pretty different structures in South Africa.
+
+0:03:49.1 --> 0:03:53.0
+We have three-year where you do a double major and then you do something called an honors.
+
+0:03:53.2 --> 0:03:54.5
+And most people do one honors.
+
+0:03:54.5 --> 0:03:59.9
+I chose to do a year honors in CS and then a year honors in ECOS because I couldn't really decide between the two.
+
+0:04:00.2 --> 0:04:04.8
+At the end, I realized economics is a bit of a pseudoscience, so I went the computer science route.
+
+0:04:06.1 --> 0:04:11.9
+But yeah, it was in my economics year and someone asked me about Bitcoin and they showed me the white paper that they've been reading.
+
+0:04:12.2 --> 0:04:18.9
+And I was so relieved that he wasn't asking me how to install the printer on his computer because he knew I was a comp size student.
+
+0:04:19.4 --> 0:04:24.0
+And I read it and I just finished kind of a security and penetration testing internship.
+
+0:04:24.7 --> 0:04:27.2
+and I was kind of blown away by the security model.
+
+0:04:27.4 --> 0:04:29.0
+I read it, and I was like, oh, this is cool.
+
+0:04:29.6 --> 0:04:31.4
+And I was like, no, no, no, that can't work.
+
+0:04:31.4 --> 0:04:31.9
+That's impossible.
+
+0:04:32.2 --> 0:04:34.8
+And I kind of went through this, like, denial and acceptance phase,
+
+0:04:34.9 --> 0:04:38.3
+going through the white paper, reading some things online, all that,
+
+0:04:38.5 --> 0:04:41.8
+and kind of cycled through until eventually I was like, oh, damn, this is great.
+
+0:04:41.8 --> 0:04:42.8
+I want to work on this.
+
+0:04:43.3 --> 0:04:47.0
+Got to the end of my year, and I looked around for something to work on
+
+0:04:47.0 --> 0:04:47.7
+that I cared about.
+
+0:04:48.8 --> 0:04:50.1
+Couldn't really find anything.
+
+0:04:50.1 --> 0:04:51.6
+I don't really care about online shopping.
+
+0:04:51.6 --> 0:05:00.7
+I don't really care about investment or risk analysis, but I did find a company called Luno, where I currently work, and it was a Bitcoin-first exchange and wallet.
+
+0:05:00.9 --> 0:05:05.1
+So, I applied, joined the crypto ops team, and yeah.
+
+0:05:05.7 --> 0:05:08.0
+So, what's it like working at an exchange?
+
+0:05:08.8 --> 0:05:13.2
+It's pretty cool. I was really fortunate that I got to join at a cool time.
+
+0:05:13.2 --> 0:05:16.0
+So, when I joined, we were only supporting Bitcoin and Ethereum.
+
+0:05:16.7 --> 0:05:22.7
+and about nine months into my time at luno i was given the opportunity to choose my own projects
+
+0:05:22.7 --> 0:05:27.4
+and i said i want to integrate the lightning network and someone was not paying attention
+
+0:05:27.4 --> 0:05:32.4
+upstairs because they said yes and they let me forge ahead on it so a large portion of my time
+
+0:05:32.4 --> 0:05:38.2
+there was running this really cool fun production ready lightning integration so i really enjoyed it
+
+0:05:38.2 --> 0:05:43.0
+what uh what is it like integrating lightning in exchange what functionalities were you
+
+0:05:43.0 --> 0:05:47.9
+leveraging or are we just testing stuff uh so we started out with a proof of concept we had
+
+0:05:47.9 --> 0:05:52.4
+absolutely no idea how tech worked we had absolutely no idea if it was safe if we could
+
+0:05:52.4 --> 0:05:58.7
+use it so we started out with like a proof of concept web page so a little page which with my
+
+0:05:58.7 --> 0:06:04.3
+ux skills two buttons one text box that was it those are great ux skills the less the better
+
+0:06:04.3 --> 0:06:11.3
+no css on the page whatsoever minimalists in stock um yep and we added sends and receives
+
+0:06:11.3 --> 0:06:16.5
+in production. Once we kind of had that running and enabled for internal users, we were kind of
+
+0:06:16.5 --> 0:06:19.8
+playing around with it, putting a bit more money in our nodes, bringing out how we wanted things
+
+0:06:19.8 --> 0:06:26.4
+to go. And then the company decided to add it to the wallet product earlier this year. So we started
+
+0:06:26.4 --> 0:06:31.2
+out adding it to our API so that kind of more advanced users could play around with it. And
+
+0:06:31.2 --> 0:06:35.8
+then to our merchant solutions. So we run one of those merchant solutions where you pay a Bitcoin
+
+0:06:35.8 --> 0:06:41.2
+and immediately trade an exchange into fiat if you choose. So we added to that because I think
+
+0:06:41.2 --> 0:06:46.5
+lightning solves a lot of the issues that merchants face with bitcoin payments and now we're beta
+
+0:06:46.5 --> 0:06:51.1
+testing with users so it's going to be in the app on the web page and people can use it as little
+
+0:06:51.1 --> 0:06:58.3
+as they like hell yeah are you the first exchange to be experimenting with it in production i think
+
+0:06:58.3 --> 0:07:02.1
+someone else announced recently that they were adding it it might have been huddle huddle that
+
+0:07:02.1 --> 0:07:07.2
+was playing around with it it wouldn't surprise me yeah pretty early i think yeah but even huddle
+
+0:07:07.2 --> 0:07:13.1
+hodl is what a decentralized exchange so p2p exchange excuse me yeah um so luno is probably
+
+0:07:13.1 --> 0:07:18.2
+the first centralized exchange to be yeah i think it's the first um yeah first custodial exchange
+
+0:07:18.2 --> 0:07:22.8
+we're working on it i don't know of any others uh yeah but it's kind of the nice thing about being
+
+0:07:22.8 --> 0:07:29.8
+a smaller less mainstream exchange i'd say we focus a lot in like emerging economies so we're
+
+0:07:29.8 --> 0:07:34.9
+big in south africa we're big in malaysia we're big in all those places so because we're kind of
+
+0:07:34.9 --> 0:07:40.8
+small we still get the chance to move very quickly on new stuff so we implemented segwood very quickly
+
+0:07:40.8 --> 0:07:45.6
+we had segwood sends going out very quickly and lightning is kind of the same thing you get that
+
+0:07:45.6 --> 0:07:51.6
+advantage because you're still pretty small yeah more nimble so let's back up a little bit like how
+
+0:07:51.6 --> 0:07:55.9
+did you come to focus on lightning in particular uh because that's what you've been working on
+
+0:07:55.9 --> 0:08:01.1
+this summer and obviously at luna that's what you're passionate about and what uh what was
+
+0:08:01.1 --> 0:08:05.4
+like the course that you took to to realize that lightning was what you wanted to work on
+
+0:08:05.4 --> 0:08:12.6
+um i think the course to lightning was very much from once the initial bitcoin peak subsided i was
+
+0:08:12.6 --> 0:08:17.5
+kind of sitting you know figuring out huddling and i was like oh you know like pretty much the
+
+0:08:17.5 --> 0:08:23.0
+only use for bitcoin right now is trading and trading is a game we've all played but it's a
+
+0:08:23.0 --> 0:08:27.8
+very stressful game and i was kind of looking on twitter and online and thinking you know how can
+
+0:08:27.8 --> 0:08:32.4
+this be used in a different way and it's also really interesting coming from south africa which
+
+0:08:32.4 --> 0:08:38.5
+is a country with which is pretty unstable politically unstable it's got a really terrible
+
+0:08:38.5 --> 0:08:43.5
+currency it's right next door to zimbabwe so we all kind of really understand the consequences
+
+0:08:43.5 --> 0:08:48.2
+of inflation but we just have a really unique payment space like a large portion of the country
+
+0:08:48.2 --> 0:08:54.2
+is unbanked so we're pretty good on on mobile tech and mobile money and when i come here and
+
+0:08:54.2 --> 0:08:59.6
+i look around like i haven't seen a qr code since i got here and yeah they're not big over here now
+
+0:08:59.6 --> 0:09:05.2
+yeah and at home i make 40 to 50 of my payments with the qr code you know it's just on my phone
+
+0:09:05.2 --> 0:09:10.2
+it's an app i pay the qr code coffee shop grocery store you know pretty much anywhere now and that's
+
+0:09:10.2 --> 0:09:14.4
+kind of the way of being that we're used to so i thought that lightning and that kind of payment
+
+0:09:14.4 --> 0:09:19.3
+system it fits really well into the world that i know even though it doesn't really fit into a more
+
+0:09:19.3 --> 0:09:25.8
+traditionally banked country as much yeah that's fascinating how uh so is that like an mpeza like
+
+0:09:25.8 --> 0:09:31.8
+system that you're using uh it's not so much in peso we have um we have card to qr so it's kind
+
+0:09:31.8 --> 0:09:36.0
+of like not renmo but like your card is connected to an account and you can just pay there and then
+
+0:09:36.0 --> 0:09:40.3
+they settle with the merchant but like they have pretty high fees so there's a few there's a few
+
+0:09:40.3 --> 0:09:44.7
+competitors in the market i think there's something called snap scan there's something called zapper
+
+0:09:44.7 --> 0:09:50.3
+and both of them are kind of bank independent but they became so popular that now the banks
+
+0:09:50.3 --> 0:09:55.7
+in south africa are coming out with qr code scanners on their apps which scan all those
+
+0:09:55.7 --> 0:09:59.9
+different companies kinds of qr codes qr codes and integrate with all of them because it just
+
+0:09:59.9 --> 0:10:05.6
+took up took off for us so the bank's catching up with the uh startup so it's like a cash app
+
+0:10:05.6 --> 0:10:11.2
+like system yeah yeah kind of like it um yeah the banks the banks don't move as slowly in
+
+0:10:11.2 --> 0:10:16.6
+south africa as they do here surprisingly um when i came here it was the first time i'd ever seen a
+
+0:10:16.6 --> 0:10:22.0
+check yeah i got this piece of paper and they were like here's your paycheck and i was like
+
+0:10:22.5 --> 0:10:30.5
+is this money what do i do with this thing no um i actually i've had a check delivered to me today
+
+0:10:30.5 --> 0:10:34.8
+and i had a mobile deposit it but it's the first time i've deposited a check in quite a while and
+
+0:10:34.8 --> 0:10:41.2
+it's it is a very archaic uh form of money yeah it's a crazy form of money and you know we would
+
+0:10:41.2 --> 0:10:45.0
+never have that at home like people would just go forging checks left right and center be like
+
+0:10:45.0 --> 0:10:51.0
+that Leonardo DiCaprio movie like it's just such a strange thing to see in a first world country
+
+0:10:51.0 --> 0:10:55.2
+that you still have these crazy old methods because you haven't really ever had the demand
+
+0:10:55.2 --> 0:10:59.4
+for it I guess if you don't need it you're not going to move as fast whereas at home because
+
+0:10:59.4 --> 0:11:03.4
+we have this crazy different set of needs the banks move pretty quickly on stuff like that
+
+0:11:03.4 --> 0:11:09.4
+what do you mean by different set of needs so we have a much more informal economy we have a lot
+
+0:11:09.4 --> 0:11:14.6
+of people trading on the side of the street a lot of people don't have formal addresses they don't
+
+0:11:14.6 --> 0:11:21.9
+have smartphones so it's a really different set of of use cases you're looking at so we also have
+
+0:11:21.9 --> 0:11:27.0
+like a very big market for sort of mobile card machines which connect to a phone because people
+
+0:11:27.0 --> 0:11:31.8
+don't have traditional internet connections down to the point where there's a lot of people in
+
+0:11:31.8 --> 0:11:37.0
+south africa and the informal economy who trade in airtime you can send airtime between like
+
+0:11:37.0 --> 0:11:42.6
+numbers on the same network for free airtime like the ability oh yeah you have unlimited calls in
+
+0:11:42.6 --> 0:11:48.2
+the states yeah phone minutes and phone data so airtime and data and to make a payment you just
+
+0:11:48.2 --> 0:11:52.1
+send someone on the same network as you some airtime because that like almost acts as a
+
+0:11:52.1 --> 0:11:56.9
+currency because it's easier than sort of whipping out your cash or most people don't have a card or
+
+0:11:56.9 --> 0:12:03.6
+bank accounts that's kind of what they go with yeah and that's uh yes this is what uh i don't
+
+0:12:03.6 --> 0:12:07.4
+know if you know beauty on but beauty on and azteco which is like a similar concept to that
+
+0:12:07.4 --> 0:12:11.7
+but with bitcoin you can buy minutes uh out of using a voucher system and something like that
+
+0:12:11.7 --> 0:12:17.2
+and top up your card as you would with like minutes on a phone okay cool but it seems like
+
+0:12:17.2 --> 0:12:22.4
+yeah it seems like this is a natural use case for for something like lightning where you just make
+
+0:12:22.4 --> 0:12:27.1
+quick microtransactions to to buy minutes or something like that yeah it's pretty exciting
+
+0:12:27.1 --> 0:12:31.3
+i think there's a lot of challenges to that obviously like the flip side is we have this
+
+0:12:31.3 --> 0:12:36.0
+payment space um which is really suited to lightning but we also don't really have people
+
+0:12:36.0 --> 0:12:41.4
+who are going to be always on right the ability to even charge your phone is is like sometimes
+
+0:12:41.4 --> 0:12:46.8
+rare for a lot of people in south africa living in informal housing um so although it is like a
+
+0:12:46.8 --> 0:12:51.0
+really interesting use case and it is a space that i think would adopt it pretty quickly i think
+
+0:12:51.0 --> 0:12:55.0
+there's also a lot of work that needs to be done in the Lightning Network to make it more friendly
+
+0:12:55.0 --> 0:12:59.7
+to lighter clients and to more hands-off use, which is what I think is like a really interesting
+
+0:12:59.7 --> 0:13:06.0
+domain and what I want to work on. Yeah, so let's jump into like what are the inefficiencies that
+
+0:13:06.0 --> 0:13:13.0
+you believe exist and how do you think we could solve them? One of the biggest issues I'm pretty
+
+0:13:13.0 --> 0:13:18.6
+interested in is the operation of routing nodes in the Lightning Network. So people are kind of
+
+0:13:18.6 --> 0:13:23.2
+looking at this emerging classification where something like your phone which wouldn't be
+
+0:13:23.2 --> 0:13:27.7
+always on it's going to run out of battery it's not going to have data that would function more
+
+0:13:27.7 --> 0:13:32.3
+as a personal node you just have like one channel open you use it occasionally but you're not really
+
+0:13:32.3 --> 0:13:37.3
+aiming to earn fees or be this big hub or anything like that and you do that through setting up
+
+0:13:37.3 --> 0:13:41.5
+private channels so people can't actually route through your channel which is really useful because
+
+0:13:41.5 --> 0:13:45.7
+your liquidity is only locked up by your own payments and then that's kind of like the one
+
+0:13:45.7 --> 0:13:51.3
+use case the personal use case and on that side of things they still do need to be able to route
+
+0:13:51.3 --> 0:13:55.8
+payments in the network so they need knowledge of the network graph so there's a lot of work to be
+
+0:13:55.8 --> 0:14:00.6
+done there in terms of like optimizing the network graph reducing the amount of gossip sent over the
+
+0:14:00.6 --> 0:14:04.8
+network so you don't just like kill someone's phone with network updates as they start up
+
+0:14:05.9 --> 0:14:09.6
+and then the other thing which i'm really interested in is the running of routing nodes
+
+0:14:09.6 --> 0:14:13.7
+so if we have all these phones that are kind of like light clients although they do do all their
+
+0:14:13.7 --> 0:14:18.5
+own work and have their own bitcoin nodes you need these nodes that are super connected and
+
+0:14:18.5 --> 0:14:24.0
+they have lots of channels and they manage their liquidity and they do all this stuff and at the
+
+0:14:24.0 --> 0:14:29.8
+moment it's crazy incentive incompatible like i read this article the other day that alan big
+
+0:14:29.8 --> 0:14:35.7
+locks up five million dollars of bitcoin for forty dollars of fees a month that's pretty crazy yeah
+
+0:14:35.7 --> 0:14:40.8
+that's pretty crazy and yeah i don't think i'm ever going to make anyone five million dollars
+
+0:14:40.8 --> 0:14:45.3
+of routing fees. If I could, I wouldn't be telling other people how to do it. But I think
+
+0:14:45.3 --> 0:14:51.0
+there's a lot of work you can do in optimizing the ability to run a routing node. So smartly
+
+0:14:51.0 --> 0:14:55.6
+opening and closing channels, rebalancing, automating all of that, and really taking
+
+0:14:55.6 --> 0:15:01.8
+out of the effort side of things. Because because if you can kind of like if you're a hobbyist and you set up a routing
+
+0:15:01.8 --> 0:15:03.3
+node somewhere on an old laptop,
+
+0:15:03.7 --> 0:15:05.5
+You just want it to be able to maintain itself.
+
+0:15:05.7 --> 0:15:08.3
+You don't want to have to constantly go back and fix it up.
+
+0:15:09.6 --> 0:15:13.7
+So I think a lot of work that if we reduce the amount of effort it takes,
+
+0:15:13.9 --> 0:15:16.1
+it reduces the amount of altruism we require.
+
+0:15:16.4 --> 0:15:18.2
+Because you don't really want to be in a stage
+
+0:15:18.2 --> 0:15:21.3
+where the network actually requires people just to be doing this for fun.
+
+0:15:21.7 --> 0:15:23.7
+Yeah, no, you definitely don't want to be in that stage.
+
+0:15:23.7 --> 0:15:26.2
+You don't want to depend on goodwill of others.
+
+0:15:26.3 --> 0:15:28.1
+You want it to just work incentive-wise.
+
+0:15:29.2 --> 0:15:31.1
+I'm pulling up our routing node now.
+
+0:15:31.5 --> 0:15:36.8
+shout out to tftc stacking sats node we're up to 1.168 percent of the lightning network
+
+0:15:37.8 --> 0:15:43.1
+so what what would you recommend we do as a as a routing node to be as a routing node i mean
+
+0:15:43.1 --> 0:15:47.6
+sounds like you're doing okay already but yeah i mean i guess it's like kind of active management
+
+0:15:47.6 --> 0:15:52.0
+of your channels so if your channels are sitting unbalanced for a long period of time that means
+
+0:15:52.0 --> 0:15:56.1
+you're missing out routing in one direction because the funds can only move one way that's
+
+0:15:56.1 --> 0:16:01.3
+something that i think can be pretty easily automated uh more um discerning opening and
+
+0:16:01.3 --> 0:16:05.6
+closing of channels so i think if everyone just opens channels to the block stream node or to yolls
+
+0:16:05.6 --> 0:16:09.4
+we're going to end up with a pretty ugly looking network and you don't actually want to be
+
+0:16:09.4 --> 0:16:13.5
+connecting to those nodes because they're not sending payments that much right they will tend
+
+0:16:13.5 --> 0:16:17.7
+to have liquidity centered in one place and actually not have balanced channels themselves
+
+0:16:17.7 --> 0:16:22.9
+unless it's yolls which alex bosworth keeps pretty tightly balanced and pretty clean he earns a ton
+
+0:16:22.9 --> 0:16:28.3
+of fees uh yeah i think uh sorry i was hearing some disturbance from the mic i think you just
+
+0:16:28.3 --> 0:16:36.3
+gotta hold it no no hold your hand up here yeah i think it's like this is a um i'm sorry for
+
+0:16:36.3 --> 0:16:42.6
+interrupting you there but uh yeah so that's like one of the craziest it's a lot of hands-on
+
+0:16:42.6 --> 0:16:46.5
+processes right now and that's what pre-interview we were talking about you've been working on
+
+0:16:46.5 --> 0:16:51.9
+autopilot stuff trying to make this more automated and so autopilot like i've had bad experiences
+
+0:16:51.9 --> 0:16:58.4
+with autopilot where uh just open shitty channels with people who who would close them pretty
+
+0:16:58.4 --> 0:17:07.0
+quickly after or not respond um so what uh what do where do where does autopilot need to get to where
+
+0:17:07.0 --> 0:17:14.6
+uh it's sort of off and running and it's actually working well yeah so uh there's there's two parts
+
+0:17:14.6 --> 0:17:18.2
+of autopilot obviously the opening of channels which i haven't really been working on that much
+
+0:17:18.2 --> 0:17:23.2
+and the closing of channels so like briefly on the opening of channels i think that you need to
+
+0:17:23.2 --> 0:17:28.2
+open to nodes that are reliably online because if you've got an offline po and lightning it's a
+
+0:17:28.2 --> 0:17:32.8
+nightmare they can't update your channel you can't route anything through it and when you close you're
+
+0:17:32.8 --> 0:17:37.7
+going to have this big fun delay because they're probably not online to clear all the htlcs so i
+
+0:17:37.7 --> 0:17:44.1
+know that lnd is working on like buzz scores which are node scores which monitor uptime and monitor
+
+0:17:44.1 --> 0:17:46.8
+some of the performance of nodes' other channels
+
+0:17:46.8 --> 0:17:48.4
+through basic probing in the network.
+
+0:17:48.7 --> 0:17:50.7
+And that's how they're currently informing
+
+0:17:50.7 --> 0:17:51.9
+how you open channels.
+
+0:17:52.0 --> 0:17:53.3
+And I think that'll really help
+
+0:17:53.3 --> 0:17:55.9
+for cutting out those bad nodes
+
+0:17:55.9 --> 0:17:57.1
+from the opening process.
+
+0:17:57.5 --> 0:17:59.2
+There's also a ton of stuff that you can do
+
+0:17:59.2 --> 0:18:00.9
+in terms of connecting intelligently.
+
+0:18:01.3 --> 0:18:03.1
+So you want to look at the graph
+
+0:18:03.1 --> 0:18:05.1
+and connect in a way which puts you
+
+0:18:05.1 --> 0:18:07.8
+in the shortest route for a lot of nodes
+
+0:18:07.8 --> 0:18:08.5
+on the network.
+
+0:18:08.5 --> 0:18:10.7
+And you can run some graph-level metrics on that
+
+0:18:10.7 --> 0:18:12.1
+and kind of connect in that way.
+
+0:18:12.1 --> 0:18:15.9
+and renee pickard is working on a c lightning plugin which looks at that
+
+0:18:15.9 --> 0:18:19.0
+so connecting in a way that puts you like in the thick of it in
+
+0:18:19.0 --> 0:18:22.8
+all of the traffic in the lightning network so that's the opening side of
+
+0:18:22.8 --> 0:18:24.6
+things the closing side of things is what i'm
+
+0:18:24.6 --> 0:18:26.8
+looking at i like that it's got kind of a cool
+
+0:18:27.7 --> 0:18:30.6
+economic opportunity cost trade-off vibe to it that
+
+0:18:30.6 --> 0:18:35.1
+once you have money in a channel you have the opportunity cost of having that
+
+0:18:35.1 --> 0:18:37.9
+capital locked up but you also have the cost of closing the
+
+0:18:37.9 --> 0:18:41.4
+fee of closing it with on-chain fee so when do you when do you kind of make
+
+0:18:41.4 --> 0:18:45.1
+that call and as a human you'll like sit with your finger on the button forever and never actually
+
+0:18:45.1 --> 0:18:50.2
+close it because oh maybe it'll turn it around maybe it won't um so yeah i'm looking at some
+
+0:18:50.2 --> 0:18:55.1
+scoring similar to what buzz calls to but more specific because when it's your own channel you
+
+0:18:55.1 --> 0:19:01.7
+get a lot more information so the basic metrics are uptime is your pair around the success rate
+
+0:19:01.7 --> 0:19:05.5
+you're getting in that channel so how many payments route through and succeed versus fail
+
+0:19:05.5 --> 0:19:11.0
+the fees you get the volumes you move and then the amount of personal utility you get from it so if
+
+0:19:11.0 --> 0:19:15.5
+you're actually using that channel a lot for sends from your own node you don't want to close the
+
+0:19:15.5 --> 0:19:20.6
+channel to your local coffee shop if they actually support lightning so you keep that open and then
+
+0:19:20.6 --> 0:19:25.5
+yeah that's what i've been working on this summer my next steps it's been you know we're sort of
+
+0:19:25.5 --> 0:19:29.4
+establishing the fundamentals now but next steps will be to kind of play around with those four
+
+0:19:29.4 --> 0:19:33.9
+metrics and see how we can optimize them for different kinds of nodes who have you been
+
+0:19:33.9 --> 0:19:39.3
+working on this with primarily i've been working on the lnd implementation so i've been getting a
+
+0:19:39.3 --> 0:19:44.7
+of mentorship from johan and jost who are two lnd team members been incredibly helpful had a few
+
+0:19:44.7 --> 0:19:50.1
+calls with them some chats in the pr all good stuff yeah this is actually lightning is i actually
+
+0:19:50.1 --> 0:19:55.3
+haven't had too many people working on lightning specifically on this podcast i'm very happy you're
+
+0:19:55.3 --> 0:20:03.3
+here can you help us uh sort of discern between c lightning and lnd uh sure so there's three
+
+0:20:03.3 --> 0:20:09.2
+implementations there's async which is a scala written implementation with the eclair mobile
+
+0:20:09.2 --> 0:20:14.6
+wallet there's lnd which is maintained by the lightning labs team it's written in golang and
+
+0:20:14.6 --> 0:20:18.8
+then there's c lightning which is maintained by the c lightning team over at blockstream
+
+0:20:18.8 --> 0:20:25.0
+um yeah the difference in the implementations i think lnd at present is pushing features out
+
+0:20:25.0 --> 0:20:29.1
+pretty quickly whereas c lightning are very concerned with the spec and getting the protocol
+
+0:20:29.1 --> 0:20:32.7
+right because they're just kind of pushing out lightning 1.1 which is the newer spec
+
+0:20:32.7 --> 0:20:37.4
+but all three of the implementations work together they have rc meetings every week
+
+0:20:37.4 --> 0:20:42.7
+they only push out a change well they only accept change into the protocol if two of the three
+
+0:20:42.7 --> 0:20:49.3
+implementations have implemented it and tested it and tested compatibility so yeah at the moment
+
+0:20:49.3 --> 0:20:53.9
+everyone's working together and making amazing progress on the protocol spec and actual
+
+0:20:53.9 --> 0:21:00.7
+implementations like you said lnd is pushing out more uh features building faster if you will is
+
+0:21:00.7 --> 0:21:04.6
+there is there advantages to using one over the other at this particular point in time or
+
+0:21:05.2 --> 0:21:11.6
+i'm pretty biased because i'm a golang dev so i kind of um went for lnd immediately i didn't even
+
+0:21:11.6 --> 0:21:17.0
+i've i did a c coding course in university and i was so scarred by it but so i didn't even dare
+
+0:21:17.0 --> 0:21:24.2
+look at see lightning um but i think that lnd at the moment is working on a lot of the usability
+
+0:21:24.2 --> 0:21:28.4
+issues in the network which is pretty cool so they were the first to implement watchtowers
+
+0:21:28.4 --> 0:21:33.0
+who are people you can outsource the monitoring and the lightning network to they've got some
+
+0:21:33.0 --> 0:21:39.7
+cool stuff going on with routing in terms of um probability based routing and really like tuning
+
+0:21:39.7 --> 0:21:46.3
+the pathfinding but i'd say the main difference is that lnd is like one lightning node in a box
+
+0:21:46.3 --> 0:21:49.1
+It's this big thing, and it's got a great set of features,
+
+0:21:49.2 --> 0:21:51.2
+whereas C-Lightning is plug-in-based.
+
+0:21:51.6 --> 0:21:54.1
+So if you're a coder, you want to play around with your own stuff,
+
+0:21:54.1 --> 0:21:55.6
+you want to maybe write some plug-ins,
+
+0:21:55.8 --> 0:21:58.1
+C-Lightning is definitely the way for you to go
+
+0:21:58.1 --> 0:22:00.1
+if you do want to have a high degree of customization,
+
+0:22:00.6 --> 0:22:03.1
+whereas for L&D, if you want to just run a node
+
+0:22:03.1 --> 0:22:05.6
+and it works pretty damn well, you go with that.
+
+0:22:06.0 --> 0:22:08.8
+Yeah, and getting back on the, not getting back on,
+
+0:22:08.9 --> 0:22:12.3
+but you mentioned channel routing, like that.
+
+0:22:12.3 --> 0:22:21.3
+So Matt and I, my co-host, we spoke with a team from Noddle that's building that hardware node that connects to Lightning as well.
+
+0:22:21.4 --> 0:22:27.6
+And Michael on that team is experienced in traditional telecom and hardware.
+
+0:22:27.7 --> 0:22:33.4
+And he thinks that Lightning needs help with channel routing in particular.
+
+0:22:33.6 --> 0:22:41.4
+They need more eyes on how to make routing more efficient and more straightforward, if you will.
+
+0:22:41.4 --> 0:22:43.9
+So would you agree with that?
+
+0:22:45.3 --> 0:22:46.8
+I definitely think we can get better.
+
+0:22:47.1 --> 0:22:50.3
+I think it's a really interesting trade-off that Lightning's made
+
+0:22:50.3 --> 0:22:52.9
+because the big issue we've got with routing
+
+0:22:53.3 --> 0:22:55.6
+is that channels have balances on either side.
+
+0:22:55.7 --> 0:22:58.7
+And if all the balance is on one side, you can't route in that direction.
+
+0:22:59.7 --> 0:23:02.0
+But we don't disclose that when you're routing.
+
+0:23:03.1 --> 0:23:04.9
+So you know how much is in the channel,
+
+0:23:05.0 --> 0:23:06.4
+but you don't know which side it's sitting on.
+
+0:23:06.6 --> 0:23:08.4
+And the reason for that is privacy.
+
+0:23:08.4 --> 0:23:14.7
+so if we all just broadcast the like tiny changes in our channels over time it's pretty easy for an
+
+0:23:14.7 --> 0:23:21.3
+attacker to decorrelate payments um so to trace one delta throughout the network say oh look 10
+
+0:23:21.3 --> 0:23:26.3
+satoshi went between me and marty and then marty and james ob and james ob and whoever and so whoever
+
+0:23:26.3 --> 0:23:32.0
+must have received 10 10 satoshis from me and while i do think we need more eyes on it i think
+
+0:23:32.0 --> 0:23:37.1
+that's kind of a fundamental trade-off that's being made um i think that a lot of implementations
+
+0:23:37.1 --> 0:23:43.6
+kind of um iteratively route so they they make a few attempts for their tribe but this is kind of
+
+0:23:43.6 --> 0:23:49.6
+why i think that the channel maintenance stuff and autopilot stuff is important because we're not
+
+0:23:49.6 --> 0:23:53.4
+going to reveal those balances anytime soon it's going to be a huge hit to privacy and i think
+
+0:23:53.4 --> 0:23:58.9
+lose one of the big value propositions of the lightning network so instead of trying to optimize
+
+0:23:58.9 --> 0:24:05.0
+routing i mean if someone if someone knows how sure but instead of trying to optimize routing
+
+0:24:05.0 --> 0:24:06.8
+trying to optimize the underlying network
+
+0:24:06.8 --> 0:24:08.4
+so that it is more favorable for routing.
+
+0:24:08.8 --> 0:24:10.5
+I think there's a lot of quick wins there
+
+0:24:10.5 --> 0:24:12.6
+versus trying to find out a better way to route,
+
+0:24:12.8 --> 0:24:14.1
+which is really, really challenging.
+
+0:24:14.7 --> 0:24:16.1
+So what are the quick wins?
+
+0:24:17.2 --> 0:24:20.1
+The quick wins is automating rebalancing, I think.
+
+0:24:20.3 --> 0:24:22.1
+I mean, you can rebalance at the moment
+
+0:24:22.1 --> 0:24:24.4
+just by looping a payment back to yourself through the network.
+
+0:24:24.6 --> 0:24:26.2
+It's got a bit of risk attached to it
+
+0:24:26.2 --> 0:24:29.5
+because you have to use zero value invoices.
+
+0:24:29.7 --> 0:24:30.6
+Actually, I don't think you do.
+
+0:24:30.7 --> 0:24:32.0
+I think you can just route payment back to yourself.
+
+0:24:32.1 --> 0:24:33.7
+But it's got a bit of cost you pay fees.
+
+0:24:33.7 --> 0:24:39.5
+there's some suggestions on the lightning network about rebalancing uh on the lightning network
+
+0:24:39.5 --> 0:24:45.2
+mailer about rebalancing as you route so if a node hits a channel it needs to route through and it's
+
+0:24:45.2 --> 0:24:50.2
+not balanced it quickly ad hoc rebalances that channel and then routes on i think that's pretty
+
+0:24:50.2 --> 0:24:56.2
+interesting um because that would lead to a lot of more successful payments uh yeah that's the
+
+0:24:56.2 --> 0:25:01.8
+so when you said loop right that's when you sort of atomic swap sats from one side of the channel
+
+0:25:01.8 --> 0:25:06.8
+to the other okay so you can loop just like through the lightning network right so if you
+
+0:25:06.8 --> 0:25:13.0
+have a channel that needs incoming capacity you just loop and receive a payment along that channel
+
+0:25:13.0 --> 0:25:17.1
+so you loop out on one channel loop is a bad word because that's also the name of a atomic swap
+
+0:25:17.1 --> 0:25:22.0
+service yeah yeah yeah so you circulate you do a circular route out of one of your channels and in
+
+0:25:22.0 --> 0:25:27.0
+the other one so the coins just shift in those two channels so you move it out in one and in on the
+
+0:25:27.0 --> 0:25:31.2
+other and that's like circular rebalancing and you just do that by sending a payment to yourself
+
+0:25:31.2 --> 0:25:32.9
+and, like, figuring out the route manually.
+
+0:25:33.3 --> 0:25:35.8
+And then loop is a subatomic swap service,
+
+0:25:35.8 --> 0:25:36.9
+which L&D offer.
+
+0:25:37.3 --> 0:25:39.8
+And that is, yeah, that is an atomic swap,
+
+0:25:39.9 --> 0:25:41.8
+which will rebalance your channel with an on-chain payment.
+
+0:25:42.4 --> 0:25:43.6
+Do you think there's,
+
+0:25:44.3 --> 0:25:46.9
+do you think one is more advantageous than the other,
+
+0:25:47.0 --> 0:25:47.4
+one strategy?
+
+0:25:48.7 --> 0:25:51.6
+I think that the conditions for circular routing,
+
+0:25:51.9 --> 0:25:55.0
+you need a certain set of conditions to be present, right?
+
+0:25:55.0 --> 0:25:56.5
+So you do need to have more than one channel.
+
+0:25:56.7 --> 0:25:58.8
+If you don't have one, if you only have one channel out,
+
+0:25:58.9 --> 0:26:00.9
+you can't loop out because you have everything.
+
+0:26:01.2 --> 0:26:06.1
+not loop out you can't circle out because you only have one channel open you need to be able
+
+0:26:06.1 --> 0:26:10.9
+to find like a nice route back to yourself and that payment itself might fail right because it's
+
+0:26:10.9 --> 0:26:14.1
+another lightning network payment so i guess that's kind of the trade-off you make whereas
+
+0:26:14.1 --> 0:26:19.1
+subatomic swap it's pretty certain it'll go through and you know you're going to rebalance
+
+0:26:19.1 --> 0:26:24.0
+but if you do try and make a circular payment that might fail as well because of the same issue so
+
+0:26:24.0 --> 0:26:26.6
+that's kind of recursively going down that rabbit hole.
+
+0:26:27.5 --> 0:26:28.0
+Interesting.
+
+0:26:28.5 --> 0:26:32.5
+Are you optimistic about the current state and future of Lightning?
+
+0:26:32.7 --> 0:26:34.8
+Do you think it will be a successful second layer?
+
+0:26:35.4 --> 0:26:36.5
+I do. I do.
+
+0:26:36.7 --> 0:26:41.1
+I mean, by virtue of the fact that there's nothing else, I think, that comes near to it,
+
+0:26:41.2 --> 0:26:46.4
+I don't think anyone's going to come up with some crazy layer one scaling solution anytime soon.
+
+0:26:46.8 --> 0:26:49.1
+And I think the network shows a lot of problems.
+
+0:26:49.3 --> 0:26:53.7
+Like, it's got hard engineering issues, but it seems to be working.
+
+0:26:54.0 --> 0:26:57.5
+it's you know people can make payments the network is kind of settling a bit
+
+0:26:57.5 --> 0:27:03.4
+people are putting more and more funds in and i i think the protocol works i think it's
+
+0:27:03.4 --> 0:27:08.5
+complicated but i think it's functional um so i got a lot of hope yeah and you're uh you're
+
+0:27:08.5 --> 0:27:12.7
+hoping that more people are using bitcoin as a medium of exchange soon right yeah i think so
+
+0:27:12.7 --> 0:27:18.1
+i think it'll be cool um i know it's pretty controversial payments versus store of value
+
+0:27:18.1 --> 0:27:22.9
+but i don't think it is controversial why do you think it's controversial well i think if you if
+
+0:27:22.9 --> 0:27:28.0
+you fully you know if you go fully down the the bull run and the bullish the bullish view in
+
+0:27:28.0 --> 0:27:32.0
+bitcoin is that bitcoin is always going to appreciate you know the fear price is going
+
+0:27:32.0 --> 0:27:36.6
+to move up and down but in the long run the value of your bitcoin is only going to increase and if
+
+0:27:36.6 --> 0:27:41.3
+you really fundamentally believe that why would you be spending that on coffee because then you're
+
+0:27:41.3 --> 0:27:47.9
+going to end up like bitcoin pizza guy who paid however much for pizza yeah i think he will i
+
+0:27:47.9 --> 0:27:55.0
+think he was going up spending 20 000 bitcoin i think he or was it 10 000 or 20 000 i forget
+
+0:27:55.0 --> 0:28:00.8
+he bought multiple pieces but i don't know it's this weird chicken and egg problem right you need
+
+0:28:00.8 --> 0:28:06.2
+to show that the network works as a medium of exchange to sort of entice people to come use it
+
+0:28:06.2 --> 0:28:11.2
+and i'm a believer that bitcoin serves all those purposes in one like a medium of exchange
+
+0:28:11.2 --> 0:28:18.5
+and a store of value it can be either or depending on your particular situation and time preference
+
+0:28:18.5 --> 0:28:26.1
+so some people need to spend bitcoin right and making it easier and faster uh in my opinion
+
+0:28:26.1 --> 0:28:30.6
+would definitely lead to more people using it and we see that with our website with tftc.io with
+
+0:28:30.6 --> 0:28:36.2
+our dime bag people are people are giving us a dime's worth of satoshis every day um the amount
+
+0:28:36.2 --> 0:28:40.3
+of invoices created every day has been growing uh it seems like more people are experimenting with
+
+0:28:40.3 --> 0:28:45.2
+it yeah that's pretty exciting and i think like the big thing that lightning really has to offer
+
+0:28:45.2 --> 0:28:48.4
+it's like oh why would you be spending your bitcoin if you don't have to if you maybe are
+
+0:28:48.4 --> 0:28:53.0
+holding i mean most people are holding some fiat still i think that there's a huge privacy game
+
+0:28:53.0 --> 0:28:57.7
+there which people don't really talk about as much in that whole trade-off so i mean it's it's in the
+
+0:28:57.7 --> 0:29:02.3
+white paper that you want to remove those financial middlemen and you have all these stories about
+
+0:29:02.3 --> 0:29:07.4
+people you know making a payment on visa and then next thing they know they have an advert show up
+
+0:29:07.4 --> 0:29:12.5
+on instagram for the same product you know you do not have privacy with your current way of
+
+0:29:12.5 --> 0:29:17.4
+transacting and perhaps you will lose a bit of value of your bitcoin if you do spend it now but
+
+0:29:17.4 --> 0:29:21.6
+you do gain a lot of privacy and i think that's really important so how's the privacy gained
+
+0:29:22.4 --> 0:29:28.0
+privacy is gained because you well first of all no one can see what you're transacting so all of
+
+0:29:28.0 --> 0:29:33.4
+your sends are anonymous so the people you send to i mean if you sort of stick an invoice up on
+
+0:29:33.4 --> 0:29:37.7
+a website people don't even know who's paying everything in the in the lightning network is
+
+0:29:37.7 --> 0:29:43.0
+onion routed so you can see who sent you a payment who routed a payment to you and who it's going to
+
+0:29:43.0 --> 0:29:47.8
+but you don't know who sent it or who's receiving it um so there's a not a lot of privacy gains
+
+0:29:47.8 --> 0:29:54.1
+there and then in terms of on-chain privacy your net balance is is settled on chain so you could
+
+0:29:54.1 --> 0:29:57.6
+have made 100 payments you could have made one payment and no one can really look at that and
+
+0:29:57.6 --> 0:30:02.7
+say oh you spent 0.1 of a bitcoin maybe you spent it on this one in this one specific place
+
+0:30:03.5 --> 0:30:05.5
+yeah that's fascinating and
+
+0:30:05.8 --> 0:30:09.9
+And it's something I do believe is underscored as well, is the privacy gains on Lightning.
+
+0:30:12.6 --> 0:30:19.3
+So do you see more people using it because of privacy or because of the ability to transact in the future?
+
+0:30:20.0 --> 0:30:25.1
+I would say if they're already using Bitcoin, it would be because of lower fees.
+
+0:30:26.7 --> 0:30:31.7
+But I think it's a bit naive to think that the majority of people are privacy concerned.
+
+0:30:32.5 --> 0:30:33.5
+You could say that.
+
+0:30:33.5 --> 0:30:51.3
+Yeah. I'd say that Bitcoiners would use it because of privacy. I think that's definitely a win. But in terms of the general use case, I think that you will get people on because they want to transact with Bitcoin, you know. Although if you've got them that far, they might be privacy concerned already.
+
+0:30:51.3 --> 0:31:03.9
+but yeah that's a a big a big part of my uh sort of curiosity of the future of bitcoin is
+
+0:31:03.9 --> 0:31:09.6
+do people even fucking care like will they care to transact yeah don't you feel like a bit of a
+
+0:31:09.6 --> 0:31:14.0
+doomsdayer where you're like something bad's got to happen something i mean i feel like it's kind
+
+0:31:14.0 --> 0:31:19.7
+of happening now already if you if you're looking at the global financial markets but when you you
+
+0:31:19.7 --> 0:31:24.7
+know you want people to value their privacy and generally people don't value something till they've
+
+0:31:24.7 --> 0:31:31.0
+lost it um so there's always that trade-off of oh we want bitcoin to succeed but i do think there's
+
+0:31:31.0 --> 0:31:37.2
+gonna have to be some crazy some crazy incidents some crazy leak in privacy that really spurs
+
+0:31:37.2 --> 0:31:42.9
+people towards this although i mean i guess yeah i guess it already happened yeah that's why like
+
+0:31:42.9 --> 0:31:49.0
+people don't care apathy is bitcoin's biggest enemy right now yeah but because people don't
+
+0:31:49.0 --> 0:31:53.8
+know they need to care right because yeah i guess people don't care but like you know it happened
+
+0:31:53.8 --> 0:31:59.2
+on facebook some people deleted facebook it'll happen again with something else and yeah a little
+
+0:31:59.2 --> 0:32:04.7
+bit too late on my side but i did it you know some people deleted facebook and so i think every time
+
+0:32:04.7 --> 0:32:11.2
+one of these things happen a few people do do realize what's up do realize that they need their
+
+0:32:11.2 --> 0:32:16.6
+privacy and you know kind of like from a technical standpoint if if something happened and everyone
+
+0:32:16.6 --> 0:32:21.7
+is like right we need bitcoin we'd be like oh my word we don't have enough utxos we have so much
+
+0:32:21.7 --> 0:32:27.3
+work to do so i guess a gradual trickle of people into the bitcoin ecosystem isn't terrible as long
+
+0:32:27.3 --> 0:32:32.1
+as it's happening and i think it is i mean if you look at market cap it definitely is right and i
+
+0:32:32.1 --> 0:32:37.4
+do agree like i think uh i don't know if bitcoin's ready for the masses right now from a technical
+
+0:32:37.4 --> 0:32:42.1
+perspective what do you when do you think it would be ready or is needed for it to be ready in that
+
+0:32:42.9 --> 0:32:44.4
+I don't know if it'll ever be ready.
+
+0:32:44.5 --> 0:32:45.9
+There's a lot of people in this world.
+
+0:32:46.0 --> 0:32:49.6
+And I guess it's that question of how you see Bitcoin ending up.
+
+0:32:49.7 --> 0:32:51.3
+Is it going to be kind of where it is now?
+
+0:32:52.5 --> 0:32:57.8
+Hobbyists isn't the right word because no hobbyists care about anything as much as Bitcoiners care about Bitcoin. um so i would
+
+0:33:00.0 --> 0:33:00.4
+Zealots?
+
+0:33:01.2 --> 0:33:01.6
+Zealots.
+
+0:33:01.7 --> 0:33:04.3
+I would never insult Bitcoiners with the word hobbyists.
+
+0:33:05.0 --> 0:33:06.8
+But yeah, is it going to be a small group of people?
+
+0:33:06.8 --> 0:33:12.4
+Is it going to be something like BitTorrent where a large group of people use it, but it's not everyone?
+
+0:33:12.7 --> 0:33:16.2
+Or is it going to be like crazy global currency scale?
+
+0:33:16.4 --> 0:33:17.2
+We don't know.
+
+0:33:17.8 --> 0:33:19.9
+I'm kind of for the BitTorrent level.
+
+0:33:20.4 --> 0:33:24.9
+I would think Bitcoin is a success story if we get to that level of usage.
+
+0:33:25.2 --> 0:33:31.6
+And I think technically we could achieve that, especially with something like Lightning, which allows scaling on a layer two.
+
+0:33:32.5 --> 0:33:37.8
+so looking beyond lightning is there other any other layer two solution that you're paying
+
+0:33:37.8 --> 0:33:43.2
+attention to or hope somebody would work on uh not really to be honest there's kind of
+
+0:33:43.2 --> 0:33:46.8
+alternate proposals within the lightning spec which i think are pretty interesting but
+
+0:33:47.5 --> 0:33:52.1
+every now and then something else comes up which might be interesting but then it doesn't really
+
+0:33:52.1 --> 0:33:58.5
+technically work out um so yeah i won't say bigger blocks because that's a terrible idea but that's
+
+0:33:58.5 --> 0:34:04.5
+like the only thing that people ever say that would vaguely scale bitcoin and it's just a
+
+0:34:04.5 --> 0:34:09.6
+terrible idea yeah i mean you the trade-offs aren't worth it at that point right you can
+
+0:34:09.6 --> 0:34:14.5
+destroy the ability to be distributed yeah i mean if you want bigger blocks there are bigger blocks
+
+0:34:14.5 --> 0:34:19.5
+out there go use them yeah um no it is uh again harping back to the conversation i just had with
+
+0:34:19.5 --> 0:34:26.8
+eric vaskill he really does a good job of uh breaking down like we want layering not not
+
+0:34:26.8 --> 0:34:30.3
+scalability like bitcoin is not scalable at the protocol layer we just have to come to gross with
+
+0:34:30.3 --> 0:34:37.1
+that because of the way the internet works latency works bandwidth works like it can only it is not
+
+0:34:37.1 --> 0:34:42.9
+scalable it can only get to a certain point and before it loses too much of its distributed
+
+0:34:42.9 --> 0:34:48.5
+nature so like layering on top of it is the way to quote unquote scale in the way most people define
+
+0:34:48.5 --> 0:34:54.5
+it yeah exactly and i also think kind of relating to my opinions in the lightning network and needing
+
+0:34:54.5 --> 0:34:58.6
+people to be able to run nodes you also want people to be able to run bitcoin nodes and at
+
+0:34:58.6 --> 0:35:03.4
+the moment we have a lot of public art nodes uh public nodes out there but they also kind of run
+
+0:35:03.4 --> 0:35:07.9
+altruistically you can run a node which doesn't serve blocks of transactions but a lot of people
+
+0:35:07.9 --> 0:35:13.8
+do and you know i think if we do kind of start to see some regulatory crackdown we will see that
+
+0:35:13.8 --> 0:35:19.1
+number decrease because you know bitcoin nodes for broadcasting transactions and blocks they don't
+
+0:35:19.1 --> 0:35:23.4
+even earn a tiny amount of fees it's nothing it's just you want your node because you believe in
+
+0:35:23.4 --> 0:35:28.6
+bitcoin so i think making sure that it is as easy as possible to run that node is incredibly
+
+0:35:28.6 --> 0:35:35.9
+important and big blocks factor into that yeah no i'm actually very optimistic about the like
+
+0:35:35.9 --> 0:35:44.7
+recent developments of of becoming more efficient and and things like uh early and um l2 and stuff
+
+0:35:44.7 --> 0:35:50.6
+like that making it more efficient to run a node is is huge like i spoke with gleb had the pleasure
+
+0:35:50.6 --> 0:35:55.0
+of sitting down with Gleb last week and I'm very happy that people like him are working on these
+
+0:35:55.0 --> 0:36:00.3
+problems yeah yeah it's good stuff happening it's been such an exciting summer like we get to hang
+
+0:36:00.3 --> 0:36:06.4
+out with Gleb at lunch every day and Taj has been in town he's working on UTXO obviously that fits
+
+0:36:06.4 --> 0:36:12.2
+in really well with what James O'Byrne's doing with Assume UTXO so it's all happening you know
+
+0:36:12.2 --> 0:36:17.2
+slowly but surely Bitcoin Core is I think gonna see some crazy good improvements in the next year
+
+0:36:17.2 --> 0:36:25.1
+or two yeah do you uh do you think we're getting to a point i mean that's the other thing i think
+
+0:36:25.1 --> 0:36:28.6
+bitcoin could be successful into perpetuity in its current form but i'm also a believer
+
+0:36:29.2 --> 0:36:32.9
+it'll be there's a couple nice to haves out there that would get it to a point where it's
+
+0:36:34.2 --> 0:36:40.4
+ironclad almost do you do you agree with that in any way or oh i mean i don't think anything's
+
+0:36:40.4 --> 0:36:45.2
+ironclad right that's the whole security thing you don't know what your security flaws are until
+
+0:36:45.2 --> 0:36:52.0
+you hacked um in terms of i guess like it's a more general question of bitcoin core stagnation
+
+0:36:52.0 --> 0:36:55.4
+because i know that is kind of a view that's out there that some people would like to see the code
+
+0:36:55.4 --> 0:37:01.9
+stop changing and just kind of be like right this is bitcoin we're done um i don't think we're there
+
+0:37:01.9 --> 0:37:09.3
+yet i i would be surprised if we ever get there just from like a software engineering perspective
+
+0:37:09.9 --> 0:37:14.0
+nothing's ever done right nothing's ever done done and i think there's like great improvements
+
+0:37:14.0 --> 0:37:19.3
+coming up like taproot snore obviously everyone's super excited about and even if we're not changing
+
+0:37:19.3 --> 0:37:24.0
+consensus code or soft forking like just the kind of optimizations we can do on the peer-to-peer
+
+0:37:24.0 --> 0:37:29.9
+layer making sure we're dos resistant like just always improving privacy and security like
+
+0:37:30.4 --> 0:37:35.8
+there's endless work to be done really yeah i think uh the recent erebus attack that was uh
+
+0:37:35.8 --> 0:37:40.2
+made apparent to everybody is a great example of that something yeah that was just discovered what
+
+0:37:40.2 --> 0:37:46.4
+three weeks ago yeah i mean even even more recently than that i think but yeah yeah and
+
+0:37:46.4 --> 0:37:51.0
+that's uh that's all it's crazy speaking with gleb he's also working on fixing that as well
+
+0:37:51.0 --> 0:37:56.5
+how smart is that dude oh gleb's the best i love it gleb is like one of the smartest guys a chain
+
+0:37:56.5 --> 0:38:02.9
+code but he's also like i have like gleb roulette well gleb bingo when i see gleb sleeping in
+
+0:38:02.9 --> 0:38:08.1
+different places in the offices he's like a serial napper he's like a sleep on every single couch i
+
+0:38:08.1 --> 0:38:13.1
+love it because he gets so much done so he works hard then he naps hard as well that's the way to
+
+0:38:13.1 --> 0:38:19.7
+do it yeah that's the way to live he's got it he deserves some naps yeah what and so let's talk
+
+0:38:19.7 --> 0:38:26.2
+about like the environment of being part of like this residency and sort of the vibe of of building
+
+0:38:26.2 --> 0:38:30.5
+and learning with with this group that you've been together with for what then three months
+
+0:38:30.5 --> 0:38:37.8
+three months yeah 12 weeks yeah it's crazy like the the disbelief that this is where i where i am
+
+0:38:37.8 --> 0:38:43.7
+actually only like faded about a week ago and now we all have to go home in a week like you've met
+
+0:38:43.7 --> 0:38:48.3
+some of the resis they're just like the crazy smartest people and they all have such different
+
+0:38:48.3 --> 0:38:53.3
+backgrounds and then on top of that you get to hang out with all the chain coders and just work
+
+0:38:53.3 --> 0:38:58.6
+on whatever you think is important and i don't think that a lot of people ever get that opportunity
+
+0:38:58.6 --> 0:39:01.0
+to be sponsored in New York
+
+0:39:01.0 --> 0:39:03.0
+and hang out and work in Bitcoin
+
+0:39:03.0 --> 0:39:04.9
+or Lightning if you choose.
+
+0:39:05.0 --> 0:39:08.0
+It's just been a game changer for me.
+
+0:39:08.3 --> 0:39:09.5
+It's been an incredible experience.
+
+0:39:09.8 --> 0:39:11.5
+It's a great way to learn too, right?
+
+0:39:11.6 --> 0:39:13.8
+Just bouncing ideas of very smart people.
+
+0:39:14.3 --> 0:39:14.9
+Yeah, yeah.
+
+0:39:15.4 --> 0:39:18.3
+Some of the most learnings I've got about Bitcoin
+
+0:39:18.3 --> 0:39:20.0
+are around the lunch table,
+
+0:39:20.0 --> 0:39:22.2
+just listening to the core contributors
+
+0:39:22.2 --> 0:39:24.1
+discussing things that they've been working on.
+
+0:39:24.3 --> 0:39:26.2
+You just pick up so much information
+
+0:39:26.2 --> 0:39:27.2
+just by being there.
+
+0:39:27.2 --> 0:39:34.0
+is there any uh sort of misconceptions that you had that are are now sort of cleared up in your
+
+0:39:34.0 --> 0:39:40.5
+mind after about the core process and how it works or any particular part of core i don't i don't
+
+0:39:40.5 --> 0:39:44.8
+think about the process because i you know i was just like oh it just kind of magically works i
+
+0:39:44.8 --> 0:39:50.2
+never really thought about it that much um but definitely interesting to like to get down into
+
+0:39:50.2 --> 0:39:55.2
+the daily operations of how these how these contributors work so i hadn't really engaged
+
+0:39:55.2 --> 0:39:57.4
+and any of the IRC conversations before that,
+
+0:39:57.6 --> 0:39:58.9
+I feel like in Bitcoin,
+
+0:39:58.9 --> 0:40:00.7
+there's always more information
+
+0:40:00.7 --> 0:40:02.3
+and you just need to know where it is.
+
+0:40:02.8 --> 0:40:05.9
+So like John Newberry runs a core PR review club.
+
+0:40:06.3 --> 0:40:06.5
+Yes.
+
+0:40:07.0 --> 0:40:07.5
+Check it out.
+
+0:40:08.2 --> 0:40:08.8
+Every Wednesday.
+
+0:40:09.0 --> 0:40:09.4
+Shout out.
+
+0:40:09.5 --> 0:40:10.0
+Every Wednesday.
+
+0:40:10.2 --> 0:40:12.5
+Every Wednesday at five o'clock UTC.
+
+0:40:13.8 --> 0:40:15.3
+And like, I didn't know that existed.
+
+0:40:15.3 --> 0:40:17.3
+And you just get to listen to people
+
+0:40:17.3 --> 0:40:19.6
+discuss the recent PRs on core.
+
+0:40:19.9 --> 0:40:21.4
+You get to read people discussing.
+
+0:40:21.8 --> 0:40:22.9
+Yeah, yeah, yeah, exactly.
+
+0:40:23.4 --> 0:40:24.8
+And like just all these resources
+
+0:40:24.8 --> 0:40:29.4
+that i didn't know were there like the weekly core meeting core devs meeting so definitely
+
+0:40:29.4 --> 0:40:38.5
+getting to know that the day of a core dev has been super interesting do you do you find that
+
+0:40:38.5 --> 0:40:43.4
+bitcoin development is more approachable development's more approachable after seeing how it works uh sort of firsthand and
+
+0:40:43.4 --> 0:40:48.7
+as intensely as you have this summer uh yeah definitely more approachable i mean i think
+
+0:40:48.7 --> 0:40:54.4
+everyone was always pretty approachable i've never really reached out and had a genuine question and
+
+0:40:54.4 --> 0:41:02.3
+had anyone you know give me bat in this community at all people are so so nice and so kind and so
+
+0:41:02.3 --> 0:41:07.2
+patient that they really just like have always been willing to help but it's definitely been
+
+0:41:07.2 --> 0:41:12.8
+great to kind of meet a lot of the chain coders and the contributors and put names to the put
+
+0:41:12.8 --> 0:41:17.1
+faces to the famous names because coming from South Africa you see all these people on Twitter
+
+0:41:17.1 --> 0:41:22.3
+and you're like oh my word they're famous they're like these superstars and you know at least in
+
+0:41:22.3 --> 0:41:25.6
+the states you get to meet them every now and again so coming here was like really like
+
+0:41:26.4 --> 0:41:30.8
+humanizing and amazing for me to meet all these people yeah we are very spoiled here in new york
+
+0:41:30.8 --> 0:41:37.2
+city i'm very lucky very lucky happy to be here what is the the bitcoin scene like in south africa
+
+0:41:37.8 --> 0:41:42.5
+oh is it big down there or no it's really interesting um south africa's actually got
+
+0:41:42.5 --> 0:41:48.0
+like the highest bitcoin well cryptocurrency penetration in the world is it all monero
+
+0:41:48.7 --> 0:41:53.5
+i don't know would we know if it was all monero maybe not probably yeah like there's something
+
+0:41:53.5 --> 0:41:58.2
+like database survey based study out there south africa's got of all the internet users in south
+
+0:41:58.2 --> 0:42:03.5
+africa 10 of them hold crypto and that's like the highest in the world the world average is like 5.5
+
+0:42:03.5 --> 0:42:09.6
+percent um but i will say that i don't think the dev community is very big there so luna runs some
+
+0:42:09.6 --> 0:42:15.5
+meetups every now and again and you won't be so lucky as you are here to go to invent like bit
+
+0:42:15.5 --> 0:42:21.9
+where it's just bitcoin developers like there'll always be block chainers or s heads or something
+
+0:42:21.9 --> 0:42:26.2
+like that at the bitcoin meetup because it's just a small place right there are more people in new
+
+0:42:26.2 --> 0:42:31.3
+york than there are in the country of south africa so there's just not enough people to have that
+
+0:42:31.3 --> 0:42:36.1
+kind of community why do you think there's such high penetration of bitcoin ownership or crypto
+
+0:42:36.1 --> 0:42:40.8
+ownership i don't know i mean it can't just be that south africans are like crazy south africans
+
+0:42:40.8 --> 0:42:46.0
+are crazy traders that's kind of the one the one thing you can think about but i was looking at
+
+0:42:46.0 --> 0:42:51.5
+that graph recently and if you look at the top it's like south africa thailand brazil colombia
+
+0:42:51.5 --> 0:42:55.6
+so all countries that aren't kind of traditionally first world they're all emerging markets
+
+0:42:56.0 --> 0:43:02.5
+and like the the bull in me is like it's because bitcoin's working right it's gotta be you know i
+
+0:43:02.5 --> 0:43:08.0
+like this is a this is a survey based a survey based data so it's like just people ticking
+
+0:43:08.0 --> 0:43:12.7
+things on a form but i'm like it feels like it's working it feels like it's happening a little bit
+
+0:43:13.3 --> 0:43:17.0
+um that's definitely happening yeah so like when moon i don't know
+
+0:43:18.9 --> 0:43:23.6
+when moon we're just on a we're just on a constant slow trickle towards the moon
+
+0:43:24.2 --> 0:43:27.8
+at some point maybe you never want to get to the moon you just want to always be
+
+0:43:28.3 --> 0:43:33.7
+striving for it yeah um did you ever mess around like any other cryptocurrencies uh
+
+0:43:33.7 --> 0:43:37.8
+no not really i mean when i started luna i didn't know enough about bitcoin so i thought
+
+0:43:37.8 --> 0:43:43.4
+ethereum was pretty interesting i was like oh you know i can like do smart contracts that's cool
+
+0:43:43.4 --> 0:43:48.6
+but i think the kind of cutoff point for me was actually an article great article by jimmy song
+
+0:43:48.6 --> 0:43:53.8
+about like needing an oracle for smart contracts and the fact that a ethereum smart contract is
+
+0:43:53.8 --> 0:43:58.2
+always going to have to trust some human element for a source of truth and then like getting more
+
+0:43:58.2 --> 0:44:03.7
+into the monetary side of bitcoin so yeah i really only looked at those two and made my way to
+
+0:44:03.7 --> 0:44:14.2
+Bitcoin pretty quickly are you uh are you hopeful for Ethereum 2.0 sure I wish them well honestly
+
+0:44:14.2 --> 0:44:18.7
+good luck this is uh that's actually something I was talking about Elekai off the record after
+
+0:44:18.7 --> 0:44:24.5
+our last uh when we recorded last week not that off the record now no I mean we we said we should
+
+0:44:24.5 --> 0:44:30.4
+have talked about it on it uh Ethereum 2.0 he he made me aware of uh what's it called the second
+
+0:44:30.4 --> 0:44:38.9
+system syndrome uh basically uh referring to ibm in the 80s they would try to make
+
+0:44:38.9 --> 0:44:45.8
+they try to remake their their system from scratch one of their systems and it turned out
+
+0:44:45.8 --> 0:44:50.4
+just like never coming to fruition because they were always specking it out and new things were
+
+0:44:50.4 --> 0:44:55.3
+getting added and they eventually just stopped working on it because it never launched and it
+
+0:44:55.3 --> 0:45:01.3
+was taking way too long and sounds about right yeah and that's uh i mean i don't want to pick
+
+0:45:01.3 --> 0:45:05.3
+on ethereum here but that's i do not think e2.0 will ever launch
+
+0:45:06.1 --> 0:45:11.4
+yeah no me neither and that's just my thought just interjecting here at my uh
+
+0:45:11.4 --> 0:45:17.0
+my bias um yeah it's uh it's crazy because there's so many
+
+0:45:18.6 --> 0:45:25.2
+so many different ways to approach uh this problem at least it seems now or
+
+0:45:25.2 --> 0:45:28.7
+that people are trying to approach it in different ways your mic's
+
+0:45:29.4 --> 0:45:37.4
+there you go perfect um but and that's so that's one thing i wonder about a lot too like how many
+
+0:45:37.4 --> 0:45:43.1
+more altcoin cycles and ico bubbles are there going to be like at what point is bitcoin's
+
+0:45:43.1 --> 0:45:49.6
+liquidity and network effect just sort of trump any uh inclination to even launch a competitor
+
+0:45:50.3 --> 0:45:56.1
+yeah i don't know i think about as well i think about like you know when when bitcoin's got into
+
+0:45:56.1 --> 0:46:00.1
+moon and we're kind of writing the history books hopefully the history ebooks about it like
+
+0:46:00.1 --> 0:46:06.0
+think about the first phase just like okay like the multi-coiner phase and then the ico phase and
+
+0:46:06.0 --> 0:46:10.8
+now i don't know if it's just like my complete bias but it feels like we're in like the maximalist
+
+0:46:10.8 --> 0:46:16.2
+phase it does feel like everybody's a bitcoin maximalist yeah well not a maximalist but like
+
+0:46:16.2 --> 0:46:22.0
+it feels like the kind of rush for new coins and new icos it feels like it's kind of dead it's done
+
+0:46:22.0 --> 0:46:27.5
+and i don't really see where we go from here are we going to go back to that i kind of doubt it i
+
+0:46:27.5 --> 0:46:33.4
+think the public has learned people have learned about these you know maybe not so savory icos and
+
+0:46:33.4 --> 0:46:42.8
+they've learned the hard way um but yeah who knows yeah we'll see we'll see um the market can remain
+
+0:46:42.8 --> 0:46:49.8
+irrational far longer than we can remain solid so we'll see um is luno and this is maybe luno is
+
+0:46:49.8 --> 0:46:54.0
+that the moon is that why it's luna yeah so i think it's quite sweet um and if you ever heard
+
+0:46:54.0 --> 0:46:59.5
+of the language esperanto i have yeah it's a dead language right or yeah yeah but it was it was
+
+0:46:59.5 --> 0:47:04.2
+intended to be a language written for everyone so it was one like global language and it's the
+
+0:47:04.2 --> 0:47:13.1
+word for moon in esperanto yeah interesting no that's uh that's good like i uh like that's a
+
+0:47:13.1 --> 0:47:17.3
+big contention in the bitcoin community is companies like coinbase and blockchain that
+
+0:47:17.3 --> 0:47:24.4
+that use something uh that's uh sort of tied to bitcoin oh yeah like satsapp and stuff like that
+
+0:47:24.4 --> 0:47:29.4
+yeah yeah i think it's tricky it's even like lightning even like lightning app like it's yeah
+
+0:47:29.4 --> 0:47:31.6
+yeah uh it's all it's all pretty
+
+0:47:34.2 --> 0:47:41.0
+pretty pretty tricky um having some audio malfunctions on tales from the crypt uh what's
+
+0:47:41.6 --> 0:47:46.9
+what's new yeah um yeah i think in that regard it's hard right like there's two
+
+0:47:47.5 --> 0:47:51.6
+there's two issues in software engineering and like one of the biggest one is naming things so
+
+0:47:51.6 --> 0:47:56.5
+i tend to not be so hard on people like you read even like the sat app they went through a whole
+
+0:47:56.5 --> 0:48:02.5
+bunch of iterations of names um but yeah i understand the concern like i think this same
+
+0:48:02.5 --> 0:48:08.3
+concern sits with the bitcoin twitter handle which is on an interesting journey now and i'm
+
+0:48:08.3 --> 0:48:10.4
+Kind of with the people who wish it didn't exist at all.
+
+0:48:10.4 --> 0:48:12.9
+Yeah, they need to shut down the Bitcoin Twitter handle.
+
+0:48:13.0 --> 0:48:13.3
+Yeah.
+
+0:48:13.4 --> 0:48:14.1
+Who's ever running it.
+
+0:48:14.2 --> 0:48:14.3
+Yeah.
+
+0:48:14.5 --> 0:48:17.6
+And also, by the way, this episode is brought to you by the SatSap, so check it out.
+
+0:48:18.2 --> 0:48:18.7
+Shout out.
+
+0:48:19.3 --> 0:48:20.0
+Shout out Casa.
+
+0:48:21.7 --> 0:48:29.8
+Now, it's fascinating because it's such a raw landscape right now, right?
+
+0:48:29.8 --> 0:48:39.3
+It is a true sort of dash for digital and mental real estate, right?
+
+0:48:39.6 --> 0:48:49.9
+And trying to position in so many opportunities and so many ways in which you can try to build and profit off this stuff that it presents a lot of opportunity.
+
+0:48:49.9 --> 0:48:56.3
+And it's interesting to see how people go about it, or at least they have gone about it over the last decade.
+
+0:48:57.1 --> 0:48:58.2
+Yeah, I think it's really interesting.
+
+0:48:58.2 --> 0:49:05.7
+I think it's something I really dig about lightning is that it sort of opens up new models of business, which weren't previously possible.
+
+0:49:05.9 --> 0:49:09.0
+Like sub cent payments are incredible.
+
+0:49:09.3 --> 0:49:11.7
+Like the ability to pay absolutely tiny amounts.
+
+0:49:11.9 --> 0:49:19.6
+Like that was really like my big light, my lightning network light bulb moment where I was like, I couldn't have done this any other way.
+
+0:49:19.7 --> 0:49:24.1
+I couldn't have made this payment to Satoshi's place by card, by cash, by anything.
+
+0:49:24.1 --> 0:49:27.1
+because like my country doesn't even print the 10 cent piece anymore
+
+0:49:27.1 --> 0:49:29.1
+because it's not worth the metal it's printed on.
+
+0:49:30.1 --> 0:49:31.5
+So let's jump into this.
+
+0:49:31.5 --> 0:49:34.8
+Like what use cases do you see being enabled beyond like Satoshi's Place?
+
+0:49:35.0 --> 0:49:35.9
+Shout out Satoshi's Place.
+
+0:49:36.1 --> 0:49:36.3
+Yeah.
+
+0:49:36.9 --> 0:49:39.3
+I think that micropayments is a huge one.
+
+0:49:39.5 --> 0:49:44.3
+I think that it really addresses like really interesting use cases.
+
+0:49:44.4 --> 0:49:47.0
+Like people have been looking at lightning-based streaming services
+
+0:49:47.0 --> 0:49:50.4
+where you pay per use instead of paying a monthly subscription.
+
+0:49:50.4 --> 0:49:56.6
+i think that people have great um ideas about content delivery in general so there's all sorts
+
+0:49:56.6 --> 0:50:02.7
+of ideas out there about like embedding content in lightning invoice pre-images so once you pay
+
+0:50:03.3 --> 0:50:08.1
+an invoice the content is automatically released to you by the protocol and you have that text or
+
+0:50:08.1 --> 0:50:13.7
+you have that thing i think that's pretty cool and then from kind of a more business stand
+
+0:50:13.7 --> 0:50:19.3
+standpoint i think that refunds is a big pain point that it addresses so uh there's something
+
+0:50:19.3 --> 0:50:24.0
+called a huddle invoice which is a releasable invoice uh implemented in lnd at the moment
+
+0:50:24.0 --> 0:50:29.7
+so you can make a payment to someone say you want to buy some shoes you get the shoes and you decide
+
+0:50:29.7 --> 0:50:35.4
+to return them they can actually just cancel that invoice so release your payment back to you you
+
+0:50:35.4 --> 0:50:39.0
+don't pay for it you don't pay fees for the payment and then you you know you've sent the
+
+0:50:39.0 --> 0:50:43.3
+shoes back so that's pretty cool as well how does that work is there like a time lock function that's
+
+0:50:43.3 --> 0:50:47.4
+yeah so it's a it's an invoice with a really long time lock um you'd have to have like a two week
+
+0:50:47.4 --> 0:50:52.8
+limit on releasing that invoice um but within that limit like i think that's a pretty reasonable
+
+0:50:52.8 --> 0:50:57.7
+refund period um so i think that solves like especially having looked worked a bit on our
+
+0:50:57.7 --> 0:51:03.1
+merchant solution where people were constantly kind of struggling with refunds because you have to
+
+0:51:03.7 --> 0:51:08.5
+get the this user to provide you with an address you have to pay on chain fees there's all sorts
+
+0:51:08.5 --> 0:51:12.9
+of things like that so i think that's a big pain point in bitcoin payments and in payments in
+
+0:51:12.9 --> 0:51:17.9
+general that is addressed then then do you give them back the the equal amount of bitcoin or
+
+0:51:17.9 --> 0:51:24.2
+yeah you do you just release it back yeah yeah no i'm talking about like the the the problems
+
+0:51:24.2 --> 0:51:27.6
+you're dealing like the questions that merchants have like do i give them back an equal amount of
+
+0:51:27.6 --> 0:51:33.8
+bitcoin or the usd or yeah yeah at what price or you know sub the fee or don't sub the fee yeah
+
+0:51:33.8 --> 0:51:40.5
+yeah it's a tricky one fun problems to try to solve though yeah so much fun it's like
+
+0:51:40.5 --> 0:51:45.0
+one of the fastest moving spaces and one of the most interesting sets of problems
+
+0:51:45.6 --> 0:51:49.9
+i've ever gotten to work on like people ask why do you want to work on bitcoin and lightning
+
+0:51:49.9 --> 0:51:54.0
+you know people who aren't really bitcoiners are like oh you know it's crazy scary internet money
+
+0:51:54.5 --> 0:52:00.0
+and then you know you say to other engineers you know it's peer-to-peer it's distributed it's it's
+
+0:52:00.0 --> 0:52:04.9
+like every trade-off that you can possibly find in an engineering textbook it's every like difficult
+
+0:52:04.9 --> 0:52:09.5
+problem that you want to solve you get it all you know you get to work on everything and that's
+
+0:52:09.5 --> 0:52:16.0
+that's so great that you can just find your space where you want to work and dig in do you uh do you
+
+0:52:16.0 --> 0:52:21.5
+see more devs coming to this i hope so i think that people like chain code are doing an amazing
+
+0:52:21.5 --> 0:52:27.1
+job getting people in but i do think so i think that you know it's got a lot of sort of hook-ins
+
+0:52:27.1 --> 0:52:30.7
+for people if you're interested in cryptography if you're interested in distributed systems
+
+0:52:30.7 --> 0:52:35.5
+you know some take someone like gleb he was kind of looking at networks in general and then found
+
+0:52:35.5 --> 0:52:40.2
+its way to bitcoin so i think there's just so much that is interesting about bitcoin that it
+
+0:52:40.2 --> 0:52:48.3
+will draw in a lot of devs yeah no it's i mean just uh i feel very fortunate having this this
+
+0:52:48.3 --> 0:52:54.4
+podcast this platform and having been able to meet a lot of these devs and some of the smartest
+
+0:52:54.4 --> 0:52:59.5
+people i mean not even some of like the smartest people i've ever met in my life are working on
+
+0:52:59.5 --> 0:53:04.2
+this product on this project on this problem on this mission whatever you want to call it
+
+0:53:04.2 --> 0:53:12.2
+um and it's fast like for somebody who's not technical at all it's fascinating seeing how
+
+0:53:12.2 --> 0:53:18.8
+uh excited engineers get in particular about this because i i'm excited because i think it
+
+0:53:18.8 --> 0:53:24.9
+brings sound money and that's what draws me in but like to see all the engineers get uh like
+
+0:53:24.9 --> 0:53:30.8
+jacked up about the big problems that they can solve is uh exciting so do you feel very fortunate
+
+0:53:30.8 --> 0:53:37.1
+to be able to work on these big problems yeah what a what a blessing what a what a space to be in
+
+0:53:37.1 --> 0:53:43.3
+like as you say like when the people of the caliber and intelligence of the core devs are
+
+0:53:43.3 --> 0:53:47.9
+spending their time working on this like that's such a testament to the project and to bitcoin
+
+0:53:47.9 --> 0:53:54.4
+itself and it's just amazing to be able to work on it and to being able to be introduced to it with
+
+0:53:54.4 --> 0:53:59.7
+very few blockers actually which i think is really great like people want more contributors they want
+
+0:53:59.7 --> 0:54:05.6
+people to participate and that's been a big part of the ride like a project which is like so happy
+
+0:54:05.6 --> 0:54:10.7
+to help out and happy to have new people involved like it's just amazing what would you recommend
+
+0:54:10.7 --> 0:54:15.0
+to somebody who's looking to get involved but maybe a little apprehensive a little nervous
+
+0:54:16.2 --> 0:54:20.4
+uh i won't say don't be because everyone's nervous and i hate it when people tell me not
+
+0:54:20.4 --> 0:54:26.1
+to be nervous about things because you're already nervous doesn't help at all um but i'd say do do
+
+0:54:26.1 --> 0:54:31.3
+a github troll that's probably the best place to start there's a lot of small things that people
+
+0:54:31.3 --> 0:54:36.4
+don't have time to get to so a lot of the projects of i mean bitcoin core is really well tagged and
+
+0:54:36.4 --> 0:54:42.8
+get so you go and look at things like good first issue labels on github or you know beginner labels
+
+0:54:42.8 --> 0:54:48.5
+on github because if you are starting out like people will merge really small prs if it's a
+
+0:54:48.5 --> 0:54:53.0
+first-time contributor and it is like a small fix like you know if you've been contributing for
+
+0:54:53.0 --> 0:54:57.6
+years don't really go and like fix typos in the code no one's going to take the time to merge that
+
+0:54:57.6 --> 0:55:03.2
+but when you're new people will really respond to you just find one small thing and do it that's
+
+0:55:03.2 --> 0:55:08.3
+what i did i fixed like an rpc field and lnd because i needed it for a project and once you've
+
+0:55:08.3 --> 0:55:12.7
+done that you kind of like you've ripped the band-aid off and you've done it um the slack
+
+0:55:12.7 --> 0:55:19.6
+and irc channels a great place to reach out to people um yeah what what was the rpc call that
+
+0:55:19.6 --> 0:55:25.3
+you fix oh i needed like a field i needed a field in a send payment thing for lightning
+
+0:55:25.3 --> 0:55:30.3
+and when the payments were failing they weren't actually returning the the payment hash so you
+
+0:55:30.3 --> 0:55:35.0
+knew something failed but you don't know what um and we were like oh well this is a bit of a problem
+
+0:55:35.0 --> 0:55:39.5
+if you're running a huge exchange with tons of sends we're gonna need to know whose payment
+
+0:55:39.5 --> 0:55:47.6
+just failed so we just put that pr in thanks thank you you're welcome marty um what do you
+
+0:55:47.6 --> 0:55:53.6
+do outside of bitcoin uh outside of bitcoin uh i'm actually a big sports fan we've got a sport
+
+0:55:53.6 --> 0:55:59.3
+in south africa called rugby which is like really violent football i know what rugby is okay i don't
+
+0:55:59.3 --> 0:56:03.4
+people don't know rugby's pretty big over here yeah my high school team had a rugby team okay
+
+0:56:03.4 --> 0:56:10.2
+my high school had a rugby team yeah so i i participate pretty aggressively in a in a rugby
+
+0:56:10.2 --> 0:56:15.6
+fantasy league with my boyfriend and some friends um proud to say i've smashed them twice out of
+
+0:56:15.6 --> 0:56:21.5
+five years so yeah running pretty well and then outside that i live in a really beautiful city
+
+0:56:21.5 --> 0:56:26.4
+cape town is chock-a-block with mountains and beaches so try to spend as much time
+
+0:56:26.4 --> 0:56:32.0
+outside as i can and then my favorite one is that i actually make wine
+
+0:56:32.0 --> 0:56:39.4
+yeah big wine out here yeah yeah yeah if you couldn't tell by the uh yeah by the by the stash
+
+0:56:39.4 --> 0:56:44.6
+yeah so i've been doing it with my family since i was like 10 haven't been drinking it since i
+
+0:56:44.6 --> 0:56:49.6
+i was 10 we've been making it and it's it's a really nice like back to nature thing to do we
+
+0:56:49.6 --> 0:56:55.1
+get the grapes in in big crates and they arrive and we hand destalk them and we hand crush them
+
+0:56:55.1 --> 0:56:58.9
+and we go through the whole process and at the end of the year we've got beautiful bottles of
+
+0:56:58.9 --> 0:57:04.8
+wine so that's that's been awesome for me what varietals do you work with uh so we make cab and
+
+0:57:04.8 --> 0:57:13.8
+chard uh cab is my favorite um and that's fascinating my wife would love this if she
+
+0:57:13.8 --> 0:57:20.3
+was here right now we're big wine snobs if you will um but that's that seems like something very
+
+0:57:20.3 --> 0:57:23.5
+therapeutic like you said getting back in touch with nature we were actually just in sonoma
+
+0:57:24.1 --> 0:57:31.2
+before we did the uh bitcoin 2019 conference and it's crazy just seeing how uh involved and how
+
+0:57:31.2 --> 0:57:36.5
+entrenched winemakers are with with what they're doing and how passionate they are about it yeah
+
+0:57:36.5 --> 0:57:42.2
+it's great it's like it's like i remember someone described to me once it's like having a kid and a
+
+0:57:42.2 --> 0:57:47.5
+science project at the same time because he cares so much about it but it's very very finicky and
+
+0:57:47.5 --> 0:57:52.5
+like we I mean when we started out I mean I was really young we were like doing it in someone's
+
+0:57:52.5 --> 0:57:58.7
+garage and there were like rats around and like the first the first vintage tasted like petrol
+
+0:57:58.7 --> 0:58:02.9
+like my dad was the only person who drank it everyone else like this is disgusting and he
+
+0:58:02.9 --> 0:58:09.0
+was like no this is great and like forced his way through it um so yeah lots of really small
+
+0:58:09.0 --> 0:58:13.5
+things that can go very wrong but yeah it's been a great thing to be a part of i'm gonna have to
+
+0:58:13.5 --> 0:58:19.0
+uh order a couple cases no you're gonna have to come visit in cape town together yeah are you
+
+0:58:19.0 --> 0:58:25.1
+afraid of the great whites in cape town or i'm not um but like not for good reason like we have
+
+0:58:25.1 --> 0:58:31.9
+a big shark cage diving industry um so it's pesca hans by in cape town or off the coast in cape town
+
+0:58:31.9 --> 0:58:37.8
+and people used to go shark cage diving there a lot and now that industry is kind of shutting down
+
+0:58:37.8 --> 0:58:42.1
+because the sharks aren't there anymore oh really which kind of concerns me because i'm like up here
+
+0:58:42.1 --> 0:58:46.0
+yeah but they yeah they're kind of headed to warmer waters because the temperatures are changing a bit
+
+0:58:46.0 --> 0:58:51.3
+so the sharks are kind of gone which is i'm good with i like swimming so i'm good with it but it
+
+0:58:51.3 --> 0:58:55.3
+kind of sucks for the shark cage divers yeah we've actually had a lot of great white sightings here
+
+0:58:55.3 --> 0:59:00.3
+on the northeast coast in the u.s like up in nantucket and cape cod there's a lot of great
+
+0:59:00.3 --> 0:59:07.1
+whites i'm pretty sure uh i surf so i'm uh cape town has always been on my list of places to get
+
+0:59:07.1 --> 0:59:17.0
+yeah it's um it's uh it's very windy down there too right yeah yeah yeah it's crazy windy like i
+
+0:59:17.0 --> 0:59:21.9
+remember one christmas um there's this old established bar called rafiki's in the corner
+
+0:59:21.9 --> 0:59:28.0
+of one of the big streets and over christmas the rooftop blew off yeah really bit of a dive bar so
+
+0:59:28.0 --> 0:59:33.5
+like of course it happened to them but it it gets very windy yeah that's uh i do need to make a trip
+
+0:59:33.5 --> 0:59:38.0
+to south africa i mean i'm just talking about this with eric vaskill too like i don't travel
+
+0:59:38.0 --> 0:59:42.1
+enough i think i've only been to like five other countries in my life really now south africa is
+
+0:59:42.1 --> 0:59:46.5
+going to go to it's beautiful it's far it's a far flight i was gonna say how long is the flight like
+
+0:59:46.5 --> 0:59:52.8
+16 hours oh it's long i mean i i took the scenic route here i flew through dubai so it's a 32 hour
+
+0:59:52.8 --> 0:59:59.3
+journey for me um but they now have direct flights from new york to cape town i think it's 16 17
+
+1:00:00.0 --> 1:00:03.2
+i can't believe you're going back to cape town then israel and back to cape town
+
+1:00:03.2 --> 1:00:07.4
+yeah me neither trust me you're gonna be able to survive that conference
+
+1:00:07.4 --> 1:00:10.9
+yeah jet lag yeah no it'll be good it'll be good
+
+1:00:12.6 --> 1:00:14.5
+um is there anything else you want to touch on
+
+1:00:14.5 --> 1:00:17.8
+we're like an hour in now there's uh there's a lot we can go down here like
+
+1:00:17.8 --> 1:00:21.6
+what uh what are you interested that we haven't
+
+1:00:21.6 --> 1:00:25.8
+touched on yet bitcoin related uh bitcoin related
+
+1:00:29.1 --> 1:00:34.1
+um it's okay you don't have to answer yeah we covered it all we covered it all we done
+
+1:00:36.5 --> 1:00:45.2
+yeah yeah it's it's um i guess like what what would you say to anybody who may be thinking
+
+1:00:45.2 --> 1:00:51.4
+about doing a chain code residency next summer oh do it oh my word don't be don't be scared as
+
+1:00:51.4 --> 1:00:55.6
+well like i was so scared i put the application and i was like oh i'm never gonna get this
+
+1:00:55.6 --> 1:01:01.3
+and then we did the coding challenge and i submitted my my coding challenge and jonas
+
+1:01:01.3 --> 1:01:05.8
+got back to me and he was like carly your solution doesn't like print out the answer
+
+1:01:05.8 --> 1:01:10.5
+you sent us a bunch of like debugging logs as your solution and i was like oh my god
+
+1:01:10.5 --> 1:01:16.0
+i messed this up so badly and i was like oh i'm so sorry and i kind of fixed it up a bit and sent
+
+1:01:16.0 --> 1:01:21.1
+it back and when we got there we were kind of chatting about the interview process and almost
+
+1:01:21.1 --> 1:01:26.1
+every single person who got in kind of had one of those blunders or made that mistakes and
+
+1:01:26.1 --> 1:01:32.1
+absolutely nobody thought they were going to get it um and here we all are so here you are all
+
+1:01:32.1 --> 1:01:38.8
+here you all are doing incredible things for bitcoin and it's crazy how fortunate we are to
+
+1:01:38.8 --> 1:01:43.5
+have companies like chain code right and now square crypto block stream and others before them
+
+1:01:43.5 --> 1:01:49.5
+and do you see this sort of model that chain code has shown to the world expanding more and more
+
+1:01:50.1 --> 1:01:54.9
+i hope so i hope more people will put funding towards projects like what chain code's doing
+
+1:01:55.5 --> 1:01:59.7
+but i just think it's a big kind of part of what they're trying to do with this residency
+
+1:01:59.7 --> 1:02:05.4
+it's the first run of the longer form residency and what they've done which i think is so great
+
+1:02:05.4 --> 1:02:10.7
+is that they've put all of the content that we covered up on the chain code labs github so
+
+1:02:10.7 --> 1:02:15.4
+there's now a full bitcoin syllabus a full lightning syllabus with links and then everything
+
+1:02:15.4 --> 1:02:20.8
+every seminar that we attended is going up online so even if companies don't manage to
+
+1:02:20.8 --> 1:02:25.2
+find that kind of project they're putting out those resources so the more people can use it
+
+1:02:25.2 --> 1:02:30.4
+and i think that's just great contributing to the feedback loop the more people that
+
+1:02:30.4 --> 1:02:35.5
+know how to develop on it the more people that can develop on it the stronger that bitcoin can be
+
+1:02:35.5 --> 1:02:43.4
+so shout out to the chain codes of the world yeah shout out carla is that all we got yeah that's
+
+1:02:43.4 --> 1:02:47.6
+all we got we don't we don't have any whiskey so i think it's all we got i'm sorry i have to drive
+
+1:02:47.6 --> 1:02:50.6
+tonight i was telling you we would we would have been crushing whiskey if i didn't have to drive
+
+1:02:51.3 --> 1:02:57.2
+but uh yeah sorry sorry uh for the new york city subway system i know that's uh sorry for the l
+
+1:02:57.7 --> 1:03:04.9
+yeah the l's pretty terrible yeah um yeah okay it's uh it's only getting worse too
+
+1:03:04.9 --> 1:03:09.6
+year by year there's not a good sign it's like sometimes in new york i'm like god damn it
+
+1:03:09.6 --> 1:03:13.9
+i gotta get out of the city it's falling apart yeah oh at least there's at least there's public
+
+1:03:13.9 --> 1:03:18.3
+transport right yeah that's true the alternative is pretty pretty rough as well we don't really
+
+1:03:18.3 --> 1:03:24.0
+have much at all by way of public transport so it's a bit of a mess we just got like people
+
+1:03:24.0 --> 1:03:30.1
+driving their cars and then these like crazy unsafe minibus taxis which are like you know
+
+1:03:30.1 --> 1:03:34.8
+combi i don't know if combi is a word that's american people know it's like a van a combi
+
+1:03:34.8 --> 1:03:37.1
+It's like a car that can – it's like three rows in the back.
+
+1:03:37.9 --> 1:03:41.1
+They've got these like old combis that like ramp the sidewalk
+
+1:03:41.1 --> 1:03:44.6
+and just drive mentally, and that's how a lot of the country gets around.
+
+1:03:45.3 --> 1:03:47.6
+So it's pretty much as bad as the L.
+
+1:03:49.8 --> 1:03:50.6
+But, yeah.
+
+1:03:50.9 --> 1:03:55.3
+I'm sure you meet some cool personalities on the combis.
+
+1:03:56.0 --> 1:03:56.4
+Yeah.
+
+1:03:59.0 --> 1:03:59.9
+Yeah, transportation.
+
+1:03:59.9 --> 1:04:03.3
+I wonder if that – you think that forces people not to move
+
+1:04:03.3 --> 1:04:04.4
+as much as they would have?
+
+1:04:05.3 --> 1:04:11.7
+move around to travel um yeah i'd say so i'd say that like tourism in south africa so people
+
+1:04:11.7 --> 1:04:17.3
+don't really go to like far out places and you don't really move like especially when you're
+
+1:04:17.3 --> 1:04:21.7
+growing up there like my mom made me break up with a boyfriend because he lived too far away
+
+1:04:21.7 --> 1:04:28.6
+and she was tired of driving me there my gosh no not really shame uh was he devastated i wasn't
+
+1:04:28.6 --> 1:04:35.3
+meant to be it was too far i was also over it but yeah so like you just have like much less freedom
+
+1:04:35.3 --> 1:04:39.9
+as a young person like you can only go anywhere if your parents drive you somewhere um i think
+
+1:04:39.9 --> 1:04:44.8
+uber's changed that a lot because uber is very affordable in south africa like the minimum trip
+
+1:04:44.8 --> 1:04:49.6
+is one dollar um and everything's pretty close like nothing in cape town's more than 35 minutes
+
+1:04:49.6 --> 1:04:54.7
+away so that i think has changed a lot but just like having access that kind of transport when
+
+1:04:54.7 --> 1:05:00.2
+you're young i think it really changes things for you yeah it'd be interesting to see how it
+
+1:05:00.2 --> 1:05:06.8
+changes the emergence of uber changes economies in place of bad transportation apparently they're
+
+1:05:06.8 --> 1:05:14.6
+losing like three dollars in every uber eat so still still that's crazy yeah um yeah carla thank
+
+1:05:14.6 --> 1:05:18.3
+you for coming through cool thanks for having me thank you for working on lightning and doing what
+
+1:05:18.3 --> 1:05:24.3
+you're doing and uh helping educate us here on tales from the crypt yeah great thank you for
+
+1:05:24.3 --> 1:05:27.0
+having me all right enjoy the rest of your night peace and love freaks
