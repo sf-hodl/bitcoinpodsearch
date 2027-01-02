@@ -1,0 +1,1664 @@
+0:00:00.7 --> 0:00:19.8
+Well, hey there, freaks. It's your boy, Marty Bent, here to introduce this episode with Saifedean Amous, Dr. Saifedean Amous, Amus, Dr. Saifedean Amus, the author of The Bitcoin Standard and founder of Saifedean.com, where he is teaching Austrian economics courses online to anybody who's looking to learn about Austrian economics.
+
+0:00:19.8 --> 0:00:39.3
+So go to safetydean.com, check out his courses there, and enjoy this podcast where we dive into the reason for SAFE building this product, this class, his thoughts on academia and the university system and the state of academia and the way the hierarchy works.
+
+0:00:39.6 --> 0:00:41.2
+Very fascinating conversation.
+
+0:00:41.5 --> 0:00:48.7
+If you recently saw our Real Vision interview, this has a little bit of overlap, but actually not a lot of overlap overall.
+
+0:00:48.7 --> 0:00:57.4
+it is uh more focused on uh the class that safe is building and again the university system today
+
+0:00:57.4 --> 0:01:03.5
+this episode of tales from the crypt was brought to you by our friends of the cash app uh i don't
+
+0:01:03.5 --> 0:01:07.9
+know if you freaks know by this point but they just announced that they're going to allow users
+
+0:01:07.9 --> 0:01:15.2
+to buy stocks on the cash apps and not just stocks but uh fractions of stocks at that so
+
+0:01:15.2 --> 0:01:19.8
+You already have the functionalities of the ability to be able to buy and sell Bitcoin.
+
+0:01:20.1 --> 0:01:26.4
+You're able to stack sats, sell sats, send sats off the app to a personal wallet, from a personal wallet to the app.
+
+0:01:26.8 --> 0:01:31.2
+Then you've got the Boost program on top of that where you can go to Boost Partner, Merchants,
+
+0:01:31.4 --> 0:01:37.7
+with your Boost enabled, and save, whether it be Whole Foods, Chick-fil-A, your local coffee shop.
+
+0:01:37.8 --> 0:01:41.6
+They're adding more, and now you can buy stocks.
+
+0:01:41.7 --> 0:01:43.6
+This Cash app is just getting more robust.
+
+0:01:43.6 --> 0:01:49.0
+use the code stacking sats when you go to your local app store and download the app again that's
+
+0:01:49.0 --> 0:01:53.7
+stacking sats one word you're gonna get five dollars upon sign up and five dollars is gonna
+
+0:01:53.7 --> 0:01:59.0
+go to our friends at alves lacrosse this episode is also brought to you by casa freaks how confident
+
+0:01:59.0 --> 0:02:03.2
+are you in your key security how protected are your keys from disasters physical attacks
+
+0:02:03.2 --> 0:02:08.7
+and from yourself do you freaks even know that you yourself are a danger to your keys
+
+0:02:10.7 --> 0:02:11.7
+a lot of people think
+
+0:02:14.1 --> 0:02:17.0
+you're going to get robbed or beaten for your bitcoin
+
+0:02:17.0 --> 0:02:18.7
+but a lot of people are going to lose a lot of bitcoin
+
+0:02:19.2 --> 0:02:20.9
+because they can't be trusted with their own keys
+
+0:02:20.9 --> 0:02:22.1
+so KASA is here to help you
+
+0:02:23.0 --> 0:02:25.4
+not that I'm trying to set fear or anything like that
+
+0:02:25.4 --> 0:02:26.8
+it's just a fact
+
+0:02:26.8 --> 0:02:28.7
+and KASA is drummed up
+
+0:02:28.7 --> 0:02:30.7
+one of the smartest and one of the most secure ways
+
+0:02:30.7 --> 0:02:31.6
+to huddle your bitcoin
+
+0:02:31.6 --> 0:02:34.7
+there's no KYC, no all coins, no percentage fee on your bitcoin
+
+0:02:34.7 --> 0:02:37.4
+there's no one standing between you and your keys
+
+0:02:37.4 --> 0:02:40.9
+from Jameson Lopp and one of the most trusted teams
+
+0:02:40.9 --> 0:02:44.0
+in Bitcoin security, including the co-creator
+
+0:02:44.0 --> 0:02:46.8
+of Glacier Protocol and Eleanor Vernova,
+
+0:02:48.3 --> 0:02:49.5
+the founder of Trezor.
+
+0:02:49.9 --> 0:02:52.3
+So get peace of mind for your stash.
+
+0:02:52.3 --> 0:02:54.3
+They have packages, all memberships come with a full set
+
+0:02:54.3 --> 0:02:57.0
+of hardware nodes for your multi-sig,
+
+0:02:57.2 --> 0:03:00.2
+plus the Kasa Node 2, which just came out,
+
+0:03:00.7 --> 0:03:02.4
+a huge upgrade from the Node 1.
+
+0:03:02.8 --> 0:03:06.0
+They have Faraday bags, early access to all future Kasa products
+
+0:03:06.0 --> 0:03:10.7
+For serious holders in the Diamond and Platinum memberships, you're going to get 24-7 VIP service.
+
+0:03:10.9 --> 0:03:12.1
+Get that VIP service.
+
+0:03:12.3 --> 0:03:18.6
+Dedicated client advisor will be there to do custom onboarding and walk you through your OPSEC plan.
+
+0:03:18.7 --> 0:03:24.6
+So use the code TFTC to get up to $250 off when you go to keys.casa slash keymaster.
+
+0:03:25.1 --> 0:03:32.2
+Or if you want to reach out to them directly, you can reach out to CASA membership team at membership at team.casa.
+
+0:03:32.5 --> 0:03:34.2
+Ask them your hardest OPSEC questions.
+
+0:03:34.4 --> 0:03:35.7
+Have them walk you through the protocol.
+
+0:03:37.3 --> 0:03:39.3
+and then go learn about some Austrian economics.
+
+0:03:41.3 --> 0:03:45.9
+It was a pleasure as always to sit down with safe and do this interview.
+
+0:03:46.9 --> 0:03:47.3
+Unfortunately,
+
+0:03:47.3 --> 0:03:49.3
+this one was a quick 45 minute guy.
+
+0:03:49.5 --> 0:03:49.7
+Again,
+
+0:03:50.0 --> 0:03:50.7
+actually we gained a little,
+
+0:03:50.8 --> 0:03:52.9
+we gained like 15 minutes with safe from the first episode.
+
+0:03:53.1 --> 0:03:56.1
+I think the first episode was like 30 minutes of conversation,
+
+0:03:56.1 --> 0:03:56.8
+maybe 35.
+
+0:03:56.8 --> 0:03:58.9
+I think we bumped it up to 45 minutes here.
+
+0:03:59.0 --> 0:04:00.1
+So a little bit more time.
+
+0:04:00.3 --> 0:04:02.9
+Hopefully we'll break the 60 minute mark next time.
+
+0:04:03.0 --> 0:04:03.4
+Again,
+
+0:04:03.5 --> 0:04:05.2
+go check out safe of Dean.com.
+
+0:04:06.2 --> 0:04:07.6
+to see what safe's building
+
+0:04:07.6 --> 0:04:10.0
+in the Austrian economic online world.
+
+0:04:11.3 --> 0:04:11.7
+Cheers.
+
+0:04:12.1 --> 0:04:12.3
+Be care.
+
+0:04:23.2 --> 0:04:24.1
+What is up, freaks?
+
+0:04:24.3 --> 0:04:25.3
+It's your boy Marty Bend here
+
+0:04:25.3 --> 0:04:26.6
+in a very foreign studio
+
+0:04:26.6 --> 0:04:28.8
+here at Real Vision Studio
+
+0:04:28.8 --> 0:04:30.9
+sitting down with Saif Idina Mous.
+
+0:04:31.0 --> 0:04:31.7
+Saif, what's going on?
+
+0:04:32.1 --> 0:04:33.3
+Hey, Marty, good to see you.
+
+0:04:33.4 --> 0:04:34.1
+Good to see you.
+
+0:04:34.1 --> 0:04:37.6
+I mean, we just sat down for an hour and did an interview for the Real Vision crew there.
+
+0:04:37.7 --> 0:04:38.4
+Let's do more.
+
+0:04:38.5 --> 0:04:39.5
+That was a lot of fun, dude.
+
+0:04:39.6 --> 0:04:40.1
+It was.
+
+0:04:40.2 --> 0:04:40.5
+Thank you.
+
+0:04:41.1 --> 0:04:49.9
+For you freaks who don't know, Saifedean, I don't think I need to introduce him, author of the Bitcoin Standard, prolific Austrian economist, memeing Bitcoin into the world.
+
+0:04:49.9 --> 0:04:53.1
+We just did an hour interview for Real Vision talking about gold versus Bitcoin.
+
+0:04:54.0 --> 0:05:01.7
+And we're here to talk about Saif's new website, some new thoughts on the supply side of Bitcoin and other things.
+
+0:05:01.8 --> 0:05:02.4
+So what's going on, dude?
+
+0:05:03.2 --> 0:05:08.5
+um well what's going on is that i have just quit my university job i'm no longer a university
+
+0:05:08.5 --> 0:05:14.8
+professor and i'm now um my own university professor i've set up my own website and i'm
+
+0:05:14.8 --> 0:05:20.1
+going to be publishing my research on it and teaching online courses there and i think this
+
+0:05:20.1 --> 0:05:24.5
+is a much better thing for me to do with my time than to teach at universities because i think
+
+0:05:24.5 --> 0:05:30.8
+universities are dying and it's good to get out of them they're terrible for the professors if
+
+0:05:30.8 --> 0:05:38.3
+you've met any professors you know they don't enjoy um how much the job has deteriorated over
+
+0:05:38.3 --> 0:05:43.7
+the last few decades and it's become terrible for the students as well students pay more and more
+
+0:05:43.7 --> 0:05:50.2
+and more and more and get worthless credentials and very little real education that's what we're
+
+0:05:50.2 --> 0:05:55.6
+talking about uh over there a little earlier was i i just in the last decade went through four years
+
+0:05:55.6 --> 0:05:59.1
+of universities study economics here in the U.S.
+
+0:05:59.2 --> 0:06:01.9
+and didn't once broach the subject of Austrian economics.
+
+0:06:02.2 --> 0:06:06.0
+Why is it that Austrian school of thought
+
+0:06:06.0 --> 0:06:07.1
+isn't taught throughout the country?
+
+0:06:07.6 --> 0:06:11.4
+Well, the short answer is basically that since the 1930s,
+
+0:06:12.8 --> 0:06:18.2
+universities have become practically government agencies.
+
+0:06:18.6 --> 0:06:21.3
+The majority of universities, particularly in the U.S.,
+
+0:06:21.3 --> 0:06:23.6
+and where the U.S. leads, the world follows.
+
+0:06:23.6 --> 0:06:30.2
+particularly in the u.s universities get the majority of their funding from government or
+
+0:06:30.2 --> 0:06:36.3
+from government regulations that allow them to behave in certain ways so they get their research
+
+0:06:36.3 --> 0:06:42.9
+funding they get subsidized loans for the students that allow them to pay for the universities and
+
+0:06:42.9 --> 0:06:51.0
+so universities are highly linked to governments and austrian economics is just very bad news for
+
+0:06:51.0 --> 0:06:57.3
+governments and you know it's not because austrian economists are just you know hateful anarchists
+
+0:06:57.3 --> 0:07:02.3
+who hate your favorite politician although that is probably true but it's also because economics
+
+0:07:02.3 --> 0:07:07.0
+itself is against your stupid government most likely and all the stupid things that it does
+
+0:07:07.0 --> 0:07:12.6
+because economics is about individuals acting to achieve their own ends and trying to use the
+
+0:07:12.6 --> 0:07:19.8
+knowledge that they have to figure out the things that make their life better and as you study this
+
+0:07:19.8 --> 0:07:25.8
+you realize that the imposition of restraints on people and the use of force to force people to
+
+0:07:25.8 --> 0:07:30.9
+take decisions in a way or the other, or to try and interfere in their decisions in a way other
+
+0:07:30.9 --> 0:07:37.3
+than what they would choose, that might sound like it's nice from a central planner's perspective
+
+0:07:37.3 --> 0:07:45.3
+that we can just pass a law that says apples shouldn't be sold for more than $1, and then
+
+0:07:45.3 --> 0:07:49.9
+everyone will have apples for less than one dollars and that sounds great and that's kind of
+
+0:07:49.9 --> 0:07:54.6
+what you know your government wants to hear that's why it hires the kind of economists that tell it
+
+0:07:54.6 --> 0:08:00.6
+these kinds of stupid ideas and that's why um you know they don't hire austrian economists because
+
+0:08:00.6 --> 0:08:05.6
+if you ask an austrian economist about you know let's put a price cap on apples so that children
+
+0:08:05.6 --> 0:08:12.4
+will only have cheap apples to eat he'll tell you you're an idiot that's not what governments like
+
+0:08:12.4 --> 0:08:16.8
+to hear. So that's why all of your government-funded universities don't have Austrian
+
+0:08:16.8 --> 0:08:21.9
+economists, which is fantastic news for me because it basically gives me almost a monopoly on the
+
+0:08:21.9 --> 0:08:25.9
+teaching of Austrian economics. Well, that's what I was going to segue into. I mean, especially here
+
+0:08:25.9 --> 0:08:32.5
+in the States, it seems like our, at least on the democratic side, if we're going into this
+
+0:08:32.5 --> 0:08:36.4
+presidential election, you're looking at the options on the democratic side, it seems they're
+
+0:08:36.4 --> 0:08:42.6
+going very very far Keynesian policy driven uh AOC in particular has talked about price
+
+0:08:42.6 --> 0:08:48.3
+price ceilings for rents I believe uh Bernie wants to make everything free debt jubilee
+
+0:08:48.3 --> 0:08:53.9
+and that such but it does not seem like there there is like an Austrian mindset in the mainstream
+
+0:08:53.9 --> 0:08:58.7
+at all right no absolutely and it's uh it's it's it's entirely the well not entirely but to a very
+
+0:08:58.7 --> 0:09:03.3
+large extent it's it's the fact that of just the complete absence of economic education that makes
+
+0:09:03.3 --> 0:09:09.5
+people think that these absolutely insane ideas could make sense that you know let's just take
+
+0:09:09.5 --> 0:09:14.3
+all the money from all the rich people and give it to all the poor people and somehow society gets
+
+0:09:14.3 --> 0:09:18.9
+better well no this has been tried before and all that you're doing you're not giving money to the
+
+0:09:18.9 --> 0:09:23.1
+poor people you're taking money from productive people and putting it in the hands of bureaucrats
+
+0:09:23.1 --> 0:09:30.6
+who are unproductive to go and distribute it in a way that gets them re-elected and that's been
+
+0:09:30.6 --> 0:09:35.1
+an excellent recipe if you want to destroy a society if you want to turn it into a big pile
+
+0:09:35.1 --> 0:09:41.2
+of rubble running these kinds of policies that punish people for being productive that reward
+
+0:09:41.2 --> 0:09:46.9
+people for being parasitic bureaucrats that reward people for being demagogues that reward people for
+
+0:09:46.9 --> 0:09:51.5
+telling you that the problems of your life are not because you're not taking care of your life but
+
+0:09:51.5 --> 0:09:57.5
+they are because rich people are taking care of of their lives you know this is all economic
+
+0:09:57.5 --> 0:10:05.5
+ignorance and the austrian economics fixes this so what what is your core what comes with your
+
+0:10:05.5 --> 0:10:09.2
+course how did you construct it what was your mindset building the course what's the flow of
+
+0:10:09.2 --> 0:10:14.4
+it uh what can your students expect well so i initially taught a couple of courses based or i
+
+0:10:14.4 --> 0:10:19.5
+taught one based on my book and then one on the new research that i'm doing for uh my next book
+
+0:10:19.5 --> 0:10:25.4
+these two courses have concluded um but you know these were my kind of trial balloon where i wanted
+
+0:10:25.4 --> 0:10:32.0
+to try things out. But the real project that I wanted to get into is what begins now in a couple
+
+0:10:32.0 --> 0:10:38.4
+of weeks. October 21st is the first class. And that is the beginning of building an entire curriculum
+
+0:10:38.4 --> 0:10:42.2
+for Austrian economics that will be available online. And I don't think any university in the
+
+0:10:42.2 --> 0:10:48.1
+world has a full curriculum in Austrian economics courses. And this is what I want to do. So the
+
+0:10:48.1 --> 0:10:54.9
+first course, which begins on October 21st, will run for 10 weeks. It'll have 10 lectures. The
+
+0:10:54.9 --> 0:11:03.1
+lectures are done over zoom video and you can download the you can join the lecture live interact
+
+0:11:03.1 --> 0:11:08.2
+and then there's lectures on mondays and then on thursday there's the discussion section which is
+
+0:11:08.2 --> 0:11:12.9
+more interactive you can join them live or you can download them as audio or video or watch them
+
+0:11:12.9 --> 0:11:17.7
+later you get the class notes and the syllabus and so the idea is that you know you attend the
+
+0:11:17.7 --> 0:11:22.7
+lecture every week and then you do some readings and over 10 weeks you'll effectively learn the
+
+0:11:22.7 --> 0:11:27.1
+basic principles of economics the point of this course is really the very basic fundamental ideas
+
+0:11:27.8 --> 0:11:32.3
+that are necessary toward understanding economics and then future courses i'm going to build on this
+
+0:11:32.3 --> 0:11:36.9
+further this there's sound outside it's not going to pick it up in the mic something i think you're
+
+0:11:36.9 --> 0:11:43.1
+good um but you're starting like with intro like what is the intro to austrian economics do you
+
+0:11:43.1 --> 0:11:47.9
+just read rothbard well initially i wasn't really sure about which textbook to use so i ended up
+
+0:11:47.9 --> 0:11:53.5
+just using all three that I had been considering because they're all too good to pass up. So the
+
+0:11:53.5 --> 0:11:57.8
+first one that I was thinking about was the newest because I thought it would be the easiest to read
+
+0:11:57.8 --> 0:12:05.2
+Rothbard's book, Man, Economy, and State. But I think I later on introduced Human Action by
+
+0:12:05.2 --> 0:12:09.3
+Ludwig von Mises and Menger, Principles of Economics. So we start off with Menger.
+
+0:12:09.6 --> 0:12:16.7
+What is an economic good? What is utility? What is value? And the most important starting premise
+
+0:12:16.7 --> 0:12:23.7
+of austrian economics you know the most important topic in lecture one is subjective value it's
+
+0:12:23.7 --> 0:12:29.0
+just understanding that in economics value is subjective there is no such thing as economic
+
+0:12:29.0 --> 0:12:36.0
+value without a human being valuing things and so all value is subjective and being subjective
+
+0:12:36.0 --> 0:12:43.0
+means that value is um it's it's it's it's present in the uh in in the mind of people
+
+0:12:43.0 --> 0:12:48.8
+in the mind of individuals is not inherent to goods themselves. So there's nothing that says
+
+0:12:48.8 --> 0:12:55.0
+that, say, a computer has to be worth $100. It could be worth $100 for you today. It could be
+
+0:12:55.0 --> 0:12:59.5
+worth $1,000 for you today. If it means having this computer for you today means that you can
+
+0:12:59.5 --> 0:13:04.7
+finish a job that's worth $1,000 for you, then the laptop is worth $1,000 today. It could be worth
+
+0:13:04.7 --> 0:13:09.7
+nothing in a situation in which you have 10 laptops already and you don't need this one,
+
+0:13:09.7 --> 0:13:15.0
+then you wouldn't be willing to pay one dollar for it so the value of things changes across time
+
+0:13:15.0 --> 0:13:20.8
+and understanding this is a massively important concept because most economists today don't
+
+0:13:20.8 --> 0:13:26.0
+understand this because they think economic economic value is something objective and so
+
+0:13:26.0 --> 0:13:30.4
+some kind of economists think that value is determined by how much work goes into making
+
+0:13:30.4 --> 0:13:37.5
+things and other economists think that you know value is the same thing as the price that emerges
+
+0:13:37.5 --> 0:13:44.6
+on a market, which is a big misconception, and the result of these is you look at modern
+
+0:13:44.6 --> 0:13:49.5
+economics, you know, you see all of these mathematical equations that aim at quantifying
+
+0:13:49.5 --> 0:13:55.4
+utility and economic value, and to try and study them in a mathematical way, and to try
+
+0:13:55.4 --> 0:14:00.2
+and make economic policies in a way that maximizes utility for people or maximizes utility for
+
+0:14:00.2 --> 0:14:04.7
+society, and once you understand the subjective nature of value, you realize how dangerous
+
+0:14:04.7 --> 0:14:10.6
+those things are and how completely unworkable they are because you're trying to fit numbers
+
+0:14:10.6 --> 0:14:16.1
+on something that is fundamentally unmeasurable with numbers yeah and this is something we we
+
+0:14:16.1 --> 0:14:21.2
+touched on an hour ago too is the the flawed kpis that exists in the in the current system so
+
+0:14:21.2 --> 0:14:26.7
+the system revolves around these kpis that don't really that are very objective yeah the the the
+
+0:14:26.7 --> 0:14:31.9
+modern macroeconomic stuff that you learned at university and i'm very sorry about having to go
+
+0:14:31.9 --> 0:14:39.0
+through that scam but that scam you don't believe in the laugher curve no i mean this this this
+
+0:14:39.0 --> 0:14:46.2
+fixation with all these metrics is a result is not something that is helpful for us in understanding
+
+0:14:46.2 --> 0:14:52.4
+economics at all i mean if you if you spend five years doing keynesian equations on trying to
+
+0:14:52.4 --> 0:14:55.3
+understand the macro economy you will end up being
+
+0:14:55.7 --> 0:14:59.8
+you would end up having a far inferior understanding of how economics works
+
+0:14:59.8 --> 0:15:01.5
+than if you hadn't done any of this stuff.
+
+0:15:01.7 --> 0:15:04.2
+So it's not because it helps us understand economics.
+
+0:15:04.4 --> 0:15:08.9
+It's not because it helps us predict or design policy in a better way for whatever.
+
+0:15:10.2 --> 0:15:13.7
+It's simply because this is how governments can function with things.
+
+0:15:13.9 --> 0:15:18.2
+Governments need metrics because they need performance,
+
+0:15:18.2 --> 0:15:22.3
+because they're making decisions for society overall.
+
+0:15:22.3 --> 0:15:28.2
+and they you know on an individual basis the only data you deal with are your own preferences and
+
+0:15:28.2 --> 0:15:34.8
+the prices that are on the market but when you're trying to make decisions for society overall you
+
+0:15:34.8 --> 0:15:39.8
+have to make them based on some aggregate decisions and the fixation over the 20th century
+
+0:15:39.8 --> 0:15:45.2
+was to assume that just because we'd like to have these aggregates so that we are able to make
+
+0:15:45.2 --> 0:15:53.5
+decisions, that they must therefore exist. And so the most mainstream economists are essentially
+
+0:15:53.5 --> 0:15:59.7
+failed physicists and failed mathematicians and statisticians. And intellectually, as well as
+
+0:15:59.7 --> 0:16:06.8
+individually, but as a field, overall, economics is just bad math. It's just people who couldn't
+
+0:16:06.8 --> 0:16:11.1
+cut it in the math graduate program or in the physics graduate program ended up in the economics
+
+0:16:11.1 --> 0:16:17.2
+math graduate program because it's a little it's a lot easier in terms of the math but also it's a
+
+0:16:17.2 --> 0:16:21.9
+place where the math has absolutely no reason to work or make sense because there's no connection
+
+0:16:21.9 --> 0:16:27.6
+to reality you know you're dealing with all kinds of different statistics that are really
+
+0:16:29.3 --> 0:16:34.6
+you know there's no no track record of being able to predict anything and these statistics are made
+
+0:16:34.6 --> 0:16:41.0
+up in because they help government come up with ideas but they have a terrible track record of
+
+0:16:41.0 --> 0:16:47.1
+predicting how the world will actually unfold and the other reason we use these silly numbers is
+
+0:16:47.1 --> 0:16:54.5
+funnily enough because it's useful for making multiple choice exams for the kind of mass-produced
+
+0:16:56.5 --> 0:17:00.8
+industrial kind of education that takes place today when you're trying to teach people Keynesian
+
+0:17:00.8 --> 0:17:05.4
+economics you know it's useful to have all these numbers because then you can make easy exam
+
+0:17:05.4 --> 0:17:12.0
+questions you know where effectively you're testing students on math skills on mediocre math
+
+0:17:12.0 --> 0:17:17.9
+skills and just how they are able to follow the instructions of the textbook to believe those
+
+0:17:17.9 --> 0:17:22.5
+things that as i was saying the analogy with physics and math was that we could just have
+
+0:17:22.5 --> 0:17:29.1
+um we could have these metrics from just like in in an engineer uses metrics like
+
+0:17:29.1 --> 0:17:34.9
+speed and pressure and velocity and all of these things and can make equations and make them
+
+0:17:34.9 --> 0:17:41.3
+unpredictable macroeconomists have spent a century trying to do so the same thing with economics and
+
+0:17:41.3 --> 0:17:46.9
+have failed miserably at every single model and have trying of trying to establish some kind of
+
+0:17:46.9 --> 0:17:52.1
+scientific relations but it hasn't stopped them because there's money in it and government provides
+
+0:17:52.1 --> 0:17:58.4
+money for it and so the state of economic education has just been a giant game of naked emperor for
+
+0:17:58.4 --> 0:18:02.4
+the past 80 years and the only people who are allowed to comment on the emperor's clothes
+
+0:18:02.4 --> 0:18:08.0
+are people who get paid by the emperor yeah and it seems more recently the the whole argument has
+
+0:18:08.0 --> 0:18:14.2
+been reduced from a math problem to just screaming at people dead as money and talking yes the most
+
+0:18:14.2 --> 0:18:19.9
+the most advanced mechanism of uh keynesian teaching is just for demented keynesians to
+
+0:18:19.9 --> 0:18:24.3
+go online and tell you that debt and money are the same thing because you know in the world of
+
+0:18:24.3 --> 0:18:28.5
+keynesians words don't mean anything and so anything can mean anything if keynes says so
+
+0:18:28.5 --> 0:18:32.2
+no and i don't want to rehash the conversation we just had but i think it's important for this
+
+0:18:32.2 --> 0:18:36.4
+podcast too if you freeze don't listen to our interview on real vision but one thing safe and
+
+0:18:36.4 --> 0:18:41.4
+i just talked about was the the delusion of the collective we that that goes into the the
+
+0:18:42.2 --> 0:18:47.6
+assumptions of this model yeah macroeconomics is really the main function of macroeconomics is to
+
+0:18:47.6 --> 0:18:54.5
+just get you to believe in this mythical crazy monster that they call we which is this universally
+
+0:18:54.5 --> 0:19:00.8
+good entity and the government acts on its behalf and somehow you know the people in government
+
+0:19:00.8 --> 0:19:06.7
+always benefit from this we and you always get hurt from it and the reason of course is that
+
+0:19:06.7 --> 0:19:13.4
+there is no such a thing as a we just because we all happen to believe in the same national anthem
+
+0:19:13.4 --> 0:19:19.3
+and the same flag doesn't make us one single accounting entity so that there is no difference
+
+0:19:19.3 --> 0:19:24.7
+between resources being in my pocket or yours and Keynesians of course want you to believe that
+
+0:19:25.4 --> 0:19:33.4
+because you know the we is always them and people in power making decisions about you and what you
+
+0:19:33.4 --> 0:19:37.3
+need to do and of course you know you're they're the ones who benefit from those decisions you're
+
+0:19:37.3 --> 0:19:44.0
+the one who doesn't benefit and so this is this we in Keynesian mythology is how you're able to
+
+0:19:44.0 --> 0:19:48.4
+just get over any concern about debt you know well it doesn't really matter because we all
+
+0:19:49.1 --> 0:19:55.8
+we owe this money to ourselves and so it's not a problem but it's not money that we owe to
+
+0:19:55.8 --> 0:20:00.5
+ourselves it's money that different people from this we owe to different others from this we
+
+0:20:00.5 --> 0:20:05.9
+when you're um you know when your landlord comes to correct the lent you can't just tell him well
+
+0:20:05.9 --> 0:20:11.8
+we are living in this house and it's good it's all good bro he's gonna ask for the money to move
+
+0:20:11.8 --> 0:20:16.2
+from your pocket to his and all of the stupid macroeconomics that you learned at university
+
+0:20:16.2 --> 0:20:17.4
+is not going to help you there.
+
+0:20:18.4 --> 0:20:20.3
+But ultimately, of course, the reason they do it
+
+0:20:20.3 --> 0:20:22.4
+is the we that they want to conflate
+
+0:20:22.4 --> 0:20:23.6
+is the future generations.
+
+0:20:23.9 --> 0:20:26.4
+So, you know, actors like Paul Krugman,
+
+0:20:26.6 --> 0:20:28.5
+who play economists on the internet,
+
+0:20:28.7 --> 0:20:31.7
+get paid from their government-financed university
+
+0:20:31.7 --> 0:20:34.3
+to promote these ridiculous ideas to you.
+
+0:20:34.5 --> 0:20:37.8
+And that money is financed from government debt,
+
+0:20:37.8 --> 0:20:39.4
+which your children will have to pay.
+
+0:20:39.6 --> 0:20:41.8
+And so Krugman and your children are both we
+
+0:20:41.8 --> 0:20:43.9
+in the world of stupid Keynesian economists,
+
+0:20:43.9 --> 0:20:50.8
+even though your children will spend all their life paying off krugman's salary somehow you know
+
+0:20:50.8 --> 0:20:55.9
+by putting it all into we we've all gotten rid of all that differentiation this is yet another
+
+0:20:55.9 --> 0:21:00.4
+kind of the brain damage that has afflicted a lot of people because of keynesian education but don't
+
+0:21:00.4 --> 0:21:09.4
+worry austrian economics fixes this do you do you see like a like it feels i mean i feel like we
+
+0:21:09.4 --> 0:21:14.5
+might be jaded but just uh we're in our bubble we're in our bitcoin bubble obviously our austrian
+
+0:21:14.5 --> 0:21:18.8
+economics bubble to me at least it seems like more people are interested in austrian thought
+
+0:21:18.8 --> 0:21:22.7
+and learning about austrian thought in particular are you seeing obviously you're teaching a class
+
+0:21:22.7 --> 0:21:28.4
+are you seeing the demand for your class rise is the resurgence happening do you think there's a
+
+0:21:28.4 --> 0:21:32.8
+renaissance of economic thought happening right now for sure absolutely i mean this is uh this is
+
+0:21:32.8 --> 0:21:37.2
+why i left my job teaching stupid canes and economics in order to teach real economics
+
+0:21:37.2 --> 0:22:04.6
+Because, you know, thanks to my book and thanks to Bitcoin and the enormous increase in interest in Austrian economics amongst Bitcoiners, now that there's enough of a critical mass, I feel, for me to be able to run this as a business, to not have to go into a university where I have to, you know, write research grants to governments and all these barbaric practices that are still carried out.
+
+0:22:04.8 --> 0:22:05.9
+What's that process like?
+
+0:22:05.9 --> 0:22:07.0
+It's terrible.
+
+0:22:07.3 --> 0:22:10.4
+If you look at what university professors do these days,
+
+0:22:10.6 --> 0:22:13.3
+ultimately, you know, universities don't even hire,
+
+0:22:13.4 --> 0:22:15.3
+don't even care how good you are of a teacher.
+
+0:22:15.4 --> 0:22:18.6
+It's almost completely inconsequential about how you deal with your students.
+
+0:22:18.7 --> 0:22:21.4
+You know, as long as you don't rape them, you're pretty much set.
+
+0:22:21.6 --> 0:22:24.4
+They don't really care about how you teach, what you do in your class.
+
+0:22:24.6 --> 0:22:26.4
+Most teaching is done by assistants.
+
+0:22:26.4 --> 0:22:30.5
+Anyway, what the universities care about is your ability to write research grants
+
+0:22:30.5 --> 0:22:32.5
+that get them money from government.
+
+0:22:32.5 --> 0:22:44.2
+And so this is why your university professors have never written anything that you have found interesting or intelligent or relevant to anything in your life because they're not writing to help you and your life.
+
+0:22:44.3 --> 0:22:47.9
+They're writing to impress the people who hand out research grants.
+
+0:22:48.0 --> 0:22:54.9
+And so effectively, you know, government is just another, I mean, education is just another industry that's been destroyed by government control.
+
+0:22:55.1 --> 0:23:00.7
+So now students pay a lot of money, but it goes to the bureaucrats and professors work a lot, but they don't get paid.
+
+0:23:00.7 --> 0:23:05.7
+you know professors get paid so little compared to how much work they do and the risk of the job
+
+0:23:05.7 --> 0:23:12.0
+of not making it to a full-time profession is enormous um and and and this is all because you
+
+0:23:12.0 --> 0:23:15.4
+know and if you look at how much students are paying if you look at the last 40 50 years
+
+0:23:15.9 --> 0:23:22.8
+tuition has skyrocketed and yet professor pay has not skyrocketed professor pay has
+
+0:23:22.8 --> 0:23:27.3
+stayed stable maybe gone down in certain cases depends on how you look at it but it's definitely
+
+0:23:27.3 --> 0:23:35.0
+not gone up anywhere close to how much tuition has gone up and yet so where is all that money
+
+0:23:35.0 --> 0:23:39.4
+going are they getting more professors nope classes are getting smaller and so students
+
+0:23:39.4 --> 0:23:47.6
+are paying more money to get fewer and worse paid professors to teach them and spending more time
+
+0:23:47.6 --> 0:23:52.8
+with adjuncts and assistants and so on so where exactly is all of that money going in your
+
+0:23:52.8 --> 0:23:59.4
+university. Well, ever wonder why your university's vice associate president for student engagement
+
+0:23:59.4 --> 0:24:05.2
+has a summer villa? That's why. Because there's all these parasites in universities, these
+
+0:24:05.2 --> 0:24:11.1
+administrators whose existence in a university has really been made completely redundant and
+
+0:24:11.1 --> 0:24:20.3
+obsolete by the invention of practically really, you know, Google's free software package makes
+
+0:24:20.3 --> 0:24:25.3
+all university staff that are not professors completely redundant like there's nothing
+
+0:24:25.3 --> 0:24:31.8
+that anybody at a university does for me that i can't do maybe free software maybe a hundred
+
+0:24:31.8 --> 0:24:36.5
+dollars a month of software at most i can replicate all the services that all of the
+
+0:24:36.5 --> 0:24:40.9
+administrative staff at my university used to do and and they don't do anything valuable
+
+0:24:40.9 --> 0:24:47.6
+generally they the university is a bureaucracy like all bureaucracies it faces no real market
+
+0:24:47.6 --> 0:24:56.5
+test and so therefore it faces no um no real impetus to be efficient on the contrary its
+
+0:24:56.5 --> 0:25:01.1
+impetus is to constantly get bigger to take up more resources from the people who finance it
+
+0:25:01.1 --> 0:25:05.7
+and that's why if you're a university you don't get successful by teaching people relevant things
+
+0:25:05.7 --> 0:25:09.9
+that get them to go out and have jobs because that would be a university that's successful in
+
+0:25:09.9 --> 0:25:15.3
+a free market but in a government-controlled market you become successful as a university
+
+0:25:15.3 --> 0:25:19.1
+by having a lot of administrators who fill out all the right paperwork
+
+0:25:19.1 --> 0:25:25.0
+and do all the things that get you on the right side of the people
+
+0:25:25.0 --> 0:25:28.4
+who dish out the government funding and the government regulations
+
+0:25:28.4 --> 0:25:29.5
+that are favorable for you.
+
+0:25:29.6 --> 0:25:37.2
+And so it's no wonder that the actual teaching that takes place in a university
+
+0:25:37.2 --> 0:25:43.1
+has almost become completely secondary to the university experience for students,
+
+0:25:43.1 --> 0:25:48.6
+which is becoming more and more about all things other than actually learning.
+
+0:25:48.7 --> 0:25:50.1
+It's about football games, drinking.
+
+0:25:50.2 --> 0:25:51.7
+It's about football and drinking and all those things.
+
+0:25:51.7 --> 0:25:53.3
+And, you know, there's nothing wrong with those things.
+
+0:25:53.5 --> 0:25:56.1
+You should obviously have the freedom to do them,
+
+0:25:56.2 --> 0:26:00.8
+but there's something very wrong about the institution of the university
+
+0:26:00.8 --> 0:26:05.0
+being dedicated toward these things, you know, running all these football leagues
+
+0:26:05.0 --> 0:26:11.2
+and engaging in all of this politics and all of the political things that universities do.
+
+0:26:11.8 --> 0:26:18.0
+it's you know you're paying for that as a student and it's not going to help you in the long run
+
+0:26:19.2 --> 0:26:25.7
+so for me really I think people are noticing this people are beginning to wake up to it
+
+0:26:25.7 --> 0:26:30.3
+everybody who goes to university graduates and then sees yep you know I've spent all this money
+
+0:26:30.3 --> 0:26:36.1
+I'm in all this debt and I don't know anything that I couldn't have learned with a couple of
+
+0:26:36.1 --> 0:26:42.1
+months of googling on my own for zero dollars online and i think you know the the reality is
+
+0:26:42.1 --> 0:26:47.1
+considering the current cost of education it's almost insane if you have if you have the money
+
+0:26:47.1 --> 0:26:51.4
+or if you don't have it to get into this much debt or to waste that money on a job like if you
+
+0:26:51.4 --> 0:26:57.1
+think about it some people will get into two hundred thousand dollars of debt for a degree
+
+0:26:57.1 --> 0:27:01.4
+now if you think about it anything that you learn in that degree all of the books that you read all
+
+0:27:01.4 --> 0:27:07.0
+of the syllabi all of the professors you can get in you you can find all of the books all the
+
+0:27:07.0 --> 0:27:12.6
+material online close to free you can if you needed instruction from the professors you could
+
+0:27:12.6 --> 0:27:18.0
+arrange to have private classes private discussions with them hire them as consultants and you could
+
+0:27:18.0 --> 0:27:22.5
+get all of the education you did for two hundred thousand dollars if you wanted to really just get
+
+0:27:22.5 --> 0:27:29.1
+the actual education itself you could get it for i would say no more than five and in no more than
+
+0:27:29.1 --> 0:27:32.9
+two years. No question about it. And I'm being generous here. You could probably do it much
+
+0:27:32.9 --> 0:27:39.0
+cheaper and quicker. So what do you do with the other $195,000? That's the question people don't
+
+0:27:39.0 --> 0:27:44.1
+ask themselves. And my answer is, whatever you think you want to do, whatever industry you see
+
+0:27:44.1 --> 0:27:48.9
+yourself in, oil and gas or restaurants or whatever it is, you know, instead of going to
+
+0:27:48.9 --> 0:27:55.0
+university, get a very basic job in one of those industries at a very bottom rung or go to a cheap
+
+0:27:55.0 --> 0:27:59.2
+university at least if you really want to get the degree or if you need the degree but don't blow
+
+0:27:59.2 --> 0:28:04.7
+two hundred thousand dollars on some fiat universities worthless credentials keep you know
+
+0:28:04.7 --> 0:28:11.9
+put 10 of these for education learn everything you want to learn uh over time online and put all of
+
+0:28:11.9 --> 0:28:18.4
+this money um and and then have those 190 000 that are left as a starting investment for you you know
+
+0:28:18.4 --> 0:28:23.9
+take a few years to learn things and then put those two hundred thousand dollars to work and
+
+0:28:23.9 --> 0:28:27.5
+you're starting off instead of getting into two hundred thousand dollars of debt you're starting
+
+0:28:27.5 --> 0:28:32.8
+off well not the alternative is you blew it all on university instead of blowing it all in university
+
+0:28:33.3 --> 0:28:38.0
+you have it as a starting capital or you start off with no capital and instead of having two
+
+0:28:38.0 --> 0:28:43.0
+hundred thousand dollars of debt i think you know you learn everything and you'll have a lot more
+
+0:28:43.0 --> 0:28:48.4
+time and yes you're going to miss out on the frat parties and all of that but you know if you work
+
+0:28:48.4 --> 0:28:54.7
+hard in the age of 18 to 25 you're going to have much better parties later on uh you know you won't
+
+0:28:54.7 --> 0:29:01.4
+be in in the dinky dirty fraternities you'll be partying in much nicer places i agree but it's
+
+0:29:01.4 --> 0:29:06.5
+so fucked up how especially here in america like we're almost forced down that path like you have
+
+0:29:06.5 --> 0:29:10.3
+to do or at least up to this point to the millennial generation but i do think i do agree
+
+0:29:10.3 --> 0:29:15.5
+with you that the tide is turning like you don't yeah like your model like if i'm going to go learn
+
+0:29:15.5 --> 0:29:19.4
+austrian economics and particularly austrian economics with the bitcoin tilt i'm going to want
+
+0:29:19.4 --> 0:29:23.6
+to learn from the man who wrote the book so your model at which like you can go on a website
+
+0:29:23.6 --> 0:29:30.1
+and access the man who wrote the book just see if we're a vastly uh reduced price seems like a
+
+0:29:30.1 --> 0:29:35.1
+no-brainer yeah absolutely like you can take the whole course for a hundred dollars which is a tiny
+
+0:29:35.1 --> 0:29:39.8
+fraction of what you could take a course at a university for and think about all you know the
+
+0:29:39.8 --> 0:29:46.4
+the difference in the cost you know you could say that well you know you're online and it's not the
+
+0:29:46.4 --> 0:29:50.5
+same as being in a class well yeah but with the difference in the money you could come and fly
+
+0:29:50.5 --> 0:29:57.1
+and meet me and hire me and talk to me for an entire day or two or a week and still have a lot
+
+0:29:57.1 --> 0:30:03.3
+of money left for your car for your career so it's it's it's an insane amount of money and it's you
+
+0:30:03.3 --> 0:30:03.5
+You know,
+
+0:30:03.8 --> 0:30:10.4
+all these people protesting about the student debt i mean it's yeah it's a very very very big
+
+0:30:10.4 --> 0:30:13.9
+problem yes it's a big problem that you have eighty thousand dollars of debt because you've
+
+0:30:13.9 --> 0:30:18.7
+gotten a degree in some stupid thing or the other from a stupid university that's why people should
+
+0:30:18.7 --> 0:30:24.6
+stop doing it and really you know universities need to shape up universities need to realize
+
+0:30:24.6 --> 0:30:29.5
+look the internet is out there we no longer need you you were relevant when your library was the
+
+0:30:29.5 --> 0:30:34.8
+only place in town where people could go and actually read important knowledge and your
+
+0:30:34.8 --> 0:30:40.4
+professors were the only people in town who could go and explain those books and tell people where
+
+0:30:40.4 --> 0:30:45.1
+to find them and explain to people how to use them but now everybody can find any book anywhere
+
+0:30:45.1 --> 0:30:53.0
+online and anybody can find people online who tell them what to how to learn those books so
+
+0:30:53.0 --> 0:31:01.5
+the need for the university is much less than it was before and yet the costs of it are much higher
+
+0:31:01.5 --> 0:31:07.8
+than it ever was before yeah so they're they're really backing themselves into a corner at this
+
+0:31:07.8 --> 0:31:14.4
+point and i'm thrilled and delighted to have gotten out of this sinking ship and to be working
+
+0:31:14.4 --> 0:31:21.8
+individually with people to developing that actual student teacher relationship which universities
+
+0:31:21.8 --> 0:31:26.2
+have almost destroyed because you know universities are credential mills and so most students aren't
+
+0:31:26.2 --> 0:31:31.2
+even interested in what you're there to teach them they're just there for the degree and
+
+0:31:31.2 --> 0:31:35.8
+professors are you know the vast majority of my time as i was saying earlier is just filling out
+
+0:31:35.8 --> 0:31:41.0
+research report filling out research grants and filling out stupid forms that are being handed to
+
+0:31:41.0 --> 0:31:46.2
+you by your university's administrative administrators who are just you know getting
+
+0:31:47.4 --> 0:31:52.5
+you know giving themselves um trying to make themselves look like they're actually working
+
+0:31:52.5 --> 0:31:57.3
+by getting professors to fill out forms and do things and attend meetings and all of this
+
+0:31:57.3 --> 0:32:02.9
+bureaucratic nonsense that takes up about a third of a professor's time it's completely
+
+0:32:02.9 --> 0:32:08.9
+inconsequential nonsense that doesn't even need to exist it's uh it's there it's make work and um
+
+0:32:08.9 --> 0:32:14.5
+if we had a free market system in universities it would it would really be amazing to see you
+
+0:32:14.5 --> 0:32:24.7
+You know, imagine if we'd had people like Steve Jobs and all of these incredibly successful CEOs take on the university challenge over the last 40, 50 years.
+
+0:32:24.9 --> 0:32:32.2
+Taking on a university and trying to really make it into a really well-oiled, efficient machine.
+
+0:32:32.2 --> 0:32:35.0
+I mean, it would be completely different from what we have today.
+
+0:32:35.6 --> 0:32:42.8
+And, I mean, again, as somebody who's gone through the university system in the last six years, graduated college about five years ago.
+
+0:32:42.8 --> 0:32:50.3
+Yeah, so like the last decade, it is woefully incompetent and woefully, like I did not get my money's worth at all, I don't think.
+
+0:32:50.4 --> 0:32:51.0
+I learned more.
+
+0:32:51.3 --> 0:32:57.7
+Luckily, I was able to intern starting my junior year, and I took night classes and worked during the day and learned more at work than I did at school.
+
+0:32:58.0 --> 0:33:06.9
+Yeah, I mean, if you had not gone to university and you had focused on the night classes and on internships, you would have gotten far ahead in life, and you would have saved probably a lot of money.
+
+0:33:07.3 --> 0:33:11.2
+I mean, obviously, you know, there will be people who are going to get triggered by this.
+
+0:33:11.2 --> 0:33:15.2
+And I'm sure your college is an exception to what Marty and I are talking about.
+
+0:33:15.3 --> 0:33:18.1
+And I'm sure, you know, your own professors are great.
+
+0:33:18.5 --> 0:33:22.8
+And of course, there are exceptions and there are great degrees and there are great professors.
+
+0:33:23.0 --> 0:33:25.4
+And there are jobs that you can't have without a college degree.
+
+0:33:25.6 --> 0:33:31.7
+And I'm not telling you to go learn brain surgery online and go practice.
+
+0:33:31.7 --> 0:33:39.7
+But the vast majority of people don't have any good reason to be wasting their money on their local government tree education camp.
+
+0:33:41.8 --> 0:33:43.3
+I think I do agree.
+
+0:33:43.4 --> 0:33:45.3
+I think more people are waking up to that.
+
+0:33:45.6 --> 0:33:49.5
+And I think your model is refreshing to see.
+
+0:33:49.6 --> 0:34:00.8
+The fact that it's cheap, that's accessible, and the whole concept of like the the teacher pupil uh the teacher-pupil relationship, like you mentioned, it's been bastardized at this point.
+
+0:34:00.8 --> 0:34:02.8
+Yeah, that was the thing that I was getting at.
+
+0:34:03.0 --> 0:34:08.5
+This allows me to have a much better relationship with many more students because it's so efficient.
+
+0:34:09.1 --> 0:34:15.8
+Because, you know, the student can learn, can go through the 10 hours of lectures and do 100 hours of readings.
+
+0:34:15.9 --> 0:34:20.3
+And he can do all these things without needing to interact with me.
+
+0:34:20.4 --> 0:34:22.9
+So this stuff can scale infinitely, essentially.
+
+0:34:22.9 --> 0:34:28.5
+and then whatever individual questions they have you know the the they we can do these over email
+
+0:34:28.5 --> 0:34:34.7
+or over um during the lecture during the discussion and because so much of it is automated so much of
+
+0:34:34.7 --> 0:34:38.7
+it is you you know leveraging the digital capacities of them watching the lecture on their
+
+0:34:38.7 --> 0:34:43.5
+own they can send me the email and i can respond to it whenever i want and so the amount of time
+
+0:34:43.5 --> 0:34:49.9
+it takes is so much less than the alternative which is where the student has to come to university
+
+0:34:49.9 --> 0:34:51.1
+to come to my office hours.
+
+0:34:51.3 --> 0:34:55.2
+And when you think of all of the other things
+
+0:34:55.2 --> 0:34:55.9
+that they need to do
+
+0:34:55.9 --> 0:34:57.4
+in order to get the university degree
+
+0:34:57.4 --> 0:34:59.5
+and all of the other things that I need to do,
+
+0:34:59.8 --> 0:35:01.5
+we're getting rid of all of that, essentially,
+
+0:35:01.9 --> 0:35:03.5
+removing the middlemen of the university
+
+0:35:03.5 --> 0:35:05.4
+and all of its administrators
+
+0:35:05.4 --> 0:35:07.7
+and just reestablishing a relationship
+
+0:35:07.7 --> 0:35:08.8
+between me and the student.
+
+0:35:10.6 --> 0:35:10.9
+Congrats.
+
+0:35:11.6 --> 0:35:11.9
+Thanks.
+
+0:35:11.9 --> 0:35:13.5
+Are you nervous at all going on this journey?
+
+0:35:13.8 --> 0:35:15.3
+Are you excited or both?
+
+0:35:16.9 --> 0:35:18.1
+I wouldn't say nervous.
+
+0:35:18.1 --> 0:35:19.2
+No, because I took my time.
+
+0:35:19.2 --> 0:35:23.0
+I took a year off from university to work on this and to build it.
+
+0:35:23.2 --> 0:35:24.5
+And, you know, I did the first two courses.
+
+0:35:24.5 --> 0:35:26.5
+I saw how it worked.
+
+0:35:26.7 --> 0:35:37.1
+And I've seen the benefits to me in terms of just the work itself,
+
+0:35:37.1 --> 0:35:40.6
+how much more I enjoy the work, how much better life is
+
+0:35:40.6 --> 0:35:43.9
+because I don't have to deal with a lot of the nonsense that I was made to deal with
+
+0:35:43.9 --> 0:35:45.3
+because I was working in a bureaucracy.
+
+0:35:45.9 --> 0:35:50.7
+And I think it makes me, yeah, it doesn't make me nervous at all.
+
+0:35:50.9 --> 0:35:57.4
+I think just whatever happens financially, I'm not, you know, I obviously can't know if it's going to be a good step financially.
+
+0:35:57.4 --> 0:35:58.8
+It is a bit of a risk financially.
+
+0:35:58.8 --> 0:36:11.8
+But I think the mental clarity that it will afford me by not having to deal with all kinds of nonsense that I don't like to deal with is going to be worth it, whatever happens financially, I think.
+
+0:36:11.9 --> 0:36:13.5
+So I'm happy about it, whatever happens.
+
+0:36:13.7 --> 0:36:14.3
+Well, congrats.
+
+0:36:14.4 --> 0:36:15.0
+I'm happy for you.
+
+0:36:15.0 --> 0:36:21.2
+it sounds you thank you sir it sounds uh like you're following your passion i am yes i'm going to keep talking about austrian
+
+0:36:21.2 --> 0:36:27.4
+economics until the world will give up trying to convince me to stop well we've got like five more
+
+0:36:27.4 --> 0:36:32.8
+minutes left before the next interview rolls into the real vision studio let's end it on the uh
+
+0:36:32.8 --> 0:36:39.1
+the topic of the supply side of bitcoin um which we which we discuss and this is something that
+
+0:36:39.1 --> 0:36:44.7
+you think is very underscored if completely under if not completely underscored within the realm of
+
+0:36:44.7 --> 0:36:51.7
+debate within uh bitcoin and and it's fundamental so what are your thoughts on on the supply side
+
+0:36:51.7 --> 0:36:55.8
+of bitcoin people talk about the demand side a lot uh yeah and forget i think i think i think
+
+0:36:55.8 --> 0:37:01.3
+the the it's the effect of bitcoin on the supply side of the dollar actually yes yes yes yes so
+
+0:37:01.3 --> 0:37:06.6
+generally among bitcoiners the idea of how bitcoin wins has generally taken the shape of everybody
+
+0:37:06.6 --> 0:37:12.1
+will find that bitcoin is mooning and so everybody wants to dump their dollars and fiat money and
+
+0:37:12.1 --> 0:37:16.2
+move to bitcoin and so this then leads to bitcoin appreciating and all the other currencies
+
+0:37:16.2 --> 0:37:20.9
+collapsing and so we have hyperinflation everywhere and bitcoin rises from the ashes
+
+0:37:22.2 --> 0:37:29.7
+and while i appreciate the sentiment i think there might be a bit of a problem there in that
+
+0:37:30.8 --> 0:37:35.2
+what this analysis looks at is just the demand side for the dollar but it doesn't look at the
+
+0:37:35.2 --> 0:37:40.3
+supply side and i think that's more important because hyperinflation is always a supply side
+
+0:37:40.3 --> 0:37:45.1
+phenomena it's always uh it's always the increase in the supply of money that brings about the
+
+0:37:45.1 --> 0:37:53.9
+hyperinflation it's never the case that um the value of money collapses because the uh because
+
+0:37:53.9 --> 0:37:58.8
+people just drop their demand for it you know people don't just one day wake up in venezuela
+
+0:37:58.8 --> 0:38:04.0
+and decide you don't know what our demand for venezuelan bolivars today is one millionth of
+
+0:38:04.0 --> 0:38:09.6
+what it was uh last year and so the value of the venezuelan bolivar goes down to a millionth of
+
+0:38:09.6 --> 0:38:13.2
+what it was. That's not how it happens. What happens is the central bank prints a million
+
+0:38:13.2 --> 0:38:19.0
+times as much money as it had, and then the value of the currency collapses. So if we're going to
+
+0:38:19.0 --> 0:38:24.4
+get hyperinflation in the dollar or the euro or any other currency, it's not going to be just
+
+0:38:24.4 --> 0:38:28.2
+because people dump the value, because the central bank at the end of the day can still maintain,
+
+0:38:28.7 --> 0:38:34.5
+still has an important ability to manage the supply. And so if demand for a currency were
+
+0:38:34.5 --> 0:38:39.4
+to drop, the central bank can prevent hyperinflation from happening by reducing the supply of money.
+
+0:38:39.6 --> 0:38:44.9
+through various mechanisms. But the most important mechanism of creating money is ultimately the
+
+0:38:44.9 --> 0:38:52.8
+creation of debt. So the banking system, when a new loan is issued, new money is being created.
+
+0:38:52.9 --> 0:38:58.9
+So the process of debt creates new money. So what I discuss in one of my research reports,
+
+0:38:59.0 --> 0:39:08.3
+which is available on my website, safeatdean.com, is to think about the implications of the rise
+
+0:39:08.3 --> 0:39:15.2
+of bitcoin to the supply of the dollar in particular to the supply of the dollar from
+
+0:39:15.2 --> 0:39:23.1
+the creation of money and so if um if everybody is moving to bitcoin they won't just be holding
+
+0:39:23.1 --> 0:39:29.3
+fewer dollars they will also be borrowing fewer dollars in fact if you move to a bitcoin-based
+
+0:39:29.3 --> 0:39:36.1
+economy you move to an equity-based economy where the not a debt-based economy the money in our
+
+0:39:36.1 --> 0:39:42.1
+current monetary system is largely is debt it's it's it's created by the creation of debt so when
+
+0:39:42.1 --> 0:39:46.9
+your government borrows more new money is created when your bank issues new loans new money is being
+
+0:39:46.9 --> 0:39:54.0
+created but bitcoin is a hard asset no new debt is created when new money is made it's a hard asset
+
+0:39:54.0 --> 0:40:00.0
+and the uh you know the cost of producing it is paid up front you have to mine it like with gold
+
+0:40:00.0 --> 0:40:04.8
+you pay the money and then you mine it unlike with credit where the money is generated now and
+
+0:40:04.8 --> 0:40:15.4
+in the cost or the value is expected to follow later. So if you think of more and more people
+
+0:40:15.4 --> 0:40:21.1
+moving to Bitcoin and you think about Bitcoin rising in value, so more and more people now
+
+0:40:21.1 --> 0:40:26.6
+no longer need to keep borrowing dollars because they can just hold on to their Bitcoins and they
+
+0:40:26.6 --> 0:40:33.3
+can finance their expenditure from Bitcoin rather than from borrowing, then you see the demand for
+
+0:40:33.3 --> 0:40:39.1
+borrowing declines and if the demand for borrowing declines that means that the new money creation
+
+0:40:39.1 --> 0:40:45.9
+also declines which means that and this is this might be the craziest of all my crazy ideas
+
+0:40:45.9 --> 0:40:52.5
+that bitcoin might just be the technological solution to the global catastrophe that is
+
+0:40:52.5 --> 0:40:58.9
+government money government fiat debt money that we have because bitcoin allows us to gradually
+
+0:40:58.9 --> 0:41:07.6
+one by one monetize a new hard asset similar to gold and move off a debt-based monetary standard
+
+0:41:07.6 --> 0:41:12.7
+it allows us to move away from it without having to suffer the collapse of the
+
+0:41:13.9 --> 0:41:19.3
+fiat money because we're not moving from the you know when we're witnessing the
+
+0:41:20.7 --> 0:41:25.3
+when people are moving away from the dollar they're witnessing the supply decline and the
+
+0:41:25.3 --> 0:41:31.2
+demand decline and central banks you know unless they do something excessively stupid should be
+
+0:41:31.2 --> 0:41:40.3
+able to manage this process of decline maybe i'm being too optimistic but i i don't think it's it's
+
+0:41:40.3 --> 0:41:44.8
+it's a foregone conclusion that we'd have hyperinflation because we can get a deflationary
+
+0:41:45.4 --> 0:41:50.7
+reduction in the supply of money as well as a reduction in the demand for money which could
+
+0:41:50.7 --> 0:41:57.3
+keep the value of the money relatively stable or at least declining in a managed controlled way and
+
+0:41:57.3 --> 0:42:03.8
+not declining suddenly and being completely destroyed in terms of its value like bitcoin
+
+0:42:03.8 --> 0:42:10.4
+sorry like like in the case of hyperinflation so it might just be that bitcoin allows us to
+
+0:42:10.4 --> 0:42:16.2
+get out of this mountain of debt that exists around the world by just basically allowing
+
+0:42:16.2 --> 0:42:22.1
+every single individual to get out of debt by holding bitcoin and moving toward the bitcoin
+
+0:42:22.1 --> 0:42:26.0
+based economy so it's just sort of a controlled transition if you will a little bit almost
+
+0:42:26.0 --> 0:42:32.4
+yeah it's like uh you know imagine this is many people say well this monetary system is a big
+
+0:42:32.4 --> 0:42:38.1
+house of cards and that is true a house of card should fall but bitcoin might just be you know
+
+0:42:38.1 --> 0:42:43.9
+this new brilliant machine that can take apart this house of cards and turn it into a deck of
+
+0:42:43.9 --> 0:42:50.8
+cards and get it over with without it falling apart because it you can think about you know
+
+0:42:50.8 --> 0:42:54.8
+always there are two cards leaning against each other think of those as the supply and the demand
+
+0:42:54.8 --> 0:43:00.9
+for bitcoin and bitcoin removes those at the same time decreases the supply and the demand one
+
+0:43:00.9 --> 0:43:07.4
+individual at a time and um i think i think that perhaps we might want to consider the scenario
+
+0:43:07.4 --> 0:43:11.6
+that bitcoin doesn't you know bitcoin doesn't emerge in a bang where all the other monies are
+
+0:43:11.6 --> 0:43:17.4
+destroyed but bitcoin continues to grow and all the other monies continue to grow in irrelevance
+
+0:43:17.4 --> 0:43:25.2
+as bitcoin grows and so maybe you know 100 years from now maybe the fiat economy is 10 percent of
+
+0:43:25.2 --> 0:43:31.4
+the bitcoin-based economy and effectively is just a bunch for it's just a place for um you know
+
+0:43:31.4 --> 0:43:34.7
+statists and keynesians to continue to larp
+
+0:43:36.9 --> 0:43:42.2
+um this is i love this thought experiment because this is actually what i would prefer
+
+0:43:42.2 --> 0:43:47.1
+sort of and it does make a lot of sense if you're if you're removing supply and demand in equal
+
+0:43:47.1 --> 0:43:53.9
+increments individually uh across the mass across the we if you will um and it makes a lot of sense
+
+0:43:53.9 --> 0:43:59.1
+and we are getting kicked out here uh let's wrap it up i feel like whenever we meet we only have
+
+0:43:59.1 --> 0:44:04.2
+like less than an hour to talk uh on recording so the next time you're you're in new york we got
+
+0:44:04.2 --> 0:44:08.7
+to get like a two-hour banger in yes well yeah so that's my way of leaving you keen for more
+
+0:44:10.6 --> 0:44:16.0
+but definitely yeah stew on that thought freaks the uh the controlled transition um is there
+
+0:44:16.0 --> 0:44:21.6
+anything you want to you want to say before we sign off here let me just shill my website again
+
+0:44:21.6 --> 0:44:25.6
+safeddeen.com you can go there you can buy the research report that i just mentioned
+
+0:44:25.6 --> 0:44:31.5
+there are seven of them um and you can sign up for my austrian economics courses and you can
+
+0:44:31.5 --> 0:44:32.2
+also find all the
+
+0:44:32.2 --> 0:44:33.4
+translations of my
+
+0:44:33.4 --> 0:44:35.3
+book so check it
+
+0:44:35.3 --> 0:44:35.9
+out safe at
+
+0:44:35.9 --> 0:44:36.9
+dean.com I feel
+
+0:44:36.9 --> 0:44:37.7
+like I feel like we
+
+0:44:37.7 --> 0:44:38.5
+can comfortably say
+
+0:44:38.5 --> 0:44:39.1
+the book has been
+
+0:44:39.1 --> 0:44:40.0
+translated into
+
+0:44:40.0 --> 0:44:41.7
+dozens of languages
+
+0:44:41.7 --> 0:44:43.2
+by now 14 and
+
+0:44:43.2 --> 0:44:44.1
+we're about to do
+
+0:44:44.1 --> 0:44:45.8
+15 16 yeah we're
+
+0:44:45.8 --> 0:44:47.1
+at 14 now we're in
+
+0:44:47.1 --> 0:44:47.8
+our second dozen
+
+0:44:47.8 --> 0:44:49.0
+yes I can take it
+
+0:44:49.0 --> 0:44:49.6
+doesn't yeah all
+
+0:44:49.6 --> 0:44:50.3
+right safe it's
+
+0:44:50.3 --> 0:44:50.8
+always a pleasure
+
+0:44:50.8 --> 0:44:51.8
+likewise Marty
+
+0:44:51.8 --> 0:44:52.9
+thank you peace
+
+0:44:52.9 --> 0:44:53.5
+love freaks

@@ -1,0 +1,3707 @@
+0:00:00.0 --> 0:00:03.8
+Well, hey there freaks, it's your boy Marty Bent here to introduce this week's episode
+
+0:00:03.8 --> 0:00:10.9
+with Drew Bonsall, co-founder and chief security officer of Unchained Capital and a repeat
+
+0:00:10.9 --> 0:00:16.7
+guest here at TFTC we talked about a little bit over a year ago, I think, I think it was
+
+0:00:16.7 --> 0:00:19.3
+over a year ago, yes, because we recorded from the DIG office.
+
+0:00:20.1 --> 0:00:26.8
+So Drew and I caught up, what's been going on at Unchained in his life and a bunch of
+
+0:00:26.8 --> 0:00:32.8
+other things talk a lot about multi-sig hardware wallets uh got a little cosmic talking about
+
+0:00:32.8 --> 0:00:38.4
+bitcoin mining center of hash and then sending bitcoin transactions from space and what that
+
+0:00:38.4 --> 0:00:45.4
+may look like in the future and did it with a little bit of kanye talk typical um and yeah
+
+0:00:45.4 --> 0:00:49.3
+it was a lot of fun i think you guys are going to enjoy this uh this episode is brought to you
+
+0:00:49.3 --> 0:00:54.5
+by the cash app as you know cash app is the simplest way to send and save money and now
+
+0:00:54.5 --> 0:00:59.9
+it's the simplest way to try to grow your money introducing cash app investing unlike investing
+
+0:00:59.9 --> 0:01:05.7
+tools that only let you buy entire shares of stock cash app lets you instantly invest as little or
+
+0:01:05.7 --> 0:01:10.1
+as much as you want guess what you can stack sats on the app you have been able to for a while now
+
+0:01:10.1 --> 0:01:16.2
+now you can stack fractions of stocks if you want to all right if you want to diversify into stocks
+
+0:01:16.2 --> 0:01:20.5
+you can buy a fraction we don't have to buy a whole stock anymore uh if your favorite company
+
+0:01:20.5 --> 0:01:25.0
+is hot expensive and you want to you want to stack a little bit of that stock you can bite
+
+0:01:25.0 --> 0:01:29.5
+off a little fraction of it using the cash app now and because cash app is directly connected
+
+0:01:29.5 --> 0:01:33.5
+to your bank account there are no four to five day waiting periods for your inbound transfers
+
+0:01:34.3 --> 0:01:39.6
+you can start investing today get on it brokerage services are provided by cash app investing
+
+0:01:39.6 --> 0:01:46.9
+a subsidiary square and member sipc and as always when you sign up use the code stacking sats guess
+
+0:01:46.9 --> 0:01:51.2
+what freaks they just upped it they doubled it it's not five dollars anymore upon download if you
+
+0:01:51.2 --> 0:01:55.8
+use the promo code stacking sats when you download you're gonna get ten dollars and cash app will
+
+0:01:55.8 --> 0:02:05.1
+send ten dollars to owls lacrosse owls lacrosse like a bird not al uh not like al's beef the bird
+
+0:02:05.1 --> 0:02:10.4
+not the not the fat man um so yeah go download the cash app today use the code stacking sats get
+
+0:02:10.4 --> 0:02:16.6
+that ten dollars send ten dollars over to owls and uh yeah check it out hope you guys enjoy this
+
+0:02:16.6 --> 0:02:20.9
+episode with druv again it's always a great time getting together with him we had some pre-noon
+
+0:02:20.9 --> 0:02:28.9
+beers uh on a saturday morning and uh disclaimer unchained is a uh unchained capital is a sponsor
+
+0:02:28.9 --> 0:02:33.8
+of rabbit hole recap and marty's bent um but whatever i love talking to druv we had a great
+
+0:02:33.8 --> 0:02:49.1
+conversation enjoy what is up freaks welcome back to tales of the crypt it's marty bent sitting down
+
+0:02:49.1 --> 0:02:55.4
+with drew bunsell hey everybody chief security officer co-founder of unchain capital uh back
+
+0:02:55.4 --> 0:03:01.9
+again ah you freaks just heard that that little disturbance there i figured out what it is it's
+
+0:03:01.9 --> 0:03:02.8
+My phone near the Zoom.
+
+0:03:03.0 --> 0:03:04.2
+I can't have my phone near the Zoom.
+
+0:03:04.4 --> 0:03:05.0
+Oh, interesting.
+
+0:03:05.1 --> 0:03:07.2
+Creates a little audio disturbance.
+
+0:03:08.8 --> 0:03:11.1
+Drew, recently married, in town visiting the folks.
+
+0:03:11.4 --> 0:03:11.7
+I am.
+
+0:03:11.9 --> 0:03:12.4
+Congrats, man.
+
+0:03:12.5 --> 0:03:13.3
+Welcome to Married Life.
+
+0:03:13.4 --> 0:03:13.6
+Thank you.
+
+0:03:13.7 --> 0:03:14.1
+It's great.
+
+0:03:14.3 --> 0:03:15.0
+How was that experience?
+
+0:03:15.0 --> 0:03:15.5
+What did you guys do?
+
+0:03:16.2 --> 0:03:17.0
+For the wedding?
+
+0:03:17.3 --> 0:03:17.5
+Yeah.
+
+0:03:17.6 --> 0:03:18.1
+Oh, my God.
+
+0:03:18.3 --> 0:03:24.0
+It was like a ridiculous Bollywood Indian wedding that I guess I'm on the air now.
+
+0:03:24.0 --> 0:03:29.7
+I'll say it wasn't necessarily what I wanted, but it made everybody in my family really, really happy.
+
+0:03:29.9 --> 0:03:31.5
+So I'm glad it happened.
+
+0:03:31.5 --> 0:03:32.0
+It was awesome.
+
+0:03:34.1 --> 0:03:35.2
+Where did awesome where uh where'd you guys do it?
+
+0:03:35.4 --> 0:03:37.3
+Right outside of Texas at a little resort.
+
+0:03:37.6 --> 0:03:41.1
+It's really hard to move hundreds of Indian people around from location to location.
+
+0:03:42.3 --> 0:03:46.1
+So that was the one ask I made that I did get in this whole process is we got everybody
+
+0:03:46.1 --> 0:03:47.0
+out to one resort.
+
+0:03:47.0 --> 0:03:51.0
+They just had to get to that one place and they could take golf carts around and not
+
+0:03:51.0 --> 0:03:52.3
+really have to coordinate after that point.
+
+0:03:52.9 --> 0:03:54.2
+Yeah, Indian weddings are big events, right?
+
+0:03:54.3 --> 0:03:54.8
+Like three days?
+
+0:03:55.0 --> 0:03:55.8
+Yeah, we love weddings.
+
+0:03:55.9 --> 0:03:56.6
+It's like a huge deal.
+
+0:03:56.8 --> 0:03:58.0
+Like, yeah.
+
+0:03:59.3 --> 0:04:00.6
+Three days of celebration, correct?
+
+0:04:00.6 --> 0:04:05.4
+It was like at least three days celebrating boss. Well, when was the last time we talked?
+
+0:04:05.5 --> 0:04:09.2
+It was like, I was, we recorded that in the dig off. It had to be last summer, right? So over a
+
+0:04:09.2 --> 0:04:14.8
+year ago at this point, we, we talked about space a little bit then only a bit. Yeah. Only a bit.
+
+0:04:15.0 --> 0:04:20.6
+You have since expanded on that topic. Definitely want to jump into that. But, uh, just generally
+
+0:04:20.6 --> 0:04:24.1
+like how things been going at Unchained, like how's your year been? Oh, it's been an incredible
+
+0:04:24.1 --> 0:04:28.7
+year. I mean, compared to the prior year where like prices were just tanking and, uh, where,
+
+0:04:28.7 --> 0:04:33.3
+you know our lending model is getting stressed out the market is like freaking out people are
+
+0:04:33.9 --> 0:04:37.9
+capitulating towards the end of the year this has been a way way better year i mean bitcoin
+
+0:04:37.9 --> 0:04:42.9
+one is up like it's more stable there's so many more interesting companies and i think so much
+
+0:04:42.9 --> 0:04:47.0
+more awareness of the value of stuff that unchained does so multi-sig financial services
+
+0:04:47.0 --> 0:04:54.2
+that's been a great year yeah no it's crazy to see how um like the explosion of again like
+
+0:04:54.2 --> 0:04:59.1
+fundamental companies everything's been going on a lightning the developments of multi-sig the
+
+0:04:59.1 --> 0:05:03.2
+open source contributions you guys are making like slip 39 you guys just announced recently
+
+0:05:04.3 --> 0:05:10.7
+um so where do we want to start let's uh let's start with something i guess let's start with uh
+
+0:05:10.7 --> 0:05:17.4
+the multi-sig stuff like how are you building that product there was um there was uh uh the
+
+0:05:17.4 --> 0:05:21.6
+The CASA team gave a presentation in Riga about the web browser setup.
+
+0:05:21.8 --> 0:05:25.3
+So what's going on with the multisig product?
+
+0:05:25.4 --> 0:05:27.6
+How are you guys approaching it, specifically with the web browser thing?
+
+0:05:27.8 --> 0:05:32.1
+If you use an incognito or private window, you're probably good.
+
+0:05:32.2 --> 0:05:34.7
+But there are things you have to worry about, right?
+
+0:05:34.9 --> 0:05:36.7
+Especially with signature verification.
+
+0:05:37.3 --> 0:05:37.5
+Oh, yeah.
+
+0:05:37.8 --> 0:05:38.2
+Oh, totally.
+
+0:05:39.0 --> 0:05:43.8
+Maybe we can separate and talk about the things you need to worry about when you use hardware wallets, period.
+
+0:05:44.1 --> 0:05:47.1
+And then how multisig makes that harder or easier.
+
+0:05:47.4 --> 0:05:52.7
+and safer or less safe so i think you know i got to give it credit to the to the casa team and to
+
+0:05:52.7 --> 0:05:56.6
+jeremy in particular like it's important to surface issues with security not everybody
+
+0:05:56.6 --> 0:06:02.4
+realizes that browser extensions are just just this horrific playground of of potential exploits
+
+0:06:02.9 --> 0:06:07.6
+um and it's funny like sometimes the the most programmary amongst us are like the least
+
+0:06:07.6 --> 0:06:13.6
+willing to use other people's software right so i think it's easy for me as a programmer to take
+
+0:06:13.6 --> 0:06:17.6
+it for granted that people understand what browser security, but they don't. And so it's
+
+0:06:17.6 --> 0:06:21.6
+important to be reminded of that. I think Jeremy made a really good point that browser
+
+0:06:21.6 --> 0:06:26.3
+extensions can wreak havoc on your expectations of security of some site that you're looking
+
+0:06:26.3 --> 0:06:32.3
+at. So that's the good part. I think the part I didn't appreciate as much is the pretend
+
+0:06:32.3 --> 0:06:38.3
+that somehow Unchained Capital's website is uniquely susceptible to browser extension
+
+0:06:38.3 --> 0:06:42.5
+hacks or something. When I think, ironically, we're probably one of the few websites on
+
+0:06:42.5 --> 0:06:48.1
+the planet that actually gives you tools to get around issues of trust with your web browser
+
+0:06:48.1 --> 0:06:49.2
+and your computing environment.
+
+0:06:49.4 --> 0:06:50.5
+What are those tools like?
+
+0:06:50.8 --> 0:06:52.3
+They're hardware wallets at the end of the day.
+
+0:06:52.4 --> 0:06:56.7
+I think that's what's so compelling to us about using hardware wallets as a rails for
+
+0:06:56.7 --> 0:06:58.2
+our customers to hold their keys.
+
+0:06:58.4 --> 0:07:01.8
+I mean, the people that make hardware wallets, Satoshi Labs, the Ledger Team, Cold Card,
+
+0:07:02.3 --> 0:07:06.4
+they're thinking a lot about the problems with browsers, the security problems with
+
+0:07:06.4 --> 0:07:11.4
+computers in general, and they're trying to, instead of giving you band-aids or really
+
+0:07:11.4 --> 0:07:16.0
+hard to follow rules or white lists and constantly updating threat vectors they're just saying skip
+
+0:07:16.0 --> 0:07:21.4
+the whole thing like move to this dedicated device that's going to protect you in all these stronger
+
+0:07:21.4 --> 0:07:28.5
+ways so yeah no that's why i'm happy to see the the trend of probably being set by companies like
+
+0:07:28.5 --> 0:07:34.6
+cold card where you can where you can check your hold x pub key on the device oh yeah just do it
+
+0:07:34.6 --> 0:07:39.4
+on the device and do you think we are moving towards that being the standard and so that's
+
+0:07:39.4 --> 0:07:44.2
+really the rub here, right? So multi-sig makes using hardware wallets in general, makes storing
+
+0:07:44.2 --> 0:07:50.2
+Bitcoin in general more safe. You have more keys that you have to manage and the logistics can get
+
+0:07:50.2 --> 0:07:53.6
+a bit more complex, but you're fundamentally better protected. You have redundancy, you have
+
+0:07:53.6 --> 0:07:58.6
+the ability to separate keys out geographically. Those are the positives. The negatives are it's
+
+0:07:58.6 --> 0:08:04.6
+inherently more complicated kind of protocol. A kind of unique idea to multi-sig is this concept
+
+0:08:04.6 --> 0:08:11.7
+that the key one key alone is insufficient for you to determine all the addresses and the balances
+
+0:08:11.7 --> 0:08:17.8
+and the general transaction activity of a multi-sig account if you'd like and that's really
+
+0:08:17.8 --> 0:08:22.7
+where the rub especially with browsers kind of comes back the trezor team just to highlight them
+
+0:08:22.7 --> 0:08:26.6
+because they're actually one of the the better examples of a hardware wallet out there these
+
+0:08:26.6 --> 0:08:31.5
+days they do a great job in a single sig environment making it so that you the trezor
+
+0:08:31.5 --> 0:08:39.3
+device owner have a lot of direct ways to confirm things like addresses and public keys and derivation
+
+0:08:39.3 --> 0:08:42.8
+paths and all that right on the Trezor device. You'll see that information on the screen. You
+
+0:08:42.8 --> 0:08:47.7
+can confirm it. You can have a strong guarantee, for example, that when the Trezor website, which
+
+0:08:47.7 --> 0:08:53.4
+is a website and is ultimately subject to the same kinds of browser extensions, hacks, you can have
+
+0:08:53.4 --> 0:08:57.2
+really strong confidence that whatever you're seeing in your browser is the real deal because
+
+0:08:57.2 --> 0:09:02.1
+you're seeing it on your Trezor as well that's a very powerful primitive for users to utilize
+
+0:09:03.0 --> 0:09:06.6
+in verifying the security of some site they're dealing with as well as their own computing
+
+0:09:06.6 --> 0:09:12.2
+environment the challenge when that is that same idea is applied to multi-sig is it's just simply
+
+0:09:12.2 --> 0:09:17.2
+not as easy to make the same kind of confirmations you can't merely plug in one of your keys and
+
+0:09:17.2 --> 0:09:21.9
+then check that the multi-sig address that you're being displayed and on your computer and in a web
+
+0:09:21.9 --> 0:09:25.6
+browser or wherever is actually correct you need some information about the other keys in that
+
+0:09:25.6 --> 0:09:30.9
+quorum. And now Unchained Capital, for example, gives you that information. You're able to download
+
+0:09:30.9 --> 0:09:35.4
+it directly from, you know, the page of your vault or loan. So it's definitely available to you.
+
+0:09:35.5 --> 0:09:40.2
+But getting your hardware wallet to understand that extra information isn't as easy as it should
+
+0:09:40.2 --> 0:09:45.9
+be. And Trezor, just again, to highlight them as a frankly, a good example of this actually fall
+
+0:09:45.9 --> 0:09:51.7
+short on this last point that they don't have, for example, in many of their ways that you talk
+
+0:09:51.7 --> 0:09:55.9
+to the device, they don't have the multi-sig equivalent for show me this address. Now they
+
+0:09:55.9 --> 0:10:00.2
+for sure have it on the device. The Trezor is capable of answering that question very directly,
+
+0:10:00.2 --> 0:10:04.5
+but you have to talk to it outside of the browser. That's our current understanding of what this
+
+0:10:04.5 --> 0:10:08.3
+looks like. Are there deep reasons for that? I'm not sure. We could ask the Satoshi Labs team.
+
+0:10:08.5 --> 0:10:13.4
+In my view, it would be really awesome if they surface some of that multi-sig functionality up
+
+0:10:13.4 --> 0:10:19.0
+a little bit so it could be called from the browser directly, which would really help in
+
+0:10:19.0 --> 0:10:23.5
+security for applications that run in that context. And I'm sure they'll get there. It is
+
+0:10:23.5 --> 0:10:27.7
+ultimately, as you mentioned, a matter of standardization. That with single SIG, there's
+
+0:10:27.7 --> 0:10:32.4
+like a very clear path to like, oh, I have a private key. Here's how I turn it into, you know,
+
+0:10:32.6 --> 0:10:37.6
+a long sequence of addresses for my balances. In multi-SIG, they're just, it's more complicated.
+
+0:10:37.8 --> 0:10:41.8
+There aren't as clear standards, though there are some emerging. So maybe that's part of the reason.
+
+0:10:42.0 --> 0:10:45.1
+And just because I've been singling out Trezor, let me just pause and say,
+
+0:10:45.7 --> 0:10:50.0
+ledger doesn't do any of this ledger is a much poorer platform for multi-sig just in general
+
+0:10:50.0 --> 0:10:53.8
+because they're much further behind something like cold card which is much newer is actually
+
+0:10:53.8 --> 0:10:59.3
+further ahead of trezor in this regard do you think this is because uh some teams prioritize
+
+0:10:59.3 --> 0:11:05.1
+the focus on bitcoin uh other than others or yeah yes absolutely that's one of the major reasons for
+
+0:11:05.1 --> 0:11:10.4
+it uh there is no built-in ethereum multi-sig there's no built-in multi-sig in a lot of coins
+
+0:11:10.4 --> 0:11:16.6
+and if your wallet is focused on supporting all these all these coins it just makes sense from a
+
+0:11:16.6 --> 0:11:21.2
+product roadmap perspective that they're going to focus on concerns which are cross coin as compared
+
+0:11:21.2 --> 0:11:27.0
+to more advanced functionality especially around multi-sig for particular coins so i think that's
+
+0:11:27.0 --> 0:11:30.9
+definitely an advantage that let's say the cold card team has is that they're bitcoin only they
+
+0:11:30.9 --> 0:11:35.7
+get to really push the envelope and support cutting edge bitcoin features not just multi-sig
+
+0:11:35.7 --> 0:11:38.1
+with things like partially signed Bitcoin transactions,
+
+0:11:38.7 --> 0:11:41.6
+QR codes and cameras, so totally air-gapped experiences.
+
+0:11:41.8 --> 0:11:43.5
+These are really valuable innovations
+
+0:11:43.5 --> 0:11:45.0
+in the hardware wallet industry.
+
+0:11:45.6 --> 0:11:47.6
+And I've enjoyed just them showing up
+
+0:11:47.6 --> 0:11:50.3
+as a major third player, if you'd like,
+
+0:11:50.4 --> 0:11:51.5
+at least for Bitcoin owners,
+
+0:11:51.5 --> 0:11:53.8
+because they're putting pressure on Satoshi Labs
+
+0:11:53.8 --> 0:11:55.4
+and other hardware wallet manufacturers
+
+0:11:55.4 --> 0:11:57.1
+to catch up to them in terms of feature set.
+
+0:11:57.3 --> 0:11:58.3
+That's a net good for everybody.
+
+0:11:59.1 --> 0:11:59.5
+No, I agree.
+
+0:11:59.7 --> 0:12:01.8
+And then you see people like Justin Moon taking it
+
+0:12:01.8 --> 0:12:03.6
+and running with it and creating things like Junction,
+
+0:12:03.8 --> 0:12:05.7
+which would be huge for this, right?
+
+0:12:05.7 --> 0:12:24.5
+Yeah. So we just had a huge conversation a couple weeks ago about all this stuff. And it is crazy how intricate it is. Like just the concept of derivation paths and keeping, especially in a multi-sig setup, keeping the derivation path, remembering it, storing how it was created. And so there's so many intricate details.
+
+0:12:24.7 --> 0:12:29.1
+Or avoiding lock-in. So for example, I know a lot of people use Electrum for their multi-sig.
+
+0:12:29.1 --> 0:12:36.5
+What do you mean by this perfectly reasonable choice to use Electrum it's open source it's well tested it's very old and therefore mature
+
+0:12:37.3 --> 0:12:42.9
+But at the same time because it's oftentimes the first platform to implement a given functionality
+
+0:12:42.9 --> 0:12:50.4
+It has often made its own kind of idiosyncratic and retrospect decisions things like wallet words having their own unique
+
+0:12:50.4 --> 0:12:53.9
+Electrum way of doing it for a little while is an example of that
+
+0:12:53.9 --> 0:12:58.9
+But multi-sig as well the derivation paths to go back to it that Electrum uses
+
+0:12:59.7 --> 0:13:02.4
+are a little bit, I think, off the emerging standard.
+
+0:13:02.7 --> 0:13:06.8
+And so you can quite happily use Electrum to build multi-sig
+
+0:13:06.8 --> 0:13:08.8
+with Trezors and Ledgers and all sorts of stuff.
+
+0:13:09.0 --> 0:13:13.9
+But you may be required, essentially, to use Electrum forevermore
+
+0:13:13.9 --> 0:13:15.9
+if you want to continue to work inside that quorum.
+
+0:13:16.1 --> 0:13:17.5
+If you want to get out of Electrum somehow,
+
+0:13:17.5 --> 0:13:21.7
+you might need to sweep your funds to a more standardized multi-sig kind of setup.
+
+0:13:21.9 --> 0:13:25.3
+Or you just got to be a programmer and know how to get into your keys manually and such.
+
+0:13:25.3 --> 0:13:31.9
+Is this a product of BIP39 and their decision to go, the way they do their seed freeze?
+
+0:13:32.5 --> 0:13:37.2
+I honestly just think it's another reflection of Electrum moves very quickly.
+
+0:13:37.4 --> 0:13:40.8
+Just as another example, it's one of the first major wallets to actually include Lightning support.
+
+0:13:41.0 --> 0:13:42.5
+Yeah, the first OG wallet.
+
+0:13:42.6 --> 0:13:45.5
+Yeah, so much about Lightning is going to change in the coming years,
+
+0:13:45.5 --> 0:13:49.6
+but Electrum's going to support it for now, and I suspect that will mean, you know, unless, you know,
+
+0:13:49.7 --> 0:13:54.3
+unless Bez and the rest of the developers there really focus on standardization
+
+0:13:54.3 --> 0:13:55.7
+in a way that they really haven't before.
+
+0:13:55.7 --> 0:13:57.7
+They've really been focused on supporting their users
+
+0:13:57.7 --> 0:13:59.1
+and giving them a good experience,
+
+0:13:59.1 --> 0:14:01.3
+which is also really important.
+
+0:14:03.1 --> 0:14:05.0
+Arguably, what's the point of supporting
+
+0:14:05.0 --> 0:14:09.0
+an emerging standard in a couple-year-old technology
+
+0:14:09.0 --> 0:14:11.2
+when it might also change a few years from now?
+
+0:14:11.6 --> 0:14:14.1
+Yeah, and maybe there'll be many standards.
+
+0:14:14.3 --> 0:14:14.6
+Yeah, correct.
+
+0:14:15.4 --> 0:14:16.9
+Let's come up with our own standard
+
+0:14:16.9 --> 0:14:18.4
+to standardize the standards.
+
+0:14:20.4 --> 0:14:21.8
+We're already getting cosmic here.
+
+0:14:21.9 --> 0:14:23.9
+Multiverse of standards, if you will.
+
+0:14:24.5 --> 0:14:31.7
+no it's um that's one thing like again we're like almost 11 years in now like this it's still
+
+0:14:32.3 --> 0:14:41.9
+uh so raw right now so um and everything's slowly building up and that's why i think uh
+
+0:14:41.9 --> 0:14:45.4
+you see in the hardware space a lot like people attacking people and stuff like that i'm like
+
+0:14:45.4 --> 0:14:49.9
+all right like let's give it time for everything to flesh out and and to figure out the best
+
+0:14:49.9 --> 0:14:55.2
+practices because honestly like we don't we don't know uh the best practices yet oh yeah i mean i
+
+0:14:55.2 --> 0:14:59.2
+think it's in some cases we can know them in other cases we're writing them and figuring them out as
+
+0:14:59.2 --> 0:15:03.4
+we kind of go along i totally agree with you the attacks are a little bit i think unnecessary i
+
+0:15:03.4 --> 0:15:06.0
+think merely pushing out good features is
+
+0:15:06.3 --> 0:15:12.1
+uh disruptive enough right now that like people and companies who are pushing the envelope in
+
+0:15:12.1 --> 0:15:18.3
+terms of privacy functionality utility these are all um this is the best way to shake up the
+
+0:15:18.3 --> 0:15:22.6
+competition in my view put out some good code that that does something new and interesting and
+
+0:15:22.6 --> 0:15:27.9
+valuable well let's talk about the new code you got just released in slip zero zero three nine
+
+0:15:27.9 --> 0:15:34.9
+so it's uh you did this in conjunction with satoshi's labs um creators of treasure and it's
+
+0:15:34.9 --> 0:15:43.6
+basically a special Shamir secret share encryption that you can use for a single SIG, but more
+
+0:15:43.6 --> 0:15:47.6
+ideally for a multi-SIG, correct? Yeah. I mean, there's a little bit of history there too. I
+
+0:15:47.6 --> 0:15:53.4
+think Shamir sharding, basically it's an algorithm that prior to Bitcoin, prior to a lot of the stuff
+
+0:15:53.4 --> 0:15:58.1
+that's in our universe has existed. It's existed for decades now. And it's just a way to take
+
+0:15:58.1 --> 0:16:04.2
+something arbitrary, like, you know, song lyrics, if you want it, just arbitrary data and split it
+
+0:16:04.2 --> 0:16:09.5
+up amongst multiple parties in a way that you get this nice M of N functionality where
+
+0:16:09.5 --> 0:16:13.7
+if there's N shards, you're going to need M of those shards co-located in one place
+
+0:16:13.7 --> 0:16:16.6
+in order to be able to decrypt and access the original information.
+
+0:16:16.8 --> 0:16:21.7
+The remarkable thing about Shamir sharding as compared to other ways of splitting something
+
+0:16:21.7 --> 0:16:27.0
+up, especially digitally, is that if you have less than M of those shards, so if you have
+
+0:16:27.0 --> 0:16:31.1
+one shard or two shards, and let's say that's less than M, it's not enough to unlock the
+
+0:16:31.1 --> 0:16:36.1
+The root secret you actually have zero information about what the original data was
+
+0:16:36.1 --> 0:16:40.7
+It's not like you incrementally increase your knowledge of that data with each shard
+
+0:16:40.7 --> 0:16:46.8
+You're able to exfiltrate or steal or acquire. It's you need all of them. That's a very powerful feature. It's binary. Yeah, exactly
+
+0:16:47.8 --> 0:16:50.9
+So that's that's Shamir sharding has been around for a long while
+
+0:16:51.8 --> 0:16:58.5
+It's one of those algorithms. I think that occupies this interesting middle ground between being it's it's it's so easy to
+
+0:16:59.7 --> 0:17:03.5
+if you're if you know a little bit about mathematics and cryptography and computers
+
+0:17:03.5 --> 0:17:07.5
+it's fairly easy to understand how the algorithm works and so you think I could just write this
+
+0:17:07.5 --> 0:17:13.8
+myself but at the same time it's there's lots of ways to do it poorly and there's a long history
+
+0:17:13.8 --> 0:17:20.3
+of fuck-ups in people Shamir algorithms there's some famous cases even in the crypto industry
+
+0:17:20.3 --> 0:17:24.1
+recently I I'm not gonna I'm not gonna name the wallet because I think I don't remember the
+
+0:17:24.1 --> 0:17:28.2
+details but there's been already examples of walls that have implemented Shamir on their own
+
+0:17:28.2 --> 0:17:32.7
+and just screwed it up somehow and what they thought were all these nice protections were
+
+0:17:32.7 --> 0:17:35.9
+actually illusory if you had one of the shares you may have had all the secrets
+
+0:17:37.0 --> 0:17:41.8
+and so it just goes to show that like as old as this algorithm is there hasn't emerged really
+
+0:17:41.8 --> 0:17:46.7
+a nice standard like a standard library in python or c that everybody uses i mean there are some
+
+0:17:46.7 --> 0:17:52.8
+but they're they're not it's not like for example um making an https connection to a website no
+
+0:17:52.8 --> 0:17:57.3
+programmer will write that code they will use the library and it will work and have the same bugs
+
+0:17:57.3 --> 0:17:58.1
+as everybody else.
+
+0:17:59.0 --> 0:18:00.8
+So I think what Slip39 represents
+
+0:18:01.4 --> 0:18:02.5
+is a few things,
+
+0:18:02.6 --> 0:18:03.5
+but first and foremost,
+
+0:18:03.7 --> 0:18:05.2
+it's a standard for this stuff.
+
+0:18:05.7 --> 0:18:06.9
+So the Satoshi Labs team
+
+0:18:06.9 --> 0:18:07.8
+did a great job
+
+0:18:09.1 --> 0:18:11.3
+setting up or creating
+
+0:18:11.3 --> 0:18:12.5
+some original momentum around this.
+
+0:18:12.6 --> 0:18:13.4
+I'd also like to just add
+
+0:18:13.4 --> 0:18:15.1
+it's not just the Satoshi Labs team.
+
+0:18:15.2 --> 0:18:16.2
+There's a lot of other folks
+
+0:18:16.2 --> 0:18:17.5
+from Blockchain Commons
+
+0:18:17.5 --> 0:18:18.2
+and other places,
+
+0:18:18.3 --> 0:18:19.7
+Christopher Allen, Mark Friedenbach,
+
+0:18:19.9 --> 0:18:20.7
+and several other names
+
+0:18:20.7 --> 0:18:22.1
+that have really contributed to this.
+
+0:18:23.3 --> 0:18:24.7
+So it's very much like a,
+
+0:18:24.7 --> 0:18:26.5
+it's very much a group of people
+
+0:18:26.5 --> 0:18:32.0
+working on the standardization so one it's a standard two it's an implementation there's a
+
+0:18:32.0 --> 0:18:37.4
+python component that satoshi labs wrote and there's a c component that a few other folks as
+
+0:18:37.4 --> 0:18:41.6
+well as some unchained capital engineers contributed and it's important to have both
+
+0:18:41.6 --> 0:18:46.1
+python is really nice for developers to work with but imagine you're going to put this on like a
+
+0:18:46.1 --> 0:18:52.1
+really hardcore security device like a hardware wallet you want it to be in c you want it to
+
+0:18:52.1 --> 0:18:56.8
+be resistant to things like timing attacks and you want to you know there's
+
+0:18:56.8 --> 0:18:58.7
+just the kind of things you want to do in a lower level language so it's
+
+0:18:58.7 --> 0:19:03.0
+important to have multiple implementations in code that target the
+
+0:19:03.0 --> 0:19:06.8
+same sort of theoretical algorithm and it's also important to have that stuff
+
+0:19:06.8 --> 0:19:11.3
+be reviewed by real cryptographers and computer engineers and security experts
+
+0:19:11.3 --> 0:19:14.7
+so that's kind of what one of the big things that's the Satoshi Labs and
+
+0:19:14.7 --> 0:19:19.0
+Unchained and Blockchain Commons and a few other teams HTC as well have all
+
+0:19:19.0 --> 0:19:23.3
+been kind of collaborating to push out to the standard and some implementations for it. The
+
+0:19:23.3 --> 0:19:29.8
+reason it's even more interesting, though, is that Slip39 represents, I think, a new generation of
+
+0:19:29.8 --> 0:19:34.9
+Shamir sharding technology. In the original algorithm, I described it as, you know, M of N
+
+0:19:34.9 --> 0:19:40.2
+shards. The important thing to realize is each of those shards are fundamentally the same in terms of
+
+0:19:40.2 --> 0:19:45.2
+the weight of information that they contain. It doesn't matter which of the M shards you put
+
+0:19:45.2 --> 0:19:50.4
+together and if you have one of the shards you have exactly one emph if you'd like of the ability
+
+0:19:50.4 --> 0:19:55.8
+to decrypt this information so they're fungible uh yes they're they're fungible and they're also
+
+0:19:55.8 --> 0:20:00.6
+equal right um now that seems like that's a very simple scenario that makes sense but it turns out
+
+0:20:00.6 --> 0:20:05.5
+in a lot of situations you don't want equality you want the ability to weight shards with different
+
+0:20:05.5 --> 0:20:10.5
+amounts of information ultimately influence and the reason for that is because it's very rare
+
+0:20:10.5 --> 0:20:14.1
+i mean think about where why are shards really useful they're useful in a couple different
+
+0:20:14.1 --> 0:20:18.1
+in context. One, for individuals to be able to take their key or their secret and split it up
+
+0:20:18.1 --> 0:20:22.8
+in different places. But in context like Bitcoin, you have multi-sig. I think multi-sig, like
+
+0:20:22.8 --> 0:20:28.1
+multiple keys, is fundamentally superior to sharding up one key for the simple reason that
+
+0:20:28.1 --> 0:20:32.8
+when you shard one key, you have to bring all your M shards in one location geographically
+
+0:20:32.8 --> 0:20:37.1
+and concurrently at the exact same time and place. That's an opportunity now where your key is
+
+0:20:37.8 --> 0:20:42.2
+reconstituted in one location. An attacker who knows that you're about to do that can wait for
+
+0:20:42.2 --> 0:20:47.3
+you and can attack you at that moment with multi-sig your m keys are fundamentally parallel
+
+0:20:47.3 --> 0:20:53.4
+and separate you can create m parallel signatures you know at the same time at different times and
+
+0:20:53.4 --> 0:20:58.2
+then you can recombine the signatures later you're never forced to be in a position where
+
+0:20:58.2 --> 0:21:02.6
+you're out there in one location with all the relevant key data unencrypted and ready to be
+
+0:21:02.6 --> 0:21:09.1
+taken right so in general multi-sig is better especially for individuals but consider a
+
+0:21:09.1 --> 0:21:14.5
+situation like Unchained Capital, where we are holding one key in a multi-sig quorum, and we
+
+0:21:14.5 --> 0:21:19.0
+really need to protect that one key. We can't really split it up into its own multiple keys.
+
+0:21:19.2 --> 0:21:24.6
+That technology isn't really available, and Bitcoin doesn't have some features that we'd like,
+
+0:21:24.6 --> 0:21:29.6
+like Mast and Schnorr and Tapper, which I can get into in a minute. But it winds up being that we
+
+0:21:29.6 --> 0:21:34.3
+need, as an organization, to protect that one key. And coming back to the idea of shares in Shamir
+
+0:21:34.3 --> 0:21:38.7
+being fundamentally equal and fungible, that's a weird tension for an organization, because
+
+0:21:38.7 --> 0:21:43.8
+fundamentally organizations trust individuals more or less. There are more trusted executives,
+
+0:21:44.0 --> 0:21:49.7
+less trusted middle managers, and even less trusted junior employees. And if you imagine
+
+0:21:49.7 --> 0:21:54.6
+a company like ours trying to set up, let's say, a signing schedule where we have an on-call
+
+0:21:54.6 --> 0:21:59.0
+rotation of trusted employees and people associated with the company that are responsible
+
+0:21:59.0 --> 0:22:05.0
+for our daily signing activity, we would like the ability to create high and low or medium
+
+0:22:05.0 --> 0:22:11.2
+security groups. And that is really the cool thing that Slip39 delivers. It takes the traditional
+
+0:22:11.2 --> 0:22:18.7
+Shamir sharding algorithm and makes it hierarchical. So I can create groups of M of Ns, and I can
+
+0:22:18.7 --> 0:22:22.9
+define how many groups need to be unlocked at the same time, and each group can have a different
+
+0:22:22.9 --> 0:22:27.1
+configuration of M and N. So this is really interesting. I can have, just as an example,
+
+0:22:27.2 --> 0:22:34.2
+this is not how we do it, but I could have the C-levels be in their own group, and I could have
+
+0:22:34.2 --> 0:22:40.6
+both groups sign but i might arrange it so that only one of the you know c levels is required but
+
+0:22:40.6 --> 0:22:44.7
+three of the middle managers is required and you can kind of fungibly change it around the point
+
+0:22:44.7 --> 0:22:51.8
+is i'm able to encode that i trust c levels more than i trust middle managers and so how does this
+
+0:22:51.8 --> 0:22:57.7
+work out logistically like in in meat space does every person within this quorum have a hardware
+
+0:22:57.7 --> 0:23:03.5
+device do they have something like a yubi key so i think that that starts to be uh you know where
+
+0:23:03.5 --> 0:23:08.3
+you take the Slip39 as an abstract algorithm, and you start to implement it in real devices.
+
+0:23:08.6 --> 0:23:11.9
+And that is really going to be a function of who you're trying to solve this problem for.
+
+0:23:12.4 --> 0:23:17.7
+So Trezor, for example, the new Trezor Model T supports Slip39 natively, which is super cool.
+
+0:23:18.6 --> 0:23:23.0
+But Trezors are really designed, I think, for individuals to use. And so as much as there's
+
+0:23:23.0 --> 0:23:27.9
+this hierarchy and this complexity, you can really think of it as it's just basically vanilla
+
+0:23:27.9 --> 0:23:31.7
+Shamir sharding on the Trezor designed for individuals. This is really cool because it
+
+0:23:31.7 --> 0:23:35.8
+solves the problem of if you were using a Trezor previously, you've got your Trezor,
+
+0:23:35.9 --> 0:23:39.7
+the key is in there, it's protected with a pin, maybe a passphrase, but what about the wallet
+
+0:23:39.7 --> 0:23:44.6
+words? There's 24 unencrypted English words that if someone were to recover them, they've got your
+
+0:23:44.6 --> 0:23:49.6
+key, they don't need your Trezor. How do you protect those? In the past, Unchained has advocated
+
+0:23:49.6 --> 0:23:54.4
+for our customers, take simple precautions, maybe cut them in half. The Trezor comes with a nice
+
+0:23:54.4 --> 0:23:58.3
+little foldable thing with two halves, cut them in half, take one half, put it in one location,
+
+0:23:58.3 --> 0:24:03.3
+take another half, put it in a different location. That's a really simple, if you want, way to
+
+0:24:03.3 --> 0:24:09.1
+achieve Shamir sharding, right? Two of two, if you'd like. But it's not a very defensible solution
+
+0:24:09.1 --> 0:24:13.2
+because partly if someone gets one half, they now know half your wallet words. And with half of your
+
+0:24:13.2 --> 0:24:18.4
+wallet words, they can probably crack the other half. Exactly, right? And you can always make
+
+0:24:18.4 --> 0:24:22.8
+them more. You can split it into four parts. But it's an imperfect solution. A much better solution
+
+0:24:22.8 --> 0:24:27.2
+is to just have Shamir sharding. That wasn't really technically feasible in a Trezor before
+
+0:24:27.2 --> 0:24:30.3
+because the whole point of a Trezor is your key material is never on a computer.
+
+0:24:30.6 --> 0:24:32.4
+If you were able to put your key material on a computer,
+
+0:24:32.5 --> 0:24:36.1
+yeah, you could run a standard Sumir sharding thing on it,
+
+0:24:36.2 --> 0:24:37.8
+and then now you have your shards and you could save those,
+
+0:24:37.9 --> 0:24:40.6
+but you've now imported your keys into a general purpose computer
+
+0:24:40.6 --> 0:24:42.0
+in order to run that algorithm.
+
+0:24:42.4 --> 0:24:44.6
+So what's cool about Slip39 running on the Model T
+
+0:24:44.6 --> 0:24:46.3
+is you don't need to do that step.
+
+0:24:46.3 --> 0:24:48.5
+You can just have the Model T do all that work.
+
+0:24:48.5 --> 0:24:50.7
+So you can take your key and split it up into all your shares.
+
+0:24:50.8 --> 0:24:53.1
+Each share, by the way, looks like a set of wallet words.
+
+0:24:53.1 --> 0:24:54.2
+It's just English words.
+
+0:24:54.9 --> 0:24:56.8
+So it's a familiar form factor.
+
+0:24:57.2 --> 0:25:01.3
+and then you just go protect you go put those three of five shards or those 10 of 20 whatever
+
+0:25:01.3 --> 0:25:06.3
+you'd like in various places and you now get all the benefits of shimir sharding which is which is
+
+0:25:06.3 --> 0:25:11.1
+super nice even better when you want to recover your treasure let's let's say you you you can now
+
+0:25:11.1 --> 0:25:16.9
+travel uh to shard location after shard location and incrementally recover one shard two shards
+
+0:25:16.9 --> 0:25:20.5
+three shards once you have enough shards your treasure kind of turns on and now you've got
+
+0:25:20.5 --> 0:25:24.7
+the key and it's working as normal it's a really cool ability but that's really for individuals
+
+0:25:24.7 --> 0:25:30.1
+right for a group setting the Trezor is still an awkward form factor because
+
+0:25:30.1 --> 0:25:33.3
+it's a device it's literally held in the hand of one person it's got a couple
+
+0:25:33.3 --> 0:25:36.2
+buttons there it's not designed for groups of people to use simultaneously
+
+0:25:36.9 --> 0:25:40.8
+that's part of where Unchained's contribution in Hermit kind of shows up
+
+0:25:40.8 --> 0:25:46.3
+so Hermit is our implementation of an offline command line only wallet
+
+0:25:46.3 --> 0:25:50.8
+designed for high security organizations like ours that also leverages slip 39
+
+0:25:50.8 --> 0:25:54.5
+so the core sharding stuff is the same as you're gonna see in a Trezor Model T
+
+0:25:54.5 --> 0:25:58.4
+which is really exciting because it means they're interoperable, but the difference is that Hermit
+
+0:25:58.4 --> 0:26:04.3
+is a, frankly, difficult-to-use esoteric piece of software designed for organizations like mine,
+
+0:26:04.4 --> 0:26:10.2
+where we are forced to protect a single key, and we are an organization that has to do it and deal
+
+0:26:10.2 --> 0:26:14.8
+with things like employee turnover, signing schedules, etc., etc. So what's cool about
+
+0:26:14.8 --> 0:26:22.8
+Hermit is, unlike a Trezor, the shards that are co-located on a Hermit machine, think of it as
+
+0:26:22.8 --> 0:26:27.4
+as a laptop that you've done some surgery to. You've removed Wi-Fi cards. You've removed Bluetooth.
+
+0:26:27.8 --> 0:26:32.9
+You've essentially created, if you want, your own home-rolled HSM, high-security module here, right?
+
+0:26:33.1 --> 0:26:36.8
+That it's a machine in which you know all the parts. You know where everything is. There's no
+
+0:26:36.8 --> 0:26:42.2
+way in or out other than, let's say, a camera and a screen. That's how Hermit works. It uses QR codes.
+
+0:26:42.5 --> 0:26:46.7
+So you've kind of got this custom computing environment, and then what Hermit does is it
+
+0:26:47.3 --> 0:26:51.3
+understands that multiple people are probably going to be using this concurrently. So you can
+
+0:26:51.3 --> 0:26:56.8
+set up a quorum of let's say three signers, five signers, whatever you'd like, are required at all
+
+0:26:56.8 --> 0:27:02.3
+times to show up concurrently, unlock the Hermit installation. It's got a bunch of really cool
+
+0:27:02.3 --> 0:27:07.0
+features like dead man switches and like all this interesting stuff. But it's fundamentally just a
+
+0:27:07.0 --> 0:27:11.6
+different form factor designed for groups of people to be signing concurrently, which is just
+
+0:27:11.6 --> 0:27:17.4
+fundamentally different than an individual using a hardware wallet. Wow, that's crazy how intricate
+
+0:27:17.4 --> 0:27:21.2
+these things are going to get. So I also want to describe something really cool that we've been
+
+0:27:21.2 --> 0:27:24.7
+working and playing with uh maybe some go ahead before you get into that i'm
+
+0:27:24.7 --> 0:27:28.1
+going to fix your mic because it's like sinking on you oh my god was that just me
+
+0:27:36.7 --> 0:27:37.4
+all right
+
+0:27:48.2 --> 0:27:53.8
+all right mic fix is that better yeah that very cool um this is just a cool little idea that we've
+
+0:27:53.8 --> 0:27:57.7
+been playing with at the office i only bring it up just because i'm hoping some some listeners
+
+0:27:57.7 --> 0:28:02.6
+here will will want to work on something like this but so the way hermit communicates with
+
+0:28:02.6 --> 0:28:09.5
+the external world is it needs, it uses QR codes. So you have to pass in all the information about
+
+0:28:09.5 --> 0:28:15.8
+the transaction you'd like to sign, what the UTXOs were, the balances, the amounts, and then Hermit
+
+0:28:15.8 --> 0:28:22.4
+has the keys and it'll sign for you. This is a pattern that's emerging of taking signing technology
+
+0:28:22.4 --> 0:28:26.5
+and splitting it up into various parts. So you might have like a transaction planner, that's the
+
+0:28:26.5 --> 0:28:31.7
+thing that's online and it's capable of talking to the internet, talking to human beings via mobile
+
+0:28:31.7 --> 0:28:35.9
+device or whatever it's the thing that's connected and then you might have consensus that might be
+
+0:28:35.9 --> 0:28:40.0
+your bitcoin node maybe you use a block explorer whatever that's the thing that understands the
+
+0:28:40.0 --> 0:28:45.0
+state of bitcoin and then you have something which manages keys now something like electrum does all
+
+0:28:45.0 --> 0:28:50.3
+of that in one place like electrum has consensus code to like run electrum server and figure out
+
+0:28:50.3 --> 0:28:53.9
+what the state of the blockchain is it obviously writes transactions and it can actually even
+
+0:28:53.9 --> 0:28:57.6
+manage a key for you in software if you'd like now that makes sense because electrum has been
+
+0:28:57.6 --> 0:29:01.5
+around for a long time let's just bundle everything together but i think the second generation of
+
+0:29:01.5 --> 0:29:08.1
+technology here is about unbundling. So dedicated consensus solutions like in the Ethereum world,
+
+0:29:08.2 --> 0:29:13.2
+things like Infura, in the Bitcoin world, the Chortle. In the Bitcoin world, that's just running
+
+0:29:13.2 --> 0:29:17.7
+a node, right? Can we even call it Infura anymore? Consensus bottom. You're right. It's probably a new
+
+0:29:17.7 --> 0:29:23.4
+thing. I don't know. I don't use Infura. And then Hermit really represents, it doesn't know
+
+0:29:23.4 --> 0:29:27.4
+consensus because it's not connected to a node because it can't be. It's offline and it can't
+
+0:29:27.4 --> 0:29:30.6
+really plan transactions because it's just a command line. Well, it's really just about
+
+0:29:30.6 --> 0:29:33.9
+protecting the keys and i'll talk about caravan which is another project that we're coming out
+
+0:29:33.9 --> 0:29:38.9
+with soon that's more of a transaction planner but coming back to hermit um the reason we chose
+
+0:29:38.9 --> 0:29:43.8
+that name is because it feels like this really you know cut off from society you know thing it
+
+0:29:43.8 --> 0:29:48.3
+lives in a really secure physical location um there's sort of a challenge process you have to
+
+0:29:48.3 --> 0:29:51.8
+get through inputting passwords and all this to unlock it so there's this like challenge and then
+
+0:29:51.8 --> 0:29:55.6
+the hermit will like converse with you right so how do you talk to it you talk to it with qr codes
+
+0:29:56.1 --> 0:30:00.8
+But one of the cool things we've been working on is this idea that we kind of
+
+0:30:00.8 --> 0:30:02.3
+want to set up a
+
+0:30:02.5 --> 0:30:08.2
+Diffie-Hellman key exchange to set up a HTTPS connection, if you'd like, a secure channel
+
+0:30:08.2 --> 0:30:13.1
+between, let's say, your phone or some computing device you've brought into the secure location
+
+0:30:13.1 --> 0:30:17.9
+and the Hermit machine. So today, you bring in paper or you bring in a computing device that
+
+0:30:17.9 --> 0:30:22.6
+can display a QR code. Hermit reads that via its camera. It'll sign. It'll display you a QR code.
+
+0:30:22.7 --> 0:30:25.6
+You capture that. Now you have a signed transaction, which you can go and broadcast later.
+
+0:30:26.2 --> 0:30:31.3
+The thing we're working on now is, instead of using QR codes, the problem being that QR codes
+
+0:30:31.3 --> 0:30:32.2
+There are packets of data.
+
+0:30:32.3 --> 0:30:33.3
+They're limited in size.
+
+0:30:33.5 --> 0:30:37.5
+You can only fit so much UTXOs, if you'd like, into a single QR code.
+
+0:30:38.1 --> 0:30:43.2
+We want to turn it into an audio signal, so like old-school, 90s modems.
+
+0:30:43.5 --> 0:30:44.2
+You know what I mean?
+
+0:30:45.4 --> 0:30:46.3
+Exactly, exactly.
+
+0:30:46.6 --> 0:30:49.9
+And literally do Diffie-Hellman key exchange.
+
+0:30:50.1 --> 0:30:53.5
+So even if people are overhearing the noises that are being made by Hermit
+
+0:30:53.5 --> 0:30:57.1
+and the other device you've brought in because of basically the same mechanism
+
+0:30:57.1 --> 0:30:57.9
+that sets up...
+
+0:30:57.9 --> 0:30:59.7
+They can only be decrypted at the end spot or something?
+
+0:30:59.7 --> 0:31:02.1
+You need a secret that lives on each machine.
+
+0:31:02.2 --> 0:31:05.7
+So the idea would be you'd roll onto the Hermit installation, unlock it, boot it up,
+
+0:31:06.0 --> 0:31:07.3
+you get your machine, and you say, go.
+
+0:31:07.5 --> 0:31:10.5
+And they would connect to each other, and they'd do this Diffie-Hellman key exchange,
+
+0:31:10.7 --> 0:31:12.3
+like squeaking and squawking, if you'd like.
+
+0:31:12.4 --> 0:31:16.2
+Taking it to the audio realm is something I have never even thought of.
+
+0:31:16.7 --> 0:31:19.3
+Well, it's because audio is fundamentally streaming, right?
+
+0:31:19.4 --> 0:31:22.6
+So instead of having to build some kind of animated QR code craziness,
+
+0:31:22.6 --> 0:31:24.6
+we just get to stream all the bytes we'd like.
+
+0:31:24.7 --> 0:31:27.5
+As many UTXOs need to be transmitted, can be transmitted.
+
+0:31:27.5 --> 0:31:31.5
+as many signatures need to be signature sign can be transmitted back it's all over this encrypted
+
+0:31:31.5 --> 0:31:35.8
+channel so even if you mic and like record everything that happens you won't unless you
+
+0:31:35.8 --> 0:31:40.7
+literally have the same devices be able to decrypt any of it i thought radio waves was uh was the
+
+0:31:40.7 --> 0:31:45.2
+peak of of the waves yeah the best part about this though is we started looking like who has
+
+0:31:45.2 --> 0:31:50.1
+written code like this before and it turns out there's this entire community of like cb radio
+
+0:31:50.1 --> 0:31:56.5
+programmers who are basically um using headphone jacks and stuff to transmit radio signals and
+
+0:31:56.5 --> 0:32:01.0
+they've written all these great libraries to like get you off the ground in this audio signal
+
+0:32:01.0 --> 0:32:05.4
+processing space which is really cool i think beauty on used to be into this type of shit
+
+0:32:05.4 --> 0:32:10.4
+actually that wouldn't surprise me and this is a this is a good scheme and i love the old school
+
+0:32:10.4 --> 0:32:15.7
+just like squawk and squeak like yeah you know picture of it that uh i never knew that was even
+
+0:32:15.7 --> 0:32:21.4
+possible let alone being worked on that would be crazy like so anybody could hear these sounds but
+
+0:32:21.4 --> 0:32:25.3
+not receive the message unless they had the secret on their head right which is a little bit distinct
+
+0:32:25.3 --> 0:32:29.3
+than the QR codes. The QR codes are in plain text and so you have to flash them and they'll be read
+
+0:32:29.3 --> 0:32:32.7
+and there's nothing secret in them. They just contain transaction requests and then signatures
+
+0:32:32.7 --> 0:32:38.4
+which will wind up on the blockchain. But nonetheless they can be exfiltrated and worse
+
+0:32:38.4 --> 0:32:44.2
+they're packets of data so they have a limited size. Yeah and so is this similar to what this is
+
+0:32:44.2 --> 0:32:49.2
+like exactly what Justin did with the BitBoy right? That was pure QR codes. It's really it's
+
+0:32:49.2 --> 0:32:53.1
+really similar. Justin who lives in Austin we hang out quite a bit. He and Unchain have clearly
+
+0:32:53.1 --> 0:32:56.7
+been working on a lot of parallel projects so we're trying to sort out ways that we can work
+
+0:32:56.7 --> 0:33:01.0
+together a little bit and maybe duplicate a little bit less effort but you know justin has been
+
+0:33:01.0 --> 0:33:05.0
+awesome um in terms of thinking about all the same things we're thinking about like offline air
+
+0:33:05.0 --> 0:33:11.8
+gap hardware wallets slip 39 um uh working directly in multi-sig with hardware wallets and
+
+0:33:11.8 --> 0:33:17.5
+bitcoin d these are all really valuable like like interest interstitial areas to like write new code
+
+0:33:20.1 --> 0:33:20.7
+What do we got?
+
+0:33:21.0 --> 0:33:22.7
+We got some bad disturbances.
+
+0:33:23.9 --> 0:33:25.6
+Is your phone ringing in your pocket question?
+
+0:33:25.9 --> 0:33:26.0
+No.
+
+0:33:26.5 --> 0:33:27.4
+It is over here, though.
+
+0:33:27.5 --> 0:33:28.4
+I can move it over there.
+
+0:33:28.4 --> 0:33:29.1
+That's what it was, yeah.
+
+0:33:29.2 --> 0:33:29.9
+Put it in airplane mode.
+
+0:33:32.5 --> 0:33:33.9
+Sorry for that disturbance, Freaks.
+
+0:33:35.1 --> 0:33:35.9
+Minute 31.
+
+0:33:36.7 --> 0:33:37.1
+30.
+
+0:33:37.3 --> 0:33:38.4
+We'll see if I remember that.
+
+0:33:40.1 --> 0:33:40.5
+Nice.
+
+0:33:40.6 --> 0:33:41.2
+31.30.
+
+0:33:41.3 --> 0:33:41.8
+That's not hard.
+
+0:33:41.9 --> 0:33:42.7
+31.30.
+
+0:33:42.9 --> 0:33:47.3
+Start the countdown from 31, Marty, and you'll find the disturbance in the force.
+
+0:33:47.5 --> 0:33:54.6
+um but transitioning uh talking about justin moon and austin like how's the austin bitcoin scene
+
+0:33:54.6 --> 0:33:58.8
+been it seems like the meetups have been incredible it's amazing i i feel like austin
+
+0:33:58.8 --> 0:34:05.1
+has benefited greatly from it's i don't know think about it like why would what kind of person is into
+
+0:34:05.1 --> 0:34:10.8
+bitcoin right what else are they into they're into technology freedom guns libertarian politics
+
+0:34:10.8 --> 0:34:17.4
+barbecue uh i'm generalizing and stereotyping here there's a lot of non-conformist bitcoiners
+
+0:34:17.4 --> 0:34:22.3
+which I love, but put those shout out to our Bitcoin vegans, uh, Matt Corralo. I know there
+
+0:34:22.3 --> 0:34:26.0
+are a few others out there. Shaneli, I think some on my team, some of the best, some of the best
+
+0:34:26.0 --> 0:34:30.8
+folks in the space are actually vegans, which is, which is, uh, great. But, uh, if you put all
+
+0:34:30.8 --> 0:34:34.3
+together, those stereotypes together, I feel like Austin really has it, man. Like we're in the middle
+
+0:34:34.3 --> 0:34:38.4
+of Texas. We've always had a don't tread on me kind of spirit, but yet at the same time, Austin,
+
+0:34:38.5 --> 0:34:42.8
+and I think in distinction to the rest of Texas has been oftentimes really progressive in terms
+
+0:34:42.8 --> 0:34:48.7
+of politics technology transformative changes it's just a really good breeding grounds I think
+
+0:34:48.7 --> 0:34:53.9
+for the kinds of ideas that lead you to become a Bitcoiner so we've always had that and I think
+
+0:34:53.9 --> 0:34:59.4
+piling on top of that is people fleeing California people leaving more expensive cities to find like
+
+0:34:59.4 --> 0:35:06.0
+better weather more chill people a flip-flop and t-shirt kind of lifestyle so all of that just put
+
+0:35:06.0 --> 0:35:10.4
+together man it's a great place for Bitcoiners and more and more are coming there I think every
+
+0:35:10.4 --> 0:35:16.9
+month and you guys some some great mind share down there like when uh i mean it's not austin but we
+
+0:35:16.9 --> 0:35:20.8
+met in dallas uh earlier this summer in that event you guys threw was filled with some
+
+0:35:20.8 --> 0:35:28.3
+happiness brian bishop was there um and you guys have andrew polstra uh in the city as well oh yeah
+
+0:35:28.3 --> 0:35:33.9
+we've got jimmy we've got tour de mister lives down there um the unchained office i think is
+
+0:35:33.9 --> 0:35:39.0
+one of the more bitcoin like oriented companies in austin uh it's definitely turned into like
+
+0:35:39.0 --> 0:35:42.6
+where a lot of the meetups are happening and that's just great for me because i live across
+
+0:35:42.6 --> 0:35:48.0
+the street it's a good life everything since yeah what's that like working across the street
+
+0:35:48.0 --> 0:35:52.9
+oh my god dude it's amazing uh joe my co-founder joe and i we kind of live across the street from
+
+0:35:52.9 --> 0:35:57.8
+each other and uh when we started the company like the responsible thing to do is to get like
+
+0:35:57.8 --> 0:36:01.8
+a cheap office like somewhere and like the business park you know up north in the city
+
+0:36:02.3 --> 0:36:07.0
+and instead we took the expensive office downtown next to our houses and it's made all the difference
+
+0:36:07.5 --> 0:36:13.5
+quality life is huge you don't have to commute the added commute to each day is uh it adds up
+
+0:36:13.5 --> 0:36:17.4
+there's hours in traffic there's hours commute i will say there's a perverse aspect though when
+
+0:36:17.4 --> 0:36:20.6
+your commute has been minimized to be like three minutes you're like why not two
+
+0:36:22.3 --> 0:36:26.6
+why can't this elevator move a bit faster oh i've cut it down to that i go from my bed to
+
+0:36:26.6 --> 0:36:32.6
+10 feet away to my desk and that's where that's where my workstation is i mean it is actually i've
+
+0:36:32.6 --> 0:36:34.9
+I've been working from home for a year and a half now,
+
+0:36:35.0 --> 0:36:38.4
+and the quality of life is exponentially better.
+
+0:36:38.7 --> 0:36:42.7
+Just being able to feel like you can fucking leave the cube, whatever,
+
+0:36:43.2 --> 0:36:44.5
+and the cube is in your apartment.
+
+0:36:44.7 --> 0:36:45.6
+Poop at your own house.
+
+0:36:45.7 --> 0:36:46.9
+Yes, poop at your own house.
+
+0:36:48.4 --> 0:36:50.0
+You can work in your boxer sometimes.
+
+0:36:50.0 --> 0:36:51.5
+Not that I would advise it.
+
+0:36:52.1 --> 0:36:53.2
+I would advise it.
+
+0:36:54.1 --> 0:36:54.8
+Be free.
+
+0:36:55.4 --> 0:36:56.4
+Be free, it's true.
+
+0:36:59.7 --> 0:37:02.3
+Actually, too much information, but I'm not a big underwear guy.
+
+0:37:03.2 --> 0:37:07.1
+um so i don't even know why i said work in my boxers i usually don't even wear them
+
+0:37:07.1 --> 0:37:13.6
+be free be free here freaks we're two pilsners in on these pre-noon beers actually we're taking
+
+0:37:13.6 --> 0:37:21.9
+post-noon sips now um but i want to circle back to that event you threw in dallas uh for those
+
+0:37:21.9 --> 0:37:26.7
+of you freaks who are not abreast of this event it was the day before the bit block boom conference
+
+0:37:26.7 --> 0:37:32.2
+in dallas earlier this summer and i just thought it was a great event like back to back parker did
+
+0:37:32.2 --> 0:37:39.4
+a great job of lining up speakers and more importantly uh in my opinion the the uh the
+
+0:37:39.4 --> 0:37:47.3
+audience was very engaged and filled with a lot of big texas oil oil men and money managers i've
+
+0:37:47.3 --> 0:37:51.2
+really enjoyed because i'm not native texan i don't know much about the energy industry
+
+0:37:51.2 --> 0:37:57.5
+but i've really enjoyed watching some of the more progressive um and technology-minded energy
+
+0:37:57.5 --> 0:38:02.8
+investors like really taking to bitcoin and getting it you know there's a there's a sort of
+
+0:38:02.8 --> 0:38:08.7
+like texas wildcatter commodity understanding investor type that gets that like volatility
+
+0:38:08.7 --> 0:38:14.9
+is an opportunity and not something to run from um and i think one of my favorite uh people in
+
+0:38:14.9 --> 0:38:19.8
+that space is a gentleman named gideon powell who's shout out to gideon my man gideon um who's
+
+0:38:19.8 --> 0:38:25.8
+just super forward thinking about this um turned me on to and he's very passionate always passionate
+
+0:38:25.8 --> 0:38:31.8
+always always passionate and always like it's like this image of of i think what i wish you
+
+0:38:31.8 --> 0:38:36.2
+know as as a non-native texan it's what i wish more texans would be like it's like this amazing
+
+0:38:36.2 --> 0:38:41.8
+combination of independence libertarian politics like moral compass and being technologically
+
+0:38:41.8 --> 0:38:46.2
+forward-thinking like i think just talking to getting in casual conversations he's sort of
+
+0:38:46.2 --> 0:38:50.1
+been like well you know my family's always been in the energy industry and oil like when my grandkids
+
+0:38:50.1 --> 0:38:55.2
+do that probably not just having like the courage to to see the world changing is a big deal and
+
+0:38:55.2 --> 0:38:58.6
+then to ask, well, what should we be doing instead? And then actually following through
+
+0:38:58.6 --> 0:39:03.3
+and making huge investments and working your butt off to build like massive installations
+
+0:39:03.3 --> 0:39:06.9
+for Bitcoin mining. That's a really, that's an incredible transition.
+
+0:39:07.7 --> 0:39:13.7
+Right. Am I allowed to say, like he had a helping hand in the layer one stuff. Am I allowed to say
+
+0:39:13.7 --> 0:39:16.7
+that? That's my understanding. Yeah. I don't know. I don't know how much we should say about it,
+
+0:39:16.7 --> 0:39:19.8
+but like, yeah, it's, they're having, they're being tremendously successful and they're laying
+
+0:39:19.8 --> 0:39:24.4
+a lot of ground, I think for other people who are coming in and just appreciating their expertise
+
+0:39:24.4 --> 0:39:29.1
+and hard work and there's just something really cool about harvesting free energy from the plains
+
+0:39:29.1 --> 0:39:35.0
+of west texas bringing jobs and money to like an area which needs it and uh just making bitcoin
+
+0:39:35.0 --> 0:39:42.5
+with it man that's a really interesting and cool vision yeah and it's it's crazy it's it's always
+
+0:39:42.5 --> 0:39:50.5
+been um this is something i've been fascinated about mining and uh the efficiencies that bitcoin
+
+0:39:50.5 --> 0:39:56.4
+mining can create for these oil and gas producers in particular and it's crazy to me that it's taken
+
+0:39:56.4 --> 0:40:01.6
+the the oil and gas producers to have this aha moment but it feels like we're almost near a
+
+0:40:01.6 --> 0:40:04.9
+tipping point where they're realizing the efficiencies that can be gained like the new
+
+0:40:04.9 --> 0:40:11.3
+york times or an article a couple weeks ago at this point where they were lambasting uh bp and
+
+0:40:11.3 --> 0:40:18.7
+exxon for for flaring less than 25 percent of their excess supply and that means uh 75 percent
+
+0:40:18.7 --> 0:40:24.1
+and it's just being just wasted just wasted um so there's obviously efficiencies to be gained and
+
+0:40:24.1 --> 0:40:29.4
+it's it's fun watching these oil companies have aha moments and i know they i don't know what the
+
+0:40:29.4 --> 0:40:34.3
+situation in texas is but i i remember my last cube job actually worked at a valuations firm
+
+0:40:34.3 --> 0:40:41.2
+where we did a lot of uh portfolio valuation for private equity and venture capitalist funds
+
+0:40:41.2 --> 0:40:44.7
+invested in mid-market companies that weren't public yet and a lot of these companies were
+
+0:40:44.7 --> 0:40:49.7
+oil companies and you get a peek into their books and the way they take out loans. And a lot of
+
+0:40:49.7 --> 0:40:56.0
+these oil producers, especially in middle America, took out a lot of pretty big loans with crazy
+
+0:40:56.0 --> 0:41:02.4
+interest rates and the contingent, what was contingent on them getting those loans was
+
+0:41:02.4 --> 0:41:07.5
+basically predicting that the price of a barrel of oil would be at a certain point. Usually it was
+
+0:41:07.5 --> 0:41:11.3
+between 80 and a hundred dollars from what I was looking at. So you have a lot of these oil
+
+0:41:11.3 --> 0:41:16.4
+companies that took out a shit ton of money uh like five six years ago thinking that peak oil
+
+0:41:16.4 --> 0:41:22.8
+was here and we were gonna we were gonna go to like above a hundred dollars uh a barrel and now
+
+0:41:22.8 --> 0:41:28.2
+that has not come to fruition oil prices are cratering and so is natural gas prices and
+
+0:41:28.2 --> 0:41:35.0
+uh there there is a mad dash for these efficiencies and more revenue and bitcoin just makes sense
+
+0:41:35.7 --> 0:41:39.2
+i mean it does but i think you need to be someone like a gideon to see it
+
+0:41:39.2 --> 0:41:44.3
+right like it's because I mean to be fair it's also in tiny market we're talking about 150
+
+0:41:44.3 --> 0:41:49.0
+billion or 200 billion dollar market cap or something like this how much revenue is really
+
+0:41:49.0 --> 0:41:54.9
+made daily by miners on the order of millions tens of millions of dollars that's very small
+
+0:41:54.9 --> 0:42:01.7
+for like the energy industry to to use as like a sink for wasted energy like but that's just today
+
+0:42:01.7 --> 0:42:06.4
+and I think the ones that learn how to do it first are going to have some serious advantages
+
+0:42:07.4 --> 0:42:10.3
+What I just like is I think a lot of people have been saying it.
+
+0:42:10.4 --> 0:42:11.0
+I've been saying it.
+
+0:42:11.1 --> 0:42:12.2
+I've heard it on your show.
+
+0:42:12.3 --> 0:42:16.3
+But like Bitcoin and the energy industry are going to get closer and closer together.
+
+0:42:16.5 --> 0:42:19.9
+That what we think of as energy production and Bitcoin mining are two separate industries today.
+
+0:42:19.9 --> 0:42:22.6
+I don't think that's the case 20 or 30 years from now.
+
+0:42:22.8 --> 0:42:26.0
+And I think the layer one investment is like a huge signal in that direction.
+
+0:42:26.6 --> 0:42:36.1
+Yeah, it's I mean, it's again, it just creates these efficiencies and the concept of leveling out the grid, just having sort of steady demand.
+
+0:42:36.4 --> 0:42:42.6
+Bitcoin can make that happen or increase or just or not even said demand increasing the demand function
+
+0:42:42.6 --> 0:42:45.2
+Right like places where energy was not a steady production
+
+0:42:45.2 --> 0:42:45.5
+Yeah
+
+0:42:45.5 --> 0:42:50.3
+It wasn't valuable to capture that energy because the people in West Texas weren't going to use it for anything
+
+0:42:50.3 --> 0:42:53.6
+And it would cost a lot to ship it to a place with people
+
+0:42:53.6 --> 0:43:01.2
+But you can just make the Bitcoin there and that that that fact that Bitcoin helps us go harvest energy that we weren't going to harvest
+
+0:43:01.2 --> 0:43:07.1
+otherwise is like this it's a revolutionary like change for the energy sector i think
+
+0:43:07.1 --> 0:43:11.8
+yeah because what's the biggest problem is transportation you cut the they don't they
+
+0:43:11.8 --> 0:43:16.2
+can't transport the excess supply if they were to they would have to build pipes like we hear
+
+0:43:16.2 --> 0:43:22.6
+all about these pipelines going hundreds of miles you cut the potential travel distance down from
+
+0:43:22.6 --> 0:43:28.7
+hundreds of miles to feet and it just makes sense right and it's happening i think i mean layer one
+
+0:43:28.7 --> 0:43:36.0
+is an example it's happening gideon is hard at work in texas creating more layer ones and texas
+
+0:43:36.0 --> 0:43:40.8
+is not the only state in the union that's that's that's thinking about this as well there's there's
+
+0:43:42.9 --> 0:43:47.7
+west texas the permian basin right bracken's more up north right don't know yeah somewhere in texas
+
+0:43:47.7 --> 0:43:51.5
+yeah texas is a permian base i think bracken the bracken basin i think people are thinking about
+
+0:43:51.5 --> 0:43:58.0
+it as well um where's bracken alaska i could be wrong i don't i'm not uh well versed on my basins
+
+0:43:58.0 --> 0:44:04.6
+right now um but it is crazy we're trying to create these uh crazy energy efficiencies on
+
+0:44:04.6 --> 0:44:08.7
+earth so that we can go to space oh yeah pre-transition of the space that was the transition
+
+0:44:08.7 --> 0:44:14.0
+yeah we're just hungry for energy man so we become a type one civilization first and then we can go
+
+0:44:14.0 --> 0:44:18.7
+into space yeah absolutely let's talk about your space article man it was fascinating
+
+0:44:19.7 --> 0:44:24.2
+um we'll pull up the title right here bitcoin astrology astronomy excuse me
+
+0:44:24.2 --> 0:44:26.4
+definitely not astrology
+
+0:44:27.0 --> 0:44:28.7
+but my favorite part about this
+
+0:44:28.7 --> 0:44:29.5
+so it's a
+
+0:44:30.6 --> 0:44:32.8
+sci-fi futuristic piece
+
+0:44:32.8 --> 0:44:33.5
+that
+
+0:44:35.0 --> 0:44:36.7
+you assume that we are in
+
+0:44:36.7 --> 0:44:39.0
+a society that has bitcoinized
+
+0:44:39.0 --> 0:44:40.9
+and mining is
+
+0:44:42.3 --> 0:44:42.7
+proliferated
+
+0:44:42.7 --> 0:44:43.7
+like we just described
+
+0:44:43.7 --> 0:44:46.0
+and the energy industry has been conjoined with it
+
+0:44:46.0 --> 0:44:48.1
+and where do we do from there
+
+0:44:48.1 --> 0:44:50.0
+my favorite part about this
+
+0:44:51.0 --> 0:44:52.8
+article I just want to drop this
+
+0:44:52.8 --> 0:44:54.0
+before you dive into it
+
+0:44:54.0 --> 0:44:59.7
+was uh i think it did a really good job of describing the concept of center of hash
+
+0:44:59.7 --> 0:45:04.8
+and that's always something been like i've heard it the the the phrase center of hash
+
+0:45:05.7 --> 0:45:09.2
+on and off throughout the years. I don't know what does that even mean, but I think you really
+
+0:45:09.7 --> 0:45:16.1
+drove home the concept and really helped me understand the physics that come into Bitcoin
+
+0:45:16.1 --> 0:45:20.8
+mining and the physics that come into this messaging protocol. So let's dive into it.
+
+0:45:21.2 --> 0:45:25.2
+Yeah. I mean, I think I've been thinking about these ideas for a long time. The last time we
+
+0:45:25.2 --> 0:45:30.8
+got drunk and recorded, there was some space talk and it's been brewing for a while. On some level,
+
+0:45:30.9 --> 0:45:35.0
+it's fundamentally silly for me to be working on this or thinking about these issues or writing
+
+0:45:35.0 --> 0:45:40.7
+um hash war simulation code or anything like this but at the same time man like i got into this
+
+0:45:40.7 --> 0:45:46.4
+industry because it's fun and this is fun to think about um it helps me sometimes when i'm like
+
+0:45:46.4 --> 0:45:51.5
+solving a stupid bug with like the website or dealing with some like mundane just issue of
+
+0:45:51.5 --> 0:45:58.2
+just running a business uh to like you know get into the underpants mode at the house like dig
+
+0:45:58.2 --> 0:46:05.3
+in for a weekend and really think about a speculative version of the future um it's just
+
+0:46:05.3 --> 0:46:10.0
+been really fun and i think the core themes that i try to follow through this article are are like
+
+0:46:10.0 --> 0:46:15.9
+we were just talking about like let's just project forward if we keep if we're this hungry for energy
+
+0:46:15.9 --> 0:46:23.0
+and bitcoin makes us hungry for energy how will that affect our society as we grow um and i sort
+
+0:46:23.0 --> 0:46:28.7
+of purposefully framed this article about about mars and must coin um just because i think you
+
+0:46:28.7 --> 0:46:33.4
+know that's a little bit in the news today with elon and all his crazy plans and um i don't know
+
+0:46:33.4 --> 0:46:38.4
+if people are elon fans or or foes here um i just find him to be a compelling person i don't invest
+
+0:46:38.4 --> 0:46:46.8
+in his businesses but um i i'm like on the fence about elon but i have more of a bayzonian is that
+
+0:46:46.8 --> 0:46:47.0
+What do you say?
+
+0:46:47.2 --> 0:46:53.6
+I agree more with Jeff Bezos that we should do a moon uh a moon uh camp first
+
+0:46:53.6 --> 0:46:56.9
+and then explore planets from there because the way I understand it,
+
+0:46:56.9 --> 0:46:58.1
+you would know this better than I.
+
+0:46:58.1 --> 0:47:00.5
+It's easier to launch rockets off the moon than it would be Earth.
+
+0:47:01.0 --> 0:47:01.4
+Absolutely.
+
+0:47:01.7 --> 0:47:01.8
+Yeah.
+
+0:47:03.0 --> 0:47:05.1
+I don't know if anybody plays Kerbal Space Program,
+
+0:47:05.3 --> 0:47:08.5
+but I feel like a lot of my understanding about orbital mechanics
+
+0:47:08.5 --> 0:47:10.0
+comes from Kerbal Space Program.
+
+0:47:10.2 --> 0:47:12.7
+But I will say there's a great guy to follow online if you don't.
+
+0:47:12.8 --> 0:47:13.8
+His name is Robert Zubrin.
+
+0:47:14.7 --> 0:47:16.6
+He's just an amazing thinker.
+
+0:47:16.8 --> 0:47:18.5
+about humanity and space.
+
+0:47:18.7 --> 0:47:23.1
+And I'll just make the point that he's not a big fan of moon bases
+
+0:47:23.1 --> 0:47:27.7
+as a route to the outer planets because he kind of views them as like,
+
+0:47:27.8 --> 0:47:31.0
+it's kind of like, you know, going in the wrong direction on the highway
+
+0:47:31.0 --> 0:47:33.7
+for a bit to just pick up some Starbucks and then get on the road trip
+
+0:47:33.7 --> 0:47:35.6
+where it's like, it actually delays you.
+
+0:47:36.0 --> 0:47:38.3
+Just conceptually, it makes sense to me.
+
+0:47:38.4 --> 0:47:41.7
+It does in the sense of the moon is closer to us and therefore seems on the way.
+
+0:47:41.9 --> 0:47:44.9
+But there's a certain just like, if you could perceive like
+
+0:47:44.9 --> 0:47:49.6
+the gravitational potential energy of the solar system like just directly and you could see all
+
+0:47:49.6 --> 0:47:54.0
+the hills and valleys of where you're going you realize you got to climb up this big hill to get
+
+0:47:54.0 --> 0:47:58.2
+to the moon so to speak and then you got to climb back out and it might be easier while you're on
+
+0:47:58.2 --> 0:48:03.9
+the plains just head down the valley and go to mars directly that doesn't mean logistically it's
+
+0:48:03.9 --> 0:48:07.1
+not i'm speaking more in terms of like the efficiencies of orbital mechanics it doesn't
+
+0:48:07.1 --> 0:48:12.2
+necessarily mean that logistically it's not a smart idea to establish moon bases and get good
+
+0:48:12.2 --> 0:48:19.1
+um at space travel when we're two light seconds away as compared to 20 minutes away right um but
+
+0:48:19.1 --> 0:48:24.0
+there are some questions around it hey maybe both will happen i think they both should yeah yeah
+
+0:48:24.0 --> 0:48:30.0
+and so let's describe how this affects bitcoin like if we do move into the solar system beyond
+
+0:48:30.0 --> 0:48:36.0
+earth i think to me the the fundamental thing i i it started out as a debate internally at
+
+0:48:36.0 --> 0:48:39.6
+unchained which was basically because we have these debates it turns out on slack quite a bit
+
+0:48:39.6 --> 0:48:46.8
+But, like, how big is the reach of Bitcoin was basically the question, right?
+
+0:48:47.1 --> 0:48:52.2
+Like, because there's articles that I refer to in my own article on Bitcoin astronomy.
+
+0:48:53.2 --> 0:48:56.2
+There were people have discussed, you know, what is it like?
+
+0:48:56.4 --> 0:49:00.6
+I mean, I'm not the first person to drink and speculate about Bitcoin in space, right?
+
+0:49:03.0 --> 0:49:09.5
+There's um uh there's a a great article that talks about how Bitcoin mining will probably never happen outside of the Earth.
+
+0:49:09.6 --> 0:49:14.0
+just because of the finite travel time
+
+0:49:14.0 --> 0:49:15.6
+or finite speed of light, ultimately.
+
+0:49:15.8 --> 0:49:17.3
+And that's something I confirm in this article.
+
+0:49:17.5 --> 0:49:18.9
+But having read that article,
+
+0:49:20.2 --> 0:49:22.4
+a little bit that started the debate on Unchained.
+
+0:49:22.6 --> 0:49:24.5
+Because Unchained has a lot of Bitcoin maximalist types
+
+0:49:24.5 --> 0:49:25.6
+and it's got other people
+
+0:49:25.6 --> 0:49:27.1
+that aren't so much Bitcoin maximalist.
+
+0:49:27.2 --> 0:49:28.0
+So it's a great discussion
+
+0:49:28.0 --> 0:49:29.3
+because it's a little bit of a proxy
+
+0:49:29.3 --> 0:49:31.6
+for the battle on Earth, if you'd like, right?
+
+0:49:31.7 --> 0:49:35.8
+Where if what you think happens 200 years from now
+
+0:49:35.8 --> 0:49:38.2
+in your speculations about humans in space,
+
+0:49:38.2 --> 0:49:43.7
+I think is partly dictated sometimes by your crypto politics today on earth a
+
+0:49:43.7 --> 0:49:46.7
+little bit that's certainly what I learned with the reception to this
+
+0:49:46.7 --> 0:49:55.2
+article which I'm a shit coin I'm okay with it I'm okay with the label and it
+
+0:49:55.2 --> 0:49:58.7
+really just boils down to I think you're pre-selling this a few hundred years
+
+0:49:58.7 --> 0:50:02.2
+yeah no I see in front of it yeah well that was my secret hope is that Elon
+
+0:50:02.2 --> 0:50:06.8
+Musk would read this article and then somehow you know enact this plan if it
+
+0:50:06.8 --> 0:50:10.4
+wasn't already his plan well for the freaks out there who haven't read it let's describe
+
+0:50:10.4 --> 0:50:19.0
+why a musk coin would be needed right or in your uh in your uh not idea in your opinion so let me
+
+0:50:19.0 --> 0:50:23.3
+just to summarize clark's article which i think he put it really cleanly is it boils down to when
+
+0:50:23.3 --> 0:50:27.3
+you're far away from earth let's say all most of the mining is happening on earth for whatever
+
+0:50:27.3 --> 0:50:30.6
+reason and you know you're elon musk or you're whatever space calling you're you're on mars
+
+0:50:30.6 --> 0:50:35.1
+you've just got set up there you got some nice buildings and stuff and you're you want to
+
+0:50:35.1 --> 0:50:39.6
+participate economically um with the rest of the hyper bitcoinized humanity right which means
+
+0:50:39.6 --> 0:50:44.4
+you're sending bitcoin transactions and stuff back and forth between earth and mars that's like a 20
+
+0:50:44.4 --> 0:50:49.6
+minute to 45 minute journey depending on you know how far away mars is in its orbit and whether it's
+
+0:50:49.6 --> 0:50:54.4
+a single trip or a round trip for for a signal to go there and back um with that kind of a delay what
+
+0:50:54.4 --> 0:50:59.3
+winds up happening is it's really simple like let's say everyone is even and we've sort of got
+
+0:50:59.3 --> 0:51:03.1
+you know the same number of blocks on both sides and the miners on both sides are like
+
+0:51:03.1 --> 0:51:08.8
+in sync um let's even argue that mars finds a block first they're unlikely to find the block
+
+0:51:08.8 --> 0:51:12.6
+first because almost certainly they have less hash rate right just and everything's kind of
+
+0:51:12.6 --> 0:51:16.2
+linear in hash rate so if earth has 100 times the hash rate they're going to find roughly 100 times
+
+0:51:16.2 --> 0:51:20.6
+as many blocks as as mars does let's just argue that mars finds a block they transmit it to earth
+
+0:51:20.6 --> 0:51:24.5
+because they've got to get it to earth if it's to count right it's got to get into the rest of the
+
+0:51:24.5 --> 0:51:29.6
+blockchain it takes 45 minutes to get to earth in those 45 minutes how many more blocks have
+
+0:51:29.6 --> 0:51:34.9
+has earth found like a lot more because they have way more hash rate so by the time the the new
+
+0:51:34.9 --> 0:51:39.3
+martian block shows up all these earth miners are like that was 45 minutes ago dude there's six more
+
+0:51:39.3 --> 0:51:44.5
+blocks on the chain right now and it just gets rejected and mars then takes another you know 20
+
+0:51:44.5 --> 0:51:48.1
+minutes for that signal of the rejection to get back to mars and meanwhile all these blocks earth
+
+0:51:48.1 --> 0:51:51.6
+has been mining are still on their way there and so it's just they're too far away and they have
+
+0:51:51.6 --> 0:51:55.9
+too little hash rate to really make a difference and so that was the interesting fact to me it's
+
+0:51:55.9 --> 0:51:59.0
+like, that's an easy thing to say, and it's intuitive, but I really wanted to measure it.
+
+0:51:59.2 --> 0:52:05.8
+And so I wrote some code to kind of simulate Earth and Mars having hash battles. And I confirmed
+
+0:52:05.8 --> 0:52:11.2
+like that basic supposition, right? Which is that, yes, indeed, as Mars, as you get further and
+
+0:52:11.2 --> 0:52:14.7
+further away, and that's kind of the main plot of the article, as you get further and further away
+
+0:52:14.7 --> 0:52:19.6
+from, quote, unquote, the center of hash, where most of the hash rate is located, it becomes your
+
+0:52:19.6 --> 0:52:23.8
+ability to participate as a miner in the network becomes more and more suppressed.
+
+0:52:25.1 --> 0:52:31.3
+so let's magnify in on the center of hash like because the center of hash is uh affords minor
+
+0:52:31.3 --> 0:52:36.1
+certain advantages on earth too right correct yeah it's basically like a defensive mechanism
+
+0:52:36.1 --> 0:52:40.6
+right the closer you are to the center of hash the more the easier it is for you to get consensus
+
+0:52:40.6 --> 0:52:45.6
+with everybody else and the center of hash is not one static place right it's dynamic it's kind of
+
+0:52:45.6 --> 0:52:49.3
+like the center of mass or the center of inertia or the center of gravity it's a mathematically
+
+0:52:49.3 --> 0:52:53.2
+defined point which is a function of all the things that are happening in the system right
+
+0:52:53.2 --> 0:52:56.2
+So the center of mass of the Earth is near the center of the Earth.
+
+0:52:56.2 --> 0:52:59.4
+The center of mass of a barbell is going to be in the middle of the bar.
+
+0:52:59.6 --> 0:53:02.9
+The center of mass of something asymmetric is going to be closer to the fat end.
+
+0:53:03.4 --> 0:53:06.1
+Same thing with the center of hash, except we're not adding up kilograms.
+
+0:53:06.1 --> 0:53:09.4
+We're adding up, you know, hashes per second here.
+
+0:53:09.6 --> 0:53:14.0
+And depending on where miners are located today, the center of hash is almost certainly near the center of the Earth
+
+0:53:14.0 --> 0:53:17.2
+because it's like halfway between America, China, Europe, wherever you'd like.
+
+0:53:17.2 --> 0:53:23.3
+Like the question is, as humanity expands to like the moon, to Mars, the asteroid belt, where is that center of hash?
+
+0:53:23.5 --> 0:53:34.6
+And what we're forced to conclude based on, you know, the simulations that I've run and the intuitive reasoning is it's really hard for the center of mass, excuse me, hash to move much further away than where it is already.
+
+0:53:34.7 --> 0:53:37.0
+It's sort of like, it's got some inertia.
+
+0:53:37.2 --> 0:53:37.9
+It's kind of stuck there.
+
+0:53:38.2 --> 0:53:38.3
+Gravity.
+
+0:53:38.7 --> 0:53:40.8
+A little bit, like economic gravity.
+
+0:53:40.8 --> 0:53:46.6
+It's really hard to get miners to move in concert somewhere else, like Indian wedding guests kind of a thing.
+
+0:53:47.2 --> 0:53:49.7
+And so they're just going to stay where they're at because that's the most
+
+0:53:49.7 --> 0:53:53.4
+locally economically best decision for them is continue to stay close to where
+
+0:53:53.4 --> 0:53:55.0
+all the action is a little bit.
+
+0:53:55.1 --> 0:53:59.2
+It's a little bit like how certain cities become like the top tier for an
+
+0:53:59.2 --> 0:53:59.6
+industry.
+
+0:53:59.8 --> 0:54:00.8
+Like if you're doing HFT,
+
+0:54:01.1 --> 0:54:02.4
+like you need to be in New York or London.
+
+0:54:02.6 --> 0:54:04.0
+It doesn't make sense to be in Denver.
+
+0:54:04.1 --> 0:54:04.3
+That's what,
+
+0:54:04.6 --> 0:54:04.7
+uh,
+
+0:54:05.3 --> 0:54:05.5
+well,
+
+0:54:06.4 --> 0:54:07.3
+hopefully not anymore.
+
+0:54:07.3 --> 0:54:07.6
+Cause,
+
+0:54:07.8 --> 0:54:07.9
+uh,
+
+0:54:07.9 --> 0:54:08.8
+that's what flash boys,
+
+0:54:08.9 --> 0:54:09.3
+Michael Lewis,
+
+0:54:09.4 --> 0:54:10.4
+one of Michael Lewis's books,
+
+0:54:11.0 --> 0:54:11.7
+but yeah.
+
+0:54:11.7 --> 0:54:12.4
+So like the,
+
+0:54:12.5 --> 0:54:14.2
+the way high frequency trading works,
+
+0:54:14.2 --> 0:54:19.4
+You literally have people buying property as close to the New York Stock Exchange as possible
+
+0:54:19.4 --> 0:54:25.5
+because the fiber optic cables that feed the data to the servers in the New York Stock Exchange
+
+0:54:25.5 --> 0:54:27.6
+use lasers and speed of light.
+
+0:54:27.8 --> 0:54:30.8
+It's finite and shockingly slow, it turns out.
+
+0:54:30.9 --> 0:54:33.4
+It's a big number, but when it comes to electronics...
+
+0:54:33.4 --> 0:54:34.9
+That is being fixed in a stock market, though.
+
+0:54:35.0 --> 0:54:40.6
+Or at least BATS is trying to fix it where they sort of have something that levels the playing field
+
+0:54:40.6 --> 0:54:42.1
+from a distance perspective.
+
+0:54:42.7 --> 0:54:45.5
+Like if you're closer you may have to like wait a little bit
+
+0:54:45.5 --> 0:54:47.6
+They have like longer wires or something literally
+
+0:54:47.6 --> 0:54:50.4
+I want to come back to that theme because I think Bitcoin could really benefit from
+
+0:54:50.9 --> 0:54:53.2
+Geographic awareness like that in various ways
+
+0:54:53.7 --> 0:54:57.2
+But it's really it's hard to engineer that but you know, I want to come back to that idea
+
+0:54:57.2 --> 0:55:01.1
+But at least at least in Bitcoin astronomy and Mars and the end the struggle for Bitcoin
+
+0:55:01.1 --> 0:55:04.7
+What I was forced to conclude is like look city I agree with prior
+
+0:55:05.1 --> 0:55:08.6
+Commentators in this space that Mars is never going to be able to develop a mining industry
+
+0:55:08.6 --> 0:55:10.9
+But then the real question becomes is that a problem?
+
+0:55:10.9 --> 0:55:15.4
+And I think the way we've been discussing Gideon's projects, the merging of the energy
+
+0:55:15.4 --> 0:55:20.1
+infrastructure with the Bitcoin mining infrastructure, I see a lot of net positives to that.
+
+0:55:20.6 --> 0:55:27.0
+I see a lot of structurally positive elements to aligning economic incentives directly with
+
+0:55:27.0 --> 0:55:27.7
+energy production.
+
+0:55:28.0 --> 0:55:33.0
+And I think in the article, I speculate about some of the future benefits of that on you know earth and and what Earth
+
+0:55:33.0 --> 0:55:38.0
+and how good it will be for us globally to unite these ideas.
+
+0:55:38.7 --> 0:55:44.3
+should martians in the future speculatively accept not having that advantage and that's
+
+0:55:44.3 --> 0:55:50.5
+kind of like the jumping off point for the middle part of the article yes it's basically uh martians
+
+0:55:50.5 --> 0:55:56.1
+can only add transactions to the blockchain they can't mine them yeah they can be bitcoiners they
+
+0:55:56.1 --> 0:56:00.8
+can use it but they can never mine yes um which is an interesting perspective and the
+
+0:56:02.6 --> 0:56:09.5
+He he the lust for sovereignty, right? And you get a you get a you get a situate in your
+
+0:56:10.2 --> 0:56:13.9
+Peace you get a situation where the Martians are like they were not being represented
+
+0:56:13.9 --> 0:56:18.4
+You have like a quasi taxation without representation situation for them
+
+0:56:18.4 --> 0:56:26.0
+Why are all our settlement activities like accumulating with rich bastard earth miners who oppress us kind of thing, right?
+
+0:56:26.2 --> 0:56:28.0
+I don't know if you follow the expanse, but it's fun to
+
+0:56:28.8 --> 0:56:34.0
+contemplate like political tension between these environments and I think it's emerging today this
+
+0:56:34.0 --> 0:56:40.2
+idea that Bitcoin is a political technology but I think in 200 years if the initial givens and
+
+0:56:40.2 --> 0:56:44.5
+speculations of this article are correct Bitcoin is fundamentally a political technology it's well
+
+0:56:44.5 --> 0:56:51.1
+understood to be that and to claim that your entire society has no role to play in the consensus
+
+0:56:51.1 --> 0:56:56.9
+building of that political technology might be a very scary you know outcome for for Martians
+
+0:56:57.3 --> 0:57:01.6
+Yeah, and so the justification for the creation of other blockchains
+
+0:57:01.6 --> 0:57:04.3
+is the fact that they're too far away from the center of hash
+
+0:57:04.3 --> 0:57:09.4
+and not because they have different functionalities or...
+
+0:57:10.0 --> 0:57:11.4
+They might even be the same.
+
+0:57:11.6 --> 0:57:12.8
+They might be exactly the same.
+
+0:57:12.8 --> 0:57:14.8
+And I think that's the part that I really love.
+
+0:57:15.0 --> 0:57:17.5
+That's the conclusion I most enjoyed reaching in this article
+
+0:57:17.5 --> 0:57:19.1
+because I view myself...
+
+0:57:19.1 --> 0:57:21.1
+I don't really like to label Bitcoin maximalists
+
+0:57:21.1 --> 0:57:22.2
+because I don't like joining things,
+
+0:57:22.2 --> 0:57:25.8
+but I believe in Bitcoin as the solution right now
+
+0:57:25.8 --> 0:57:30.5
+and you know fuck it if bitcoin changes its plans i won't like bitcoin anymore but i like where it
+
+0:57:30.5 --> 0:57:35.8
+is right now i like the conservatism the fixed supply like the focus on security proof of work
+
+0:57:35.8 --> 0:57:40.8
+these are all big parts of what i value in bitcoin so it's very and i don't value altcoins
+
+0:57:40.8 --> 0:57:46.4
+greatly personally um so it's very interesting for me to reach the conclusion that like inevitably
+
+0:57:46.4 --> 0:57:52.3
+as we expand we will have to build new blockchains and that may be the only good reason to build a
+
+0:57:52.3 --> 0:57:57.6
+new blockchain is the simple statement that i'm literally light hours away from that other one
+
+0:57:57.6 --> 0:58:03.7
+it's not working well for me and just it and it's so fucking meta we're getting so cosmic here too
+
+0:58:03.7 --> 0:58:08.2
+because it's literally like a chain to another chain right like you're like you can hook up and
+
+0:58:08.2 --> 0:58:15.9
+it may be or like atomic swaps between chains like if we are we are assuming that we're traveling
+
+0:58:15.9 --> 0:58:21.7
+between planets and stuff like that but i certainly if we're let's say this happens and
+
+0:58:21.7 --> 0:58:29.0
+Mars is able to like build their own chain yes, we would have cross-chain atomic swaps like it would there be a thing on the universal or the galactic
+
+0:58:30.4 --> 0:58:30.8
+layer
+
+0:58:32.5 --> 0:58:32.9
+We're
+
+0:58:33.3 --> 0:58:38.5
+So like our big beef here on earth is that we have like a basically a quasi barter system of currencies
+
+0:58:38.5 --> 0:58:42.9
+Will that exist in the in the galactic layer to like well, is there a a sound end-all be-all
+
+0:58:44.7 --> 0:58:49.2
+Sound and I'll be all currency in the galaxy that we don't know of yet. Maybe I don't know
+
+0:58:49.2 --> 0:58:51.0
+So, I mean, I think that's the interesting part here.
+
+0:58:51.2 --> 0:58:53.9
+If you analyze, why is this situation occurring?
+
+0:58:54.0 --> 0:58:55.3
+Why can't Martians mine?
+
+0:58:55.5 --> 0:58:57.6
+Like, where did this problem arise from?
+
+0:58:57.8 --> 0:59:02.7
+It arises in the selection of 10 minutes by Satoshi as the convergence time for the blockchain.
+
+0:59:03.3 --> 0:59:09.2
+Now, you can argue Satoshi's a fool and should have made it an hour or five hours or whatever you'd like so it could encompass the whole solar system.
+
+0:59:09.4 --> 0:59:17.6
+And indeed, if it were like many hours long, the block time, then Martians would be able to mine because it wouldn't matter that they're like 20, 30 minutes out of sync.
+
+0:59:17.6 --> 0:59:23.0
+in the same way that it doesn't matter that one connection in China is 15 seconds delayed from a
+
+0:59:23.0 --> 0:59:29.0
+connection in New York that that that delay is not meaningful on the scale of the block time
+
+0:59:29.0 --> 0:59:32.8
+but the problem would have just arisen at a different planet it would have arisen at Pluto
+
+0:59:32.8 --> 0:59:36.9
+and if you don't believe that if you if you believe that you could have somehow arranged it
+
+0:59:36.9 --> 0:59:41.0
+to work for the whole solar system that's fine but just go forward another 10,000 years what
+
+0:59:41.0 --> 0:59:44.6
+happens when we're not in the solar system when we're out at Alpha Centauri and it's four years
+
+0:59:44.6 --> 0:59:50.3
+to get a signal one way eight years to get a round trips you know packet at that point are out it
+
+0:59:50.3 --> 0:59:56.3
+starts to become less and less believable that bitcoin at 10 minutes or whatever block time you
+
+0:59:56.3 --> 1:00:01.4
+want is going to span that entire spatial volume and i think that's really the insight here is that
+
+1:00:01.4 --> 1:00:03.1
+bitcoin and
+
+1:00:03.1 --> 1:00:13.8
+And any blockchain at all, in fact, that relies upon communication and no centralized point and proof of work and all these core ideas about Bitcoin is fundamentally an object that has a certain spatial size.
+
+1:00:14.3 --> 1:00:17.1
+And I think that's underappreciated, perhaps.
+
+1:00:17.1 --> 1:00:23.1
+And it doesn't matter today because the spatial size that we care about is less than like two light seconds in diameter.
+
+1:00:23.3 --> 1:00:25.6
+Earth is a tiny place and we all live here.
+
+1:00:25.7 --> 1:00:29.8
+But in the future, as we expand, we will cross that horizon.
+
+1:00:29.8 --> 1:00:35.1
+and we will be further out than bitcoin's utility to us yeah it's like again it's like a meta
+
+1:00:36.0 --> 1:00:45.3
+gravitational pull right almost and it's it's crazy to think about and uh like this is another
+
+1:00:45.3 --> 1:00:48.8
+big topic in the news this week i'm actually happy to have you here to pick your brain about it like
+
+1:00:48.8 --> 1:00:54.8
+how does quantum computing can fuck with all this shit is bitcoin doomed is bitcoin doomed
+
+1:00:54.8 --> 1:01:00.9
+Bitcoin would certainly be doomed later than everything else I would say my own
+
+1:01:00.9 --> 1:01:05.4
+like quick answer the quantum thing is just like it's important to remember
+
+1:01:05.4 --> 1:01:13.6
+that Bitcoin has multiple layers of if you'd like encryption or protection the
+
+1:01:13.6 --> 1:01:19.7
+first layer is this idea that addresses represent hashes of redeem scripts and a
+
+1:01:19.7 --> 1:01:23.4
+hash is very particular kind of mathematical construct it's a one-way
+
+1:01:23.4 --> 1:01:28.5
+function it's asymmetric you kind of lose information sort of random and mixes up its
+
+1:01:28.5 --> 1:01:33.7
+inputs and randomly sprays them out over the space of outputs that's that's a particular kind of
+
+1:01:33.7 --> 1:01:39.0
+mathematical object and then within the redeem script so it's not enough obviously if you have
+
+1:01:39.0 --> 1:01:44.4
+an address to be able to get to its redeem script you also need the private keys that can sign for
+
+1:01:44.4 --> 1:01:50.7
+the uh the code that the redeem script represents that is you know ecdsa signatures that's
+
+1:01:50.7 --> 1:01:55.3
+fundamentally public private key cryptography. That second part, that's the part that quantum
+
+1:01:55.3 --> 1:02:02.1
+computers are theoretically able to suborn. And what's interesting about Bitcoin as compared to
+
+1:02:02.1 --> 1:02:07.5
+HTTPS or your credit cards or various other cryptographic things in your life is that it
+
+1:02:07.5 --> 1:02:12.3
+has these two layers. And so fundamentally, quantum computing, as we understand it today,
+
+1:02:12.5 --> 1:02:17.2
+is really only capable of attacking that second kind of encryption, public private key cryptography.
+
+1:02:17.2 --> 1:02:25.5
+And so many other things will fail before Bitcoin kind of fails because Bitcoin has this additional layer of protection.
+
+1:02:25.8 --> 1:02:32.0
+I'm not enough of a historian to know how much that additional layer of protection was designed purposefully to protect against quantum computing.
+
+1:02:32.2 --> 1:02:33.3
+But the point is that it does.
+
+1:02:33.5 --> 1:02:41.3
+Quantum computers do not know how to hash or reverse hashes faster than traditional computers, at least as far as we understand algorithms today.
+
+1:02:41.3 --> 1:02:47.2
+So the important part is, if you've not spent from your Bitcoin address, it's unlikely to be attackable by a quantum computer.
+
+1:02:47.6 --> 1:02:55.6
+Also, Bitcoin mining is unlikely to be subverted by quantum computers, which come in and have vastly greater ability to mine blocks.
+
+1:02:55.8 --> 1:03:04.8
+But it is true that as quantum computers become more sophisticated, the public-private key cryptography that Bitcoin relies upon to guard balances,
+
+1:03:05.0 --> 1:03:09.2
+you know, once you know the redeem script, that is up for cracking and hacking.
+
+1:03:09.3 --> 1:03:10.7
+And I think that is scary.
+
+1:03:11.9 --> 1:03:15.3
+Is there a way to become quantum resistant?
+
+1:03:15.7 --> 1:03:27.6
+Yes. There are known algorithms which more or less replicate the parts of the properties of public-private key cryptography that are known to be quantum resistant today.
+
+1:03:28.0 --> 1:03:38.8
+They have trade-offs. They're not as fast or as easy to compute, as space efficient as the existing algorithms that we currently use, but they're quantum resistant.
+
+1:03:38.8 --> 1:04:00.5
+So there's a little bit of a tradeoff there. I imagine it's one of those things where, you know, how much energy has been spent on designing quantum resistant encryption algorithms? Probably not as much as will be spent when quantum computers are realistic threats. Now, how far are we away from that, that era? I think, I think shorter than people want to believe, but still a while away.
+
+1:04:01.4 --> 1:04:08.2
+how long is that i don't know like realistically i don't think anybody uses like ecdsa type
+
+1:04:08.2 --> 1:04:13.8
+signatures or public private key cryptography the way we do it today i think realistically
+
+1:04:13.8 --> 1:04:19.3
+within five to ten years we stop doing it that way really we start we start having to deal with
+
+1:04:19.3 --> 1:04:26.0
+this situation um yeah absolutely so have you been following uh like i mean the reason this
+
+1:04:26.0 --> 1:04:32.5
+conversation came up most recently because google's exactly claim yep is that uh pr like
+
+1:04:32.5 --> 1:04:36.5
+apparently they've been running one specific function just to prove something and it may be
+
+1:04:37.6 --> 1:04:44.5
+catering to a certain conclusion but um what are your thoughts on the google news i'm i'm repeating
+
+1:04:44.5 --> 1:04:48.8
+thoughts that i have read elsewhere i'll be honest i think the best person to follow in this space is
+
+1:04:48.8 --> 1:04:54.5
+a gentleman named scott aronson actually also in austin he's a long-time quantum uh computing
+
+1:04:54.5 --> 1:05:00.1
+researcher that like frankly uh you know i've been following for a very very long time and and
+
+1:05:00.1 --> 1:05:04.9
+just consistently well one he's an amazing researcher and then two consistently writes
+
+1:05:04.9 --> 1:05:11.3
+some of the best popular and accessible content about quantum computing computing classes and
+
+1:05:11.3 --> 1:05:18.5
+increasingly like these kind of intersections with cryptography um and it's interesting like his he
+
+1:05:18.5 --> 1:05:22.3
+has a great art he has a great blog post which talks about his reaction to the quantum supremacy
+
+1:05:22.3 --> 1:05:27.9
+news out of google and it's interesting because he i think like me is worried he's basically saying
+
+1:05:27.9 --> 1:05:34.7
+this is a big deal we need to be thinking about ways to start focusing on how to get past this
+
+1:05:34.7 --> 1:05:38.2
+threat because the fact that google has has demonstrated whatever they've demonstrated
+
+1:05:38.2 --> 1:05:43.1
+which we can get into in a second is it's kind of like the clarion call it's like this is this
+
+1:05:43.1 --> 1:05:47.9
+shit is happening like why is it such a threat though if it's something that humans would leverage
+
+1:05:47.9 --> 1:05:52.2
+right it was like quantum computing be a tool that we use or would it be something that
+
+1:05:52.7 --> 1:05:59.1
+turns into uh ai and starts it's more that it breaks a bunch of assumptions that we have
+
+1:05:59.1 --> 1:06:03.5
+around how information can be securely exchanged on the internet then why are we trying to discover
+
+1:06:03.5 --> 1:06:09.5
+it uh because we believe it will be extremely useful for all sorts of other things that we
+
+1:06:09.5 --> 1:06:13.9
+want to do like the goal of quantum computing is not to be able to break existing credit card
+
+1:06:13.9 --> 1:06:18.9
+payment services. The goal is to have vastly more powerful computers. And if you believe Scott
+
+1:06:18.9 --> 1:06:24.5
+Aronson, go ahead. Shouldn't the goal be to break all that stuff? I mean, on some level,
+
+1:06:25.2 --> 1:06:32.2
+it's healthy. It's good, right? Like we, our universe is quantum and we're so restricted
+
+1:06:32.2 --> 1:06:38.5
+from that. Like we don't typically, there's very few moments or times in our macroscopic
+
+1:06:38.5 --> 1:06:43.7
+giant lives that we're forced to confront the fact that the universe is quantum mechanical
+
+1:06:43.7 --> 1:06:50.1
+in in its fundamental nature this is really cool because these are if you really think about the
+
+1:06:50.1 --> 1:06:55.1
+way the quantum computers work is insane it doesn't make any sense from do we become gods
+
+1:06:55.1 --> 1:07:01.0
+when that happens we become uh we put our fingers into the electrical socket i feel like we're we
+
+1:07:01.0 --> 1:07:04.5
+don't know what we're going to find in there but it's going to mess us up a little bit and that's
+
+1:07:04.5 --> 1:07:09.5
+okay we'll engineer around it human beings are are fundamentally clever creatures that's actually
+
+1:07:09.5 --> 1:07:15.4
+funny my wife and i walked to uh our old coffee shop in our old neighborhood this morning we're
+
+1:07:15.4 --> 1:07:22.5
+walking back and just having this conversation it's we were saying like humans for being the
+
+1:07:22.5 --> 1:07:28.4
+most adaptable species that's ever existed on this planet for being the most adaptable to change we
+
+1:07:28.4 --> 1:07:34.1
+hate change so much some of us some yeah well i think most of like i feel like as we get older
+
+1:07:34.1 --> 1:07:39.0
+yeah more and more of us i agree that's always the right kind of change though right change that
+
+1:07:39.0 --> 1:07:43.9
+we want and that we're prepared for is easy to accept and changes that we didn't anticipate are
+
+1:07:43.9 --> 1:07:49.0
+very difficult and the easiest response is to deny that they're happening you know and i think
+
+1:07:49.0 --> 1:07:54.7
+bitcoin really reveals that it reveals like how open a person is how open-minded they are to
+
+1:07:54.7 --> 1:08:00.1
+understanding a new way of things being um to a certain extent quantum computing is a little bit
+
+1:08:00.1 --> 1:08:04.2
+like that like where the easiest response is like i've been hearing this shit for fucking decades
+
+1:08:04.2 --> 1:08:09.0
+man like what's new right now nothing's going to change like it's all the same um your vote
+
+1:08:09.0 --> 1:08:14.0
+doesn't matter you know like all this stuff it's easy to have that that that dismissive reaction
+
+1:08:14.0 --> 1:08:18.7
+but i think scott aronson and myself personally like this is an interesting development now i
+
+1:08:18.7 --> 1:08:23.7
+think just just to be clear like we're still super early like this this supremacy that that google
+
+1:08:24.5 --> 1:08:28.6
+displayed is supremacy the ability for quantum computer to calculate something a classical
+
+1:08:28.6 --> 1:08:32.7
+computer could not but the thing that was calculated is a useless thing it's not a thing
+
+1:08:32.7 --> 1:08:37.8
+anybody wants to calculate it's a problem designed to give the most advantages to quantum computers
+
+1:08:37.8 --> 1:08:43.9
+and that's cool because they're they're doing it but one thing i think is super interesting is what
+
+1:08:43.9 --> 1:08:48.1
+is their motivation like we asked a little bit about why are we writing quantum computing like
+
+1:08:48.1 --> 1:08:52.3
+there's a certain dick measuring contest of like we're smart enough to have figured this out this
+
+1:08:52.3 --> 1:08:56.2
+thing that we've been theorizing over for 30 years we actually built it like that's cool
+
+1:08:56.2 --> 1:09:01.1
+but what are you going to use it for right i think scott aronson would argue that the the chief use
+
+1:09:01.1 --> 1:09:06.5
+of quantum computing is to simulate quantum systems that indeed we speak of quantum computers
+
+1:09:06.5 --> 1:09:11.3
+as these tools that can help us break cryptography and like solve the traveling salesman problem or
+
+1:09:11.3 --> 1:09:16.1
+all sorts of great things but realistically his belief is that where they'll be most useful is
+
+1:09:16.1 --> 1:09:21.8
+things like for example predicting how proteins fold or predicting how actual quantum particles
+
+1:09:21.8 --> 1:09:28.1
+and molecules react in certain situations because one that's fundamentally quantum and classical
+
+1:09:28.1 --> 1:09:32.2
+computers when they try to simulate that do it very weirdly and inefficiently a quantum computer
+
+1:09:32.2 --> 1:09:37.5
+could simulate that very very directly is that an attempt to describe or create a little bit of
+
+1:09:37.5 --> 1:09:43.1
+both like imagine like drug discovery like like on some level in theory we know you know schrodinger's
+
+1:09:43.1 --> 1:09:47.9
+equations we know newton's laws we know all these detailed micro mechanical rules why can't we just
+
+1:09:47.9 --> 1:09:53.5
+predict what every possible drug would do and the answer is it's it gets complicated very quickly we
+
+1:09:53.5 --> 1:09:58.0
+we don't have the technology to simulate or predict as well as we'd like maybe quantum computing is
+
+1:09:58.0 --> 1:10:02.5
+that technology so that's one of the incentives to go out and build a quantum computer but recently
+
+1:10:02.5 --> 1:10:07.1
+i've been thinking more and more coming back to hyper bitcoinization the there was an interesting
+
+1:10:07.1 --> 1:10:12.1
+poll on twitter which i think is forward thinking like what do we do if and when quantum computing
+
+1:10:12.1 --> 1:10:18.4
+becomes really real and we have to consider satoshi's horde or all the lost p2pkh coins
+
+1:10:18.4 --> 1:10:23.8
+yeah we talk about this a lot on tales from the crypt uh satoshi is just his horde is a huge
+
+1:10:23.8 --> 1:10:29.2
+quantum alarm system basically a big incentive to to find quantum and so that's the interesting
+
+1:10:29.2 --> 1:10:33.6
+question is it alarm system or is it an incentive or is it both yeah like what's it worth today
+
+1:10:33.6 --> 1:10:40.6
+five seven percent of bitcoin no yeah yeah something like that yeah that's billions of
+
+1:10:40.6 --> 1:10:45.2
+dollars now i think billions of dollars is too small of a target frankly i already billions
+
+1:10:45.2 --> 1:10:49.3
+of dollars have been invested into quantum computing i'm sure but probably not tens or
+
+1:10:49.3 --> 1:10:54.8
+hundreds of billions yet and if any of you freaks are new to the podcast the reason that satoshi's
+
+1:10:54.8 --> 1:11:00.5
+coins are quantum alarm system is the way that they are the the private public key was set up
+
+1:11:00.5 --> 1:11:06.5
+it's a pay to pub key and since it lacks that first layer of hashing protection yes and then
+
+1:11:06.5 --> 1:11:11.4
+uh since satoshi has left the product did they implement this before he left i don't think it
+
+1:11:11.4 --> 1:11:16.6
+was implemented before 2010 it certainly wasn't common yes and so now we do to pay to pub key
+
+1:11:16.6 --> 1:11:23.5
+hash and that h makes all the difference right and so that affords uh so if you have your
+
+1:11:23.5 --> 1:11:30.5
+uh coins and even a legacy address a three address or a b1 you're gonna you're gonna be
+
+1:11:30.5 --> 1:11:36.0
+paid to pubkey hash correct i think almost everybody who's actively using bitcoin today
+
+1:11:36.0 --> 1:11:42.6
+is safe from this and that's the challenge is that satoshi left so early yeah and yeah so his
+
+1:11:42.6 --> 1:11:47.3
+coins are more susceptible to they would be quantum breakable before most people's coins
+
+1:11:47.3 --> 1:11:53.6
+and that is a fascinating thing so most people not most people but john newberry was the first
+
+1:11:53.6 --> 1:11:59.1
+person to describe this to me uh about a year ago actually i think yeah exactly a year ago like
+
+1:11:59.1 --> 1:12:05.3
+uh maybe satoshi is just like some quantum alarm system created by the nsa or something like that
+
+1:12:05.3 --> 1:12:12.0
+because that would be like imagine if bitcoin price keeps rising like it like it did yesterday
+
+1:12:12.0 --> 1:12:16.1
+at some point that incentive will be strong enough right and i think that's so interesting
+
+1:12:16.1 --> 1:12:20.9
+my favorite conspiracy theory is that satoshi is a time traveler who came back in time to
+
+1:12:20.9 --> 1:12:25.8
+help prevent the rise of quantum computing or something like this well let's get like
+
+1:12:26.5 --> 1:12:31.7
+is it going to help us or like hurt us quantum computing overall yeah i don't know it's like
+
+1:12:31.7 --> 1:12:36.6
+any technology it'll help us but it'll be a lot of growing pains it like just even the the cursory
+
+1:12:36.6 --> 1:12:40.9
+example of drug discovery imagine we were actually good at predicting what molecules did in our
+
+1:12:40.9 --> 1:12:47.5
+bodies like how amazingly better medicine and our technology overall would be so like net good like
+
+1:12:47.5 --> 1:12:53.9
+do you evolve to a whole different species and type of entity after that like is this the
+
+1:12:53.9 --> 1:13:00.1
+singularity no not quite yet i don't think so this is just a really powerful thing that we have
+
+1:13:00.1 --> 1:13:06.5
+monkeyed our way into that we don't know what it is yet um what's your opinion marty what do you
+
+1:13:06.5 --> 1:13:07.5
+What do you think?
+
+1:13:07.8 --> 1:13:08.2
+I'm too dumb.
+
+1:13:08.4 --> 1:13:09.9
+Should we fork his coins out?
+
+1:13:10.4 --> 1:13:11.7
+Should we let it happen?
+
+1:13:12.0 --> 1:13:13.4
+Should we let them be stolen?
+
+1:13:13.6 --> 1:13:14.6
+I think you got to let it happen.
+
+1:13:14.8 --> 1:13:15.4
+Let it happen?
+
+1:13:15.6 --> 1:13:15.9
+Yeah.
+
+1:13:17.3 --> 1:13:19.5
+I'm currently leaning on the forking side.
+
+1:13:19.8 --> 1:13:23.3
+Like something like, you know, a soft or hard fork.
+
+1:13:23.3 --> 1:13:24.0
+I don't know how sure.
+
+1:13:24.2 --> 1:13:25.8
+I'm not sure how it would have to be implemented.
+
+1:13:26.0 --> 1:13:35.8
+But that says, like, if your coins are older than N years and they are in P2PK or other quantum, you know, hackable sort of addresses.
+
+1:13:36.3 --> 1:13:37.8
+we're just going to pretend they don't exist
+
+1:13:38.2 --> 1:13:38.9
+now the real
+
+1:13:38.9 --> 1:13:41.7
+do you add that on that's the real question
+
+1:13:41.7 --> 1:13:43.6
+right is that they not exist anymore and they're lost
+
+1:13:43.6 --> 1:13:45.0
+forever which is kind of my
+
+1:13:45.6 --> 1:13:47.7
+leaning or do we recycle them back into
+
+1:13:47.7 --> 1:13:49.4
+the supply I would lean towards that as well
+
+1:13:49.4 --> 1:13:50.7
+I mean people have been
+
+1:13:51.7 --> 1:13:53.6
+I think I think of the man in the coma too
+
+1:13:53.6 --> 1:13:55.5
+like is this system
+
+1:13:57.1 --> 1:13:57.8
+as pure
+
+1:13:57.8 --> 1:13:59.8
+as we want it to be if we don't think of the man in the coma
+
+1:13:59.8 --> 1:14:01.7
+and Satoshi may just be a man in the coma
+
+1:14:01.7 --> 1:14:03.8
+you know we don't know or in jail
+
+1:14:03.8 --> 1:14:05.6
+or whatever unable to access
+
+1:14:05.6 --> 1:14:10.1
+their coins it's an interesting question though right i mean five to seven percent of bitcoin is
+
+1:14:10.1 --> 1:14:15.5
+uh is a lot of scratch today well that's another question too like what if satoshi is in jail or
+
+1:14:15.5 --> 1:14:19.6
+in a coma or something and he does wake up and want to spend his coins is that the end all be
+
+1:14:19.6 --> 1:14:27.7
+all of bitcoin i've i've actually said this before like i don't think so i think if i'm not talking
+
+1:14:27.7 --> 1:14:32.4
+about quantum computing or anything now but if we do get to a truly uh sci-fi cypherpunk future
+
+1:14:32.4 --> 1:14:40.3
+where bitcoin has certain assurances from a privacy point i could see satoshi uh basically
+
+1:14:40.3 --> 1:14:46.7
+contracting out work uh to people around the world and that was like a big theory that i liked a
+
+1:14:46.7 --> 1:14:53.8
+couple years ago is that once bitcoin hits like a few trillion uh dollar market cap and satoshi
+
+1:14:53.8 --> 1:14:57.1
+has more money than the chinese government he can start like uh
+
+1:14:58.6 --> 1:15:00.6
+contracting out Chinese citizens to do certain
+
+1:15:00.6 --> 1:15:02.5
+things in the world basically just like hey
+
+1:15:02.5 --> 1:15:04.3
+I'll pay you you don't need the communist government
+
+1:15:04.3 --> 1:15:06.6
+I mean like the crazy wolf side of that is
+
+1:15:06.6 --> 1:15:08.3
+that okay say that that's
+
+1:15:08.3 --> 1:15:09.0
+possible
+
+1:15:10.3 --> 1:15:12.5
+if someone hacks his coins because they got to the
+
+1:15:12.5 --> 1:15:14.5
+quantum computing number of qubits
+
+1:15:14.5 --> 1:15:16.5
+first and then they decide to spend their coins
+
+1:15:16.5 --> 1:15:18.0
+on whatever they'd like exactly
+
+1:15:18.5 --> 1:15:19.0
+um
+
+1:15:20.5 --> 1:15:22.5
+what an interesting problem I have no idea what
+
+1:15:22.5 --> 1:15:23.9
+will happen the unknown the unknown
+
+1:15:24.8 --> 1:15:26.2
+it's the beauty of life right
+
+1:15:26.2 --> 1:15:30.1
+they search uh through the abyss of the unknown and
+
+1:15:32.3 --> 1:15:38.7
+like are we born in the weirdest time in history is that like a true curse man i always felt growing
+
+1:15:38.7 --> 1:15:43.2
+up that like you know there's that saying like too late to discover the world too early discover
+
+1:15:43.2 --> 1:15:48.0
+the stars kind of thing and i definitely felt that way to a certain extent like the best minds
+
+1:15:48.0 --> 1:15:54.4
+of my generation are fucking selling ads that's what we're doing um bitcoin has changed a lot of
+
+1:15:54.4 --> 1:15:59.1
+that for me it feels like obviously i'm speculating about space travel and all sorts of crazy things
+
+1:15:59.1 --> 1:16:06.0
+but i really do uh view this as a fundamentally new technology for humankind um maybe in the way
+
+1:16:06.0 --> 1:16:12.5
+quantum computing may also be something like that uh but it does feel like one of the more
+
+1:16:12.5 --> 1:16:16.5
+interesting times to be alive maybe i'm just paying attention and life was always interesting
+
+1:16:16.5 --> 1:16:21.8
+but now i'm just part of the interesting groove in it i don't know i don't know man i think it's
+
+1:16:21.8 --> 1:16:29.0
+undeniable um like we've got trump as president we're about to have jesus as king as the number
+
+1:16:29.0 --> 1:16:34.6
+one album on the charts which is uh that's something all right and three beers in that
+
+1:16:34.6 --> 1:16:42.1
+little buzzed uh our six packs crushed we have no more beer so we're gonna and it's not even one
+
+1:16:45.6 --> 1:16:52.4
+but um with the kanye album in particular it's like a jesus is king very controversial to say
+
+1:16:52.4 --> 1:16:58.8
+these days but it does feel especially the last decade so going from like to 2008 2009 the
+
+1:16:58.8 --> 1:17:03.3
+financial crisis the depths of the financial crisis and we're going to bring this back to
+
+1:17:03.3 --> 1:17:09.4
+kanye of course so you have uh my beautiful dark twisted fantasy uh from that you have jesus the
+
+1:17:09.4 --> 1:17:14.9
+life of pablo now jesus is king and i wanted to tweet this out earlier but i tried it and wasn't
+
+1:17:14.9 --> 1:17:19.5
+articulate enough but i think it could be more articulate in the audio form i think that
+
+1:17:19.5 --> 1:17:25.1
+discography in particular those four albums are a perfect uh imagulation of the decade that was
+
+1:17:25.1 --> 1:17:30.4
+the 2010s right like we came from the depths of the financial crisis my beautiful dark twisted
+
+1:17:30.4 --> 1:17:35.8
+fantasy was a fucking dark album about like eating ass and porn and like being a hedonist
+
+1:17:35.8 --> 1:17:37.6
+and then slowly he came out with Jesus,
+
+1:17:37.8 --> 1:17:39.8
+where he's, like, backing off that more.
+
+1:17:39.9 --> 1:17:41.7
+And then St. The Life of Pablo,
+
+1:17:42.0 --> 1:17:43.5
+like, you can see him rejecting
+
+1:17:45.4 --> 1:17:47.9
+sort of the mainstream view of pop culture,
+
+1:17:47.9 --> 1:17:50.8
+and then now Jesus' king has gone full,
+
+1:17:51.2 --> 1:17:54.5
+like, polar opposite of what he was in 2010
+
+1:17:54.5 --> 1:17:56.8
+with my beautiful, dark, twisted fantasy.
+
+1:17:56.9 --> 1:17:58.2
+And I do think that is a...
+
+1:18:00.4 --> 1:18:03.8
+It's a parallel to what we've seen over the last decade, right?
+
+1:18:03.8 --> 1:18:07.3
+again from the depths of the financial crisis to donald trump becoming our president
+
+1:18:07.3 --> 1:18:13.7
+to false hope maybe that some people would say in obama um not not making everything not making the
+
+1:18:13.7 --> 1:18:19.0
+world uh better after the financial crisis then we go to trump and now it feels like as we head
+
+1:18:19.0 --> 1:18:25.6
+into the 2020s bitcoin being a part of it but everybody's just questioning everything and uh
+
+1:18:25.6 --> 1:18:31.7
+it it just feels like uh for kanye's discography in particular to end with jesus as king to go
+
+1:18:31.7 --> 1:18:35.6
+from the death of the financial crisis to what I would argue is the precipice of
+
+1:18:35.6 --> 1:18:40.4
+a great awakening where people are questioning everything and let's not lie
+
+1:18:40.4 --> 1:18:44.1
+being religious is counterculture right now he just came out with one of the
+
+1:18:44.1 --> 1:18:48.4
+most countercultural albums that he could at this particular time that was
+
+1:18:48.4 --> 1:18:54.0
+my rant I have so little Kanye expertise to reflect back at you but I
+
+1:18:54.0 --> 1:18:58.0
+would say that I don't know how can you not have your politics personally be
+
+1:18:58.0 --> 1:19:02.4
+changing over the last 10 years right like if you believe the same shit you believed in 19
+
+1:19:02.9 --> 1:19:07.8
+fucking or 2004 or whatever like i don't know if you've been paying attention and it's it's not
+
+1:19:07.8 --> 1:19:12.8
+like a right versus left it's it's just the world is changing now again i sometimes i'm just like
+
+1:19:12.8 --> 1:19:17.4
+how much is that is i'm just becoming more aware as like a person in my 30s like with a house and
+
+1:19:17.4 --> 1:19:21.3
+like stuff to worry about and maybe i'm just finally realizing the world has always been
+
+1:19:21.3 --> 1:19:26.8
+interesting and always you know been worth paying attention to but it does feel like uh particularly
+
+1:19:27.7 --> 1:19:32.4
+this is a time of transition and change and my own politics have changed tremendously in the last 10
+
+1:19:32.4 --> 1:19:39.0
+15 years and bitcoin has been a huge part of that like it's been i'm personally just an opportunity
+
+1:19:39.0 --> 1:19:43.0
+to interact with all sorts of political views that i didn't previously hold like i would say
+
+1:19:43.0 --> 1:19:48.5
+quite openly that like i do care a lot about the environment and i feel like we're fucking it up
+
+1:19:48.5 --> 1:19:53.2
+and uh conservatism is really important uh conserving our environment is really really
+
+1:19:53.2 --> 1:19:58.6
+important and yet i believe in bitcoin and and quote-unquote wasting energy constantly in order
+
+1:19:58.6 --> 1:20:03.3
+to build this really esoteric thing that's not wasting energy that i would totally agree totally
+
+1:20:03.3 --> 1:20:08.3
+agree but like and that's me from 10 years ago would not have thought that me from four or five
+
+1:20:08.3 --> 1:20:13.6
+years ago would not have thought that um and it's interesting to just watch my own attitude change
+
+1:20:13.6 --> 1:20:17.9
+and and i think it's important you know as bitcoin continues to appreciate in value as i have a
+
+1:20:17.9 --> 1:20:22.5
+company around it it's i keep asking myself how much is this a convenient attitude that you're
+
+1:20:22.5 --> 1:20:26.2
+taking based upon where you sit in life today versus something that you've come to from a first
+
+1:20:26.2 --> 1:20:31.8
+principle or something that is worth believing um it's really hard to know the answer uh everyone
+
+1:20:31.8 --> 1:20:36.7
+i guess has to decide for themselves but i will say if you're not changing your mind a lot kind
+
+1:20:36.7 --> 1:20:41.7
+of coming back to your questions about kanye and his own like changes internally and publicly and
+
+1:20:41.7 --> 1:20:46.5
+privately during his discography during this discography like uh i don't think you're a very
+
+1:20:46.5 --> 1:20:52.3
+interesting or aware person if you're not changing a lot right now yeah no i would agree and actually
+
+1:20:52.3 --> 1:21:00.2
+I had this, a very similar conversation earlier this week, um, focusing on, and how do you
+
+1:21:00.2 --> 1:21:00.7
+balance?
+
+1:21:01.0 --> 1:21:08.4
+So I honed in on the, the Mark Anderson, uh, quote, strong opinions, weakly held, but how
+
+1:21:08.4 --> 1:21:09.5
+do you balance that?
+
+1:21:09.7 --> 1:21:13.6
+Like sometimes people use that quote as a cop out for, I fucking hate that quote for
+
+1:21:13.6 --> 1:21:14.5
+not having conviction.
+
+1:21:14.7 --> 1:21:15.3
+Yeah, exactly.
+
+1:21:15.6 --> 1:21:15.8
+Yeah.
+
+1:21:16.0 --> 1:21:17.8
+Who has a strong opinion, weakly held?
+
+1:21:17.8 --> 1:21:18.8
+What kind of person are you?
+
+1:21:18.8 --> 1:21:23.7
+you believe a bunch of shit like really deeply and you're willing to discard it in two seconds
+
+1:21:23.7 --> 1:21:29.0
+like i understand that it's a quote about uh being data driven i guess yeah but so how but
+
+1:21:29.0 --> 1:21:33.8
+so how do you temper that changing when things are changing but also having conviction that's
+
+1:21:33.8 --> 1:21:38.4
+the conversation i got into earlier this week but i agree like the world has changed and if
+
+1:21:38.4 --> 1:21:47.9
+your views haven't changed uh you are uh you're not something's wrong with you but you're not paying attention but also i do think there is a strong need for
+
+1:21:47.9 --> 1:21:51.5
+need for conviction too like so how do you balance that like what is the conviction what are the
+
+1:21:51.5 --> 1:21:55.5
+things maybe you could be a bayesian about it what are the things that you anchor in as the these
+
+1:21:55.5 --> 1:22:00.1
+change are going these changes are going on i think just being a bayesian you anchor yourself
+
+1:22:00.1 --> 1:22:04.8
+in the things that you are most certain of right so like this conspiracy is happening and you're
+
+1:22:04.8 --> 1:22:09.6
+like well what are the likelihood of that like so i'll entertain the possibility of that outcome i
+
+1:22:09.6 --> 1:22:14.1
+won't say no that's impossible but i'll have to square that with what i know about humans and
+
+1:22:14.1 --> 1:22:18.2
+governments and incentives and all these things and occam's razor and i'll have to conclude that
+
+1:22:18.2 --> 1:22:22.8
+that conspiracy is ridiculous like it doesn't mean i'm not i'm close-minded to it but the odds of it
+
+1:22:22.8 --> 1:22:27.5
+being true are so low whereas other things are like we live in a conspiratorial era like this
+
+1:22:27.5 --> 1:22:32.7
+epstein ridiculousness and stuff i i'm not a big conspiracy person but like and i don't well don't
+
+1:22:32.7 --> 1:22:39.9
+even say conspiracy person the whole conspiracy theorist uh misnomer or not misnomer the the uh
+
+1:22:40.5 --> 1:22:46.5
+that's the word I'm looking for that means like a the negative connotation of conspiracy theorist
+
+1:22:46.5 --> 1:22:52.8
+is Orwellian what is a conspiracy conspiracy to people we can spot like when you're on a phone
+
+1:22:52.8 --> 1:22:57.2
+like when you go to meet somebody at a bar you conspire like hey we're gonna meet up like the
+
+1:22:57.2 --> 1:23:03.5
+whole word conspiracy has been completely painted with this negative connotation and conspiracies
+
+1:23:03.5 --> 1:23:09.7
+at the end of the day are just the admission that multiple parties conspire to do a certain thing
+
+1:23:10.2 --> 1:23:16.1
+And I guess maybe there's a question of a likely versus unlikely conspiracies and I suppose to to the point of the world
+
+1:23:16.1 --> 1:23:18.9
+We live in today so many unlikely things have occurred now
+
+1:23:18.9 --> 1:23:24.6
+Or I I feel like my priors my Bayesian priors on what the world is or what it can do or what it can become
+
+1:23:24.6 --> 1:23:28.5
+Have changed tremendously and I feel like that's the only way I can square this is
+
+1:23:28.5 --> 1:23:35.5
+It's it's really hard to entrench oneself and say like these are the truths of the world and these are the lies and and here
+
+1:23:35.5 --> 1:23:39.7
+the good people on the bad i feel like that's a real that's a real route towards bad behavior
+
+1:23:40.2 --> 1:23:44.0
+but um at the same time to your point about conviction like you need to be able to believe
+
+1:23:44.0 --> 1:23:48.9
+things strongly to act like i believe i'm very convicted in bitcoin right now like i think it's
+
+1:23:48.9 --> 1:23:53.1
+it's worth spending all my time energy and resources on i've been doing that for years
+
+1:23:53.1 --> 1:24:00.0
+and i don't see why i should stop uh yet i want to believe that i can never be a bsv person or
+
+1:24:00.0 --> 1:24:03.5
+something like this like i would recognize when this shit got fucked up and i need to get out of
+
+1:24:03.5 --> 1:24:09.8
+this will i actually i don't know um maybe it's hilarious and i've already crossed the rubicon and
+
+1:24:09.8 --> 1:24:13.9
+i haven't realized it and i'm just talking shit right now and a decade from now it'll be obvious
+
+1:24:13.9 --> 1:24:20.5
+to me how lost i am but um the best i can say is is it's just about likelihoods right what do you
+
+1:24:20.5 --> 1:24:23.9
+believe is true impossible and what probabilities do you assign to it and when the probabilities
+
+1:24:23.9 --> 1:24:27.8
+are high enough you should display conviction but recognize that there are always probabilities
+
+1:24:27.8 --> 1:24:31.7
+and that your priors for the way the world works should change even things like quantum computing
+
+1:24:31.7 --> 1:24:37.1
+are like this right like what's the what are the odds that the entire infrastructure of the internet
+
+1:24:37.1 --> 1:24:41.7
+in terms of secure communication will collapse in the next five years it should be low but then when
+
+1:24:41.7 --> 1:24:47.4
+you see google saying hey we just did this thing like you gotta reconsult your odds and be like
+
+1:24:47.4 --> 1:24:52.6
+well shit if they're saying that and how much more money is going to come into this it's going to be
+
+1:24:52.6 --> 1:24:56.6
+more than has come into it previously how fast are they going to move what are the things they
+
+1:24:56.6 --> 1:25:00.8
+could achieve with this and suddenly my priorities start to change and all of a sudden i'm concerned
+
+1:25:00.8 --> 1:25:06.7
+And now I'm like, oh, we should be talking about Satoshi's horde and for me that was like a 20-minute journey
+
+1:25:06.7 --> 1:25:09.2
+You know, like when I was reading about their article I was like, oh shit
+
+1:25:09.2 --> 1:25:12.6
+We should be thinking about Satoshi's horde a lot more a lot more carefully right now
+
+1:25:13.3 --> 1:25:17.9
+Yeah, so what's the worst case scenario with Satoshi's horde? Somebody just cracks in and market dumps or?
+
+1:25:19.6 --> 1:25:21.9
+It's not even Satoshi's horde. If they're able to steal Satoshi's horde
+
+1:25:21.9 --> 1:25:24.2
+They're able to fuck with all our coins in a lot of ways
+
+1:25:24.2 --> 1:25:29.6
+Well things like for example a transaction like when you have a bunch of coins and they're safe quote unquote from quantum attack
+
+1:25:29.6 --> 1:25:35.9
+And then you want to move them in moving them. You have to display the redeem script and the signatures in that five to ten minute period while they're
+
+1:25:35.9 --> 1:25:38.8
+Confirming if a quantum computer is fast enough
+
+1:25:38.8 --> 1:25:42.9
+It can go take your coins and sign a different transaction because now you've displayed the public keys
+
+1:25:42.9 --> 1:25:46.5
+Is Bitcoin gonna be the first thing that's attacked? No, no, absolutely not
+
+1:25:46.5 --> 1:25:51.8
+Absolutely not like Amazon will have solved this problem for Bitcoin potentially by then
+
+1:25:51.8 --> 1:25:56.4
+And I would say if I thought the horizon of this problem were 40 years out and not five to ten
+
+1:25:56.4 --> 1:25:59.8
+I might say it the other way that Bitcoiners will have solved this problem
+
+1:25:59.8 --> 1:26:06.3
+I actually do believe that Bitcoiners will be part of the solution here because who who today like like me like you read that quantum
+
+1:26:06.3 --> 1:26:08.7
+Supremacy article and you're immediately thinking about Bitcoin security
+
+1:26:08.7 --> 1:26:14.6
+So like who's most motivated to build better quantum resistant security out or cryptography algorithms? It's Bitcoiners
+
+1:26:14.6 --> 1:26:16.9
+We have the most to lose at the moment
+
+1:26:16.9 --> 1:26:21.4
+Some of the smartest minds to figure it out as well indeed no longer writing ads
+
+1:26:22.4 --> 1:26:22.9
+well
+
+1:26:24.2 --> 1:26:28.5
+it's actually yeah no and i can i know from personal experience too that some of the ad
+
+1:26:28.5 --> 1:26:34.3
+men that have uh made their riches in the ad world are looking into bitcoin and it is good to
+
+1:26:34.3 --> 1:26:41.0
+see it like just as a um a signal if you will like and that's been the knock for the last decade
+
+1:26:41.0 --> 1:26:44.6
+again talking about the 2010s i do think we're gonna have a roaring 20s i think we're gonna
+
+1:26:44.6 --> 1:26:52.1
+have another roaring 20s but the 2010s they were marked by uh basically ad tech fintech and
+
+1:26:52.1 --> 1:26:54.0
+quants writing algorithms
+
+1:26:54.0 --> 1:26:56.0
+consolidation of people's data
+
+1:26:56.0 --> 1:26:57.3
+yes and
+
+1:26:58.5 --> 1:26:59.8
+maybe people are
+
+1:26:59.8 --> 1:27:02.0
+breaking out of that mindset and it was very
+
+1:27:02.0 --> 1:27:03.9
+lucrative I don't think it's that lucrative
+
+1:27:03.9 --> 1:27:06.1
+anymore though I think people are getting sick of ads
+
+1:27:06.1 --> 1:27:06.6
+I think
+
+1:27:08.2 --> 1:27:09.9
+the arm opportunities
+
+1:27:09.9 --> 1:27:12.3
+for these quants is being depreciated
+
+1:27:12.3 --> 1:27:13.8
+as well as Fed policy is pretty
+
+1:27:14.7 --> 1:27:16.1
+consolidated across the world
+
+1:27:16.1 --> 1:27:18.2
+federal central banking policy
+
+1:27:18.2 --> 1:27:20.0
+excuse me is consolidated against the world
+
+1:27:20.0 --> 1:27:25.6
+of these fucks up these quants and stuff like that um and bitcoin's just more exciting right
+
+1:27:25.6 --> 1:27:32.2
+it's such it's so much rawler it's more raw rawler or more raw more raw more raw raw list
+
+1:27:32.2 --> 1:27:39.9
+the most raw it's more raw than than ad tech or anything like that so it's just naturally got to
+
+1:27:39.9 --> 1:27:47.4
+be uh interesting for these type of people right i totally agree marty yeah well we're approaching
+
+1:27:47.4 --> 1:27:55.0
+a hard stop here we are i wish we could go around here we are out of here this is true um is there
+
+1:27:55.0 --> 1:28:00.0
+anything you want to end on anything any words of wisdom any anything on the horizon unchained
+
+1:28:00.0 --> 1:28:10.7
+any events any um any tidbits um i guess i might i might add uh you know come down to austin for
+
+1:28:10.7 --> 1:28:14.1
+those bitcoiners haven't taken a visit yet you're always welcome to come visit the unchained capital
+
+1:28:14.1 --> 1:28:20.4
+offices, check out some meetups. There's incredible stuff happening. I think from Unchained's
+
+1:28:20.4 --> 1:28:24.3
+perspective, what we're most excited about in the coming months is just open sourcing more and more
+
+1:28:24.3 --> 1:28:33.8
+of our core code. There's a transparency win to that for customers, but we're really hoping that
+
+1:28:33.8 --> 1:28:39.2
+as one of the leaders of multi-sig technology over the last few years, we're getting sick of
+
+1:28:39.2 --> 1:28:44.4
+writing all this code. We'd like to pass it out to everybody else. And my best hope would be that
+
+1:28:44.4 --> 1:28:49.9
+they start to use it in the same way that we have been using it. That just makes our business a lot
+
+1:28:49.9 --> 1:28:55.3
+safer. It gives us a lot of ability to band with other developers like Justin Moon and others and
+
+1:28:55.3 --> 1:28:59.8
+put pressure on hardware wallet providers and other key makers to just make their products even
+
+1:28:59.8 --> 1:29:04.5
+better. So the thing I'm most excited about probably in the coming year is, let's say Bitcoin
+
+1:29:04.5 --> 1:29:10.2
+keeps having days like today and yesterday and it keeps growing um we got to get to a place where
+
+1:29:10.2 --> 1:29:16.2
+we're protecting ourselves better um i think for me personally maybe for a lot of folks 2017 was
+
+1:29:16.2 --> 1:29:22.6
+just a wake-up moment like i can't take this stuff uh casually i need to really protect this and uh
+
+1:29:22.6 --> 1:29:28.4
+make it a priority in my life i think over the next few years if we have greater price appreciation
+
+1:29:28.4 --> 1:29:32.9
+it's going to become an existential problem for a lot of people like it will be uh the majority
+
+1:29:32.9 --> 1:29:39.2
+of my wealth and other people's wealth and in that situation um protecting it and finding good
+
+1:29:39.2 --> 1:29:42.8
+financial services around it and trusted relationships becomes an imperative so we're
+
+1:29:42.8 --> 1:29:48.3
+really excited about that kind of growth um it's gonna get crazy freaks oh man and uh druv i gotta
+
+1:29:48.3 --> 1:29:52.2
+thank you and team for supporting this podcast in particular it's been greatly appreciated
+
+1:29:52.2 --> 1:29:56.4
+throughout the year and uh i'm not big fans of what you guys are doing it's always incredible
+
+1:29:56.4 --> 1:30:01.2
+getting together druv talking about space one of my favorite people to get heady with
+
+1:30:01.2 --> 1:30:06.3
+getting cosmic man gotta get cosmic you were we literally get cosmic we talk about the cosmos
+
+1:30:07.2 --> 1:30:09.3
+that's what we got this week freaks peace and love

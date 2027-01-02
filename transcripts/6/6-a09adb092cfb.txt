@@ -1,0 +1,4946 @@
+0:00:00.0 --> 0:00:13.4
+What is up, freaks? It's your boy Marty Bent here to introduce this week's episode with Evan Kaloudis from the ZeusLN.app, the creator of ZeusLN.app. Go check that out. We talk all about it in the episode.
+
+0:00:13.4 --> 0:00:24.5
+Evan is an incredible builder, working on some really cool stuff. He's got a good security background. Matt and I drank some moonshine with him and talked about a bunch of stuff.
+
+0:00:24.5 --> 0:00:28.7
+We got a little passionate at the end, so I think you freaks are going to enjoy this.
+
+0:00:28.9 --> 0:00:32.6
+This week's episode of Tales from the Crypt is sponsored by Cash App.
+
+0:00:32.7 --> 0:00:38.1
+Cash App has been number one in the finance section of the App Store for almost two years.
+
+0:00:38.3 --> 0:00:41.4
+It was the first major reading the wrong ad.
+
+0:00:41.6 --> 0:00:42.3
+God damn it.
+
+0:00:43.8 --> 0:00:45.1
+Well, this happens sometimes.
+
+0:00:45.6 --> 0:00:46.3
+I'm going to start out.
+
+0:00:46.4 --> 0:00:48.0
+We got a new ad copy for the Cash App.
+
+0:00:48.2 --> 0:00:49.8
+You guys are going to get that outtake.
+
+0:00:49.8 --> 0:00:54.3
+I'll give you that outtake as I scroll to the new copy because we got a new copy.
+
+0:00:54.5 --> 0:00:55.5
+Because it's got new functionality.
+
+0:00:55.7 --> 0:00:56.6
+It's now that you can buy stocks.
+
+0:00:57.3 --> 0:00:59.0
+Tales from the Crypt is brought to you by the Cash App.
+
+0:00:59.1 --> 0:01:02.4
+As you know, Cash App is the simplest way to send and save money.
+
+0:01:02.7 --> 0:01:04.7
+And now it's the simplest way to grow your money.
+
+0:01:05.0 --> 0:01:06.5
+Introducing Cash App Investing.
+
+0:01:07.0 --> 0:01:11.6
+Unlike investing tools that only let you buy entire shares of stocks,
+
+0:01:11.7 --> 0:01:14.9
+Cash App lets you instantly invest as little or as much as you want.
+
+0:01:15.2 --> 0:01:18.2
+This way, when your favorite company's stock is just a little too expensive,
+
+0:01:18.2 --> 0:01:20.7
+you can still own a piece with as little as $1.
+
+0:01:21.1 --> 0:01:24.3
+So you can stack stocks now if you want to.
+
+0:01:24.3 --> 0:01:27.6
+So you can still stack sats, send sats, receive sats.
+
+0:01:28.3 --> 0:01:31.7
+Because Cash App is directly connected to your bank account,
+
+0:01:31.7 --> 0:01:34.8
+there are no four- to five-day waiting periods for your inbound transfers.
+
+0:01:35.0 --> 0:01:36.1
+So you can start investing today.
+
+0:01:37.6 --> 0:01:39.5
+Brokerage services are provided by Cash App.
+
+0:01:39.5 --> 0:01:43.4
+Investing is a subsidiary of Square and a member SIPC.
+
+0:01:43.6 --> 0:01:46.1
+And as always, use the code STACKINGSATS.
+
+0:01:46.8 --> 0:01:49.8
+You're going to get $5, and $5 is going to gonna get five dollars and five dollars gonna go to Owls La Crosse.
+
+0:01:49.9 --> 0:01:51.0
+Owls La Crosse.
+
+0:01:53.0 --> 0:02:00.4
+i've heard a few freaks think owls lacrosse is owls lacrosse a-l-apostrophe-s is owls o-w-l-s
+
+0:02:00.4 --> 0:02:06.1
+sorry for my philly accent coming out in that pronunciation pretty poor there but actually
+
+0:02:06.1 --> 0:02:10.9
+we have some good news caught up with sam angelata who is the executive director of owls over the
+
+0:02:10.9 --> 0:02:18.8
+weekend cash app delivered the money we raised from the stacking sats promo code to sam last
+
+0:02:18.8 --> 0:02:23.8
+week and that money is enough to uh provide a student with uh academic and athletic resources
+
+0:02:23.8 --> 0:02:28.3
+throughout the year so good on you freaks who uh downloaded the cash app and use the code stacking
+
+0:02:28.3 --> 0:02:35.8
+sets we're going to keep this going think about maybe potentially doing um a campaign for owls
+
+0:02:35.8 --> 0:02:41.0
+leading up to christmas or something like that um we'll we'll mull that over uh the next couple
+
+0:02:41.0 --> 0:02:45.0
+months or so and let you know about that but still stacking sets you're gonna get five it's
+
+0:02:45.0 --> 0:02:49.7
+still going to go to owls let's pump those stats get those uh pump those stats stack those sets
+
+0:02:49.7 --> 0:02:55.3
+use the cash app use the code stacking sets um this episode's also brought to you by casa our
+
+0:02:55.3 --> 0:02:59.1
+friends at casa have drummed up one of the smartest most secure ways to how to your bitcoin
+
+0:02:59.1 --> 0:03:04.3
+we got really cool products out there they just launched their second node um they have their
+
+0:03:04.3 --> 0:03:09.6
+multi-sig uh services which are separate from the node and they can help you protect your bitcoin
+
+0:03:09.6 --> 0:03:15.1
+get peace of mind uh they're going to walk you through an opsec plan uh there's no kyc no all
+
+0:03:15.1 --> 0:03:18.7
+coins no percentage fees on your bitcoin no one standing between you and your keys
+
+0:03:18.7 --> 0:03:26.3
+uh and they have packages so depending on what you're looking uh to do specifically how much
+
+0:03:26.3 --> 0:03:33.5
+bitcoin you're looking to secure uh using casa as a solution uh you can you can get a diamond
+
+0:03:33.5 --> 0:03:38.1
+platinum gold memberships uh but for serious holders you're going to go diamond or platinum
+
+0:03:38.1 --> 0:03:43.4
+them, and that's going to net you 24-7 VIP service, dedicated client advisors, and custom
+
+0:03:43.4 --> 0:03:47.7
+onboarding in OPSEC plan. Again, they're going to go through your OPSEC plan. Email them at
+
+0:03:47.7 --> 0:03:54.1
+membership at team.casa. Throw your hardest OPSEC questions at them. Have them walk you through
+
+0:03:54.1 --> 0:03:58.5
+their product. They're very open to this. They'll let you test it out before you engage. Use the
+
+0:03:58.5 --> 0:04:03.9
+code TFTC if you do decide to go with CASA, and you're going to get up to $250 off your CASA
+
+0:04:03.9 --> 0:04:10.1
+membership um yeah they're all about privacy they're they're working on privacy tech they're
+
+0:04:10.1 --> 0:04:16.3
+always thinking uh about the end user and and and securing bitcoin giving you peace of mind so go
+
+0:04:16.3 --> 0:04:25.5
+check out casa uh at keys.casa slash keymaster um enjoy this episode freaks uh evan matt and i had
+
+0:04:25.5 --> 0:04:27.0
+a very good time drinking moonshine
+
+0:04:38.7 --> 0:04:39.5
+Cheers, cheers.
+
+0:04:39.9 --> 0:04:40.7
+What is up, freaks?
+
+0:04:45.3 --> 0:04:46.8
+Ooh, it's your boy Marty Benton.
+
+0:04:46.9 --> 0:04:48.8
+He just took his first sip of moonshine ever.
+
+0:04:49.0 --> 0:04:49.6
+It wasn't too bad.
+
+0:04:49.6 --> 0:04:51.0
+Why are you grimacing over there?
+
+0:04:52.2 --> 0:04:52.6
+Questionable.
+
+0:04:53.4 --> 0:04:53.8
+Questionable.
+
+0:04:54.2 --> 0:04:56.0
+Obviously, Matt O'Dell is with us.
+
+0:04:56.1 --> 0:04:58.4
+We're joined with Evan Cluedes as well.
+
+0:04:59.0 --> 0:05:01.1
+I've just been corrected how to say your name correctly.
+
+0:05:01.1 --> 0:05:02.0
+I'm sorry for mispronouncing.
+
+0:05:02.0 --> 0:05:02.5
+Hey, no worries.
+
+0:05:02.7 --> 0:05:03.2
+What's up, freaks?
+
+0:05:04.1 --> 0:05:06.0
+Just really glad to be on the podcast.
+
+0:05:06.7 --> 0:05:08.2
+Big fan, long-time fan.
+
+0:05:08.8 --> 0:05:10.0
+Well, I'm pumped to have you here.
+
+0:05:10.0 --> 0:05:10.9
+Pumped for this conversation.
+
+0:05:11.0 --> 0:05:11.9
+For you freaks that don't know,
+
+0:05:12.6 --> 0:05:17.0
+Evan is the creator of the ZeusLN.app.
+
+0:05:17.6 --> 0:05:19.8
+It's a Zeus Lightning Network wallet.
+
+0:05:20.1 --> 0:05:22.2
+And he's a New York Bitcoiner.
+
+0:05:22.5 --> 0:05:25.8
+He has been co-hosting the Bitcoin Citadel demonstrations
+
+0:05:25.8 --> 0:05:27.4
+with a good friend, Matt O'Dell.
+
+0:05:27.9 --> 0:05:29.4
+We've only done one at Janko,
+
+0:05:29.5 --> 0:05:33.2
+but he's just a good Bitcoiner, and I'm happy to have him.
+
+0:05:33.2 --> 0:05:37.9
+He's got moonshine. Let's start before we ease into Bitcoin and Lightning Network. What the fuck are we drinking?
+
+0:05:38.9 --> 0:05:45.6
+So, yeah, I think this might be one of the stranger presented liquors you guys have had on the show.
+
+0:05:45.7 --> 0:05:46.7
+Yeah, it came in a water bottle.
+
+0:05:46.9 --> 0:05:53.0
+Yeah, just like it was clear, unmarked water bottle. This is from my yaya, you know, my great grandmother.
+
+0:05:53.8 --> 0:06:01.2
+She brought this from my grandfather's village in Ipirus, which is the very northern tip of Greece.
+
+0:06:01.2 --> 0:06:05.5
+You could pretty much see Albania from our our little house there and
+
+0:06:06.2 --> 0:06:10.0
+Yeah, I had the option of you know bringing Marty and Matt either
+
+0:06:10.9 --> 0:06:12.6
+you know a bottle of
+
+0:06:12.6 --> 0:06:14.5
+Cipura from
+
+0:06:15.2 --> 0:06:16.7
+you know duty-free or
+
+0:06:17.2 --> 0:06:20.2
+Bring them the real authentic stuff and you know
+
+0:06:20.2 --> 0:06:24.5
+I had to do it big so we got the authentic stuff. It tastes good
+
+0:06:24.5 --> 0:06:27.1
+I'm moonshine scares me should I be scared of moonshine?
+
+0:06:27.2 --> 0:06:30.5
+I've never drank it before and people say you can go blind. What is it about?
+
+0:06:30.5 --> 0:06:32.0
+I never knew there was Greek moonshine.
+
+0:06:32.2 --> 0:06:35.3
+I thought moonshine was an indigenous state, Appalachian states here in America.
+
+0:06:35.6 --> 0:06:38.1
+Oh, we got a couple of takes on it.
+
+0:06:38.2 --> 0:06:38.6
+How U.S. centric of you.
+
+0:06:39.7 --> 0:06:41.2
+We got Tsipura.
+
+0:06:41.5 --> 0:06:43.2
+We got Raki.
+
+0:06:44.3 --> 0:06:48.4
+Man, I had a great experience with my godbrother Mikhali drinking Raki.
+
+0:06:49.0 --> 0:06:51.2
+Not last year, but two summers ago.
+
+0:06:51.4 --> 0:06:55.2
+It got me and my girlfriend really drunk, so shouts to Mikhali for that.
+
+0:06:55.6 --> 0:06:58.8
+Yeah, the Greeks don't mess around with the liquor.
+
+0:06:59.7 --> 0:07:05.6
+We've got our moonshine, we like a little bit of whiskey, we've got our wines, a lot of red wines.
+
+0:07:05.8 --> 0:07:09.6
+So you've got a lot of extended family in Greece, and you grew up here though, right?
+
+0:07:10.8 --> 0:07:17.2
+Yeah, I was born in Queens, raised in Long Island, sort of always been in New York State my whole life.
+
+0:07:19.5 --> 0:07:20.7
+Big fat Greek family?
+
+0:07:22.7 --> 0:07:28.6
+Well, when you get past the first degree of cousins and you go to second and third cousins, it gets a little hairy.
+
+0:07:28.8 --> 0:07:33.7
+So, you know, it gets hard to remember everyone's names at the holidays sometimes.
+
+0:07:33.9 --> 0:07:36.1
+But, you know, it's a big family.
+
+0:07:36.2 --> 0:07:36.7
+It's a great family.
+
+0:07:36.9 --> 0:07:38.2
+And you were just back in Greece, right?
+
+0:07:39.0 --> 0:07:39.6
+Yeah, yeah.
+
+0:07:39.8 --> 0:07:42.9
+I just went, what was it, like two months ago I was there.
+
+0:07:44.3 --> 0:07:46.2
+I was in Athens for a week.
+
+0:07:46.3 --> 0:07:48.3
+I was in Zoginthos, a beautiful island, for a week.
+
+0:07:49.4 --> 0:07:53.8
+Athens was really cool because I got to sync up with the Athens Bitcoiners there.
+
+0:07:54.0 --> 0:07:56.5
+They did a little impromptu, like, social gathering.
+
+0:07:56.5 --> 0:08:03.7
+And, yeah, it was just great to see all the, you know, figures in the scene just, you know, getting together.
+
+0:08:04.7 --> 0:08:05.9
+What's it like over there?
+
+0:08:05.9 --> 0:08:06.9
+Is there a lot of Bitcoiners in Greece?
+
+0:08:08.7 --> 0:08:10.6
+Dude, I was surprised by this meetup.
+
+0:08:10.7 --> 0:08:13.4
+You know, it was like 30, 40 people came out or something like that.
+
+0:08:13.5 --> 0:08:17.2
+You know, and, you know, different groups and whatnot.
+
+0:08:17.6 --> 0:08:20.7
+You know, we had some people there that weren't pure Bitcoiners.
+
+0:08:20.8 --> 0:08:24.2
+Some people working on Ethereum, too, and intrigued by the smart contract stuff.
+
+0:08:25.0 --> 0:08:29.7
+but yeah like a lot of like uh honest tried and true uh bitcoiners out there
+
+0:08:30.4 --> 0:08:35.5
+this guy dimitri like organized the meetup and he's gotten some great great speakers out there
+
+0:08:35.5 --> 0:08:41.9
+from antonopolis you know who's also greek to amir taki i think he's gotten to come speak out there
+
+0:08:42.5 --> 0:08:49.6
+um we got this guy argue he passed me the ln torch so um yeah that was another fun thing uh
+
+0:08:49.6 --> 0:08:56.8
+who got juice or you know myself rather in on the ellen torch thing and uh my goal was to get
+
+0:08:56.8 --> 0:09:01.1
+the torch and send it to greece but it actually ended up being the other way around so this guy
+
+0:09:01.1 --> 0:09:06.6
+argued uh passed me the torch and i'm like you know what it got to greece that's all i care and
+
+0:09:06.6 --> 0:09:12.1
+you know i got to meet him and sit down with him and we had like some really amazing in-depth
+
+0:09:12.6 --> 0:09:19.9
+You know, discussions from, you know, politics, you know, all these different labels, Antifa.
+
+0:09:21.1 --> 0:09:22.3
+What are your thoughts on Antifa?
+
+0:09:23.5 --> 0:09:25.9
+Antifa? Oh, man, now you're hitting me with the loaded question.
+
+0:09:28.6 --> 0:09:34.8
+We spoke a lot about this because Argy was sort of getting chewed out by some, you know,
+
+0:09:34.8 --> 0:09:45.8
+some more American-leaning, you know, as far as ideology, Bitcoiners, right, and yeah, it's just
+
+0:09:45.8 --> 0:09:52.0
+like, it really comes down to cultural differences at the end of the day, like, you know, fascism was
+
+0:09:52.8 --> 0:09:58.2
+widespread through Europe, but, you know, we don't really have that equivalent in the States,
+
+0:09:58.2 --> 0:10:03.0
+I don't think so, I don't think we've seen real fascism in America ever, really.
+
+0:10:03.0 --> 0:10:07.0
+Well, what was the fascism like in Europe that you're speaking of?
+
+0:10:07.7 --> 0:10:15.0
+You know, you're talking about Franco and Mussolini and Hitler to, you know, in his own way.
+
+0:10:15.8 --> 0:10:22.1
+You know, Antifa there was just like, you know, reactionary to all this messed up stuff that was going on.
+
+0:10:23.9 --> 0:10:31.8
+And, you know, in that different context, it doesn't like really make sense in the same way that it does in the United States.
+
+0:10:31.8 --> 0:10:39.2
+in what way um you know it's just the way that they treat people out on the streets like
+
+0:10:39.2 --> 0:10:47.1
+you know for example if antifa in greece right started uh attacking innocent bystanders
+
+0:10:47.1 --> 0:10:56.0
+there would be a reaction from the more right radical uh revolutionaries or not revolutionaries
+
+0:10:56.0 --> 0:11:02.8
+But radicals like Christiavelli, Golden Dawn in Greece, like, you know, those things aren't tolerated, really.
+
+0:11:03.2 --> 0:11:08.3
+Yeah. And this all stems back to like the 2009, 2008, 2009 crisis.
+
+0:11:08.4 --> 0:11:17.2
+And that's one of my favorite chapters in Boomerang, a book by Michael Lewis, who wrote Moneyball and The Big Short and Liar's Poker and a bunch of other books.
+
+0:11:17.4 --> 0:11:20.6
+One of his underscore books, I've talked about it on this podcast before, Boomerang, though.
+
+0:11:20.6 --> 0:11:32.4
+They did like a whole chapter on Greece, Italy, how they got added into the EU, like how their balance sheets were basically manipulated by the Goldman Sachs, by Goldman Sachs and the IMF to get them into the European Union.
+
+0:11:32.5 --> 0:11:35.6
+And then it hasn't been a great ride, right?
+
+0:11:36.7 --> 0:11:39.1
+Yeah, I mean, it's been pretty crazy there.
+
+0:11:39.3 --> 0:11:48.9
+So the week that I was there in Athens, they had just lifted their capital controls, you know, it's crazy.
+
+0:11:48.9 --> 0:11:53.7
+like for what were their capital controls in particular uh it was withdrawal limits at the
+
+0:11:53.7 --> 0:12:01.1
+atms and i think it was something like uh something like 300 a day i think it may have been
+
+0:12:01.1 --> 0:12:06.6
+less uh they eventually turned that daily limit into like a combined weekly limit that helped a
+
+0:12:06.6 --> 0:12:17.3
+little bit but um yeah that that was in place until you know the week i was there it's like
+
+0:12:17.3 --> 0:12:22.6
+So, yeah, it's just sort of mind-boggling that we still have these restrictions in place or that you know they're so common
+
+0:12:23.1 --> 0:12:27.3
+yeah well let's use this as an opportunity to circle back like why the hell did you get into
+
+0:12:27.3 --> 0:12:31.1
+bitcoin in the first place like does this stuff drive you towards bitcoin in particular or did
+
+0:12:31.1 --> 0:12:38.6
+you come to it from a tech perspective um it's really a lot of different uh like angles i came
+
+0:12:38.6 --> 0:12:47.4
+matter from my I have yeah you know this my god brother's father's a bit of a
+
+0:12:47.4 --> 0:12:53.2
+gold bug he manages a hedge fund and he really got me into a lot of like the
+
+0:12:53.2 --> 0:12:58.3
+Austrian school of thought and you know he's always tried to push on me the
+
+0:12:58.3 --> 0:13:02.9
+idea of you know gold is money everything else is dead or you know or
+
+0:13:02.9 --> 0:13:10.1
+bullshit more or less um and then is he your crazy uncle or her i oh he's certainly crazy but he's
+
+0:13:10.1 --> 0:13:16.8
+like he's brilliant too like you know certainly you know a little too extreme at times uh
+
+0:13:17.7 --> 0:13:23.8
+oftentimes doesn't know his audience but he's still brilliant nonetheless i think uh i feel
+
+0:13:23.8 --> 0:13:27.3
+like the the gold bugs and the hard money advocates like us bitcoiners we're starting to have our day
+
+0:13:27.3 --> 0:13:32.6
+i feel like people are starting to come around to to gold and bitcoin is money i mean obviously
+
+0:13:32.6 --> 0:13:37.0
+that the real vision episode that dropped today was safe it's kind of like a good reaction from
+
+0:13:37.0 --> 0:13:43.4
+the gold bugs from my observation at least um so gold was one thing you're a dev as well you're
+
+0:13:43.4 --> 0:13:49.3
+building on this is that did you come to it first from economics and then i'll be like oh shit i
+
+0:13:49.3 --> 0:13:55.6
+could build stuff on this or it was it was all at once because so really it was it was like a
+
+0:13:55.6 --> 0:14:02.3
+three-year journey i would say so um that first year that i went to school i went to
+
+0:14:02.3 --> 0:14:11.1
+fordham university um go rams go rams so that first year that first semester really is when
+
+0:14:11.1 --> 0:14:17.2
+occupy wall street really started going up and uh i was living on the floor with a great group of
+
+0:14:17.2 --> 0:14:22.8
+guys and um just one day we decided to go see what the zacati park protests were all about
+
+0:14:22.8 --> 0:14:28.2
+i think uh what really pushed us to the edge was we heard a rumor that radiohead was going to show
+
+0:14:28.2 --> 0:14:37.6
+up and play a set and uh they didn't i think uh some other indie rock band like uh i think the
+
+0:14:37.6 --> 0:14:42.9
+lead singer of neutral milk hotel wouldn't play jeff mango but anyway we didn't catch that but we
+
+0:14:42.9 --> 0:14:49.4
+did uh you know we ended up seeing what's going on we saw all the energy down there and uh you
+
+0:14:49.4 --> 0:14:54.7
+know not everyone came back but i found myself going back you know five six times what was the
+
+0:14:54.7 --> 0:14:55.2
+vibe like
+
+0:14:55.6 --> 0:15:03.0
+Oh, it was crazy. It was chaotic, and that's what a lot of people tell you about Occupy Wall Street, that that's why it didn't work.
+
+0:15:04.3 --> 0:15:13.8
+Different people had different demands. It was unorganized. You know, demands weren't really serious, but, you know, there was also differing opinions there, too.
+
+0:15:14.0 --> 0:15:22.7
+You know, you had people showing up with suits, smoking cigars with cardboard cutouts of Ronald Reagan saying that Ronald Reagan was the best president.
+
+0:15:22.7 --> 0:15:24.2
+You had these extreme leftists.
+
+0:15:24.4 --> 0:15:26.8
+You had Peter Schiff down there.
+
+0:15:27.0 --> 0:15:32.7
+Peter Schiff did an incredible debate of dismantling of all these leftists down at Occupy Wall Street.
+
+0:15:32.9 --> 0:15:35.7
+I remember he had one video about the minimum wage, right?
+
+0:15:37.2 --> 0:15:39.2
+He would just debate random people, right?
+
+0:15:39.5 --> 0:15:44.0
+Yeah, this was like, you know, he would talk to someone until they pretty much rage quit.
+
+0:15:44.1 --> 0:15:47.6
+And he did this for like, I don't know, it was like 10 or 15 people on YouTube.
+
+0:15:47.6 --> 0:15:49.2
+And it would spend like 50 minutes.
+
+0:15:49.2 --> 0:15:50.6
+And we were there just watching it live.
+
+0:15:50.6 --> 0:15:59.1
+or like he's just so thorough and you know pragmatic with his dismantling of these ideas
+
+0:15:59.1 --> 0:16:04.4
+like it wasn't his first time at the rodeo and um you know even though peter schrift is
+
+0:16:05.1 --> 0:16:09.8
+somewhat of an enemy of bitcoin right now i always call an enemy he's a he's a hard money advocate
+
+0:16:09.8 --> 0:16:14.2
+that's a that's a that's an ally that doesn't know yeah yeah he's not he's not krugman he's
+
+0:16:14.2 --> 0:16:19.1
+not a central banker he shows gold because that's what his business is but he definitely owns
+
+0:16:19.1 --> 0:16:24.7
+bitcoin i hope so and and i really think he'll admit it but he didn't buy it it was sent to him
+
+0:16:24.7 --> 0:16:29.1
+no besides that bitcoin besides the bitcoin that would like tom sent to him and like some other
+
+0:16:29.1 --> 0:16:36.8
+people sent to him yeah so i think he'll come around i hope so because i've been tweeting at
+
+0:16:36.8 --> 0:16:41.4
+him a little bit i'm like peter you know you there's no law that says you either have to
+
+0:16:41.4 --> 0:16:48.2
+sell gold or bitcoin you sell both man like they're both gonna advance you know your ideas
+
+0:16:48.2 --> 0:16:58.2
+of freedom they're both competing against the u.s dollar fed funny money why not i mean why not
+
+0:16:58.2 --> 0:17:03.4
+that's a good question why not peter i mean i prefer bitcoin over gold maybe he does too and
+
+0:17:03.4 --> 0:17:08.6
+he realizes it so he's like i gotta check it for as long as possible while i dump my bags
+
+0:17:09.7 --> 0:17:15.8
+yeah yeah well yeah i think he'll come around he'll be forced to come around but again like
+
+0:17:15.8 --> 0:17:26.7
+Like, I've become more of a believer that we should try to reach out to the gold bugs and use them as allies in our fight for hard money.
+
+0:17:26.9 --> 0:17:30.9
+They add the most in common with us when it comes to economic views on this stuff.
+
+0:17:31.2 --> 0:17:32.0
+Yeah, absolutely.
+
+0:17:32.0 --> 0:17:33.2
+I agree 100%.
+
+0:17:33.2 --> 0:17:36.2
+And, you know, it's not, like, the easiest thing to come around to.
+
+0:17:36.5 --> 0:17:45.5
+So, like I was saying, me coming into Bitcoin, like, it took me, like, three years to really have that, like, aha moment, you know, where I'm like,
+
+0:17:46.4 --> 0:17:52.0
+this makes total sense. And this isn't just like, you know, some just average person. I was studying
+
+0:17:52.0 --> 0:17:58.9
+computer science. I had my Uncle Savas telling me all this crazy, you know, Austrian stuff and
+
+0:17:58.9 --> 0:18:06.2
+contrarian views. You know, it sort of takes time to like really, really click just because of,
+
+0:18:06.4 --> 0:18:10.4
+you know, all the pieces that are involved and all the different levels you have to think about it on.
+
+0:18:10.6 --> 0:18:14.8
+What were the different stages you went through and what was the final aha moment where like,
+
+0:18:14.8 --> 0:18:24.8
+fuck i'm gonna start building shit for this um yeah i mean you know from the occupy stuff and
+
+0:18:24.8 --> 0:18:31.5
+seeing how bad the banks got bailed out while people who were really struggling got kicked to
+
+0:18:31.5 --> 0:18:39.5
+the curb or to see the bail-ins in cyprus you know that that was really a big moment that made
+
+0:18:39.5 --> 0:18:47.2
+me dive into it and then, you know, seeing all the sort of commerce that happened on
+
+0:18:47.7 --> 0:18:55.6
+the Silk Road, both good and bad, but, you know, was ultimately new to us in cyberspace.
+
+0:18:56.2 --> 0:19:04.8
+But it's really just the interactions you have personally with the protocol and with
+
+0:19:04.8 --> 0:19:11.1
+the money that, you know, really highlight it. You need the personal context for it to
+
+0:19:11.1 --> 0:19:18.4
+all click. So I guess like one of the best examples is, I guess about three or four years
+
+0:19:18.4 --> 0:19:24.6
+ago, I went to London to visit my buddy Rob. Rob and I helped, he helped me start this MuSig
+
+0:19:24.6 --> 0:19:33.1
+site called beatsperminute.com. That's a good story. Yeah. So yeah, Rob and I, we had met
+
+0:19:33.1 --> 0:19:37.7
+online we had worked on this site for years he was the editor-in-chief for a
+
+0:19:37.7 --> 0:19:47.1
+couple years too and yeah so you know I spent a week with him and we you know I
+
+0:19:47.1 --> 0:19:51.0
+tallied up a pretty big bill and in a lot in UK they use a lot of their like
+
+0:19:51.0 --> 0:19:55.2
+touch cards on their debit card so at the end of the week when we said okay
+
+0:19:55.2 --> 0:19:58.6
+well let's settle up what do I owe you and I'm gonna owe you this balance and
+
+0:19:58.6 --> 0:20:05.3
+pounds right he's like all right um you owe me you know this much in pounds but you know i'll
+
+0:20:05.3 --> 0:20:13.2
+take in bitcoin i'm like that's perfect like you know now we have this uh monetary uh good that we
+
+0:20:13.2 --> 0:20:18.0
+could would settle in that's pretty much good in both our jurisdictions did you have any at this
+
+0:20:18.0 --> 0:20:28.0
+point yeah yeah yeah at this point i was uh pretty pretty locked in um and you're pretty
+
+0:20:28.0 --> 0:20:35.5
+locked in now so well uh not as much i mean i did go boating and jogging thus uh i lost a couple
+
+0:20:35.5 --> 0:20:41.8
+cold cards off the back of the bus i mean uh off the back of the boat but we tell you freaks don't
+
+0:20:41.8 --> 0:20:46.9
+go boating with your cold cards it's dangerous we've known too many to have lost them i'm sorry
+
+0:20:47.5 --> 0:20:51.8
+thank you for your service to uh to deflation i do what i can
+
+0:20:54.1 --> 0:21:07.1
+Well, let's talk about Zeus, dude. So, what is Zeus? Why did you decide to build it? Was it a problem you were solving for yourself? Was it a problem you solved that the market had that needed to be solved? Or you just fuck it around and it turned into something?
+
+0:21:08.1 --> 0:21:15.7
+uh yeah it's a number number of things um so i had started um my lightning journey i did a
+
+0:21:15.7 --> 0:21:20.4
+couple transactions with eclair on mobile at first and went and bought some stuff from blockstream
+
+0:21:20.4 --> 0:21:26.8
+and then as i dove a little deeper into it i started using zap and uh yeah zap is incredible
+
+0:21:26.8 --> 0:21:31.7
+zap really sort of paved the way for zeus in a lot of ways um but yeah i started contributing
+
+0:21:31.7 --> 0:21:39.4
+to zap and i put in some error utils and uh you know i started getting really excited about like
+
+0:21:39.4 --> 0:21:47.2
+all the possibilities of you know how the user can interact with lightning and um from there i went
+
+0:21:47.2 --> 0:21:54.8
+and i made my own node with a raspberry pi i followed uh the raspi bolt guide first before
+
+0:21:54.8 --> 0:22:01.7
+doing raspi blitz and you know i had this great node i could use it from home you know on my
+
+0:22:01.7 --> 0:22:06.3
+laptop but it sort of defeated the purpose of lightning like you know you
+
+0:22:06.3 --> 0:22:10.6
+have instant transactions low fees it's perfect for making transactions out in
+
+0:22:10.6 --> 0:22:16.1
+the wild so I sort of evaluated the other apps that were out there and I
+
+0:22:16.1 --> 0:22:21.1
+sort of saw that they didn't really suit my needs and then I went and I talked
+
+0:22:21.1 --> 0:22:31.0
+with Jack briefly on the zap slack and I ran the idea past him and he was sort of
+
+0:22:31.0 --> 0:22:34.9
+more leaning towards having a native app written completely in Java as far as
+
+0:22:34.9 --> 0:22:40.2
+Android goes. And I was sort of leaning towards using this new solution called
+
+0:22:40.2 --> 0:22:45.2
+React Native. So a little background about myself. I've been working in
+
+0:22:45.2 --> 0:22:48.8
+cybersecurity the past five and a half years or so. I work at this firm called
+
+0:22:48.8 --> 0:22:55.9
+IronNet. And we do like cybersecurity for big firms, everything from like
+
+0:22:55.9 --> 0:23:03.4
+energy companies, hedge funds, banks, really, you name it. And I've been working as an engineer
+
+0:23:03.4 --> 0:23:07.1
+there. I've been working on the product. Last year's been systems programming, but before
+
+0:23:07.1 --> 0:23:12.0
+that it was like four and a half years of front-end engineering. And yeah, I've really
+
+0:23:12.0 --> 0:23:17.8
+come to this front-end framework called React from Facebook. And I had heard about this
+
+0:23:17.8 --> 0:23:23.7
+framework that they had for developing apps on mobile. And yeah, I just thought this would
+
+0:23:23.7 --> 0:23:30.7
+be a great idea for getting my hands wet with it and getting my hands dirty with it and
+
+0:23:31.3 --> 0:23:35.2
+trying it out, seeing what it was all about and trying to transform some of my web design
+
+0:23:35.2 --> 0:23:38.5
+and web development skills over to a mobile platform.
+
+0:23:39.3 --> 0:23:45.7
+And yeah, I just started trying to connect to my node, doing basic stuff, learning the
+
+0:23:45.7 --> 0:23:54.7
+lnd api and i slowly built it up until i had a fully functioning app that you know had qr
+
+0:23:54.7 --> 0:24:01.4
+scanners you connect to your node you can go and make transactions on chain and off chain through
+
+0:24:01.4 --> 0:24:10.1
+ln you can manage channels you could open private channels and uh if you're on android you can connect
+
+0:24:10.1 --> 0:24:17.0
+to the whole thing over Tor, which, you know, is a great feature, I think, as far as, you
+
+0:24:17.0 --> 0:24:18.2
+know, privacy and security goes.
+
+0:24:18.7 --> 0:24:21.5
+What were some of, like, the biggest things you learned while building it, or, like, the
+
+0:24:21.5 --> 0:24:26.4
+biggest hurdles, things that, assumptions you had before you went in that were sort
+
+0:24:26.4 --> 0:24:27.9
+of confronted as you were building?
+
+0:24:29.1 --> 0:24:38.9
+I learned a whole bunch about NPM dependencies for JavaScript products and how many of them
+
+0:24:38.9 --> 0:24:45.0
+actually have proprietary code in them. So part of the challenge I set off for myself
+
+0:24:45.0 --> 0:24:51.4
+to do with Zeus was to support this lesser-known app store. It's called F-Droid, and it's only
+
+0:24:51.4 --> 0:24:58.8
+for Android, but they do a couple of very interesting things. They have a format for
+
+0:24:58.8 --> 0:25:05.6
+reproducible builds, which means everything that gets submitted to the store must be able
+
+0:25:05.6 --> 0:25:11.9
+to, you know, be compiled and recreated in this specific format. And then rule number
+
+0:25:11.9 --> 0:25:18.1
+two is that there can't be any proprietary code. So, you know, part of the challenge
+
+0:25:18.1 --> 0:25:23.6
+was working with the QR scanner and making sure the camera aspect of the app worked correctly
+
+0:25:24.2 --> 0:25:29.2
+because the leading React Native library had all these proprietary dependencies from Google.
+
+0:25:29.4 --> 0:25:35.6
+So we've had to be sort of crafty to work around it and use a lesser known one. So yeah, that
+
+0:25:35.6 --> 0:25:37.0
+That's been a huge challenge.
+
+0:25:37.4 --> 0:25:46.7
+It's also been a challenge in sort of setting up this open source community
+
+0:25:46.7 --> 0:25:51.7
+where people are contributing back and submitting PRs and submitting issues.
+
+0:25:52.3 --> 0:25:56.8
+This is really my first big open source project.
+
+0:25:56.8 --> 0:26:00.2
+So I knew there would be a big learning curve there,
+
+0:26:00.2 --> 0:26:04.2
+but now we've got so many people hanging out in our Telegram group,
+
+0:26:04.2 --> 0:26:10.3
+giving us feedback coming up with ideas saying they want to tackle x y or z next creating forks
+
+0:26:10.3 --> 0:26:16.2
+and it's it's just awesome what was the process of people flooding into the project like was it
+
+0:26:16.2 --> 0:26:25.2
+one dude at first just yeah it's just uh very very slow and stagnant at first but
+
+0:26:25.2 --> 0:26:30.4
+you know with each day that passes especially when you're actively working on stuff too and
+
+0:26:30.4 --> 0:26:33.2
+And, you know, people are like, oh, some stuff's going on.
+
+0:26:33.3 --> 0:26:35.2
+Let's see what's going on with this new release or whatever.
+
+0:26:36.9 --> 0:26:39.8
+It gets sort of overwhelming at times.
+
+0:26:40.0 --> 0:26:41.9
+I think it's going to get a little more overwhelming.
+
+0:26:42.1 --> 0:26:45.8
+So I'm trying to, you know, just get more contributors on board
+
+0:26:45.8 --> 0:26:48.8
+and see who's interested and see if anyone's going to step up
+
+0:26:48.8 --> 0:26:52.2
+and take up some new roles to add some new features to this thing.
+
+0:26:53.0 --> 0:26:55.6
+But, yeah, I'm just trying to get more people to look at the code,
+
+0:26:55.6 --> 0:26:58.8
+more people to just try it out and see what we're offering
+
+0:26:58.8 --> 0:27:01.4
+and see what we could build on top of this.
+
+0:27:01.4 --> 0:27:02.6
+I think it has a lot of potential.
+
+0:27:03.2 --> 0:27:06.6
+So what are the things that worry you most about the app right now?
+
+0:27:06.6 --> 0:27:07.7
+What features do you want to add?
+
+0:27:09.3 --> 0:27:15.0
+So first of all, I want to make this the best app for power users.
+
+0:27:16.2 --> 0:27:19.1
+Starting, you know, at first at least.
+
+0:27:20.4 --> 0:27:23.2
+You know, there's no built-in neutrino client.
+
+0:27:23.3 --> 0:27:24.4
+You're not running L&D on your phone.
+
+0:27:24.4 --> 0:27:25.3
+You're connecting remotely.
+
+0:27:25.3 --> 0:27:35.8
+So this is for people who are serious about having, you know, an LND node running 24-7 who really want to be part of the ecosystem, dealing with a lot of channels, managing them.
+
+0:27:36.8 --> 0:27:43.1
+So some things I want to do, I want to have a display of, you know, what your fees are collected for routing.
+
+0:27:43.4 --> 0:27:49.4
+I want to expand support for other implementations of Lightning other than LND.
+
+0:27:49.4 --> 0:27:55.6
+It looks like the first one we're going to do is C-Lightning Rests, which Salbi from Ride the Lightning has put together.
+
+0:27:56.3 --> 0:28:00.0
+It looks very promising. I'm going to be implementing that in the coming weeks.
+
+0:28:00.6 --> 0:28:07.3
+And then from that, I just want better channel management tools, like maybe get some interaction with Lightning Loop
+
+0:28:07.3 --> 0:28:13.8
+so that you're able to balance your channels or sends from Lightning to on-chain and vice versa.
+
+0:28:14.9 --> 0:28:17.8
+And just, yeah, just work from there.
+
+0:28:19.7 --> 0:28:21.4
+The name is fucking dope.
+
+0:28:21.8 --> 0:28:29.5
+Like, you know, this industry, we have, you know, they always take Bitcoin terms, blockchain, the lightning app, Sats app.
+
+0:28:30.0 --> 0:28:32.2
+But Zeus, fucking clutch.
+
+0:28:32.3 --> 0:28:33.9
+You got the lightning reference there.
+
+0:28:34.0 --> 0:28:35.1
+You got the Greek reference.
+
+0:28:35.4 --> 0:28:36.6
+It's a catchy name.
+
+0:28:36.8 --> 0:28:37.6
+Capture it on one.
+
+0:28:38.1 --> 0:28:38.6
+Thanks, man.
+
+0:28:38.8 --> 0:28:39.3
+Appreciate that.
+
+0:28:39.5 --> 0:28:39.6
+Yeah.
+
+0:28:40.2 --> 0:28:43.0
+It just seemed like a no-brainer to me.
+
+0:28:43.7 --> 0:28:46.9
+Sorry if I stepped on Zap's toes with a Z in my single.
+
+0:28:47.9 --> 0:28:52.2
+i don't i don't think zap cares that zap's another good name i like that name too yeah
+
+0:28:52.2 --> 0:28:57.4
+there's so many good lightning related names you can choose yeah well what are your thoughts on
+
+0:28:57.4 --> 0:29:02.0
+like lightning right now as a as a network it's something we were talking about on rhr like
+
+0:29:02.0 --> 0:29:06.4
+obviously the big but the big recent bug that could have trained everybody's channels uh
+
+0:29:06.4 --> 0:29:12.0
+definitely not a good luck uh channel management is something i consider myself more technical than
+
+0:29:12.0 --> 0:29:17.9
+your average user but not uh it could potentially become a power user taking a lot of work and i'd
+
+0:29:17.9 --> 0:29:22.7
+rather not do that work so like channel management shit like that for me is is arduous i do it but
+
+0:29:22.7 --> 0:29:26.7
+it's like ah fuck i gotta do some channel management now like do you see that improving
+
+0:29:26.7 --> 0:29:32.5
+like do you think lightning has a chance to be uh the success successful network that we that we
+
+0:29:32.5 --> 0:29:39.6
+can become um do you think it has any it absolutely has that potential to become the network we hope
+
+0:29:39.6 --> 0:29:46.5
+it can be, but it could also easily fail in a lot of ways, I think. There are a lot of promising
+
+0:29:46.5 --> 0:29:52.0
+things that are happening right now, like we're getting a lot of alternate implementations. We're
+
+0:29:52.0 --> 0:29:55.6
+getting all these different versions of apps that all, you know, sort of
+
+0:29:55.8 --> 0:30:00.1
+bring something different to the table you know and say something like bottle pay is very different
+
+0:30:00.1 --> 0:30:09.1
+from zeus which is very different from lightning labs internal app and uh it's cool to see things
+
+0:30:09.1 --> 0:30:17.7
+being taken from different perspectives and from different lenses but you know we're all still so
+
+0:30:17.7 --> 0:30:24.9
+early i think that um that exploit that we saw recently with lnd i think c lightning had some
+
+0:30:24.9 --> 0:30:32.0
+issues too where we're three adam yeah i think that's testament to you know how early we are but
+
+0:30:32.8 --> 0:30:38.2
+you know certainly not the last of it we're gonna have a couple more nasty things like that but
+
+0:30:38.2 --> 0:30:43.0
+at least you could say that we have incredible coordination across all these teams that they
+
+0:30:43.0 --> 0:30:48.7
+were able to handle it so well um you know stagger the information so it didn't get exploited too
+
+0:30:48.7 --> 0:30:54.3
+badly and got patched right up yes do you think that was a good handling of that oh i think they
+
+0:30:54.3 --> 0:31:01.2
+handled it phenomenally, to be honest. And yeah, these things are going to happen. We need to stay
+
+0:31:01.2 --> 0:31:05.5
+really humble about this thing. Like obviously in the last year, the development's been incredible
+
+0:31:05.5 --> 0:31:12.0
+and it has so much promise, but there's still going to be a lot of hurdles. We're going to
+
+0:31:12.0 --> 0:31:16.5
+see more bugs like this, but you know, we also have these issues with liquidity incoming and
+
+0:31:16.5 --> 0:31:23.6
+outgoing. That's pretty huge too. And you know, for someone using Zeus who has their own nodes
+
+0:31:23.6 --> 0:31:28.5
+set up it might not be so big of an issue because they're doing CLI stuff
+
+0:31:28.5 --> 0:31:31.2
+they're sort of going through the documentation sort of learning how it
+
+0:31:31.2 --> 0:31:35.8
+all works to really make it all plug in together but I think we're just gonna
+
+0:31:35.8 --> 0:31:40.2
+have some problems or there are some problems rather dealing with more
+
+0:31:40.2 --> 0:31:46.7
+casual users and trying to convey to them what these channels mean what the
+
+0:31:46.7 --> 0:31:51.0
+limits of you know having different amounts of liquidity or that's why I'm
+
+0:31:51.0 --> 0:31:59.2
+Like sort of, you know, very impressed with Breeze's approach where they give you some incoming liquidity to help alleviate that process.
+
+0:31:59.2 --> 0:32:05.7
+I think you're going to see more people making, you know, some investments like that, seeding.
+
+0:32:05.9 --> 0:32:07.2
+It's not really scalable, right?
+
+0:32:07.5 --> 0:32:08.6
+It's not scalable.
+
+0:32:08.8 --> 0:32:09.5
+That's the real kicker.
+
+0:32:09.5 --> 0:32:12.6
+It's like a nice little stopgap.
+
+0:32:12.8 --> 0:32:13.2
+Bootstrap.
+
+0:32:13.5 --> 0:32:15.0
+Yeah, stopgap, bootstrap.
+
+0:32:17.0 --> 0:32:20.9
+I mean, and then you look at someone like, see, this is why I hate the name of their wallet.
+
+0:32:21.0 --> 0:32:27.7
+like lightning labs is wallet in-house wallet or whatever um the lightning wallet they just
+
+0:32:27.7 --> 0:32:31.8
+abstract channels away from you completely they you don't get any inbound liquidity
+
+0:32:31.8 --> 0:32:37.5
+but i guess breeze yeah breeze never shows you any channel management either both of them show
+
+0:32:37.5 --> 0:32:43.9
+you no channel management with breeze it opens an outbound to their node and with lightning
+
+0:32:44.7 --> 0:32:49.9
+Labs is wallet. They they do the auto select. What is it called? Autopilot?
+
+0:32:50.7 --> 0:32:57.9
+Yeah, autopilot. You're right. And it just picks some random big node and just opens the channel to it, but it never shows you
+
+0:32:59.1 --> 0:33:03.7
+And it actually defaults to dollars. It doesn't even show you sets or anything. You can switch to sets
+
+0:33:03.7 --> 0:33:10.2
+You just click the button, but when you first load it up, it's dollars and there's no channels shown to you at all
+
+0:33:10.2 --> 0:33:10.8
+Yeah
+
+0:33:11.5 --> 0:33:14.9
+Yeah, definitely a different approach from what we're trying to do in Zeus.
+
+0:33:16.4 --> 0:33:18.2
+How weird do you think Lightning can get?
+
+0:33:18.4 --> 0:33:21.4
+One of the weirdest use cases that maybe people aren't talking about
+
+0:33:21.4 --> 0:33:24.6
+that maybe you're thinking about, if any.
+
+0:33:24.8 --> 0:33:25.8
+I don't want to put you on the spot there.
+
+0:33:27.0 --> 0:33:30.0
+Well, certainly that's what I really like to see.
+
+0:33:30.1 --> 0:33:33.7
+Making the apps and the wall, it's really cool,
+
+0:33:33.7 --> 0:33:38.1
+but I want to see the very interesting implementations of Lightning.
+
+0:33:38.1 --> 0:33:48.8
+And I know this is like, you know, it's been said before, but I really want to see like streaming services done with lightning where you're paying by, you know, how much of a show or song or an album you listen to.
+
+0:33:49.0 --> 0:33:51.6
+I think something like that could potentially be very interesting.
+
+0:33:51.6 --> 0:34:00.9
+um you know breaking up your bill by how much you actually consume instead of having
+
+0:34:01.7 --> 0:34:07.3
+you know these media conglomerates right now charging you a monthly fee and then banking that
+
+0:34:07.3 --> 0:34:14.1
+you're gonna consume less than that you know what i mean well that's costco's model right that's
+
+0:34:14.1 --> 0:34:18.8
+they don't make any of their money on uh like the retail sales it's on the subscription to the to
+
+0:34:18.8 --> 0:34:22.9
+the costco card um but no i agree and that's something we had just talked about a rabbit hole
+
+0:34:22.9 --> 0:34:28.6
+recap like i want to see these publishers put up content paywalls it's like the first little use
+
+0:34:28.6 --> 0:34:33.8
+case it's a little trojan horse like oh this is interesting enables cool things and then i think
+
+0:34:33.8 --> 0:34:38.7
+i saw stop and decrypt talking about like using it to create a vpn service or something like that
+
+0:34:38.7 --> 0:34:47.3
+in the future which gaming is going to be the the dark horse international gaming yeah i think so
+
+0:34:47.3 --> 0:34:52.5
+too because you know that's how you get the youth so people like you know bitcoin rabbi who are
+
+0:34:52.5 --> 0:34:59.1
+like all right we need to not sell the older generation of gold bugs or the current generation
+
+0:34:59.1 --> 0:35:06.6
+per se but you know the people who are going to be around for you know this transformation and
+
+0:35:08.7 --> 0:35:14.3
+maybe our site is not the best site uh as an example for this but maybe it is i don't know
+
+0:35:14.3 --> 0:35:21.0
+maybe people are more abreast to use lightning on our site than other services because we
+
+0:35:21.0 --> 0:35:26.3
+advertise it this year go try it out but again i just dropped the stat on our rhr 87 percent of
+
+0:35:26.3 --> 0:35:30.7
+the total transactions that have come through our tftc.io node have been lightning network
+
+0:35:30.7 --> 0:35:37.4
+transactions uh 13 have been on-chain, but only 9% on chain but not only nine percent of the value we've received
+
+0:35:37.4 --> 0:35:42.0
+has been lightning so it's people experimenting with micro transactions and people are using
+
+0:35:42.0 --> 0:35:47.5
+bitcoin via lightning yeah it's fantastic i think part of it is curiosity and people um
+
+0:35:48.2 --> 0:35:52.2
+you know just trying it out trying the new tech out and getting more familiar with it
+
+0:35:52.2 --> 0:35:58.1
+but i think there's also a good chunk of bitcoiners who understand what uh added privacy
+
+0:35:58.1 --> 0:36:03.2
+protections they get by using it oh this is a good point because i got shit on uh on twitter
+
+0:36:03.2 --> 0:36:08.3
+yesterday for saying that lightning does increase privacy how does it do it does it do it and is
+
+0:36:08.3 --> 0:36:15.0
+what would be the fud for it not providing more privacy well you know you can monitor nodes to
+
+0:36:15.0 --> 0:36:21.5
+a certain extent but i think things get really tricky on that front once you have a couple of
+
+0:36:21.5 --> 0:36:28.9
+private channels in the mix like if you have this node and you're suddenly blind to a couple of
+
+0:36:28.9 --> 0:36:35.7
+inputs you know if the transactions that are being routed out through those channels you know
+
+0:36:35.7 --> 0:36:38.1
+You're sort of blind to, to be honest.
+
+0:36:39.9 --> 0:36:43.2
+And to surveil that sort of stuff, you need to go in much deeper.
+
+0:36:43.5 --> 0:36:48.8
+And the cost of that gets pretty absurd, at least at scale.
+
+0:36:49.1 --> 0:36:50.3
+What would it be like?
+
+0:36:50.9 --> 0:36:55.7
+Well, you have to, like, it requires active monitoring because nothing's on chain.
+
+0:36:56.0 --> 0:37:01.4
+So you have to, like, acquire, you have to have a large number of routing nodes, or at least complicit routing nodes, right?
+
+0:37:01.6 --> 0:37:02.3
+Yeah, absolutely.
+
+0:37:02.3 --> 0:37:07.4
+Absolutely. You've got to sort of, you know, eclipse the network in a way or...
+
+0:37:07.4 --> 0:37:14.3
+You know, like stake Bitcoin. You have to take Bitcoin and lock it up in channels and have all of these high-performance routing nodes that are getting a ton of traffic.
+
+0:37:14.6 --> 0:37:15.6
+Yeah, either that or...
+
+0:37:15.6 --> 0:37:18.4
+So you have to support the system to attack the privacy, right?
+
+0:37:19.0 --> 0:37:21.6
+Yep. From the external internet, absolutely.
+
+0:37:22.9 --> 0:37:24.2
+So that's another thing.
+
+0:37:24.3 --> 0:37:35.3
+A lot of people who don't understand private channels have been reporting that channel numbers have been going down, node counts have been going down, capacity has been going down, but not taking into consideration private channels.
+
+0:37:35.4 --> 0:37:38.2
+Do you see a future in which most channels are private?
+
+0:37:40.0 --> 0:37:41.5
+That would make sense to me, right?
+
+0:37:42.0 --> 0:37:42.4
+Absolutely.
+
+0:37:42.4 --> 0:37:48.9
+I think we're going to hit a point at which the majority of channels are private, and I think that's going to come sooner than later.
+
+0:37:48.9 --> 0:37:54.9
+I think software is mostly going to be you know determining that we're really proud to offer of that option to
+
+0:37:55.4 --> 0:38:00.6
+Make your channel private on creation and Zeus and you know that's something I definitely
+
+0:38:01.3 --> 0:38:04.9
+Prioritize getting in there. What does that mean for like measuring the activity on the network?
+
+0:38:05.1 --> 0:38:08.7
+How would you ever know just like points? It's it's
+
+0:38:08.7 --> 0:38:12.0
+You know that's what everybody have to self-report like
+
+0:38:13.5 --> 0:38:18.2
+Well, I mean I guess there are ways to make you know estimates but
+
+0:38:18.2 --> 0:38:22.2
+at the end of the day they're just gonna be that estimate unfortunately we've
+
+0:38:22.2 --> 0:38:25.9
+gotten so used to having this completely transparent system on layer one with the
+
+0:38:25.9 --> 0:38:30.3
+blockchain you know people are just used to that they were hoping that oh man we
+
+0:38:30.3 --> 0:38:34.3
+can get some awesome metrics out of this l2 stuff too and that's not the case at
+
+0:38:34.3 --> 0:38:38.6
+all really I mean you could sort of get some idea of what's going on the now
+
+0:38:38.6 --> 0:38:43.1
+work by what's available to you to see you have like a big note of the new
+
+0:38:43.1 --> 0:38:47.6
+extrapolate that's what like Ellen big is trying to do he's like been posting
+
+0:38:47.6 --> 0:38:52.4
+stats and then he extrapolates it based across the network so where do you guys stand with that
+
+0:38:52.4 --> 0:38:56.3
+guy do you think he's a bad actor well in the beginning we did we think he's a good guy
+
+0:38:57.3 --> 0:39:01.5
+he's just a bitcoin he just got in early he's got all these coins he wants to test out he did
+
+0:39:01.5 --> 0:39:07.7
+an interview it was an interesting interview he like with who i thought like was it it was a
+
+0:39:07.7 --> 0:39:14.7
+written interview was it it might have been with bitcoin magazine cool and um he said he you know
+
+0:39:14.7 --> 0:39:21.0
+He like runs the IT for this like large company and they just had like all these extra servers and he's a bitcoiner and he just
+
+0:39:21.6 --> 0:39:23.9
+Ripping that's why they're all in like the same
+
+0:39:24.4 --> 0:39:26.2
+Server farms. Yeah, they're all in the same
+
+0:39:27.0 --> 0:39:27.4
+Virginia
+
+0:39:29.8 --> 0:39:36.5
+And the other so all the consumer wallets are all making the move to the model is
+
+0:39:37.0 --> 0:39:40.0
+You open you you run your light node
+
+0:39:40.9 --> 0:39:44.8
+you're like you're not you're not a routing node you run you run your lightning wallet it's a light
+
+0:39:44.8 --> 0:39:52.4
+node you open one or two big private channels to a large node and then you like loop out or
+
+0:39:52.4 --> 0:39:57.8
+something and then you have inbound liquidity so like they're all defaulting to private channels
+
+0:39:57.8 --> 0:40:03.4
+with routing nodes you can route someone's payment through a private channel
+
+0:40:04.9 --> 0:40:05.3
+so
+
+0:40:06.3 --> 0:40:08.3
+but it could be used in ways where like
+
+0:40:08.3 --> 0:40:10.6
+two big routing nodes have a big private channel
+
+0:40:10.6 --> 0:40:12.2
+would that be like a tour relay node
+
+0:40:12.2 --> 0:40:13.3
+where it has to like
+
+0:40:13.3 --> 0:40:15.5
+where the traffic has to go through that node
+
+0:40:16.4 --> 0:40:18.3
+I'm correct in that right you can't route
+
+0:40:18.3 --> 0:40:19.2
+through a private channel
+
+0:40:20.5 --> 0:40:21.9
+I think you can actually
+
+0:40:21.9 --> 0:40:24.5
+like if you're sending a payment I can't be a hop
+
+0:40:24.5 --> 0:40:26.5
+in between because you don't know my private channel
+
+0:40:26.5 --> 0:40:27.0
+exists
+
+0:40:28.7 --> 0:40:30.5
+you don't know but the network might
+
+0:40:30.5 --> 0:40:32.6
+how would the network know it's a private channel
+
+0:40:32.6 --> 0:40:33.6
+That's the whole point.
+
+0:40:34.6 --> 0:40:40.8
+Yeah, I got to defer on this. We really like 98% well, let's let's pivot to this like what I'm worried about
+
+0:40:40.8 --> 0:40:44.8
+I was like there are a way like we move most of the shit the private channels that me
+
+0:40:45.5 --> 0:40:48.5
+I don't think you can't be gained could be could it be
+
+0:40:49.4 --> 0:40:54.3
+bastardized like could you have like re-hypothic re-hype I thought that word that big
+
+0:40:55.0 --> 0:40:55.4
+hypothecation
+
+0:40:58.3 --> 0:41:03.2
+No, I mean, yeah, to be honest, if you're really going to be doing damage on this network,
+
+0:41:03.2 --> 0:41:07.0
+you really need to stake a lot of Bitcoin to begin with, which is, you know, sort of the beauty of it.
+
+0:41:07.2 --> 0:41:09.1
+You can never make Bitcoin out of thin air anyway.
+
+0:41:09.5 --> 0:41:10.2
+Yeah, exactly.
+
+0:41:10.4 --> 0:41:11.8
+Because it's locked Bitcoin.
+
+0:41:12.3 --> 0:41:19.1
+Yeah, but would you be able to, like, spoof valid invoices on a private channel?
+
+0:41:19.1 --> 0:41:19.4
+I don't know.
+
+0:41:19.5 --> 0:41:19.9
+I'm just like...
+
+0:41:19.9 --> 0:41:23.7
+Well, with the last exploit we just saw, you could have spoofed Bitcoin.
+
+0:41:23.7 --> 0:41:24.3
+That's exactly what it was.
+
+0:41:24.6 --> 0:41:24.8
+Yeah.
+
+0:41:24.8 --> 0:41:29.5
+it would have been the perfect uh but that only hurts people on lightning it doesn't hurt anyone
+
+0:41:29.5 --> 0:41:33.7
+on the main chain is what i'm trying to say no of course and that's part of the beauty of the
+
+0:41:33.7 --> 0:41:39.7
+design like you can hedge appropriately you know like i mean you guys are a little crazy with
+
+0:41:39.7 --> 0:41:45.3
+you're no or the thief is the thief is a little yeah take it easy out there thief i think it's
+
+0:41:45.3 --> 0:41:52.7
+one of the greek bitcoiners it might be those guys are nefarious man listen they're already
+
+0:41:52.7 --> 0:41:58.2
+scoping out a location for the citadel there you go well let's talk about this not a big citadel
+
+0:41:58.2 --> 0:42:04.4
+fan here but i i ridiculous i will uh i will appease the talk of greek citadels where is it
+
+0:42:04.4 --> 0:42:10.9
+going to be oh well we'll take that one off off the air okay we're going to keep their location
+
+0:42:10.9 --> 0:42:15.8
+secret that's good that was bad opsec it was a test it was a test it was test you can't tell
+
+0:42:15.8 --> 0:42:19.7
+where you're playing citadel is you have to prepare yeah yeah we can't have like a bidding
+
+0:42:19.7 --> 0:42:27.0
+war with you know no they're bitcoiners yeah it's true good point good point yeah um fuck man so
+
+0:42:27.0 --> 0:42:34.6
+like do you think we win like let's just get ahead of here like do you think bitcoin is successful
+
+0:42:34.6 --> 0:42:38.6
+like are you in this for freedom do you think the world needs bitcoin right now
+
+0:42:39.5 --> 0:42:47.4
+yeah absolutely well do we win uh nothing's written in stone marty like we could fuck this
+
+0:42:47.4 --> 0:42:52.9
+thing up so many different ways, but each day that we have developers looking at the
+
+0:42:52.9 --> 0:42:58.6
+code and building solutions on top of it, you know, whether it be through new signature
+
+0:42:58.6 --> 0:43:04.5
+schemes or doing stuff on L2, it becomes just a little bit harder for that to be fucked
+
+0:43:04.5 --> 0:43:04.7
+up.
+
+0:43:05.5 --> 0:43:11.4
+But we still have a long way to go as far as, you know, the tools and the software Bitcoiners
+
+0:43:11.4 --> 0:43:19.3
+you're using as well as um you know education and you know word of mouth and adoption really
+
+0:43:19.3 --> 0:43:23.8
+let's focus on education there like you obviously have a drive to educate people with these workshops
+
+0:43:23.8 --> 0:43:31.0
+the two of you across from me right now do you think those are like high leverage activities
+
+0:43:31.0 --> 0:43:35.8
+meeting people in person walking them through this stuff is what is the best way to educate
+
+0:43:35.8 --> 0:43:46.8
+I think there's just incredible value just being able to network with these people for us to just build out our own personal sort of local communities.
+
+0:43:47.6 --> 0:43:56.9
+I mean, education is crucial and it needs to be part of this journey in getting Bitcoin to where we want it.
+
+0:43:57.1 --> 0:44:04.6
+But doing these workshops one off at a time, it doesn't really scale really to the millions of people we need to really.
+
+0:44:04.6 --> 0:44:24.1
+But if you, you know, alongside your workshops, put out all these other materials, like we have, you know, if you put out video, written content, guides, I think that in conjunction with workshops can go a long way, I think.
+
+0:44:24.1 --> 0:44:33.3
+And we're like Johnny Appleseeds planting seeds all over the minds of potential Bitcoiners, pre-coiners now, potential Bitcoiners in the future.
+
+0:44:34.4 --> 0:44:38.3
+And the local network is very important.
+
+0:44:38.4 --> 0:44:46.3
+It's actually something that Justin Moon mentioned last night, the fact that he was down in Austin and just started a meetup because he wanted to meet Bitcoiners and like-minded people.
+
+0:44:46.5 --> 0:44:49.0
+And he's developed a great network just through that.
+
+0:44:49.0 --> 0:44:53.6
+But I've said this many times on this podcast, we are completely spoiled in the city with
+
+0:44:53.9 --> 0:45:00.1
+The amount of talented people working on Bitcoin and thinking about Bitcoin and working on people, Bitcoin, you being one of them.
+
+0:45:00.2 --> 0:45:02.2
+That's like how we met, the New York scene.
+
+0:45:03.5 --> 0:45:14.5
+Yeah, I mean, we're incredibly spoiled with, I think the New York scene might be the best in the world for, I mean, despite having awful things in New York state, like the BitLicense.
+
+0:45:14.7 --> 0:45:15.6
+Fuck you, Ben Walski.
+
+0:45:16.6 --> 0:45:19.0
+Don't speak that way about a Ripple board member.
+
+0:45:19.0 --> 0:45:21.4
+Hey, hey, hey
+
+0:45:22.2 --> 0:45:24.1
+Ben's just part of the revolving door, alright
+
+0:45:24.1 --> 0:45:25.4
+You can't fault him, alright
+
+0:45:25.4 --> 0:45:28.2
+Yeah, everyone's self-interested at the end of the day, I guess
+
+0:45:28.2 --> 0:45:30.6
+How much did that piss you off? Let's expand on this
+
+0:45:30.6 --> 0:45:32.3
+Go deeper into Ben Lossky
+
+0:45:32.3 --> 0:45:35.0
+You seem like this person in particular perturbs you
+
+0:45:36.2 --> 0:45:38.1
+Yeah, let's just say
+
+0:45:39.2 --> 0:45:42.6
+I, you know, actively tried to see what the cost of
+
+0:45:42.6 --> 0:45:46.4
+You know, spinning Bitcoin-related service up in New York
+
+0:45:46.4 --> 0:45:47.4
+And it was just a little
+
+0:45:50.0 --> 0:45:51.4
+It's really steep
+
+0:45:51.4 --> 0:45:52.7
+It's crazy
+
+0:45:52.7 --> 0:45:54.0
+It's like 500 grand
+
+0:45:54.0 --> 0:45:55.2
+It's so fucked up
+
+0:45:55.2 --> 0:45:56.8
+The bit license is so fucked up
+
+0:45:56.8 --> 0:45:58.5
+And then he joined the Ripple board afterwards
+
+0:45:58.5 --> 0:45:59.2
+Motherfucker
+
+0:45:59.7 --> 0:46:02.5
+It says he's protecting consumers with the bit license
+
+0:46:02.5 --> 0:46:08.0
+Yeah, I think like the $500,000 mark is like really conservative
+
+0:46:08.0 --> 0:46:10.2
+Because that's just the fees for processing everything
+
+0:46:10.2 --> 0:46:11.9
+But like honestly
+
+0:46:11.9 --> 0:46:15.2
+You gotta have the capital to back it up in case you lose funds
+
+0:46:15.2 --> 0:46:18.1
+You've got to have, you know, all these legal fees you're going to be paying.
+
+0:46:18.7 --> 0:46:20.2
+It's going to be upwards of $2 million.
+
+0:46:21.4 --> 0:46:25.7
+You know, tell me what kid in their bedroom is going to be able to scrap together $2 million
+
+0:46:25.7 --> 0:46:28.2
+to start up a Bitcoin startup in New York State.
+
+0:46:28.3 --> 0:46:29.0
+It's not going to happen.
+
+0:46:29.2 --> 0:46:33.4
+And then you can't compete with the guys who are like, like, let's say you're running,
+
+0:46:33.6 --> 0:46:38.0
+you're like, you're trying to create like the best online arcade that there is and you
+
+0:46:38.0 --> 0:46:38.7
+accept Bitcoin.
+
+0:46:39.1 --> 0:46:43.0
+Like you can't compete with someone launching it somewhere else because you have to KYC people
+
+0:46:43.0 --> 0:46:44.5
+for like $5 transactions.
+
+0:46:44.5 --> 0:46:49.1
+you have all this regulatory burden on top we had to squash a game that dj wanted to build
+
+0:46:49.1 --> 0:46:55.4
+stacking sats game i was like no i'm not sending anybody money or like creating any quasi gambling
+
+0:46:55.4 --> 0:46:59.6
+thing on our website while we're in new york state company yeah i mean around the bit license i almost
+
+0:46:59.6 --> 0:47:03.9
+started something like that and then the bit license passed i was like now i'm just gonna
+
+0:47:03.9 --> 0:47:09.6
+stick with my fiat job for a while yeah i know that feeling but yeah the new york bitcoin community is
+
+0:47:10.1 --> 0:47:17.6
+is rivaled maybe only by a few communities in the world and uh props to uh the guys at bit devs and
+
+0:47:17.6 --> 0:47:22.9
+pierre for really nurturing that and now we're losing pierre to austin so we all we all in new
+
+0:47:22.9 --> 0:47:27.0
+york need to step up our game and and keep nurturing it austin absolutely austin might
+
+0:47:27.0 --> 0:47:32.1
+take the number one spot once he moves down there that powerful uh austin bitcoin community well
+
+0:47:32.1 --> 0:47:37.6
+i'll never admit it i know the the noted megazord is forming you know put those guys in the same
+
+0:47:37.6 --> 0:47:41.6
+city it's going to get dangerous so uh yeah they'll have a citadel in a few years time
+
+0:47:42.8 --> 0:47:47.3
+that's the key we're just all building out our citadel networks i'm really looking forward to
+
+0:47:47.3 --> 0:47:52.2
+bitstein's uh you know little ranch where he's going to have his bluegrass band or his
+
+0:47:52.9 --> 0:47:57.3
+big brass band playing to his cattle it's going to be incredible i'm really looking forward to
+
+0:47:57.3 --> 0:48:03.0
+what those two guys do we need to bring back grazing cattle freaks it is an actionable thing
+
+0:48:03.0 --> 0:48:09.4
+we can do to uh to put more oxygen in the atmosphere you know cows they graze they eat
+
+0:48:09.4 --> 0:48:15.4
+grass they they help uh prevent monoculture then they move on and then they do that somewhere else
+
+0:48:15.4 --> 0:48:20.8
+and more grass comes and at the uh end of a couple grazing periods you have some more oxygen in the
+
+0:48:20.8 --> 0:48:28.4
+world no factory farming that was my uh grazing cattle tangent there i'm totally with you marty
+
+0:48:28.4 --> 0:48:32.8
+All right. I had one drink of this moonshine. It's hit me already
+
+0:48:34.0 --> 0:48:36.2
+It'll do it to you, especially if you're not used to it
+
+0:48:36.2 --> 0:48:42.5
+I was like drinking this stuff pretty much every day at lunch when we were on the island of Zagintos
+
+0:48:43.6 --> 0:48:49.7
+And oh man, I got into a real good groove just walking out from the restaurant onto the beach and passing out
+
+0:48:49.7 --> 0:48:50.8
+What's the Greek day like?
+
+0:48:51.6 --> 0:48:56.7
+Oh, man. Well, let me tell you. Yeah, you'll wake up at 10, you know, get to work 1130
+
+0:48:57.5 --> 0:49:03.6
+uh run the shop till like 2 p.m then you have a you know little afternoon siesta
+
+0:49:03.6 --> 0:49:06.3
+sort of spanner style till like 3 30 4
+
+0:49:07.7 --> 0:49:13.5
+you know it depends um you know everyone's got their own real thing going on but i fucking love
+
+0:49:13.5 --> 0:49:18.6
+that lifestyle when i was i did like 15 days in spain a couple years ago i didn't want to leave
+
+0:49:18.6 --> 0:49:22.1
+by the end but i also thought i was having a heart attack because i was eating so many fatty
+
+0:49:22.1 --> 0:49:28.2
+meats and cheese and bread and smoking a shit ton of cigarettes uncle marty gets a very cigarette
+
+0:49:28.2 --> 0:49:34.6
+trigger happy when he gives it up yeah it's crazy over there it's like what less than four euro a
+
+0:49:34.6 --> 0:49:39.9
+pack yeah thank god i'm not smoking anymore uh i would really have gone through a couple uh
+
+0:49:39.9 --> 0:49:45.8
+packs in greece for sure you know a european dart never killed anybody you know it's probably
+
+0:49:45.8 --> 0:49:53.5
+killed a couple million but we'll just gloss over that ah so what else do you want to talk about
+
+0:49:53.5 --> 0:49:56.9
+like what what's exciting you outside of lightning right now are you worried about
+
+0:49:58.0 --> 0:50:04.4
+uh anything uh at the protocol level of bitcoin are you excited for the prospect of bip taproot
+
+0:50:04.4 --> 0:50:12.0
+or snore and all that shit yeah taproot and snore they just all have so much promise uh
+
+0:50:13.0 --> 0:50:18.2
+you know i'm really uh just eager to see that stuff get fleshed out in the next couple of years
+
+0:50:19.2 --> 0:50:24.2
+but you know alas we gotta stay patient you know these are things that you don't want to
+
+0:50:24.2 --> 0:50:33.2
+add in haphazardly there's steps to it um yeah it's it's there's so much going on on the protocol
+
+0:50:33.2 --> 0:50:39.0
+level i mean as we go on it feels like you know things are sort of stagnates things sort of like
+
+0:50:39.0 --> 0:50:44.2
+cows fight like but there's still like amazing innovations coming on that's what we were saying
+
+0:50:44.2 --> 0:50:49.4
+like we had the the four cores to fight fork wars to fight about and we had the icos to shit on and it feels like we're
+
+0:50:49.4 --> 0:50:53.2
+in this like weird lull where like nobody has anything to fight about and they're like what
+
+0:50:53.2 --> 0:50:57.7
+the hell's going on just going at each other because we were just bored yeah it's like come
+
+0:50:57.7 --> 0:51:01.2
+on guys at the end of the day we're all working towards the same thing you know like there'll be
+
+0:51:01.2 --> 0:51:06.1
+another real thing to talk about soon enough we just got to tread water until then what do you
+
+0:51:06.1 --> 0:51:11.0
+think it is do you know what it is no i'm just saying it's just anybody's guess i don't know
+
+0:51:11.0 --> 0:51:15.5
+what it is what i'm like talking to uh acts of bilderberg and they let they let me know ahead
+
+0:51:15.5 --> 0:51:18.6
+of time i don't know you just gave me you just gave me a weird look like i know some shit's
+
+0:51:18.6 --> 0:51:25.1
+about to go down um i mean i i think yeah i mean it should be interesting i'm not sure it always
+
+0:51:25.1 --> 0:51:29.6
+catches you off guard i think i mean i guess the black size didn't that like took a while and boiled
+
+0:51:29.6 --> 0:51:36.2
+over and that was like kind of known yeah and some child porn porn but the ico shit came out of
+
+0:51:36.2 --> 0:51:43.8
+nowhere okay so based on like did it come out of nowhere i think so but did you think like you
+
+0:51:43.8 --> 0:51:50.2
+thought ethereum was gonna hit 1500 and like neo is gonna go wherever neo went and xrp was gonna
+
+0:51:50.2 --> 0:51:55.6
+hit like three and i didn't think that was gonna like that that cnbc was gonna be like talking
+
+0:51:55.6 --> 0:52:00.2
+about like digibite and shit i don't know you guys are uh excited for chain link to a thousand
+
+0:52:00.2 --> 0:52:05.9
+dollars yeah what the fuck was chain link was that like a 4chan it just launched right uh
+
+0:52:06.6 --> 0:52:10.9
+it's no i think it was around since last year is it like a meme blockchain or something like
+
+0:52:10.9 --> 0:52:19.3
+uh no it's not a meme blockchain they're trying to solve the oracle problem and it's a erc667
+
+0:52:19.3 --> 0:52:28.0
+token variation on ERC20. I'm not going to say anything mean about Chainlink. I'm going to say
+
+0:52:28.0 --> 0:52:34.0
+that it's very, very difficult to solve the Oracle problem that all these people are trying to solve
+
+0:52:34.0 --> 0:52:40.1
+because at the end of the road, no matter how brilliant your software setup is or how brilliant
+
+0:52:40.1 --> 0:52:45.4
+you think the incentives are, you're going to have to trust someone at the end of the day
+
+0:52:45.4 --> 0:52:48.8
+because this isn't, you know, data derived from the blockchain
+
+0:52:48.8 --> 0:52:50.4
+or values within that system.
+
+0:52:50.5 --> 0:52:52.2
+This is from, it's like external.
+
+0:52:52.9 --> 0:52:54.2
+Is it a solvable problem?
+
+0:52:54.3 --> 0:52:55.4
+I don't think it's a solvable problem.
+
+0:52:55.4 --> 0:52:56.7
+No, no, I don't think it's solvable.
+
+0:52:57.0 --> 0:52:58.3
+I mean, best of luck to them.
+
+0:52:58.3 --> 0:52:59.8
+This is what Augur tried to solve.
+
+0:53:00.3 --> 0:53:00.9
+Yeah, yeah.
+
+0:53:01.4 --> 0:53:02.8
+Just so the freaks out there.
+
+0:53:03.3 --> 0:53:04.3
+Yeah, it's very similar to Augur.
+
+0:53:04.6 --> 0:53:07.5
+Augur in particular, their markets got way fucked up immediately.
+
+0:53:08.6 --> 0:53:11.6
+You had people gaming their markets pretty heavily in the beginning, right?
+
+0:53:12.1 --> 0:53:12.5
+Yeah.
+
+0:53:12.5 --> 0:53:29.7
+Yeah. And this is like the same issue that MakerDAO has, right? The Oracle problem is that if your smart contract or whatever relies on an outside data source that can't be found on the chain, then you need someone to report that data.
+
+0:53:29.7 --> 0:53:31.9
+Yeah, so a good example is sports.
+
+0:53:32.1 --> 0:53:38.3
+Like if you have somebody betting on sports and you need the final score of the game to execute the bet,
+
+0:53:38.5 --> 0:53:44.6
+you have an Oracle who has you have espn uh cn ESPN, CNN, or not CNN, who else keeps scores?
+
+0:53:44.8 --> 0:53:46.0
+Fox Sports, whoever.
+
+0:53:46.6 --> 0:53:46.7
+Yahoo.
+
+0:53:47.0 --> 0:53:51.0
+Yahoo, they're Oracles, and they put up the final score.
+
+0:53:51.2 --> 0:53:56.1
+So you need something like that to put the final score into these markets too.
+
+0:53:57.2 --> 0:53:57.5
+Right.
+
+0:53:58.0 --> 0:54:00.9
+So the issue is finding one that's actually trust-minimized
+
+0:54:00.9 --> 0:54:02.8
+where you don't have a third party that you have to trust?
+
+0:54:02.9 --> 0:54:10.0
+Well, the biggest problem, these systems that claim to be solving the Oracle problem,
+
+0:54:10.1 --> 0:54:14.2
+that's my biggest worry about these systems is that they can grow to such an extent
+
+0:54:14.2 --> 0:54:17.2
+and they're successful for an extended period of time
+
+0:54:17.2 --> 0:54:21.3
+because the incentive to attack them is not there yet.
+
+0:54:21.3 --> 0:54:23.4
+But once you get a bunch of money onto these systems,
+
+0:54:23.4 --> 0:54:27.7
+and it is worthwhile to attack these oracles,
+
+0:54:29.0 --> 0:54:31.7
+that's when you'll see them finally getting attacked, right?
+
+0:54:31.9 --> 0:54:33.6
+And it'll be too late at that point.
+
+0:54:34.1 --> 0:54:35.0
+Yeah, absolutely.
+
+0:54:35.3 --> 0:54:36.6
+And, you know, with these oracles,
+
+0:54:37.5 --> 0:54:41.7
+you don't know when they could potentially go rogue.
+
+0:54:41.8 --> 0:54:44.7
+You know, they could do a sort of exit scam-like thing
+
+0:54:44.7 --> 0:54:48.1
+like a bad darknet seller where they're like,
+
+0:54:48.2 --> 0:54:51.2
+okay, yeah, we've been giving you the score of the Knicks game
+
+0:54:51.2 --> 0:54:56.3
+or whatever the hell, you know, honestly and accurately for the last three years.
+
+0:54:56.5 --> 0:55:02.0
+But, you know, maybe we change the results on the day we know the result is going to be fixed a certain way
+
+0:55:02.0 --> 0:55:05.6
+and we run away with a buttload of money.
+
+0:55:06.2 --> 0:55:06.3
+Yeah.
+
+0:55:06.9 --> 0:55:08.4
+Or just even, it doesn't have to be malicious.
+
+0:55:08.6 --> 0:55:13.1
+Like, imagine if, like, the MakerDAO oracles just reported the ETH price incorrectly
+
+0:55:13.7 --> 0:55:16.6
+for, like, a sustained period of time, like, by accident.
+
+0:55:16.8 --> 0:55:17.8
+Like, there could just be a...
+
+0:55:17.8 --> 0:55:19.4
+Just have margin calls for no reason.
+
+0:55:19.5 --> 0:55:19.7
+Yeah.
+
+0:55:19.7 --> 0:55:26.9
+we could just it could just be because you're still the the key with with reducing third
+
+0:55:26.9 --> 0:55:30.9
+party risk isn't just the third party being malicious right it's also the third party
+
+0:55:30.9 --> 0:55:36.4
+being negligent not even yeah totally that's always a risk all right so i have a good question
+
+0:55:36.4 --> 0:55:42.6
+for you if you were going to if you were a major world government and you were trying to kill
+
+0:55:42.6 --> 0:55:48.3
+bitcoin how would you do it yeah yeah okay so security researcher right seems like a good fit
+
+0:55:49.4 --> 0:55:54.1
+um yeah if let's really uh pop on the tinfoil hats for this one boys what do you think
+
+0:55:54.7 --> 0:55:59.5
+and my tinfoil hat is on if you're a government official please turn off the podcast now thank
+
+0:55:59.5 --> 0:56:04.4
+you i know you're all listening i know you're all listening trump turn it off yeah i know
+
+0:56:04.4 --> 0:56:14.8
+Barron's working with the computers. Barron's a big fan. Okay, so the biggest way for, well,
+
+0:56:14.9 --> 0:56:19.6
+the thing is, you know, there'd be so much coordination involved, but let me keep it
+
+0:56:19.6 --> 0:56:25.4
+simple. My biggest concern right now is the amount of backdoors and commercial chips right now,
+
+0:56:25.4 --> 0:56:33.5
+From Intel Management Engine to, you know, heck, what's it called?
+
+0:56:33.6 --> 0:56:39.6
+The Rock 64 chips have, you know, like a version of it and the Raspis and AMD chips.
+
+0:56:39.7 --> 0:56:44.8
+They all can be backdoored, you know, with these sort of systems.
+
+0:56:44.9 --> 0:56:49.4
+Like Management Engine, pretty much the idea behind it is you have like a fleet of Intel computers
+
+0:56:49.4 --> 0:56:54.9
+and you want to roll out a configuration change to it or a software update to the whole fleet at once.
+
+0:56:55.4 --> 0:57:06.2
+So, yeah, the chip manufacturers have built into this, you know, essentially a backdoor in which you can gain complete access of the computer.
+
+0:57:06.4 --> 0:57:13.0
+So, you know, what percent of Bitcoin nodes are running on open hardware?
+
+0:57:13.2 --> 0:57:23.6
+Something like a complete open alternative, like open power that Luke Dashger has been plugging a bit.
+
+0:57:23.6 --> 0:57:26.6
+But, you know, not many, I think.
+
+0:57:26.7 --> 0:57:28.2
+It's definitely less than 1%.
+
+0:57:28.2 --> 0:57:29.8
+It's like 50 people, right?
+
+0:57:29.9 --> 0:57:30.9
+Yeah, it's like 50 people.
+
+0:57:31.3 --> 0:57:36.4
+I was actually, I met Andrew DeSantis a couple years ago,
+
+0:57:36.4 --> 0:57:39.0
+and it was before Lightning was launched, and we were talking about it,
+
+0:57:39.1 --> 0:57:40.0
+and his biggest fear was that.
+
+0:57:40.2 --> 0:57:44.8
+We all go to Lightning, and every hardware device and chip is backdoorable,
+
+0:57:44.8 --> 0:57:48.2
+and you have the situation where a lot of the economic activity moves to Lightning,
+
+0:57:48.4 --> 0:57:50.9
+and then, again, going back to incentives to attack a network,
+
+0:57:50.9 --> 0:57:57.0
+that creates the incentive to to finally backdoor these systems yeah but you know
+
+0:57:57.0 --> 0:58:01.5
+while this is a huge concern of mine you know the actual difficulties in
+
+0:58:01.5 --> 0:58:04.8
+executing something exactly ridiculous what are the one of the logistics that
+
+0:58:04.8 --> 0:58:10.8
+would that have to happen to to attack these systems in this way you know like
+
+0:58:10.8 --> 0:58:16.4
+well first of all at what scale are we doing about re-attack attacking them all
+
+0:58:16.4 --> 0:58:19.5
+at once or re-attacking you know the tens of thousands of Bitcoin nodes all at
+
+0:58:19.5 --> 0:58:29.0
+once is there i don't know is that possible um we're trying to kill bitcoin here yeah so if you
+
+0:58:29.0 --> 0:58:35.1
+just take down a couple nodes you're not killing bitcoin yeah i mean from technical perspective it
+
+0:58:35.1 --> 0:58:39.7
+is and is taking down all the nodes killing bitcoin anyway because cold storage would still
+
+0:58:39.7 --> 0:58:45.9
+be fine yeah so you know everyone would still have a copy of the most recent blockchain right
+
+0:58:45.9 --> 0:58:49.1
+That's true. You can't kill all of them.
+
+0:58:49.4 --> 0:58:50.7
+You would have to kill every single one.
+
+0:58:51.2 --> 0:58:51.4
+Right.
+
+0:58:52.8 --> 0:58:58.2
+So, you know, really from a more practical standpoint, an attack you want to do would probably be ideological.
+
+0:58:58.5 --> 0:59:01.6
+It would probably be something in the form of BCH or BSV.
+
+0:59:02.6 --> 0:59:11.7
+And then that combined with, you know, sort of the FUD we saw the last few days where, you know, child pornographers are using Bitcoin.
+
+0:59:12.2 --> 0:59:16.4
+and them driving that home despite, you know, these arrests happening mostly a year ago.
+
+0:59:16.7 --> 0:59:18.2
+Did they only happen a year ago?
+
+0:59:18.4 --> 0:59:19.5
+They just announced it?
+
+0:59:19.8 --> 0:59:20.0
+Yep.
+
+0:59:20.7 --> 0:59:24.8
+And again, a fact that we should reiterate, we said it on Rabbit Hole Recap tonight,
+
+0:59:25.0 --> 0:59:27.3
+you said there was $300,000 over three years.
+
+0:59:27.5 --> 0:59:33.5
+Yeah, and there's like $2 billion in daily transactions a day for just Bitcoin in general.
+
+0:59:33.8 --> 0:59:38.2
+And then the site only had $300,000 over three years worth of Bitcoin.
+
+0:59:38.4 --> 0:59:40.1
+So, like, let's not paint all Bitcoiners.
+
+0:59:40.1 --> 0:59:41.5
+Yeah, I mean, it's just a stupid argument.
+
+0:59:41.7 --> 0:59:48.2
+because i think most people can see past the guys like you think bitcoin's the preferred currency
+
+0:59:48.2 --> 0:59:53.3
+of child pornographers but i think they they this is going to get it's going to be reoccurring like
+
+0:59:53.3 --> 0:59:57.4
+yeah i mean we're going to have terrorist attacks that are financed by bitcoin and stuff and
+
+0:59:57.8 --> 0:59:59.9
+Or they don't even have to be financed by Bitcoin.
+
+1:00:00.1 --> 1:00:01.8
+They just have to say they're financed by Bitcoin.
+
+1:00:01.8 --> 1:00:02.8
+Didn't that just happen in Germany?
+
+1:00:03.5 --> 1:00:03.8
+Yeah.
+
+1:00:04.2 --> 1:00:06.0
+Were they using Bitcoin in 3D printed guns?
+
+1:00:06.2 --> 1:00:06.8
+Were they really?
+
+1:00:07.4 --> 1:00:08.8
+Yeah, the synagogue shooter.
+
+1:00:09.0 --> 1:00:10.1
+Did he use Bitcoin?
+
+1:00:10.3 --> 1:00:13.2
+He got a donation from someone in Bitcoin.
+
+1:00:13.4 --> 1:00:14.5
+I don't know if he used it to buy his guns.
+
+1:00:14.5 --> 1:00:15.6
+They couldn't use Litecoin or something?
+
+1:00:16.2 --> 1:00:17.1
+I know, right?
+
+1:00:17.3 --> 1:00:18.2
+Like, come on, dude.
+
+1:00:18.4 --> 1:00:20.1
+Well, it's crazy.
+
+1:00:20.4 --> 1:00:21.4
+The future is going to get weird.
+
+1:00:21.4 --> 1:00:23.6
+And Matt, I know we're here interviewing Evan,
+
+1:00:23.7 --> 1:00:25.6
+but I want to bring up the tweet that you tweeted out the other day
+
+1:00:25.6 --> 1:00:29.2
+The future will be built on open software and hardware, right?
+
+1:00:29.9 --> 1:00:30.7
+Unprintable hardware.
+
+1:00:31.0 --> 1:00:33.2
+No, printable hardware and unprintable money.
+
+1:00:33.8 --> 1:00:34.1
+Yes.
+
+1:00:36.2 --> 1:00:37.8
+Like the 3D printing stuff.
+
+1:00:38.6 --> 1:00:39.8
+It's scary, but it's here.
+
+1:00:39.8 --> 1:00:40.7
+It's not going away.
+
+1:00:41.9 --> 1:00:42.8
+Yeah, unfortunately.
+
+1:00:44.1 --> 1:00:46.0
+The toothpaste is out of the tube on that one.
+
+1:00:47.0 --> 1:00:49.1
+What do you see proliferating from that?
+
+1:00:49.2 --> 1:00:50.6
+Are you into 3D printing at all?
+
+1:00:50.7 --> 1:00:52.4
+Does that fascinate you, the hardware aspect of it?
+
+1:00:52.6 --> 1:00:53.7
+Oh, absolutely.
+
+1:00:54.2 --> 1:00:54.9
+You know, I haven't really
+
+1:00:54.9 --> 1:00:56.9
+driven into it too deeply.
+
+1:00:57.4 --> 1:00:59.5
+I certainly want a 3D printer.
+
+1:00:59.8 --> 1:01:01.1
+I feel like it's becoming
+
+1:01:01.1 --> 1:01:03.4
+more feasible every year
+
+1:01:03.4 --> 1:01:04.5
+as the cost of getting
+
+1:01:04.5 --> 1:01:05.2
+one of these good ones
+
+1:01:05.2 --> 1:01:06.0
+really comes out.
+
+1:01:07.1 --> 1:01:08.1
+What's a good printer gown for?
+
+1:01:08.2 --> 1:01:09.6
+It used to obsolete so quickly.
+
+1:01:10.0 --> 1:01:10.8
+I was like,
+
+1:01:10.9 --> 1:01:13.2
+I'm very proud of my low time preference
+
+1:01:13.2 --> 1:01:14.2
+in this particular,
+
+1:01:14.8 --> 1:01:16.0
+in that particular industry
+
+1:01:16.0 --> 1:01:17.7
+because I came so close
+
+1:01:17.7 --> 1:01:19.2
+over the last like four years
+
+1:01:19.2 --> 1:01:20.2
+to buying one
+
+1:01:20.2 --> 1:01:21.2
+over and over again.
+
+1:01:21.3 --> 1:01:22.1
+And just every time I was like,
+
+1:01:22.4 --> 1:01:23.7
+I'm going to wait till next year.
+
+1:01:23.7 --> 1:01:26.5
+You're going to be the dude buying a $50,000 big screen TV.
+
+1:01:26.8 --> 1:01:30.4
+Dude, next bull run, my 3D printer is going to be fucking legit.
+
+1:01:31.0 --> 1:01:32.5
+Well, I'm going to come over and test that out.
+
+1:01:32.6 --> 1:01:33.0
+I got to.
+
+1:01:33.8 --> 1:01:37.6
+But, yeah, it's sort of like with ASICs, you know, like a lot of innovation at first.
+
+1:01:37.6 --> 1:01:38.8
+It sort of tampers off.
+
+1:01:39.9 --> 1:01:40.6
+Yeah, I don't know.
+
+1:01:40.6 --> 1:01:43.4
+With the 3D printing stuff, the gun stuff is really scary.
+
+1:01:43.5 --> 1:01:46.0
+I'd really like to see someone focus on the other end of it,
+
+1:01:46.0 --> 1:01:51.2
+maybe do some, you know, 3D printed vests or defense tools.
+
+1:01:51.9 --> 1:01:53.3
+You know, I mean, if all those...
+
+1:01:53.3 --> 1:02:02.6
+tools that's true too but you know i would like to see someone do like focus on kevlar or you know
+
+1:02:02.6 --> 1:02:11.8
+other sort of devices in that you know realm like maybe uh you know 3d printed drones or
+
+1:02:11.8 --> 1:02:18.0
+tools like that have that especially if you include like cnc like metal cutting yeah
+
+1:02:19.2 --> 1:02:20.4
+Programic metal cutting
+
+1:02:20.4 --> 1:02:22.7
+Yeah that's a whole other beast really
+
+1:02:22.7 --> 1:02:23.5
+The CNC stuff
+
+1:02:23.5 --> 1:02:26.1
+We kind of just group that into 3D printing now
+
+1:02:26.1 --> 1:02:27.1
+Yeah I know I know
+
+1:02:27.1 --> 1:02:28.2
+People sort of lump it together
+
+1:02:30.6 --> 1:02:32.1
+It's fucking fascinating
+
+1:02:32.1 --> 1:02:33.2
+I want a 3D printer
+
+1:02:33.2 --> 1:02:35.6
+I just want to print like regular household shit
+
+1:02:35.6 --> 1:02:36.4
+I just think it would be fun
+
+1:02:38.2 --> 1:02:40.4
+We could think it'd be fun um you could be print TFTC swag
+
+1:02:40.4 --> 1:02:41.4
+We can
+
+1:02:41.4 --> 1:02:42.6
+We do need more swag
+
+1:02:42.6 --> 1:02:44.8
+He has more swag than us
+
+1:02:44.8 --> 1:02:46.2
+His humble little app
+
+1:02:46.2 --> 1:02:50.4
+Yeah, how much stickers. Yeah, how you got swag at us stickers are dope
+
+1:02:50.4 --> 1:02:55.3
+Yeah, I got a die cut of the logo. Oh man. The logo is great
+
+1:02:55.3 --> 1:03:00.8
+I paid five dollars for it on Fiverr. You didn't pay with Bitcoin. No, unfortunately not
+
+1:03:00.8 --> 1:03:03.8
+My are you really in this to win it did?
+
+1:03:05.1 --> 1:03:07.2
+Listen, I mean, I guess my guy in Thailand
+
+1:03:08.0 --> 1:03:13.3
+There's a new site I was talking to someone about it that was like Fiverr
+
+1:03:13.3 --> 1:03:16.1
+It's like Fiverr, but with Lightning specifically.
+
+1:03:19.3 --> 1:03:22.2
+So you work for a security firm.
+
+1:03:22.4 --> 1:03:28.3
+What are the weirdest attacks or the attacks that you're protecting your clients against from?
+
+1:03:28.5 --> 1:03:31.1
+Are you allowed to talk about it?
+
+1:03:31.4 --> 1:03:32.1
+Yeah, sure.
+
+1:03:32.1 --> 1:03:33.2
+Let's talk about it a little bit.
+
+1:03:36.3 --> 1:03:39.8
+Do they vary a lot, or are you guys securing one specific?
+
+1:03:40.5 --> 1:03:48.7
+oh there's total variance and you know our system is designed to catch you know variation of attacks
+
+1:03:48.7 --> 1:03:52.6
+so i would say like the most common thing you're going to see is like a spear phishing you know
+
+1:03:52.6 --> 1:04:00.9
+the easiest way least technical least cost is to just send fake emails to the organization and see
+
+1:04:00.9 --> 1:04:06.8
+what you could uh whittle up from there absolutely you know you don't have to spend money on a on a
+
+1:04:06.8 --> 1:04:08.4
+zero-day that's going to cost, you know,
+
+1:04:08.7 --> 1:04:10.3
+hundreds of thousands, if not millions of dollars.
+
+1:04:11.2 --> 1:04:12.7
+And you're just trying to
+
+1:04:12.7 --> 1:04:14.9
+exploit fallible humans.
+
+1:04:15.2 --> 1:04:16.5
+So you're saying you can buy
+
+1:04:16.5 --> 1:04:17.7
+zero-days in the black market?
+
+1:04:18.0 --> 1:04:18.9
+Oh, yeah, absolutely.
+
+1:04:19.8 --> 1:04:22.6
+That's common. I didn't know that. I thought it was just people found them
+
+1:04:22.6 --> 1:04:24.2
+and exploited them. Well, I mean, you're not going to go on
+
+1:04:24.2 --> 1:04:26.2
+tour and go to on like tour and like go to zero day exploits dot what blah blah blah dot onion yeah there's
+
+1:04:28.3 --> 1:04:29.7
+zerodayexploits.blahblahblah.onion.
+
+1:04:30.7 --> 1:04:31.9
+Yeah, there's totally
+
+1:04:33.2 --> 1:04:34.1
+security researchers
+
+1:04:34.1 --> 1:04:36.4
+out there that have zero-days
+
+1:04:36.4 --> 1:04:39.5
+for all sorts of platforms and are willing to sell them
+
+1:04:39.5 --> 1:04:43.4
+to the highest bidding, you know, private security company
+
+1:04:43.4 --> 1:04:46.9
+or government or just whoever's willing to pay the most.
+
+1:04:47.0 --> 1:04:47.4
+What's that?
+
+1:04:47.4 --> 1:04:47.8
+What's that?
+
+1:04:47.8 --> 1:04:49.1
+What's that underground like?
+
+1:04:50.4 --> 1:04:51.8
+It's like kind of in the open.
+
+1:04:52.0 --> 1:04:54.1
+It's like one of the coolest things about it
+
+1:04:54.1 --> 1:04:59.5
+is that you can kind of extrapolate how secure a platform is,
+
+1:04:59.9 --> 1:05:03.2
+like how much people are willing to pay for a zero day.
+
+1:05:03.9 --> 1:05:04.4
+Right?
+
+1:05:04.5 --> 1:05:05.1
+Would you say that?
+
+1:05:05.3 --> 1:05:06.2
+The more, the less secure.
+
+1:05:06.9 --> 1:05:14.4
+The more expensive the more secure. Absolutely. Okay, because you can't get in if there's like a bunch of ways to get into a platform
+
+1:05:14.4 --> 1:05:17.0
+Then you're not gonna pay the top dollar for it, right? Yeah
+
+1:05:17.0 --> 1:05:24.2
+So I guess the most popular point around this lately was Android versus iOS as far as the
+
+1:05:24.2 --> 1:05:27.5
+you know cost of zero days have gone and I feel like
+
+1:05:28.2 --> 1:05:34.4
+Flipped right flipped from iOS being the most expensive to Android being the most expensive first time ever and the reasoning
+
+1:05:34.4 --> 1:05:39.6
+The thing behind a lot of that is that Android has so many different variations on their devices.
+
+1:05:39.8 --> 1:05:47.2
+All the manufacturers have different nuances in their software and their hardware to have, like, there's no real one-size-fits-all solution.
+
+1:05:47.4 --> 1:05:50.2
+Your hacker is going to be targeted to, like, a certain kind of phone.
+
+1:05:50.8 --> 1:05:58.6
+Whereas with iOS and iPhone, it might be possible, because they're all using the same exact version of the software, more or less,
+
+1:05:59.7 --> 1:06:04.5
+to, you know, buy one exploit and hit an iPad, iPhone
+
+1:06:04.5 --> 1:06:06.4
+from all these different generations all at once.
+
+1:06:06.5 --> 1:06:07.1
+Yeah, the fappening.
+
+1:06:07.3 --> 1:06:08.4
+You just hit him all at once.
+
+1:06:08.6 --> 1:06:09.0
+Oh, man.
+
+1:06:09.6 --> 1:06:11.4
+Well, the fappening was spearfishing, right?
+
+1:06:14.6 --> 1:06:16.1
+Yes, I think so.
+
+1:06:17.2 --> 1:06:20.4
+Yeah, don't hold me to that 100%, but I think it was spearfishing, yeah.
+
+1:06:21.4 --> 1:06:22.6
+Ah, fuck, I had a question.
+
+1:06:22.8 --> 1:06:23.2
+What was I going to say?
+
+1:06:23.8 --> 1:06:26.2
+That guy's in jail of how many years have you got?
+
+1:06:27.6 --> 1:06:28.4
+I don't know.
+
+1:06:28.6 --> 1:06:29.9
+I think it's like 15 years.
+
+1:06:30.2 --> 1:06:30.8
+He did something.
+
+1:06:31.0 --> 1:06:32.1
+How did he get caught again?
+
+1:06:33.8 --> 1:06:35.2
+Was he taunting them or something?
+
+1:06:35.4 --> 1:06:40.4
+No, I feel like he was trying to blackmail and do a little ransom action like that.
+
+1:06:40.4 --> 1:06:41.0
+I remember what I was going to ask.
+
+1:06:41.1 --> 1:06:43.0
+Is this an argument for multiple implementations?
+
+1:06:43.5 --> 1:06:46.1
+Can this equate to Bitcoin development and stuff like that?
+
+1:06:47.0 --> 1:06:47.6
+Oh, certainly.
+
+1:06:47.8 --> 1:06:52.0
+I mean, there's so many benefits you get by multiple implementations.
+
+1:06:52.2 --> 1:06:55.6
+I mean, yeah, I mean, perhaps you'd have a better product
+
+1:06:55.6 --> 1:06:58.3
+if you just had one implementation
+
+1:06:58.3 --> 1:06:59.9
+and all the devs were working on that,
+
+1:07:00.2 --> 1:07:02.3
+but then it's just not practical.
+
+1:07:02.6 --> 1:07:03.7
+People with different ideas
+
+1:07:03.7 --> 1:07:05.6
+are going to implement things in different ways.
+
+1:07:06.9 --> 1:07:09.9
+I really think it's generally a net benefit
+
+1:07:09.9 --> 1:07:11.6
+to have these different options.
+
+1:07:11.9 --> 1:07:14.6
+Let's say there's an exploit for one of the implementations
+
+1:07:14.6 --> 1:07:16.2
+and all those nodes get knocked down.
+
+1:07:16.6 --> 1:07:18.5
+Well, at least you have seven other implementations
+
+1:07:18.5 --> 1:07:20.8
+and all of those nodes stay up and maintain the network.
+
+1:07:21.4 --> 1:07:23.6
+And yeah, I understand the arguments against it.
+
+1:07:24.1 --> 1:07:25.4
+Let's go through them. What are they?
+
+1:07:27.3 --> 1:07:33.7
+so you have more implementations you have less eyes in the same place so your eyes are more
+
+1:07:33.7 --> 1:07:40.6
+decentralized looking at different stuff you know that means the code is going to be a little less
+
+1:07:40.6 --> 1:07:48.7
+thorough more chance for exploits less cohesion you're gonna have a lot of errors where the
+
+1:07:48.7 --> 1:07:55.5
+implementations are incompatible because you know stuff happens like that but generally speaking
+
+1:07:55.5 --> 1:08:02.0
+I largely think that, you know, diversity is good in this space and the benefits outweigh the cons.
+
+1:08:02.6 --> 1:08:07.0
+You would say it's different for layer one and layer two, right?
+
+1:08:07.2 --> 1:08:13.5
+Because layer one, the main issue with multiple implementations is consensus issues, right?
+
+1:08:13.7 --> 1:08:16.7
+And we don't have that issue with lightning as much.
+
+1:08:17.4 --> 1:08:21.8
+Yeah, it's a different animal altogether, I would say.
+
+1:08:21.8 --> 1:08:27.5
+yeah and you know there's different tolerances for it at uh you know different levels on the
+
+1:08:27.5 --> 1:08:35.1
+stack for sure it's like if uh if we had it basically 50 50 between two implementations
+
+1:08:35.1 --> 1:08:43.2
+on layer one and they had a consensus split like which is the true side that's an interesting
+
+1:08:43.2 --> 1:08:48.4
+point no that's a good thing like is there uh am i going to use this term correct i don't think so
+
+1:08:48.4 --> 1:08:49.1
+I'm not going to use it.
+
+1:08:49.2 --> 1:08:59.2
+Is there like a distribution at which like core has like 70% Libitcoin has 10% and not some whatever down from there make up the rest?
+
+1:08:59.3 --> 1:09:00.0
+Is that sufficient?
+
+1:09:00.6 --> 1:09:06.0
+Yeah, but then what is if core goes one way and Libitcoin and nots goes to the other?
+
+1:09:07.5 --> 1:09:09.1
+So it goes 30 to 70.
+
+1:09:09.5 --> 1:09:10.9
+Whose fault was the consensus?
+
+1:09:12.0 --> 1:09:13.9
+Yeah, no, that's a good point.
+
+1:09:14.9 --> 1:09:17.1
+But and then like this is what Eric Bosco said.
+
+1:09:17.1 --> 1:09:20.1
+Like you can't, and what you were alluding to earlier, people are going to have different ideas.
+
+1:09:20.2 --> 1:09:20.8
+They're going to do it.
+
+1:09:21.1 --> 1:09:27.0
+So how knowing, having that in mind, that no matter what you may argue for,
+
+1:09:27.2 --> 1:09:29.8
+which would be, and a lot of people would argue for a single implementation,
+
+1:09:30.1 --> 1:09:32.7
+people are, it's open source software and they're able to do it.
+
+1:09:33.4 --> 1:09:34.2
+It's a good question.
+
+1:09:34.8 --> 1:09:41.2
+Yeah, that's one of the funny things about dealing in this space and dealing with software and OSS, you know.
+
+1:09:42.7 --> 1:09:44.4
+You don't have a say in the matter, you know.
+
+1:09:44.4 --> 1:09:51.0
+like how many times was Bitcoin core forked and turned to shit and Satoshi
+
+1:09:51.0 --> 1:09:55.4
+didn't have any say in the matter. So, you know, similarly, I mean, you know,
+
+1:09:55.6 --> 1:09:59.6
+obviously it's a much smaller project. Uh, you know, uh, the equivalent,
+
+1:10:01.0 --> 1:10:04.8
+the equivalent of it is not quite the same, but, um, you know,
+
+1:10:05.0 --> 1:10:09.1
+I'm dealing with some people talking to me about forking Zeus and what do you
+
+1:10:09.1 --> 1:10:12.4
+feel about that? It's like, listen, man, I really have no say in the matter.
+
+1:10:12.4 --> 1:10:14.2
+Or if you want to do it, you can do it.
+
+1:10:14.3 --> 1:10:17.0
+And if I think it's good at the end of the day and I like it, I'll promote it.
+
+1:10:17.2 --> 1:10:17.7
+Sure, why not?
+
+1:10:17.7 --> 1:10:22.3
+Or if it's really good, I'm going to refactor it and push it upstream to Zeus.
+
+1:10:22.8 --> 1:10:24.7
+And you can't stop that either.
+
+1:10:27.8 --> 1:10:29.8
+What is a good amount of ego in this space, right?
+
+1:10:30.0 --> 1:10:35.0
+Like how, like, obviously we all want to get ours, right?
+
+1:10:35.2 --> 1:10:37.6
+You want to fucking build a dope app that everybody fucking uses.
+
+1:10:37.6 --> 1:10:41.5
+We want to build a dope podcast and newsletter that everybody listens to and reads.
+
+1:10:41.5 --> 1:10:45.8
+but at the end again it's a meritocracy and I think about this often like is there a point at
+
+1:10:45.8 --> 1:10:50.7
+which like uh somebody's better than me do I just not drop out but like acknowledge it
+
+1:10:52.4 --> 1:10:57.6
+I'm a little drunk off the moonshine right now uh no first of all you know we just got to stay
+
+1:10:57.6 --> 1:11:05.4
+humble this is going to be a long journey um it's going to take decades absolutely right
+
+1:11:05.4 --> 1:11:08.0
+but um i'm already a decade in
+
+1:11:10.6 --> 1:11:14.9
+my life i've spent not a decade but a good chunk of one
+
+1:11:17.0 --> 1:11:23.7
+decades yeah long run maybe long run we're all all of us here are definitely in for it and we
+
+1:11:23.7 --> 1:11:29.5
+know what we're getting ourselves into but you know as far as saying like who's better than
+
+1:11:29.5 --> 1:11:37.0
+you know another like okay personally i think tftc is the best podcast in the universe thank you sir
+
+1:11:37.0 --> 1:11:45.0
+you know it's very very honored and uh you know privileged to be on here but you know by what
+
+1:11:45.0 --> 1:11:52.3
+metrics you know in some other metric you might not be so good and a different podcast you know
+
+1:11:52.3 --> 1:11:58.3
+might also be good to listen to too it doesn't have to be a winner wins all thing no exactly
+
+1:11:58.3 --> 1:12:05.0
+except for in money well that's the thing that uh safe and i were talking about in the interview
+
+1:12:05.0 --> 1:12:09.4
+that aired today is value is subjective right like people will like different things in different
+
+1:12:09.4 --> 1:12:12.9
+ways in the eyes of the observer and that's actually what we're trying to do with bitcoin
+
+1:12:12.9 --> 1:12:19.1
+right is like give people the ability to imbue their subjective value and what they want and
+
+1:12:19.1 --> 1:12:25.4
+the best way to do that is to provide an apolitical neutral money that anybody can use to
+
+1:12:26.4 --> 1:12:27.9
+put forward their values, right?
+
+1:12:28.3 --> 1:12:30.4
+Yeah, absolutely. I mean, like, we all like
+
+1:12:30.4 --> 1:12:31.6
+the principles underlying
+
+1:12:32.6 --> 1:12:34.3
+Bitcoin at the end of the day, but if
+
+1:12:34.3 --> 1:12:36.3
+we just, you know, decreed
+
+1:12:36.3 --> 1:12:38.1
+by fiat, let's say, you know, Marty got
+
+1:12:38.1 --> 1:12:40.4
+declared president, and we forced everyone to use Bitcoin,
+
+1:12:40.7 --> 1:12:42.5
+that wouldn't be so cool, really.
+
+1:12:42.8 --> 1:12:43.8
+If we just
+
+1:12:44.3 --> 1:12:46.0
+forced people into it, that people couldn't
+
+1:12:46.0 --> 1:12:48.2
+voluntarily associate with Bitcoin,
+
+1:12:48.3 --> 1:12:50.6
+that would be pretty lame in my eyes.
+
+1:12:50.7 --> 1:12:52.1
+I think that's part of the
+
+1:12:52.1 --> 1:12:53.9
+beautiful thing about it. Like, we don't
+
+1:12:53.9 --> 1:13:00.9
+choose who our family is we don't choose which country we're born in and you know prior to this
+
+1:13:00.9 --> 1:13:08.4
+thing we didn't choose what our primary form of monetary exchange was but now we can you could
+
+1:13:08.4 --> 1:13:16.0
+opt in and it's all voluntary and it the second that bitcoin isn't for you or your values change
+
+1:13:16.4 --> 1:13:25.0
+you can walk away that's it yeah and people have walked away for now you can walk away for now
+
+1:13:25.0 --> 1:13:30.8
+yeah they'll be back no i'm just saying like in the future what other option you're gonna have
+
+1:13:30.8 --> 1:13:35.0
+well that brings up a good discussion about like when we are bitcoiners here like to shit on
+
+1:13:35.0 --> 1:13:42.2
+shit coins but like are we hypocritical for for shitting like who are we to uh yeah that's the
+
+1:13:42.2 --> 1:13:48.1
+thing like you know as much as I like to slam dunk on things at the end of the
+
+1:13:48.1 --> 1:13:52.2
+day like you know everyone well you know there's obviously gonna be nefarious
+
+1:13:52.2 --> 1:13:57.0
+actors but generally speaking people are trying to do the right thing and work
+
+1:13:57.0 --> 1:14:03.2
+towards what they think is right so you know like it when we go and we try to
+
+1:14:05.2 --> 1:14:11.1
+challenge the claims of all coiners we got to do so one respectfully and to you
+
+1:14:11.1 --> 1:14:17.0
+know with facts yeah logic has to prevail right yeah we can't be saying oh you're an asshole you're
+
+1:14:17.0 --> 1:14:24.9
+dumb shit whatever that only will get you so far but if you're able to um outmaneuver your opponent
+
+1:14:24.9 --> 1:14:28.9
+with logic right that's one thing i like seeing you hop into twitter that's all you happen to
+
+1:14:28.9 --> 1:14:35.8
+joe weisenthal's day oh joe weisenthal joe is awesome i think joe said we met him at uh josh's
+
+1:14:35.8 --> 1:14:41.4
+beefsteak shout out to josh love josh beefsteak josh he's the man uh you know also a member of
+
+1:14:41.4 --> 1:14:44.8
+the citadel helped us put together the whole workshop without him it wouldn't have worked
+
+1:14:44.8 --> 1:14:51.0
+yeah yeah but uh yeah joe wisenthal showed up i think uh josh invited him and we got to talk a
+
+1:14:51.0 --> 1:14:57.7
+little briefly but um man it was great seeing him uh he's always got great stuff on twitter going
+
+1:14:57.7 --> 1:14:58.6
+he's
+
+1:14:58.6 --> 1:15:06.6
+he's like he's a great troll he's unbelievable and yeah he's like he's just like it's like a
+
+1:15:06.6 --> 1:15:13.3
+stream of salmon this twitter and he's just got this huge net cast out and i'm like oh shit i
+
+1:15:13.3 --> 1:15:20.3
+got caught in joe's net again and i it's not my first time at the rodeo but like he knows how to
+
+1:15:20.3 --> 1:15:25.6
+push the right buttons and the right knobs and he's just a just a brilliant guy all around he's
+
+1:15:25.6 --> 1:15:31.0
+got odd lots and he's awesome on bloomberg i have a lot of respect for joe i do as well i've been a
+
+1:15:31.0 --> 1:15:35.9
+big fan of joe his career trajectory actually he's somebody who started out writing a newsletter on
+
+1:15:35.9 --> 1:15:40.9
+markets and wound up like on bloomberg like talking about what he was writing about it's
+
+1:15:40.9 --> 1:15:44.2
+very inspirational in that regard but then yeah if you guys haven't checked out the episode with
+
+1:15:44.2 --> 1:15:50.9
+joe we recorded like way over a year at this point um last summer it's very good he's a lot
+
+1:15:50.9 --> 1:15:55.6
+he triggers a lot of bitcoiners people get really pissed off at him but i think once you meet him
+
+1:15:55.6 --> 1:15:57.5
+You know that he's intentionally trying to troll
+
+1:15:57.5 --> 1:15:59.4
+And I think like today his thread brought up
+
+1:15:59.4 --> 1:16:01.2
+Very good points and we I agree
+
+1:16:01.2 --> 1:16:03.5
+With what he said like we need
+
+1:16:03.5 --> 1:16:04.1
+Better privacy
+
+1:16:05.8 --> 1:16:07.6
+privacy no his freezing he intentionally chose He's trying to
+
+1:16:07.6 --> 1:16:08.3
+Trigger everybody
+
+1:16:08.3 --> 1:16:11.4
+It's all by design but you know Joe's heart's
+
+1:16:11.4 --> 1:16:12.4
+In the right place
+
+1:16:12.9 --> 1:16:15.6
+But you know he if he doesn't
+
+1:16:15.6 --> 1:16:17.7
+Use bitcoin actively he will be
+
+1:16:18.8 --> 1:16:19.6
+Soon enough
+
+1:16:19.6 --> 1:16:21.2
+Joe I know you're listening you will submit
+
+1:16:21.2 --> 1:16:23.8
+You know it was funny that he did
+
+1:16:23.8 --> 1:16:30.9
+he did successfully call out like in the process he like triggered a lot of the more hardcore
+
+1:16:30.9 --> 1:16:38.0
+bitcoiners but like who he was targeting was like our bitcoiners and suits like our suits division
+
+1:16:38.0 --> 1:16:45.3
+and they he was correct in that and he he basically got them to like paint it for him
+
+1:16:45.3 --> 1:16:52.5
+is that they have to avoid all the controversial shit about bitcoin and paint it as this like
+
+1:16:52.5 --> 1:16:57.8
+really great like gold 2.0 settlement network which it is but just that right and not that
+
+1:16:57.8 --> 1:17:04.1
+like the dark money private money type of thing um and it's just like the dirty little secret of
+
+1:17:04.1 --> 1:17:10.1
+our industry like we all know it we all know that these guys go up on cnbc and um ignore that aspect
+
+1:17:10.1 --> 1:17:15.6
+and they say bitcoin is like perfectly easy to trace or whatever um but then like behind closed
+
+1:17:15.6 --> 1:17:21.0
+doors they're like it's important that you can use it privately otherwise it has no value yeah yeah
+
+1:17:21.0 --> 1:17:21.5
+Yeah, absolutely.
+
+1:17:21.7 --> 1:17:24.1
+I think he got a good rise out of one of the Winklevi twins
+
+1:17:24.1 --> 1:17:25.3
+because they're running the Gemini.
+
+1:17:25.4 --> 1:17:27.2
+Did you see he tweets like a fucking preteen?
+
+1:17:27.9 --> 1:17:31.2
+He was like doing you for you, like just a letter you.
+
+1:17:31.3 --> 1:17:33.3
+Yo, I'm working on getting him on the pod, all right?
+
+1:17:33.4 --> 1:17:35.6
+Hey, listen, let's give him the benefit of the doubt.
+
+1:17:36.0 --> 1:17:37.5
+There's limited characters on Twitter.
+
+1:17:38.1 --> 1:17:39.4
+This wouldn't have happened on Facebook.
+
+1:17:39.7 --> 1:17:39.8
+Yeah.
+
+1:17:40.9 --> 1:17:44.0
+But not only did he tweet like that with that grammar,
+
+1:17:44.1 --> 1:17:46.3
+he used the number four for four.
+
+1:17:47.2 --> 1:17:48.4
+It just like triggered me.
+
+1:17:48.6 --> 1:17:50.4
+But also his comment triggered me too.
+
+1:17:50.4 --> 1:17:55.6
+his comment was like if you've been to chain analysis you know that like this is every he's
+
+1:17:55.6 --> 1:17:59.6
+like he's like private bitcoin transactions are a thing of the past has nothing to do with what
+
+1:17:59.6 --> 1:18:04.4
+bitcoin gives value like he was completely off yeah yeah that's not true at all he wasn't one
+
+1:18:04.4 --> 1:18:11.5
+there are some like are better suits that go out on cnbc and stuff matt's getting matt's getting
+
+1:18:11.5 --> 1:18:17.8
+very passionate right now picking up on the levels they know they know uh that they're like kind of
+
+1:18:17.8 --> 1:18:19.6
+peddling shit a little bit about bitcoin being
+
+1:18:19.6 --> 1:18:21.6
+completely transparent but
+
+1:18:22.5 --> 1:18:23.7
+Cameron with that tweet
+
+1:18:23.7 --> 1:18:25.7
+he doesn't know he's
+
+1:18:25.7 --> 1:18:27.8
+just he's lost the plot a little bit
+
+1:18:27.8 --> 1:18:29.8
+yeah I mean the reality is
+
+1:18:29.8 --> 1:18:31.7
+it's nuanced right it's
+
+1:18:32.9 --> 1:18:33.9
+pseudonymous right
+
+1:18:33.9 --> 1:18:35.2
+right but
+
+1:18:35.2 --> 1:18:37.9
+it's all about how you interact with it and
+
+1:18:38.7 --> 1:18:39.8
+how you manage your
+
+1:18:39.8 --> 1:18:41.7
+UTXOs at the end of the day which
+
+1:18:41.7 --> 1:18:44.0
+determine whether your actions
+
+1:18:44.0 --> 1:18:45.8
+on it are really going to end up being anonymous
+
+1:18:45.8 --> 1:18:47.7
+at the end of the day but that's really fucking different
+
+1:18:47.7 --> 1:18:52.4
+difficult yeah you can't convey that in us so like have you ever had a utxo sometimes i have a
+
+1:18:52.4 --> 1:18:59.2
+utxo where i'm just like i'm not really positive where this came from not sure how it got there
+
+1:18:59.2 --> 1:19:06.2
+what what is for do i just are those sats dead to me are they worth it to me do i try and reclaim
+
+1:19:06.2 --> 1:19:12.1
+this like you're trying to like level this in your head and if you fuck up that leveling process
+
+1:19:12.1 --> 1:19:16.5
+six years down the line it could be used to link a bunch of things to you and you're fucked
+
+1:19:16.5 --> 1:19:34.1
+Yeah, absolutely. You got to be mindful of how much it is, where you potentially got it from, when you got it, how you potentially use it. All these different factors. Part of it is labeling your UTXOs, which Wasabi does very well.
+
+1:19:34.4 --> 1:19:35.7
+I like that they make it the default.
+
+1:19:36.3 --> 1:19:37.3
+Yeah, you have to.
+
+1:19:37.4 --> 1:19:39.5
+You have no choice. It's part of the flow.
+
+1:19:39.5 --> 1:19:41.0
+Yeah, you can't have a blank address.
+
+1:19:41.3 --> 1:19:43.0
+It's like not another wallet.
+
+1:19:43.2 --> 1:19:46.7
+It's not a very obvious process either.
+
+1:19:47.0 --> 1:19:50.8
+Or it's not very obvious that you should be labeling your UTXs.
+
+1:19:51.0 --> 1:19:52.2
+I think I got Casa to do it.
+
+1:19:52.2 --> 1:19:53.2
+I think they were about to do it.
+
+1:19:53.4 --> 1:19:53.6
+Boss.
+
+1:19:54.0 --> 1:19:56.1
+But every wallet should have labeling.
+
+1:19:56.1 --> 1:19:59.9
+And I think I actually like Wasabi's that they force you.
+
+1:20:00.1 --> 1:20:02.3
+Like Samurai, for instance, has labeling.
+
+1:20:02.7 --> 1:20:06.9
+But you have to go into the UTXO menu and label it after the fact.
+
+1:20:06.9 --> 1:20:13.8
+i that flow makes a lot of sense to me what is this receive address for type it in press generate
+
+1:20:13.8 --> 1:20:21.2
+you got it yeah it's uh it's pretty foolproof there but i think that there's a lot of confusion
+
+1:20:21.2 --> 1:20:30.6
+still after the fact like okay i i've mixed my uh you know all my bitcoin and they're all in these
+
+1:20:30.6 --> 1:20:36.0
+little bundles they're split point one btc each right but then what's the proper procedure for
+
+1:20:36.0 --> 1:20:42.2
+doing it afterwards 10 million saps 10 million saps yeah i mean that's the issue and that's what
+
+1:20:42.2 --> 1:20:48.3
+samurai tries to solve with their post mix tools uh like cahoots yeah it's so nuanced there's so
+
+1:20:48.3 --> 1:20:53.5
+many and at the end of the day it takes so much active thought by the individual right about the
+
+1:20:53.5 --> 1:20:59.1
+user that's the issue yeah you don't really want to be worrying about this when you're making
+
+1:20:59.1 --> 1:21:02.9
+transaction in the day it's like do i have the money to make the transaction or not right that's
+
+1:21:03.5 --> 1:21:09.4
+that's why like a future with something like p2 ep like entices me a lot but apparently there's
+
+1:21:09.4 --> 1:21:14.6
+some drawbacks like with the way you need to construct that transaction it's not very ux
+
+1:21:14.6 --> 1:21:19.4
+friendly but if you were to make every transaction a coin join basically where
+
+1:21:20.1 --> 1:21:25.6
+you're the recipient has to create an output as well you mix up that makes like a lot of sense
+
+1:21:25.6 --> 1:21:30.0
+we need them both to be online right yes that's the problem yeah that's what it is yeah it's a
+
+1:21:30.0 --> 1:21:38.9
+pretty big drawback yeah but just uh definitely a big drawback but uh just structurally thinking of
+
+1:21:38.9 --> 1:21:44.1
+a way in which we can achieve prep like something like that what with not having people not have to
+
+1:21:44.1 --> 1:21:47.5
+be online it could work that could work really well with something like bgc pay or something
+
+1:21:47.5 --> 1:21:52.0
+yeah right because you're paying a store you're online you're paying right they're online because
+
+1:21:52.0 --> 1:21:56.7
+they're running a lightning note anyway and they have to serve you an invoice yeah um at the same
+
+1:21:56.7 --> 1:22:02.0
+point you could just pay them in lightning that's true yeah yeah do you think yeah so will a lot of
+
+1:22:02.0 --> 1:22:06.2
+this activity be moved to to lightning will we have the uh just settlement transactions on the
+
+1:22:06.2 --> 1:22:10.8
+protocol one one of the under discussed things about lightning paying for something in lightning
+
+1:22:12.7 --> 1:22:19.6
+is even if you go through the whole process of not buying your coins through kyc which is hard
+
+1:22:19.6 --> 1:22:25.1
+as it is especially at scale um you go through like all the privacy hygiene and stuff one
+
+1:22:25.1 --> 1:22:28.4
+underappreciated thing that people don't realize is when you pay for things in bitcoin
+
+1:22:29.1 --> 1:22:33.7
+it can be tied to personal identifiable information and whether that's a shipping
+
+1:22:33.7 --> 1:22:37.6
+address whether that's an email address whether that's an ip address whether that's you know some
+
+1:22:37.6 --> 1:22:43.1
+kind of cookies in your browser or whatever some tracking token and then after you pay them you get
+
+1:22:43.1 --> 1:22:48.5
+change and that change in most wallets isn't labeled as we were saying before and then two
+
+1:22:48.5 --> 1:22:52.8
+years down the line you forget what that utxo is and that it's linked to your identity and you merge
+
+1:22:52.8 --> 1:22:58.5
+it with other things with lightning there's no change when you when you make that transaction
+
+1:22:58.5 --> 1:23:03.4
+even if that specific transaction is tracked because they have like watching nodes or whatever
+
+1:23:03.4 --> 1:23:09.1
+that there's no change there that's just sitting around just waiting to link you that's a very good
+
+1:23:09.1 --> 1:23:18.7
+point and uh no it is like are we do you think it's possible that we are so early on that these
+
+1:23:18.7 --> 1:23:25.5
+problems that uh may not be problems like maybe socially like people yeah no you always have
+
+1:23:25.5 --> 1:23:29.2
+chain analysis but like do you think we'll have to worry about this stuff as much in the future
+
+1:23:29.2 --> 1:23:32.0
+i guess that's the question i'm trying to get at well let's get easier we'll get more
+
+1:23:33.2 --> 1:23:37.7
+intuitive will uh there have to be less men will there be less mental costs basically
+
+1:23:38.6 --> 1:23:44.7
+i think that's an inevitability i mean i think first we're gonna have uh you know all these
+
+1:23:44.7 --> 1:23:51.9
+brilliant people are coming up with solutions to add privacy to the puzzle but you know we're also
+
+1:23:51.9 --> 1:23:59.3
+seeing the rate of innovation for these apps that the end user is uh you know interacting with
+
+1:24:00.3 --> 1:24:05.9
+it's just feels like a cambrian explosion of sorts as far as just think like a year ago think
+
+1:24:05.9 --> 1:24:11.7
+like where we were two years ago think about you really have incredible tools at our disposal
+
+1:24:11.7 --> 1:24:16.6
+thinking about trying to use the dime bag exactly a year ago i didn't have i wasn't on lightning yet
+
+1:24:16.6 --> 1:24:22.7
+a year ago yeah i didn't know you a year ago i met you a little bit before that
+
+1:24:22.7 --> 1:24:30.1
+it uh year and a half ago we missed we missed the anniversary we saw yeah wasabi had just launched
+
+1:24:30.1 --> 1:24:36.6
+i think samurai wouldn't whirlpool wouldn't launch for another five months or four months
+
+1:24:36.6 --> 1:24:41.3
+it's amazing you know i heard about wasabi for the satellites launched at this point yet
+
+1:24:41.3 --> 1:24:45.1
+yeah it was one of the one of the one of the best wasabi shows there is
+
+1:24:46.0 --> 1:24:48.7
+yeah the satellite i'm not sure how old that's been
+
+1:24:48.7 --> 1:24:52.2
+satellite's less than a year right yeah it's definitely the
+
+1:24:53.2 --> 1:24:58.4
+the shit post element of the satellite is very new that was hilarious presenting
+
+1:24:58.4 --> 1:25:01.8
+the sat node at peru college and they were like what's it used for like
+
+1:25:01.8 --> 1:25:07.7
+mainly shit posting right now mainly mainly alt coiners paying in
+
+1:25:07.7 --> 1:25:10.8
+lightning to talk shit on lightning it's so funny
+
+1:25:10.8 --> 1:25:14.9
+I think it's great I think it's the best advertisement going back to shilling
+
+1:25:14.9 --> 1:25:22.1
+wasabi I mean the biggest issue we have with Bitcoin privacy is that our main
+
+1:25:22.1 --> 1:25:26.6
+tool for it is coin join and lightning helps a lot because you can coin join
+
+1:25:26.6 --> 1:25:30.8
+and then open channels with it on like a tour node or something and then maybe
+
+1:25:30.8 --> 1:25:33.8
+you won't have to coin join in the future again but the issue with coin
+
+1:25:33.8 --> 1:25:39.6
+join is it costs us fees to do it minor fees transaction fees and is liquidity
+
+1:25:39.6 --> 1:25:47.4
+right we need more people to use it so it's actually one of those elements of bitcoin
+
+1:25:48.5 --> 1:25:53.2
+where i mean we have an incentive to shill it but people need to shill it right like we need
+
+1:25:53.2 --> 1:25:59.5
+like if you're a proper bitcoiner you should be mixing your coins you should be providing
+
+1:25:59.5 --> 1:26:04.3
+liquidity to other bitcoiners who need it right like yeah absolutely it's like running a note
+
+1:26:04.3 --> 1:26:15.3
+almost yeah for sure civic duty civic duty and um never mind we'll avoid that no we should appreciate
+
+1:26:15.3 --> 1:26:19.0
+you avoiding it okay i don't know what we're avoiding but i think you probably had a good
+
+1:26:19.0 --> 1:26:26.0
+gut reaction yeah it was a good gut reaction but no there's a lot of like that's the thing like
+
+1:26:26.0 --> 1:26:29.6
+there's so many things to take into consideration here's what i'll say there's so many things to
+
+1:26:29.6 --> 1:26:31.6
+take into consideration right now, I often
+
+1:26:31.6 --> 1:26:32.1
+wonder, like,
+
+1:26:33.9 --> 1:26:35.5
+I should preface this with
+
+1:26:35.5 --> 1:26:37.5
+we should always trend uh towards being hyper uh adversarial towards being
+
+1:26:38.8 --> 1:26:39.7
+hyper-adversarial
+
+1:26:39.7 --> 1:26:41.5
+and hyper-skeptical. Always, yeah.
+
+1:26:41.7 --> 1:26:42.3
+But, um,
+
+1:26:44.1 --> 1:26:45.5
+like, it seems like
+
+1:26:45.5 --> 1:26:47.4
+it's working, right? Like, maybe, like,
+
+1:26:47.4 --> 1:26:49.1
+are we, like, too paranoid? Like,
+
+1:26:49.7 --> 1:26:51.2
+are the problems we see as
+
+1:26:51.2 --> 1:26:53.5
+huge problems right now going to be huge problems
+
+1:26:53.5 --> 1:26:55.6
+in the future? Almost nobody is using CoinJoin
+
+1:26:55.6 --> 1:26:56.0
+right now.
+
+1:26:57.1 --> 1:26:59.2
+I think that's part of our thinking with, uh,
+
+1:26:59.8 --> 1:27:03.6
+Running into the workshop and having a focus on you know cold card wasabi
+
+1:27:04.4 --> 1:27:09.6
+It's just really to help us out first and foremost like let's get the people who are coin joining
+
+1:27:09.6 --> 1:27:13.7
+Let's give them a bigger anonymity set. Let's let's get as many people into this as we can
+
+1:27:13.7 --> 1:27:17.5
+It's pretty funny in the workshop. We Sybil attack the testnet network
+
+1:27:17.5 --> 1:27:22.8
+The testnet wasabi server just like the whole class all joined in and it was two people per
+
+1:27:23.3 --> 1:27:26.0
+So if some other guy was in there like we just knew everything
+
+1:27:26.0 --> 1:27:32.9
+yeah yeah so whereas the main net has like what up to 100 100 if it hits 100 it goes
+
+1:27:32.9 --> 1:27:40.1
+or every two hours i mean the the big thing with wasabi was we got bull bitcoin which boosts
+
+1:27:40.1 --> 1:27:45.9
+liquidity a lot um but it does appear like it's getting civil attacked right now so it's questionable
+
+1:27:45.9 --> 1:27:52.0
+how much of um how much anonymity it's providing well no yeah i mean also like how much of the
+
+1:27:52.0 --> 1:27:59.2
+bitcoin going in is like actual individuals yeah or or reverse or attack it right yeah because
+
+1:27:59.9 --> 1:28:04.5
+um they merge outputs after the fact they can reduce well then you have an ability then you
+
+1:28:04.5 --> 1:28:10.8
+have stupid fucking users like that dude who moved 12 000 bitcoin like off wobe into into wasabi
+
+1:28:10.8 --> 1:28:17.0
+no and like re-merged all his outputs after oh my god that could have been an attack but why would
+
+1:28:17.0 --> 1:28:21.5
+you do that on like from an exchange why wouldn't you like that just seemed like that just seemed
+
+1:28:21.5 --> 1:28:26.9
+like this fucking idiot it just seemed like yeah i mean you don't want to attribute to malice what
+
+1:28:26.9 --> 1:28:31.3
+can easily be attributed to stupidity in most cases the end result is the same because it
+
+1:28:31.3 --> 1:28:37.1
+doesn't matter even for him if if he didn't merge then it could have been a silent attack because
+
+1:28:37.1 --> 1:28:43.1
+he knew all of his own outputs but by merging then anyone could use that data to reduce everyone
+
+1:28:43.1 --> 1:28:47.7
+else's anonymity set right that's the only difference like if he didn't merge then he
+
+1:28:47.7 --> 1:28:52.8
+still knew yeah his UTX especially if the attack comes when you run multiple
+
+1:28:52.8 --> 1:28:56.4
+clients you have like six computers eight computers then all of a sudden you
+
+1:28:56.4 --> 1:29:00.9
+know 15 of the people in the this is why are you this is why they charge a fee
+
+1:29:00.9 --> 1:29:04.3
+besides that they want to make money but the idea is that like the attack
+
+1:29:04.3 --> 1:29:08.1
+resistant it's like the same ideas like lightning network where the attacker has
+
+1:29:08.1 --> 1:29:15.2
+to pay you know to pay into the network in order to do it I mean when we were
+
+1:29:15.2 --> 1:29:19.4
+talking about like attack from the u.s government well we were talking about just a major world
+
+1:29:19.4 --> 1:29:27.2
+government i mean i see the attack as or at least the first step i mean i think the forks might have
+
+1:29:27.2 --> 1:29:30.5
+been an attack i think they might have been trying to increase the block size to reduce node count
+
+1:29:30.5 --> 1:29:35.6
+and stuff like that yeah um and create division when that didn't work just mess up the resilience
+
+1:29:35.6 --> 1:29:40.0
+of the network you know you have bigger blocks naturally less people are going to run nodes and
+
+1:29:40.0 --> 1:29:43.6
+it's going to be easier to attack. But the next round of attacks is going to be
+
+1:29:45.3 --> 1:29:49.5
+already on this next year's tax form. We're going to have to check a box that says that we've
+
+1:29:49.5 --> 1:29:54.3
+sent, received, owned, whatever, interacted with Bitcoin or any other cryptocurrency. So that's
+
+1:29:54.3 --> 1:29:58.5
+a first disclosure. And then starting from here, what's going to happen is they're going to slowly
+
+1:29:58.5 --> 1:30:00.1
+get to the point where we
+
+1:30:00.1 --> 1:30:02.9
+We have to disclose every address, all our balances, all that stuff.
+
+1:30:03.2 --> 1:30:05.8
+And the question is going to be at that point.
+
+1:30:06.0 --> 1:30:08.3
+Are we going to fucking stand up and say, fuck you.
+
+1:30:08.3 --> 1:30:10.1
+I deserve some financial privacy.
+
+1:30:10.3 --> 1:30:13.7
+You don't have any business knowing all this shit.
+
+1:30:13.9 --> 1:30:14.7
+Fuck off.
+
+1:30:15.0 --> 1:30:18.2
+Well, that will only work if.
+
+1:30:18.2 --> 1:30:23.1
+No, if people stand up, sack up, and fucking fight for your right for financial freedom.
+
+1:30:23.2 --> 1:30:26.2
+And if they have the proper tools to actually cover their tracks.
+
+1:30:26.4 --> 1:30:26.8
+That as well.
+
+1:30:27.4 --> 1:30:33.7
+don't if they don't but no saying fuck you and writing it into like an indelible i'm not worried
+
+1:30:33.7 --> 1:30:39.3
+about the tools i'm more worried about the people standing up and saying fuck you i'm i've i'm confident
+
+1:30:39.3 --> 1:30:44.0
+the tools will be there i'm not as confident that people won't have the balls to stand up for the
+
+1:30:44.0 --> 1:30:48.7
+rights we need to get coin join apathy that's my biggest worry for bitcoin and i don't think
+
+1:30:48.7 --> 1:30:56.3
+like like how do we how do we get people like fucking cognizant of the fact that they have to
+
+1:30:56.3 --> 1:31:01.2
+worry about the shit like our the future of our digital world we are transitioning into a digital
+
+1:31:01.2 --> 1:31:07.6
+age and we have one or two ways we can go we can be completely surveilled we can be fucking cows
+
+1:31:07.6 --> 1:31:13.4
+on a digital panopticon or we can do the hard work it's not going to be easy it's going to be a lot
+
+1:31:13.4 --> 1:31:17.9
+harder it's going to be exponentially harder but it's going to be fucking worth it and we are
+
+1:31:17.9 --> 1:31:23.0
+literally at this turning point and again i'm not worried about the tools not being there i'm worried
+
+1:31:23.0 --> 1:31:29.0
+about people just rolling over and that like how do we light a fire under everybody's ass i'm saying
+
+1:31:29.0 --> 1:31:35.1
+is uh being i'm not yelling at you i'm just getting like fucking fired up on the moonshine
+
+1:31:35.1 --> 1:31:46.5
+being able to being able to deny that you that you use and own bitcoin um is way more defensible
+
+1:31:46.5 --> 1:31:50.3
+and harder to beat down from a societal angle
+
+1:31:50.3 --> 1:31:54.2
+than them knowing exactly how much you have,
+
+1:31:54.6 --> 1:31:55.6
+how you spend it,
+
+1:31:55.6 --> 1:31:57.3
+and you're just saying fuck you to them, right?
+
+1:31:57.4 --> 1:31:58.2
+Like, that's the key.
+
+1:31:58.2 --> 1:31:59.2
+I agree 100%.
+
+1:31:59.2 --> 1:31:59.8
+I agree.
+
+1:31:59.9 --> 1:32:00.9
+You got to back it up with action
+
+1:32:00.9 --> 1:32:02.1
+and, like, make it hard for them.
+
+1:32:02.1 --> 1:32:03.1
+Yeah, you tell the feds, like,
+
+1:32:03.2 --> 1:32:05.1
+oh, I lost it in, like, a boating accident.
+
+1:32:05.2 --> 1:32:07.3
+I'm not saying individually you go to the IRS,
+
+1:32:07.3 --> 1:32:08.5
+your IRS agent would be like,
+
+1:32:08.6 --> 1:32:09.2
+no, I'm not doing this.
+
+1:32:09.2 --> 1:32:11.7
+I'm saying we need a conversation to happen
+
+1:32:12.4 --> 1:32:13.6
+around the world, frankly.
+
+1:32:13.6 --> 1:32:16.2
+There needs to be a public discourse about this.
+
+1:32:16.3 --> 1:32:16.4
+Right?
+
+1:32:16.5 --> 1:32:22.0
+About what kind of world we want to live in and what kind of world we want to leave for our children.
+
+1:32:22.4 --> 1:32:22.7
+Right?
+
+1:32:22.9 --> 1:32:24.0
+And it's not happening.
+
+1:32:24.3 --> 1:32:26.7
+Dude, public disclosures are going to be the easiest thing.
+
+1:32:26.8 --> 1:32:28.1
+Like, why wouldn't they?
+
+1:32:28.3 --> 1:32:28.9
+No, discourse.
+
+1:32:29.1 --> 1:32:30.5
+So you need people to talk about the problem.
+
+1:32:30.8 --> 1:32:35.8
+I know, but I'm saying, regardless, like, it's going to come down to the same exact –
+
+1:32:35.8 --> 1:32:39.9
+like, people were saying they didn't want their Swiss bank accounts to be disclosed, right?
+
+1:32:40.0 --> 1:32:41.2
+Like, they had to disclose them.
+
+1:32:41.3 --> 1:32:43.3
+Like, the U.S. government has precedent here.
+
+1:32:43.4 --> 1:32:44.3
+This is like a –
+
+1:32:45.1 --> 1:32:50.9
+i'm surprised i get all this already i understand all this but it has gotten to a point where it's
+
+1:32:50.9 --> 1:32:57.7
+like i'm proverbially trying to shake everybody right now billy madison shaking you i'm not saying
+
+1:32:57.7 --> 1:33:03.1
+stay here as long as possible i'm saying wake the fuck up like again we have a decision to make
+
+1:33:03.1 --> 1:33:09.9
+we can be complacent roll over and roll into a fucking hellscape of a future where we can fight
+
+1:33:09.9 --> 1:33:13.1
+for something where people have freedom and it's all about freedom at the end of the liberty
+
+1:33:13.1 --> 1:33:17.7
+Like, I don't know what it is about, like, who I am,
+
+1:33:17.8 --> 1:33:21.0
+but I just have, like, a visceral hatred for a thought.
+
+1:33:21.1 --> 1:33:24.1
+Not hatred, but that physically shake
+
+1:33:24.1 --> 1:33:25.7
+when somebody tries to tell me what to do
+
+1:33:25.7 --> 1:33:27.5
+or dictate what I do in my life.
+
+1:33:27.7 --> 1:33:28.6
+It's not hatred.
+
+1:33:29.5 --> 1:33:31.4
+It's, you know, it's a questioning.
+
+1:33:32.2 --> 1:33:34.0
+It's evaluating what the reason you're doing.
+
+1:33:34.1 --> 1:33:35.0
+Can't have hate in your heart, freaks.
+
+1:33:35.1 --> 1:33:35.8
+It's all about peace and love.
+
+1:33:35.9 --> 1:33:38.4
+But, no, again, the moonshine's getting me more proud.
+
+1:33:38.7 --> 1:33:41.0
+But it's like, no, it's a...
+
+1:33:41.0 --> 1:33:42.0
+Yeah, yeah, it's moonshine.
+
+1:33:42.0 --> 1:33:44.0
+So Moonshine's a passionate drunk
+
+1:33:44.0 --> 1:33:45.6
+It's quite good
+
+1:33:45.6 --> 1:33:48.2
+No it's like a visceral
+
+1:33:48.2 --> 1:33:50.8
+Just like something is not right
+
+1:33:50.8 --> 1:33:52.0
+That's the way I'll put it
+
+1:33:52.0 --> 1:33:54.6
+I think that's the difference between us
+
+1:33:54.6 --> 1:33:55.7
+And the altcoiners
+
+1:33:55.7 --> 1:33:58.5
+I feel like bitcoiners are
+
+1:33:58.5 --> 1:34:00.7
+Somewhat philosophically
+
+1:34:00.7 --> 1:34:01.2
+Driven
+
+1:34:02.2 --> 1:34:04.5
+Whereas altcoiners are just trying to increase
+
+1:34:04.5 --> 1:34:06.6
+The fiat denominated
+
+1:34:06.6 --> 1:34:07.9
+Value in their bank accounts
+
+1:34:10.1 --> 1:34:11.5
+I don't disagree
+
+1:34:11.5 --> 1:34:15.3
+So what philosophically, like, what are the pillars of your philosophical leaning towards Bitcoin?
+
+1:34:18.3 --> 1:34:26.7
+I think it all stems essentially from this understanding or this belief, rather, that humans are inherently good.
+
+1:34:27.3 --> 1:34:29.6
+That we're put on this earth for a reason.
+
+1:34:32.8 --> 1:34:38.4
+That we thrive when we have opportunities, when we have freedoms.
+
+1:34:41.0 --> 1:34:43.9
+and when those things are taken away
+
+1:34:44.9 --> 1:34:47.7
+things get quite ugly and our opportunities go away
+
+1:34:47.7 --> 1:34:51.7
+and the overall health of the society diminishes
+
+1:34:51.7 --> 1:34:56.1
+I would say. Yeah, this is what we're dealing with
+
+1:34:56.1 --> 1:34:59.1
+freaks. Are you guys as worried as I am?
+
+1:35:00.0 --> 1:35:04.0
+About like the apathy part? Yeah, because you see it
+
+1:35:04.0 --> 1:35:07.7
+everywhere and even with real issues that affect people today
+
+1:35:07.7 --> 1:35:14.1
+whether it be hong kong or what's going on in yemen or you know even various nobody talks about
+
+1:35:14.1 --> 1:35:19.1
+yemen thank you for bringing up yemen yeah it's really messed up but but even stuff that happens
+
+1:35:19.1 --> 1:35:24.4
+in in the states that could affect anyone people don't want to worry about it at the end of the
+
+1:35:24.4 --> 1:35:28.5
+day people just want to go home at the end of the day after working nine to five and put on their
+
+1:35:28.5 --> 1:35:38.6
+favorite soap or whatever and drink their wine not worry about so yeah apathy is you know a huge
+
+1:35:38.6 --> 1:35:45.7
+hurdle i would say i would counter with two points uh the first point is there's very few
+
+1:35:45.7 --> 1:35:50.9
+things people care more about than their money so there's a very powerful incentive here okay
+
+1:35:50.9 --> 1:35:56.3
+that you don't see with other systems and then the second thing is we really just need a super
+
+1:35:56.3 --> 1:36:05.4
+hyper engaged uh like minority just like a really you know super passionate group of highly engaged
+
+1:36:05.4 --> 1:36:10.3
+people and that's like what we is that us yeah that's what we foster on like bitcoin twitter and
+
+1:36:10.3 --> 1:36:20.0
+on you know irc and telegram and podcasts and yeah absolutely and stuff right 100 and we're
+
+1:36:20.0 --> 1:36:24.7
+really you know is it enough like what's the ratio there we don't is it enough can't we just
+
+1:36:24.7 --> 1:36:31.1
+have like one of 20 people just be hyper whatever that's a lot five percent hey listen it was only
+
+1:36:31.1 --> 1:36:36.6
+what like three percent of the revolutionaries that took up arms against the british and that's
+
+1:36:36.6 --> 1:36:40.1
+all it took that's a good point it's a very good so maybe we might be overshooting it yeah
+
+1:36:40.1 --> 1:36:46.2
+three percenters there you go shout to them so it's three three percent is like one in twenty
+
+1:36:46.2 --> 1:36:54.4
+one in twenty seven or something uh yeah i'm trying to think about how many people in the
+
+1:36:54.4 --> 1:37:00.7
+what is there 8 billion right 133 it's all right it's the moonshot oh fuck we're not yeah yeah we're
+
+1:37:00.7 --> 1:37:08.7
+not too good at math here we're working on it it's all right um god damn it no but i do feel
+
+1:37:10.7 --> 1:37:15.1
+am i just wasting my breath like getting all pat like getting all worked up about this shit like
+
+1:37:15.1 --> 1:37:19.8
+is it am i just gonna be fucking fighting against the care and trying to get people to care
+
+1:37:20.6 --> 1:37:27.7
+yeah i mean i was trying to tell my cousin this because he's very passionate too um
+
+1:37:30.2 --> 1:37:36.7
+stop trying to red pill people so much and start working on the defense system for zion
+
+1:37:36.7 --> 1:37:45.5
+i feel because the either someone wants to hear this this red pilling of you know the values that
+
+1:37:45.5 --> 1:37:51.2
+we want to promote or they don't like it's not gonna you're not gonna move someone over like
+
+1:37:51.2 --> 1:37:55.6
+it's you're not being very humble thinking that you can move mountains like that so i think we
+
+1:37:55.6 --> 1:38:03.7
+we make more of an impact in our actions than our words i would say and we need to keep acting in a
+
+1:38:03.7 --> 1:38:09.3
+manner that are gonna that's gonna promote promote the values that we have i think that's very
+
+1:38:09.3 --> 1:38:13.7
+eloquently put i love that uh stop trying to feed people red pills and start building
+
+1:38:13.7 --> 1:38:15.0
+Zion's defenses
+
+1:38:15.7 --> 1:38:17.1
+I've never heard that one dude
+
+1:38:17.6 --> 1:38:19.8
+yeah I thought of it myself
+
+1:38:19.8 --> 1:38:20.8
+good I like that
+
+1:38:20.8 --> 1:38:22.1
+Zion would be a great name
+
+1:38:22.1 --> 1:38:23.0
+for a lightning app
+
+1:38:23.0 --> 1:38:23.8
+Zion
+
+1:38:25.5 --> 1:38:26.3
+some days
+
+1:38:26.3 --> 1:38:27.1
+better get
+
+1:38:27.1 --> 1:38:28.2
+better get the domain
+
+1:38:28.2 --> 1:38:29.1
+before Mac goes up
+
+1:38:29.1 --> 1:38:30.1
+well I mean Zion.com
+
+1:38:30.1 --> 1:38:31.2
+with Odell you know
+
+1:38:31.2 --> 1:38:32.1
+he's got all the domains
+
+1:38:32.1 --> 1:38:32.9
+Zion.com is definitely
+
+1:38:32.9 --> 1:38:33.9
+I don't stand a chance
+
+1:38:33.9 --> 1:38:34.5
+no yeah
+
+1:38:34.5 --> 1:38:35.4
+no I've definitely
+
+1:38:36.3 --> 1:38:37.4
+I was that
+
+1:38:37.4 --> 1:38:38.6
+that person
+
+1:38:38.6 --> 1:38:39.4
+trying to red pill people
+
+1:38:39.4 --> 1:38:40.4
+about Bitcoin at parties
+
+1:38:40.4 --> 1:38:41.7
+and all the time
+
+1:38:41.7 --> 1:38:42.1
+but
+
+1:38:42.8 --> 1:38:45.9
+But I've definitely taken the pedal off the metal
+
+1:38:45.9 --> 1:38:47.3
+the last two, three years.
+
+1:38:47.5 --> 1:38:50.4
+So Marty, what you need to do is just let people know
+
+1:38:50.4 --> 1:38:52.5
+that you're there, you're available for them.
+
+1:38:52.7 --> 1:38:55.3
+Anytime they are willing to take the red pill,
+
+1:38:55.5 --> 1:38:57.1
+you're there to talk to them about it
+
+1:38:57.1 --> 1:38:58.2
+and guide them in the right direction.
+
+1:38:58.2 --> 1:39:02.0
+But why try to fight something that they don't want?
+
+1:39:02.3 --> 1:39:04.0
+Some people don't want to be unplugged.
+
+1:39:04.2 --> 1:39:07.1
+That's my go-to right now.
+
+1:39:07.4 --> 1:39:08.9
+It is a lot less stressful.
+
+1:39:08.9 --> 1:39:14.7
+and uh you get in a bit more better conversations too people stop avoiding you at family parties
+
+1:39:14.7 --> 1:39:19.1
+yeah but if they ask you my issue now recently has been if they ask me what i do
+
+1:39:20.2 --> 1:39:24.8
+or like where i've been lately it's like oh i was in latvia why were you in latvia
+
+1:39:25.7 --> 1:39:30.6
+it's like oh i was i was at a bitcoin conference and then like at that point like you have no
+
+1:39:30.6 --> 1:39:35.4
+choice but to show bitcoin like why'd you well yeah but that's part of your actions too like
+
+1:39:35.4 --> 1:39:40.5
+Like, and it makes them think, like, it would be one thing if Matt was just a recluse in his bedroom just reading about it all day.
+
+1:39:40.6 --> 1:39:42.5
+But, like, Matt is going to conferences now.
+
+1:39:42.7 --> 1:39:43.7
+Matt's talking to all these people.
+
+1:39:43.8 --> 1:39:45.1
+Matt's running a podcast now.
+
+1:39:45.4 --> 1:39:47.9
+Like, it makes them think a little bit more than that, too, you know?
+
+1:39:48.8 --> 1:39:49.2
+Yeah.
+
+1:39:49.8 --> 1:39:51.0
+No, I, yeah.
+
+1:39:51.4 --> 1:39:56.4
+I think I'm interested to see what my family thinks of the Real Vision interview.
+
+1:39:57.0 --> 1:39:57.7
+It seemed like.
+
+1:39:57.7 --> 1:39:58.5
+I can't wait to watch it.
+
+1:39:58.5 --> 1:39:59.0
+I think some of the people, like.
+
+1:39:59.1 --> 1:40:00.1
+I think I'm going to do a trial membership.
+
+1:40:00.3 --> 1:40:01.1
+I'm interested to see if anybody.
+
+1:40:01.4 --> 1:40:02.3
+It's only a dollar for three months.
+
+1:40:02.6 --> 1:40:02.9
+Oh, that's bad.
+
+1:40:02.9 --> 1:40:05.3
+Especially anybody from my old work reaches out.
+
+1:40:05.4 --> 1:40:09.9
+One person has already, but, like, oh, my God, Bitcoin Marty is on Real Vision now?
+
+1:40:10.0 --> 1:40:10.9
+It's like, what the fuck?
+
+1:40:11.6 --> 1:40:14.9
+Even me, like, God, my fucking face on that recording.
+
+1:40:17.4 --> 1:40:19.5
+Sorry for the fat face for you because I'm going to stop drinking.
+
+1:40:19.7 --> 1:40:20.5
+It wasn't a fat face.
+
+1:40:20.5 --> 1:40:21.0
+You looked great.
+
+1:40:21.6 --> 1:40:22.1
+Thank you, Matt.
+
+1:40:22.2 --> 1:40:27.7
+I think, yeah, I mean, yeah, I think you don't focus on necessarily, like, pre-coiners.
+
+1:40:27.8 --> 1:40:31.4
+You focus on the people who are already interested.
+
+1:40:31.8 --> 1:40:32.5
+Here's a good question.
+
+1:40:32.5 --> 1:40:33.3
+They want to learn, right?
+
+1:40:33.5 --> 1:40:34.8
+What should we focus outside of Bitcoin?
+
+1:40:35.3 --> 1:40:43.1
+What parallel or tangential to Bitcoin do you think is something that could be helpful to its success that we should be championing?
+
+1:40:44.6 --> 1:40:51.5
+Instead of thinking big scale, how you're going to change the world or the country or New York State or the city,
+
+1:40:51.7 --> 1:40:58.3
+think about as local as you can and think about the people you interact with on a daily basis
+
+1:40:58.3 --> 1:41:00.6
+and what your interactions with them are like
+
+1:41:00.6 --> 1:41:02.0
+and how you could organize locally
+
+1:41:02.0 --> 1:41:04.9
+to meet people with the same ideas with you.
+
+1:41:04.9 --> 1:41:09.6
+I think the more direct and more local your actions are,
+
+1:41:09.8 --> 1:41:11.8
+the bigger of a real impact they are.
+
+1:41:11.9 --> 1:41:13.2
+What drives this philosophy?
+
+1:41:13.6 --> 1:41:16.0
+This is something that seems very well thought out in your mind.
+
+1:41:16.8 --> 1:41:20.8
+I think it all goes along with the decentralized nature of Bitcoin
+
+1:41:23.5 --> 1:41:25.6
+and just governments, really.
+
+1:41:25.6 --> 1:41:32.2
+like you're going to get more of an effect by going to your town's town hall meeting than you
+
+1:41:32.2 --> 1:41:38.1
+are a town hall meeting for New York City or New York State or Occupy Wall Street where they're
+
+1:41:38.1 --> 1:41:42.7
+trying to solve or Occupy Wall Street yeah sometimes you're just better off writing
+
+1:41:43.3 --> 1:41:49.0
+the software at home that people are going to interact with and trying to flood their minds
+
+1:41:49.0 --> 1:41:57.5
+with your viewpoints right do more more action more action i have a completely out of the box
+
+1:41:57.5 --> 1:42:04.6
+you know going back to the earlier conversation about zeus um so zeus the whole point of zeus
+
+1:42:04.6 --> 1:42:11.5
+is your mobile phone connected back to your um your routing node basically right or not necessarily
+
+1:42:11.5 --> 1:42:15.6
+a routing node i guess it could just be like a private consumer node yeah it could just be your
+
+1:42:15.6 --> 1:42:21.6
+regular node but the idea is you have another node set up somewhere in the world that you'd
+
+1:42:21.6 --> 1:42:28.9
+like to connect to and use that as your home base to make transactions from right so um one of the
+
+1:42:28.9 --> 1:42:34.7
+cool things is you know like early on right in the beginning that functionality was available
+
+1:42:34.7 --> 1:42:39.7
+but it was only available on on your local network right and now if you go through tor
+
+1:42:39.7 --> 1:42:43.8
+you can connect remotely wherever you are you can connect back to your node back at home right
+
+1:42:43.8 --> 1:42:51.1
+yep so do you think should people be concerned at all about the increased
+
+1:42:51.1 --> 1:42:57.1
+attack surface of having all the functionalities of their node on their
+
+1:42:57.1 --> 1:43:06.4
+phone is that something that what are your thoughts on that that is absolutely
+
+1:43:06.4 --> 1:43:13.6
+a concern to have I think passcodes don't use biometrics yeah you know stuff
+
+1:43:13.6 --> 1:43:18.3
+like biometrics like your face and your fingerprints, those aren't passwords. Those are usernames.
+
+1:43:18.5 --> 1:43:25.2
+You shouldn't be using them on anything really sensitive. So yeah, Zeus currently has a password
+
+1:43:25.7 --> 1:43:32.2
+function in there. It's not bulletproof. There's a couple of bugs in there, but generally speaking,
+
+1:43:32.5 --> 1:43:40.3
+it'll keep your app secure. We're going to be iterating on that in version 0.1.2, hopefully.
+
+1:43:40.3 --> 1:43:48.1
+um but you know there's still other things that can be done and should be done um so specifically
+
+1:43:48.1 --> 1:43:54.9
+speaking to lnd i am really really really looking forward to uh more customization
+
+1:43:54.9 --> 1:44:05.4
+over your macaroons right so um you know let's say you're connecting to a game on facebook and
+
+1:44:05.4 --> 1:44:07.3
+you want to do lightning transactions and
+
+1:44:07.3 --> 1:44:09.5
+it charges you every day
+
+1:44:09.5 --> 1:44:10.8
+to get some service.
+
+1:44:11.1 --> 1:44:13.2
+You probably don't want to give up your
+
+1:44:13.2 --> 1:44:15.1
+macaroon that has full
+
+1:44:15.1 --> 1:44:17.4
+read and write access to your node to Facebook.
+
+1:44:17.9 --> 1:44:19.5
+That's ridiculous. That's what we're doing
+
+1:44:19.5 --> 1:44:20.7
+to, but that's what
+
+1:44:21.5 --> 1:44:23.0
+Joule's solution was that for a little bit.
+
+1:44:23.1 --> 1:44:23.6
+That's what Joule was doing.
+
+1:44:24.0 --> 1:44:27.1
+And Zeus right now, if you want to have
+
+1:44:27.1 --> 1:44:29.3
+the ability to send
+
+1:44:29.3 --> 1:44:31.2
+payments right now, you have to give it the admin
+
+1:44:31.2 --> 1:44:33.0
+macaroon. But
+
+1:44:33.0 --> 1:44:35.1
+the things that they're working over
+
+1:44:35.1 --> 1:44:40.8
+on that on the lnd project i think roast beef is trying to tackle this one too
+
+1:44:41.9 --> 1:44:46.7
+is you're going to have these modular macaroons like so let's say in this hypothetical situation
+
+1:44:46.7 --> 1:44:51.9
+i painted with a facebook app you might want to say okay give this app about a thousand sats a
+
+1:44:51.9 --> 1:44:58.8
+day and then after that cancel all transactions and then from that macaroon you'll also be able
+
+1:44:58.8 --> 1:45:02.8
+to potentially audit all the transactions that got made with it at the end of the day
+
+1:45:03.1 --> 1:45:08.1
+And you're like, hmm, you know, Facebook is charging me, you know, a couple hundred extra satin.
+
+1:45:08.2 --> 1:45:09.1
+They said they would originally.
+
+1:45:09.1 --> 1:45:12.0
+Let me revoke the permissions from this macaroon altogether.
+
+1:45:12.6 --> 1:45:21.8
+So I think having more granular control over your node and more specifically the access control to your node is going to come a long way.
+
+1:45:21.8 --> 1:45:25.0
+And I think that's going to come much sooner than later.
+
+1:45:25.2 --> 1:45:27.0
+And I'm very much looking forward to it.
+
+1:45:28.0 --> 1:45:31.2
+That seems like it would be a huge improvement, right?
+
+1:45:31.2 --> 1:45:32.4
+because then you can just go into
+
+1:45:34.0 --> 1:45:35.0
+like set allowances
+
+1:45:35.0 --> 1:45:37.1
+or something like that, go on a website
+
+1:45:37.1 --> 1:45:39.0
+and let go. Granular permissions
+
+1:45:39.0 --> 1:45:40.0
+like we have on the phone.
+
+1:45:40.3 --> 1:45:43.1
+It would be even easier, like you would click the
+
+1:45:43.1 --> 1:45:45.1
+dime bag buy a thought button and it would just buy it.
+
+1:45:45.3 --> 1:45:45.8
+You wouldn't even have to
+
+1:45:47.4 --> 1:45:48.9
+fucking... No, but in this case it would be
+
+1:45:48.9 --> 1:45:50.9
+giving permissions to the app, right? So you'd still
+
+1:45:50.9 --> 1:45:52.3
+copy and paste or whatever.
+
+1:45:52.6 --> 1:45:55.0
+But if your extension had the permission...
+
+1:45:55.0 --> 1:45:57.0
+But then I could say, listen, I'll only give
+
+1:45:57.0 --> 1:45:59.2
+100 sats to TFTC a day
+
+1:45:59.2 --> 1:46:00.8
+and so I make sure.
+
+1:46:02.4 --> 1:46:05.7
+Matt and Marty aren't running away with my full stash or whatever
+
+1:46:06.8 --> 1:46:08.9
+No, but we wouldn't be pulling that from you, right?
+
+1:46:09.0 --> 1:46:09.9
+You'd be able to come to the site
+
+1:46:09.9 --> 1:46:11.4
+Oh, yeah, of course
+
+1:46:11.4 --> 1:46:14.5
+In this scenario, we're saying it's like a full application
+
+1:46:14.5 --> 1:46:16.0
+That you pass the whole macaroon to
+
+1:46:16.0 --> 1:46:17.8
+And you're not interacting with it with the wallet
+
+1:46:18.4 --> 1:46:21.1
+But still, like, you know, let's say Zeus hypothetically
+
+1:46:21.1 --> 1:46:23.4
+Had a Bugs or a backdoor or something
+
+1:46:23.4 --> 1:46:25.1
+It would be much more
+
+1:46:26.6 --> 1:46:28.2
+You know, you'd be much more reassured
+
+1:46:28.2 --> 1:46:30.0
+To know that you're passing it a macaroon
+
+1:46:30.0 --> 1:46:36.0
+that has a limit as to how many sats you could spend a day or a week or a month etc on rather
+
+1:46:36.0 --> 1:46:42.1
+than giving the app the you know full keys to the castle yeah i mean my thought was even like
+
+1:46:43.7 --> 1:46:48.8
+you know we spend all this time like buildings you spend all this time building like this node
+
+1:46:49.4 --> 1:46:54.7
+and it's all open source and you you try and do it all completely right and then
+
+1:46:56.1 --> 1:47:02.0
+You sync it with Zeus on your iPhone and you just run it all in a wall to guard and like inside
+
+1:47:02.6 --> 1:47:07.3
+Because you're on you're on iPhone too, right? No, I'm an Android guy. So
+
+1:47:07.3 --> 1:47:13.3
+So unfortunately at the moment to connect Zeus end-to-end with Tor you have to be on Android
+
+1:47:13.3 --> 1:47:18.5
+But we are looking at some solutions for running Tor within
+
+1:47:18.5 --> 1:47:24.2
+You know within Zeus on iOS you see what Greenwald figured it out
+
+1:47:24.7 --> 1:47:32.2
+Yeah, I was looking at GreenWallet's Swift code, and I think that's going to go a long way for enabling Tor support on other wallets.
+
+1:47:32.3 --> 1:47:40.4
+Obviously, there's other nuances that it's got to cover, like, for example, with Zeus, we like to use Tor Hint services, right?
+
+1:47:40.6 --> 1:47:47.1
+So you set up what port the Tor Hint service is on, and it will generate a Tor cookie for you.
+
+1:47:47.3 --> 1:47:52.8
+So if you don't have this cookie that's passed into Orbot, you can't access the service.
+
+1:47:52.8 --> 1:47:54.1
+It's going to look like it doesn't exist.
+
+1:47:54.7 --> 1:48:00.6
+it's not going to reply at all um so there's some nuance into how that could be added on an ios app
+
+1:48:00.6 --> 1:48:06.6
+and you know we need to navigate that landscape but it seems like um there's going to be a lot
+
+1:48:06.6 --> 1:48:13.7
+of advancements with um tor built into ios apps and blockstream and uh green wallet
+
+1:48:14.4 --> 1:48:22.0
+really illustrated that this week which then how does zap do it on iphone um don't quote me
+
+1:48:22.0 --> 1:48:28.8
+exactly i do not think that zap supports uh connections to tour addresses right now it can
+
+1:48:28.8 --> 1:48:34.8
+it supports remote but not through tour yeah it supports remote because you're not running through
+
+1:48:34.8 --> 1:48:40.2
+tour yeah our site yes so a lot of people right now are using this vpn like technology called
+
+1:48:40.2 --> 1:48:44.4
+zero tier to connect to i don't think that's what they're using either that's what noddle guys are
+
+1:48:44.4 --> 1:48:51.6
+using for a while right uh yeah i think they've plugged that a whole bunch yeah i don't think
+
+1:48:51.6 --> 1:48:58.6
+i'm pretty positive our our zap uh you like scanned a qr code yeah that's all i did i mean
+
+1:48:58.6 --> 1:49:04.0
+you could still connect to tor nodes and have the node communicated on tor it's just that i don't
+
+1:49:04.0 --> 1:49:11.8
+think it's possible to connect to your uh node from zap with tor right now but i think they're
+
+1:49:11.8 --> 1:49:15.8
+working on it i think uh i've seen them tweet about it yeah i mean the way i discovered your
+
+1:49:15.8 --> 1:49:21.6
+app was it was the androids app because they didn't have an android app for the longest time
+
+1:49:22.0 --> 1:49:27.3
+and you didn't have an iphone app for the longest time you still don't have one no no we do we have
+
+1:49:27.3 --> 1:49:33.2
+oh you have it you just can't connect remotely you just can't connect remotely and to access
+
+1:49:33.2 --> 1:49:37.9
+the app right now you need to go through test flight it's not on ios app store give me some
+
+1:49:37.9 --> 1:49:44.5
+access to that bitch i know man the apple restrictions are really crazy for me to even
+
+1:49:44.5 --> 1:49:48.9
+get on the app store i have to register as a company and you know this is a little early
+
+1:49:48.9 --> 1:49:54.4
+stages i'm not really sure where things are going to go exactly that's insane you have to be a
+
+1:49:54.4 --> 1:49:58.7
+registered company and then i think there's some other licenses you gotta have dude whereas google
+
+1:49:58.7 --> 1:50:04.1
+play i just sign up with my account i plug it drag the apk which is like the executable essentially
+
+1:50:04.1 --> 1:50:11.2
+onto the platform it uploads and just works it just works it's amazing even f droids less of a
+
+1:50:11.2 --> 1:50:17.8
+hassle where uh where can freaks help you where can they help me how can they help you how can
+
+1:50:17.8 --> 1:50:24.7
+they help me anywhere anywhere so uh we could use more people just using uh zeus they can download
+
+1:50:24.7 --> 1:50:30.4
+it from google play f droid if you've got an android and are into open source software like
+
+1:50:30.4 --> 1:50:35.6
+that or they can get on our test flight um you could access the links to all these things on
+
+1:50:35.6 --> 1:50:36.9
+ZeusLN.app
+
+1:50:36.9 --> 1:50:39.6
+If you're a programmer, I would really
+
+1:50:39.6 --> 1:50:41.5
+appreciate if you
+
+1:50:41.5 --> 1:50:43.6
+went and tried and checked out the code
+
+1:50:43.6 --> 1:50:45.7
+if you saw any bugs
+
+1:50:45.7 --> 1:50:47.1
+file an issue on GitHub
+
+1:50:48.6 --> 1:50:49.5
+join us on
+
+1:50:49.5 --> 1:50:51.5
+Telegram, we're on Telegram
+
+1:50:51.5 --> 1:50:53.4
+there's a link on the webpage or you could
+
+1:50:53.4 --> 1:50:55.3
+join the group, it's ZeusLN
+
+1:50:55.3 --> 1:50:56.6
+ZeusLN on Twitter
+
+1:50:57.4 --> 1:50:59.7
+and yeah, just if you like
+
+1:50:59.7 --> 1:51:01.9
+it, spread the word, tell your friends about it
+
+1:51:01.9 --> 1:51:03.6
+and try it out
+
+1:51:03.6 --> 1:51:05.9
+and just give us feedback.
+
+1:51:06.2 --> 1:51:08.3
+Any feedback, whether it be positive or negative,
+
+1:51:08.6 --> 1:51:10.6
+is always much appreciated in my book.
+
+1:51:11.4 --> 1:51:11.6
+Yeah.
+
+1:51:11.9 --> 1:51:12.3
+Wow.
+
+1:51:13.8 --> 1:51:14.5
+Go ahead.
+
+1:51:14.6 --> 1:51:15.2
+One more topic?
+
+1:51:15.6 --> 1:51:16.1
+Yeah, yeah.
+
+1:51:16.4 --> 1:51:18.8
+You want to talk about the Raspi Blitz at all?
+
+1:51:19.0 --> 1:51:20.4
+Your experiences with that?
+
+1:51:21.2 --> 1:51:22.6
+Yeah, Raspi Blitz.
+
+1:51:22.6 --> 1:51:24.3
+We don't talk about it enough on the podcast.
+
+1:51:25.1 --> 1:51:25.9
+Raspi Blitz.
+
+1:51:26.0 --> 1:51:29.1
+Is it the Lightning Implementation?
+
+1:51:30.0 --> 1:51:32.5
+Raspi Blitz is a...
+
+1:51:32.5 --> 1:51:33.3
+Not Lightning Implementation.
+
+1:51:33.3 --> 1:51:41.0
+It's a GitHub project and tutorial on how to put together your own lightning network node.
+
+1:51:41.4 --> 1:51:49.6
+So for $130 US, roughly, you get, I think, last time I did it, it was a Raspberry Pi 3.
+
+1:51:49.8 --> 1:51:51.3
+Now they do it with the 4, right?
+
+1:51:51.4 --> 1:51:52.5
+Oh, they've upgraded it. Excellent.
+
+1:51:53.0 --> 1:52:00.4
+Yeah, so the one I bought had a case, a Raspberry Pi 3, a display, which is a really nice touch.
+
+1:52:00.4 --> 1:52:08.9
+uh and then like uh spinning disk hard drive and this was like my first real lightning node um
+
+1:52:08.9 --> 1:52:14.3
+and you know after working with the project and talking to the maintainers we were actually able
+
+1:52:14.3 --> 1:52:19.8
+to get an integration there so we've got four really big integrations for zoos so raspy blitz
+
+1:52:20.6 --> 1:52:27.5
+noddle boss boss my node btc have you tried that yet i just learned about that this week
+
+1:52:27.5 --> 1:52:33.9
+No, but I'm thinking about turning the Raspi Blitz Pi into a MyNode BTC.
+
+1:52:34.2 --> 1:52:38.4
+I was listening to the podcast on Stefan Lavera's, and I've been poking into the group,
+
+1:52:38.4 --> 1:52:42.5
+and it seems like he has a full Tor integration setup, too.
+
+1:52:42.6 --> 1:52:46.2
+So if you want to use Zeus over Tor, I think that's a premium feature for them.
+
+1:52:46.4 --> 1:52:50.4
+That seemed, just at an arm's length, that seemed like a very sexy setup, very modular.
+
+1:52:51.7 --> 1:52:53.8
+Yeah, it seems very simple.
+
+1:52:54.0 --> 1:52:55.1
+The UI is straightforward.
+
+1:52:56.0 --> 1:52:57.0
+It's very affordable.
+
+1:52:57.0 --> 1:53:04.4
+So if you want to get like a pre-built solution, it's only like $280, which is—
+
+1:53:04.4 --> 1:53:05.2
+It comes pre-built?
+
+1:53:05.6 --> 1:53:06.8
+It comes pre-built.
+
+1:53:06.9 --> 1:53:11.1
+I think he syncs it, which, you know, there's trade-offs there.
+
+1:53:11.4 --> 1:53:14.8
+If you want to unsync it and sync it yourself, you could do that too.
+
+1:53:14.8 --> 1:53:19.9
+Do you think anyone should be using a spinning disk at the prices that SSDs are right now?
+
+1:53:20.2 --> 1:53:21.6
+No, no, no, no, no.
+
+1:53:21.6 --> 1:53:27.6
+And that is my biggest critique of the Raspi Blitz is that spinning disk hard drive,
+
+1:53:27.8 --> 1:53:30.6
+especially with the amount of writes that you're doing to it, more prone to failure.
+
+1:53:31.2 --> 1:53:37.3
+You are much better off biting the bullet, spend a little bit more, get the solid state drive.
+
+1:53:37.3 --> 1:53:38.4
+They're not that expensive anymore.
+
+1:53:38.9 --> 1:53:40.7
+No, they come down like all the time now.
+
+1:53:40.9 --> 1:53:41.2
+It's fantastic.
+
+1:53:41.3 --> 1:53:43.0
+So like a one terabyte is what, like $60?
+
+1:53:45.4 --> 1:53:46.7
+What's the difference between the two?
+
+1:53:47.0 --> 1:53:47.4
+It's close.
+
+1:53:48.5 --> 1:53:50.4
+One is a spinning disk.
+
+1:53:50.4 --> 1:53:56.5
+It's much more affordable it we've been using them in computers for you know decades now
+
+1:53:56.5 --> 1:54:02.7
+But since there's all these metal spinning components going on in them. They're you know more likely to break
+
+1:54:02.7 --> 1:54:06.5
+You know you've got like a little needle that's reading and writing from it
+
+1:54:07.3 --> 1:54:12.9
+There's stuff to bound to get messed up whereas SSD is like completely flash nothing is moving at all
+
+1:54:12.9 --> 1:54:14.2
+You're just pumping
+
+1:54:14.8 --> 1:54:17.3
+Pumping pure data into it. They're way fucking slower
+
+1:54:18.4 --> 1:54:23.9
+Yeah, yeah, and that's a huge bottleneck. I would say when you switch to an SSD when you're running in a lightning node
+
+1:54:23.9 --> 1:54:31.1
+Especially initial block download the initial block download the time it takes for that is goes down by
+
+1:54:32.1 --> 1:54:37.0
+By so much. It's really significant to be honest. You're gonna save yourself a lot of headache
+
+1:54:37.0 --> 1:54:44.2
+You're gonna save yourself from crashes. I had my Raspi blitz crash a couple times when it was on
+
+1:54:45.2 --> 1:54:46.7
+a spinning disk hard drive.
+
+1:54:47.6 --> 1:54:48.2
+So, yeah.
+
+1:54:49.2 --> 1:54:51.0
+If you're serious about this
+
+1:54:51.0 --> 1:54:53.1
+and you want to interact with Lightning
+
+1:54:53.1 --> 1:54:54.4
+and have a 24-7 node,
+
+1:54:54.6 --> 1:54:57.6
+use an SSD and use static channel backups
+
+1:54:57.6 --> 1:54:59.5
+to, like, a USB you plug into there.
+
+1:55:01.8 --> 1:55:04.2
+And now you're all wiser
+
+1:55:04.2 --> 1:55:06.4
+after having spoke to Evan Clutis.
+
+1:55:06.5 --> 1:55:08.3
+Evan, fuck, man.
+
+1:55:08.7 --> 1:55:10.0
+Do you have any, like, parting notes?
+
+1:55:10.1 --> 1:55:13.2
+Like, anything you want to freeze to focus on?
+
+1:55:13.2 --> 1:55:19.1
+almost two hours in here this is my uh this has been a hell week for your boy here oh man
+
+1:55:19.6 --> 1:55:26.1
+i i it's just been great like i was nervous about this but because honestly i'm a huge fan of the
+
+1:55:26.1 --> 1:55:32.3
+podcast like when i crushed it when i was building zeus you know how many episodes of fucking tftc
+
+1:55:32.3 --> 1:55:39.2
+i listened to it really helped push it all i'm sorry dude i'm sorry you had to listen to all my
+
+1:55:39.2 --> 1:55:43.1
+stupid thoughts no it's all right it was much appreciated every episode I learned a little
+
+1:55:43.1 --> 1:55:49.0
+something but um yeah I'd want to leave the freaks with a little parting note a little quote
+
+1:55:49.0 --> 1:55:56.1
+to just you know get the engine revving and try to stimulate some thoughts um this quote is by
+
+1:55:56.1 --> 1:56:04.6
+Ayn Rand I'm not the biggest fan of uh objectivism and her philosophy per se but I think this quote
+
+1:56:04.6 --> 1:56:08.3
+really resonated with me and I would like to share with everyone so it goes
+
+1:56:08.3 --> 1:56:16.2
+like this civilization is the progress toward a society of privacy the
+
+1:56:16.2 --> 1:56:21.0
+savages whole existence is public and ruled by the laws of this tribe
+
+1:56:22.4 --> 1:56:29.9
+civilization is the process of setting man free from men peace and love freaks
