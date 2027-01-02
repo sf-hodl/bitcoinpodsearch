@@ -1,0 +1,3257 @@
+0:00:00.8 --> 0:00:04.1
+This episode of Tales from the Crypt is sponsored by the Cash App.
+
+0:00:04.2 --> 0:00:05.7
+You freaks already know all about them.
+
+0:00:05.7 --> 0:00:07.1
+They're helping us stack sats.
+
+0:00:07.3 --> 0:00:11.1
+They've also been the number one finance app in the App Store for the last two years.
+
+0:00:11.4 --> 0:00:15.5
+They're the first peer-to-peer payments app to allow you freaks to buy Bitcoin.
+
+0:00:15.7 --> 0:00:18.7
+It's the easiest way in the U.S., in my opinion.
+
+0:00:18.8 --> 0:00:21.7
+No more having to wait five days for your ACH transfer to come through.
+
+0:00:22.1 --> 0:00:24.5
+With Cash App, you can buy Bitcoin instantly.
+
+0:00:24.8 --> 0:00:26.2
+And then when you're ready to take full ownership,
+
+0:00:26.2 --> 0:00:43.9
+When you are comfortable taking possession of your UTXOs and custodying your own private keys, just use the Cash App to scan an external wallet's QR code and send your Bitcoin off where you can copy and paste the address into the Cash App and take custody of your own Bitcoin.
+
+0:00:43.9 --> 0:00:51.3
+Cash app also comes with standard banking features like direct deposits, other things that your bank doesn't offer like the boost program.
+
+0:00:51.6 --> 0:01:04.6
+The cash card, which is customizable and comes with the boost program, helps you instantly save anytime you use it at Lyft, Whole Foods, Chipotle, Chick-fil-A, Starbucks, Dunkin' Donuts, local coffee shops, which is my favorite.
+
+0:01:04.8 --> 0:01:08.3
+I used it two hours ago down the street and saved a dollar.
+
+0:01:08.7 --> 0:01:12.7
+Download the cash app today from the App Store, Google Play Store Freaks, and keep stacking sats.
+
+0:01:13.3 --> 0:01:19.4
+hope you enjoy this conversation with ruben from bitter i know matt and i had a really fun time
+
+0:01:19.4 --> 0:01:34.6
+talking with him okay what is up freaks welcome back to tales from the crypt it's your boy marty
+
+0:01:34.6 --> 0:01:40.2
+bent here in the studio for recording number two of the day matt and i just ripped a rabbit hole
+
+0:01:40.2 --> 0:01:45.0
+recap that just went live so hope you freaks are liking that we're sitting down with a very special
+
+0:01:45.0 --> 0:01:50.0
+guest he's come all the way from portugal uh just to come on tales from the crypt i'd like to
+
+0:01:50.0 --> 0:01:55.3
+introduce you freaks to the founder ceo and one-man team behind bitter ruben waterman ruben
+
+0:01:55.3 --> 0:01:59.6
+welcome to the podcast hey thanks thanks for inviting me thanks for coming man it seems like
+
+0:01:59.6 --> 0:02:07.6
+you had uh the most pleasant uh new york city uh customs yeah it was super fast just 20 minutes
+
+0:02:07.6 --> 0:02:13.0
+like what's going on here you guys actually want tourists yeah yeah i've been uh i've been a big
+
+0:02:13.0 --> 0:02:17.5
+hater on the on the uh customs in the last internet last few international trips it's
+
+0:02:17.5 --> 0:02:21.7
+been very hard for me and i'm happy to hear that your your experience was seamless because it's a
+
+0:02:21.7 --> 0:02:26.8
+pretty terrible introduction to new york city is jfk customs i don't think i've ever heard one
+
+0:02:26.8 --> 0:02:32.6
+positive thing ever said about new york city here's the first there you go rubens with the first
+
+0:02:32.6 --> 0:02:38.6
+We forgot the third mic before we recorded Rabbit Hole Recap.
+
+0:02:38.8 --> 0:02:42.7
+So Matt scooted back to his apartment to pick up that mic.
+
+0:02:42.8 --> 0:02:44.7
+And while we were there, I was diving into your tale.
+
+0:02:44.7 --> 0:02:45.5
+I think it's very interesting.
+
+0:02:45.6 --> 0:02:48.5
+So as we do on Tales from the Crypt, how did you find Bitcoin?
+
+0:02:48.8 --> 0:02:51.1
+You seem to have a very funny story.
+
+0:02:51.5 --> 0:02:55.8
+Yeah, so while I was studying, I studied abroad for a while in Boston in the U.S.
+
+0:02:56.3 --> 0:03:00.3
+And one of my roommates was like, oh, you guys have to look into Bitcoin.
+
+0:03:00.5 --> 0:03:02.1
+And this was kind of the crazy roommate.
+
+0:03:02.1 --> 0:03:07.5
+and i was like oh whatever and they were he was like yeah that's what they use on on on silk road
+
+0:03:07.5 --> 0:03:13.3
+you know like this this dark web and i was like not really intrigued by bitcoin but this dark web
+
+0:03:13.3 --> 0:03:19.8
+sounded interesting so i i got the tor browser and uh figured out the onion address for silk road
+
+0:03:19.8 --> 0:03:25.4
+and i just saw like all these weird things that you know were for sale and everything was priced
+
+0:03:25.4 --> 0:03:30.3
+in bitcoin so i was like that kind of scared me off and i was like oh no no no bitcoin for me
+
+0:03:31.5 --> 0:03:37.1
+and this was you were studying in the states was 2011 yeah this was 2011 yeah so you have a very
+
+0:03:37.1 --> 0:03:42.4
+uh very common story where you find it on the silk road and then a couple years later it comes back
+
+0:03:42.4 --> 0:03:47.0
+to tap you on the shoulder and says hey yeah so then in my uh last year of the bachelor back in
+
+0:03:47.0 --> 0:03:54.1
+holland um one of the major dutch banks asked a couple of students from my university like hey
+
+0:03:54.1 --> 0:03:59.8
+can you send in like a couple of students every friday for three or four months and study bitcoin
+
+0:03:59.8 --> 0:04:06.6
+for us and see what we should do with it and uh well we were a team of six all the other guys they
+
+0:04:06.6 --> 0:04:10.3
+don't do anything with bitcoin but i stuck with it because i was like oh if this actually is going
+
+0:04:10.3 --> 0:04:19.9
+to work it's amazing what uh what sort of piqued your interest about it um it being not inflatable
+
+0:04:19.9 --> 0:04:26.3
+it's like my main yeah what what got me into it it's like the the supply is fixed it 21 million
+
+0:04:26.3 --> 0:04:30.6
+and nobody can ever create more of it just like i mean this was while we were going through the
+
+0:04:30.6 --> 0:04:36.7
+2008 financial crisis and just quantitative easing all over and i was like oh i mean
+
+0:04:37.3 --> 0:04:42.4
+say goodbye to your savings so what was it like experiencing that crisis as a european i mean we
+
+0:04:42.4 --> 0:04:46.6
+we talked we have a lot of guests to come through and talk about uh the american point of view of
+
+0:04:46.6 --> 0:04:53.3
+the global financial crisis what were you seeing over in holland um i think overall in europe i
+
+0:04:53.3 --> 0:04:59.8
+think we saw even more um inter like the government intervening even more than here
+
+0:04:59.8 --> 0:05:06.0
+like we had not a single bank collapse i mean not really like everyone got bailed out except
+
+0:05:06.0 --> 0:05:13.6
+for cyprus um like here at least i believe some major companies went bust in the 2008 financial
+
+0:05:13.6 --> 0:05:19.4
+crisis and not in europe i let a couple go lehman selman brothers like kind of went fake bust right
+
+0:05:19.4 --> 0:05:23.8
+yeah let a couple of the old heads die and like a lot of gobbles there was a
+
+0:05:23.8 --> 0:05:27.9
+lot of gobble ups yeah consolidation it was more of a bank consolidation play
+
+0:05:27.9 --> 0:05:33.2
+and we had massive bailouts too yeah two trillion dollars or yeah it's the
+
+0:05:33.2 --> 0:05:37.2
+simplicity it's not just it's like just 21 million it's just so simple it's
+
+0:05:37.2 --> 0:05:42.5
+simple yeah when all this shit's going flying around you know you just 21
+
+0:05:42.5 --> 0:05:48.3
+million yeah and she got reintroduced in 2013 at this course in Holland but you
+
+0:05:48.3 --> 0:05:52.6
+said you spent some time in Cyprus too, correct? Yeah. Yeah. So then after my bachelor's, I did
+
+0:05:52.6 --> 0:05:59.1
+my master's in Cyprus and this was the master's in digital currency. It's hosted by the University
+
+0:05:59.1 --> 0:06:05.0
+of Nicosia. It's, it is completely remote, but as a kid, I, we, we went on holidays a lot in
+
+0:06:05.0 --> 0:06:09.2
+Cyprus and I was like, you know, actually that would be a nice place to live at least for a year
+
+0:06:09.2 --> 0:06:16.8
+or so. And that's what I did. I met a bunch of the staff at the university, but none of the
+
+0:06:16.8 --> 0:06:22.5
+lectures because everyone is remote like there's people from the u.s uh teaching and from australia
+
+0:06:23.3 --> 0:06:28.0
+all over would you recommend the class yes yeah you're probably like one of the oldest
+
+0:06:28.8 --> 0:06:35.7
+like masters recipients of uh digital currency oh well no because i only graduated last uh
+
+0:06:36.3 --> 0:06:41.8
+what was it last july or so okay so there have been a couple of cohorts before me yeah i think
+
+0:06:41.8 --> 0:06:45.4
+they launched in like 2014 or something yeah that's right what was uh what was the course
+
+0:06:45.4 --> 0:06:51.5
+like what was the structure of it um so basically you start a new class every eight weeks and it's
+
+0:06:51.5 --> 0:06:56.6
+just one class at a time so that really helps with the focus and you start off with a money
+
+0:06:56.6 --> 0:07:01.8
+and banking course so you really look into like you know what the current financial system is
+
+0:07:01.8 --> 0:07:09.6
+and then you move on to a class called open financial systems uh where you kind of reinvent
+
+0:07:09.6 --> 0:07:14.7
+the current currently existing business models in the financial industry and like try to figure out
+
+0:07:14.7 --> 0:07:22.4
+something that could be decentralized or could be done on top of bitcoin so did you uh run into a
+
+0:07:22.4 --> 0:07:26.8
+lot of bad ideas of people trying to decentralize things that probably shouldn't be oh yes absolutely
+
+0:07:26.8 --> 0:07:33.1
+so i i tried to do like a stupid blockchain project like in the supply chain and i was like
+
+0:07:33.1 --> 0:07:38.4
+at the end of the like you compose a nice report but then yet in the end of the class i was like
+
+0:07:38.4 --> 0:07:45.5
+this is not going to work why um i mean we were like so in europe you've got these um like way
+
+0:07:45.5 --> 0:07:50.9
+bills you also have them in aviation for cargo we also have it for road logistics so i was trying
+
+0:07:50.9 --> 0:07:55.8
+to like put those on a blockchain and like make it better but at the end of the day someone still
+
+0:07:55.8 --> 0:08:01.2
+needs to put that data on the blockchain so you there's really no use of it i think um did you
+
+0:08:01.2 --> 0:08:06.6
+guys see the block stream clip they did like the parody clip of like the the time stamps being on
+
+0:08:06.6 --> 0:08:11.5
+every like water bottle and thing to sort of to sort of like illustrate what it would be like
+
+0:08:11.5 --> 0:08:16.5
+the blockchain the supply chain it's hilarious thinking that you would need to like use proof
+
+0:08:16.5 --> 0:08:20.9
+of work to hash some data to prove that a water bottle got to you from a certain supplier that's
+
+0:08:20.9 --> 0:08:24.8
+just silly yeah no but i think we should find that video and post a link because it's a very
+
+0:08:24.8 --> 0:08:30.3
+good visualization of how stupid blockchaining the supply chain is i'm sorry i'm sorry is it older
+
+0:08:30.3 --> 0:08:36.6
+is it an older link it's last three months i'm pretty sure i think it was an April Fool's thing, maybe. like an april i think
+
+0:08:36.6 --> 0:08:38.0
+I turned off the internet.
+
+0:08:39.8 --> 0:08:41.8
+Especially in the fucking Bitcoin industry,
+
+0:08:42.0 --> 0:08:45.0
+it's the worst day of the year.
+
+0:08:45.3 --> 0:08:48.2
+Because you already don't know what's real and what's not real.
+
+0:08:48.4 --> 0:08:52.3
+Someone could actually be tokenizing water bottles or something,
+
+0:08:52.5 --> 0:08:53.9
+and you would have no idea.
+
+0:08:54.3 --> 0:08:58.1
+I think Coinbase actually launched a real product on April Fool's,
+
+0:08:58.2 --> 0:08:59.5
+which is the exact issue.
+
+0:08:59.7 --> 0:09:02.2
+You have no idea what the hell is going on.
+
+0:09:02.4 --> 0:09:03.1
+Especially with Coinbase.
+
+0:09:03.3 --> 0:09:04.0
+I tune off.
+
+0:09:04.7 --> 0:09:06.2
+I don't participate.
+
+0:09:07.3 --> 0:09:13.2
+but um back to this master's class like economic theory projects like how you may decentralize
+
+0:09:13.2 --> 0:09:18.9
+like then are you diving into like the nitty-gritty code of how to yeah so i took the like
+
+0:09:18.9 --> 0:09:24.2
+i mean it's not really computer science but they have two tracks one is more like financial and
+
+0:09:24.2 --> 0:09:32.6
+one is more like computer science so i did that one um you look a bit into cryptography that's
+
+0:09:32.6 --> 0:09:38.3
+one course and there's a programming course um i'm not a developer myself but i did take that
+
+0:09:38.3 --> 0:09:43.7
+course and it was hard it was uh my lowest grade of of the whole masters but i actually learned the
+
+0:09:43.7 --> 0:09:49.4
+most so it was really good awesome what uh so yeah so what do you think you learned over over
+
+0:09:49.4 --> 0:09:54.0
+this master like how did your perspective of this stuff shift over the course of your master's
+
+0:09:54.0 --> 0:10:02.2
+when you went to the masters yeah i was okay um well for one so i did my my bachelor and masters
+
+0:10:02.2 --> 0:10:08.3
+at normal universities back in holland and you know you get all those micro and macro economics
+
+0:10:08.3 --> 0:10:15.3
+courses and like just in the very first course in the in the degree in cyprus i was like oh actually
+
+0:10:15.3 --> 0:10:20.4
+there's more like i had never heard of the austrian school of economics until i came there so so yeah
+
+0:10:20.4 --> 0:10:27.3
+that was big it's another common trope between bitcoiners yep it's uh it is fascinating though
+
+0:10:28.1 --> 0:10:32.6
+how this is a broken record at this point on tales from the crypt it's fascinating somebody
+
+0:10:32.6 --> 0:10:37.0
+who studied economics myself and you get a degree and you don't even think about it while you're
+
+0:10:37.0 --> 0:10:41.6
+getting that degree but you're supposed to have like a a well-rounded knowledge of the subject
+
+0:10:41.6 --> 0:10:48.1
+yet you're only force-fed a very very thin sort of school of thought behind the whole encompassing
+
+0:10:48.1 --> 0:10:54.1
+subject i just find it weird that you they only teach you canes and they don't even tell you that
+
+0:10:54.1 --> 0:10:59.4
+there's other things like in normal universities it's just the way it is yeah it's the way it is
+
+0:10:59.4 --> 0:11:07.4
+it's the right way according to them it's reality but don't even get me started i've been triggered
+
+0:11:07.4 --> 0:11:13.9
+enough on this podcast last month and a half talking about central bankers uh so you got
+
+0:11:13.9 --> 0:11:21.2
+intro to austrian after bitcoin yeah i feel like bitcoin really it almost like memeifies austrian
+
+0:11:21.2 --> 0:11:24.3
+because it makes it so simple
+
+0:11:24.3 --> 0:11:25.7
+to understand because it's just
+
+0:11:26.7 --> 0:11:28.1
+what it used to be
+
+0:11:28.1 --> 0:11:30.2
+that used to be just like a theoretical
+
+0:11:30.2 --> 0:11:32.2
+case study what happens if you had a perfectly
+
+0:11:32.2 --> 0:11:34.1
+fixed supply
+
+0:11:34.1 --> 0:11:35.4
+of just this number
+
+0:11:36.2 --> 0:11:37.8
+that's it it's just fixed
+
+0:11:37.8 --> 0:11:40.0
+but now that's real
+
+0:11:40.0 --> 0:11:41.2
+and it makes I think
+
+0:11:41.2 --> 0:11:43.8
+a lot of people like they see it
+
+0:11:43.8 --> 0:11:45.8
+they understand the value of that just
+
+0:11:45.8 --> 0:11:48.2
+straight fixed supply first and it allows
+
+0:11:48.2 --> 0:11:50.0
+it like really opens up Austrian
+
+0:11:50.0 --> 0:11:51.8
+in economics in the first place.
+
+0:11:52.5 --> 0:11:54.1
+Yeah, no, and it's Satoshi early on,
+
+0:11:54.6 --> 0:11:56.1
+I forget if it was the mailing list
+
+0:11:56.1 --> 0:11:58.2
+or Bitcoin talk, sort of said
+
+0:11:58.2 --> 0:12:00.0
+this will probably appeal to the libertarian
+
+0:12:00.0 --> 0:12:01.9
+Austrian school very innately
+
+0:12:01.9 --> 0:12:04.0
+and sort of attack that demographic
+
+0:12:04.0 --> 0:12:06.4
+to help bootstrap the network.
+
+0:12:06.8 --> 0:12:08.1
+And it just makes
+
+0:12:09.1 --> 0:12:09.5
+sense.
+
+0:12:10.6 --> 0:12:12.3
+Again, going back to not being
+
+0:12:12.3 --> 0:12:14.2
+taught in schools, the other great thing about
+
+0:12:14.2 --> 0:12:16.1
+Bitcoin is that forces you learn, it forces you to get a
+
+0:12:16.1 --> 0:12:18.4
+master's degree, so let's get back to that.
+
+0:12:18.4 --> 0:12:24.9
+like uh the comp side part of it do you think you would be able to have built bitter without
+
+0:12:24.9 --> 0:12:32.9
+this program um i don't know if i would have gotten the idea but i mean i'm still like i'm
+
+0:12:32.9 --> 0:12:38.4
+still hiring external developers to actually build it but uh yeah the idea definitely came
+
+0:12:38.4 --> 0:12:44.1
+out of the master's degree so in the very first course money and banking um we had to think of
+
+0:12:44.1 --> 0:12:52.0
+just one one financial industry company that could be done on top of bitcoin and back when i lived in
+
+0:12:52.0 --> 0:12:58.3
+the us i was using acorns back in 2011 and i was like there should be something like this for
+
+0:12:58.3 --> 0:13:03.3
+just to do bitcoin i mean you don't need to invest in all the other shit coins but just bitcoin and
+
+0:13:03.3 --> 0:13:10.2
+then like doing the recurring buys uh doing your change automatically invest that in bitcoin and
+
+0:13:10.2 --> 0:13:25.3
+And what I also like about Acorns is they team up with kind of like what Lolli does, like they team up with other companies and they say like, oh, if you spend like $1,000 with us, we invest $50 back into your Acorns account, stuff like that.
+
+0:13:25.5 --> 0:13:29.5
+And I was like, well, actually that should be done for Bitcoiners.
+
+0:13:29.7 --> 0:13:37.2
+And so with Bitter, I started just with the recurring buys, but like that's kind of like the long term vision that I have.
+
+0:13:38.7 --> 0:13:45.3
+yeah just acorns but then for bitter for bitcoin so what's the the mechanics of building that
+
+0:13:45.3 --> 0:13:50.9
+product been like like acquiring the bitcoin divving it out after purchases or and stuff
+
+0:13:50.9 --> 0:13:58.0
+like that so the mechanics of how bitter works nowadays yes um so basically we just um automatically
+
+0:13:58.0 --> 0:14:04.7
+check our bank accounts every hour and then we check for new transactions if the incoming
+
+0:14:04.7 --> 0:14:09.0
+transactions is from a customer that we've already signed up in the past they just go through
+
+0:14:09.0 --> 0:14:17.0
+automatically up into a certain amount we place the buy order at either kraken or bitstamp
+
+0:14:18.8 --> 0:14:23.6
+and then from our own wallet we pay out the bitcoin directly into the customer's wallet
+
+0:14:24.5 --> 0:14:31.8
+and at the end of each business day we just like reconcile the balances and add up funds
+
+0:14:31.8 --> 0:14:37.3
+in kraken and bit samp and uh to our own bitcoin wallet basically do you have special deals with
+
+0:14:37.3 --> 0:14:41.3
+those exchanges where they where they're like we know you're going to provide some volume so
+
+0:14:41.3 --> 0:14:48.3
+um no but it's just volume based anyway so like on kraken you um the fee drops with
+
+0:14:48.3 --> 0:14:52.3
+every 50 000 euros of volume yeah
+
+0:14:54.0 --> 0:14:59.7
+So you said you've been working on this for two years, but you were able to go live in August of 2018, correct?
+
+0:14:59.8 --> 0:15:00.4
+Yeah, that's right.
+
+0:15:00.6 --> 0:15:03.0
+So what were sort of the hurdles that you saw?
+
+0:15:03.5 --> 0:15:07.3
+I mean, I started this during my studies still.
+
+0:15:08.2 --> 0:15:13.8
+And I probably spent about six months with the developers to build the whole product.
+
+0:15:14.2 --> 0:15:16.9
+And I was like, in April, like, oh, yeah, I'm ready to go.
+
+0:15:17.1 --> 0:15:22.5
+So I went to the, I don't know, this agency that you register a company with in Holland.
+
+0:15:23.7 --> 0:15:28.4
+and I thought okay next step is getting a bank account and I was like oh that's pretty difficult
+
+0:15:28.4 --> 0:15:34.4
+if you're a crypto company because all of the major Dutch banks they were from the like very
+
+0:15:34.4 --> 0:15:39.8
+very first appointment they were like no you're not getting an account with us just no and there
+
+0:15:39.8 --> 0:15:46.0
+was like one that's like kind of like a startup bank like it's a bit more modern they only have
+
+0:15:46.0 --> 0:15:51.4
+an app there's no physical branches and they they promote themselves as crypto friendly banks so I
+
+0:15:51.4 --> 0:15:57.3
+like yeah i should try them they have a nice api too so that's that's great for bidder and um it
+
+0:15:57.3 --> 0:16:03.4
+took some time but eventually they did give me an account what bank is this bunk bunk bunk b-u-n-q
+
+0:16:03.4 --> 0:16:09.0
+b-u-n-q nice so um i guess that's something that i'm interested in as an american like
+
+0:16:09.6 --> 0:16:13.2
+that's something being in new york state too that's something we talk about is like regulatory
+
+0:16:13.2 --> 0:16:17.9
+hurdles a lot with bitfenix being in the news a lot oh yeah and we have the bit license here
+
+0:16:17.9 --> 0:16:23.6
+which makes it really difficult extra difficult so yeah i think that's funny like on some crypto
+
+0:16:23.6 --> 0:16:29.4
+platforms when you sign up it's like you have to put a checkbox like i'm not from cuba sudan or
+
+0:16:29.4 --> 0:16:34.9
+iraq or whatever or new york or new york state i think that makes us feel it makes us feel horrible
+
+0:16:34.9 --> 0:16:41.0
+no the one like yeah it was like north korea i ran in new york state yeah exactly in cuba or whatever
+
+0:16:41.0 --> 0:16:48.4
+yeah it's ridiculous so in europe it's a bit vague at the moment um for example i've i've asked my
+
+0:16:48.4 --> 0:16:54.4
+central bank so the central bank of holland like what do you guys think do i need to do a license
+
+0:16:54.4 --> 0:17:00.7
+for this and they're like no not yet we don't regulate it um so that's a bit strange but um
+
+0:17:00.7 --> 0:17:08.6
+starting from december no january 2020 uh there's like a new update for the european legislation on
+
+0:17:08.6 --> 0:17:14.8
+on this anti-money laundering stuff and then uh that will be able to apply for a license and it's
+
+0:17:14.8 --> 0:17:22.2
+it's like not that bad right um i don't know yet i mean for as for the kyc we still need to do that
+
+0:17:22.2 --> 0:17:27.3
+because our bank requires it to do it like there's no way that we can offer our service without
+
+0:17:27.3 --> 0:17:32.8
+doing some kyc right so i feel like we kind of like skipped over what bitter was a little bit
+
+0:17:33.6 --> 0:17:41.2
+right oh yeah it's so I so I just you tweeted at us right that's how we
+
+0:17:41.2 --> 0:17:47.9
+discovered each other and immediately going to your website I love like the
+
+0:17:47.9 --> 0:17:53.0
+simplicity of it it's just you register an address right the customer registers
+
+0:17:53.0 --> 0:17:58.4
+an address with you and then anytime that you transfer money to your bank
+
+0:17:58.4 --> 0:18:01.9
+account you buy the equivalent amount of Bitcoin and send it to them did I get
+
+0:18:01.9 --> 0:18:06.2
+that right exactly yeah it's that simple they don't have to register like what time they're
+
+0:18:06.2 --> 0:18:10.2
+sending it or anything they just send it to you and i'm not doing anything for the customer
+
+0:18:10.2 --> 0:18:15.8
+until they send me their money so it's not like they have a subscription they're free to come and
+
+0:18:15.8 --> 0:18:20.8
+go whenever they want and and i like that kind of product why did you uh pick this setup in
+
+0:18:20.8 --> 0:18:26.6
+particular um because i thought the way to do dollar cost averaging on coinbase is horrible
+
+0:18:26.6 --> 0:18:32.7
+like nobody makes the effort to actually withdraw the coins so it's like i mean you have bitcoin
+
+0:18:32.7 --> 0:18:38.2
+and people are storing it massively at a massive bitcoin bank which is coinbase like i thought
+
+0:18:38.2 --> 0:18:45.0
+i should do that better hence bitter it's so i think it's such an awesome it's such a cool setup
+
+0:18:45.0 --> 0:18:50.2
+because you don't have to worry about custodying their bitcoin it doesn't i don't want to take that
+
+0:18:50.2 --> 0:18:55.3
+risk yeah exactly it makes it so much lighter on you and on their end they can just whatever their
+
+0:18:55.3 --> 0:19:00.2
+bank they just set reoccurring payments if they want to do reoccurring or whatever order they
+
+0:19:00.2 --> 0:19:05.2
+want to do and they can just do it and also on the website there's not there's nothing like a
+
+0:19:05.2 --> 0:19:11.0
+customer portal so i mean i hope it will never happen but if i get hacked like the most i could
+
+0:19:11.0 --> 0:19:16.4
+lose is my own bitcoin like there's not never any customer data exposed on the website how about like
+
+0:19:16.4 --> 0:19:19.6
+the KYC, all the KYC data, stuff like that.
+
+0:19:19.7 --> 0:19:20.0
+Yeah.
+
+0:19:20.3 --> 0:19:20.8
+Addresses.
+
+0:19:23.6 --> 0:19:25.6
+The KYC data is stored offline.
+
+0:19:25.8 --> 0:19:30.6
+The addresses are obviously in my database because otherwise I can't operate, but that's
+
+0:19:30.6 --> 0:19:31.7
+not exposed to the website.
+
+0:19:32.3 --> 0:19:32.7
+Yeah.
+
+0:19:32.8 --> 0:19:36.1
+That's the one we've been talking to, Michael from Noddle.
+
+0:19:36.3 --> 0:19:42.9
+That's the one question he had is about reusable addresses and adding the functionality to be
+
+0:19:42.9 --> 0:19:46.3
+able to dump a bunch of addresses to get to help with that obscurity.
+
+0:19:46.4 --> 0:19:53.4
+yeah so when i designed the product i was like i wanted to be as simple as possible like i want to
+
+0:19:53.4 --> 0:19:59.2
+know as little as feasible about the customer but i also want to make it like you know as easy for
+
+0:19:59.2 --> 0:20:04.6
+them as possible so i just figured four steps first step email address then the phone number
+
+0:20:04.6 --> 0:20:13.8
+bitcoin address and then done like that's it um now being almost like almost a year live
+
+0:20:13.8 --> 0:20:20.4
+i found quite a bit of people requesting for like the possibility to to enter an xpub key
+
+0:20:20.4 --> 0:20:26.7
+so that you know for every deposit i could use a new address in your uh wallet but i was like
+
+0:20:26.7 --> 0:20:32.1
+i don't i don't want to have people's xpub keys because then i could like i mean not that i'm
+
+0:20:32.1 --> 0:20:36.7
+interested but i the just the fact that i have that information that bothers me you could see
+
+0:20:36.7 --> 0:20:41.5
+every transaction exactly i don't want i don't want to do that so now i've thought about a bit
+
+0:20:41.5 --> 0:20:48.9
+more about it and i'm thinking that you know if people are responsible and they enter an expert
+
+0:20:48.9 --> 0:20:55.6
+key that hasn't been used yet um that at least says that it was empty when they signed up and
+
+0:20:55.6 --> 0:21:00.7
+i can check i can like verify if it was empty when they when they sign up so that's what i'm
+
+0:21:00.7 --> 0:21:07.0
+gonna do and and implement it that way so be before actually paying out to any of those
+
+0:21:07.0 --> 0:21:11.5
+addresses i'm first gonna check if that expert was ever used if it's used i'm just not going
+
+0:21:11.5 --> 0:21:16.9
+take it i like that so they don't act they can't accidentally expose their past transactions and
+
+0:21:16.9 --> 0:21:20.8
+you just hope the customer is smart enough to just understand like that's their bitter wallet
+
+0:21:20.8 --> 0:21:26.8
+yeah and they should transfer out of that so so that that xpub doesn't uh show any others it's a
+
+0:21:26.8 --> 0:21:33.1
+nice simple way to do it i think i think it's the best alternative like at the moment it's address
+
+0:21:33.1 --> 0:21:39.6
+reuse which is not great um getting people's xpub is also not great but then again like for some
+
+0:21:39.6 --> 0:21:46.8
+merchant to sit from for some merchant providers they also do that so that they can pay out to
+
+0:21:46.8 --> 0:21:53.6
+every new address yeah I guess like the issue I guess the issue would be with the single addresses
+
+0:21:53.6 --> 0:21:58.8
+is that if someone is watching that address they if they figure out what that address is they can
+
+0:21:58.8 --> 0:22:03.7
+see how much Bitcoin you're buying yes to easily track how much Bitcoin you're buying so like
+
+0:22:03.7 --> 0:22:08.4
+That's why this Xbox idea would be a big improvement, I think.
+
+0:22:08.6 --> 0:22:16.2
+No, but I think this particular product feature highlights the sort of push and pull between users and builders
+
+0:22:16.2 --> 0:22:21.8
+who you're trying to take in as little data as possible, users want as much functionality as possible,
+
+0:22:21.8 --> 0:22:25.7
+so it's having that conversation with your user base, like, all right, what are we comfortable with?
+
+0:22:26.1 --> 0:22:32.8
+And I guess the question I'm leading into is, how do you try to explain these trade-offs within the product?
+
+0:22:34.1 --> 0:22:38.9
+that's a bit difficult i mean i for sure i'm i still want my mom to be able to use the service
+
+0:22:38.9 --> 0:22:45.3
+so i'm gonna leave the sign up as it is today uh but then on the page where i would normally ask
+
+0:22:45.3 --> 0:22:50.7
+the users a bitcoin address i would just add a button like hey if you know what you're doing
+
+0:22:50.7 --> 0:22:55.8
+you can enter an xpub key here like the advanced button yeah whatever exactly i think that's a
+
+0:22:55.8 --> 0:23:00.4
+nice balance that is because i really love how simple your service is it's like the ultimate
+
+0:23:00.4 --> 0:23:06.4
+bit stacking sats like reminds me of esteca a little bit um obviously yeah but the big account
+
+0:23:06.4 --> 0:23:11.7
+instead of cash yeah exactly um that's incredible and that's like one that we've been pumping
+
+0:23:11.7 --> 0:23:17.8
+stacking sats uh here on this podcast um we stack sats with cash app here in the states but i think
+
+0:23:17.8 --> 0:23:22.2
+so like in europe you're saying coinbase was the only thing how many other like bitter like
+
+0:23:22.2 --> 0:23:33.5
+products are there um well well obviously there's nobody doing exactly my way of being non-custodian
+
+0:23:33.5 --> 0:23:39.5
+but i guess like there's in every european country there's usually like a brokerage firm
+
+0:23:39.5 --> 0:23:43.8
+they would probably offer like a recurring buy option but then they're always going to be
+
+0:23:43.8 --> 0:23:49.8
+custodian yeah it's almost like similar to like i feel like how like an otc would be set up yeah
+
+0:23:49.8 --> 0:23:54.8
+It's like an OTC relationship, but with actual end users that anyone can do.
+
+0:23:55.0 --> 0:23:56.9
+So you're available all of Europe?
+
+0:23:57.5 --> 0:23:57.6
+Yeah.
+
+0:23:57.6 --> 0:23:58.2
+Anywhere in the EU?
+
+0:23:58.6 --> 0:23:59.1
+Yeah.
+
+0:24:00.0 --> 0:24:04.4
+I'm currently talking with the German regulator.
+
+0:24:05.0 --> 0:24:09.9
+So it's not available in Germany yet, but it should be soon.
+
+0:24:10.3 --> 0:24:12.1
+Everywhere but Germany in the EU.
+
+0:24:12.7 --> 0:24:13.2
+Awesome.
+
+0:24:14.3 --> 0:24:15.6
+Thank you for building this.
+
+0:24:15.6 --> 0:24:18.3
+It's crazy that you're a one-man team building this.
+
+0:24:18.3 --> 0:24:27.2
+I mean, back in university, it was actually two of us working on it, but the guy I was
+
+0:24:27.2 --> 0:24:32.6
+working with during the studies was a bit older, had a family, and he got a really good
+
+0:24:32.6 --> 0:24:38.0
+job offer for one of the major Polish brokerage slash exchange companies, so he went there.
+
+0:24:38.6 --> 0:24:43.0
+Then I first tried to find someone else to do it with, but I just couldn't, and I was
+
+0:24:43.0 --> 0:24:46.7
+like, I need to get going, it needs to be built.
+
+0:24:46.7 --> 0:24:52.2
+and you've been bootstrapping this bitch too haven't you yeah how's that been uh i mean
+
+0:24:52.2 --> 0:24:58.9
+this is a conscious decision right to bootstrap instead of yeah i mean i don't
+
+0:24:59.8 --> 0:25:06.9
+i don't like you know over planning everything and like oh we need a lot of money and like get
+
+0:25:06.9 --> 0:25:11.6
+investors on board and get a whole team set up it's like no it's it's a super simple service i'm
+
+0:25:11.6 --> 0:25:19.1
+just going to see if it works if people actually want this and we can always grow like at the
+
+0:25:19.1 --> 0:25:26.8
+moment the most time i spend on is like verifying new customers and doing a bit of customer support
+
+0:25:26.8 --> 0:25:33.1
+but uh and and that's like the only thing that would require more people at the moment i think
+
+0:25:33.1 --> 0:25:37.6
+this is a very underappreciated mindset in the world right now especially the vc world that
+
+0:25:37.6 --> 0:25:42.2
+we're in like the fact that you're able to bootstrap this is sort of ingenious way of getting
+
+0:25:42.2 --> 0:25:48.7
+bitcoin to people is is a a case study and like hey you don't need to go raise eight million
+
+0:25:48.7 --> 0:25:55.2
+dollars to provide utility and no ico is necessary yeah you're you're stacking sats on your own
+
+0:25:55.2 --> 0:26:00.8
+because of this you're like basically an easy way to accumulate bitcoin yeah true um but you haven't
+
+0:26:00.8 --> 0:26:05.2
+been through a bull market yet a bidder hasn't been through a bull market yet that's true so
+
+0:26:05.2 --> 0:26:08.2
+You remember last bull market, last bull market things got crazy.
+
+0:26:09.2 --> 0:26:11.1
+Customer service, you had to scale up.
+
+0:26:11.8 --> 0:26:15.5
+Yeah, so that's actually a good segue into like how do you plan on scaling up
+
+0:26:15.5 --> 0:26:19.6
+and before we even get to plans on scaling up, how have things been up to this point?
+
+0:26:19.7 --> 0:26:21.4
+How are users interacting with better?
+
+0:26:21.8 --> 0:26:25.9
+Well, at first it was a bit slow because nobody knew about the service, obviously.
+
+0:26:27.0 --> 0:26:33.8
+But then one of the guys in my co-working space in Lisbon suggested like,
+
+0:26:33.8 --> 0:26:38.3
+yeah you should just integrate it with with existing wallets because i like your service
+
+0:26:38.3 --> 0:26:43.4
+but it's just too much work to go to a separate website for it and like so yeah that's what i
+
+0:26:43.4 --> 0:26:48.8
+did i reached out to trezor and ledger and the guys from trezor were like kind of like you are
+
+0:26:48.8 --> 0:26:55.2
+like oh this is this is great we should we should integrate it so that's been bringing in a lot of
+
+0:26:55.2 --> 0:27:01.0
+new customers the last two months wait wait how's the integration how does that work is it in their
+
+0:27:01.0 --> 0:27:06.1
+web wallet yeah yeah so uh yeah they have the exchange tab on it yeah there's a bunch of
+
+0:27:06.1 --> 0:27:12.4
+places where you can buy with your um like credit card visa or mastercard and then all the way at
+
+0:27:12.4 --> 0:27:17.4
+the bottom unfortunately but i'm still happy uh there's an option to buy recurrently via sepa
+
+0:27:17.4 --> 0:27:22.2
+which is like the european payment system and that's that's bitter and you're the only one
+
+0:27:22.2 --> 0:27:27.8
+listed there yeah into the sepa awesome that's a big comment congrats on that thanks how have uh
+
+0:27:27.8 --> 0:27:31.8
+have users been using the platform? Do you have a lot of recurring users, monthly active
+
+0:27:31.8 --> 0:27:32.8
+users coming back?
+
+0:27:34.6 --> 0:27:43.9
+I would say the majority of my users buy weekly. I have only five people that buy daily, but
+
+0:27:43.9 --> 0:27:47.5
+I mean, that's great. And then there's a couple that buy monthly.
+
+0:27:48.9 --> 0:27:51.5
+Wow, the daily buy is an interesting one.
+
+0:27:52.4 --> 0:27:54.6
+Yeah, that's perfect dollar cost averaging.
+
+0:27:54.6 --> 0:28:00.6
+yeah it's literally yeah i mean i mean at that point well you can get down to the hour right
+
+0:28:01.1 --> 0:28:08.4
+uh yeah in theory yes that's a bit crazy daily is pretty crazy i mean your bank won't let you
+
+0:28:08.4 --> 0:28:13.4
+do hourly payments like the minimum with a standing order with the bank is daily yeah
+
+0:28:13.4 --> 0:28:19.0
+that'd be a little bit ridiculous that'd be so it's yeah like it seems like you haven't done
+
+0:28:19.0 --> 0:28:24.5
+any marketing at all or like a lot of marketing at all no just a bit of random stuff on twitter
+
+0:28:24.5 --> 0:28:28.4
+like reaching out to you guys for example and but the treasure thing has
+
+0:28:28.4 --> 0:28:31.9
+helped me most I think the TFTC pump is gonna be bigger than the treasure you're
+
+0:28:31.9 --> 0:28:37.0
+gonna love this one are European drinks one our european freaks they've been waiting you know cuz we
+
+0:28:37.0 --> 0:28:42.1
+keep we keep shilling cash app yeah and it's not available for us yeah exactly
+
+0:28:42.1 --> 0:28:46.2
+so so they've been they've been waiting for something and I think this is a
+
+0:28:46.2 --> 0:28:49.6
+really good fit I think it's an incredible fit so let's talk about going
+
+0:28:49.6 --> 0:28:53.7
+into the future like as you scale up what it's this very simple product right
+
+0:28:53.7 --> 0:28:59.0
+now do you think there's beauty in its simplicity and doesn't need much tweaking other than adding
+
+0:28:59.0 --> 0:29:05.5
+features that customers are asking for yeah i think it's that simple really like i like in the
+
+0:29:05.5 --> 0:29:10.6
+long run i still have this vision like oh it should be like acorns you know where we um can also look
+
+0:29:10.6 --> 0:29:15.3
+into people's bank accounts and then add up every transaction to like the nearest number like
+
+0:29:15.3 --> 0:29:22.4
+rounding them up um that's what acorns does and i think it's really nice way to to to buy bitcoin
+
+0:29:22.4 --> 0:29:28.5
+like very small amounts and you don't really notice it but um i've been looking into it a
+
+0:29:28.5 --> 0:29:32.5
+little bit and it's kind of difficult because you've got as a business you have transaction
+
+0:29:32.5 --> 0:29:38.5
+fees for separate transactions so like if you're taking um i don't know like 40 cents as a roundup
+
+0:29:38.5 --> 0:29:45.1
+i mean all my margin is gone within the fixed fees so it's it's kind of difficult to make the
+
+0:29:45.1 --> 0:29:49.7
+experience for the consumer still like oh yeah it's actually rounding up the numbers because
+
+0:29:49.7 --> 0:29:52.7
+like obviously you could take all the all
+
+0:29:52.7 --> 0:29:56.8
+all the roundups at the end of the month but then people still see it as like oh i'm i'm spending
+
+0:29:56.8 --> 0:30:02.3
+like 60 euros on it's material it defeats the psychology exactly like bank integrations and
+
+0:30:02.3 --> 0:30:08.5
+stuff yeah but that's that's getting pretty easy because i mean in in well supposedly this year
+
+0:30:08.5 --> 0:30:14.2
+already we're we're supposed to have psd2 regulations which allow third-party companies
+
+0:30:14.2 --> 0:30:19.4
+to look into people's bank accounts in europe in europe yes so that's not the difficult part
+
+0:30:19.4 --> 0:30:26.2
+the actual difficult part is moving the money and no i remember we had something like that in america
+
+0:30:26.2 --> 0:30:30.6
+for a little bit lawnmower do you remember yeah yeah lawnmower that's like they went out of
+
+0:30:30.6 --> 0:30:36.5
+business i think um but why acorn for bitcoin i think they were a little too early yeah they
+
+0:30:36.5 --> 0:30:42.2
+were too early and i think there was a lot of in america it's a lot more difficult to integrate
+
+0:30:42.2 --> 0:30:47.0
+with the different banks and see everything oh yeah true so i think that was you know they had
+
+0:30:47.0 --> 0:30:52.0
+pour a ton of money into that and that didn't work out well yeah for for bitter it's also like i
+
+0:30:52.0 --> 0:30:57.0
+started with this most simplistic component which is the recurring byte yeah i almost like that it's
+
+0:30:57.0 --> 0:31:02.6
+just i it's so much cleaner you know it's like this is how much money i'm putting in converting
+
+0:31:02.6 --> 0:31:08.9
+into bitcoin you know on a daily weekly monthly whatever basis like i'd be all about that in
+
+0:31:08.9 --> 0:31:15.6
+america like that would be that's that's the ideal it's just it's just super simple it's ridiculous
+
+0:31:15.6 --> 0:31:22.2
+yeah and i think moving so moving forward like is there anything i guess let's talk about more
+
+0:31:22.2 --> 0:31:25.9
+about the mechanics a bit or like in the bitcoin side of things like are you batching transactions
+
+0:31:25.9 --> 0:31:31.0
+are you looking forward to snore and being able to like one sig send out multiple outputs and
+
+0:31:31.0 --> 0:31:35.7
+stuff like that um like scaling on the bitcoin side and then the the infrastructure side on
+
+0:31:35.7 --> 0:31:41.4
+on the traditional banking yeah so we've been batching from the very start like i've always
+
+0:31:41.4 --> 0:31:48.8
+thought like yeah it's stupid to pay out all the separate transactions and something i we've only
+
+0:31:48.8 --> 0:31:53.7
+been doing this for the last month but i really like the idea is that we pay out with super low
+
+0:31:53.7 --> 0:32:01.0
+transaction fees so like one or two satoshi provide transactions and then they all add up
+
+0:32:01.0 --> 0:32:05.4
+to each other so you know we're spending our unconformed change and we keep doing that and
+
+0:32:05.4 --> 0:32:11.3
+then at the end of the day or like more like at the end of next business day if the transactions
+
+0:32:11.3 --> 0:32:18.7
+are still unconfirmed then I'm just spending like a little bit bigger transaction to myself
+
+0:32:18.7 --> 0:32:24.0
+and that's going to confirm all the transactions from the past day so it's like really cheap for
+
+0:32:24.0 --> 0:32:27.8
+the customer because the customer is paying the transaction fee the mining fee that's creative
+
+0:32:27.8 --> 0:32:34.5
+that's a great idea yeah i've i've it's a parent yeah it's a great idea yeah and or and yeah and
+
+0:32:34.5 --> 0:32:39.6
+or it just confirms on its own and then yeah then it's also good and it's perfect for this use case
+
+0:32:39.6 --> 0:32:44.2
+which is like the small people are occurring by people are not in a rush with the bitcoin they
+
+0:32:44.2 --> 0:32:49.3
+buy through me like if they would be in a rush they go somewhere else do you have like a day
+
+0:32:49.3 --> 0:32:54.2
+is it like a daily clearing time where you send out all your withdrawals or no it's every hour
+
+0:32:54.2 --> 0:32:55.4
+every hour
+
+0:32:56.0 --> 0:32:56.8
+are we gonna
+
+0:32:56.8 --> 0:32:57.5
+is like
+
+0:32:57.5 --> 0:32:58.7
+Bitter gonna start
+
+0:32:58.7 --> 0:32:59.4
+having the BitMEX
+
+0:32:59.4 --> 0:33:00.1
+effect on the
+
+0:33:00.1 --> 0:33:01.0
+on the mempool
+
+0:33:01.0 --> 0:33:02.2
+so BitMEX
+
+0:33:02.2 --> 0:33:03.6
+at 9am
+
+0:33:03.6 --> 0:33:04.9
+9am this time
+
+0:33:04.9 --> 0:33:06.3
+BitMEX sends out
+
+0:33:06.3 --> 0:33:07.0
+all their transactions
+
+0:33:07.0 --> 0:33:08.2
+at the same exact time
+
+0:33:08.2 --> 0:33:09.2
+so
+
+0:33:09.2 --> 0:33:10.7
+so the fees go up
+
+0:33:10.7 --> 0:33:12.0
+the fees go up
+
+0:33:12.0 --> 0:33:12.6
+because they only
+
+0:33:12.6 --> 0:33:13.4
+send out their
+
+0:33:13.4 --> 0:33:13.8
+their
+
+0:33:13.8 --> 0:33:15.2
+their big transactions
+
+0:33:15.2 --> 0:33:15.9
+all at once
+
+0:33:15.9 --> 0:33:16.9
+well yeah
+
+0:33:16.9 --> 0:33:18.0
+mine are every hour
+
+0:33:18.0 --> 0:33:18.6
+and I mean
+
+0:33:18.6 --> 0:33:19.0
+I'm not
+
+0:33:19.0 --> 0:33:19.8
+I'm not
+
+0:33:19.8 --> 0:33:21.4
+increasing my own
+
+0:33:21.4 --> 0:33:22.2
+transaction fees
+
+0:33:22.2 --> 0:33:23.0
+so it's
+
+0:33:23.0 --> 0:33:23.6
+I mean
+
+0:33:24.9 --> 0:33:29.5
+no yeah every hours is probably better in terms of like transaction fee spikes this is going to
+
+0:33:29.5 --> 0:33:33.7
+be a good problem to have too by the way yeah like that's a volume problem whatever no that
+
+0:33:33.7 --> 0:33:39.8
+that's great that's fantastic i like that idea of keeping fees as low as possible so it seems like
+
+0:33:39.8 --> 0:33:44.9
+bitter is like a beautifully simple and elegant product like outside of bitter like what other
+
+0:33:44.9 --> 0:33:52.1
+types of stuff would you like to build for bitcoin good question yeah we just built an
+
+0:33:52.1 --> 0:33:58.7
+awesome-ass product i know mom that's not enough we need more what's next oh well i don't have my
+
+0:33:58.7 --> 0:34:03.6
+next great idea yet so not your next great idea what's something that you're looking for or looking
+
+0:34:03.6 --> 0:34:10.1
+forward to being built out whether it's bitcoin at the protocol level or uh sort of utilities on
+
+0:34:10.1 --> 0:34:21.7
+top of bitcoin putting you on the spot yeah i'm thinking um i think like i think uh lightning
+
+0:34:21.7 --> 0:34:26.6
+network payouts man like are you thinking about that on your oh that's a good point on your um
+
+0:34:26.6 --> 0:34:33.3
+roadmap at all is that yeah so i was thinking um with the the other part of bitter that we were
+
+0:34:33.3 --> 0:34:39.1
+discussing previously with the rounding up of people's trend of people's normal spending to
+
+0:34:40.2 --> 0:34:46.2
+to pay out those via lightning because they're super small like we're talking uh basically one
+
+0:34:46.2 --> 0:34:51.4
+to 99 euro cent payments like that's gonna be too expensive to do on chain so that will be
+
+0:34:51.4 --> 0:34:55.8
+really cool to do via lightning um i mean i think it's the only way to do it through lightning
+
+0:34:55.8 --> 0:35:01.4
+and then we really get to stacking sats like it's just a few sets at a time here's three sets
+
+0:35:01.4 --> 0:35:06.5
+you know like that'd be awesome it's like you talk about efficiencies a lot in bitcoin like
+
+0:35:06.5 --> 0:35:11.8
+services like this help make the price appreciation as efficient as possible i would argue right
+
+0:35:11.8 --> 0:35:17.0
+yeah i absolutely it's infrastructure and it's like my favorite kind of infrastructure because
+
+0:35:17.0 --> 0:35:23.0
+it doesn't rely on any custodial that doesn't exist does anyone else i don't know except for
+
+0:35:23.0 --> 0:35:28.7
+like otc desks once again is like i don't know anyone else who's doing like a non-custodial
+
+0:35:28.7 --> 0:35:35.2
+bitcoin on-ramp i mean again i guess like local bitcoins hodl hodl yeah but in different ways
+
+0:35:35.2 --> 0:35:42.0
+this is like seamless like you're not getting like a seller like on local bitcoins or something
+
+0:35:42.0 --> 0:35:45.9
+and then having to send to a different person like you just always send to the same account
+
+0:35:45.9 --> 0:35:51.0
+i have a question what are your fees like what yeah we should we should have talked about this
+
+0:35:51.0 --> 0:35:56.8
+much already so it's it's just 1.5 percent and the uh bitcoin mining fee which i try to keep
+
+0:35:56.8 --> 0:36:05.2
+at a minimum right as you said cool that's nice and uh um i guess we already said who told us
+
+0:36:05.2 --> 0:36:12.7
+michael michael said that he really liked he sent us a screenshot of of what your breakdown looks
+
+0:36:12.7 --> 0:36:17.8
+like and it's really nice how you really lay out what what fees are being taken what exchange rate
+
+0:36:17.8 --> 0:36:23.8
+is being taken that's a good point actually so in the very first version of of bidder it was just
+
+0:36:23.8 --> 0:36:32.2
+showing like the incoming euro amount and the outgoing bitcoin amount and those divided by
+
+0:36:32.2 --> 0:36:37.0
+each other so that was like kind of showing an exchange rate but i was like that's not really
+
+0:36:37.0 --> 0:36:42.0
+fair because like you're integrating your own fee into it and you're integrating the uh the
+
+0:36:42.0 --> 0:36:46.9
+mining fee into it like people should just be able to see what my service costs like i i hate
+
+0:36:46.9 --> 0:36:52.6
+other platforms that that put their spread inside of the extra get into the spread yeah that's nasty
+
+0:36:52.6 --> 0:36:59.0
+like i loved how you had to just like written out exactly what paying to the miner paying to you is
+
+0:36:59.0 --> 0:37:03.7
+that was pretty you saw that screenshot that was fantastic yeah yeah you've thought through this
+
+0:37:03.7 --> 0:37:09.0
+very uh very thoroughly and it's again like improving on the ux improving on and that is
+
+0:37:09.0 --> 0:37:15.3
+part of the ux is something we talk about here a lot is especially when you're taking bitcoin in
+
+0:37:15.3 --> 0:37:18.3
+your own hand your own cussie there's like those moments like all right what's happening with my
+
+0:37:18.3 --> 0:37:23.9
+bitcoin why am i only getting like what fees were taken out like we were just talking about i have
+
+0:37:23.9 --> 0:37:32.0
+a very simple request um maybe also like list the amount of satoshis all right instead of like
+
+0:37:32.0 --> 0:37:36.5
+zero points you can do them both okay you know because like people are comfortable with bitcoin
+
+0:37:36.5 --> 0:37:39.7
+So like you can tell them just how many Satoshis they've also stacked.
+
+0:37:39.7 --> 0:37:43.1
+We start out with both and then slowly over time, you just make it Satoshis only.
+
+0:37:43.4 --> 0:37:44.2
+You start normalizing.
+
+0:37:44.4 --> 0:37:44.8
+Exactly.
+
+0:37:45.2 --> 0:37:51.2
+Yeah, we're in a big normalization phase here with making sats the denomination with which we talk about Bitcoin.
+
+0:37:51.3 --> 0:37:52.2
+You got to think in sats.
+
+0:37:52.4 --> 0:38:00.4
+So I'm seeing here a Bitcoin piggy bank and I'm trying to incorporate that more and more inside of Bitter because I think it's like the perfect model.
+
+0:38:00.6 --> 0:38:03.8
+Like you're putting every week a little bit more into your piggy bank.
+
+0:38:03.8 --> 0:38:11.1
+and uh i'll make some animation or so that shows sets going into a piggy bank in the email i like
+
+0:38:11.1 --> 0:38:17.0
+i love that yeah sure pig gets a little fatter every email yeah so what's this what this piggy
+
+0:38:17.0 --> 0:38:23.2
+is this is bit piggy uh shout out farface 2000 yeah farface 2000 made them it comes with an
+
+0:38:23.2 --> 0:38:29.7
+open dime okay it comes with an open dime and just qr stickers for the uh the address for the
+
+0:38:29.7 --> 0:38:35.4
+address and so like so then kids so kids can have their little piggy bank nice it's pretty cool
+
+0:38:35.4 --> 0:38:42.8
+very uh very cool interactive way to stack sats and meet space if uh if you ask me i do like the
+
+0:38:42.8 --> 0:38:48.2
+piggy bank i do like the piggy bank uh metaphor i think it's pretty good it's like every email
+
+0:38:48.2 --> 0:38:53.3
+from bitter starts with oh yay there's more bitcoin in your piggy bank i saw that i wasn't
+
+0:38:53.3 --> 0:38:57.8
+i liked it well all right let's get a little cosmic here this like turns into like why we're
+
+0:38:57.8 --> 0:39:05.2
+into bitcoin and this is something that uh sort of on my mind today like a lot of people
+
+0:39:06.4 --> 0:39:11.7
+shitting on bitcoin for sound money and all that stuff and we're really i think caught in this
+
+0:39:11.7 --> 0:39:18.1
+conspicuous consumption debt finance lifestyle and i think small things like helping people
+
+0:39:18.1 --> 0:39:23.2
+realize that saving money is cool and probably worthwhile by incentivizing stacking sats with
+
+0:39:23.2 --> 0:39:29.3
+the piggy bank stuff is important so like the whole concept of of financing your life via debt
+
+0:39:29.3 --> 0:39:34.1
+or capital accumulation is is a discussion as a society i think we've gotten away from
+
+0:39:34.1 --> 0:39:42.7
+in a while i'm like for a while excuse me um and in america here it's becoming more and more like
+
+0:39:42.7 --> 0:39:48.7
+of a of a topic conversations monetary policy and stuff actually the bubbles that we're in i'm not
+
+0:39:48.7 --> 0:39:54.8
+sure if it's pervasive beyond the bitcoin bubble not pervasive at all but like do you do you see
+
+0:39:54.8 --> 0:39:59.7
+the value like the sound money of bitcoin and and the like saving aspect that it brings to the world
+
+0:39:59.7 --> 0:40:04.8
+and the the store value yeah i think that that's what attracted me most to it it's like the fixed
+
+0:40:04.8 --> 0:40:11.0
+limit of 21 million then it's done as opposed to you know having savings and just seeing them
+
+0:40:11.0 --> 0:40:18.7
+become worth less and less over time that's just unfair um so i when i was promoting bitter
+
+0:40:18.7 --> 0:40:26.7
+before i started building it to some people in university i i showed a graph and like i think
+
+0:40:26.7 --> 0:40:34.0
+it only takes uh 36 years before whatever you have in a savings account is worth half of it
+
+0:40:34.0 --> 0:40:40.7
+that's crazy that's insane like that doesn't attract anyone to save basically so i think
+
+0:40:40.7 --> 0:40:45.5
+i mean if bitcoin is working out then then we do have a money that's worth saving
+
+0:40:46.3 --> 0:40:51.8
+i mean do you think do you think holding is using
+
+0:40:54.1 --> 0:40:59.6
+i actually gave a talk in lisbon which i called the huddle problem because if everyone just huddles
+
+0:40:59.6 --> 0:41:05.9
+then nobody builds stuff and then like bitcoin is not going to be great by itself we need people
+
+0:41:05.9 --> 0:41:11.2
+building small like even a product as simple as bitter like we need people to build that
+
+0:41:11.9 --> 0:41:20.4
+right but we also need people to hold it right yes we need both yeah but i mean i think this is
+
+0:41:21.2 --> 0:41:28.0
+pretty much been uh debunked as fun i mean with drew bensal shout out on chain and everything
+
+0:41:28.0 --> 0:41:34.1
+they're doing but drew's hoddle waves analysis in particular shows that when the price rises
+
+0:41:34.1 --> 0:41:42.6
+as the distribution of bitcoins rises or bitcoin supply distribution the bitcoin supply Bitcoin supply becomes more distributed
+
+0:41:42.6 --> 0:41:44.0
+because big hodlers are selling.
+
+0:41:45.7 --> 0:41:48.5
+I guess hodls i think hodl is important think we need hodlers, obviously,
+
+0:41:48.6 --> 0:41:51.5
+but people spending too doesn't hurt the network, in my opinion.
+
+0:41:52.0 --> 0:41:55.1
+It's just interesting to me how I feel like
+
+0:41:59.0 --> 0:42:02.8
+it's amazing how frowned upon saving is.
+
+0:42:02.8 --> 0:42:11.2
+yeah that's crazy yeah like no one there's no one who's on the the store value side of bitcoin's
+
+0:42:11.2 --> 0:42:17.7
+valuation saying no one should spend like everyone who wants to spend should spend but
+
+0:42:17.7 --> 0:42:25.3
+um there's plenty of people on the opposite side who are like if you save bitcoin if you
+
+0:42:25.3 --> 0:42:31.1
+if you hold on to it because you think that it will both protect your wealth and actually grow
+
+0:42:31.1 --> 0:42:35.6
+your wealth because we're still in like an adoption phase then you're you're wrong like
+
+0:42:35.6 --> 0:42:40.0
+you shouldn't do that that's not a valid use case of bitcoin and i would say like right now like
+
+0:42:40.0 --> 0:42:44.9
+that's like the most valid use case of bitcoin yeah especially in this hyper volatile period
+
+0:42:44.9 --> 0:42:49.0
+where we have price discovery going on yeah you want to protect your wealth like that's the main
+
+0:42:49.0 --> 0:42:56.3
+if even even and they happen to be speculators too because if you're trying you're protecting
+
+0:42:56.3 --> 0:43:01.5
+your wealth and you're also speculating that it'll go up in price but uh like i think like
+
+0:43:01.5 --> 0:43:06.7
+the key value prop is that like your wealth doesn't lose value like not even you know it
+
+0:43:06.7 --> 0:43:13.4
+makes value that's even better but but like that it won't lose value yeah you're not going to lose
+
+0:43:13.4 --> 0:43:19.4
+your satoshis are not going to depreciate against the the whole pie or become depreciate or excuse
+
+0:43:19.4 --> 0:43:24.8
+me yeah one satoshi is one satoshi yeah exactly there you go starting the normalization process
+
+0:43:26.9 --> 0:43:34.9
+um yeah i guess just open it up here what else you uh from holland live in portugal now you
+
+0:43:34.9 --> 0:43:39.1
+studied in the united states are you digital nomad yeah kind of but i don't like the term
+
+0:43:39.1 --> 0:43:45.4
+no like it's that i think it sounds silly like i'm this hipster uh digital nomad no
+
+0:43:45.4 --> 0:43:52.5
+it's just i move often just because i like it yeah and i'm not bound to any place and now
+
+0:43:52.5 --> 0:43:57.6
+especially with bitter it's like yeah i mean i just need my laptop and it can work like recently
+
+0:43:57.6 --> 0:44:03.6
+i was like yeah it's kind of stupid that um people can't enter a back 32 address so i looked a bit
+
+0:44:03.6 --> 0:44:09.5
+into the code myself and i was like yeah i can fix this so now since i think two weeks ago people are
+
+0:44:09.5 --> 0:44:14.2
+able to do it and i didn't make any announcements but in my database i'm seeing a lot of back 32
+
+0:44:14.2 --> 0:44:18.7
+addresses straight to wasabi and then they can call it and then that whole problem is solved
+
+0:44:18.7 --> 0:44:23.3
+without an expo yeah actually this is uh i guess it's not they can still watch the address but
+
+0:44:23.3 --> 0:44:29.6
+this is another really cool idea a friend of mine told me um that i should only allow my customers
+
+0:44:29.6 --> 0:44:39.2
+to do increments of 25 euros and then pay everyone in 25 euro increments so that you know whenever
+
+0:44:39.2 --> 0:44:44.7
+someone is trying to do some blockchain analysis they just see only 25 euro that's a great idea
+
+0:44:44.7 --> 0:44:48.6
+Yeah, I like that idea. It's like a massive coin join us thing going on
+
+0:44:48.8 --> 0:44:53.0
+yeah but it's kind of difficult to force the customer because i'm not in control of their
+
+0:44:53.0 --> 0:44:57.3
+payment so you know i'm not pulling money from their bank account so it's kind of difficult to
+
+0:44:57.3 --> 0:45:04.3
+be like okay you can only do 25 50 75 100 it's yeah so never mind it's not but i like the idea
+
+0:45:04.3 --> 0:45:09.4
+it's cool it's a nice it's a nice shower thought so that's a fun one yeah that would be dope
+
+0:45:10.1 --> 0:45:16.3
+you could even like do satoshi's too you don't have to do 25 euro right no it has to be euros
+
+0:45:16.3 --> 0:45:21.3
+like the euro amount has to be fixed the beauty is that it's a push the beauty of the whole thing
+
+0:45:21.3 --> 0:45:29.1
+is that i'm literally doing nothing on your website except the original setup then i just
+
+0:45:29.1 --> 0:45:35.1
+go into my bank's app or whatever and i just whenever i send reuben money like bitcoin comes
+
+0:45:35.1 --> 0:45:42.2
+out the other side like that's the beauty the the no app nothing it's just send it
+
+0:45:43.3 --> 0:45:50.5
+and that's also part of the security model so um well once people have done a transaction they can't
+
+0:45:50.5 --> 0:45:57.5
+change their bank account or their address anymore because i'm thinking uh if you were somehow able
+
+0:45:57.5 --> 0:46:03.3
+to change the address through our customer support then nobody nothing changes on the
+
+0:46:03.3 --> 0:46:08.8
+customer's end in terms of paying but now like people would like kind of need to have access
+
+0:46:08.8 --> 0:46:13.9
+to their bank account which like that's not my problem the bank should protect it so it's really
+
+0:46:13.9 --> 0:46:18.4
+secure too by not having anything on our website that can be changed afterwards because if they
+
+0:46:18.4 --> 0:46:23.7
+if you if you change like if like a malicious individual or something changes the address and
+
+0:46:23.7 --> 0:46:28.0
+the person keeps sending the reoccurring payment doesn't check the address exactly because like
+
+0:46:28.0 --> 0:46:33.7
+there's no i mean also since recently there's a reference to the block stream block explorer
+
+0:46:33.7 --> 0:46:39.3
+to like see your transaction that i'm sending with my confirmation emails but before that there was
+
+0:46:39.3 --> 0:46:44.3
+like no there's no mentioning of your bitcoin address so you would literally not see anything
+
+0:46:44.3 --> 0:46:48.1
+changed and you just keep receiving those emails and you think oh i'm getting bitcoin every week
+
+0:46:48.1 --> 0:46:53.2
+but in fact someone else is getting them more of a reason to do this xpub thing too though yeah
+
+0:46:53.2 --> 0:46:57.1
+true true right because that was like the complaint we heard was that they couldn't change their
+
+0:46:57.1 --> 0:47:01.2
+address but that makes sense that's a valid reason not to change it just keeps it simple and secure
+
+0:47:01.2 --> 0:47:07.0
+and uh one small other thing that i have heard some complaints about is like why don't you
+
+0:47:07.5 --> 0:47:12.1
+pull the money from my bank account which is also a possibility throughout europe
+
+0:47:12.6 --> 0:47:18.5
+but the problem there is like consumers can revert those transactions up to 13 months after
+
+0:47:18.5 --> 0:47:24.6
+so i would need to you know well that's for a start it's a huge risk on me because if i pay
+
+0:47:24.6 --> 0:47:30.0
+out bitcoin they're gone like i'm not getting them back but but the consumer can take their euros
+
+0:47:30.0 --> 0:47:36.3
+back for up to 30 months afterwards so like that's a similar ach here that's not the case if they
+
+0:47:36.3 --> 0:47:40.7
+send it if they send it no if they send it they push the transaction and it's it's irreversible
+
+0:47:41.3 --> 0:47:48.4
+oh that's interesting yeah is it irreversible in the united states with ach it is if they can pull
+
+0:47:48.4 --> 0:47:53.4
+from your or push to your account and yeah then they can pull it from there too otherwise there's
+
+0:47:53.4 --> 0:47:58.6
+like a five-day clearing if they pull it or something yeah i mean five days is okay it's
+
+0:47:58.6 --> 0:48:03.6
+still risky but 13 months that's right that's that's way too ridiculous and then bitcoin could
+
+0:48:03.6 --> 0:48:10.3
+go through the roof or something too in the meantime yeah um i'm trying to think where i
+
+0:48:10.3 --> 0:48:19.1
+want to go next what um i think we've covered bitter pretty entirely i guess let's keep talking
+
+0:48:19.1 --> 0:48:24.3
+down like the the the risk security scenarios that you find yourself in like that's something
+
+0:48:24.3 --> 0:48:27.8
+that we didn't have on the docket that just came out like what else what else are you thinking of
+
+0:48:27.8 --> 0:48:33.4
+from like an attack vector perspective what's it like being the one man behind this uh this project
+
+0:48:34.5 --> 0:48:41.2
+i mean that's not great because i've uh i'm actually writing a manual at the moment that i
+
+0:48:41.2 --> 0:48:47.9
+can pass on to someone that explains like the technicalities of the project and like if something
+
+0:48:47.9 --> 0:48:53.0
+were to happen like for example on my flight here um that someone else would still be able to do
+
+0:48:53.0 --> 0:48:59.2
+the ongoing transactions um but yeah that's something that's been on my mind only recently
+
+0:48:59.2 --> 0:49:03.8
+with increased volume i was like oh actually there's some serious money going through this
+
+0:49:03.8 --> 0:49:11.7
+company now like i i shouldn't create a backup plan and uh yeah figure out i mean like you set
+
+0:49:11.7 --> 0:49:19.4
+it up like ideally for this because he doesn't he doesn't hold much of their dollars or much of
+
+0:49:19.4 --> 0:49:25.5
+their bitcoin at any given time no it's maximum one hour yeah that's fantastic like that is like
+
+0:49:25.5 --> 0:49:30.7
+in terms of like bitcoin businesses especially bitcoin businesses that interact with fiat
+
+0:49:30.7 --> 0:49:36.1
+he's already reduced his attack surface like tremendously do you think this business model
+
+0:49:36.1 --> 0:49:45.2
+be the first in sort of a an explosion of similar like models um i would expect it a couple of years
+
+0:49:45.2 --> 0:49:51.2
+to see banks integrated but they would be custodian so it's like i mean not the same
+
+0:49:51.2 --> 0:49:55.9
+they could give you like an address they give banks are not gonna do that seems like you found
+
+0:49:55.9 --> 0:50:01.2
+like a like a sweet spot where i think so too you've uh you've eliminated a lot of risk or a lot
+
+0:50:01.2 --> 0:50:07.9
+of custody risk and sort of created a seamless process and seem to be have having some happy
+
+0:50:07.9 --> 0:50:16.0
+high uh high value customers already so um i think i just make like why did it take so long
+
+0:50:16.0 --> 0:50:22.9
+for this service to come to be why do you think i don't know maybe like when i started the project
+
+0:50:22.9 --> 0:50:28.0
+i thought i would address people that are new to bitcoin but that turned out to be quite difficult
+
+0:50:28.8 --> 0:50:34.7
+because people need to set up their wallet need to backup need to make a backup and it's kind of
+
+0:50:34.7 --> 0:50:40.7
+hard to do it that way so for those people they wouldn't be more likely to use coinbase and what
+
+0:50:40.7 --> 0:50:45.7
+i'm seeing most of the traffic from is people that you know already know bitcoin and they just want
+
+0:50:45.7 --> 0:50:51.6
+to buy it recurrently and apparently they didn't find a service to do that either before bitter
+
+0:50:53.3 --> 0:50:54.9
+Um, I had a follow-up question.
+
+0:50:55.1 --> 0:51:00.3
+well what i like is this is completely i guess i'm like
+
+0:51:00.3 --> 0:51:05.8
+first of all marty usually i'm not in the interviews but i was just so excited about
+
+0:51:05.8 --> 0:51:10.1
+your product and like all of that just felt together so beautifully that i was like i'm
+
+0:51:10.1 --> 0:51:17.7
+absolutely going to join this interview um the second thing is um what what's what's really
+
+0:51:17.7 --> 0:51:29.0
+interesting about um cash app is like i feel like is is you can you can have your your paycheck get
+
+0:51:29.0 --> 0:51:36.6
+direct deposited into your into your cash up account and then and then buy bitcoin um v ach
+
+0:51:36.6 --> 0:51:46.0
+yeah v ach i think that your service basically allows anyone to get paid in bitcoin that wants
+
+0:51:46.0 --> 0:51:51.1
+to get paid in bitcoin without ever getting paid in bitcoin because like if their paycheck comes
+
+0:51:51.1 --> 0:51:57.6
+in like on like a friday then they just set like their reoccurring rubensend like over to a bidder
+
+0:51:58.7 --> 0:52:02.3
+and whatever portion of their salary that they get in
+
+0:52:02.3 --> 0:52:04.1
+automatically gets converted to Bitcoin.
+
+0:52:04.7 --> 0:52:08.9
+So basically anyone in Europe right now can get paid in Bitcoin
+
+0:52:09.4 --> 0:52:12.6
+without their boss ever knowing they're getting paid in Bitcoin.
+
+0:52:13.3 --> 0:52:14.5
+Thank you for your service.
+
+0:52:14.9 --> 0:52:15.9
+That's pretty cool.
+
+0:52:16.2 --> 0:52:17.2
+It's very cool.
+
+0:52:17.4 --> 0:52:22.0
+And I remember what I wanted to touch on.
+
+0:52:22.3 --> 0:52:24.4
+So it seems like a lot of people haven't come up.
+
+0:52:25.1 --> 0:52:29.2
+like it seems like it took 10 years almost for your business idea to come out because people
+
+0:52:29.2 --> 0:52:33.5
+sort of approach the way these products should be built from like a traditional
+
+0:52:34.1 --> 0:52:37.7
+financial mindset and you're saying like while you're at that master's program you're looking
+
+0:52:37.7 --> 0:52:43.1
+for use cases that bitcoin would be unique for and this seems to be one of them so i guess
+
+0:52:44.1 --> 0:52:48.1
+what we could talk about here is like the a lot of people i would argue have like these
+
+0:52:49.0 --> 0:52:54.2
+uh blinders on in front of them like approaching products from like a traditional banking system
+
+0:52:54.9 --> 0:53:01.5
+fintech perspective and what opportunities does bitcoin open up that that sort of you're leveraging
+
+0:53:01.5 --> 0:53:06.7
+and yeah but as a as a bitcoiner you look the other way around it's like i want a service that
+
+0:53:06.7 --> 0:53:14.8
+fits my needs not the one that's served the needs of the banks it's still like i i do think that
+
+0:53:14.8 --> 0:53:20.0
+bidder is only a temporary company like i don't know in how many years but it won't be necessary
+
+0:53:20.0 --> 0:53:25.3
+anymore to to the conversion so it's not like an eternal company but that's okay yeah that's why
+
+0:53:25.3 --> 0:53:34.6
+we're waiting to hear your next idea no but no i think it i think your bidder highlights an inherent
+
+0:53:34.6 --> 0:53:39.8
+design first principles design flaw that a lot of people have when approaching bitcoin like you can
+
+0:53:39.8 --> 0:53:44.6
+get creative with it like you don't need to custody the bitcoin you just need to set up these ramps
+
+0:53:44.6 --> 0:53:48.8
+for like hey i'm the dude who sends you bitcoin when you when you send money to this address and
+
+0:53:48.8 --> 0:53:52.3
+so I think that's one thing I want to highlight in this interview is you're thinking of unique
+
+0:53:52.3 --> 0:53:56.3
+ways that bitcoin can be leveraged that I don't think people have been thinking about up to this
+
+0:53:56.3 --> 0:54:03.1
+point enough people yeah I love like just like the super simple tools you know it's just it's
+
+0:54:03.1 --> 0:54:09.3
+super simple he collects his big it like operates like on bitcoin's like greed system
+
+0:54:11.1 --> 0:54:17.4
+where like he gets paid to offer everyone else an additional service and all of a sudden bitcoin
+
+0:54:17.4 --> 0:54:23.7
+gets like a beautiful additional on-ramp and it's even a little bit cheaper than coinbase does it
+
+0:54:23.7 --> 0:54:29.2
+at least in europe isn't coinbase one and a half percent i think it's 1.5 on the conversion but
+
+0:54:29.2 --> 0:54:33.7
+they have another fee added there afterwards which is also half a percent so it ends up being two
+
+0:54:33.7 --> 0:54:39.5
+i think that's last last time i checked right yeah they like hide it a little bit yeah yeah
+
+0:54:39.5 --> 0:54:45.1
+they like make it like a little bit confusing but either way like fuck coinbase so yes delete
+
+0:54:45.1 --> 0:54:50.6
+bitcoin base yeah you have that you have that advantage and then like kraken like you just
+
+0:54:50.6 --> 0:54:54.4
+have to like actually like i'm pretty sure you have to actually like set a limit order
+
+0:54:54.4 --> 0:54:59.5
+like on like use it like a traditional exchange you can't just like press buy bitcoin
+
+0:55:00.4 --> 0:55:05.9
+it's a market order yeah but you'd have to like literally you have to open up the order book and
+
+0:55:05.9 --> 0:55:11.6
+do a market order yeah but it's all through their api that is done right no but i'm saying not for
+
+0:55:11.6 --> 0:55:17.6
+you i'm saying like just a typical european oh yeah i mean i feel like that that is a is i get
+
+0:55:17.6 --> 0:55:28.9
+i've tried to so so i have a older co-worker in my in my meat space business uh that that wanted
+
+0:55:28.9 --> 0:55:36.1
+to get into bitcoin and you know coinbase and cash app is app only and he's not an app dude
+
+0:55:36.1 --> 0:55:42.0
+you can't do apps so like i tried to onboard them onto gemini right oh okay and with gemini
+
+0:55:42.0 --> 0:55:47.6
+there's no brokerage element to it like coinbase has a brokerage element where like you can just
+
+0:55:47.6 --> 0:55:56.6
+like buy bitcoin um gemini you have to like open up the order book and like place like a market
+
+0:55:56.6 --> 0:56:02.8
+order to uh to buy and that is like a people don't like that are in this space don't realize
+
+0:56:02.8 --> 0:56:08.4
+but that's a major ux hurdle like that bothers people i think my mom can use bitter she wouldn't
+
+0:56:08.4 --> 0:56:14.3
+be able to use kraken right but she could probably use coinbase yeah right yeah is your mom using
+
+0:56:14.3 --> 0:56:19.2
+bitter uh not at the moment no you gotta get your parents on board you gotta show it to them
+
+0:56:19.2 --> 0:56:26.9
+my dad is my mom isn't yeah but uh my parents i'm still trying to sell them oh my dad's
+
+0:56:27.8 --> 0:56:33.6
+he's in the rabbit hole try to get the uh bitcoin rabbi book i i ordered a bunch but i haven't read
+
+0:56:33.6 --> 0:56:39.0
+it yet actually uh i got it waiting for me downstairs it just arrived oh i want to see it
+
+0:56:39.0 --> 0:56:44.6
+too i haven't ordered yet confession uh i'm going to i must confess to be a good boy here i did not
+
+0:56:44.6 --> 0:56:50.9
+order it bitcoin rabbi sent me one oh awesome yeah that's fantastic yeah i i actually i did
+
+0:56:50.9 --> 0:56:59.0
+read it but i didn't like hold it like i read it in pdf form and it was fantastic yeah um that's
+
+0:56:59.0 --> 0:57:06.8
+gonna onboard a lot of new people potentially yes yeah a lot of new kids i like i don't know
+
+0:57:06.8 --> 0:57:11.9
+if this is going to be a controversial statement or not it's probably going to be a controversial
+
+0:57:11.9 --> 0:57:19.2
+statement just say might might be more might be more influential than the bitcoin standard whoa
+
+0:57:19.2 --> 0:57:26.4
+whoa whoa it really hit home it just like it dove in it just like and just hit you right
+
+0:57:26.4 --> 0:57:31.8
+yeah it did it's a very it was like 10 pages versus like 300 yeah i mean messire mamadav
+
+0:57:31.8 --> 0:57:35.9
+that's who that's who held it up messire held it up at columbia university i talked about this in
+
+0:57:35.9 --> 0:57:42.2
+the previous podcast but butchered the thing but he held up like the uh bitcoin rabbi's book the
+
+0:57:42.2 --> 0:57:47.8
+children's book behind uh columbia university was like i learned more from this children's book than
+
+0:57:47.8 --> 0:57:55.7
+i did at this university um no so the more educated like again like we were talking about
+
+0:57:55.7 --> 0:58:00.3
+this on rabbit hole recap right before you hopped in here like it seems like the on-ramps are being
+
+0:58:00.3 --> 0:58:06.4
+built out the education's being refined it's like what can stop bitcoin at this point which i think
+
+0:58:06.4 --> 0:58:13.9
+is a good question for you like what worries you about bitcoin uh what what scenario can you see
+
+0:58:13.9 --> 0:58:22.6
+bitcoin failing um well i was a little bit scared for the uh new eu regulations that were gonna
+
+0:58:22.6 --> 0:58:29.6
+affect crypto companies but then looking at it it's like we're doing what they're asking for
+
+0:58:29.6 --> 0:58:36.9
+already because our banks ask us to do it so it was like okay that will that'll do but if they
+
+0:58:36.9 --> 0:58:41.3
+would have like crammed down on all the on and off ramps then that would have i think hurt bitcoin
+
+0:58:41.3 --> 0:58:48.4
+Because if all those people that buy Bitcoin through me now have to, you know, only use cash to get it, it's going to be a lot more difficult.
+
+0:58:49.5 --> 0:58:59.2
+So, I mean, that's the big sort of overarching topic about Bitcoin's biggest hurdles going forward is state clamping down.
+
+0:58:59.5 --> 0:59:02.3
+Do you see a scenario in which like states compete for Bitcoiners?
+
+0:59:02.4 --> 0:59:08.0
+Like, do you think EU regulation is fighting against US regulation right now is fighting against Latin American, African?
+
+0:59:08.8 --> 0:59:10.8
+It will probably be smaller nations.
+
+0:59:10.8 --> 0:59:16.4
+like i think there's already a little bit of that going on in georgia where they're pretty
+
+0:59:16.4 --> 0:59:21.2
+crypto friendly and let's dive into that what's going on in georgia i don't know the particulars
+
+0:59:21.2 --> 0:59:27.0
+but i've heard that it's welcoming to like you can buy property with bitcoin yeah belarus just
+
+0:59:27.0 --> 0:59:33.5
+announced they want to do uh georgia's bitfury it's like uh they they love bitcoin over there
+
+0:59:33.5 --> 0:59:39.1
+they have hydro they have like massive hydro i'm like 99 sure they have massive hydro and they
+
+0:59:39.1 --> 0:59:40.1
+it seems like
+
+0:59:40.1 --> 0:59:40.5
+good to convert
+
+0:59:40.5 --> 0:59:40.9
+into money
+
+0:59:40.9 --> 0:59:41.1
+it seems like
+
+0:59:41.1 --> 0:59:41.7
+Eastern Europe
+
+0:59:41.7 --> 0:59:42.1
+is like
+
+0:59:42.8 --> 0:59:43.8
+on top of it
+
+0:59:43.8 --> 0:59:44.0
+like
+
+0:59:44.0 --> 0:59:44.8
+HODL HODL
+
+0:59:44.8 --> 0:59:45.8
+has the Riga Conference
+
+0:59:45.8 --> 0:59:46.9
+they've got a nice
+
+0:59:46.9 --> 0:59:47.8
+presence over there
+
+0:59:48.3 --> 0:59:57.9
+Belarus, Trezors, Czech Republic, yes, and then more particularly the governments, like
+
+0:59:57.9 --> 1:00:02.7
+Belarus just came out, so they want to start mining with nuclear energy, Georgia's on top
+
+1:00:02.7 --> 1:00:03.9
+of it, Cyprus's on top of it.
+
+1:00:04.5 --> 1:00:08.0
+Is there anything about Eastern Europe that you think in particular sort of drives people
+
+1:00:08.0 --> 1:00:08.5
+towards Bitcoin?
+
+1:00:09.6 --> 1:00:11.8
+I couldn't point at a single reason.
+
+1:00:12.2 --> 1:00:12.4
+No?
+
+1:00:12.6 --> 1:00:12.8
+No.
+
+1:00:13.2 --> 1:00:13.3
+No.
+
+1:00:14.2 --> 1:00:15.1
+i think
+
+1:00:17.8 --> 1:00:22.7
+what do you think well actually maybe in like for example uh there was this study by ing
+
+1:00:22.7 --> 1:00:29.8
+that was like where is the most interest in europe in bitcoin and romania was scoring really high and
+
+1:00:31.4 --> 1:00:36.1
+um i was asking my friends there like why do you think that is and they were like well we've got
+
+1:00:36.1 --> 1:00:41.0
+so much corruption that we just would rather have our own money and not the government's money
+
+1:00:41.0 --> 1:00:47.9
+yeah that's and also like soviet bloc countries in general like they've recently had massive
+
+1:00:47.9 --> 1:00:54.4
+massive hardship they understand devaluation of currencies like on a rapid scale like in recent
+
+1:00:54.4 --> 1:01:01.0
+super recent history and the corrupt officials love bitcoin right that's the other thing it's
+
+1:01:01.0 --> 1:01:06.6
+like not only do the people see the appeal of bitcoin like the corrupt officials fucking love
+
+1:01:06.6 --> 1:01:14.3
+it like if the u.s if they think that bitcoin is the money the only money in the world that the u.s
+
+1:01:14.3 --> 1:01:20.9
+can't get their hands on like they're gonna flock to it i think bulgaria is like the like in terms
+
+1:01:20.9 --> 1:01:25.7
+of governments it possesses the most bitcoin yeah because then wasn't that the btce wasn't
+
+1:01:25.7 --> 1:01:31.0
+that guy hiding in bulgaria was that whether they denied it it was a dog it afterwards which
+
+1:01:31.0 --> 1:01:39.2
+it was a dark market or was it btc it was a dark market i'm pretty sure it was a dark market yeah
+
+1:01:39.2 --> 1:01:45.9
+the money that was it was it was dark market related not btc related and then they denied
+
+1:01:45.9 --> 1:01:51.3
+it like a week later it came out like they had like a shit i think it's like 300 000 bitcoin
+
+1:01:51.3 --> 1:01:56.7
+it was a lot yeah it was it was a lot of bitcoin you remember that right yeah yeah and then and
+
+1:01:56.7 --> 1:02:01.4
+then they denied it which is what i would absolutely do like you do not want that information
+
+1:02:02.2 --> 1:02:07.7
+just sit on it just sit on it just wait just wait it out you know stuff's gonna happen you don't
+
+1:02:07.7 --> 1:02:14.2
+have it the year is 2050 like what country was it was it belarus bulgaria bulgaria it was bulgaria
+
+1:02:14.7 --> 1:02:17.6
+the year's like 2050 bulgaria is like the richest country
+
+1:02:19.9 --> 1:02:24.5
+i don't like sheer luck and like a little bit of skill like they were like oh we'll deny it
+
+1:02:24.5 --> 1:02:28.5
+and like we'll store it on our treasure or something you know they're just like they didn't
+
+1:02:28.5 --> 1:02:32.1
+they didn't store it that well but they stored it like decently i hope they got a multi-sig at least
+
+1:02:33.2 --> 1:02:38.1
+i mean well that's like the rumor like north korea holds like a ton of bitcoin venezuela's
+
+1:02:38.1 --> 1:02:44.6
+mining some that's the other thing is like it's bitcoin's heavy man like if it gets could get i
+
+1:02:44.6 --> 1:02:49.9
+mean is there such thing as bitcoin being in the hands of the wrong people like a venezuela
+
+1:02:49.9 --> 1:02:54.7
+government's mining and getting bitcoin is that in the hands of wrong people or is the fact that
+
+1:02:54.7 --> 1:03:01.9
+it's an amoral uh protocol that has no idea how we're using bitcoin is non-political like i mean
+
+1:03:01.9 --> 1:03:07.8
+everyone can own it yeah no this is i mean this is a big big thing of fud production i mean obviously
+
+1:03:07.8 --> 1:03:12.5
+i agree with you guys i'm just trying to play devil's advocate here this is a big uh fud
+
+1:03:13.1 --> 1:03:19.3
+producing sort of lane uh line of thought is hey venezuela is accumulating north korea is accumulating
+
+1:03:19.3 --> 1:03:25.5
+iran maybe accumulating like how do we how do we get over that pr hump i guess is what i'm trying
+
+1:03:25.5 --> 1:03:32.1
+to get at by just having enough normal people own bitcoin right like just like why cash works is
+
+1:03:32.1 --> 1:03:37.1
+like yeah i mean there's still a good amount of normal people that have it and yes criminals use
+
+1:03:37.1 --> 1:03:43.8
+it too yeah but i think i again i completely agree but we've obviously as bitcoiners been tasked with
+
+1:03:43.8 --> 1:03:51.1
+i would argue uh a more arduous path uh to explaining the benefits of bitcoin where
+
+1:03:51.1 --> 1:03:56.8
+mining mining fud's a big thing we're boiling the oceans criminals and drug dealers and terrorists
+
+1:03:56.8 --> 1:04:03.1
+are using it um these these are very unique hurdles to bitcoin and bitcoiners trying to
+
+1:04:03.1 --> 1:04:07.0
+explain the use case that we have to overcome and it's always something i'm fascinated to hear
+
+1:04:07.0 --> 1:04:10.8
+people's ideas on this is what are your thoughts on this what is the best way to just use it and
+
+1:04:10.8 --> 1:04:16.3
+get into normal people's hands have them use it and people just won't be able to refute it well
+
+1:04:16.9 --> 1:04:24.6
+there's also another side to look at that so nowadays euros and dollars are by like is the
+
+1:04:24.6 --> 1:04:31.1
+normal money but it's also the state's money and the big banks and the big corporations is what
+
+1:04:31.1 --> 1:04:36.9
+use that money but if all the normal people use bitcoin then at some point the governments are
+
+1:04:36.9 --> 1:04:40.5
+just playing their own game with their own money and like it doesn't affect anyone else
+
+1:04:40.5 --> 1:04:45.6
+and that's like where i would love to see in the next 20 30 years i love this talk ruben this is
+
+1:04:45.6 --> 1:04:50.2
+the type of talk i'm looking for like and this is something we've been talking about wasabi and
+
+1:04:50.2 --> 1:04:55.7
+coin joining in particular is like if we want a certain degree of privacy on the network we need
+
+1:04:55.7 --> 1:05:00.9
+people to participate you need people to participate in coin joins and sort of the utxo set just passed
+
+1:05:00.9 --> 1:05:07.2
+four percent of all transactions were coin joins recently um i mean yeah like look at it from like
+
+1:05:07.2 --> 1:05:15.3
+ruben's perspective like so if he goes with this xpub route right they uh his customers receive it
+
+1:05:15.3 --> 1:05:20.3
+to a new xpub address so if anyone's watching a specific address they don't see it happen unless
+
+1:05:20.3 --> 1:05:27.6
+they have the xpub then they know um and then from that point he could still presumably track
+
+1:05:27.6 --> 1:05:33.9
+your transactions whatever you sent to on the blockchain um because he knows your your your
+
+1:05:33.9 --> 1:05:40.5
+original he sent them to your original address but if you go through coin join then ruben doesn't
+
+1:05:40.5 --> 1:05:46.1
+have to know you know like that helps that doesn't just help the person who did the coin join it helps
+
+1:05:46.1 --> 1:05:50.6
+it helps you as well because you don't want to you don't want to know i don't want to know what
+
+1:05:50.6 --> 1:05:55.8
+my customers do with it exactly it's none of my business exactly so that secures it it helps
+
+1:05:55.8 --> 1:06:04.1
+bitcoin on two fronts like yeah i completely agree and it's how do how do we like you're saying
+
+1:06:04.1 --> 1:06:09.8
+your mom doesn't use bitter yet she uses probably easier for her to use another exchange no she's
+
+1:06:09.8 --> 1:06:14.6
+just not into bitcoin yet she's not in bitcoin yet is that if she was into bitcoin she'd be
+
+1:06:14.6 --> 1:06:20.9
+using bitter like that'd be that'd be a little bit yeah yeah that'd be fucked up i wonder if
+
+1:06:20.9 --> 1:06:23.5
+my mom listens to this podcast mom if you're listening i love you
+
+1:06:26.4 --> 1:06:31.8
+that's uh my dad doesn't know how to download podcasts yet which is part of my bitcoin thesis
+
+1:06:31.8 --> 1:06:38.8
+is they can't even download podcasts yet uh wait wait you know they can't get into bitcoin yet
+
+1:06:38.8 --> 1:06:43.9
+they'll figure it out yeah um hour and five minutes in here i want to keep going i got
+
+1:06:43.9 --> 1:06:49.7
+plenty of time i guess we should just riff on what's going on right now like what are your
+
+1:06:49.7 --> 1:06:54.3
+thoughts of what about conferences are you guys going to any in the near future we're going to
+
+1:06:54.3 --> 1:07:00.2
+bitcoin 2019 in san francisco we're going to bitblock boom i'll be at value of bitcoin
+
+1:07:00.2 --> 1:07:06.7
+in belgium we'll obviously be here in two weeks for shitcoin week yeah which is in new york we
+
+1:07:06.7 --> 1:07:12.7
+have a massive influx of people i feel like we're we're winter fell uh gearing up for the battle
+
+1:07:13.5 --> 1:07:18.9
+all the white walkers are gonna come into town it's gonna be great i went to consensus last year
+
+1:07:18.9 --> 1:07:26.1
+last year yeah what were you doing there i got a free ticket okay uh this guy i met at a bar at
+
+1:07:26.1 --> 1:07:30.2
+an after party the after parties are good the after parties are good i thought you said african
+
+1:07:30.2 --> 1:07:34.8
+party first i was like well you were talking about african crypto regulation or whatever and i was
+
+1:07:34.8 --> 1:07:41.1
+like there's no regulation but uh then you just outright ban it but he gave me a ticket that he
+
+1:07:41.1 --> 1:07:46.3
+found in the trash so like i went it was actually really fun because i i went as like an ernst and
+
+1:07:46.3 --> 1:07:51.0
+young uh employee because that was the guy's ticket who threw in the trash he only went for
+
+1:07:51.0 --> 1:07:57.7
+the first day so the second day i actually went like all the blockchain not bitcoin people were
+
+1:07:57.7 --> 1:08:03.0
+like coming up to me because i was the eny guy you know like i was the as i was like i was a
+
+1:08:03.0 --> 1:08:08.1
+bitcoiner in disguise so it was like extra shit corny did you get your blockchain socks for me why
+
+1:08:08.1 --> 1:08:13.5
+uh no i just had the ticket from the garbage like they didn't give me like the swag bag and shit
+
+1:08:13.5 --> 1:08:18.2
+we don't get media passes here at tftc we have to dig through the garbage to get our conference
+
+1:08:18.2 --> 1:08:23.9
+it's an honor it's an honor no but it is uh it's funny it'll be interesting to see how uh
+
+1:08:25.7 --> 1:08:31.2
+how well received consensus is this year we're going to riga too right why are you guys not
+
+1:08:31.2 --> 1:08:36.9
+going to breaking bitcoin in amsterdam maybe i love amsterdam you should come the freaks it'll
+
+1:08:36.9 --> 1:08:40.9
+be fun i'm gonna be in munich that week so i may hop over to amsterdam for that maybe i'll do that
+
+1:08:40.9 --> 1:08:47.1
+we're doing we're doing a dinner the uh thursday before i think it's the sixth okay so um the sixth
+
+1:08:47.1 --> 1:08:54.2
+of what june of june i think the conference is seven and eight but so if anyone's interested
+
+1:08:54.2 --> 1:09:01.0
+they can just message me on twitter for a steak dinner awesome picking a steak here i know now
+
+1:09:01.0 --> 1:09:06.6
+i'm getting fomo i might do it amsterdam is probably the second best city in the world
+
+1:09:06.6 --> 1:09:11.4
+after new york i would say i can't attest i've never been you've never been but it's
+
+1:09:11.4 --> 1:09:16.7
+i've recorded podcasts from there and that was a great podcast i was just like on a canal
+
+1:09:16.7 --> 1:09:21.0
+you know it's like beautiful so i fucking love it and ruben was kind enough to bring some
+
+1:09:21.0 --> 1:09:28.2
+stroopwafels with him oh some special specialties i'm excited to dive into those um not yet but
+
+1:09:28.2 --> 1:09:31.0
+but we're about to get attacked with shitcoiners in this city.
+
+1:09:31.8 --> 1:09:32.5
+I guess that's another topic.
+
+1:09:32.5 --> 1:09:32.8
+Good luck.
+
+1:09:33.4 --> 1:09:33.6
+Yeah.
+
+1:09:34.3 --> 1:09:37.8
+So somebody who studied, and again, you said you tried that supply chain thing.
+
+1:09:41.1 --> 1:09:45.5
+How long do you think it will take for people to sort of come to grips
+
+1:09:45.5 --> 1:09:49.4
+with how these networks are very limited in their abilities
+
+1:09:49.4 --> 1:09:53.4
+and probably only work for very limited use cases?
+
+1:09:55.1 --> 1:09:56.7
+Not so long anymore, I think.
+
+1:09:56.8 --> 1:09:57.5
+I hope.
+
+1:09:57.5 --> 1:10:04.5
+but to be honest like a lot of the other students in my cohort they're like i would only know like
+
+1:10:04.5 --> 1:10:11.3
+one i was with 14 14 of us and there's only one other guy that's like a true bitcoiner all the
+
+1:10:11.3 --> 1:10:16.5
+others are like still i mean some are employed some are looking for like blockchain related
+
+1:10:16.5 --> 1:10:23.4
+jobs which i know that's one thing i ponder about or think on a lot too is like how many more
+
+1:10:23.4 --> 1:10:28.4
+of these altcoin cycles can we have is there like a price point at which bitcoin hits the threshold
+
+1:10:28.4 --> 1:10:33.6
+that bitcoin hits where it's like all right they're probably give up it's not even we give up
+
+1:10:33.6 --> 1:10:37.9
+yeah this is we give up it's not even we give up it's we submit like if we submit it's probably
+
+1:10:37.9 --> 1:10:43.1
+not likely that something will overtake this because that's like a lot of the banter that
+
+1:10:43.1 --> 1:10:47.8
+goes on particularly with crypto traders people are trading these markets it's like ah these altcoins
+
+1:10:47.8 --> 1:10:52.0
+are going to be around forever but there has to be a psychological price point at least in my mind
+
+1:10:52.0 --> 1:10:56.0
+where people say, right, probably won't be a Bitcoin 2.0
+
+1:10:56.0 --> 1:10:58.5
+if it's reached this market cap and is this saturated.
+
+1:10:59.9 --> 1:11:03.3
+Not a question, just a random thought to put out there.
+
+1:11:05.4 --> 1:11:07.2
+Do you have anything to say about this, Ruben?
+
+1:11:10.0 --> 1:11:13.3
+Well, I just hope that sooner or later
+
+1:11:13.3 --> 1:11:15.0
+that you can just go to any conference
+
+1:11:15.0 --> 1:11:17.9
+and just not meet any blockchain people.
+
+1:11:18.5 --> 1:11:20.9
+I don't think that will happen anytime soon.
+
+1:11:20.9 --> 1:11:27.5
+so you were at regal last year yeah was that your first conference no no no how great is it like
+
+1:11:27.5 --> 1:11:32.8
+going to these conferences it's amazing just like these people that you follow on twitter that you
+
+1:11:32.8 --> 1:11:37.2
+have no idea who they actually are and you just like meet them in person during these conferences
+
+1:11:37.2 --> 1:11:42.3
+it's so weird but awesome but weird yeah it's really it's really and it's just a few conferences
+
+1:11:42.3 --> 1:11:47.9
+like breaking bitcoin uh baltic honey badger yeah you have to be selective yeah because most of them
+
+1:11:47.9 --> 1:11:56.9
+are absolutely garbage right even last year i went to uh bitcoin expo in boston i just like
+
+1:11:56.9 --> 1:12:02.9
+going back to boston because i studied there a few years ago next week yeah oh nice uh i i went
+
+1:12:02.9 --> 1:12:08.8
+again this year and i was like it's not as diehard bitcoin as it was a year ago which is bad
+
+1:12:09.4 --> 1:12:11.2
+It's very B.C.E.
+
+1:12:12.3 --> 1:12:13.1
+B.C.E.
+
+1:12:13.8 --> 1:12:14.7
+Same with New York.
+
+1:12:15.2 --> 1:12:16.1
+There's a lot of bullshit.
+
+1:12:16.9 --> 1:12:19.1
+There's a ton of bullshit in the city, but there's also a ton of
+
+1:12:20.0 --> 1:12:21.6
+very good signal in the city, too,
+
+1:12:21.6 --> 1:12:22.4
+if you know where to look.
+
+1:12:23.1 --> 1:12:24.8
+The weirdest part about conferences,
+
+1:12:25.4 --> 1:12:27.0
+like, meeting people,
+
+1:12:27.2 --> 1:12:29.5
+especially as a podcaster,
+
+1:12:30.6 --> 1:12:31.4
+and we do
+
+1:12:31.4 --> 1:12:33.2
+a weekly podcast. Are we officially
+
+1:12:33.2 --> 1:12:34.8
+podcasters now? I think so.
+
+1:12:35.2 --> 1:12:37.6
+I guess. I mean, we're, first and foremost,
+
+1:12:37.8 --> 1:12:38.5
+we're Bitcoiners.
+
+1:12:38.8 --> 1:12:44.2
+and then maybe like number four we're podcasters there's all these other things in our lives
+
+1:12:44.2 --> 1:12:50.8
+that matter that are after bitcoin because we're just way too obsessed um but the weird thing is
+
+1:12:50.8 --> 1:12:56.4
+like as like a weekly bitcoin podcaster is like you meet people and they're like i've been talking
+
+1:12:56.4 --> 1:13:04.0
+to you for months you just never respond to me i just hear you i just hear your side but i like i
+
+1:13:04.0 --> 1:13:08.3
+know exactly what you're going through but i have no you have no idea what i'm going through
+
+1:13:09.0 --> 1:13:14.0
+but i know you it's uh it's weird but it's awesome it's an awesome experience i was just
+
+1:13:14.0 --> 1:13:19.2
+thinking of my twitter bio if i made it bitcoiner comma husband like put bitcoin before like being
+
+1:13:19.2 --> 1:13:28.0
+like a husband or something definitely not it's also true for like me as a guest now on the on
+
+1:13:28.0 --> 1:13:33.4
+your podcast like i know your voices but it's kind of weird to see the face with it in real life
+
+1:13:33.4 --> 1:13:37.7
+very underwhelming very underwhelming this is our first time hear your voice it's like a little bit
+
+1:13:37.7 --> 1:13:43.0
+unfair it is not unfair i love it this is like my favorite part of it like i didn't
+
+1:13:43.7 --> 1:13:47.1
+i wouldn't recognize you until i opened the door i was like i know this is a ribbon
+
+1:13:48.3 --> 1:13:50.9
+that's the thing about beauty of bitcoiners we hit it off right away
+
+1:13:52.1 --> 1:13:56.9
+that's another thing that makes me bullish on bitcoin is that i'm not
+
+1:13:57.9 --> 1:14:01.9
+meeting more bitcoiners makes me think i'm a little less crazy than i thought
+
+1:14:01.9 --> 1:14:07.4
+before i met a new bitcoiner it's like all right you seem like a very rational person a very smart
+
+1:14:07.4 --> 1:14:11.4
+person a well put together person who knows what they're doing you've come to the same conclusions
+
+1:14:11.4 --> 1:14:20.7
+that i have and uh you don't seem like some insane person that's fucking just in this for
+
+1:14:20.7 --> 1:14:27.8
+some well i think that also shows if you start a company a bitcoin company in like 2018 like bear
+
+1:14:27.8 --> 1:14:33.2
+market i think that shows your own values it's like you're not into this i mean because of some
+
+1:14:33.2 --> 1:14:37.7
+crazy hype you actually believe in this yeah you're either you either believe in it or you're
+
+1:14:37.7 --> 1:14:45.6
+a fucking idiot i wouldn't say that matt i mean it's one or the other he's right he's right like
+
+1:14:45.6 --> 1:14:49.6
+why would you launch in the bear market you would launch it if you either believed in it or you just
+
+1:14:49.6 --> 1:14:51.1
+for just fucking
+
+1:14:51.1 --> 1:14:55.9
+Yeah, what's it been like launching in a bear market? You think this is like would you rather launch here than
+
+1:14:56.4 --> 1:15:00.7
+Yeah, this is this was fantastic because like in the beginning the volume was quite
+
+1:15:01.7 --> 1:15:05.8
+Little but it helped me figuring out like small things that I was doing wrong
+
+1:15:05.8 --> 1:15:09.2
+So for example, I used to use limit orders on the exchanges
+
+1:15:09.2 --> 1:15:15.8
+But I actually got burnt once on that because I had paid out the customer and just that order never filled
+
+1:15:15.8 --> 1:15:19.2
+So like I just did Bitcoin. Yeah, exactly
+
+1:15:19.2 --> 1:15:25.8
+right so uh that made me change like how we do it and now we just place market orders and we wait
+
+1:15:25.8 --> 1:15:29.8
+like a couple of seconds to see how many bitcoin we bought for the customer
+
+1:15:31.4 --> 1:15:35.4
+yeah definitely better i think it's way better bear market if you look at like every company
+
+1:15:35.4 --> 1:15:39.9
+in the bitcoin space every single one that's launched in bear markets has done better because
+
+1:15:39.9 --> 1:15:46.1
+every time someone launches in a bull market they set their expectations like ridiculously high and
+
+1:15:46.1 --> 1:15:52.3
+it's like not even they might have the best idea ever uh but they just get fucked you see this a
+
+1:15:52.3 --> 1:15:56.5
+lot with noobs getting like drawn to mining in particular they'll like get into bitcoin
+
+1:15:56.5 --> 1:16:02.6
+and a bull run they'll be oh mining is the next big thing cloud mining they love cloud money i
+
+1:16:02.6 --> 1:16:11.3
+guess cloud mining is kind of a competitor to you why because people view it as i want reoccurring
+
+1:16:11.3 --> 1:16:17.1
+income right like i'm gonna i'll pay them if this amount of money and they're gonna get their their
+
+1:16:17.1 --> 1:16:21.7
+their weekly payouts or their daily payouts or something like that if they understand mining a
+
+1:16:21.7 --> 1:16:27.1
+little bit they should know that it's just better to buy than to do it this way but no they don't
+
+1:16:27.1 --> 1:16:38.1
+they always i like 2017 so many people like decent acquaintances of mine and close friends
+
+1:16:38.1 --> 1:16:46.4
+alike went with the cloud mining approach because like mentally psychology wise like made sense to
+
+1:16:46.4 --> 1:16:52.1
+them and i told them like a million times i told them don't do it i did it don't do it they can
+
+1:16:52.1 --> 1:16:56.8
+they can leave with all your money you're even if they don't leave with all your money you're
+
+1:16:56.8 --> 1:17:01.5
+better off buying it all these different things doesn't matter they need to go through their
+
+1:17:01.5 --> 1:17:06.5
+like little cloud mining phase where they don't make as much money as if they've just bought it
+
+1:17:06.5 --> 1:17:11.4
+and then they will eventually graduate you gotta learn you know you gotta you gotta take your lumps
+
+1:17:11.4 --> 1:17:18.5
+but it's it's it's funny it's funny the how it's like almost predictable seeing i've been through
+
+1:17:18.5 --> 1:17:25.6
+two full bull bear markets now um seeing people come in make the same mistakes you did it's
+
+1:17:25.6 --> 1:17:29.6
+inevitable on this thing that's why like a lot of people like oh we want to save noobs save noobs
+
+1:17:29.6 --> 1:17:34.2
+i was that guy too but it's like it's impossible at some point like human nature no people just
+
+1:17:34.2 --> 1:17:38.4
+i mean it's kind of bad but it's just like with children like they just need to get burned once
+
+1:17:39.2 --> 1:17:46.8
+they have to touch the fucking stove yeah i i think we've protected some noobs from not touching
+
+1:17:46.8 --> 1:17:52.3
+the stove to begin with and that's fucking dope but i think that the majority will have to like
+
+1:17:52.3 --> 1:17:57.5
+we are not at the point at least bitcoin is not at the point right now where the majority of people
+
+1:17:57.5 --> 1:18:02.2
+will come in and they will get burnt first and then they will ultimately realize that bitcoin
+
+1:18:02.2 --> 1:18:06.7
+is the best money we've ever had and then they will start accumulating bitcoin like i think like
+
+1:18:07.9 --> 1:18:13.8
+maybe in the future we'll hit that point probably not but no matter what like once you have to take
+
+1:18:13.8 --> 1:18:18.7
+responsibility into your own hands and like do your own thing with money people are going to
+
+1:18:18.7 --> 1:18:22.4
+get burned and they learn along the way yeah and then they end up on bidder if they're in europe
+
+1:18:22.4 --> 1:18:27.0
+they start buying stacking sats through that yeah that's that's also one of the values i started a
+
+1:18:27.0 --> 1:18:32.3
+company with is like i want to promote responsible investment like don't go and buy all of your
+
+1:18:32.3 --> 1:18:38.5
+savings at once don't put it into bitcoin at once just do of your own like of your work or whatever
+
+1:18:38.5 --> 1:18:45.7
+of whatever income in euros just set a little bit aside in bitcoin yeah it's again like we
+
+1:18:45.7 --> 1:18:50.9
+touched on this earlier too like it's changing that mindset of debt-driven conspicuous consumption
+
+1:18:50.9 --> 1:18:57.4
+to hey throw a few shekels away every paycheck is is a cognitive shift that needs to happen
+
+1:18:57.4 --> 1:19:02.5
+on the planet not only in this country but like in the the whole fucking planet the rock that
+
+1:19:02.5 --> 1:19:10.1
+we're flying on right now are shekels a shit coin i don't think i think shekels were shekels
+
+1:19:10.1 --> 1:19:14.0
+were silver weren't they i don't know i don't know they might have been i think a shekel was
+
+1:19:14.0 --> 1:19:19.7
+like a silver well silver is a shit coin yeah maybe gold will still have value but silver like
+
+1:19:19.7 --> 1:19:25.7
+how could silver still have it i don't have like a little bit i don't have any silver yeah not a
+
+1:19:25.7 --> 1:19:30.4
+silver bag holder not a silver bag holder either ruben what interests you outside of bitcoin
+
+1:19:31.4 --> 1:19:37.8
+traveling traveling yeah and flying in particular i love flying why why do you love flying i hate
+
+1:19:37.8 --> 1:19:43.2
+flying what airline did you fly here just now on delta what'd you think it's all right
+
+1:19:44.0 --> 1:19:51.4
+i like i prefer klm or air france going here but why do you like flying you don't like flying you
+
+1:19:51.4 --> 1:19:56.5
+like arriving and departing right you know i actually like i like the act of flying because
+
+1:19:56.5 --> 1:20:01.2
+like you're completely disconnected you can just read a book and like i love that tranquility
+
+1:20:01.2 --> 1:20:07.8
+that is cool i my my thing with flying is it's like the one i'm a control freak and it's like
+
+1:20:07.8 --> 1:20:14.3
+the one time in my life where like i when my when i take off i'm just like well the dude i've never
+
+1:20:14.3 --> 1:20:19.7
+met who's in the cockpit is completely in control of my life and i might die because of his actions
+
+1:20:19.7 --> 1:20:24.6
+and i'm at peace with that it's the one time in my life where i'm at peace i'm the same exact way
+
+1:20:24.6 --> 1:20:30.2
+and it blows my mind like my wife and my sister-in-law have like flight anxiety i'm like
+
+1:20:30.2 --> 1:20:34.0
+this is like the one thing where you just submit yourself all right i'm coming on here there's nothing i can do it there's this
+
+1:20:34.0 --> 1:20:34.9
+If I die, I die.
+
+1:20:35.3 --> 1:20:36.7
+It's not in my hands.
+
+1:20:36.9 --> 1:20:37.8
+I bought the ticket.
+
+1:20:38.4 --> 1:20:42.4
+You're most likely not going to die unless you're in like a Boeing Max 701.
+
+1:20:43.6 --> 1:20:45.3
+But you just got to submit yourself.
+
+1:20:45.4 --> 1:20:48.2
+And like the people that get freaked out on flights, say, hey, don't freak out.
+
+1:20:48.4 --> 1:20:49.3
+Drink a little bit.
+
+1:20:49.6 --> 1:20:50.9
+It's the last moments of your life.
+
+1:20:51.0 --> 1:20:51.7
+You should be enjoying them.
+
+1:20:51.8 --> 1:20:52.4
+You should be anxious.
+
+1:20:52.6 --> 1:20:54.8
+But the internet element is interesting too.
+
+1:20:54.8 --> 1:21:01.4
+It's because it's the one time in life nowadays where if you don't respond, it's completely acceptable.
+
+1:21:01.6 --> 1:21:02.6
+I am traveling.
+
+1:21:03.6 --> 1:21:07.9
+Being in a cross-country flight was the reason that I've only ever missed one bent in the last two years.
+
+1:21:08.2 --> 1:21:12.8
+I could not get my 2FA on my internet Wi-Fi, so I could not rate the bent.
+
+1:21:13.9 --> 1:21:16.5
+I was pissed off at that, but it was therapeutic as well.
+
+1:21:16.6 --> 1:21:29.4
+The funniest part about this story is that then I went to give him shit because two-factor authentication through email or text is worse for you than if you use actual OTP two-factor through an app.
+
+1:21:29.4 --> 1:21:35.1
+and he was like i actually did use otp two-factor through an app but it needed an update and i
+
+1:21:35.1 --> 1:21:41.2
+couldn't get the update on the wi-fi so i was like okay like i'll give you that i guess yeah
+
+1:21:41.2 --> 1:21:44.4
+that's the one instance where i was like all right maybe i should buy a yubi key
+
+1:21:45.0 --> 1:21:50.0
+or just like use an app that doesn't require you to update to get the code that's true that's
+
+1:21:50.0 --> 1:21:57.2
+ridiculous yeah so what's port school like it's really nice like i actually i would invite all
+
+1:21:57.2 --> 1:22:01.9
+bitcoiners to just like we have a co-working space it's called the block and it's just super
+
+1:22:01.9 --> 1:22:07.2
+nice there like everyone is doing something with crypto everyone is doing their own project but
+
+1:22:07.2 --> 1:22:14.6
+we have lunch together we talk bitcoin um just come over for a month check out lisbon yeah what's
+
+1:22:14.6 --> 1:22:19.6
+the food scene like over there it's really nice and you know it's it's dirt cheap in lisbon like
+
+1:22:19.6 --> 1:22:24.4
+compared to any other european city yeah i mean you're talking to new yorkers so like literally
+
+1:22:24.4 --> 1:22:31.6
+everywhere but iceland is cheap here's here yeah it's like here's zurich san francisco tokyo
+
+1:22:31.6 --> 1:22:36.8
+yeah they're all cheap yeah except except for iceland iceland is the only place i went to
+
+1:22:36.8 --> 1:22:42.6
+iceland once super expensive from new york point of view it's the only place i've ever been as i
+
+1:22:42.6 --> 1:22:50.1
+went to fucking hong kong went to 118th floor because mirad recommended the bar and it was a
+
+1:22:50.1 --> 1:22:56.5
+fucking ritz carlton and i walk into the ritz carlton bar at the 118th floor like one of the
+
+1:22:56.5 --> 1:23:02.4
+highest the highest bar in the world except for fucking a dry country like dubai has a higher
+
+1:23:02.4 --> 1:23:07.2
+building um which is like bullshit like that's not a bar if it's a fucking dry country
+
+1:23:08.7 --> 1:23:13.5
+and i looked at the prices and i was like this is cheap because of new york because new york is
+
+1:23:13.5 --> 1:23:18.9
+like ridiculous new york is absolutely ridiculous in prices yeah it's pretty so it's pretty fucked
+
+1:23:18.9 --> 1:23:24.8
+up here when i moved to new york from chicago like when i was paying in rent in chicago i was
+
+1:23:24.8 --> 1:23:31.8
+paying like 600 a month for one bedroom of a three bedroom like 1500 foot monstrosity
+
+1:23:32.5 --> 1:23:38.8
+moving in and paying double for a 250 square foot studio i shared with my wife that was a huge like
+
+1:23:38.8 --> 1:23:46.7
+kick in the dick that's rough bitcoin bitcoin lisbon i would love to move to lisbon i mean
+
+1:23:46.7 --> 1:23:50.5
+just try it out for a month that's what i did we do that as americans can we just go there for a
+
+1:23:50.5 --> 1:23:55.7
+month yeah yeah you can come up pretty few months oh there you go that's actually that i love the
+
+1:23:55.7 --> 1:24:00.1
+idea of like we have super fast internet too that's like the only thing that matters to people
+
+1:24:00.1 --> 1:24:07.0
+like us like fiber like i agree the digital nomad name is a horrible fucking name but that lifestyle
+
+1:24:07.0 --> 1:24:12.4
+is a fantastic fucking lifestyle what's it yeah let's jump into the lifestyle like well how did
+
+1:24:12.4 --> 1:24:18.8
+you decide to move to portugal are you like in a month-to-month rent situation locked down a lease
+
+1:24:19.5 --> 1:24:27.1
+well no i am renting a room like for there's no end to it but so i came to breaking building on
+
+1:24:27.1 --> 1:24:33.7
+bitcoin last summer and then part of the event was also hosted at the block the co-working space
+
+1:24:33.7 --> 1:24:39.3
+and i was like that's a much better environment than being back home in holland and doing it
+
+1:24:39.3 --> 1:24:45.3
+there out of my bedroom um because here i get to meet some other bitcoiners and and it's a nicer
+
+1:24:45.3 --> 1:24:51.4
+city so yeah that's how i moved to lisbon yeah um that's uh you're speaking to somebody this is my
+
+1:24:51.4 --> 1:24:56.6
+corner you freak sense i'm in my corner i write the bed and record the podcast i'm pretty much
+
+1:24:56.6 --> 1:25:03.0
+in this corner for like 80 of the week the corner the corner what is what about the language
+
+1:25:03.0 --> 1:25:10.1
+difference because like you obviously dutch is your first language right yeah i speak english
+
+1:25:10.1 --> 1:25:15.6
+too but um obviously clearly you do you really don't need good english you really don't need
+
+1:25:15.6 --> 1:25:19.2
+portuguese speaking dutch the whole time have we been speaking dutch the whole time
+
+1:25:20.7 --> 1:25:26.5
+yeah so you don't need portuguese uh in lisbon outside of lisbon you would yeah but you have
+
+1:25:26.5 --> 1:25:34.5
+no port do you have you been working on it no can you give us that's the only portuguese i know
+
+1:25:34.5 --> 1:25:41.3
+stacking sats like wherever it's pretty universal is it i usually whenever i go somewhere i know
+
+1:25:41.3 --> 1:25:48.8
+please thank you where's the bathroom can i get a beer but like stacking sats should be like you
+
+1:25:48.8 --> 1:25:53.2
+should know if you're a big if you're a true bitcoiner and you like go to another country
+
+1:25:53.2 --> 1:25:58.3
+like you should know how to say stacking sats in in their language well sats would be universal
+
+1:25:58.3 --> 1:26:03.0
+right so you should figure out what to say right because it's satoshi yeah yeah so stacking you
+
+1:26:03.0 --> 1:26:06.2
+have to know how to say stacking as long as you know how to say stack do you know how to say
+
+1:26:06.2 --> 1:26:14.5
+stacking in portuguese i think it would be pooped bitcoin pooped sats yeah pooped sats yeah wow
+
+1:26:14.5 --> 1:26:18.9
+that just doesn't have the ring to it no second sets is amazing it just sounds so nice it sounds so good we just put
+
+1:26:18.9 --> 1:26:21.3
+but in an effort to
+
+1:26:22.2 --> 1:26:23.5
+spread the message to the world
+
+1:26:23.5 --> 1:26:24.8
+if you freaks out there want to
+
+1:26:24.8 --> 1:26:26.4
+poop sats
+
+1:26:26.4 --> 1:26:29.4
+want to tweet at us
+
+1:26:30.1 --> 1:26:31.6
+what stacking sats would be
+
+1:26:31.6 --> 1:26:32.5
+in your native language feel free yeah that's cool yeah nice
+
+1:26:33.2 --> 1:26:34.0
+that's cool
+
+1:26:34.0 --> 1:26:36.4
+I like that too
+
+1:26:38.3 --> 1:26:39.4
+well thank you for building
+
+1:26:39.4 --> 1:26:41.3
+better to help people stack sats out there
+
+1:26:41.3 --> 1:26:42.8
+thanks for hosting me today
+
+1:26:42.8 --> 1:26:45.4
+thanks for coming I don't know if there's a whirlwind for you
+
+1:26:45.4 --> 1:26:47.2
+off the airplane through customs
+
+1:26:47.6 --> 1:26:48.7
+on the subway
+
+1:26:48.7 --> 1:26:49.6
+to my apartment
+
+1:26:50.4 --> 1:26:51.0
+excuse me
+
+1:26:51.0 --> 1:26:51.7
+to our studio
+
+1:26:53.9 --> 1:26:54.7
+I'm honored
+
+1:26:54.7 --> 1:26:55.1
+that you
+
+1:26:55.1 --> 1:26:56.4
+would take some time
+
+1:26:56.4 --> 1:26:56.9
+out of your schedule
+
+1:26:56.9 --> 1:26:57.6
+to come speak with us
+
+1:26:57.6 --> 1:26:59.4
+thanks for inviting me
+
+1:26:59.4 --> 1:27:00.1
+have you ever been
+
+1:27:00.1 --> 1:27:00.8
+to New York before?
+
+1:27:01.3 --> 1:27:01.8
+I have been
+
+1:27:01.8 --> 1:27:02.6
+when I was
+
+1:27:02.6 --> 1:27:03.7
+living in Boston
+
+1:27:04.3 --> 1:27:05.4
+right of course
+
+1:27:05.4 --> 1:27:06.4
+so before we ended here
+
+1:27:06.4 --> 1:27:06.9
+like do you have a
+
+1:27:06.9 --> 1:27:07.7
+parting note for the free
+
+1:27:07.7 --> 1:27:08.4
+so what you're building
+
+1:27:08.4 --> 1:27:08.8
+a bidder
+
+1:27:08.8 --> 1:27:09.5
+sort of the mission
+
+1:27:10.2 --> 1:27:11.1
+any advice for
+
+1:27:11.5 --> 1:27:12.5
+newbies getting in
+
+1:27:12.5 --> 1:27:13.2
+anybody learning
+
+1:27:13.2 --> 1:27:14.5
+how to build a business
+
+1:27:14.5 --> 1:27:15.0
+on Bitcoin
+
+1:27:15.0 --> 1:27:16.1
+any sort of
+
+1:27:16.1 --> 1:27:17.0
+tidbits that you learned
+
+1:27:17.0 --> 1:27:22.6
+from your master's program anything you want to end it on well for all your listeners just uh
+
+1:27:22.6 --> 1:27:27.6
+stack set and if there are some other founders that want to talk to me like i'm starting a
+
+1:27:27.6 --> 1:27:32.9
+company or getting some advice just feel free to dm me on twitter and where can we do that
+
+1:27:32.9 --> 1:27:39.2
+it's uh at water maniac at water maniac i like that i love that and then what's the better
+
+1:27:39.2 --> 1:27:45.6
+channel at get bitter at get bitter yes and then it's at get bitter.com that's bitter b-i-t-t-r
+
+1:27:46.3 --> 1:27:52.8
+we're big on cutting out uh cutting out and uh switching letters and in the bitcoin space i so
+
+1:27:52.8 --> 1:27:59.6
+what the one of the things is so you reached out to us on twitter and then in uh the following rhr
+
+1:27:59.6 --> 1:28:07.5
+i basically reached out to all of our listeners and i said to them let us know if because let's
+
+1:28:07.5 --> 1:28:12.7
+be frank like in this space there's so many fucking scams and like horrible people that
+
+1:28:12.7 --> 1:28:18.3
+operate in the space so like i would never and marty as well would never we would never blindly
+
+1:28:18.3 --> 1:28:27.2
+shill a company that that that we had no experience with um and because you're european only we can't
+
+1:28:27.2 --> 1:28:33.2
+actually experience uh your business we can't try out your business we should ourselves we should
+
+1:28:33.2 --> 1:28:38.5
+do a test transaction just here after the podcast yeah that would be awesome but but the key thing i
+
+1:28:38.5 --> 1:28:43.6
+was going to say is is that so we reached out to our listeners and we said a lot of you are in
+
+1:28:43.6 --> 1:28:50.7
+europe can can you test this out for us or have you used it before and we had some very quality
+
+1:28:50.7 --> 1:28:58.4
+uh people that we that we respect a shit ton they they said that they had a great experience with
+
+1:28:58.4 --> 1:29:06.1
+with your uh that's great product and um i'm i'm very excited to to show your product going forward
+
+1:29:06.1 --> 1:29:08.2
+is basically what I'm saying,
+
+1:29:08.4 --> 1:29:11.0
+is that I feel like this is the best way
+
+1:29:11.0 --> 1:29:12.2
+to stack sats in Europe.
+
+1:29:12.4 --> 1:29:13.3
+I would agree.
+
+1:29:13.4 --> 1:29:17.0
+And I'm excited to see other wily entrepreneurs
+
+1:29:17.0 --> 1:29:19.1
+take after you and build a business model
+
+1:29:19.1 --> 1:29:20.0
+similar to yours,
+
+1:29:20.0 --> 1:29:21.5
+because I think it makes the most sense
+
+1:29:21.5 --> 1:29:24.2
+and reduces risk for everybody involved.
+
+1:29:24.6 --> 1:29:24.8
+Yep.
+
+1:29:25.0 --> 1:29:27.0
+So thank you again for building this,
+
+1:29:27.2 --> 1:29:29.5
+for spreading the good word of Bitcoin,
+
+1:29:30.2 --> 1:29:32.1
+and for joining us today in the studio.
+
+1:29:32.6 --> 1:29:32.9
+Thank you.
+
+1:29:34.0 --> 1:29:34.8
+Anything to add at all?
+
+1:29:34.9 --> 1:29:35.6
+Stay humble.
+
+1:29:35.6 --> 1:29:36.4
+Stack sats
+
+1:29:36.4 --> 1:29:37.2
+Peace and love freaks
+
+1:29:37.2 --> 1:29:37.8
+Peeky

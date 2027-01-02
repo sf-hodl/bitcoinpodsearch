@@ -1,0 +1,2957 @@
+0:00:00.5 --> 0:00:04.4
+What is up, freaks? It's your boy, Marty, here to introduce this week's sponsors.
+
+0:00:04.7 --> 0:00:06.8
+First one is Cash App.
+
+0:00:07.1 --> 0:00:12.3
+You freaks already know all about them, that are number one finance app in the App Store for the last two years.
+
+0:00:13.4 --> 0:00:15.2
+Sitting on top of the throne like a Don.
+
+0:00:16.1 --> 0:00:19.3
+Cash App is helping us stack sats on the weekends.
+
+0:00:19.9 --> 0:00:23.8
+It's the first, or stack sats any day you want, really, not just on the weekends.
+
+0:00:24.1 --> 0:00:28.8
+It's the first P2P payments app that has allowed their users to buy Bitcoin,
+
+0:00:28.8 --> 0:00:36.5
+As you freaks know, on top of this, they have their boost program that comes with a card that helps you save money when you go to partner merchants.
+
+0:00:36.8 --> 0:00:41.1
+They're partnered with Chick-fil-A, Whole Foods, Coffee Shops, Taco Bell.
+
+0:00:41.4 --> 0:00:42.3
+The list goes on.
+
+0:00:42.7 --> 0:00:47.8
+You swipe your boost card at these merchants and you get automatic cash back.
+
+0:00:48.4 --> 0:00:52.5
+And then you can convert those cash straight into sats immediately after that.
+
+0:00:53.3 --> 0:00:54.3
+Low time preference.
+
+0:00:54.6 --> 0:00:55.3
+Take those savings.
+
+0:00:55.4 --> 0:00:56.4
+Turn them into sats.
+
+0:00:56.4 --> 0:01:01.3
+Go to the Apple App Store or the Google Play Store and download the Cash app today.
+
+0:01:02.6 --> 0:01:09.4
+Second sponsor is one of those boot camps trying to help create more Bitcoin developers out there.
+
+0:01:09.8 --> 0:01:10.7
+21 Lectures.
+
+0:01:11.4 --> 0:01:13.5
+This episode is supported by 21 Lectures.
+
+0:01:13.8 --> 0:01:18.9
+21 Lectures' mission is to bring more developers to the Bitcoin ecosystem with in-person courses.
+
+0:01:19.2 --> 0:01:23.1
+So you'll be lectured by world-renowned Bitcoin and Lightning developers.
+
+0:01:23.1 --> 0:01:28.4
+Their courses teach participants the fundamentals of how to work with the Bitcoin blockchain.
+
+0:01:28.7 --> 0:01:35.5
+They cover cryptography, the structure of transactions, how blocks are created, and how they are chained together.
+
+0:01:35.7 --> 0:01:46.2
+Smart contract languages, as well as the Lightning Protocol, all the cool stuff, including toolkits to develop on top of the Bitcoin blockchain and Lightning.
+
+0:01:46.5 --> 0:01:49.1
+To learn more, visit 21lectures.com.
+
+0:01:49.1 --> 0:01:53.2
+That's 21, the number is 21, lectures.com.
+
+0:01:54.2 --> 0:01:57.4
+I hope you guys enjoy this episode with Jack Mahlers.
+
+0:01:57.5 --> 0:01:58.6
+I know I sure did.
+
+0:01:59.2 --> 0:02:02.2
+And if you do enjoy it and you want to support us,
+
+0:02:02.3 --> 0:02:07.7
+please smash that subscribe button and rate and review if you have the time
+
+0:02:07.7 --> 0:02:09.3
+and you feel so compelled.
+
+0:02:09.6 --> 0:02:14.1
+Also, you can go to tftc.io slash contribute if you ever want to buy a shout-out
+
+0:02:14.1 --> 0:02:15.6
+or throw some sats.
+
+0:02:16.0 --> 0:02:17.4
+It's TFTC's way.
+
+0:02:18.2 --> 0:02:18.6
+Enjoy.
+
+0:02:37.9 --> 0:02:43.9
+what is up freaks it's your boy marty bent coming to you from a beautiful rooftop in
+
+0:02:43.9 --> 0:02:48.9
+williamsburg it's a great sunny saturday afternoon here uh sitting down with jack
+
+0:02:48.9 --> 0:02:53.3
+malers jack welcome back to the podcast yo hey thanks for having me man thanks for coming back
+
+0:02:53.3 --> 0:02:59.5
+we're making like a bunch of basic white bitches and drinking rose on the roof got some lacroix
+
+0:02:59.5 --> 0:03:05.1
+on ice as well very excited for this conversation repeat guests there's no need to go through your
+
+0:03:05.1 --> 0:03:13.1
+tail what the hell's been going on man um a lot and nothing both life seems like a lot's going on
+
+0:03:13.1 --> 0:03:18.2
+yeah yeah a lot's always going on well thank you for building the zap app um you're welcome and
+
+0:03:18.2 --> 0:03:23.6
+making it making it uh available on iphones i've been using it for the last week every day
+
+0:03:23.6 --> 0:03:29.9
+and i've read about it you saw it like again man props to you guys incredible fucking ux it's uh
+
+0:03:31.0 --> 0:03:37.2
+basically just scanned the qr code had access to my node was able i was busy like i had to go do
+
+0:03:37.2 --> 0:03:41.4
+stuff for like the Murch like pick up stuff i couldn't like be at my computer so being able to
+
+0:03:41.4 --> 0:03:47.2
+on the go open up channels like request liquidity from people like while i was on the subway it was
+
+0:03:47.2 --> 0:03:52.6
+freaking crazy yeah i mean i'm gonna take that compliment thank you and then pass it on to the
+
+0:03:52.6 --> 0:03:59.6
+community dude seriously i mean uh zach or excuse me zap crossed a thousand slack members recently
+
+0:03:59.6 --> 0:04:03.7
+and it really is community driven if i show you my first sketch of the iphone app and then what
+
+0:04:03.7 --> 0:04:10.0
+you use not the same and that's uh thanks to the community it's a really cool project and cool
+
+0:04:10.0 --> 0:04:16.3
+to see everyone kind of unite and do it together really cool but I'm being honest there who's your
+
+0:04:16.3 --> 0:04:23.6
+UX head I want to shake his hand yeah so I the way it works is I have a sketchbook it's actually
+
+0:04:23.6 --> 0:04:30.1
+my backpack right here and I probably sketch a kajillion things on paper and I share it publicly
+
+0:04:30.1 --> 0:04:36.3
+on the zap slack and on github and then there's a dude in Germany that I work with his name is
+
+0:04:36.3 --> 0:04:42.7
+ole and uh we turn those into actual design screens and things that can be coded and it goes
+
+0:04:42.7 --> 0:04:49.4
+through a super iterative public process of like peer review but in design and then someone ends
+
+0:04:49.4 --> 0:04:54.5
+up building it and then we use it and we're like whoa yo that sucks and then we change it and it
+
+0:04:54.5 --> 0:04:58.1
+sucks again and eventually it doesn't suck so bad so it sounds like i have to shake your hand here
+
+0:04:58.1 --> 0:05:03.3
+when you reach across the table uh no it's crazy you guys have simplified it's three buttons uh
+
+0:05:03.3 --> 0:05:06.4
+You've got your wallet, your history, and then your settings,
+
+0:05:06.4 --> 0:05:09.4
+which allow you to manage your nodes and your wallets
+
+0:05:09.4 --> 0:05:14.2
+and whatever denomination you want to denominate your currency in.
+
+0:05:16.0 --> 0:05:18.6
+Are you guys thinking simplicity first, always?
+
+0:05:19.4 --> 0:05:20.5
+Absolutely, yeah.
+
+0:05:20.7 --> 0:05:25.1
+I think ZAP's principles and its mission has been pretty clear
+
+0:05:25.1 --> 0:05:28.0
+and hasn't changed and never will, really.
+
+0:05:28.0 --> 0:05:36.0
+um like i think zap stands for ushering in a new era of bitcoin where lightning enables a lot of
+
+0:05:36.0 --> 0:05:42.2
+new things and the relationship with the end user is going to mature a lot and we want to test its
+
+0:05:42.2 --> 0:05:48.9
+boundaries and be a part of that so absolutely simplicity first um and almost exaggerated and
+
+0:05:48.9 --> 0:05:53.7
+and seeing where the limits hit and where we get pushed back yeah no and it's uh so it seems like
+
+0:05:53.7 --> 0:05:58.0
+zap's like a great base to do what you just alluded to which was leverage lightning to create
+
+0:05:58.0 --> 0:06:03.7
+cool use cases it seems like you've been building some cool stuff um like beyond zap what is
+
+0:06:03.7 --> 0:06:13.3
+interesting you what are you working on and well so i guess from a bird's eye view if i sat back
+
+0:06:13.3 --> 0:06:17.4
+with my family we're like yo we should help bitcoin like bitcoin's been amazing to us probably
+
+0:06:17.4 --> 0:06:23.2
+the best thing that's happened to our family and um how can we help and one way was improving the
+
+0:06:23.2 --> 0:06:27.8
+relationship with the end consumer increasing the velocity of the asset efficient settlement
+
+0:06:27.8 --> 0:06:34.6
+and doing this zap thing and then the other was uh the exchange and market space um like my
+
+0:06:34.6 --> 0:06:39.1
+grandfather was the chairman of the chicago board of trade my dad has a really cool history in
+
+0:06:39.1 --> 0:06:44.1
+finance and in markets and we see the exchange space and like the marketplace within bitcoin
+
+0:06:44.1 --> 0:06:48.1
+is a little bit embarrassing which isn't a bad thing but yeah we touched on this the first time
+
+0:06:48.1 --> 0:06:54.6
+yeah so like catching up with you what was that in october yeah yeah so it's been what six months
+
+0:06:54.6 --> 0:06:59.1
+almost seven months yeah seven months shit even longer yeah uh it seems like a lot has been
+
+0:06:59.1 --> 0:07:06.7
+happening yeah since now and then what uh so you that's like what what are you building
+
+0:07:06.7 --> 0:07:13.8
+infrastructurally sure well so i'm speaking here at the magical crypto carnivore carnival whatever
+
+0:07:13.8 --> 0:07:19.7
+that is about the unsolved problem of Bitcoin derivatives so I think to me
+
+0:07:19.7 --> 0:07:25.5
+that was the lowest hanging fruit was the derivatives market as in other asset
+
+0:07:25.5 --> 0:07:30.0
+classes the derivatives market either mirrors the spot or carries higher
+
+0:07:30.0 --> 0:07:33.6
+volume and higher value than the spot and in Bitcoin that's not the case as we
+
+0:07:33.6 --> 0:07:38.3
+have like a ton of spot exchanges with terrible order execution and no one's
+
+0:07:38.3 --> 0:07:42.4
+really tackled derivatives and professional risk transfer and so to me
+
+0:07:42.4 --> 0:07:47.0
+that was like i remember like i facetimed my parents like every day and i remember telling
+
+0:07:47.0 --> 0:07:51.7
+them like yeah like zap is cool but like i think i'm gonna try and solve bitcoin's derivative
+
+0:07:51.7 --> 0:07:58.6
+problem and then brooks like oh like sweetie that's adorable and like it turns out it's really
+
+0:07:58.6 --> 0:08:03.7
+hard and i found out a lot of cool shit but uh it's hard but yeah you think that'd be a pretty
+
+0:08:03.7 --> 0:08:11.6
+easy problem to solve i thought so but that's because i'm dumb uh so am i what are the hardest
+
+0:08:11.6 --> 0:08:18.0
+problems like what's uh what are the hurdles that you run into yeah well um the derivatives market
+
+0:08:18.0 --> 0:08:24.5
+more or less doesn't really exist so right now if we look at derivatives in bitcoin you have your
+
+0:08:24.5 --> 0:08:30.2
+traditional spot future like the cme future okx these and then you have this thing that is the
+
+0:08:30.2 --> 0:08:35.8
+perpetual swap which is bitmex right um when you look at why the perpetual swap is successful
+
+0:08:36.4 --> 0:08:40.7
+is that it is a Bitcoin spot product, right?
+
+0:08:40.8 --> 0:08:42.4
+So you're allowed to speculate on Bitcoin
+
+0:08:42.4 --> 0:08:44.0
+and trade Bitcoin without a bank account.
+
+0:08:44.2 --> 0:08:45.8
+And that's what it accomplishes.
+
+0:08:46.1 --> 0:08:48.9
+Through ways of like just the specification of the product,
+
+0:08:49.1 --> 0:08:50.2
+like through its funding rates
+
+0:08:51.2 --> 0:08:53.5
+and its rollover time of eight hours,
+
+0:08:53.7 --> 0:08:55.7
+it's actually intended to be treated
+
+0:08:55.7 --> 0:08:57.1
+and traded like a spot product.
+
+0:08:57.3 --> 0:08:59.4
+It's not supposed to be traded like a derivative,
+
+0:08:59.7 --> 0:09:01.8
+but its arbitrage and success
+
+0:09:01.8 --> 0:09:04.6
+comes from basically arbing this friction with banks.
+
+0:09:04.6 --> 0:09:08.9
+and you basically get to speculate and trade with leverage, but you don't need a bank account.
+
+0:09:09.0 --> 0:09:12.6
+And that is where the success derives from. But if you look traditionally at derivatives
+
+0:09:12.6 --> 0:09:17.1
+and their intention, at least in Chicago, is for risk transfer. It's the corn farmer, right?
+
+0:09:17.2 --> 0:09:23.8
+The corn farmer is inherently long and the corn farmer doesn't want to be so exposed to an asset.
+
+0:09:24.1 --> 0:09:30.3
+The corn farmer actually is good at farming and he's not good at trading, right? So there's this
+
+0:09:30.3 --> 0:09:34.4
+derivatives market to transfer that risk and to allow a market maker to take that risk on and
+
+0:09:34.4 --> 0:09:40.3
+dissolve of it elsewhere and charge a premium. And who is our corn farmer in Bitcoin? Where is
+
+0:09:40.3 --> 0:09:45.8
+the risk transfer, the liquidity, the flow within our asset class? Because what BitMEX has done has
+
+0:09:45.8 --> 0:09:50.6
+been wildly successful and it's great, but it's just garnered like a bunch of retail speculative
+
+0:09:50.6 --> 0:09:57.7
+flow through essentially arbing and routing around charging premium for the banking troubles that are
+
+0:09:57.7 --> 0:10:02.6
+in the asset class but we don't have this risk trip excuse me risk transfer like aspect does
+
+0:10:02.6 --> 0:10:07.6
+that make sense so trying to tackle that problem and like really understand what are the part like
+
+0:10:07.6 --> 0:10:12.3
+what's the landscape look like in bitcoin who's our corn farmer where's the flow who mince the
+
+0:10:12.3 --> 0:10:18.4
+asset who holds the asset where's that asset how's that asset reach market and who's taking on risk
+
+0:10:18.4 --> 0:10:25.4
+like you know who's not hodling who has actual real economics that are baked into btc and which
+
+0:10:25.4 --> 0:10:28.6
+Which will help us, it will help the market be more efficient, it will help us accurately
+
+0:10:28.6 --> 0:10:29.5
+price this thing.
+
+0:10:29.6 --> 0:10:34.4
+We don't have a credit market, we don't have forward pricing, but someone is creating this
+
+0:10:34.4 --> 0:10:34.6
+thing.
+
+0:10:34.8 --> 0:10:39.0
+Someone's economics are based on the asset, and we need to learn more about that, transfer
+
+0:10:39.0 --> 0:10:42.1
+their risk, de-risk them a little bit, and yeah.
+
+0:10:42.3 --> 0:10:45.9
+So that derivative market, if I look at the next decade of Bitcoin, it's going to exist.
+
+0:10:46.3 --> 0:10:50.7
+Someone's going to solve these problems, but no one had the balls to take a look.
+
+0:10:50.9 --> 0:10:54.2
+And so I was like, yeah, well I'm going to take a look, let's figure it out.
+
+0:10:54.2 --> 0:10:59.0
+who do you think uh who most aligns with like the farmer in that analogy would it be merchants
+
+0:10:59.0 --> 0:11:08.5
+miners miners miners yeah yeah so this is a knowledge bomb that i love to drop when i talk
+
+0:11:08.5 --> 0:11:15.1
+about this stuff so you own bitcoin right you never admit that i'll never admit that sure um
+
+0:11:15.1 --> 0:11:22.5
+but someone in the united states who buys bitcoin with a dollar they're taking a long bitcoin
+
+0:11:22.5 --> 0:11:29.8
+position against the dollar. But for the sake of my story here, they're short the dollar against
+
+0:11:29.8 --> 0:11:35.6
+Bitcoin, right? That's the trade they're putting on. Now, a miner, I want you to finish this bottle
+
+0:11:35.6 --> 0:11:41.2
+of rosé and sit with yourself after this and think, why would a miner mine instead of buy?
+
+0:11:41.3 --> 0:11:47.3
+Because that's such a simple trade to be short the dollar against Bitcoin. Now, a miner is not that.
+
+0:11:47.3 --> 0:11:54.7
+a miner is short fiat against Bitcoin but on a much longer time frame. On a shorter time frame
+
+0:11:54.7 --> 0:12:01.3
+when they plug in their machine they're actually short difficulty against Bitcoin. And then they
+
+0:12:01.3 --> 0:12:07.5
+also have like an option call that has an expiry in a way of their hardware because hardware ends
+
+0:12:07.5 --> 0:12:13.2
+up worthless over a given period of time and hardware is always improving. So you have this
+
+0:12:13.2 --> 0:12:19.1
+weird hardware exposure with an expiry attached to it. You're naturally short difficulty against
+
+0:12:19.1 --> 0:12:24.1
+Bitcoin, which by the way, is not a good trade, right? Difficulty is always going up. And then
+
+0:12:24.1 --> 0:12:29.8
+over a longer timeframe, you actually have this long bias to the asset against your native fiat
+
+0:12:29.8 --> 0:12:35.7
+currency. And so that trade, so that is a trade that a miner is putting on as opposed to the trade
+
+0:12:35.7 --> 0:12:40.5
+I am, which is I'm short the dollar against Bitcoin. So that is not a position that you can
+
+0:12:40.5 --> 0:12:47.5
+just hodl. It's a very complicated trade and it's very much not simple. So, that I think
+
+0:12:47.5 --> 0:12:52.4
+needs to be dissected, like actually understanding the risk that these miners are taking on,
+
+0:12:52.6 --> 0:12:57.2
+how to de-risk them, what derivative products can ... That's our corn farmer, right? They
+
+0:12:57.2 --> 0:13:01.3
+have natural biases to the market and really complex trades they're putting on where they're
+
+0:13:01.3 --> 0:13:05.4
+not speculators. They don't know what a call on the put is. And so, how can we build financial
+
+0:13:05.4 --> 0:13:09.6
+products around them and their risk and their exposure to de-risk them a bit? And it'll
+
+0:13:09.6 --> 0:13:13.4
+make this market healthy. And we can actually maybe more accurately price the asset because
+
+0:13:13.4 --> 0:13:18.6
+these are the only market participants that are pure, authentic, organic, and have economics that
+
+0:13:18.6 --> 0:13:22.9
+are based on Bitcoin. Everyone else doesn't. Freaks, I don't know if you can see the passion
+
+0:13:22.9 --> 0:13:27.5
+through the audio, but Jack, that was an impassioned rant right there. And this is actually
+
+0:13:27.5 --> 0:13:30.5
+incredible conversation to have today because I just talked to Slush Pool yesterday. We were
+
+0:13:30.5 --> 0:13:35.0
+talking about this like futures markets for chips. And when ASIC commodification comes to
+
+0:13:35.0 --> 0:13:39.1
+thing like and they were talking about like slush pool has this like grand
+
+0:13:39.1 --> 0:13:42.8
+vision not grand vision but grand dream that one day like the mining coalition
+
+0:13:42.8 --> 0:13:46.9
+can come together like buy a foundry and like split up risk that way right like
+
+0:13:46.9 --> 0:13:51.6
+maybe the first step is like a derivatives markets that helps them de
+
+0:13:51.6 --> 0:13:57.0
+risk their their their portfolios right now they're basically long bias long only
+
+0:13:57.0 --> 0:14:03.3
+bias and they're waiting for for hedge yes right yeah so when you look at okay
+
+0:14:03.3 --> 0:14:10.8
+so back to like my zap roots. Well, let's be very practical, very simple. And what's the lowest
+
+0:14:10.8 --> 0:14:16.7
+hanging fruit and how we can best help, like not get too complicated, right? So the lowest hanging
+
+0:14:16.7 --> 0:14:24.2
+fruit is actually this difficulty component. Being long Bitcoin on a long enough bias is actually
+
+0:14:24.2 --> 0:14:30.0
+fairly trivial to hedge, especially with the CME product. But what's not trivial to hedge is
+
+0:14:30.6 --> 0:14:35.7
+If Bitcoin were to stay at a flat price, let's say it trades at $10,000 for the next decade.
+
+0:14:37.0 --> 0:14:45.4
+If you take in account the havings, right, and then you also take in account the difficulty, for better or worse, will always go up.
+
+0:14:45.6 --> 0:14:58.0
+And even if that doesn't mean like interest in the asset, if it simply means just innovation in hardware, like we can see on the hash rate chart, CPU mining turned to GPU mining turned to ASIC mining.
+
+0:14:58.0 --> 0:15:00.7
+and there's just general innovation in hardware around the world.
+
+0:15:01.0 --> 0:15:09.9
+And so if I am a miner and USD BTC price stays flat, I still have this crazy exposure to difficulty.
+
+0:15:09.9 --> 0:15:11.4
+And it's a huge problem.
+
+0:15:11.8 --> 0:15:17.6
+And you can look at the hash rate and see like a lot of them, miners are essentially like trading on margin, basically.
+
+0:15:17.8 --> 0:15:22.7
+Like you can watch the hash rate and see like when we broke through 6,000, like everyone got margin called, right?
+
+0:15:23.0 --> 0:15:23.6
+More or less.
+
+0:15:23.7 --> 0:15:25.9
+And that goes to show that there's no hedging tools there.
+
+0:15:26.0 --> 0:15:29.0
+And like how can we, my first order of business is how can we hedge difficulty?
+
+0:15:29.0 --> 0:15:39.8
+How can I have a market maker or build a market that can take on and be permanently like these miners want to de-risk by being long a difficulty future?
+
+0:15:40.2 --> 0:15:45.0
+And who can professionally be short difficulty and who can absorb of that risk?
+
+0:15:45.1 --> 0:15:48.2
+Because at the end of the day, these derivatives of a risk transfer.
+
+0:15:48.4 --> 0:15:53.3
+So when the corn farmer transfers risk to the market maker, the market maker now has the risk, right?
+
+0:15:53.4 --> 0:15:55.1
+Well, someone has to dissolve of the risk.
+
+0:15:55.1 --> 0:15:59.1
+it's good that the corn farmer doesn't have to but the market maker has to or else this market will
+
+0:15:59.1 --> 0:16:03.6
+die so not only can we allow this risk transfer but how do we dissolve of it like where are the
+
+0:16:03.6 --> 0:16:08.9
+hedges and we need to do like a lot of quantitative analysis on the correlation between the spot price
+
+0:16:08.9 --> 0:16:13.1
+and difficulty where they meet where they don't how we can de-risk and hedge that but if we can
+
+0:16:13.1 --> 0:16:17.6
+accomplish this the market itself and the mining industry is going to be extremely healthy i
+
+0:16:17.6 --> 0:16:23.7
+remember saying to you like i think bitcoin derivatives is going to decentralize mining
+
+0:16:23.7 --> 0:16:26.1
+And you were like, oh, yeah, fuck you.
+
+0:16:27.8 --> 0:16:37.2
+And this is what I was hinting at, though, is like a healthy derivatives market will take the risk off of those who are taking it head on, like getting absolutely wiped by it.
+
+0:16:37.3 --> 0:16:44.6
+And if so, then like there's much more incentive to bring hashrate onto the network if I can manage my risk portfolio that way.
+
+0:16:45.0 --> 0:16:49.9
+Right now, mining is is more or less a gamble and geographically distributed.
+
+0:16:50.2 --> 0:16:53.5
+We can see like the eastern side of the world is taking this gamble on.
+
+0:16:53.7 --> 0:17:00.7
+But if we can de-risk it and make it more of a business, a hardware business, which it really is, I think it'll be healthy even for just Bitcoin in general.
+
+0:17:01.7 --> 0:17:05.7
+No, I agree. I agree. I think I agreed with you. I think I might have disagreed with you on something else.
+
+0:17:07.3 --> 0:17:13.8
+No, but it's crazy. Thinking about all the variables that would go into trying to pin price to hash rate, right?
+
+0:17:13.8 --> 0:17:21.4
+Because you have miners buying equipment at different time, uh turning them off like finding energy finding energy contracts at different points of time.
+
+0:17:21.4 --> 0:17:27.7
+uh like it's not easy to buy miners and find the commensurate amount of energy that those miners
+
+0:17:27.7 --> 0:17:33.5
+can be plugged into so there's so many variables taken into consideration um and then on top of
+
+0:17:33.5 --> 0:17:37.0
+that like we're thinking like corn farmers brings me back to working for the managed futures fund
+
+0:17:37.0 --> 0:17:41.4
+like i had to watch weather reports like and so corn farmers like there was a huge oh we'll go
+
+0:17:41.4 --> 0:17:46.3
+we'll talk about wheat in particular like kansas wheat there's like a huge rain uh storm in like
+
+0:17:46.3 --> 0:17:52.2
+the the planes and it kills like a crop like it affects price that way so like a like a market
+
+0:17:52.2 --> 0:18:00.9
+condition or excuse me a market uh uh what would that be called uh an event like a rainstorm in
+
+0:18:00.9 --> 0:18:04.2
+bitcoin it could be something like bitmain fucking up their wafers and something yeah
+
+0:18:04.2 --> 0:18:11.5
+you're exactly right like weather is priced into corn it is through derivatives through futures
+
+0:18:11.5 --> 0:18:20.5
+right a lot of our industry like hardware runs by bitmain difficulty energy costs in china
+
+0:18:20.5 --> 0:18:27.1
+like they're not priced in they can't be um these miners wear that risk right in between their
+
+0:18:27.1 --> 0:18:33.7
+eyeballs it's fucking brutal it's good when it's good and boy is it bad and you can get wiped out
+
+0:18:34.4 --> 0:18:45.0
+So, yeah, I mean, basically what I've been trying to do is first and foremost, the technology in the exchange land is poor, like as far as performance goes.
+
+0:18:45.2 --> 0:18:50.6
+Like if you look at capital market performance and then like execution at BitMEX or like can't get your order through.
+
+0:18:50.9 --> 0:18:56.2
+So first was we call ourselves the CBE group, the Chicago Bitcoin exchange group.
+
+0:18:56.4 --> 0:18:56.7
+Love it.
+
+0:18:57.5 --> 0:19:10.4
+And first order of business was building some exchange infrastructure where however we get this thing to market, we also want to have really efficient and fast order execution, bus engine, matching engine, all of that stuff.
+
+0:19:10.4 --> 0:19:17.6
+It would be almost irresponsible for me to deliver a crazy good product to the market and not deliver the tech that can execute on it.
+
+0:19:18.0 --> 0:19:23.7
+Right. I don't want a miner trying to get their hedge off and the exchange being like, sorry, bro. Not today.
+
+0:19:23.7 --> 0:19:24.4
+Not today.
+
+0:19:24.4 --> 0:19:44.2
+Yeah. And then the second order of business is actually building this market. So there is no one that's naturally short difficulty. Actually, that's a horrible trade. So how do we de-risk that? Like what type of energy hedges? What type of hardware hedges? How can I de-risk and dissolve myself of being short difficulty? And where are those market makers?
+
+0:19:44.2 --> 0:19:55.8
+So I've talked to everyone between the SIBO, Susquehanna, Citadel, like a lot of these large players that they want to get into Bitcoin, but there isn't organic and natural flow, which I can explain if you want.
+
+0:19:56.0 --> 0:20:04.2
+But to them, this is extremely interesting because you have an economic player who doesn't have a bias and they have a hedge to get off.
+
+0:20:04.4 --> 0:20:07.7
+They're willing to pay a premium. And this is like every other market to them.
+
+0:20:07.7 --> 0:20:15.1
+And this is the type of maturity that I think we'll see in the Bitcoin market is more complex products that capture more complex and larger flow.
+
+0:20:15.3 --> 0:20:20.4
+And then you'll start to see Citadel have a Bitcoin desk. You'll see Susquehanna trading right now.
+
+0:20:20.6 --> 0:20:33.1
+They can't. And so having these conversations for me, we're starting to execute some of these notes, OTC, try and build this market up from the ground, get a structured note together with a miner, get a structured note together with the market maker, build this up.
+
+0:20:33.1 --> 0:20:36.1
+And then hopefully I would love to see it listed on the SIBO or something one day.
+
+0:20:36.2 --> 0:20:37.4
+But one step at a time.
+
+0:20:37.5 --> 0:20:38.3
+One step at a time.
+
+0:20:38.5 --> 0:20:39.6
+We got big dreams.
+
+0:20:40.0 --> 0:20:41.1
+One step at a time.
+
+0:20:41.2 --> 0:20:41.5
+Too big.
+
+0:20:41.8 --> 0:20:48.4
+What's it like educating these incumbent financial institutions?
+
+0:20:48.7 --> 0:20:48.9
+Yeah.
+
+0:20:49.1 --> 0:20:51.1
+Well, there's an education process on both sides.
+
+0:20:51.1 --> 0:20:55.1
+I look at myself as like a professional arbitrager of education.
+
+0:20:55.3 --> 0:20:55.4
+Really.
+
+0:20:56.2 --> 0:20:57.0
+I like that.
+
+0:20:57.0 --> 0:21:00.5
+I really am like not the brightest dude at all.
+
+0:21:00.5 --> 0:21:07.3
+but uh i just am like r being education everywhere um so for the institutions that i spoke on
+
+0:21:07.3 --> 0:21:13.8
+um they have lack of interest to first of all everyone's interested in bitcoin as a phenomenon
+
+0:21:13.8 --> 0:21:19.4
+right like just socially and what it's done to the world and what it's introduced just as like
+
+0:21:19.4 --> 0:21:25.5
+a vehicle to educate people on what money is and what you think money is like it's in the eye of
+
+0:21:25.5 --> 0:21:30.8
+the beholder more or less so everyone's interested from that lens but from a business lens there's
+
+0:21:30.8 --> 0:21:36.3
+no flow for these people to trade against really the only flow that exists is the bitmex perpetual
+
+0:21:36.3 --> 0:21:40.8
+swap retail flow and that's why you see so much volume there actually is because there's dumb
+
+0:21:40.8 --> 0:21:45.7
+money trading no shark we don't want a shark pool is what they call it you don't want a shark swimming
+
+0:21:45.7 --> 0:21:50.4
+with another shark the shark wants to swim with the little fish and citadel these guys can't find
+
+0:21:50.4 --> 0:21:55.3
+the little fish like when you go on gdax the only other market maker and flow on there is donnie
+
+0:21:55.3 --> 0:22:02.1
+wilson at drw right and so to them they're like oh my god this is fascinating this miner flow is
+
+0:22:02.1 --> 0:22:08.7
+is incredible but uh what the fuck is difficulty it was actually really funny so some of the
+
+0:22:08.7 --> 0:22:13.4
+products that i'm designing is like we're actually going to settle the derivative in in blocks
+
+0:22:14.2 --> 0:22:19.0
+not time and and we there's a variety of reasons to do that i was talking to uh juthika chow from
+
+0:22:19.0 --> 0:22:23.2
+ledger x about this expiry dates based on block yeah yeah there's a lot of reasons to do that
+
+0:22:23.2 --> 0:22:28.6
+i won't go into it right now or we could i guess but my point was going to be uh there's a dude
+
+0:22:28.6 --> 0:22:36.4
+who i work with he basically created and ran uh options digital trading at bank of america like
+
+0:22:36.4 --> 0:22:43.4
+he was at nisee isc like crazy capital markets background and i'm teaching him this stuff and
+
+0:22:43.4 --> 0:22:48.9
+he's relaying it to the citadels and we're on a call and he's explaining you know this is this
+
+0:22:48.9 --> 0:22:53.4
+contract it's actually going to settle in blocks and he's rambling a little bit and then he goes
+
+0:22:53.4 --> 0:23:01.0
+hold on a second everyone let's pause first let's define time right and it's these capital market
+
+0:23:01.0 --> 0:23:05.2
+suits they're just mind fucked by this shit they're like wait a second you're not settling
+
+0:23:05.2 --> 0:23:11.8
+and there's no like four eastern like settlement i have said it on this podcast before bitcoin
+
+0:23:11.8 --> 0:23:15.4
+block height is going to replace the gregorian calendar at some point in our lifetime i'm
+
+0:23:15.4 --> 0:23:20.8
+bullish on that thought but it's it's crazy he was like well hold on a second everyone on the call
+
+0:23:20.8 --> 0:23:26.2
+let's define time and also this difficulty thing and when they explain it they realize really the
+
+0:23:26.2 --> 0:23:30.8
+genius of satoshi is baked in difficulty is one of the things right i think difficulty is the most
+
+0:23:30.8 --> 0:23:35.2
+important yeah proof of work and difficulty and and when they actually wrap their head around it
+
+0:23:35.2 --> 0:23:40.2
+not only are they interested in de-risking the miners but they're also interested in not owning
+
+0:23:40.2 --> 0:23:48.4
+the thing they're like by golly this thing not only do you see the inflation rate slowly decrease
+
+0:23:48.4 --> 0:23:53.3
+and work its way to zero and the supply slowly flatten out at 21 million on these graphs but
+
+0:23:53.3 --> 0:23:58.3
+you can see that it's a computer program you can visually see that it just steps and ladders its
+
+0:23:58.3 --> 0:24:04.6
+way down as it's clearly an executable program and they're like oh my god like there is a computer
+
+0:24:04.6 --> 0:24:11.0
+out there dictating the monetary policy of an asset that is defiably scarce like get the fuck
+
+0:24:11.0 --> 0:24:16.0
+out of town and then they're like my goodness i would love to have miners pay premium and make a
+
+0:24:16.0 --> 0:24:22.3
+market there now that is real flow that's a real trade i don't want to trade on gdax with any other
+
+0:24:22.3 --> 0:24:27.9
+shark and i also like this is what they tell me they're like i don't fucking huddle bro like we
+
+0:24:27.9 --> 0:24:31.7
+don't sustain bear markets like we're market makers like we make billions of dollars a year
+
+0:24:31.7 --> 0:24:35.2
+We are not, like, libertarian, like, hop-skipping in a circle.
+
+0:24:35.3 --> 0:24:36.4
+I trade against flow.
+
+0:24:36.4 --> 0:24:37.6
+I'm like, okay, calm down.
+
+0:24:37.6 --> 0:24:38.2
+I get it.
+
+0:24:39.4 --> 0:24:41.6
+But through these conversations, they get it.
+
+0:24:41.6 --> 0:24:42.4
+They understand Bitcoin.
+
+0:24:42.8 --> 0:24:43.7
+And so it's been cool.
+
+0:24:43.8 --> 0:24:48.2
+It's been really a pleasure to sit in these rooms and talk with these people.
+
+0:24:48.4 --> 0:24:51.7
+It's crazy it's taken this long to, like, come around to it, right?
+
+0:24:51.7 --> 0:24:59.0
+Because it is that, like, that revolutionary aha moment that you just described happened for us, obviously, years ago.
+
+0:24:59.0 --> 0:25:02.6
+So it's nice to see people coming around and maybe it's being reflected in price.
+
+0:25:03.4 --> 0:25:03.7
+Yeah.
+
+0:25:04.1 --> 0:25:10.5
+Well, I think there's a clear correlation between the market participants and the general maturity of the market itself.
+
+0:25:10.9 --> 0:25:14.0
+Like we have spot products and then we've got a spot future.
+
+0:25:14.6 --> 0:25:15.8
+Not too interesting.
+
+0:25:17.0 --> 0:25:20.8
+And especially considering who's trading these products and where the flow is going.
+
+0:25:21.1 --> 0:25:26.4
+Like if you look at I Ask Miners, you know, how are you guys de-risking?
+
+0:25:26.6 --> 0:25:28.2
+Like are you selling puts?
+
+0:25:28.2 --> 0:25:33.2
+like what's the word they're like dude i don't even know what a put is like all of our flow
+
+0:25:33.2 --> 0:25:39.8
+exists otc and so to that that's a really immature market you can see by us hitting 20k and 3k within
+
+0:25:39.8 --> 0:25:44.5
+like 18 months that's a reflection of that it's not an efficient market and so yeah there's a
+
+0:25:44.5 --> 0:25:48.8
+correlation between who wants to participate in that fucking carnival right and but as it matures
+
+0:25:48.8 --> 0:25:54.0
+and people come to understand and some of these more mature products in the exchange space are
+
+0:25:54.0 --> 0:25:57.9
+going to be developed then yeah the herd will come there's no doubt about it there's money to be made
+
+0:25:57.9 --> 0:26:03.9
+you know yeah and it's sorry if the yeah the sirens in the background are being picked up
+
+0:26:03.9 --> 0:26:10.1
+on the mics right now freaks that's uh new york city for you uh no but it's it seems like something
+
+0:26:10.1 --> 0:26:17.1
+is happening in this bear market in particular where like people more people more prominent
+
+0:26:17.1 --> 0:26:21.0
+people are having more aha moments like oh this is here to stay i've been saying it's because
+
+0:26:21.0 --> 0:26:26.1
+bitcoin officially passed the decade mile marker and that's like just huge psychologically
+
+0:26:27.0 --> 0:26:31.1
+psychologically being able to just say yeah it's been around for a fucking decade like
+
+0:26:31.7 --> 0:26:36.1
+try to tell me it's not gonna be around like much longer uh and then on top of that like
+
+0:26:36.1 --> 0:26:39.7
+the brand awareness like andrew torba and i just had a conversation earlier this morning
+
+0:26:39.7 --> 0:26:44.0
+and he said he can go to his grandmother and be like bitcoin she's like yeah i know what that is
+
+0:26:44.0 --> 0:26:49.3
+i've heard about it you go up to her and be like tron she's like the movie like yeah it's so the
+
+0:26:49.3 --> 0:26:55.0
+brand awareness is there um it feels like the institutions are coming like this is the most
+
+0:26:55.0 --> 0:27:01.8
+bullish i've ever been about on bitcoin in my life yeah yeah i mean for my friends that know me
+
+0:27:02.4 --> 0:27:09.3
+i've been grossly bullish like ever since i was 18 so well you have one sitting next to you that
+
+0:27:09.3 --> 0:27:13.8
+you're convinced to uh to come work with you he can speak he can speak to that like almost
+
+0:27:13.8 --> 0:27:19.5
+obnoxiously bullish uh like sometimes they have to like hit me in the head like yo dude calm down
+
+0:27:21.2 --> 0:27:26.3
+uh but yeah dude i agree with you uh everything you said makes a lot of sense the truth is like
+
+0:27:26.3 --> 0:27:33.9
+don't really know but uh yeah a decade of existing just the general like uh profiles of people that
+
+0:27:33.9 --> 0:27:40.8
+are in bitcoin like you did what you made what percent like i mean these things matter to these
+
+0:27:40.8 --> 0:27:45.7
+people um so yeah well then you have like the brad sherman's of the world coming out and trying
+
+0:27:45.7 --> 0:27:51.4
+to ban it and literally becoming the best shill that bitcoin has had in a while by describing how
+
+0:27:51.4 --> 0:27:56.0
+the u.s dollar is weaponized against the rest of the world i was just gonna say that like wait what
+
+0:27:56.0 --> 0:28:00.7
+you want to ban bitcoin because it's such a threat to the dollar nice yeah nice then he was
+
+0:28:00.7 --> 0:28:04.9
+like yeah the dollar like let's just make sure that everybody has to buy their their oil with
+
+0:28:04.9 --> 0:28:09.8
+the dollar and convert to it like it's a strength yeah it's just like you're just enticing people
+
+0:28:09.8 --> 0:28:13.7
+that do not use the u.s dollar to be like wait a second why does it work this way and i don't know
+
+0:28:13.7 --> 0:28:20.6
+brad um so i'm not gonna feel bad but like it is almost as if he put on a costume it was like he
+
+0:28:20.6 --> 0:28:27.7
+couldn't have looked better the part oh my gosh landing strip into the mic and it just looks like
+
+0:28:27.7 --> 0:28:34.9
+a goalpost of his bald head he's like like bitcoin is threatening and like i love it i love it it's
+
+0:28:34.9 --> 0:28:40.6
+perfect brad uh if you're listening you can come talk on the pod let's let's hash it out yeah pun
+
+0:28:40.6 --> 0:28:46.1
+unintended um sorry about the sirens there freaks i don't know if i picked it up um we'll see i was
+
+0:28:46.1 --> 0:28:50.0
+up here with parker lewis a few weeks ago nice and it was really windy but the mic's in that
+
+0:28:50.0 --> 0:28:53.8
+picked that up i'm hoping they don't pick up these sirens but if they do it's a nice little
+
+0:28:53.8 --> 0:29:01.0
+background ambiance um what else is going on what's going on lightning lightning it's i'm not
+
+0:29:01.0 --> 0:29:06.9
+i'm not gonna lie uh i have used it more in the last week than i did uh the first 16 months of
+
+0:29:06.9 --> 0:29:11.8
+its existence or was it it was what is it like 18 months old depends are you going off the birth
+
+0:29:11.8 --> 0:29:18.5
+of the white paper or lnd mainnet was i think march of last year so you can say that okay
+
+0:29:18.5 --> 0:29:25.8
+yeah so a little over 12 yeah a little 12 months i've been using it the most this last week over
+
+0:29:25.8 --> 0:29:31.9
+this uh 12 months that's because of your app like yeah well because of your website like your
+
+0:29:31.9 --> 0:29:38.9
+website's cool we should show that yeah tftc.io yeah tftc is killing it your brand is dope well
+
+0:29:38.9 --> 0:29:44.1
+deserved i've been a fan forever your website's cool congrats well and it's powered by uh by
+
+0:29:44.1 --> 0:29:49.6
+bitcoin yeah and uh btc pay server shout out nicholas doria tftc.io go check it out freaks
+
+0:29:50.2 --> 0:29:56.2
+but like it feels like doing this i i view myself as somebody who's like not too technically
+
+0:29:56.2 --> 0:30:00.2
+competent that's why i have matt odell to come on and like handhold me through some of the technical
+
+0:30:00.2 --> 0:30:01.4
+aspects of some of this stuff
+
+0:30:01.8 --> 0:30:07.2
+for rabbit hole recap and then but this was like the first time I feel really
+
+0:30:07.2 --> 0:30:12.2
+comfortable like using the lightning network just I have a node running I've
+
+0:30:12.2 --> 0:30:16.1
+hooked it up to zap and creating channels checking invoices creating
+
+0:30:16.1 --> 0:30:21.1
+invoices sending lightning you can see it as somebody who I consider myself a
+
+0:30:21.1 --> 0:30:26.5
+dumb user like it it feels like it's becoming easier so from an infrastructure
+
+0:30:26.5 --> 0:30:30.6
+standpoint and a UX standpoint like where do you think lightning is
+
+0:30:30.6 --> 0:30:36.2
+compared to your expectations when we met in October yeah well lightning's always exceeded
+
+0:30:36.2 --> 0:30:41.6
+my expectations dude really crazy the amount of people involved and the amount of resources and
+
+0:30:41.6 --> 0:30:48.3
+passion behind this project is I mean no one could have predicted this right no way um so yeah far
+
+0:30:48.3 --> 0:30:54.0
+far exceeded my expectations I think everyone in lightning will tell you that there's more much
+
+0:30:54.0 --> 0:30:58.8
+more work to do than there has been work done but that's okay and that'll probably be that way for
+
+0:30:58.8 --> 0:31:05.9
+a really long time but I mean come on like how far we are as a community a lot of that goes to the
+
+0:31:05.9 --> 0:31:10.5
+protocol devs a lot of that goes to just users and feedback and the community itself for supporting
+
+0:31:10.5 --> 0:31:15.8
+us like the support zap has I'm humbled by it all the time I can't believe it just I was at the
+
+0:31:15.8 --> 0:31:19.7
+conference just now and someone walk up to me with zap on their phone I was like get out of town you
+
+0:31:19.7 --> 0:31:26.1
+guys actually use it wow that's cool so yeah it's amazing it's amazing no and it's uh well that's
+
+0:31:26.1 --> 0:31:29.7
+what i wanted to that's what i was alluding to earlier was the fincen report that dropped last
+
+0:31:29.7 --> 0:31:35.3
+week um so you were talking about getting a money uh transmitter license does every lightning node
+
+0:31:35.3 --> 0:31:40.9
+operator need to do that no no okay or what are we quoting ryan charles right now i think so yeah
+
+0:31:40.9 --> 0:31:51.9
+no dude no um yeah i think actually the fincen stuff was more or less bullish um yeah the fact
+
+0:31:51.9 --> 0:31:56.7
+that Lightning is something they're aware of. I mean, generally speaking, regulatory,
+
+0:31:57.0 --> 0:32:01.4
+at least in the United States, I can speak to, has been a little tough, right? Like,
+
+0:32:01.4 --> 0:32:05.5
+Bakkt can't launch, Eris Access had a tough time, and that's largely because of the CFTC
+
+0:32:05.5 --> 0:32:10.3
+regulations and this idea of being a custodian, and what that means in Bitcoin, and how you
+
+0:32:10.3 --> 0:32:14.2
+actually successfully become a custodian. We just now watched Binance get hacked, right?
+
+0:32:15.1 --> 0:32:20.7
+So, I think them understanding Lightning, giving it the time of day, and then the fact
+
+0:32:20.7 --> 0:32:26.5
+that Lightning introduces this almost like physical self-clearing aspect where in a beautiful world
+
+0:32:26.5 --> 0:32:32.0
+enabled by Lightning, there is no custodian. You actually transfer that custodial risk onto the
+
+0:32:32.0 --> 0:32:38.4
+end user and there's no one holding anyone else's keys. And this self-clearing idea in like
+
+0:32:38.4 --> 0:32:43.5
+traditional markets, like self-clearing, like get out of town, you serious? Like clearing houses
+
+0:32:43.5 --> 0:32:49.5
+have made a ton of money brokering like this idea of clearing. And just like settlement in general,
+
+0:32:49.5 --> 0:33:03.0
+You look at, like, inter-exchange linkage and what other assets have done in other markets to improve the efficiency and settlement, and that we get this on a decentralized basis for essentially free when you talk about fees and the speed at which we can physically settle.
+
+0:33:03.3 --> 0:33:06.0
+So I think a lot of the FinCEN stuff is good.
+
+0:33:06.1 --> 0:33:08.8
+A lot of the stuff the CFTC is worried about.
+
+0:33:09.4 --> 0:33:11.6
+Lightning is going to become a priority for a lot of these things.
+
+0:33:11.7 --> 0:33:18.6
+Like, what if Bakkt was using Lightning to physically settle their derivatives, like, with their traders, like, through Wumbo channels or something?
+
+0:33:18.6 --> 0:33:23.4
+i'm speaking ambitiously but those type of things i think regulators are aware of lightning they
+
+0:33:23.4 --> 0:33:27.7
+like lightning because it lessens the responsibility of a custodian so i think that fincen report was
+
+0:33:27.7 --> 0:33:32.4
+really cool that they actually wrote lightning on paper and gave it the time of day well
+
+0:33:34.7 --> 0:33:40.9
+the the report i'm talking about talked about like daps in particular as well um but yeah it was it
+
+0:33:40.9 --> 0:33:45.0
+was all about like money it was like defining money transfers yeah and there was a lot of
+
+0:33:45.0 --> 0:33:51.9
+DEX stuff in there. Yeah. Can't get it all right. It's okay, Vincent. Do you think DEX will become
+
+0:33:51.9 --> 0:33:57.0
+a thing? I don't, man. Well, actually, can you define DEX for me? Because it's become a bit of
+
+0:33:57.0 --> 0:34:04.1
+a smart contract type buzzword to me. Yeah, I cannot. Yeah, I can't either. I think the general
+
+0:34:04.1 --> 0:34:10.7
+idea of having execution, order execution, live in a peer-to-peer network will not be successful.
+
+0:34:10.7 --> 0:34:17.8
+um like order execution is like the main value prop of an exchange is one aggregating the book
+
+0:34:17.8 --> 0:34:24.0
+and providing this liquidity source and then two uh efficient order execution so if you are telling
+
+0:34:24.0 --> 0:34:30.3
+me through like a p2p like way i'm going to be executing orders through like some atomic swap
+
+0:34:30.3 --> 0:34:36.7
+or something like i don't see it i really don't um but maybe like people's version of the decks
+
+0:34:36.7 --> 0:34:42.0
+or why they find it important is like removing the custodian maybe that's possible in years to come
+
+0:34:42.0 --> 0:34:45.8
+with like lightning enabled wallets and institutional lightning services that allow
+
+0:34:45.8 --> 0:34:50.8
+people to have a lightning wallet where they're self-custodying and then they in this in one click
+
+0:34:50.8 --> 0:34:55.9
+of a button they send deposit and execute a trade all in like one full swoop right like
+
+0:34:55.9 --> 0:35:01.1
+i think that if that's people's version of a dex i think that i'm very bullish on that but
+
+0:35:01.1 --> 0:35:05.1
+yeah and the whole especially a dex that's around pow like the miners being able to see the
+
+0:35:05.1 --> 0:35:12.0
+transactions that are looking to trade seems uh yeah i just don't i don't think like removing
+
+0:35:12.0 --> 0:35:18.3
+like the dex all dex's theories at least like dex maximalist if there's such a thing
+
+0:35:18.3 --> 0:35:24.6
+like their theory is that like they're removing exchanges from what they're actually good at
+
+0:35:24.6 --> 0:35:30.5
+which is aggregating book and order execution you know so i don't think that's necessary i think
+
+0:35:30.5 --> 0:35:36.5
+exchanges serve a really cool function the custody aspect of the asset there's a lot of work to do
+
+0:35:36.5 --> 0:35:42.8
+there i think lightning will be really beneficial liquid maybe right things like this but um i think
+
+0:35:42.8 --> 0:35:47.9
+exchanges will live on forever uh and serve the purpose that they're really meant to be good at
+
+0:35:47.9 --> 0:35:52.6
+in my opinion i could be wrong their purpose could be an idiot their purpose could be temporary right
+
+0:35:52.6 --> 0:35:56.4
+like ideally we've been talking about like the closed loop system eventually that we'd like
+
+0:35:56.4 --> 0:36:01.9
+bitcoin to get to like maybe exchanges are only temporary until the collective consciousness is
+
+0:36:02.5 --> 0:36:08.0
+okay with using bitcoin as money yeah so you're like if there's a bitcoin standard type of thing
+
+0:36:08.0 --> 0:36:13.6
+yeah and there is no nothing to trade into uh i mean there will be other things to trade into
+
+0:36:13.6 --> 0:36:21.1
+but currencies probably sure yeah um yeah like in a hyper bitcoinization world does an exchange
+
+0:36:21.1 --> 0:36:25.5
+really matter well like there will still be a derivatives market that's really liquid i would
+
+0:36:25.5 --> 0:36:28.6
+assume right like the things we were talking about earlier but yeah you're right but people
+
+0:36:28.6 --> 0:36:32.3
+will be getting paid in bitcoin right they won't necessarily be going to buy it to acquire it yeah
+
+0:36:32.3 --> 0:36:36.5
+it'd be more uh work for bitcoin type world at that point that'd be sick that would be dope
+
+0:36:36.5 --> 0:36:45.6
+that would be dope and it's like where do i want to go down um it's like building this website like
+
+0:36:45.6 --> 0:36:53.2
+you can see the dream happen like if i was able to buy Murch and buy stamps and and do everything
+
+0:36:53.2 --> 0:36:58.4
+on bitcoin like i probably could easily do it yeah like btc pay server makes it so easy like
+
+0:36:58.4 --> 0:37:04.4
+btc pay server the only reason i use shopify is because uh btc pay server hasn't figured out like
+
+0:37:04.4 --> 0:37:08.6
+shipping like how to take shipping information like in an invoice so i had to use shopify just
+
+0:37:08.6 --> 0:37:13.4
+for that functionality and uh it's close to be like closed loop if you want to be like and you're
+
+0:37:13.4 --> 0:37:19.6
+talking you deal with weed merchants like do they like do you think they're more uh driven to the
+
+0:37:19.6 --> 0:37:26.1
+to the closed loop bitcoin because they have to be yeah well my family has uh officially become
+
+0:37:26.1 --> 0:37:33.5
+part of the weed industry uh boss we have a weed mining farm boss weed miners the bit main of weed
+
+0:37:33.5 --> 0:37:43.1
+and boulder boss um yeah it's cool but uh yeah you're right so uh we don't have bank account
+
+0:37:43.1 --> 0:37:51.1
+that's shitty like it's legal in the state level illegal on the federal level um so how do you take
+
+0:37:51.1 --> 0:37:57.1
+payments like we have a security budget for like people to make sure that no one walks in with a
+
+0:37:57.1 --> 0:38:03.3
+gun and like takes the six figures in cash that's just constantly there right like sheesh so yeah
+
+0:38:03.3 --> 0:38:09.4
+like the dream of walking into a dispensary buying bitcoin over lightning getting it delivered to you
+
+0:38:09.4 --> 0:38:14.5
+instantly than being able to spend it instantly and then being able to then on the back end get
+
+0:38:14.5 --> 0:38:21.6
+some cash back out like lightning should in theory collapse the vertical stack of the bitcoin economy
+
+0:38:21.6 --> 0:38:27.6
+and really tighten these economic loops um in theory so yeah i think like the wheat industry
+
+0:38:27.6 --> 0:38:35.7
+is is mad buzz about bitcoin um it's a way to physically settle an asset that they can use
+
+0:38:35.7 --> 0:38:40.5
+for payments that's that's really big deal do you want to jump because we chat about this a
+
+0:38:40.5 --> 0:38:46.5
+little bit before we hit record you want to jump into it or are we gonna um keep it at bay what
+
+0:38:46.5 --> 0:38:52.8
+i let's just say like i have some really cool announcements coming um and if you're bright
+
+0:38:52.8 --> 0:38:56.4
+enough you may be able to connect the dots not that if you don't connect the dots you're not dumb
+
+0:38:56.4 --> 0:39:03.0
+um but yeah i don't know we're working on some cool stuff um be on the lookout i'll tweet about
+
+0:39:03.0 --> 0:39:08.7
+it i'm sure i'll write a medium article says starts with yo or something yeah soon come soon
+
+0:39:08.7 --> 0:39:19.1
+come what um been a good any good shows lately um well i was talking about it with my buddy sitting
+
+0:39:19.1 --> 0:39:25.1
+next to me on the uber ride here where i don't watch was it game of thrones i don't watch it
+
+0:39:25.1 --> 0:39:32.7
+what is a game of thrones yeah my girlfriend gets like visibly upset when the show comes on and i
+
+0:39:32.7 --> 0:39:38.0
+like open my laptop and like start coding or something like shaking like what is wrong with
+
+0:39:38.0 --> 0:39:43.1
+you so yeah um i watch like american vandal and now now we're gonna get into like embarrassing
+
+0:39:43.1 --> 0:39:48.8
+territory for me american vandal oh yeah i think that the dude is drawing dicks on people's cars
+
+0:39:48.8 --> 0:39:54.3
+yeah the turd burglar the turd burglar yeah i love uh autumn what's his what's his uh what's
+
+0:39:54.3 --> 0:40:01.5
+his youtube channel jimmy um jimmy something jimmy jimmy tatra who are we talking about the
+
+0:40:01.5 --> 0:40:07.1
+the actor in uh american vandal channel yeah well that's like how he started his youtube channel
+
+0:40:07.1 --> 0:40:11.4
+it was pretty hilarious back in the day damn i did not know that yeah i've been on like a lot
+
+0:40:11.4 --> 0:40:17.5
+of flights so american vandal i was just pounding out like who is the turd burglar who is shitting
+
+0:40:17.5 --> 0:40:22.5
+on these kids while they're in high school and i was like wow when we found the turd burglar
+
+0:40:22.5 --> 0:40:29.4
+mine was blown i recommend it but yeah now we're getting in like embarrassing like jack is a quirky
+
+0:40:29.4 --> 0:40:34.1
+kid like dangerous territory well this is a podcast for freaks yeah that's okay this is okay we can
+
+0:40:34.1 --> 0:40:39.5
+we can bring it back to lightning no we can go wherever i'm one and a half rose glasses deep
+
+0:40:40.5 --> 0:40:44.8
+i'm like sweating right now i feel bad if i can see yeah i'm probably you can take your shirt off
+
+0:40:44.8 --> 0:40:52.2
+get some get some uh get some sun i got some suntan lotion downstairs uh it's a beautiful day
+
+0:40:52.2 --> 0:40:55.5
+it's the most beautiful day of the year i think so far this is cool cool time to be in new york
+
+0:40:55.5 --> 0:41:00.0
+i love recording outside it's the second uh recording outside and it's it's pleasant
+
+0:41:00.0 --> 0:41:06.0
+nice it's uh you don't get to do this too often no no um what do you got planned you're
+
+0:41:06.0 --> 0:41:12.6
+you're speaking tomorrow at uh magical crypto conference excited for that uh i am i'm gonna
+
+0:41:12.6 --> 0:41:18.6
+be talking about the derivative stuff there's a lightning panel i've lived most of my life on the
+
+0:41:18.6 --> 0:41:23.8
+internet so it's really cool to like meet people in real life that's cool that's the best part
+
+0:41:23.8 --> 0:41:28.5
+that's what i was like talking about with andrew today too it was like especially with after the
+
+0:41:28.5 --> 0:41:33.9
+conversation with him it helped me realize that there's like different i don't want to say
+
+0:41:33.9 --> 0:41:39.6
+communities but like different sects of people on separate missions but they're very similar so
+
+0:41:39.6 --> 0:41:43.7
+like the free speech mission that he's on with gab and like bitcoin is on that similar mission
+
+0:41:43.7 --> 0:41:50.7
+with like free value transfer and right free access to money yeah and these mission-driven
+
+0:41:50.7 --> 0:41:56.1
+i like to call mission driven communities it's like awesome to be a part of them because like
+
+0:41:56.1 --> 0:42:00.1
+you just said like you meet up with these people that you've only ever conversed with in dms on
+
+0:42:00.1 --> 0:42:05.6
+twitter or not even in dms like only you could play like like like games like you only communicate
+
+0:42:05.6 --> 0:42:10.3
+via liking tweets and shit like that and then you meet in person it's like holy shit yeah it's uh
+
+0:42:10.3 --> 0:42:18.3
+really easy to one hit it off and then two like sort of start talking about how we're going to
+
+0:42:18.3 --> 0:42:21.2
+changed the world it's like a revolutionary feeling when you meet these people there's like
+
+0:42:21.2 --> 0:42:27.2
+well for people that come to conferences like this there's almost an intimately like identifiable
+
+0:42:27.2 --> 0:42:31.7
+relatable thing that we all have in common right like bitcoin still to this day is a super quirky
+
+0:42:31.7 --> 0:42:37.7
+thing there's a lot involved to becoming like more or less a professional bitcoiner where you're at
+
+0:42:37.7 --> 0:42:42.6
+like a cartoon conference like talking to people right like there's a lot that goes into that but
+
+0:42:42.6 --> 0:42:46.5
+i relate to everyone about that like yeah you thought bitcoin was cool enough when everyone
+
+0:42:46.5 --> 0:42:53.4
+didn't like you definitely got like looked at weird at thanksgiving like you know all all the
+
+0:42:53.4 --> 0:42:59.6
+things last thanksgiving was the worst one to date yeah for sure for sure and so like even just that
+
+0:42:59.6 --> 0:43:04.8
+simple like that's a really cool bond that everyone here has so it's just cool to like
+
+0:43:04.8 --> 0:43:10.4
+just see people give them a hug like yeah we're in this together like i didn't know there's actually
+
+0:43:10.4 --> 0:43:14.9
+a human being on the other side of those screens that i'm talking to all day online they exist
+
+0:43:14.9 --> 0:43:15.7
+They're not a bot.
+
+0:43:15.9 --> 0:43:16.6
+They're not a Russian bot.
+
+0:43:17.0 --> 0:43:19.0
+It's crazy.
+
+0:43:22.2 --> 0:43:23.0
+What was I going to say?
+
+0:43:24.5 --> 0:43:24.9
+Forgetful.
+
+0:43:25.0 --> 0:43:26.7
+A couple glasses of rosé deep.
+
+0:43:26.9 --> 0:43:27.4
+Yeah, that's okay.
+
+0:43:28.1 --> 0:43:28.9
+Oh, Craig Wright.
+
+0:43:29.3 --> 0:43:30.0
+What are we...
+
+0:43:30.9 --> 0:43:31.8
+Yeah, I'm down.
+
+0:43:31.9 --> 0:43:34.7
+What do you think about fake Toshi
+
+0:43:34.7 --> 0:43:36.5
+finally getting taken down by Jameson Lopp?
+
+0:43:38.2 --> 0:43:39.0
+I don't know.
+
+0:43:39.1 --> 0:43:40.5
+Is there much color to...
+
+0:43:40.5 --> 0:43:42.0
+Is this the end of the saga, do you think?
+
+0:43:42.7 --> 0:43:43.7
+Fuck if I know.
+
+0:43:43.7 --> 0:43:51.0
+if we allow it to be right that's my biggest point like stop talking about it yeah um i don't know
+
+0:43:51.0 --> 0:43:57.1
+dude who cares really i don't i'm sorry for bringing him up no you're good i this is a
+
+0:43:57.1 --> 0:44:02.2
+message to like the general public like it doesn't matter like there's just no way of all the things
+
+0:44:02.2 --> 0:44:08.6
+that we have to be working on as bitcoiners like just who cares i don't know i hope it is like the
+
+0:44:08.6 --> 0:44:14.8
+guy's clearly a douchebag and a loser and he like is harmful to people and like that's not cool
+
+0:44:14.8 --> 0:44:22.4
+so i hope it's the last of it but i don't know what's that like the market can last more irrational
+
+0:44:22.4 --> 0:44:28.9
+than you can be solvent or something right like kings the market uh the market can remain irrational
+
+0:44:28.9 --> 0:44:35.3
+far longer than you can remain solvent right yeah so same thing with like logic like people can give
+
+0:44:35.3 --> 0:44:37.2
+an idiot more light
+
+0:44:37.2 --> 0:44:39.3
+in time of the day than I think. Dude, he's just playing an idiot
+
+0:44:39.3 --> 0:44:41.3
+to destroy his credibility so people don't
+
+0:44:41.3 --> 0:44:42.7
+actually believe in Satoshi, man.
+
+0:44:43.7 --> 0:44:44.7
+Yeah, I don't know.
+
+0:44:45.2 --> 0:44:46.8
+Who knows? There's a lot of that.
+
+0:44:46.9 --> 0:44:48.9
+Even the Bcash,
+
+0:44:49.0 --> 0:44:50.5
+Peter, how do you pronounce his last name?
+
+0:44:50.6 --> 0:44:52.1
+Ruzin or whatever? Ruzin?
+
+0:44:52.2 --> 0:44:54.4
+Ruzin? Yeah, I don't know.
+
+0:44:54.5 --> 0:44:56.5
+Rizin? People are really upset
+
+0:44:56.5 --> 0:44:58.7
+that he was on a podcast
+
+0:44:58.7 --> 0:45:00.6
+with my good friend Peter McCormack.
+
+0:45:01.0 --> 0:45:06.6
+um like who cares dude i don't know right sweet your long bcash must be fun that's actually like
+
+0:45:07.6 --> 0:45:13.2
+an interesting like peak into like we're talking about like decade and institutions coming like a
+
+0:45:13.2 --> 0:45:19.2
+hyper bitcoinization potentially like if it does happen it's gonna be funny like this is such a
+
+0:45:19.2 --> 0:45:22.6
+small community right now like imagine it's not it's gonna be it's not even gonna be a community
+
+0:45:22.6 --> 0:45:28.9
+it's gonna be everybody's using bitcoin and a lot of the quote-unquote like thought leaders in the
+
+0:45:28.9 --> 0:45:33.2
+space they're just going to like sort of dissolve into the background because there's going to be
+
+0:45:33.2 --> 0:45:41.1
+so many people talking about this stuff yeah i don't know what's gonna happen um yeah i don't
+
+0:45:41.1 --> 0:45:46.2
+know i'm excited just like there's just so much so much to do so little time to care about craig
+
+0:45:46.2 --> 0:45:51.7
+right that's what i'll say well speaking about doing one thing i'm excited about lightning
+
+0:45:51.7 --> 0:45:58.3
+is uh this is what i wanted to get into earlier is the uh loop and bolt is that the other project
+
+0:45:58.3 --> 0:46:03.5
+working on this like the atomic swaps for liquidity on spark swap spark swap yes that's
+
+0:46:03.5 --> 0:46:08.7
+what it is um so this is something that like fascinates me but i'm like don't understand
+
+0:46:08.7 --> 0:46:15.0
+completely uh so basically the concept is if you have a lack of liquidity on one end of your
+
+0:46:15.0 --> 0:46:20.9
+channel you can easily atomic swap in and out yeah on the main chain to to provide liquidity
+
+0:46:20.9 --> 0:46:25.1
+to that side of the channel yeah so much word salad you can almost fill yourself for dinner
+
+0:46:25.1 --> 0:46:32.2
+right but uh yeah so the loop stuff is is dubbed submarine swap that's by lightning labs every time
+
+0:46:32.2 --> 0:46:37.4
+they come up i compliment them i love them zap builds on top of their stuff they're great um
+
+0:46:37.4 --> 0:46:44.4
+and so the idea there is essentially um in a trustless way swapping yourself between
+
+0:46:44.4 --> 0:46:52.0
+on-chain and off-chain um and it's really cool and fascinating and and what that can result in
+
+0:46:52.0 --> 0:46:56.9
+is rebalancing channels um even some more ambitious use cases that i think we'll see
+
+0:46:56.9 --> 0:47:01.9
+zap may provide some uh in the future but you're pulling up your zap wallet i am well i'm pulling
+
+0:47:01.9 --> 0:47:06.0
+up my channels because like i can see i love the visualization of the channel so like if you're
+
+0:47:06.0 --> 0:47:10.5
+looking at the zap wallet um you can see how much you can send which is in orange and how much you
+
+0:47:10.5 --> 0:47:15.4
+can receive which is in blue and i can easily manage like looking at my channel just like
+
+0:47:15.4 --> 0:47:20.0
+clicking this and being like do you want to loop some over yeah so i have this like vision of
+
+0:47:20.6 --> 0:47:25.0
+like the channel management whatever going in an editable state where you could just like drag it
+
+0:47:25.0 --> 0:47:30.5
+like that's how much liquidity that'd be sick awesome that'd be cool whoa talk about ux yeah
+
+0:47:30.5 --> 0:47:35.5
+that'd be nice and it's entirely possible like the unfortunate thing is there's so much to do
+
+0:47:35.5 --> 0:47:40.2
+and in reality with zap there's just like a few of us like on slack all day like trying to get it
+
+0:47:40.2 --> 0:47:45.9
+done so yeah in in theory like we get that done uh hopefully it's on the priority list somewhere
+
+0:47:45.9 --> 0:47:46.6
+What do you guys need?
+
+0:47:47.8 --> 0:47:48.2
+People.
+
+0:47:48.6 --> 0:47:49.3
+What kind of people?
+
+0:47:49.5 --> 0:47:50.4
+What kind of devs in particular?
+
+0:47:51.8 --> 0:47:52.4
+Excuse me.
+
+0:47:53.5 --> 0:47:57.8
+Our desktop app, which is by far our most popular app, is...
+
+0:47:57.8 --> 0:47:58.9
+You said it has over 10,000 users.
+
+0:47:59.2 --> 0:48:07.9
+Dude, we crossed 900,000 asset downloads, which is a GitHub metric, more or less combination of active users and new users.
+
+0:48:08.1 --> 0:48:09.9
+But still, that's a really big number.
+
+0:48:10.2 --> 0:48:10.6
+Like, what the fuck?
+
+0:48:10.6 --> 0:48:11.7
+Getting close to a mil, baby.
+
+0:48:11.8 --> 0:48:12.4
+Yeah, I know.
+
+0:48:12.6 --> 0:48:14.7
+I'll have to come back and have some rosé for that.
+
+0:48:15.9 --> 0:48:17.2
+But yeah, we'll pop some bottles for that.
+
+0:48:17.3 --> 0:48:18.2
+We'll get some champagne for that.
+
+0:48:18.4 --> 0:48:18.5
+Yeah.
+
+0:48:18.7 --> 0:48:19.3
+Some Henny.
+
+0:48:19.6 --> 0:48:21.2
+Oh, we could do Henny downstairs.
+
+0:48:21.6 --> 0:48:22.2
+I got some Henny downstairs.
+
+0:48:22.6 --> 0:48:22.8
+Oh, OK.
+
+0:48:22.9 --> 0:48:23.3
+I see you.
+
+0:48:24.0 --> 0:48:25.8
+I'll have to get some Malorda if we're talking Chicago.
+
+0:48:26.1 --> 0:48:26.2
+Yeah.
+
+0:48:28.3 --> 0:48:28.9
+So, yeah.
+
+0:48:29.0 --> 0:48:29.3
+Anyways.
+
+0:48:31.1 --> 0:48:34.0
+Yeah, that is an Electron app that's written in JavaScript.
+
+0:48:34.3 --> 0:48:36.1
+iOS is written in Swift.
+
+0:48:37.1 --> 0:48:39.6
+Obviously, L&D is written in Golang, which is what we use.
+
+0:48:42.4 --> 0:48:44.4
+Android may or may not be coming.
+
+0:48:44.4 --> 0:48:46.1
+I know a lot of people.
+
+0:48:46.3 --> 0:48:47.4
+Yeah, there's a TFTC.
+
+0:48:48.2 --> 0:48:48.8
+A little hint.
+
+0:48:48.9 --> 0:48:49.6
+Yeah, there you go.
+
+0:48:50.0 --> 0:48:50.4
+Scoop?
+
+0:48:50.6 --> 0:48:51.6
+Is that how you do it?
+
+0:48:51.7 --> 0:48:52.1
+Scoop!
+
+0:48:53.1 --> 0:48:53.5
+Scoop!
+
+0:48:54.4 --> 0:48:57.8
+I have a best friend at home whose nickname is Scoop.
+
+0:48:58.2 --> 0:48:58.4
+Really?
+
+0:48:58.5 --> 0:48:58.7
+Yeah.
+
+0:48:59.0 --> 0:49:01.7
+How did he or she acquire that nickname?
+
+0:49:02.2 --> 0:49:04.7
+So his original nickname is Fat Tony.
+
+0:49:05.0 --> 0:49:05.3
+Boss.
+
+0:49:05.6 --> 0:49:09.9
+So his real name is Tony, and you can envision where the fat came from.
+
+0:49:10.0 --> 0:49:10.8
+He's a great dude.
+
+0:49:10.8 --> 0:49:11.9
+I'm not even making fun of him.
+
+0:49:11.9 --> 0:49:12.8
+He's going to laugh at this.
+
+0:49:12.8 --> 0:49:18.0
+uh and then scoop fat man scoop is a dj boss in chicago and he looks like him where does he play
+
+0:49:18.0 --> 0:49:22.1
+is he playing at the evil olive is he playing at the mid where's he playing i don't know probably
+
+0:49:22.1 --> 0:49:28.3
+his basement it was more it was more that they look like i don't know what fat man the real fat
+
+0:49:28.3 --> 0:49:33.1
+man scoop is on but whenever i see like what the block writers right they're the ones that like
+
+0:49:33.1 --> 0:49:38.1
+all caps like scoop yeah i like always screenshot and send it to my friends hilarious i think this
+
+0:49:38.1 --> 0:49:43.6
+might have been the first live on-air scoop so credit credit tftc yeah i have a folder on my
+
+0:49:43.6 --> 0:49:49.6
+laptop that says sir when android question mark and it's like a screenshot of all the people that
+
+0:49:49.6 --> 0:49:56.7
+ask me um and it's a crazy the whole zap android thing is a crazy cool story that i plan to write
+
+0:49:56.7 --> 0:50:02.8
+and release a blog post about soon um so wait on it i got you can we get a can we get a forward to
+
+0:50:02.8 --> 0:50:10.4
+that story right now um well i when is this coming out in a few weeks i think in a few weeks i've got
+
+0:50:10.4 --> 0:50:17.2
+i got a lot of backup um in two or three weeks okay so so i'll give just like a tiny preview
+
+0:50:17.2 --> 0:50:22.4
+because i don't know if i can time this well enough but i was in china it was like 3 a.m it's
+
+0:50:22.4 --> 0:50:27.1
+like my sleep schedule was just bonkers it didn't like it didn't exist anywhere even if i was in the
+
+0:50:27.1 --> 0:50:33.0
+united states it wouldn't have made sense and uh i got a dm from a random person that i'd never met
+
+0:50:33.0 --> 0:50:39.7
+like anonymous they're just like i've been working on zap android for the last three months as if it
+
+0:50:39.7 --> 0:50:45.4
+was like satoshi and it's just like a huge shout out to this community really is like when i say
+
+0:50:45.4 --> 0:50:51.4
+it's community driven that's not marketing like that's real life and so yeah this thing kind of
+
+0:50:51.4 --> 0:50:58.0
+fell out of the clouds based on demand and based on people like really wanting it to exist and so
+
+0:50:58.0 --> 0:51:02.2
+it's almost there and it's a really really cool story of who this person is and why they did it
+
+0:51:02.2 --> 0:51:07.1
+and stuff and i'm write a blog post soon hopefully before this comes out we'll see though boss i can't
+
+0:51:07.1 --> 0:51:11.0
+wait to read it yeah no that um that reminds me of something i wanted to touch on either when you're
+
+0:51:11.0 --> 0:51:16.2
+earlier when you're talking about the exchanges that you're educating or the institutions that
+
+0:51:16.2 --> 0:51:21.5
+you're educating and they're like holy crap uh the demand for these products is i think what
+
+0:51:21.5 --> 0:51:26.3
+makes bitcoin inevitable right you have people going to these these market makers like can you
+
+0:51:26.3 --> 0:51:29.8
+make these markets for us and they're going to be like are we going to be able to make money off of
+
+0:51:29.8 --> 0:51:35.5
+it yes so yeah we're going to make it and then like android users like i need to have this product
+
+0:51:35.5 --> 0:51:41.7
+and just being like all right i'm going to build it yeah the oh go ahead go ahead no i was gonna
+
+0:51:41.7 --> 0:51:46.4
+say the inevitability of bitcoin like is driven by like man because it provides like it obviously
+
+0:51:46.4 --> 0:51:55.3
+provides useful it provides utility for people obviously yeah um the like hidden commodity
+
+0:51:55.3 --> 0:52:02.3
+behind bitcoin that is fascinating is people there's like human beings behind it and like
+
+0:52:02.3 --> 0:52:08.2
+smoke a blunt and think about that like there's a ton of people that are behind this thing and
+
+0:52:08.2 --> 0:52:15.2
+everything that you see as bitcoin was created out of just like donation of time resources and
+
+0:52:15.2 --> 0:52:23.5
+a gravitational pull towards what this thing represents you know shout out uh dg uh who wrote
+
+0:52:23.5 --> 0:52:27.3
+the bitcoin's gravitational pull a couple weeks ago it's like it does have this gravitational pull
+
+0:52:27.3 --> 0:52:31.0
+it's crazy man and we're really is we're experiencing it here in this goddamn city this
+
+0:52:31.0 --> 0:52:35.3
+week like i'm so lucky we were talking about this earlier like i'm not a huge conference guy
+
+0:52:35.3 --> 0:52:41.2
+conferences stress me out me too the aesthetic stresses me out me the sweatiness the having to
+
+0:52:41.2 --> 0:52:46.8
+wear a lanyard it's not my thing i don't like it at all i always put my lanyard in my back pocket
+
+0:52:46.8 --> 0:52:52.7
+um there but there's a gravitational pull to the city right now there's talent people coming
+
+0:52:52.7 --> 0:52:57.8
+through just to talk about this fake internet money that brad stevens thinks we should ban
+
+0:52:57.8 --> 0:52:59.1
+so it's like
+
+0:53:00.2 --> 0:53:01.1
+Brad Stevens
+
+0:53:02.5 --> 0:53:03.4
+Brad Sherman
+
+0:53:04.2 --> 0:53:05.9
+I can't speak for Brad Stevens
+
+0:53:05.9 --> 0:53:07.6
+Brad Stevens just got smoked
+
+0:53:07.6 --> 0:53:09.1
+4-1 to the Bucks
+
+0:53:09.8 --> 0:53:10.6
+hot seat
+
+0:53:11.5 --> 0:53:13.1
+should have enjoyed your time at Butler
+
+0:53:13.1 --> 0:53:13.7
+he should have stayed
+
+0:53:15.7 --> 0:53:16.5
+Brad Sherman
+
+0:53:16.5 --> 0:53:18.8
+Brad Stevens may own Bitcoin we don't know
+
+0:53:18.8 --> 0:53:21.3
+there's rumors out there that the Golden State Warriors
+
+0:53:21.3 --> 0:53:22.3
+are getting paid on their table
+
+0:53:22.3 --> 0:53:23.8
+in BTC
+
+0:53:24.3 --> 0:53:24.8
+wow
+
+0:53:26.0 --> 0:53:27.7
+Steph has a zap wallet
+
+0:53:27.7 --> 0:53:34.2
+it this is a this is a test this is a tftc test to see if there's any professional athletes listen
+
+0:53:34.2 --> 0:53:38.3
+to this uh yeah this podcast if you are listen if you're stacking sats you know don't be shy
+
+0:53:38.3 --> 0:53:47.9
+yeah at marty ben at jack malers um shit i don't know what else uh i we we set this up yesterday
+
+0:53:47.9 --> 0:53:51.5
+so i don't even have like a bunch of questions like talk about let's just riff whatever dude
+
+0:53:51.5 --> 0:53:57.3
+i'm down i mean so your podcast like you're one of the people in the space that you're a friend
+
+0:53:57.3 --> 0:54:01.8
+you know we did this last time you met my girlfriend like i got hammered in a chicago
+
+0:54:01.8 --> 0:54:06.8
+bar with you so yeah like i'm done for whatever let's talk about kingston mines okay i might have
+
+0:54:06.8 --> 0:54:11.3
+to share the mic with so this guy sitting next to me name him stop just saying this sorry sorry
+
+0:54:11.3 --> 0:54:18.9
+fuck fuck uh his name's dylan he's a childhood best friend of mine helps me out with like life
+
+0:54:18.9 --> 0:54:24.5
+and then also zap but like life too dylan hand the mic to dylan how did he get you involved
+
+0:54:24.5 --> 0:54:29.8
+what's up everyone how did he get you involved in zap uh he basically hit me up one day and was
+
+0:54:29.8 --> 0:54:34.7
+just like uh does your job suck do you hate the corporate nine to five like come hang out with me
+
+0:54:35.1 --> 0:54:41.4
+and uh reluctantly no i jumped in as as soon as the offer came my way so well you're telling me
+
+0:54:41.4 --> 0:54:47.3
+you had some experience on the silk road i did have some experience on the silk road uh mom if
+
+0:54:47.3 --> 0:54:52.8
+you're listening to this i'm sorry um but uh yeah my my first experience with bitcoin you just
+
+0:54:52.8 --> 0:55:00.2
+checked it out you didn't use it just just visual purposes um but yeah in college a couple friends
+
+0:55:00.2 --> 0:55:04.4
+of mine were just experimenting with a bunch of stuff we were just reading all over the internet
+
+0:55:04.4 --> 0:55:10.2
+and uh stumbled upon bitcoin in the silk road and that was my first introduction to it so
+
+0:55:10.2 --> 0:55:16.7
+and like many people who discovered the silk road you forgot about bitcoin then came back and
+
+0:55:16.7 --> 0:55:21.7
+jack annoyed you enough to to come work for him he actually was like annoying me some like maybe
+
+0:55:21.7 --> 0:55:28.1
+a month after and i was like no man i know what this is used for and uh turns out the value prop
+
+0:55:28.1 --> 0:55:32.4
+was right in front of my face i was just a bit too like young and immature to realize it right
+
+0:55:33.0 --> 0:55:37.3
+that's the crazy thing like thinking back to when i was at de paul like learning about bitcoin in
+
+0:55:37.3 --> 0:55:41.8
+chicago i like i when i think about bitcoin like when i was learning about i think about chicago
+
+0:55:41.8 --> 0:55:48.6
+like hard because that's where i spent i was in college so i had plenty of time and i spent
+
+0:55:48.6 --> 0:55:55.3
+countless nights staying up like reading bitcoin talk like i just i have visions of me being in my
+
+0:55:56.0 --> 0:56:02.0
+uh lakeview apartment like reading about bitcoin and like being that high-ass bitcoin friend at
+
+0:56:02.0 --> 0:56:07.0
+3am like you guys need to start paying attention to this like after the bars like going to los
+
+0:56:07.0 --> 0:56:10.6
+trace coming home with burrito and be like let's talk bitcoin all right we're gonna wind down the
+
+0:56:10.6 --> 0:56:14.8
+night we're gonna put on some we're gonna put on some foster the people talk about bitcoin
+
+0:56:15.7 --> 0:56:21.4
+yeah like i always whenever i talk about my origins into bitcoin i have to shout out my dad dude
+
+0:56:21.4 --> 0:56:26.8
+people are like man you got into bitcoin at 18 and never looked back like dude you're smart i'm like
+
+0:56:26.8 --> 0:56:33.1
+no dude i'm not like i have a cool ass dad my dad is the fucking dad when you were like yo should i
+
+0:56:33.1 --> 0:56:37.9
+drop out of college he's like yeah do it you don't like it get out of there yeah i like was at st
+
+0:56:37.9 --> 0:56:42.7
+john's got in a fight with my roommates went to the airport at 4 a.m slept there with a bunch of
+
+0:56:42.7 --> 0:56:46.4
+homeless people first flight back to chicago never went and got my stuff and then my dad was
+
+0:56:46.4 --> 0:56:53.0
+like yo you're good check this bitcoin shit out like what a cool amazing guy amazing amazing so
+
+0:56:53.0 --> 0:56:57.8
+yeah i have like a crazy cheat code but when i was like bothering dylan about it it wasn't because
+
+0:56:57.8 --> 0:57:04.3
+i was any forward thinkers i'm just like my dad's son my dad told me this is chill i trust my dad
+
+0:57:04.3 --> 0:57:08.8
+let's get into it yeah yeah i mean his like background with markets and stuff he saw it
+
+0:57:08.8 --> 0:57:14.0
+exactly for what it is so he's just a really bright dude yeah it seems like a a g willing to
+
+0:57:14.5 --> 0:57:19.9
+go from futures markets to bitcoin to the weed industry yeah marijuana miner and a bitcoin
+
+0:57:19.9 --> 0:57:24.0
+hodler somebody just seems to not give a fuck about what people think of him because this is
+
+0:57:24.0 --> 0:57:28.0
+these are bitcoin and marijuana in particular things that come with a big stigma
+
+0:57:28.6 --> 0:57:32.3
+yeah and things with great r&r too like at the end of the day he's a trader
+
+0:57:32.8 --> 0:57:39.0
+i mean we make new highs and marijuana gets legalized at the federal level it's a good trade
+
+0:57:39.5 --> 0:57:43.6
+very good trade very good trade it's becoming like you can't fucking walk down the street i'm sure you
+
+0:57:43.6 --> 0:57:48.2
+guys smelled it coming off the uh the l today like you can't walk down the street in new york
+
+0:57:48.2 --> 0:57:53.6
+without people smoking a spliff or a pen weed's tight weed's pretty tight dude it's tight love
+
+0:57:53.6 --> 0:57:57.8
+weed nobody's becoming like more normalized to the point where it's like all right it's not cool
+
+0:57:57.8 --> 0:58:04.8
+anymore yeah i don't know i mean i smoked for the first time in my life when my parents actually
+
+0:58:04.8 --> 0:58:11.0
+acquired the business so i had no exposure to weed beforehand not i didn't have too aggressive
+
+0:58:11.0 --> 0:58:16.4
+of an opinion on it just like i never did it so i can't speak as an expert although it would be
+
+0:58:16.4 --> 0:58:24.3
+tight if i could i'll step in here um i didn't get i didn't find pot until i was like 20 was
+
+0:58:24.3 --> 0:58:29.5
+that's my last concussion i didn't start smoking pot i was an athlete was like totally against pot
+
+0:58:29.5 --> 0:58:35.4
+until uh my last concussion i've had six pretty severe concussions and the last one prompted me
+
+0:58:35.4 --> 0:58:41.8
+to uh to take a biology of the brain class at the paul my senior year or my my freshman year
+
+0:58:41.8 --> 0:58:44.9
+my sophomore year that's a cool story yeah beginning my sophomore year so i took that
+
+0:58:44.9 --> 0:58:49.9
+sort of understand and while i was taking that class uh the teacher for some reason was like
+
+0:58:49.9 --> 0:58:54.7
+really like into weed and cannabinoids in particular what i learned is like cannabinoids
+
+0:58:54.7 --> 0:59:00.2
+especially with dull cells my brain's got a lot of dull cells it helps them perform better than
+
+0:59:00.2 --> 0:59:04.9
+they would would have if uh the cannabinoids were not there yeah it's something that like we were
+
+0:59:04.9 --> 0:59:09.8
+born like again it's like we were born into the system we're just told like this is bad for you
+
+0:59:09.8 --> 0:59:13.7
+and you're like all right it's bad for us like let's not question it at all yeah i agree and
+
+0:59:13.7 --> 0:59:17.5
+it's literally a plant that it's called weed for a reason because it grows like everywhere in the
+
+0:59:17.5 --> 0:59:24.1
+fucking world yeah and i love just being a student of the game like now there's this cbd and like
+
+0:59:24.1 --> 0:59:29.6
+yeah cbd is cbd is the the blockchain not bitcoin of the world reaching his arm it's the blockchain
+
+0:59:29.6 --> 0:59:36.2
+not bitcoin of the weed world okay um but yeah dude like i mean people are buying cbd from us
+
+0:59:36.2 --> 0:59:42.3
+in boulder and like healing rashes and stuff like crazy cool things like i love being a student of
+
+0:59:42.3 --> 0:59:47.5
+the game like no shit like why is this such a bad thing to people like what's going like what's
+
+0:59:47.5 --> 0:59:53.6
+the word it seems helpful it's a much preferred uh much preferred night smoking a joint watching
+
+0:59:53.6 --> 0:59:59.5
+a movie then getting blackout drunk and waking up hungover yeah so it's funny that we i
+
+0:59:59.5 --> 1:00:05.8
+I mean, this has been said many times on many podcasts and many conversations, but there's no stigma of getting blackout drunk.
+
+1:00:05.9 --> 1:00:08.7
+But if you smoke a joint, you're the devil.
+
+1:00:09.2 --> 1:00:09.4
+Yeah.
+
+1:00:09.9 --> 1:00:10.4
+Yeah.
+
+1:00:10.4 --> 1:00:11.8
+I'm not a good drinker anyway.
+
+1:00:12.0 --> 1:00:20.8
+I'm like 5'8", 155, like a couple rosé glasses on your pod and I'm falling on my face.
+
+1:00:21.2 --> 1:00:24.7
+Well, you're somebody, how's your head feeling?
+
+1:00:24.7 --> 1:00:29.5
+Yeah, dude, I was going to make a joke about my head, hopefully time it well.
+
+1:00:29.7 --> 1:00:32.8
+So, you know what's hilarious is, so first of all, my head's feeling okay.
+
+1:00:33.2 --> 1:00:37.4
+It was uh this is good a man named Mark outside the conference today.
+
+1:00:37.5 --> 1:00:45.2
+He walked up to me and he goes, hi, I want to say I love Zap, I love what you do, and I love your head, and I hope it's feeling okay.
+
+1:00:45.5 --> 1:00:47.6
+I was like, oh, my God, man, can I have a hug?
+
+1:00:47.6 --> 1:00:49.0
+Like, what an amazing thing to say to me.
+
+1:00:49.2 --> 1:00:51.4
+Freaks, let's stop and pause here.
+
+1:00:53.9 --> 1:00:58.2
+i don't want to get too heavy dude we were close to losing you right like yeah yeah we're gonna
+
+1:00:58.2 --> 1:01:06.2
+get heavy but that's okay no that's okay yeah that's how i mean just as a bitcoiter using your
+
+1:01:06.2 --> 1:01:13.4
+app and all that shit like i can't imagine like what the world would have lost if we if that had
+
+1:01:13.4 --> 1:01:16.0
+turned out a different way like we're lucky to have you that's what i'm trying to say i don't
+
+1:01:16.0 --> 1:01:20.3
+know if like you're trying to give me a cry on your pod but i'm crying like the rose egg gets
+
+1:01:20.3 --> 1:01:25.4
+me a little emotional i love it i thank you man i it really means a lot yeah um that's something
+
+1:01:25.4 --> 1:01:30.4
+i've i've thought about many times actually like fuck if we lost that kid like we may be worse off
+
+1:01:30.4 --> 1:01:37.0
+than we are now that that's awesome dude thank you yeah i remember um well from that fall i don't
+
+1:01:37.0 --> 1:01:42.5
+remember a lot but what i do remember i was in like my intensive care room having obviously a
+
+1:01:42.5 --> 1:01:48.9
+little tough time and uh i remember someone handed me my phone and told me to open twitter
+
+1:01:48.9 --> 1:01:56.2
+and it was just an array of tweets and like people were mailing me gifts and stuff from
+
+1:01:56.2 --> 1:02:02.6
+the Bitcoin community and I immediately cried immediately it was just like the most warmth
+
+1:02:02.6 --> 1:02:08.8
+family feeling I was like this is much bigger to me than like an investment you know or a hobby
+
+1:02:08.8 --> 1:02:14.2
+like these people care about me and like that is a scarce commodity within itself like that is so
+
+1:02:14.2 --> 1:02:19.0
+cool and I've never met a lot of them in person and there's a language that we speak fluently
+
+1:02:19.0 --> 1:02:25.6
+that I can't even define you know but like at that moment I was like oh my gosh like what a
+
+1:02:25.6 --> 1:02:32.0
+cool thing I was the luckiest kid in the world in that moment it was really so yeah I appreciate
+
+1:02:32.0 --> 1:02:37.2
+that man I appreciate everyone that supported me it's really I mean I don't know if you can
+
+1:02:37.2 --> 1:02:43.5
+rewind time and I relive this again if I can relive it as luckily and and had had be so humbled
+
+1:02:43.5 --> 1:02:53.2
+like seriously no well thank you for pulling through uh seriously doctors i remember so for
+
+1:02:53.2 --> 1:02:59.4
+those that don't know i had multiple brain bleeds um so it wasn't looking kosher actually dylan who
+
+1:02:59.4 --> 1:03:05.2
+you just met um my girlfriend called him and he rushed to the hospital to my rescue helped me out
+
+1:03:05.2 --> 1:03:11.6
+um but checked my brain on a scan wasn't looking good wasn't looking good and it was going to be
+
+1:03:11.6 --> 1:03:15.1
+third time's a charm like if this wasn't looking good again we're gonna have to dig in there and
+
+1:03:15.1 --> 1:03:20.4
+do surgery and it was on my birthday and i remember being rolled in there like man if you guys can do
+
+1:03:20.4 --> 1:03:25.3
+me one favor like for my birthday like how's about i think his name was like john or something like
+
+1:03:25.3 --> 1:03:30.8
+how's about it john one time one time john yeah the third one they're like yo your your brain's
+
+1:03:30.8 --> 1:03:36.8
+actually okay boss so yeah i'm pumped to hear that thanks to the docs and to uh to the cement
+
+1:03:36.8 --> 1:03:43.4
+for not hitting me too hard close enough but like not too hard so yeah yeah no again pumped that
+
+1:03:43.4 --> 1:03:46.5
+we're able to have this conversation right now and then like going back to like what you touched
+
+1:03:46.5 --> 1:03:50.4
+on like with the community and stuff like this is what i was talking about with andrew too like
+
+1:03:50.4 --> 1:03:53.6
+and going back to what we touched on earlier like the mission driven stuff like it feels like
+
+1:03:54.0 --> 1:03:59.9
+a lot of people that are into bitcoin have been thirsting for like purpose right and it's providing
+
+1:03:59.9 --> 1:04:05.4
+that for us and you see a brother in arms like go down like that obviously you feel but like you
+
+1:04:05.4 --> 1:04:11.0
+because you know like i know how you feel about this stuff because i feel the same way i think
+
+1:04:11.0 --> 1:04:16.7
+and it's like you want then more people as somebody who feels this way you want as many
+
+1:04:16.7 --> 1:04:21.8
+people to feel that way too and like to even lose one of them in a battle like bitcoin would have
+
+1:04:21.8 --> 1:04:26.6
+been devastating yeah there's gonna be a really cool netflix documentary about bitcoin one day
+
+1:04:26.6 --> 1:04:32.4
+and like i think psychologists should really study like the humans behind the asset seriously
+
+1:04:33.1 --> 1:04:38.9
+like what is the draw here what's the buy-in that goes deeper than the financial gain like why are
+
+1:04:38.9 --> 1:04:44.2
+people here and like this relationship that we all have is a fascinating purpose man people want
+
+1:04:44.2 --> 1:04:48.4
+purpose and i feel like we grew up in a world they're like people weren't afforded like things
+
+1:04:48.4 --> 1:04:53.7
+that gave them purpose like especially like the clout chasing social media world that we live in
+
+1:04:53.7 --> 1:04:58.9
+now it's all look at me look at me look at me look what i'm doing for myself it's not a lot of people
+
+1:04:58.9 --> 1:05:03.0
+looking at like look what i'm building for everybody yeah and i think like generally uh
+
+1:05:03.0 --> 1:05:08.9
+human beings want to die being part of something bigger than themselves i think that that that's
+
+1:05:08.9 --> 1:05:14.6
+really important and with bitcoin you find that and and have something to really latch on to and
+
+1:05:14.6 --> 1:05:19.2
+believe in that's just not only bigger than yourself but it's absolutely enormous and people
+
+1:05:19.2 --> 1:05:25.4
+enjoy that type of relationship with it that yes even satoshi himself like wouldn't be as valuable
+
+1:05:25.4 --> 1:05:33.5
+at all if like he or she excuse me or they like came back today like bitcoin will forever outgrow
+
+1:05:33.5 --> 1:05:38.5
+and be bigger than any one thing and i think like that's a really important relationship people have
+
+1:05:38.5 --> 1:05:43.0
+with it and like people want to die with that type of relationship on the world like they believe
+
+1:05:43.0 --> 1:05:48.1
+bitcoin is this big thing that will help the world and dying being a part of something way bigger than
+
+1:05:48.1 --> 1:05:52.4
+yourself is fulfilling and like human beings generally i think is like it's a really intimate
+
+1:05:52.4 --> 1:05:57.2
+relationship people have with it right no i completely agree and that's why i fucking write
+
+1:05:57.2 --> 1:06:04.3
+the ben that's why we do this podcast yeah are we crazy like not probably i hope so i do i hope so
+
+1:06:04.3 --> 1:06:10.5
+because i would be mad at myself if i was normal right yeah that's a deep thing we don't even get
+
+1:06:10.5 --> 1:06:18.4
+into that but uh but yeah i hope i hope i'm crazy i did too not too crazy i like working from home
+
+1:06:18.4 --> 1:06:22.6
+i like being able to do i like being able to write about what i write about that's why like
+
+1:06:24.0 --> 1:06:29.3
+i think i had the opportunity to go write for a couple of in other publications in the space but
+
+1:06:29.3 --> 1:06:33.6
+i was like you know what i just want to be able to do it for myself and i send it out mail chimp
+
+1:06:33.6 --> 1:06:38.5
+and a shitty link on twitter and that's the all the distribution i need but like being able like
+
+1:06:38.5 --> 1:06:44.2
+that's the thing too like if you have okay things to bring to the table people will listen to them
+
+1:06:44.2 --> 1:06:52.9
+absolutely i remember i'm not saying i have that but you're a stud i remember um my dad has a
+
+1:06:52.9 --> 1:07:02.0
+the bent printed out um and framed it was what yeah no no yeah yeah yeah um it was the day that
+
+1:07:02.0 --> 1:07:08.2
+i did a lightning light coin transaction with charlie and this was like let me give some
+
+1:07:08.2 --> 1:07:15.1
+context here before i get absolutely blasted um it was when litecoin got segwit first right and
+
+1:07:15.1 --> 1:07:20.2
+there's this whole world of segwit 2x and like is lightning legit and charlie lee and i did a
+
+1:07:20.2 --> 1:07:25.8
+lightning transaction using zap like in summer of 2017 maybe when was when did you start the
+
+1:07:25.8 --> 1:07:35.0
+bet summer 2017 okay yeah so there was a article where you put the litecoin price in a graphic
+
+1:07:35.0 --> 1:07:40.4
+and then you said look what happened when this kid did a lightning transaction with charlie
+
+1:07:40.4 --> 1:07:47.0
+wait until jack mallard's does it on bitcoin and and my dad read it and was like fuck yeah that's
+
+1:07:47.0 --> 1:07:54.6
+my son and like i remember getting texted like a link of of this newsletter and being like i like
+
+1:07:54.6 --> 1:08:00.0
+this guy man yeah dad was reading the bed before you were yeah dude my dad does everything before
+
+1:08:00.0 --> 1:08:06.6
+will's all over the place man yeah he's uh damn that's i'm honored because that was that was early
+
+1:08:06.6 --> 1:08:13.9
+on i think yeah that was very early on yeah um shit it's crazy though it's crazy what can you
+
+1:08:13.9 --> 1:08:20.0
+like and i don't want to get on my high horse here pump blow smoke up my ass too hard but
+
+1:08:20.0 --> 1:08:24.9
+you should man uh it has been worth waking up and riding the bend every day
+
+1:08:24.9 --> 1:08:29.9
+yeah it's almost two years we're a month away from two years good for you june 8th 2019 will
+
+1:08:29.9 --> 1:08:33.6
+be the two-year anniversary it's organic and authentic and that's the beautiful part but i
+
+1:08:33.6 --> 1:08:38.7
+love it it's a daily rant i just get up and yell at everybody once a day i love it i remember when
+
+1:08:38.7 --> 1:08:44.0
+we're hanging out in chicago drinking i'm like looking at my phone i'm like yo dude it's 12 30
+
+1:08:44.0 --> 1:08:49.9
+like the band comes out like when do you write it like it's soon you're like yeah man i don't know
+
+1:08:49.9 --> 1:08:57.1
+i set alarm like i wake up pump it out and hit submit that's awesome i should probably be doing
+
+1:08:57.1 --> 1:09:04.3
+more proofreading that's uh or less uh definitely more definitely okay never mind definitely more
+
+1:09:04.3 --> 1:09:10.7
+word um my dad just texted me actually let's see what he said gotta be something to do with the
+
+1:09:10.7 --> 1:09:16.8
+price tell him i said what's up we are we over 7k no he said crowded in here today with a picture
+
+1:09:16.8 --> 1:09:24.8
+the dispensary boss oh yeah hovering around 7k that's great the price this week's been i mean
+
+1:09:24.8 --> 1:09:29.7
+i don't like to talk price a lot but it has been like the first like oh shit volatility's back
+
+1:09:30.3 --> 1:09:36.3
+i guess volatility's back or like bitters are back i mean i mean look at the size of these
+
+1:09:36.3 --> 1:09:44.4
+green candles bonkers yeah and consecutively well you know i'll i'll take this into a point where i
+
+1:09:44.4 --> 1:09:50.0
+hope is interesting to the readers. So I like doing quant analysis on like
+
+1:09:50.0 --> 1:09:55.9
+havings and like the spot price and relative to the having. And so there's
+
+1:09:55.9 --> 1:09:59.4
+not enough historical data for me to draw any conclusions on how people price
+
+1:09:59.4 --> 1:10:05.4
+the having in. But the 2016 one was relatively not priced in at all. And I
+
+1:10:05.4 --> 1:10:09.7
+found that really interesting. But I think that the market, the participants
+
+1:10:09.7 --> 1:10:13.9
+in the market and who's placing buy orders on exchanges right now are much
+
+1:10:13.9 --> 1:10:18.7
+more sophisticated than those that were doing so in 2016 where i really i have this assumption that
+
+1:10:18.7 --> 1:10:23.9
+the having is going to get priced in much more aggressively this time around um and i could be
+
+1:10:23.9 --> 1:10:31.0
+like really wrong but in theory it should be um like bitcoin gets defiantly more scarce on a
+
+1:10:31.0 --> 1:10:36.9
+specific day and it not only gets more but twice as much like what what the fuck like how are you
+
+1:10:36.9 --> 1:10:41.4
+guys not buying so anyways i think like this price action i hope that it's people pricing in the
+
+1:10:41.4 --> 1:10:46.2
+having. I really do. I hope this market gets more efficient. And I think it's a reflection of the
+
+1:10:46.2 --> 1:10:51.0
+sophistication of the participants that are in it compared to four years ago. But when I see the
+
+1:10:51.0 --> 1:10:56.5
+price today and the movements that are happening, I really hope that it is... A pre-pricing instead
+
+1:10:56.5 --> 1:11:01.0
+of a post-pricing? I would just like to see that. I mean, regardless, I think Bitcoin is going to go
+
+1:11:01.0 --> 1:11:06.6
+up a lot. And when it does, it doesn't matter to me. But I would hope that the reason behind this
+
+1:11:06.6 --> 1:11:12.8
+price action right now is uh having related um just because that would signal a maturing of not
+
+1:11:12.8 --> 1:11:17.4
+only the market itself but the participants that are are in it so i would hope i would hope so
+
+1:11:17.4 --> 1:11:20.8
+that's like what i'm telling people at the conference when they ask but i could be really
+
+1:11:20.8 --> 1:11:25.2
+wrong i uh wasn't checking a text i was checking the days till the next having based off the
+
+1:11:25.2 --> 1:11:33.1
+current difficulty 378 days away um so a little bit over a year oh a year and 13 days yeah it's
+
+1:11:33.1 --> 1:11:38.8
+that's that's so that's a topic of conversation for like a lot of the trace mayors safety needs
+
+1:11:38.8 --> 1:11:43.2
+of the world is the having priced in yeah the in this like stock to flow thing which 15 introduced
+
+1:11:43.2 --> 1:11:49.0
+and now plan b is made popular yeah 100 100 trillion plan b who i love i love plan b if
+
+1:11:49.0 --> 1:11:53.8
+he's listening um but yeah like these this is the stuff i talk about with the sesquahannas and the
+
+1:11:53.8 --> 1:11:58.1
+citadels right is like what why is bitcoin valuable well i have no fucking idea but if i
+
+1:11:58.1 --> 1:12:03.7
+had to guess it's because like markets and as a society in general like we value scarcity
+
+1:12:03.7 --> 1:12:08.4
+uh and like there's only a few monetary commodities or commodities that can be considered
+
+1:12:08.4 --> 1:12:15.8
+monetary and bitcoin is not only one of those but it gets scarce at a predictable rate and at a
+
+1:12:15.8 --> 1:12:21.6
+predictable time and it's going to be extremely more scarce than any other asset ever and like
+
+1:12:21.6 --> 1:12:25.2
+introduce the halving and stuff and then so in theory like this stuff should start to be priced
+
+1:12:25.2 --> 1:12:31.5
+in and in front run so i don't know i hope so no and it goes back to what we were touching on
+
+1:12:31.5 --> 1:12:35.5
+earlier about like brand awareness like andrew torbiger his grandmother and being like bitcoin
+
+1:12:35.5 --> 1:12:40.5
+she's like i know that that's like part of it like part of price discovery is knowledge right
+
+1:12:40.5 --> 1:12:48.7
+like you need uh you need a collective understanding to which is priced into the
+
+1:12:48.7 --> 1:12:53.7
+asset right and yeah as more people come to know bitcoin i guess and that's like the other thing
+
+1:12:53.7 --> 1:13:00.1
+So like Barstool, that's been my indicator more recently is Barstool Radio has been mentioning Bitcoin Marty more and more recently.
+
+1:13:00.6 --> 1:13:01.6
+So that's been like...
+
+1:13:01.6 --> 1:13:02.7
+That's a cool accomplishment.
+
+1:13:03.4 --> 1:13:07.6
+I've got the like OneBite app on my phone of Prez eating pizza.
+
+1:13:07.7 --> 1:13:12.8
+There's a lot of revisionist history going on in the Barstool offices about the advice that Bitcoin Marty was giving.
+
+1:13:13.0 --> 1:13:18.4
+Bitcoin Marty was telling people not to buy shit coins and a dollar cost average in if they were going to buy it all.
+
+1:13:18.6 --> 1:13:19.9
+I was not telling people to go all in.
+
+1:13:20.1 --> 1:13:21.9
+I just want to get the record straight here.
+
+1:13:21.9 --> 1:13:28.2
+but going back to the bar cylinder they're talking about it and this is again like so in that first
+
+1:13:28.2 --> 1:13:34.1
+run-up that where they were aware in 2017 2018 where i was in the office like stop buying shit
+
+1:13:34.1 --> 1:13:38.7
+coins please do not buy thousands of dollars of bitcoin especially if you can't afford it
+
+1:13:38.7 --> 1:13:44.1
+uh this time around they already sort of have like a basic understanding and like again like
+
+1:13:44.1 --> 1:13:49.9
+the tide rises uh the ships all rise with the tide and like the tide is creating a higher and
+
+1:13:49.9 --> 1:13:56.2
+higher high watermark every sort of adoption bubble cycle yeah wave yeah i have two things
+
+1:13:56.2 --> 1:14:04.1
+to say in response to that one um economics 101 like just supply demand um if you think about it
+
+1:14:04.1 --> 1:14:10.4
+like this you're wearing for the listeners you're wearing this green tea if i were to offer you 50k
+
+1:14:10.4 --> 1:14:17.6
+for that t-shirt off my back right now yeah sure but surely you'd go find more right and then
+
+1:14:17.6 --> 1:14:23.7
+eventually the market would find a sufficient price for that green tea and you just print more
+
+1:14:23.7 --> 1:14:29.9
+and more and more of them now supply and demand in bitcoin is crazy because someone today bought
+
+1:14:29.9 --> 1:14:34.9
+a bitcoin for 7k and you can't go print more of it and when you try to it gets more and more
+
+1:14:34.9 --> 1:14:41.8
+difficult and so that idea to anyone that understands scarcity commodities and just like
+
+1:14:41.8 --> 1:14:48.5
+an asset and supply demand metrics in general like wow like dude that's nuts secondly did you
+
+1:14:48.5 --> 1:14:53.6
+know that um i was a fresh college dropout i didn't know what to do i was like damn what would
+
+1:14:53.6 --> 1:14:57.5
+i like to spend my time on i actually applied to barstool as an engineer and
+
+1:14:57.5 --> 1:15:03.5
+and i wrote in my letter erica dave yeah what the fuck were you two thinking i wrote in my letter i
+
+1:15:03.5 --> 1:15:10.0
+was like i can code and like your website shitty so i think i can make it better but also um there's
+
+1:15:10.0 --> 1:15:15.5
+this bitcoin thing and i think you guys should use it as like you're really quirky and you're
+
+1:15:15.5 --> 1:15:21.0
+really a front mover on all fronts generally like not afraid to take the first step and i think you
+
+1:15:21.0 --> 1:15:25.9
+guys should try like this micro transaction micro payment thing dude i was pitching this
+
+1:15:25.9 --> 1:15:27.9
+of them when I was in their offices. Yeah, and it was an email. They were like,
+
+1:15:27.9 --> 1:15:29.9
+if you want to work at Barstool, you should just email this
+
+1:15:29.9 --> 1:15:31.9
+person. And so it was this long email like, hi,
+
+1:15:32.0 --> 1:15:33.8
+I'm Jack. I design things.
+
+1:15:33.9 --> 1:15:35.7
+I code things. And like this Bitcoin thing,
+
+1:15:35.9 --> 1:15:37.9
+I think would be really, I mean, considering
+
+1:15:37.9 --> 1:15:39.8
+Barstool's target customer and like
+
+1:15:39.8 --> 1:15:41.8
+who you guys relate to, I think it
+
+1:15:41.8 --> 1:15:43.8
+couldn't hurt. Like the r&r has got to R&R's got to be
+
+1:15:43.8 --> 1:15:45.9
+favorable. I've said Bitcoin is
+
+1:15:45.9 --> 1:15:47.9
+a currency for the common man by
+
+1:15:47.9 --> 1:15:49.8
+the common man. Barstool is a blog for
+
+1:15:49.8 --> 1:15:51.7
+the common man by the common man. Yeah, so I actually
+
+1:15:52.2 --> 1:15:53.8
+submitted that email to them. I never heard
+
+1:15:53.8 --> 1:15:55.6
+back, which is probably a good thing.
+
+1:15:56.9 --> 1:16:05.5
+i think yes um it's a good thing for your sake i love barstool i am i do too i am a stoolie
+
+1:16:05.5 --> 1:16:12.8
+i worked for i enjoyed working for them on the tech side uh they've got andrew barba is crushing
+
+1:16:12.8 --> 1:16:17.0
+it they need they need more engineers that's all i'll say nice or at least when i was there i can't
+
+1:16:17.0 --> 1:16:20.2
+speak i haven't worked there in a year sure but when i was working there like i was making twitter
+
+1:16:20.2 --> 1:16:25.3
+bots and i was like i should not be making these twitter bots yeah but barstool is that's another
+
+1:16:25.3 --> 1:16:32.2
+thing about brand awareness like and the beauty of barstool is like people go to it and go to the
+
+1:16:32.2 --> 1:16:36.5
+site despite its clunkiness and stuff like that because they want to get the content because it's
+
+1:16:36.5 --> 1:16:43.3
+that good like bitcoin people are using bitcoin despite its slowness i can't believe i'm analogizing
+
+1:16:43.3 --> 1:16:47.6
+bitcoin to barstool right now but we're gonna fucking do it it's slow arduous but it's worth
+
+1:16:47.6 --> 1:16:54.8
+it yeah it's worth it and the content of barstool is worth it and um i hope i hope that i hope my
+
+1:16:54.8 --> 1:16:58.2
+barcel saga isn't ended i'd like to be back in that office when not working for them but like
+
+1:16:58.2 --> 1:17:04.2
+talking to them about bitcoin you know it's funny um my roommate uh whose nickname is thumper
+
+1:17:05.3 --> 1:17:12.1
+so thumper see big uh he's thumper from like the drinking game or no thumper from um what's the
+
+1:17:12.1 --> 1:17:17.0
+movie what is the movie with like hook bambi right oh bambi yeah yeah isn't there a thumper
+
+1:17:17.0 --> 1:17:22.1
+in there i think so or is it hook i don't know is it one of the lost children of uh at this point
+
+1:17:22.1 --> 1:17:29.7
+it's just like numb to me it's just thumper but um yeah so thumper watches me watch these pizza
+
+1:17:29.7 --> 1:17:35.3
+reviews every day like i watch them religiously right and he asked me he was like dude let's say
+
+1:17:35.3 --> 1:17:41.3
+bitcoin like gets to a million dollars and like you're this like person that like called it and
+
+1:17:41.3 --> 1:17:47.2
+like all of you little nerds on twitter are like popular like would you rather go on ellen or do a
+
+1:17:47.2 --> 1:17:50.7
+pizza review and i was like oh dude i was embarrassed by the question i was like are you
+
+1:17:50.7 --> 1:17:55.0
+kidding me like how well do you live with me you have to know me well enough yeah pizza review
+
+1:17:55.0 --> 1:18:01.6
+absolutely i love barstool the pizza review in particular is uh a form of content that amazes
+
+1:18:01.6 --> 1:18:07.2
+me because the spontaneity with which dave brings to it it i laugh at it every day if it's a short
+
+1:18:07.2 --> 1:18:10.9
+one if it's a long one if he has a guest if he doesn't yeah he's in new york if he's in a different
+
+1:18:10.9 --> 1:18:16.9
+city like there's dave has some dave has that it factor where he can just turn it on and fucking
+
+1:18:16.9 --> 1:18:23.0
+be funny yeah i went for a jog this morning and uh i've got the one bite app and it lets you know
+
+1:18:23.0 --> 1:18:28.2
+when you're around physically like a place that dave liked so i'm constantly getting dings like
+
+1:18:28.2 --> 1:18:34.3
+yo you're by joe's pizza or something like dave gave it a 9.1 i'm like fuck yeah that's cool
+
+1:18:34.3 --> 1:18:39.9
+it's right down the street yeah doxing myself here oh really joe's pizza manhattan and uh yeah
+
+1:18:39.9 --> 1:18:43.1
+in uh yeah in union square in uh nebraska
+
+1:18:46.3 --> 1:18:52.0
+uh no it's but that like that indicator like it's becoming like i've said it slowly but surely
+
+1:18:52.0 --> 1:18:55.4
+bitcoin's like creeping into the psyche of the masses and like where it's becoming a
+
+1:18:55.4 --> 1:19:00.5
+common topic on bar so it's like oh bitcoin price like jumped today like well also in the reverse
+
+1:19:00.5 --> 1:19:04.5
+right like the people that don't like bitcoin inherently are also dying like they're old
+
+1:19:05.5 --> 1:19:10.1
+you know what i mean like we'll soon there's some zoomer haters too don't worry yeah sure but there
+
+1:19:10.1 --> 1:19:14.8
+will soon have a world where people that are native to the internet native to all payments
+
+1:19:14.8 --> 1:19:17.6
+they've sent haven't been through checks or credit cards but have been through like
+
+1:19:18.3 --> 1:19:22.3
+venmo right and like we'll have a world where these people are the ones having kids and these
+
+1:19:22.3 --> 1:19:27.7
+people are the ones that are ceos of businesses and of citadel right and and like that that world
+
+1:19:27.7 --> 1:19:34.3
+will exist soon and zap yeah there you go um so yeah no i think it's in the reverse as well not
+
+1:19:34.3 --> 1:19:38.7
+only is it brand awareness and it's survived but in the reverse like the people that really try and
+
+1:19:38.7 --> 1:19:44.1
+punish it um aren't going to be around forever yeah they eventually get their comeuppance you
+
+1:19:44.1 --> 1:19:49.9
+know yeah it's um bitcoin's a cruel bitch she does not care what you think about her
+
+1:19:49.9 --> 1:19:53.9
+she'll produce blocks roughly every 10 minutes depending what the difficulty is and
+
+1:19:53.9 --> 1:19:58.6
+yeah how much hash rate is on the network hedge that but don't underestimate like the turnover
+
+1:19:58.6 --> 1:20:03.6
+of like humanity right like there's a constant churn like 10 minute blocks like what 80 year
+
+1:20:03.6 --> 1:20:09.1
+lives or something right i don't know the average generations like 33 years or something um yeah so
+
+1:20:09.1 --> 1:20:16.0
+i wonder what form of money like people being born today are going to be pulled into doxing myself a
+
+1:20:16.0 --> 1:20:19.9
+little bit further here but i'm about to be 28 like it feels like life's like fucking flown by
+
+1:20:19.9 --> 1:20:26.6
+so fast my age yeah we're like the same age nice what do you think i'm an old man no no but it's
+
+1:20:26.6 --> 1:20:30.3
+like it's crazy to think how much our lives have changed it's like i remember fucking i've said
+
+1:20:30.3 --> 1:20:36.4
+this before like pulling aol out of the back of the millennium backstreet boys album and downloading
+
+1:20:36.4 --> 1:20:46.0
+it for my family i'm like 1996 or something like that um or no i was like 98 99 um but to think how
+
+1:20:46.0 --> 1:20:51.0
+far we've come for them we're like my mom is using an iphone now and it's like introducing apps to
+
+1:20:51.0 --> 1:20:58.2
+me it's like stuff is inevitable and to think that it's not a natural progression of like to think
+
+1:20:58.2 --> 1:21:01.8
+that we're going to have an internet and not have a native digital currency just doesn't make any
+
+1:21:01.8 --> 1:21:06.3
+sense to me as somebody who's i'm not even internet native i remember the world without
+
+1:21:06.3 --> 1:21:12.0
+the internet yeah well i'm short the dollar against bitcoin with you so i can't counter
+
+1:21:12.0 --> 1:21:17.3
+that i agree with everything you just said all right so let's wrap it up here sure uh anything
+
+1:21:17.9 --> 1:21:26.8
+any last uh topics or tidbits you want to give the freaks out there um i don't think so man um
+
+1:21:26.8 --> 1:21:35.5
+i'm i live on the internet and i use my full name as my whatever user tag or whatever um so i'm not
+
+1:21:35.5 --> 1:21:40.7
+hard to find don't be shy at jack mallers yep thank you for doing what you do thank you for
+
+1:21:40.7 --> 1:21:46.9
+doing what you do thank you for pulling through um no keep it up both of you like fucking zap's
+
+1:21:46.9 --> 1:21:53.1
+incredible and it's thanks making bitcoin and lightning usable for an idiot like myself um
+
+1:21:53.6 --> 1:21:54.4
+So keep it up.
+
+1:21:54.6 --> 1:21:55.4
+I love what you're doing.
+
+1:21:56.1 --> 1:21:57.0
+Peace and love, freaks.

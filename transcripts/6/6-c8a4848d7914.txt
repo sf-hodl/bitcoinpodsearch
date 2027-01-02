@@ -1,0 +1,3113 @@
+0:00:00.8 --> 0:00:05.7
+What's up, freaks? It's your boy, Marty Bent, here to introduce you to this episode's sponsor.
+
+0:00:06.3 --> 0:00:08.4
+Freaks already know all about them, the Cash App.
+
+0:00:08.7 --> 0:00:12.1
+It's been the number one finance app in the App Store for the last two years.
+
+0:00:12.1 --> 0:00:16.7
+The first P2P payments app to allow you freaks to purchase Bitcoin.
+
+0:00:17.6 --> 0:00:19.7
+And they also have an incredible boost program.
+
+0:00:19.7 --> 0:00:25.1
+If you're not participating with your personalized boost card yet, what the hell are you waiting for?
+
+0:00:25.3 --> 0:00:28.3
+Go download the Cash App now with the boost card.
+
+0:00:28.3 --> 0:00:35.3
+You can go to merchants like Chick-fil-A, coffee shops, Whole Foods, Panera, Taco Bell.
+
+0:00:35.4 --> 0:00:36.1
+The list goes on.
+
+0:00:36.3 --> 0:00:37.6
+So many I can't even remember.
+
+0:00:38.0 --> 0:00:43.6
+You use your boost card there and you get a little discount because you're part of the boost program.
+
+0:00:43.8 --> 0:00:45.2
+It's like you're part of a special club.
+
+0:00:45.5 --> 0:00:47.2
+It's like you're part of the Stacking Sats Club.
+
+0:00:47.3 --> 0:00:53.5
+And when you're done stacking sats on the Cash App, you can take that Bitcoin and send it to the personal wallet of your choice.
+
+0:00:53.5 --> 0:00:57.7
+When you take custody into your own hands and you take control of your financial sovereignty.
+
+0:00:58.6 --> 0:01:02.9
+easily scan a QR code or copy-paste the address into the app
+
+0:01:02.9 --> 0:01:05.4
+and send it off to your Ledger, your Trezor, your Electrum,
+
+0:01:05.8 --> 0:01:08.1
+your cold storage, whatever it may be.
+
+0:01:08.3 --> 0:01:12.2
+So go find the Cash App in the Google Play Store or the App Store today
+
+0:01:12.2 --> 0:01:13.9
+and start stacking sats now.
+
+0:01:14.4 --> 0:01:19.9
+Hope you guys enjoy this episode with Jan and Pavel from Slush Pool.
+
+0:01:20.5 --> 0:01:22.7
+Very rare appearance by these two.
+
+0:01:22.9 --> 0:01:24.1
+So I was happy to have them on.
+
+0:01:24.2 --> 0:01:27.0
+And I think you freaks are going to love it just as much as I did.
+
+0:01:27.4 --> 0:01:27.8
+Enjoy.
+
+0:01:39.4 --> 0:01:43.9
+what is up freaks welcome back to tales from the crypt it's your boy marty been here on a
+
+0:01:43.9 --> 0:01:48.7
+friday afternoon in relegation studio we haven't used yet this is the first time we're using this
+
+0:01:48.7 --> 0:01:53.5
+studio i'm very excited it's a little rainy out we've got a very fun conversation in front of us
+
+0:01:53.5 --> 0:01:59.6
+blockchain week has officially started in my mind uh we've got a a couple of of seasoned veterans
+
+0:01:59.6 --> 0:02:04.2
+in from the czech republic a couple members of the slush bowl team i'd like to introduce you freaks
+
+0:02:04.2 --> 0:02:13.4
+to co-ceos jan chapik and pavel morvitz did i get it right right how are you doing doing well doing
+
+0:02:13.4 --> 0:02:17.6
+well thanks for coming by how's your trip to uh to america uh pretty good it was sort of pleasure
+
+0:02:17.6 --> 0:02:22.7
+coming yeah um no i'm very excited for this conversation i was telling you earlier we've
+
+0:02:22.7 --> 0:02:28.9
+never had any mining pool operators on or anybody like big in the mining industry on this podcast
+
+0:02:28.9 --> 0:02:33.0
+so i'm very excited about this slush pool in particular has a seasoned history you guys are
+
+0:02:33.0 --> 0:02:39.7
+the oldest um bitcoin mining pool in existence slush mine slush pool mine its first block
+
+0:02:39.7 --> 0:02:46.0
+in november of 2010 when you guys were still bitcoin.cz mining uh when slush was around
+
+0:02:46.0 --> 0:02:53.2
+yeah that's true um well we got involved sometime in 2013 yeah before we get that
+
+0:02:53.2 --> 0:02:57.1
+okay we have a little background history here so you guys so slush pool for you freaks that don't
+
+0:02:57.1 --> 0:03:02.6
+know uh uh out of all pools is it has mined the third most bitcoin of all time over a million at
+
+0:03:02.6 --> 0:03:08.3
+this point uh in my view you guys are an altruistic like very good actor in the space and
+
+0:03:08.3 --> 0:03:13.6
+uh a mining pool that has stood the test of time in an industry that is one of the most cutthroat
+
+0:03:15.0 --> 0:03:20.8
+industries in the world, not only in Bitcoin. I would argue with Bitcoin mining. Before we get
+
+0:03:20.8 --> 0:03:26.5
+into what you guys are doing at Slush Pool, like you were mentioning, you guys came into 2013. What
+
+0:03:26.5 --> 0:03:31.0
+were you doing before 2013? How did you get into Bitcoin? What drove you guys to Bitcoin and then
+
+0:03:31.0 --> 0:03:38.0
+Slush in particular? Well, we sort of heard about Bitcoin by that time around 2010 or 11.
+
+0:03:38.0 --> 0:03:45.1
+it was the first time but we didn't think it was like that serious so me and
+
+0:03:45.1 --> 0:03:49.7
+Pavel we had a company doing embedded software for embedded devices it was it's
+
+0:03:49.7 --> 0:03:53.9
+still called brains brain systems and that's a company behind the pool right
+
+0:03:53.9 --> 0:04:01.7
+now so we were doing programming for for industry players that do gen sets and
+
+0:04:01.7 --> 0:04:04.6
+stuff like that so we were like the firmware guys we know how to do embedded
+
+0:04:04.6 --> 0:04:12.6
+in real time stuff so that's where we were making money on but then when we
+
+0:04:12.6 --> 0:04:18.4
+had the opportunity to enter the Bitcoin field it was 2013 we thought we
+
+0:04:18.4 --> 0:04:22.6
+shouldn't miss it second time so we got involved maybe Pavel has some more
+
+0:04:22.6 --> 0:04:28.4
+inputs on this I think you summarized it and mining draw you guys in because of
+
+0:04:28.4 --> 0:04:29.2
+The hardware aspect?
+
+0:04:29.5 --> 0:04:30.1
+The firmware aspect?
+
+0:04:30.4 --> 0:04:31.0
+Not really.
+
+0:04:31.5 --> 0:04:39.5
+I think we realized that Bitcoin idea is great, which we didn't realize the first time.
+
+0:04:40.1 --> 0:04:48.0
+And I was the best friend of Marek Slash in childhood, and he was really into Bitcoin
+
+0:04:48.0 --> 0:04:50.1
+and we talked more.
+
+0:04:51.4 --> 0:04:53.9
+So he was your Bitcoin friend that wore you down eventually?
+
+0:04:54.8 --> 0:05:15.9
+Yeah, you can tell that probably. but he was pretty, he started to pull himself, single He started the pool himself, a single person. It was too much for him at that time and he wanted to focus on the work around Trezor, so he wanted to create a company in the long run.
+
+0:05:16.4 --> 0:05:23.8
+so he he proposed us to to join the pool or be part of the pool so right now we
+
+0:05:25.0 --> 0:05:32.1
+and you know it was in 2013 and since then clients we are fully committed to bitcoin we
+
+0:05:32.1 --> 0:05:37.8
+we don't do anything else yeah no i mean that's evident um you guys have stuck around throughout
+
+0:05:37.8 --> 0:05:42.7
+the years i'm showing you this chart we'll get to that eventually um of pool distribution
+
+0:05:42.7 --> 0:05:49.6
+throughout time you guys had a significant uh share in the beginning through like 2014 2015
+
+0:05:49.6 --> 0:05:54.4
+the share dropped a little bit uh we were talking a little bit why before and and now it seems like
+
+0:05:54.4 --> 0:05:59.7
+you guys are making a resurgence but before we jump into like the dynamics of the mining pool
+
+0:05:59.7 --> 0:06:04.0
+industry in particular let's talk about the software that creates these mining pools so you
+
+0:06:04.0 --> 0:06:10.3
+guys created stratum in 2013 and that was an iteration or a replacement of get work correct
+
+0:06:10.3 --> 0:06:13.7
+It's not an iteration, it's a complete rewrite.
+
+0:06:14.0 --> 0:06:16.4
+The principle of the protocol is completely different.
+
+0:06:17.9 --> 0:06:22.1
+At the beginning, the original
+
+0:06:22.1 --> 0:06:25.8
+protocol was absolutely inefficient and
+
+0:06:26.3 --> 0:06:29.7
+Stratum was an idea how to make it much more
+
+0:06:31.6 --> 0:06:34.4
+better designed or much more efficient
+
+0:06:34.4 --> 0:06:37.7
+for miners. The more connections you need
+
+0:06:37.7 --> 0:06:49.1
+you need to create the protocol for the specific task. So Mark at that time tried to solve that with Stratum and it's pretty old protocol.
+
+0:06:51.8 --> 0:07:00.7
+Today is obviously obsolete in a lot of sense. You would design it differently if you had all the information you have today.
+
+0:07:01.4 --> 0:07:07.0
+but it it's good enough for yeah all the mining is done through starting today
+
+0:07:07.0 --> 0:07:14.0
+and let's talk about sort of like dynamics of how this pool works like so as a pool operator what is
+
+0:07:14.0 --> 0:07:18.3
+what is your function and what are you facilitating for for these individual miners that are sending
+
+0:07:18.3 --> 0:07:26.7
+a hash rate towards your pool well our primary purpose is to aggregate the hashing power so
+
+0:07:26.7 --> 0:07:36.0
+So basically, it means that the miners, if they were mining on their own, their participation
+
+0:07:36.0 --> 0:07:39.2
+in the total network hash rate is very insignificant.
+
+0:07:39.7 --> 0:07:44.5
+But the minimum amount of Bitcoin that you can mine is one block, right?
+
+0:07:45.9 --> 0:07:53.9
+So this block finding process called mining is a statistical process that has some plus
+
+0:07:53.9 --> 0:08:00.1
+distribution that's how the blocks arrive basically any previous work has nothing to do with whatever
+
+0:08:00.1 --> 0:08:03.9
+you find in the future so it's completely unrelated it's like as if you were rolling a dice
+
+0:08:04.6 --> 0:08:09.2
+and thinking like what's the probability that i find a number smaller than three or whatever
+
+0:08:10.6 --> 0:08:15.4
+so the point of the pool is to aggregate those people who are rolling the dice
+
+0:08:16.4 --> 0:08:21.6
+and making their variance smaller so the probability is still the same but their
+
+0:08:21.6 --> 0:08:27.6
+variance and the distribution of the reward is smaller, so that's the
+
+0:08:27.6 --> 0:08:34.2
+point of the pool. You get some rewards frequently, so you can
+
+0:08:34.2 --> 0:08:39.6
+calculate some numbers. It's not a random thing. If you're a solo
+
+0:08:39.6 --> 0:08:46.1
+miner, you can get one block roughly, for example, once in a year, which is
+
+0:08:46.1 --> 0:08:53.5
+disaster if you try to run as a business but once you join a pool you can get your rewards every
+
+0:08:53.5 --> 0:09:00.3
+single day so this is the basic principle why people do that so how does uh divvying up the
+
+0:09:00.3 --> 0:09:07.2
+rewards go um on your end because that's actually something that came to the fore the conversation
+
+0:09:07.2 --> 0:09:11.1
+this week that i haven't thought about in a while is the fact when you guys mine a block you don't
+
+0:09:11.1 --> 0:09:17.5
+have accessed that the block reward for 100 blocks because the coinbase transaction doesn't get
+
+0:09:17.5 --> 0:09:22.7
+released so how are you guys sort of uh taking that into consideration and and divving it out
+
+0:09:22.7 --> 0:09:31.4
+based off yeah that's right uh we are basically calculating what what amount of bitcoins everybody
+
+0:09:31.4 --> 0:09:38.8
+deserves for the block and if we see that the mind block is deep enough in the blockchain we just
+
+0:09:38.8 --> 0:09:45.5
+add the rewards to the to the balance of the user what is deep enough hundred
+
+0:09:45.5 --> 0:09:52.6
+hundred hundred years 50 right now internally but we advertise 100 because
+
+0:09:52.6 --> 0:09:58.0
+it's number used by blockchain itself but you always have the buffer so we
+
+0:09:58.0 --> 0:10:04.9
+theoretically we could pay the rewards earlier but there is still some some
+
+0:10:04.9 --> 0:10:11.0
+security number you want to keep because the reorgs are technically possible and we don't want to be
+
+0:10:11.8 --> 0:10:17.9
+like paying coins and then you reorg it would be a mess right the thing is i think the bitcoin
+
+0:10:17.9 --> 0:10:24.6
+core even refuses to you cannot spend the block before it matures and the constant the number of
+
+0:10:25.3 --> 0:10:30.4
+all the depth how deep in the blockchain the block is that's what's being checked by by
+
+0:10:30.4 --> 0:10:35.1
+by the bitcoin core and there's some soft limit that you can tweet technically we basically can
+
+0:10:35.1 --> 0:10:40.5
+hack your source and make the bitcoin core um pay out the block earlier a little bit earlier
+
+0:10:40.5 --> 0:10:47.4
+but there are some constraints yeah but we never yeah exactly the coins yeah i mean it doesn't
+
+0:10:47.4 --> 0:10:51.5
+matter right which coins you're technically paying out because you have some some stack
+
+0:10:51.5 --> 0:10:56.5
+from the previous blocks and so on and users have different thresholds for payouts so um
+
+0:10:56.5 --> 0:11:08.4
+Yeah, it doesn't matter. It doesn't have to be the most recent block in mind. You have reserves from other blocks. What did you guys think about the whole CZ coming out and saying that he thought about it anymore this week?
+
+0:11:08.4 --> 0:11:21.1
+It's a big story, it's a big story, I think Jimmy's so i think jimmy jimmy song was right when he wrote, I think
+
+0:11:21.1 --> 0:11:28.4
+it was a Twitter post or something, that it's a pity that they didn't try, because if they
+
+0:11:28.4 --> 0:11:35.0
+tried and failed it would be so great and everybody in the industry is 100% sure they
+
+0:11:35.0 --> 0:11:42.6
+would fail with reorging so so it's missed opportunity it's like with every
+
+0:11:42.6 --> 0:11:48.3
+other fork you can fork bitcoin any times you want but we already know that
+
+0:11:48.3 --> 0:11:54.6
+it doesn't make bitcoin less strong it's even stronger so it's a missed
+
+0:11:54.6 --> 0:11:58.3
+opportunity from my point of view what did you think of the proposition by
+
+0:11:58.3 --> 0:12:02.8
+Jerry Rubin and a couple others to basically try to double spend that's
+
+0:12:02.8 --> 0:12:04.8
+Binance still had access to those private keys
+
+0:12:04.8 --> 0:12:06.8
+obviously they did and they tried
+
+0:12:06.8 --> 0:12:08.9
+to double spend that transaction
+
+0:12:08.9 --> 0:12:10.4
+with a fat fee like a thousand
+
+0:12:11.2 --> 0:12:12.8
+Bitcoin fee to the top ten
+
+0:12:12.8 --> 0:12:14.8
+mining pools that helped
+
+0:12:14.8 --> 0:12:16.8
+in this process as a mining pool
+
+0:12:16.8 --> 0:12:18.6
+and you saw that, would that entice you at all?
+
+0:12:19.6 --> 0:12:21.0
+Well yeah but they didn't do it
+
+0:12:21.0 --> 0:12:22.7
+right? So I mean
+
+0:12:22.7 --> 0:12:25.1
+this is like the last resort
+
+0:12:25.1 --> 0:12:26.6
+that you could or you should do
+
+0:12:26.6 --> 0:12:28.5
+it actually makes sense
+
+0:12:28.5 --> 0:12:30.6
+if you know something like this happened
+
+0:12:30.6 --> 0:12:32.7
+and it happened in a big batch you can do it
+
+0:12:32.7 --> 0:12:37.9
+why not but the thing is they didn't do it right so from theoretical perspective if you have
+
+0:12:37.9 --> 0:12:44.1
+security measures and processes defined that you can do it as like last resort um or the yeah
+
+0:12:44.1 --> 0:12:49.7
+well how do the security measures even work they would have to know that somebody stole their coins
+
+0:12:49.7 --> 0:12:53.6
+and then how would it work like alerting you guys that uh hey we would like to rework this
+
+0:12:53.6 --> 0:12:57.3
+as quick as possible they would have to construct a transaction pretty quickly i don't think it's
+
+0:12:57.3 --> 0:13:03.6
+but you can detect that mempool contains the transaction which steals your money
+
+0:13:03.6 --> 0:13:07.2
+you can detect it pretty easily if you monitor what's what's happening on the
+
+0:13:07.2 --> 0:13:12.5
+network and what you can do is to create your own transaction spending the same
+
+0:13:12.5 --> 0:13:20.0
+outputs and put there some crazy fee so that the miners would prefer your
+
+0:13:20.0 --> 0:13:26.4
+transaction before the other transaction I'm not sure about the technical details
+
+0:13:26.4 --> 0:13:44.4
+I'm pretty sure it's doable. And we even did a note. We are redesigning some money related clearing subsystem right now. And we are probably doing this kind of research in this topic as well. It's a good idea.
+
+0:13:45.0 --> 0:13:49.9
+yeah well once you start to yeah well this incident sort of high and this is we talked
+
+0:13:49.9 --> 0:13:54.2
+about in our weekly show yesterday rabbit hole recap uh it sort of highlights the incompetence
+
+0:13:54.2 --> 0:14:00.7
+of of some of the industry players like the fact that uh cz sort of thought this was even probable
+
+0:14:00.7 --> 0:14:07.6
+especially six hours after the fact at least um yeah but nobody can uh know the details about
+
+0:14:07.6 --> 0:14:13.6
+everything and I'm pretty appreciate the fact that they they were open about the
+
+0:14:13.6 --> 0:14:18.8
+thought process and and he came on and say okay it was a bad idea and I don't
+
+0:14:18.8 --> 0:14:23.4
+I know it now so it's it's perfectly fine to have this conversation so people
+
+0:14:23.4 --> 0:14:27.0
+can be brought to the topic and understand more about how this could
+
+0:14:27.0 --> 0:14:30.9
+work so at the end I think it's a good thing it's actually very educating it
+
+0:14:30.9 --> 0:14:34.6
+was a great and we learned a lot this week it was a great like relearning
+
+0:14:34.6 --> 0:14:39.9
+process it's pretty much overshadowed everything else even the exchange rate nobody talks about the
+
+0:14:39.9 --> 0:14:45.3
+exchange rate but people talk about this reorgs thing well well how crazy is it that we had
+
+0:14:45.3 --> 0:14:50.7
+tethered binance a week at two weeks ago this last week and the price just blew through i think it's
+
+0:14:50.7 --> 0:14:55.9
+at like 6400 right now i don't have it up right now but i just read uh some update that there
+
+0:14:55.9 --> 0:15:01.2
+are some problems with withdrawals from betfinex as well wouldn't surprise me yeah wouldn't be
+
+0:15:01.2 --> 0:15:04.0
+suppressed. Yeah, so I
+
+0:15:04.0 --> 0:15:08.2
+I think the exchange rate is like the form of the honey bedroom.
+
+0:15:08.5 --> 0:15:09.1
+It just doesn't matter.
+
+0:15:10.4 --> 0:15:11.3
+That's a good thing.
+
+0:15:12.0 --> 0:15:12.5
+I like this.
+
+0:15:12.7 --> 0:15:13.3
+Dive into that.
+
+0:15:13.4 --> 0:15:14.1
+Why do you think it doesn't matter?
+
+0:15:15.2 --> 0:15:17.0
+Oh, you mean the problems or the exchange rate?
+
+0:15:17.1 --> 0:15:17.8
+Why the exchange rate?
+
+0:15:19.2 --> 0:15:25.7
+Well, the reason why we're into Bitcoin is I think this is the future of the money.
+
+0:15:26.2 --> 0:15:28.5
+And this is like the hard money that you have.
+
+0:15:28.8 --> 0:15:32.0
+And we're really interested in the technical aspects.
+
+0:15:32.0 --> 0:15:37.6
+and the exchange rate is a nice thing to have that creates the incentive to stay
+
+0:15:37.6 --> 0:15:42.1
+in the industry but it doesn't have to be like super crazy it's great for
+
+0:15:42.1 --> 0:15:47.4
+running a company but not necessarily the only thing we have some internal
+
+0:15:47.4 --> 0:15:55.5
+number which is we need to be in north of the number and be fine with running
+
+0:15:55.5 --> 0:16:02.4
+the company and anything better is just a bonus is uh are we allowed to talk about that specific
+
+0:16:02.4 --> 0:16:11.6
+number or we can say it relates to the size of the company so you can always uh change the size
+
+0:16:11.6 --> 0:16:17.6
+of the company yeah you're trying to move the number upward hiring more people but yeah we
+
+0:16:17.6 --> 0:16:26.3
+are bound to the exchange rate obviously but yeah the price rising is i think always it's always
+
+0:16:26.3 --> 0:16:33.0
+exciting right oh yeah um even in all this hoopla this week it's been fun i found myself up like
+
+0:16:33.0 --> 0:16:36.6
+watching the charts last night for the first time in a while so it was approaching like 6200 i was
+
+0:16:36.6 --> 0:16:44.1
+like oh man i personally i uninstalled all the widgets showing me the price because it's
+
+0:16:44.1 --> 0:16:52.5
+destruction basically and we went through uh times when the price were was dropping and still
+
+0:16:52.5 --> 0:16:57.7
+you have to do your work so yeah well let's talk about that let's jump into the history of slush
+
+0:16:57.7 --> 0:17:02.6
+pool let's talk about this chart so you guys came out with a pretty hot start got a nice
+
+0:17:02.6 --> 0:17:09.6
+considerable chunk of the hash rate today you're sitting about 4.7x ash yeah yeah which is what
+
+0:17:09.6 --> 0:17:10.8
+It's like 10% of them.
+
+0:17:10.8 --> 0:17:12.4
+Were we at over like 62% overall?
+
+0:17:12.8 --> 0:17:14.0
+Yeah, I didn't check lately.
+
+0:17:14.3 --> 0:17:15.2
+Yeah, we really did.
+
+0:17:17.3 --> 0:17:18.4
+We can use the calculations.
+
+0:17:18.5 --> 0:17:21.8
+It's the conflict of everyday stuff you do.
+
+0:17:22.0 --> 0:17:24.3
+And once in a while you can look at.
+
+0:17:24.3 --> 0:17:25.0
+You can recheck.
+
+0:17:25.7 --> 0:17:28.1
+You're somewhere between 5% and 10% recheck somewhere between five and ten percent right now.
+
+0:17:28.4 --> 0:17:31.4
+Yeah, probably closer to 10%.
+
+0:17:31.4 --> 0:17:34.1
+Yeah, roughly in these nice numbers.
+
+0:17:34.7 --> 0:17:38.9
+And so like you were saying, your bear markets happened before 2014, 2015.
+
+0:17:38.9 --> 0:17:43.4
+and probably being one and your your hash rate share diminished in that in that
+
+0:17:43.4 --> 0:17:48.0
+period what was going on back then it was I think it was a combination of a
+
+0:17:48.0 --> 0:17:54.6
+few factors the first one when we got into the industry there was the pool
+
+0:17:54.6 --> 0:18:00.4
+itself was like a prototype right and it was suffering from scaling issues and
+
+0:18:00.4 --> 0:18:04.4
+all these things so we were like really building the infrastructure from one
+
+0:18:04.4 --> 0:18:12.0
+server to be like worldwide spread all over the world so paying for this
+
+0:18:12.0 --> 0:18:18.9
+technological debt took some time second factor 2013-14 was the time when ASICs
+
+0:18:18.9 --> 0:18:22.9
+were coming so all the GPU guys and the ones that you know the geeks who were
+
+0:18:22.9 --> 0:18:27.9
+mining in their you know dormitory rooms and wherever we're just going out of the
+
+0:18:27.9 --> 0:18:32.6
+game because their mining rigs were just obsolete so they went for altcoins
+
+0:18:32.6 --> 0:18:42.0
+whatever um so and this was like you say shit you can let loose here don't worry yeah yeah okay
+
+0:18:43.7 --> 0:18:51.4
+uh so so these guys were sort of like leaving us um and initially the asics were pretty much
+
+0:18:51.4 --> 0:19:00.7
+in the hands of the manufacturers so and those had no incentive to connect to some you know pool
+
+0:19:02.9 --> 0:19:07.4
+which would not bring them anything if they can, if they have enough hashrate
+
+0:19:07.4 --> 0:19:16.1
+so that they can run their own right mining operation. So you have to worry about variants if they're at that stage. Yeah, yeah. So these, I think these three factors and
+
+0:19:16.1 --> 0:19:22.1
+including the exchange rate sort of like going down, that all turned into this
+
+0:19:22.1 --> 0:19:26.9
+trend of our market share going up to like three percent or something like
+
+0:19:26.9 --> 0:19:34.7
+Yeah, it was like the critical boundary if the pool starts hitting like three person then the variants start stepping in because then you're mining like
+
+0:19:36.1 --> 0:19:39.2
+You should be mining like three four blocks a day. I think
+
+0:19:40.4 --> 0:19:42.4
+What is it 50th out of 144?
+
+0:19:44.0 --> 0:19:51.0
+Yeah, yeah, let's say it's not somewhere between two and three two and three box and that means you can also my zero and
+
+0:19:51.0 --> 0:19:54.0
+and you have this psychological effect,
+
+0:19:54.3 --> 0:19:55.5
+like statistically it works.
+
+0:19:55.8 --> 0:19:57.6
+You would be mining these number of blocks
+
+0:19:57.6 --> 0:19:59.3
+and on average you would get to the number.
+
+0:19:59.7 --> 0:20:02.5
+But when a miner sees that you mine zero blocks
+
+0:20:02.5 --> 0:20:05.2
+during 24 hours, and because we as humans
+
+0:20:05.2 --> 0:20:08.0
+are day-oriented, Are like day oriented right we sleep, we wake up,
+
+0:20:08.1 --> 0:20:09.8
+we check status of certain things,
+
+0:20:09.9 --> 0:20:11.9
+like how is my business doing, how is my miners doing.
+
+0:20:12.9 --> 0:20:16.1
+They got excited, sort of,
+
+0:20:16.2 --> 0:20:17.6
+like if there's something wrong with the pool.
+
+0:20:17.9 --> 0:20:19.2
+Because if it's mining zero blocks,
+
+0:20:19.2 --> 0:20:24.2
+it means the lock is low or you could have some technical problem so it started this spiral of
+
+0:20:24.2 --> 0:20:29.5
+people you know disconnecting from the pool and making things even worse so we got through this
+
+0:20:29.5 --> 0:20:36.3
+you survived a mining death spiral yeah yeah we really survived this um and then things started
+
+0:20:36.3 --> 0:20:41.1
+changing with the exchange rate with the technological updates that we made in the pool
+
+0:20:41.1 --> 0:20:46.8
+and then it started rising and i think that was when when the hash rate started rising again
+
+0:20:46.8 --> 0:21:03.5
+And it was at the time when the big farms, especially in the Western world, because majority of our users are from the Western world, like US and so on, they needed some trusted entity that they could direct their hashrate to.
+
+0:21:04.8 --> 0:21:07.8
+And they apparently chose us for some reason.
+
+0:21:08.6 --> 0:21:15.2
+So that's the time where our market share started going up a little bit and being really stable.
+
+0:21:15.2 --> 0:21:44.7
+I think I know the reason I think it's because you guys have been very good actors in the space for for a consistent amount of time and I think you guys have developed a brand at least in the first decade that that suits you well and again a cutthroat industry do you do you sympathize with that you guys feel that way about yourselves that you're sort of good to the community communities good back to you but what we say we try to be the good guys yeah like don't do anything
+
+0:21:45.6 --> 0:21:51.3
+that's not like morally sustainable or acceptable and there is a lot of actors
+
+0:21:51.3 --> 0:21:59.8
+in the space behaving this way and it's an honor to be in the space and we think
+
+0:21:59.8 --> 0:22:06.5
+it's a great great feeling to be part of the whole movement let's say and it
+
+0:22:06.5 --> 0:22:15.5
+would be really short-sighted to like prioritize momentary monetary effect so
+
+0:22:15.5 --> 0:22:23.4
+yeah we feel pretty comfortable in this position and Marek started with this
+
+0:22:23.4 --> 0:22:28.9
+approach really really back in in the old days yeah it's a great thing thank
+
+0:22:28.9 --> 0:22:35.0
+you for for holding strong and being so principled in a in an industry that has
+
+0:22:35.0 --> 0:22:38.5
+a lot of unprincipled people outside of Bitcoin, I would say.
+
+0:22:38.6 --> 0:22:46.9
+It's easier than you think because you don't have to think about the shady space, so it's
+
+0:22:46.9 --> 0:22:47.4
+pretty easy.
+
+0:22:47.5 --> 0:22:50.2
+You can focus on technology or your internal problems.
+
+0:22:50.3 --> 0:22:56.3
+We had a lot of technical debt and we still have some, so you can focus on the work and
+
+0:22:56.3 --> 0:23:02.2
+what's good for the customers and don't think about a lot of other stuff.
+
+0:23:02.2 --> 0:23:06.8
+I think being a bad actor is very exhausting because you have to keep some
+
+0:23:06.8 --> 0:23:11.5
+integrity in what you're saying and doing otherwise it's gonna break down
+
+0:23:11.5 --> 0:23:16.3
+and if you try to think always in the honest way it's easier to stay
+
+0:23:16.3 --> 0:23:21.4
+consistent because you can always check like is this good yes I'll do it yeah
+
+0:23:21.4 --> 0:23:27.0
+yeah yeah this same one it's like difficult to be lying all right I'm not
+
+0:23:27.0 --> 0:23:34.8
+good liar at all yeah but he and me we both have memory like hamster so yes
+
+0:23:34.8 --> 0:23:39.2
+that's you keep your lie and repeat it in the future and it's really difficult
+
+0:23:39.2 --> 0:23:45.6
+and we can remember a lot of things so it's easier to tell the truth and just
+
+0:23:45.6 --> 0:23:50.7
+yeah I'm not trying to blow smoke up my own ass here but like I'm a bad liar
+
+0:23:51.3 --> 0:23:55.3
+like damn it I just lied like what the hell I feel like I should tell my life
+
+0:23:55.3 --> 0:24:04.2
+But that's crazy, and again, I think that is why people are drawn towards SlushPool, and you guys are between close to 10% of the network hash rate right now.
+
+0:24:04.4 --> 0:24:06.5
+You're talking about focusing on technology.
+
+0:24:06.5 --> 0:24:08.8
+What have you guys been focusing on most recently?
+
+0:24:09.8 --> 0:24:11.8
+What's on the roadmap at SlushPool?
+
+0:24:14.4 --> 0:24:20.8
+Well, let's cover the Brains OS adventure and ICBoost, maybe, a little bit.
+
+0:24:20.9 --> 0:24:21.0
+Yeah.
+
+0:24:21.0 --> 0:24:28.7
+Okay, so it all started a year ago when there were new miners from Innesilicon called
+
+0:24:28.7 --> 0:24:29.2
+U1s.
+
+0:24:30.1 --> 0:24:31.8
+Well, they were called Dragon Mints, whatever.
+
+0:24:33.2 --> 0:24:34.0
+Dragon Mints.
+
+0:24:34.0 --> 0:24:34.9
+Dragon Mints, yeah.
+
+0:24:35.5 --> 0:24:43.3
+And we were involved in testing them and helping with a proposal for, actually we were the
+
+0:24:43.3 --> 0:24:49.6
+authors of the of the proposal to use some version bits and stratum extension
+
+0:24:49.6 --> 0:24:56.1
+that would allow using them or configuring them so that mining devices
+
+0:24:56.1 --> 0:25:00.9
+that support ASIC boost could operate could be used for mining and these
+
+0:25:00.9 --> 0:25:05.1
+devices I mean the requirements he wants they could not work without ASIC boost
+
+0:25:05.1 --> 0:25:09.6
+they had an optimization that just takes this functionality out of the chip so
+
+0:25:09.6 --> 0:25:15.0
+So you really have to run it with ASIC Boost otherwise you just are not efficient.
+
+0:25:16.3 --> 0:25:21.8
+So we were involved with this and at that time we were kind of thinking that there would
+
+0:25:21.8 --> 0:25:27.4
+be some business deal between us and you know Silicon that would allow us to you know also
+
+0:25:27.4 --> 0:25:32.2
+participate in firmware development but the deal never happened.
+
+0:25:32.5 --> 0:25:36.6
+So we had like a bunch of work that we already did on mining firmware that we didn't know
+
+0:25:36.6 --> 0:25:40.8
+what you're going to do about and then we started thinking okay hold on so we
+
+0:25:40.8 --> 0:25:44.3
+have this thing we can we want to make it open source but what is the most
+
+0:25:44.3 --> 0:25:49.5
+popular minor in the market right now and that was the s9 and since we were
+
+0:25:49.5 --> 0:25:54.2
+into the ASIC boost adventure already we were like well people say that this
+
+0:25:54.2 --> 0:25:58.9
+device apparently supports ASIC boost but it doesn't work so we started
+
+0:25:58.9 --> 0:26:03.4
+researching this topic and it turned out that the devices really can do ASIC
+
+0:26:03.4 --> 0:26:07.4
+boost so once once you turn it on you're saving right away 30 percent of energy
+
+0:26:07.4 --> 0:26:15.8
+but the problem was that the manufacturer somehow made the part of the miner which
+
+0:26:15.8 --> 0:26:24.5
+is like a small firmware in the FPGA was a small bug and this bug means it was
+
+0:26:26.4 --> 0:26:32.0
+yeah the bug in the firmware was that it was touching the wrong bits in the
+
+0:26:32.0 --> 0:26:35.9
+version field of the Bitcoin blog header and these were like
+
+0:26:35.9 --> 0:26:41.0
+particularly wrong in a way that this was invalid work for the from the
+
+0:26:41.0 --> 0:26:45.0
+Bitcoin network perspective so any blog that you would find would not be accepted
+
+0:26:45.0 --> 0:26:51.5
+because the version bits were like wrong so we were thinking okay let's fix it and
+
+0:26:51.5 --> 0:26:56.3
+it turned out that it's not easy to fix it because this FPGA code is not like
+
+0:26:56.3 --> 0:27:01.6
+regular code for you know when you write your software and compile it and it's
+
+0:27:01.6 --> 0:27:05.8
+not worth reverse engineering because it's really difficult it's basically a
+
+0:27:05.8 --> 0:27:14.8
+code for describing hardware gates and and so on so we started writing our own
+
+0:27:14.8 --> 0:27:20.5
+part but also at that time I think we published the story about our findings
+
+0:27:20.5 --> 0:27:27.0
+and saying basically we will continue on this initiative or we will make the
+
+0:27:28.0 --> 0:27:32.2
+manufacturer publish at least a fix to this. It took like a week or two and
+
+0:27:32.2 --> 0:27:37.2
+then they released a firmware that was supporting ASICBoost. And it was
+
+0:27:37.2 --> 0:27:41.5
+already at the time when we came up with the idea of the Brains OS, it was I
+
+0:27:41.5 --> 0:27:45.0
+think the second release that they already had this ASICBoost support with
+
+0:27:45.0 --> 0:27:51.2
+this FPGA code fixed from Bitmain. But nevertheless we still think that this is
+
+0:27:51.2 --> 0:27:54.2
+not an open source variant because there's some small part that's still
+
+0:27:54.2 --> 0:27:59.7
+coming for the manufacturer so we still keep on working on the open source alternative that would
+
+0:27:59.7 --> 0:28:08.5
+be integrated into BrainsOS. So this was like sort of like hobby project but we still see it as an
+
+0:28:08.5 --> 0:28:13.2
+extension logical extension to what we have in the pool because we're providing the mining service
+
+0:28:13.2 --> 0:28:21.3
+and it's easier to integrate with a farm that's running over firmware you know that we know works
+
+0:28:21.3 --> 0:28:25.5
+correctly with the stratum protocol because there were that was like the second motivation for the
+
+0:28:25.5 --> 0:28:33.5
+project that there were like um historically many problems with the firmwares where they would be you
+
+0:28:33.5 --> 0:28:39.0
+you would even see them today where somebody releases new new mining mining hardware it has
+
+0:28:39.0 --> 0:28:43.1
+problems like mining with certain pools because they have some bugs in the firmware so it's easy
+
+0:28:43.1 --> 0:28:47.8
+to take care of the whole software stack but at the same time keeping it open source so that people
+
+0:28:47.8 --> 0:28:54.5
+can audit it and can if they want they can build their own images uh and make sure that they're
+
+0:28:54.5 --> 0:29:05.2
+really running um what they uh can trust now it's it's crazy how like the interaction between the
+
+0:29:05.2 --> 0:29:12.0
+firmware and the hardware can sort of affect your hash rate and the the the uh performance of your
+
+0:29:12.0 --> 0:29:17.1
+miner and so i guess let's if we if you can explain like a couple of things at the firmware
+
+0:29:17.1 --> 0:29:21.6
+level that that would affect a miner's performance and what you're looking at like you were just
+
+0:29:21.6 --> 0:29:25.9
+talking about the version bits you fix that but what else like fan cooling stuff like that
+
+0:29:25.9 --> 0:29:32.9
+tempering the fans and other sort of operations at the firmware level yeah i don't think that
+
+0:29:32.9 --> 0:29:40.0
+there is a lot of space where you can do in a firmware for making the device more efficient
+
+0:29:40.8 --> 0:29:52.6
+It's about tweaking the parameters for a particular environment, like if you have strong fans in your operation, you don't have to run the fans on the miner as fast.
+
+0:29:52.7 --> 0:30:04.2
+But these are small things. The firmware thing is more about reliability to connect to every pool and managing the devices securely
+
+0:30:04.2 --> 0:30:05.3
+and
+
+0:30:05.3 --> 0:30:20.7
+and knowing what you actually run on the devices because there are some, I don't know, potential problems with hijacking the firmware or the miners through some call-home problems.
+
+0:30:21.0 --> 0:30:25.4
+So it's more about security than efficiency.
+
+0:30:25.4 --> 0:30:34.4
+And ASIC boost is, in my opinion, something special in this sense.
+
+0:30:34.9 --> 0:30:40.2
+Yeah, so ASIC boost is a storied history in Bitcoin.
+
+0:30:41.6 --> 0:30:50.4
+Bitmain famously doing covert ASIC boost where they were taking advantage of this before most people really knew about it.
+
+0:30:50.4 --> 0:30:54.9
+There are rumors they did it. I don't think anybody can prove it easily.
+
+0:30:54.9 --> 0:31:01.1
+and it doesn't it doesn't matter no because the over AC boost is more
+
+0:31:01.1 --> 0:31:07.8
+efficient so once it was the basic motivation for us to help this kind of
+
+0:31:07.8 --> 0:31:13.5
+AC boost to be used all over the world because it makes mining more efficient
+
+0:31:13.5 --> 0:31:20.1
+and it like disables the over AC boost because it's less efficient so once he
+
+0:31:20.1 --> 0:31:27.7
+once everybody can use the version rolling uh there is uh all the incentives are aligned there
+
+0:31:27.7 --> 0:31:34.6
+is no need for overt async boost so miners don't bother with what's inside the code base there's
+
+0:31:34.6 --> 0:31:39.5
+incentives parking them head their uh this head their heads in the system again yeah so the
+
+0:31:39.5 --> 0:31:45.7
+incentives drive everything in bitcoin um which is beautiful and the incentive to to overtly use
+
+0:31:45.7 --> 0:31:51.8
+asic boost uh is there now uh but it was interesting that during that whole amp bleed
+
+0:31:51.8 --> 0:31:55.7
+was a different thing that's when they could remotely shut that it was yeah it was the
+
+0:31:55.7 --> 0:31:59.9
+calling home thing did you uh did you guys were you guys affected by that at all where
+
+0:31:59.9 --> 0:32:07.1
+miners in your pool not really i think we had a couple cases where uh somebody was reporting
+
+0:32:07.1 --> 0:32:15.0
+hygiene of the hashrate but it was the BGP thing where you can really make the
+
+0:32:15.0 --> 0:32:18.9
+farm thinking it's connected to some to the to the pool it's connected somewhere
+
+0:32:18.9 --> 0:32:22.8
+else even though the IP addresses are correct yeah but it's not really
+
+0:32:22.8 --> 0:32:28.1
+frequent enough for it's not very frequent all years but it's still but
+
+0:32:28.1 --> 0:32:32.3
+the new protocol should really take care of this but like one thing that I still
+
+0:32:32.3 --> 0:32:41.5
+find very interesting about the ac boost is that specifically with the s9s is that nobody ever
+
+0:32:42.4 --> 0:32:48.8
+like i mean people were complaining but this is not about complaining this is more for for lawsuit
+
+0:32:48.8 --> 0:32:55.6
+because it's like if you buy some product and i would just tell you that it just doesn't have
+
+0:32:55.6 --> 0:33:01.8
+this feature and it would have the feature hidden and it would be the manufacturer who would decide
+
+0:33:01.8 --> 0:33:08.1
+for you that you cannot use it and it would affect directly your your cost of operation because it's
+
+0:33:08.1 --> 0:33:14.6
+not ac boost will not give you like it will not give you extra like hashing power but it causes
+
+0:33:14.6 --> 0:33:22.6
+that you save energy so you can cut your electricity cost by 13 percent if you use i would be that
+
+0:33:22.6 --> 0:33:27.6
+technically if you use format states that's the setting for the hashing chips uh if you do like
+
+0:33:27.6 --> 0:33:34.1
+only two misstates, which is like the first phase of the SHA function that's running in the chips,
+
+0:33:34.8 --> 0:33:40.5
+you do like eight percent. So you can say between eight and 13 percent and you could have been
+
+0:33:40.5 --> 0:33:48.8
+using that feature since day one when the S9s came out. So I'm really, I don't know, this is
+
+0:33:48.8 --> 0:33:53.4
+interesting for me. Alright, bitmain's a very interesting story. Oh yeah. I've referred to
+
+0:33:53.4 --> 0:33:58.9
+them as the uh the icarus of of the early bitcoin days flew too close to the sun thought they were
+
+0:33:58.9 --> 0:34:03.2
+too hot for their own shit and they're falling to earth right now yeah it's a good analogy i think
+
+0:34:04.8 --> 0:34:11.7
+it surprises me so much why is this they they were in such a great position like they dominated
+
+0:34:11.7 --> 0:34:21.6
+the market and if you fast forward two years uh the scene is completely different than it used to
+
+0:34:21.6 --> 0:34:24.8
+me. So I don't know. It surprises me very much.
+
+0:34:25.0 --> 0:34:30.3
+Bitcoin Network's a worthless bitch. If you try to wrong her, she will smite you.
+
+0:34:31.4 --> 0:34:38.2
+They learned a hard lesson, right? And so as a company that's entrenched in the mining
+
+0:34:38.2 --> 0:34:43.8
+industry, have you guys noticed any fallout from Bitmain's fall from grace? Any particular
+
+0:34:43.8 --> 0:34:49.1
+companies stepping in where they're sort of falling short? Are you seeing the market
+
+0:34:49.1 --> 0:34:57.9
+sort of route around them thinking or do you think it just doesn't matter as we
+
+0:34:57.9 --> 0:35:05.2
+get closer to ASIC commodification yeah that's a big topic yeah it is we would
+
+0:35:05.2 --> 0:35:11.5
+love to see as many manufacturers as possible it would be great for the whole
+
+0:35:11.5 --> 0:35:19.4
+ecosystem. So in this sense I'm pretty okay what happened to Bitmain, not
+
+0:35:19.4 --> 0:35:25.2
+necessarily because I would wish them anything bad, but it was too much, their
+
+0:35:25.2 --> 0:35:33.8
+dominance was too strong and it was felt in community. So this is changing in a
+
+0:35:33.8 --> 0:35:42.8
+good direction actually the latest actions from bitmain are also very
+
+0:35:42.8 --> 0:35:48.9
+interesting where like one day somebody on on our telegram chat or it was also
+
+0:35:48.9 --> 0:35:54.3
+yeah I think he also even tweeted about it he said oh hey I just upgraded my my
+
+0:35:54.3 --> 0:35:59.6
+s9 and he was running the factory for awareness brain service with the March
+
+0:35:59.6 --> 0:36:05.7
+update whatever and then suddenly he couldn't log in through ssh to his miner anymore and
+
+0:36:08.2 --> 0:36:15.1
+the firmware the firmware image is now digitally signed so that means like until then you could
+
+0:36:15.1 --> 0:36:22.6
+technically um feed the miner with any image uh that would be valid and the miner would just you
+
+0:36:22.6 --> 0:36:27.5
+know be dumb and he would just flash like anything that you give it if it was to break it would
+
+0:36:27.5 --> 0:36:32.4
+become brick but this was the standard mechanics that we were using to upgrade
+
+0:36:32.4 --> 0:36:37.3
+from the factory firmware to Brains OS but now they added a feature that
+
+0:36:37.3 --> 0:36:42.9
+actually checks the the digital signature of the image that you're
+
+0:36:42.9 --> 0:36:48.8
+feeding it and obviously like we don't have their private keys right so we
+
+0:36:48.8 --> 0:36:56.0
+cannot anymore take our Brains OS image feed it to to the S9 that has been
+
+0:36:56.0 --> 0:37:03.3
+upgrade it is going to refuse it um which is a good thing uh in a way that uh your device should
+
+0:37:03.3 --> 0:37:08.4
+not accept like any firmware image it should check image check the signatures this is what we do with
+
+0:37:08.4 --> 0:37:13.0
+events os as well because if you do upgrade we check the signatures because the standard
+
+0:37:13.0 --> 0:37:19.7
+distribution like anything this is good thing but you as a user if you really want to you should
+
+0:37:19.7 --> 0:37:24.3
+have a way to do what you want that means like flashing it with anything that you like
+
+0:37:24.3 --> 0:37:31.3
+and I I don't understand the the incentive why they're doing it because it's really
+
+0:37:31.3 --> 0:37:35.9
+pissing off the users I mean it's like even your car manufacturer would just
+
+0:37:35.9 --> 0:37:40.0
+say you cannot drive anymore your car because you think you're not competent
+
+0:37:40.0 --> 0:37:43.6
+to do it yeah we'll have somebody else drive it for you do you think they're
+
+0:37:43.6 --> 0:37:47.4
+spinning up a pool their own well they already have they already have yeah
+
+0:37:49.0 --> 0:37:59.1
+The whole firmware is not about pools. We don't have any special position with BrandsOS in regards to the pool.
+
+0:37:59.3 --> 0:38:07.2
+There is no mining at our pool where you plug in the device or start the firmware.
+
+0:38:07.5 --> 0:38:15.2
+You can obviously point it to our pool and it will work, but you can use the device for mining at any pool you decide.
+
+0:38:15.2 --> 0:38:23.0
+so the whole Theramer thing is not about pool I think no what is Bitmain doing so
+
+0:38:23.0 --> 0:38:28.8
+Jihan's out there's other co-founders out rather there there's somebody new
+
+0:38:28.8 --> 0:38:34.0
+in Marcon or something like that I forget we don't have any yeah we don't
+
+0:38:34.0 --> 0:38:37.6
+we don't have all the insights but to be honest we don't care really I tell you guys we're coming
+
+0:38:37.6 --> 0:38:43.1
+very good information much about the politics and what they do at the highest
+
+0:38:43.1 --> 0:38:49.4
+level it's difficult to get information and we we don't try to get any special
+
+0:38:51.4 --> 0:38:58.0
+we have met with some bitmap representatives in Chile it was the
+
+0:38:58.0 --> 0:39:03.4
+LaBitConf there's a conference in there and they were very I was actually in a
+
+0:39:03.4 --> 0:39:11.2
+panel with them and they were very positive and they were saying oh we are
+
+0:39:11.2 --> 0:39:16.9
+going to be the good guys now and we're going to be open sourcing everything and very transparent
+
+0:39:16.9 --> 0:39:23.5
+and stuff like that and whoops they released ds15 uh and we keep asking them like when are
+
+0:39:23.5 --> 0:39:28.9
+you going to release the sources so that we can integrate it into into our uh firmware
+
+0:39:30.8 --> 0:39:36.8
+it never happened so i mean i really don't know well if recent history shows they're probably
+
+0:39:36.8 --> 0:39:40.9
+embarrassed by the performance uh to release it because they've had bad wafer deliveries
+
+0:39:40.9 --> 0:39:46.4
+recently haven't they or bad wafer designs um yeah i think i think the the the whole s
+
+0:39:46.4 --> 0:39:52.0
+the s15s were a big failure because they used the seven nanometer technology but
+
+0:39:52.0 --> 0:40:00.8
+it's like super expensive so i think the it's not profitable for for them to sell them yeah
+
+0:40:00.8 --> 0:40:07.5
+the problem was a bad yield mm-hmm so it's tough thing to create so so small
+
+0:40:07.5 --> 0:40:14.0
+chips yeah what uh so we've mentioned ASIC commodification earlier yeah how
+
+0:40:14.8 --> 0:40:20.5
+how far along that path are we how close to like a pure commodified ASIC
+
+0:40:20.5 --> 0:40:31.5
+market are we um it's kind of heated topic um why is this um like right now um the problem is that
+
+0:40:31.5 --> 0:40:40.0
+the manufacturers they don't have a good incentive and it's obvious they have no incentive to sell
+
+0:40:40.0 --> 0:40:48.2
+the asic chips uh for talking about the foundries or um they definitely they they want to make
+
+0:40:48.2 --> 0:40:51.8
+profit and they can make profit in two ways if they're selling the chips then
+
+0:40:51.8 --> 0:40:56.7
+their margin has to be on the chips and it has to be pretty big or they can
+
+0:40:57.4 --> 0:41:03.4
+create an edit value and you know pack the chips in to mining devices where
+
+0:41:03.4 --> 0:41:09.2
+they can make additional margin so economically this makes sense but if you
+
+0:41:09.2 --> 0:41:15.1
+try to ask them can we have the chips yes you can have them but the problem is
+
+0:41:15.1 --> 0:41:21.0
+that you're taking the risk which could be absorbed by a futures market maybe
+
+0:41:22.2 --> 0:41:28.7
+you would be taking the risk of the chips not being performing well or not
+
+0:41:28.7 --> 0:41:32.9
+being on time available and so on this can be overcome but the problem is the
+
+0:41:32.9 --> 0:41:40.3
+the initial price that's already usually too high for anybody to actually make
+
+0:41:40.3 --> 0:41:43.7
+anything out of these chips like produce physical hardware because you would
+
+0:41:43.7 --> 0:41:52.7
+always be above the cost of the manufacturer. So we had one day the idea of creating something
+
+0:41:52.7 --> 0:42:01.3
+called ASIC Foundation that would be like a non-profit organization taking care of running
+
+0:42:01.3 --> 0:42:10.3
+these manufacturing batches of chips and basically on a long run forcing the other manufacturers
+
+0:42:10.3 --> 0:42:15.0
+also joining the foundation and selling the chips through the foundation it was
+
+0:42:15.0 --> 0:42:22.0
+meant as a non-profit organization who would organize the my trading with the
+
+0:42:22.0 --> 0:42:28.2
+chips so that everybody can can buy it because it's the big thing is you have
+
+0:42:28.2 --> 0:42:32.6
+to rent the space on the foundry floors to the manufacturers you guys would
+
+0:42:32.6 --> 0:42:36.3
+just you guys would just rent out like a huge chunk yeah the amount of
+
+0:42:36.3 --> 0:42:41.6
+manufacturers come in one at a time and yeah but then you can you can create
+
+0:42:41.6 --> 0:42:46.4
+some publicly known rules how you can participate in buying the chips there
+
+0:42:46.4 --> 0:42:52.0
+can be an open trade with the chips so if if anybody can create better miner
+
+0:42:52.9 --> 0:42:58.5
+you could buy or sell the chips the futures it was man as a futures market
+
+0:42:58.5 --> 0:43:04.0
+for the chips which are in production being being delivered in the future
+
+0:43:04.8 --> 0:43:10.3
+there is a lot of interesting things what you could do that but the biggest
+
+0:43:10.3 --> 0:43:15.7
+problem is you need to control somehow the manufacturing part of the chips and
+
+0:43:15.7 --> 0:43:21.7
+we almost did an agreement with some manufacturer and but then it collapsed
+
+0:43:21.7 --> 0:43:27.7
+because obviously it was at the time when the exchange rate went really crazy and
+
+0:43:27.7 --> 0:43:34.9
+And this is this exactly demonstrated the case where even though we were sort of very
+
+0:43:34.9 --> 0:43:40.2
+close to the deal, it was at the time I think 6,000 was the exchange rate and then he was
+
+0:43:40.2 --> 0:43:46.5
+doing this and the manufacturer started sort of like withdrawing from all the deals because
+
+0:43:46.5 --> 0:43:52.1
+they saw they could make much more money just by running their own business and selling
+
+0:43:52.1 --> 0:43:59.7
+selling the full product so it was for us a proof that is it is not possible to
+
+0:43:59.7 --> 0:44:05.7
+do any kind of activity like this with a commercial subject with with a
+
+0:44:05.7 --> 0:44:09.6
+commercial entity or business partner it just has to be done by the foundation
+
+0:44:09.6 --> 0:44:16.7
+itself outsourcing the manufacturing process obviously to the foundries but
+
+0:44:16.7 --> 0:44:22.5
+it would be the entity taking care of this yeah how hard would it be to get a
+
+0:44:22.5 --> 0:44:28.7
+fifth foundry out there for Bitcoiners only well I think I think Adam back when
+
+0:44:28.7 --> 0:44:35.4
+they tweeted the exchange rate is not quite there yet but some I don't know it
+
+0:44:35.4 --> 0:44:41.9
+was TSMC or global fundaries they were selling some manufacturing plant so when
+
+0:44:41.9 --> 0:44:45.5
+the exchange rate is there it could be that the Bitcoin community could
+
+0:44:45.5 --> 0:44:49.8
+actually would buy a plant like this maybe it's too naive but maybe that's what our outsourcing
+
+0:44:49.8 --> 0:44:54.7
+project buying a foundry and yeah running this it would be awesome project all right freaks you
+
+0:44:54.7 --> 0:44:58.5
+heard it here first on tales from the crypt we're starting the uh the crowdsourcing project for a
+
+0:44:58.5 --> 0:44:59.7
+foundry we're going to make it happen
+
+0:45:00.1 --> 0:45:01.4
+We need to get to ASIC modifications.
+
+0:45:01.4 --> 0:45:02.3
+Just a few billion dollars.
+
+0:45:03.9 --> 0:45:04.9
+The Pineapple Fund.
+
+0:45:05.0 --> 0:45:07.5
+I think the Pineapple Fund will be able to cover this in a few years.
+
+0:45:08.3 --> 0:45:12.7
+So, hey, anybody riding the Pineapple Fund out there, you A-none, just keep this in mind.
+
+0:45:16.6 --> 0:45:18.1
+So, what else are you guys looking forward to?
+
+0:45:18.2 --> 0:45:19.6
+We've been talking about mining specifically.
+
+0:45:19.9 --> 0:45:23.2
+You guys, again, you think Bitcoin is the future money of the world.
+
+0:45:23.3 --> 0:45:23.9
+Why is this?
+
+0:45:25.6 --> 0:45:28.8
+What in your life has led you to come to this conclusion?
+
+0:45:28.8 --> 0:45:30.9
+any personal experiences
+
+0:45:30.9 --> 0:45:31.5
+growing up
+
+0:45:31.5 --> 0:45:37.0
+well for me the most fascinating
+
+0:45:37.0 --> 0:45:39.0
+thing is that you finally
+
+0:45:39.0 --> 0:45:40.9
+have your money under your
+
+0:45:40.9 --> 0:45:42.8
+control which doesn't
+
+0:45:42.8 --> 0:45:45.0
+happen with regular money anymore
+
+0:45:45.0 --> 0:45:46.7
+and you have something that's
+
+0:45:46.7 --> 0:45:48.5
+immutable right
+
+0:45:49.5 --> 0:45:51.1
+there's not too many things
+
+0:45:51.1 --> 0:45:52.8
+that are digital in our lives
+
+0:45:52.8 --> 0:45:54.9
+that are immutable this is written once
+
+0:45:54.9 --> 0:45:56.6
+and you cannot change it
+
+0:45:56.6 --> 0:46:03.3
+uh and these are like two fascinating technical things that both came together in the form of
+
+0:46:03.3 --> 0:46:09.4
+bitcoin um and i personally i myself don't i can't imagine as an it guy that i would be
+
+0:46:09.4 --> 0:46:13.6
+active in any other industry just because of these two reasons yeah i mean you can write
+
+0:46:13.6 --> 0:46:20.8
+software for anything but but this is the era where yeah it's a great mixture of awesome
+
+0:46:20.8 --> 0:46:28.3
+technology and and and the connection of freedom and personal responsibility at the same time
+
+0:46:28.3 --> 0:46:37.2
+i think bitcoin can has can have um like larger can make larger point in the sense that people
+
+0:46:37.2 --> 0:46:43.1
+should take their responsibility for their lives themselves and bitcoin and cryptocurrencies
+
+0:46:43.1 --> 0:46:44.7
+in a sense
+
+0:46:44.7 --> 0:46:47.9
+can give you
+
+0:46:47.9 --> 0:46:50.1
+the lesson
+
+0:46:50.1 --> 0:46:52.3
+because you need to secure your keys
+
+0:46:52.3 --> 0:46:53.8
+you need to start about
+
+0:46:53.8 --> 0:46:56.2
+things how and why you do
+
+0:46:56.2 --> 0:46:56.8
+what you do
+
+0:46:57.5 --> 0:46:59.5
+you can mess up, you can lose
+
+0:46:59.5 --> 0:47:00.5
+some coins
+
+0:47:00.5 --> 0:47:04.1
+so it's a broader message
+
+0:47:04.1 --> 0:47:05.0
+Bitcoin can bring
+
+0:47:05.0 --> 0:47:07.5
+it's been said on this podcast a lot
+
+0:47:07.5 --> 0:47:09.2
+Bitcoin demands extreme ownership
+
+0:47:10.6 --> 0:47:12.2
+we were talking about
+
+0:47:12.2 --> 0:47:17.1
+finance earlier and these exchange hacks like that's i think a lot of i mean that's a cause for
+
+0:47:17.1 --> 0:47:20.8
+a lot of fud in the mainstream headlines people see these exchange hacks they extrapolate it to
+
+0:47:20.8 --> 0:47:28.3
+bitcoin say bitcoin's been hacked and it's like no this is a service yes related to it yeah and uh
+
+0:47:28.3 --> 0:47:31.8
+but a lot of people have like the preconceived notions of how they interact with the traditional
+
+0:47:31.8 --> 0:47:36.0
+banking system and financial system and they just assume oh this is the way bitcoin will work but
+
+0:47:36.0 --> 0:47:40.1
+it's like no this is yeah it's a digital it's a bearer asset too so like you have to take it into
+
+0:47:40.1 --> 0:47:45.6
+your control and control your keys and where do you think we are uh in terms of sort of educating
+
+0:47:45.6 --> 0:47:51.0
+the masses about this process this is definitely going to be a learning experience and uh that's
+
+0:47:51.0 --> 0:47:56.2
+something we talk about a lot here too like uh it's something that i'm worried about in the long
+
+0:47:56.2 --> 0:48:00.0
+run it's like apathy people not wanting to take this control do you think do you see a path through
+
+0:48:00.0 --> 0:48:05.9
+which people uh come around and your average joe starts taking control of his private keys
+
+0:48:06.8 --> 0:48:11.4
+well I think that I think we still have the problem that the average Joe doesn't
+
+0:48:11.4 --> 0:48:19.0
+even know there are some private keys so it's gonna be a long process and I think
+
+0:48:19.0 --> 0:48:22.6
+it has to start in elementary school where people really have to start
+
+0:48:22.6 --> 0:48:26.4
+understanding cryptography not on a mathematical level but to understand
+
+0:48:26.4 --> 0:48:31.9
+that this is the tool that humanity is going to use and it's like a regular
+
+0:48:31.9 --> 0:48:39.9
+they think. It's getting better. The more people understand the principles, the more people can
+
+0:48:40.4 --> 0:48:49.0
+get it from them. It's a long process, obviously, and I don't think everybody must have their keys
+
+0:48:49.0 --> 0:48:53.9
+and all the coins, controlling the coins in this sense, but understanding the principles are
+
+0:48:53.9 --> 0:49:00.0
+are key and it it's spreading it's gonna take a lot of a lot of time obviously
+
+0:49:00.0 --> 0:49:09.0
+but I think there is a lot of like knowledgeable people already and the
+
+0:49:09.0 --> 0:49:15.3
+more bitcoins in headlines and more people are describing all these
+
+0:49:15.3 --> 0:49:20.2
+principles the easier is to just get used to it and once you really face it
+
+0:49:20.2 --> 0:49:24.8
+yourself you already know that there are some principles behind it you can dig
+
+0:49:24.8 --> 0:49:31.6
+deeper ask people around so I'm pretty optimistic I don't have any my years
+
+0:49:31.6 --> 0:49:40.2
+when it's gonna be known by everybody but I'm pretty optimistic going in a good
+
+0:49:40.2 --> 0:49:44.2
+direction yeah it's like when the world first got industrial plumbing and
+
+0:49:44.2 --> 0:49:46.9
+everybody to learn how to wash their hands wipe their ass and take a shower
+
+0:49:48.6 --> 0:49:53.7
+pretty close yeah i'm sure if it's the greatest and i'm like maybe
+
+0:49:53.7 --> 0:49:57.0
+they have to learn how to wash your hands on the internet and take care of your private keys
+
+0:49:59.5 --> 0:50:05.5
+never thought about it in uh from this direction that was uh that was first posited by santiago
+
+0:50:05.5 --> 0:50:09.8
+siri on this podcast a couple years ago but it does make sense yeah it's like a learning like
+
+0:50:09.8 --> 0:50:14.5
+you said like ideally kids will start learning this in school and that's another thing like so
+
+0:50:14.5 --> 0:50:19.5
+we were born in this inflection point people our age and older where we're sort of like the bridge
+
+0:50:19.5 --> 0:50:24.5
+between the world before the internet was mainstream and the world that the internet is
+
+0:50:24.5 --> 0:50:29.5
+now mainstream and and i like i had my nephew's birthday party as a young kid last time looking
+
+0:50:29.5 --> 0:50:33.2
+at him and the way he's interacting with stuff i'm like there's no way bitcoin isn't a thing yeah it's
+
+0:50:33.2 --> 0:50:39.8
+the exposure to the core concepts and there needs to be some critical mass of people understanding
+
+0:50:39.8 --> 0:50:46.5
+the concepts and talking about it but for newcomers for especially the younger people
+
+0:50:47.2 --> 0:50:53.6
+the concepts would be ever-present like normal thing they didn't have to understand
+
+0:50:54.3 --> 0:51:00.2
+the technical details but it's much easier for them to get it because it's nothing completely
+
+0:51:00.8 --> 0:51:05.7
+completely different than they are used to because they are hearing about the concepts already yeah
+
+0:51:05.7 --> 0:51:35.6
+I think one more one more era that's slightly changing already is the privacy concerns you know we had few years ago we had people saying like oh I don't care where you know put my photos and I use this service and you know it's and now people do realize that those services that are for free are not that free as they look like as they sort of you know track what you're doing and they try to sell you things that you may not
+
+0:51:35.6 --> 0:51:40.5
+really need but and I think this is already changing in the population where
+
+0:51:40.5 --> 0:51:47.5
+people do realize that the their privacy is the concern and once you start
+
+0:51:47.5 --> 0:51:51.6
+caring about your privacy it's very close to what you're getting with
+
+0:51:51.6 --> 0:51:55.9
+cryptocurrencies specifically with Bitcoin or others Bitcoin has some
+
+0:51:55.9 --> 0:52:00.5
+obviously some privacy issues but it actually makes you think about those
+
+0:52:01.2 --> 0:52:01.7
+issues.
+
+0:52:03.5 --> 0:52:05.4
+I think it's getting a little better.
+
+0:52:05.6 --> 0:52:06.9
+It's getting a little better, but
+
+0:52:08.7 --> 0:52:09.5
+we're at like a
+
+0:52:09.5 --> 0:52:11.4
+crossroads, right? We can either go
+
+0:52:11.4 --> 0:52:13.2
+full-fledged
+
+0:52:14.1 --> 0:52:15.6
+train down the tracks
+
+0:52:15.6 --> 0:52:17.6
+towards a China-like future, dystopian
+
+0:52:17.6 --> 0:52:19.6
+future, or we can go towards a future where
+
+0:52:19.6 --> 0:52:21.4
+people take extreme ownership of their data.
+
+0:52:21.8 --> 0:52:23.4
+It's like an open battle for
+
+0:52:23.4 --> 0:52:24.6
+dystopia versus
+
+0:52:25.7 --> 0:52:26.1
+sovereignty.
+
+0:52:27.6 --> 0:52:28.0
+Right?
+
+0:52:28.0 --> 0:52:32.4
+well I definitely want to go for the second one yeah obviously that's why
+
+0:52:32.4 --> 0:52:38.0
+we're all here right do you do you are you worried about like a traditional
+
+0:52:38.0 --> 0:52:42.5
+state control like having too much of a head start yeah it's actually happening
+
+0:52:42.5 --> 0:52:47.7
+I mean you see we're in Europe and we see this tracking also from the
+
+0:52:47.7 --> 0:52:53.5
+governments already they want to know like everything that you do one
+
+0:52:53.5 --> 0:52:58.1
+interesting thing today yesterday when we were flying from Prague to New York
+
+0:52:58.1 --> 0:53:04.5
+we were flying Delta and at the check-in desk in Prague on the airport we would
+
+0:53:04.5 --> 0:53:11.0
+scan our passports it would know the name of our hotel yeah so where does
+
+0:53:11.0 --> 0:53:16.1
+the booking.com submit the data so they probably have in their terms and
+
+0:53:16.1 --> 0:53:22.2
+conditions like oh yeah yeah it's it's not saying they did
+
+0:53:22.2 --> 0:53:30.4
+something against conditions it was just surprising like yes okay and then we had
+
+0:53:30.4 --> 0:53:36.3
+to ask like 30 questions by some guys from Delta because we are going to
+
+0:53:36.3 --> 0:53:44.3
+enter US and similar questions by the gate and we were like okay I try to
+
+0:53:44.3 --> 0:53:47.5
+troll the guys a bit are you guys at a fintech concert or a conference right
+
+0:53:47.5 --> 0:53:54.0
+uh there are a lot of fintech uh conference no no but when you're talking to when i travel
+
+0:53:54.0 --> 0:53:59.5
+no i told him a bitcoin conference typically i always say fintech oh he was like uh trying to
+
+0:53:59.5 --> 0:54:06.5
+really unveil the thing in layers it was like it was like the onion method right so he would be like
+
+0:54:06.5 --> 0:54:10.6
+why are you coming to the states i was like well i'm coming to a conference which conference is
+
+0:54:10.6 --> 0:54:15.3
+well it's an it conference what kind of it conference i was like well it's called mcc and
+
+0:54:15.3 --> 0:54:18.8
+it's a bitcoin conference okay so you're into bitcoin i was like yes i'm into bitcoin
+
+0:54:18.8 --> 0:54:25.3
+and then he would try to find out if i'm like consistent and he'll be like so how is the bitcoin
+
+0:54:25.3 --> 0:54:30.4
+doing now i was like you mean the exchange rate it's like well yeah i was like well it's like
+
+0:54:30.4 --> 0:54:36.4
+six thousand and he'll be like so it's been going out no i was like well yeah but it was like 20k
+
+0:54:36.4 --> 0:54:41.2
+last year so you know like he was really trying to find uh if anything i'm saying is consistent
+
+0:54:41.2 --> 0:54:46.1
+but what was like funny for me internally is that we got really discussing about about the bitcoin
+
+0:54:46.1 --> 0:54:54.0
+stuff uh and a security in front yeah i have a story when i was crossing the border from canada
+
+0:54:54.0 --> 0:55:02.1
+to us to visit some mining corporation and i have met a policeman or some guard and he was really
+
+0:55:02.6 --> 0:55:10.7
+pissed about bitcoin because he thought he missed the opportunity i thought you were going to say
+
+0:55:10.7 --> 0:55:14.7
+Yeah, so he asked me so many questions, and I tried to make the case for Bitcoin
+
+0:55:14.7 --> 0:55:20.1
+and try to pour some positivity on him
+
+0:55:20.1 --> 0:55:22.3
+so that he can let me in.
+
+0:55:23.0 --> 0:55:25.6
+It was a great conversation,
+
+0:55:25.6 --> 0:55:28.8
+but I didn't expect to have it at the borders.
+
+0:55:29.1 --> 0:55:32.1
+Well, it's crazy at the borders and the airports.
+
+0:55:32.3 --> 0:55:33.0
+I've said this before,
+
+0:55:33.5 --> 0:55:35.1
+airports are like the testing grounds
+
+0:55:35.1 --> 0:55:39.0
+for dystopian Orwellian features.
+
+0:55:39.0 --> 0:55:42.8
+here in the states since 9 11 has gotten particularly bad like around like going through
+
+0:55:42.8 --> 0:55:49.3
+security and sniffing dogs all over the place you have to go through that scanner now and it came
+
+0:55:49.3 --> 0:55:54.0
+out a couple weeks ago that some woman was flying jet blue and she had a boarding pass on her and
+
+0:55:54.0 --> 0:55:58.1
+she thought she was gonna have to hand that in and she didn't they'd like literally use facial
+
+0:55:58.1 --> 0:56:02.8
+recognition to check her into her flight without her without her permission and so like that is
+
+0:56:02.8 --> 0:56:09.0
+like another step forward in in the airport sort of orwellian dystopia is like stepping in it's
+
+0:56:09.0 --> 0:56:13.8
+like uh people for some reason while going through airports just have no problem giving up their
+
+0:56:13.8 --> 0:56:19.1
+their privacy and their their their freedom like oh yeah we'll just listen to you it's difficult
+
+0:56:19.1 --> 0:56:26.1
+to get to another continent in 10 hours and not crossing any airport yeah so did you guys fly in
+
+0:56:26.1 --> 0:56:32.7
+jfk yeah yeah how was that how it was customs there particularly bad it was it's the great
+
+0:56:32.7 --> 0:56:37.5
+experience i hate it so much coming back in like i came in from riga last year and it was
+
+0:56:38.3 --> 0:56:43.8
+after like a 12-hour flight 16-hour travel day it was the most miserable experience of my life
+
+0:56:43.8 --> 0:56:48.3
+you have to wait like 45 minutes in a line with a bunch of pissed off people and the shape of the
+
+0:56:48.3 --> 0:56:55.2
+line is i i didn't see anything like that i'm going to say sorry for the uh the people who
+
+0:56:55.2 --> 0:57:00.0
+work at the airport they're never nice they're always rude uh i'm sure they yell to you or to
+
+0:57:00.0 --> 0:57:07.7
+move along and stuff like that yeah too much people um we're almost an hour in here how
+
+0:57:07.7 --> 0:57:12.6
+much time do you guys have you guys in a rush to get anywhere no we're okay okay um
+
+0:57:14.0 --> 0:57:20.9
+so let's what's it like being uh having mind over a million bitcoin as a pool what's that
+
+0:57:20.9 --> 0:57:24.8
+do you guys feel responsibility like being the arbiter of of digging up
+
+0:57:24.8 --> 0:57:29.7
+rewards and stuff like that we never thought about the feeling because I mean
+
+0:57:29.7 --> 0:57:37.6
+that's being divided to the miners and I don't know I know the biggest nice
+
+0:57:37.6 --> 0:57:44.6
+marketing number obviously but we tend to not keep the coins longer than it's
+
+0:57:44.6 --> 0:57:50.0
+necessary and we want to send them to the miners as fast as possible because
+
+0:57:50.0 --> 0:57:57.3
+of security reasons obviously so yeah we're not a bank so we're not really uh holding yeah yeah
+
+0:57:57.3 --> 0:58:03.9
+well it's crazy like the first the number one miner or pool to mine the most bitcoin btc guild
+
+0:58:03.9 --> 0:58:11.9
+they're not even around anymore are they yeah i think they they got uh to get bankrupt they
+
+0:58:11.9 --> 0:58:13.9
+They weren't bankrupt, but I think bankrupts?
+
+0:58:13.9 --> 0:58:15.7
+Yeah, I think mine...
+
+0:58:15.7 --> 0:58:17.8
+I'm not sure it's long years ago.
+
+0:58:17.8 --> 0:58:19.3
+They won 1.5 million.
+
+0:58:19.5 --> 0:58:23.3
+Yeah, it was at the beginning and it was the largest school at the time, I think.
+
+0:58:23.5 --> 0:58:31.2
+I hope I remember correctly, but I think they used some kind of different payload scheme
+
+0:58:31.7 --> 0:58:37.2
+and they had a buck and they just paid too much or something like that.
+
+0:58:37.2 --> 0:58:43.1
+I hope I'm not mistaken, but I think it was roughly this.
+
+0:58:43.3 --> 0:58:44.4
+It's just crazy.
+
+0:58:44.8 --> 0:58:49.1
+Yeah, it's crazy to see the churn in the mining pool industry in particular.
+
+0:58:49.3 --> 0:58:50.9
+So how do you guys survive that churn?
+
+0:58:51.4 --> 0:58:54.3
+You're saying to stay focused and build, but what else?
+
+0:58:55.2 --> 0:59:00.5
+Are you constantly looking over your shoulder at competitors, mining pools entering the market?
+
+0:59:01.1 --> 0:59:04.2
+We don't look at the competition too much.
+
+0:59:04.2 --> 0:59:13.6
+uh it's difficult to uh make something really special uh and not and focusing on your stuff is
+
+0:59:13.6 --> 0:59:21.6
+better in general i think and the computers are arriving and then they stop into mind we don't
+
+0:59:21.6 --> 0:59:28.9
+know why it's pretty funny right yeah that's one thing that's actually the principle i have here
+
+0:59:28.9 --> 0:59:35.6
+like the podcast and the newsletter i raise uh i watched dr dre jimmy iovine documentary series
+
+0:59:35.6 --> 0:59:41.1
+on hbo from like last year there's one a part where jimmy iovine in particular says like when
+
+0:59:41.1 --> 0:59:44.8
+you're working on something just you gotta have like blinders on like a racing horse just like
+
+0:59:44.8 --> 0:59:49.1
+don't look to your side just keep focus and it seems like you guys are a perfect embodiment of
+
+0:59:49.1 --> 0:59:56.3
+keeping focus on your core competencies and basically building better uh better software
+
+0:59:56.3 --> 0:59:58.6
+for bitcoiners to run which
+
+0:59:58.6 --> 1:00:03.3
+which is uh which is awesome yeah at the end it's a service so the service needs to be stable
+
+1:00:03.3 --> 1:00:11.5
+people expect it runs all the time and so from this perspective it's wrong it's very similar
+
+1:00:11.5 --> 1:00:17.8
+to running a banking software it has to be on 24 7 even though like banks or internet banking
+
+1:00:17.8 --> 1:00:24.0
+are sometimes down this can be what's that like you guys up at all do you guys have like we have
+
+1:00:24.0 --> 1:00:31.1
+duties spread across the team and it just means like most of us are pretty
+
+1:00:31.1 --> 1:00:38.0
+much like 24 7 online just in case something happens yeah when I can take
+
+1:00:38.0 --> 1:00:45.2
+my cell phone and put it outside of my reach it's completely a lion feeling
+
+1:00:45.2 --> 1:00:50.0
+yeah I'm not used to not have my cell phone all the time by myself for last
+
+1:00:50.0 --> 1:00:55.0
+six years. So it's a really strange feeling to not have myself in by myself.
+
+1:00:55.2 --> 1:01:00.8
+Because all the time something can happen and we have pretty strict like rules
+
+1:01:00.8 --> 1:01:06.6
+who can access the production servers. Really strict because there's a lot of
+
+1:01:06.6 --> 1:01:12.7
+money flowing and you cannot reverse between transaction as we all know. So
+
+1:01:12.7 --> 1:01:20.7
+So there is only a couple of people who can like connect to the core pool infrastructure.
+
+1:01:21.1 --> 1:01:26.6
+So we need to be always ready to do what's necessary to run the operation.
+
+1:01:27.2 --> 1:01:29.6
+Do you guys ever get to go on vacation or not?
+
+1:01:31.4 --> 1:01:35.0
+Yeah, but it doesn't mean you don't have your cell phone on vacation.
+
+1:01:35.4 --> 1:01:36.9
+Depends how you define the vacation.
+
+1:01:36.9 --> 1:01:41.5
+if it's a place with 3G, 4G service
+
+1:01:41.5 --> 1:01:45.1
+or you can be online within minutes
+
+1:01:45.1 --> 1:01:46.4
+then you can go anywhere
+
+1:01:46.4 --> 1:01:50.4
+so I personally like sailing
+
+1:01:50.4 --> 1:01:54.4
+so for me I cannot go sailing too much off the coast
+
+1:01:54.4 --> 1:01:56.3
+but within 20 miles
+
+1:01:56.3 --> 1:01:59.3
+how many hours you have
+
+1:01:59.3 --> 1:02:02.0
+for reaching good internet connection
+
+1:02:02.0 --> 1:02:03.0
+and we
+
+1:02:03.0 --> 1:02:04.6
+the most
+
+1:02:04.6 --> 1:02:05.0
+critical
+
+1:02:05.0 --> 1:02:05.9
+points
+
+1:02:05.9 --> 1:02:06.5
+are when
+
+1:02:06.5 --> 1:02:07.0
+we fly
+
+1:02:07.0 --> 1:02:07.5
+together
+
+1:02:07.5 --> 1:02:08.9
+because
+
+1:02:08.9 --> 1:02:09.4
+we
+
+1:02:10.2 --> 1:02:10.7
+blew up
+
+1:02:10.7 --> 1:02:11.1
+everything
+
+1:02:12.3 --> 1:02:13.0
+so
+
+1:02:13.0 --> 1:02:13.9
+we always
+
+1:02:13.9 --> 1:02:14.3
+buy
+
+1:02:14.3 --> 1:02:15.0
+Wi-Fi
+
+1:02:15.0 --> 1:02:16.0
+you guys have
+
+1:02:16.0 --> 1:02:16.5
+separate flights
+
+1:02:16.5 --> 1:02:16.8
+on the way
+
+1:02:16.8 --> 1:02:17.0
+home
+
+1:02:17.0 --> 1:02:17.4
+yeah
+
+1:02:17.4 --> 1:02:17.7
+sometimes
+
+1:02:17.7 --> 1:02:18.3
+we do
+
+1:02:19.6 --> 1:02:20.2
+nah
+
+1:02:20.2 --> 1:02:20.8
+I can't
+
+1:02:20.8 --> 1:02:21.1
+imagine
+
+1:02:21.1 --> 1:02:21.6
+the stress
+
+1:02:21.6 --> 1:02:21.9
+of having
+
+1:02:21.9 --> 1:02:22.8
+to be
+
+1:02:23.6 --> 1:02:24.5
+up and
+
+1:02:24.5 --> 1:02:25.1
+available
+
+1:02:25.1 --> 1:02:25.8
+24-7
+
+1:02:25.8 --> 1:02:26.4
+you get
+
+1:02:26.4 --> 1:02:26.7
+easier
+
+1:02:26.7 --> 1:02:28.0
+and then
+
+1:02:28.0 --> 1:02:28.7
+not being
+
+1:02:28.7 --> 1:02:29.2
+available
+
+1:02:29.2 --> 1:02:29.8
+is
+
+1:02:29.8 --> 1:02:31.1
+the strange
+
+1:02:31.1 --> 1:02:31.6
+part
+
+1:02:31.6 --> 1:02:38.1
+I think this is a stressful part if you know that you're not available that's
+
+1:02:38.1 --> 1:02:42.0
+the problem because that's where I could have helped something maybe yeah
+
+1:02:43.6 --> 1:02:47.3
+interesting I love what you guys have built let's talk about a better hash
+
+1:02:47.3 --> 1:02:53.5
+better hash is something that I've been championing I've been championing better
+
+1:02:53.5 --> 1:02:57.5
+hash not championing but trying to make more people aware of it because Matt
+
+1:02:57.5 --> 1:03:01.2
+Corallo has been on this podcast before he's explained that he seems to think
+
+1:03:01.2 --> 1:03:06.7
+that better hash uh would help decentralize bitcoin more you freak so i've listened to
+
+1:03:06.7 --> 1:03:11.5
+this podcast center and have heard me describe better hash i've probably understand it already
+
+1:03:11.5 --> 1:03:19.1
+but i'll do it again better hash simply takes uh what you guys do now in stratum is construct
+
+1:03:19.1 --> 1:03:24.3
+the block template and divvy out the reward better hash would allow individual miners within the pool
+
+1:03:24.3 --> 1:03:30.8
+to uh construct your own block templates and you guys would simply divvy out the reward you seem
+
+1:03:30.8 --> 1:03:37.6
+to think that uh it's not as as great as advertised and there may be a middle ground
+
+1:03:37.6 --> 1:03:43.9
+to be reached so let's jump into that um yeah well one thing to say is that we're in close contact
+
+1:03:43.9 --> 1:03:52.3
+with matt corello um and we've been discussing all the details about better hashing what could
+
+1:03:52.3 --> 1:03:59.4
+be done differently so that this could be like the next industry standard like for us the current
+
+1:03:59.4 --> 1:04:06.3
+proposal doesn't fulfill some criteria specifically on latency some performance
+
+1:04:06.3 --> 1:04:11.6
+that you would expect for such a big protocol change at the same time the
+
+1:04:11.6 --> 1:04:20.6
+ideas of ensuring security and allowing this work selection process on the minor
+
+1:04:20.6 --> 1:04:27.0
+side possible that's obviously a very good idea and that's something that we
+
+1:04:27.0 --> 1:04:33.5
+like to integrate as well so the current status is that we have some kind of proposal that's already
+
+1:04:33.5 --> 1:04:39.0
+like formally written and we're really working together with matt to come up with the best
+
+1:04:39.0 --> 1:04:46.5
+solution for for the industry that would be like a quality changer you could i mean it's simply just
+
+1:04:46.5 --> 1:04:52.4
+too many devices and you cannot just roll out some prototype it has to be really well thought so i
+
+1:04:52.4 --> 1:04:58.6
+think it's very useful to take the time for the development and like really make the right
+
+1:04:58.6 --> 1:05:05.3
+decisions and it's still we still have a time ahead of us where this would be like you know
+
+1:05:05.3 --> 1:05:10.9
+openly discussed and we'll see what comes out of it yeah because you guys have a lot of sub cost
+
+1:05:10.9 --> 1:05:17.7
+and to the uh to the software that you're building now what what would that mean to like try to take
+
+1:05:17.7 --> 1:05:22.7
+on an endeavor like implementing a better hash or something similar to it like what would you guys
+
+1:05:22.7 --> 1:05:28.4
+drop everything to work on that or yeah we would love to do that yeah but uh from the experience
+
+1:05:28.4 --> 1:05:34.2
+with strutton for the last years uh there is a lot of different use cases you need to cover
+
+1:05:34.9 --> 1:05:40.9
+uh so it needs to be right it's super difficult to change it in the future and there were some
+
+1:05:40.9 --> 1:05:48.6
+tweaks of the version one of Stratton and it makes a large confusion so every
+
+1:05:48.6 --> 1:05:54.3
+firmware can have slightly different dialects of the protocol so it takes time.
+
+1:05:55.1 --> 1:06:01.4
+BetterHash in general is a great idea in principle because it brings a new
+
+1:06:01.4 --> 1:06:07.0
+possibility to miners to allow better distribution of work selection let's say
+
+1:06:07.0 --> 1:06:11.5
+or choosing which transaction should be put into block so this idea is great
+
+1:06:11.5 --> 1:06:18.6
+but there is a lot of technical stuff which needs to be done perfectly or we
+
+1:06:18.6 --> 1:06:25.2
+think it can be done better than in better hash and one particular problem
+
+1:06:25.2 --> 1:06:32.6
+we had with the proposal was it created too much risk on the poolside in the
+
+1:06:32.6 --> 1:06:41.2
+sense that if the miners with their firmware or software are misbehaving either probably because
+
+1:06:41.2 --> 1:06:50.4
+of the bug we would not be able to double check it so we would blindly need to just accept the
+
+1:06:50.4 --> 1:06:58.3
+data from the miners through the protocol and we try to find a way how to make it no-brainer for
+
+1:06:58.3 --> 1:07:06.2
+pools to like bring the new protocol in life so there needs to be zero risk for them it needs to
+
+1:07:06.2 --> 1:07:16.6
+be more efficient more secure and then there needs to be some good outcomes even for pools to
+
+1:07:17.4 --> 1:07:24.4
+to implement because it's obviously work yes so they're like obvious like pain points within
+
+1:07:24.4 --> 1:07:28.2
+better hash that you think you could tweak and make better or you think it's
+
+1:07:28.2 --> 1:07:34.6
+yeah we already had a proposal before we we understand there is better hash uh
+
+1:07:34.6 --> 1:07:39.5
+but we didn't incorporate the board selection before so we tried to merge
+
+1:07:39.5 --> 1:07:43.4
+duty principles or point of use to one protocol
+
+1:07:43.4 --> 1:07:46.6
+and i think we are pretty close to nailing it
+
+1:07:47.1 --> 1:07:49.9
+but there are some still some discussions with matt because
+
+1:07:49.9 --> 1:07:57.4
+Because obviously he would like to be as good as possible for everybody, so that there's
+
+1:07:57.4 --> 1:08:04.0
+a high chance that it's going to be supported by as many people in the world as possible.
+
+1:08:04.1 --> 1:08:10.7
+Because it's the only thing how it can substitute the protocol, the first protocol.
+
+1:08:10.7 --> 1:08:17.4
+Yeah he seems to think that Bitcoin's potential decentralization would be
+
+1:08:17.4 --> 1:08:24.1
+severely reduced if a protocol like this isn't implemented. Are you under the same
+
+1:08:24.1 --> 1:08:31.4
+volition? I don't think so. It's a great thing you have so that you as a
+
+1:08:31.4 --> 1:08:36.8
+miner has the chance to use the feature. Still I think most of the miners would
+
+1:08:36.8 --> 1:08:46.2
+be profit driven so they would like to mine as valuable block as possible by
+
+1:08:46.2 --> 1:08:53.4
+the fee amount so all the pools or majority of pools choose the blocks by
+
+1:08:53.4 --> 1:09:03.1
+the amount mm-hmm once you start to make different block you need to make the
+
+1:09:03.1 --> 1:09:04.0
+block less valuable.
+
+1:09:04.3 --> 1:09:09.4
+So you can have individual miners running a better HUSH protocol sort of bringing down
+
+1:09:09.4 --> 1:09:11.7
+the potential fees for everybody else in the pools.
+
+1:09:12.6 --> 1:09:13.7
+It's one of the problems.
+
+1:09:13.9 --> 1:09:20.3
+You need to calculate this properly on the pool side so that if somebody wants to mine
+
+1:09:21.9 --> 1:09:27.8
+300k blocks and not one megabyte blocks, he can, but obviously there are not going to
+
+1:09:27.8 --> 1:09:31.1
+be as many transactions in the block as a normal block.
+
+1:09:31.1 --> 1:09:36.6
+so the miner needs to be paid less because other miners who would like to
+
+1:09:36.6 --> 1:09:43.9
+mine normal blocks needs to get the reward they expect so there is a lot of
+
+1:09:43.9 --> 1:09:49.6
+maps involved so I don't think it's gonna be ever like really must-use
+
+1:09:50.2 --> 1:09:55.7
+feature but it's great to have it so if somebody wants to have the control it has
+
+1:09:55.7 --> 1:09:59.5
+the possibility sort of like a security measure that you don't want to use but
+
+1:09:59.5 --> 1:10:04.3
+you can you have an option to use it and that sort of prevents the attackers yes
+
+1:10:04.3 --> 1:10:09.9
+and nice somebody decides for the censorship if the current mining
+
+1:10:09.9 --> 1:10:16.6
+protocol was like really massively used by the pools for censorship if the
+
+1:10:16.6 --> 1:10:22.3
+mining pools would collude then this would allow the miners to toggle it on
+
+1:10:22.3 --> 1:10:26.5
+right yes that makes us always the pool of deciding right the instructor the
+
+1:10:26.5 --> 1:10:31.2
+the the transactions that's something we talk about too the bitcoin core trying to make that
+
+1:10:31.2 --> 1:10:35.7
+more modular and you can even make this this pool software more modular as well it seems
+
+1:10:35.7 --> 1:10:43.8
+right um that seems like it seems like a great metal ground in my opinion um and that's uh
+
+1:10:45.6 --> 1:10:49.5
+not yet you don't want into that this is the first time i've like thinking through this
+
+1:10:49.5 --> 1:10:54.0
+the uh individual miners with the fees not getting the most fees out of it um
+
+1:10:54.0 --> 1:10:59.8
+The corner case is what if I as a miner decide to mine empty blocks like yeah I
+
+1:10:59.8 --> 1:11:04.0
+have some special preference I just want all blocks to be all blocks that I
+
+1:11:04.0 --> 1:11:09.8
+make to be empty so that means like that's zero fees for for the other miners
+
+1:11:09.8 --> 1:11:13.5
+that also have the share on this block yeah they're expending energy right right
+
+1:11:13.5 --> 1:11:20.2
+so this has to be properly calculated so that it's transparent and then fair for
+
+1:11:20.2 --> 1:11:25.3
+everybody yeah that's the I would say this is the difficult part the technical
+
+1:11:25.3 --> 1:11:30.3
+part about the negotiation how to do it properly it's that's the easier one yeah
+
+1:11:30.3 --> 1:11:33.2
+it's actually making it happen because like we were talking about earlier like
+
+1:11:33.2 --> 1:11:36.0
+you have some miners who can't even run their own full nodes and it would be
+
+1:11:36.0 --> 1:11:41.7
+hard for them this was the reason why we we really want to be able to double
+
+1:11:41.7 --> 1:11:49.0
+check the work because firmware or software in general a lot of bugs in it
+
+1:11:49.0 --> 1:11:59.5
+And we can fix the bugs really efficiently and we are responsible if our service doesn't work as it should be working.
+
+1:12:00.1 --> 1:12:03.6
+So we have the greatest incentive to do it right.
+
+1:12:05.3 --> 1:12:18.4
+But we cannot say everybody else is going to do a good job and other miners would pay for mistakes of different miners if we cannot prevent the error.
+
+1:12:18.4 --> 1:12:24.5
+so there are these kind of problems we need to solve in the protocol and it's
+
+1:12:24.5 --> 1:12:30.6
+a lot of other small nuances which just need to be right and I think it's it's
+
+1:12:30.6 --> 1:12:38.4
+pretty close to be finished these small externalities that rear their heads
+
+1:12:38.4 --> 1:12:44.1
+out of nowhere it seems it's crazy yeah it goes back to incentives as well you
+
+1:12:44.1 --> 1:12:48.2
+guys have brand recognition that's almost 10 years old at this point so you
+
+1:12:48.2 --> 1:12:52.9
+you have a very high incentive to protect that and provide the highest quality service that you can
+
+1:12:53.4 --> 1:13:03.4
+anybody wants to do shitty work yeah and we need to deal with the firmware or the protocol every
+
+1:13:03.4 --> 1:13:08.4
+single day that was actually a good pun nobody wants to do shitty work uh you know when individual
+
+1:13:08.4 --> 1:13:15.2
+miners doing shitty work in your pool basically anything anything that you do should be in line
+
+1:13:15.2 --> 1:13:21.9
+with solving some problem that you have right I mean when Linus made Linux
+
+1:13:21.9 --> 1:13:27.8
+kernel he had a problem that he didn't have free open source UNIX distribution
+
+1:13:27.8 --> 1:13:33.3
+or unique system and this is very similar to like we were facing with
+
+1:13:33.3 --> 1:13:37.7
+various firmware issues so we came up with the idea okay we know how to make
+
+1:13:37.7 --> 1:13:42.4
+the mining protocol we can have the firmware the firmware is open source and
+
+1:13:42.4 --> 1:13:48.7
+become sort of like industry standard for this era, it would be very easy to roll out
+
+1:13:48.7 --> 1:13:54.3
+for the community any changes in the protocol, because it could be tested every single source
+
+1:13:54.3 --> 1:13:55.9
+audited by the community.
+
+1:13:56.2 --> 1:13:59.5
+So that's the idea behind all this that we're doing.
+
+1:13:59.8 --> 1:14:05.2
+We try to come up with some compact solution to all these topics.
+
+1:14:06.2 --> 1:14:10.1
+Sort of like Bitcoin Core is audited in open source, but nobody really cares about the
+
+1:14:10.1 --> 1:14:15.4
+mining firmwares which are actually it's an issue like what if there's a what if there's
+
+1:14:15.4 --> 1:14:21.9
+some dead man's switch in the in the firmwares out there that can shut down and I don't know
+
+1:14:21.9 --> 1:14:29.6
+yeah right but there could be others I don't know so it should be our responsibility to try to
+
+1:14:29.6 --> 1:14:38.0
+educate people think about their miner and if it's not their firmware it's not their miner right
+
+1:14:38.0 --> 1:14:42.7
+Yeah, it's a very good point. Make the review process as thorough as it is at the core level.
+
+1:14:42.9 --> 1:14:44.8
+But you have to have something to review, right?
+
+1:14:47.3 --> 1:14:51.9
+How's brains been received by the market overall? How's the reception been in your opinion?
+
+1:14:52.0 --> 1:14:58.7
+I think the community likes it. They like the idea of really having something as a reference and standard implementation
+
+1:14:59.5 --> 1:15:01.7
+and something that's being taken care of.
+
+1:15:02.1 --> 1:15:07.1
+So, yeah, I mean, it's a new project, so we'll see what happens in the future.
+
+1:15:07.3 --> 1:15:15.3
+But we really try to maintain it and on the long run we want to add more, obviously, more mining devices.
+
+1:15:16.3 --> 1:15:21.3
+And one of the features we would definitely bring to the firmware is the protocol implementation.
+
+1:15:21.9 --> 1:15:22.0
+Right.
+
+1:15:22.5 --> 1:15:30.8
+It's a great thing that we can implement it on both sides, either on pool or in the firmware as well,
+
+1:15:30.8 --> 1:15:32.7
+so that we can show it works
+
+1:15:34.1 --> 1:15:34.7
+and
+
+1:15:34.7 --> 1:15:36.5
+yeah it could help with
+
+1:15:36.5 --> 1:15:37.8
+the adoption a bit
+
+1:15:38.8 --> 1:15:39.3
+yeah
+
+1:15:39.3 --> 1:15:42.3
+so it seems like
+
+1:15:42.9 --> 1:15:44.8
+things are progressing pretty well for you guys
+
+1:15:44.8 --> 1:15:46.7
+what do we
+
+1:15:46.7 --> 1:15:47.8
+see going forward
+
+1:15:49.5 --> 1:15:50.9
+like you said the progression of minors
+
+1:15:50.9 --> 1:15:53.1
+we've gone from CPU to GPU to FPGA
+
+1:15:55.3 --> 1:15:56.9
+we're not ASICs
+
+1:15:57.5 --> 1:15:59.0
+is there anything above ASICs
+
+1:15:59.0 --> 1:15:59.5
+do you think eventually?
+
+1:15:59.5 --> 1:16:09.5
+No, just smaller A6. So I think the current challenge is the EUV technology, the extra ultraviolet technology.
+
+1:16:09.5 --> 1:16:09.9
+What's this?
+
+1:16:10.4 --> 1:16:28.2
+You know how the chips are being manufacturers, right? You have a mask and you have your wafers and you use some ultra short length light, but it is not light at these levels that you use for enlightening the mask, right?
+
+1:16:28.2 --> 1:16:31.3
+and that creates the footprint of the chip.
+
+1:16:31.4 --> 1:16:33.0
+Are they phantons at that point or something?
+
+1:16:33.3 --> 1:16:35.9
+Yeah, maybe. Well, they are phantons.
+
+1:16:37.2 --> 1:16:39.1
+And the problem of the current technology,
+
+1:16:39.3 --> 1:16:42.0
+once you start making the chip smaller and smaller and smaller,
+
+1:16:42.8 --> 1:16:46.8
+the wavelength really starts mattering.
+
+1:16:47.1 --> 1:16:49.9
+And this is the basic problem with the 7 nanometers,
+
+1:16:50.1 --> 1:16:54.9
+with the current sources of the, I don't want to call it light,
+
+1:16:54.9 --> 1:17:04.0
+but the thing that makes it very difficult to create the chips and with
+
+1:17:04.0 --> 1:17:09.0
+the EUV the length of the light is very small I think it's like 17 nanometers
+
+1:17:09.0 --> 1:17:13.8
+which is already comparable with what you're trying to create as a structural
+
+1:17:13.8 --> 1:17:20.5
+sizes on on the chips but the problem is that this technology is not mature yet
+
+1:17:20.5 --> 1:17:27.0
+so the old seven nanometers we're not using these 17 nanometers light but it
+
+1:17:27.0 --> 1:17:31.5
+was using something like hundred I don't know 70 whatever which is like two
+
+1:17:31.5 --> 1:17:35.8
+orders bigger than what you're trying to create on the chip and that makes it
+
+1:17:35.8 --> 1:17:41.0
+bad yield big variances in the production quality and so on so this
+
+1:17:41.0 --> 1:17:46.4
+this would be like the next step in the ASICs when this EUV matures and it's
+
+1:17:46.4 --> 1:17:51.3
+like widely used and becomes cheaper uh and then obviously somebody started talking about five
+
+1:17:51.3 --> 1:17:57.6
+nanometers and even like three but i mean this is crazy you're just on an atom level so we should
+
+1:17:57.6 --> 1:18:03.3
+be following the ev progression once that gets cheaper and more fleshed out yeah and then maybe
+
+1:18:03.3 --> 1:18:11.4
+3d structures on the chips which already do exist but uh sort of like 3d super costly yeah and there
+
+1:18:15.6 --> 1:18:22.5
+quantum computers are not going to break Bitcoin mining.
+
+1:18:22.7 --> 1:18:28.1
+That's interesting because a lot of people think lately that quantum
+
+1:18:28.1 --> 1:18:33.8
+computers can do crazy stuff and they can or yeah but they're completely
+
+1:18:33.8 --> 1:18:38.7
+useless for Bitcoin mining. I had an access to a quantum computer a few
+
+1:18:38.7 --> 1:18:45.9
+years ago through some university doesn't matter what was that like ah it
+
+1:18:45.9 --> 1:18:50.1
+was really interesting I didn't know if it can be used for Bitcoin mining so we
+
+1:18:50.1 --> 1:18:55.1
+really tried and it was immediately obvious that it's not gonna happen so we
+
+1:18:55.1 --> 1:19:00.5
+are going to go with and with the ASIC direction and it's it's a great thing
+
+1:19:00.5 --> 1:19:08.0
+once everybody is on the physical limits it can help you with the commoditization
+
+1:19:08.7 --> 1:19:12.7
+yeah so what what is what does the bitcoin mining landscape look like when we get to that point
+
+1:19:12.7 --> 1:19:21.1
+what in your opinion i think it's gonna be pretty similar and it's a good thing i i don't think it
+
+1:19:21.1 --> 1:19:28.2
+there needs to be some some drama and it's good mining it's a core thing what needs to
+
+1:19:29.0 --> 1:19:37.3
+be done properly for the network to function but no big news is necessary i think yeah
+
+1:19:38.0 --> 1:19:43.1
+like for the bitcoin itself obviously there is a lot of interesting samples you can do in the
+
+1:19:43.1 --> 1:19:51.8
+bit bitcoin mining sub-industry uh but for normal users i would not guess any big uh news if there
+
+1:19:51.8 --> 1:19:57.2
+is uh enough manufacturers of similar chips you think it would make it more accessible more
+
+1:19:57.2 --> 1:20:03.4
+decentralized at the end of the day because anybody yeah sure uh once there is enough
+
+1:20:03.4 --> 1:20:09.9
+manufacturers producing similar chips it's easier to compete and yeah well
+
+1:20:09.9 --> 1:20:16.9
+once it's boring it's great well one thing that's limiting is the
+
+1:20:16.9 --> 1:20:21.6
+resources or the natural resources that you have you can produce only a limited
+
+1:20:21.6 --> 1:20:27.5
+amount of silicon right and you have different parties interested in this
+
+1:20:27.5 --> 1:20:31.5
+silicon that's being used for the wafers in order to produce chips we have
+
+1:20:31.5 --> 1:20:35.7
+cell phones we have laptops computers everything and the amount of these
+
+1:20:35.7 --> 1:20:41.7
+gadgets is growing right and within this industry you still have to fit in with
+
+1:20:41.7 --> 1:20:49.3
+with the mining part so the limiting factor would be all these resources and
+
+1:20:50.1 --> 1:20:56.6
+one day I saw the foundry comes in yeah when yeah once we have a bit confoundry
+
+1:20:56.6 --> 1:21:01.6
+maybe but still it's gonna be it's gonna be a shared resource so you would have
+
+1:21:01.6 --> 1:21:10.7
+the same like issues right but I mean once once I saw a chart of chip
+
+1:21:10.7 --> 1:21:16.1
+technology versus the amount of companies that are able to manufacture on
+
+1:21:16.1 --> 1:21:19.5
+this technology and it's like exponentially going down like initially
+
+1:21:19.5 --> 1:21:23.2
+there were like hundred companies that were able to produce chips but they
+
+1:21:23.2 --> 1:21:25.7
+were like at hundred nanometers or whatever I mean I don't know the exact
+
+1:21:25.7 --> 1:21:34.9
+scales but it eventually goes down to like three or four uh foundries uh globally that can work
+
+1:21:34.9 --> 1:21:41.2
+with the cutting edge technology including intel so i mean if even if you have like different chip
+
+1:21:41.2 --> 1:21:46.1
+manufacturers they still have to go to the foundry that has that has to source the wafers
+
+1:21:46.1 --> 1:21:51.4
+and that produces the chips so and if everybody's interested in the cutting edge technology and
+
+1:21:51.4 --> 1:21:54.4
+And obviously, mining is interested in that because of the efficiency.
+
+1:21:55.5 --> 1:21:57.5
+Then we have to raise for the resources.
+
+1:21:57.8 --> 1:22:00.7
+Yeah, you're going to drive rent prices up on those foundries, of course.
+
+1:22:02.0 --> 1:22:02.2
+Yeah.
+
+1:22:02.2 --> 1:22:02.9
+No, it's fascinating.
+
+1:22:03.2 --> 1:22:07.2
+You're not only competing with other miners, you're competing with other people building
+
+1:22:07.2 --> 1:22:08.6
+hardware at the end of the day.
+
+1:22:09.3 --> 1:22:11.4
+And then it comes to the physical components as well.
+
+1:22:11.5 --> 1:22:12.3
+I'm talking about that as well.
+
+1:22:12.5 --> 1:22:19.3
+Yeah, these are big names, like Bitcoin mining already is the same process and foundries
+
+1:22:19.3 --> 1:22:26.0
+as AMD or NVIDIA or companies like that it's it's crazy in sense because you're
+
+1:22:26.0 --> 1:22:32.9
+still really small industry or it's it's interesting it proves that there's
+
+1:22:32.9 --> 1:22:39.1
+something worthwhile there though right yeah I mean the incentives are aligned
+
+1:22:39.1 --> 1:22:48.9
+um some people say it's it's a problem of wasting energy but when you look at
+
+1:22:48.9 --> 1:22:55.8
+what's going on with the exchange rate versus the amount of hashing power connected to the network
+
+1:22:56.8 --> 1:23:03.4
+it directly reflects the exchange rate and miners already do search for places on the
+
+1:23:03.4 --> 1:23:09.9
+earth with the cheapest energy so the economical model of the whole ecosystem is not that simple
+
+1:23:09.9 --> 1:23:15.6
+no i mean this is something i've been pontificating about on this podcast i think
+
+1:23:15.6 --> 1:23:20.6
+we should be incentivizing bitcoin mining as much as possible to become as energy efficient as
+
+1:23:20.6 --> 1:23:26.4
+possible um like steve barber what he's doing up in alberta uh basically going to natural gas fields
+
+1:23:26.4 --> 1:23:30.4
+which are flaring methane into the atmosphere capping that mining that like we should be trying
+
+1:23:30.4 --> 1:23:36.7
+to do that everywhere if possible yeah yeah this is a great example yeah it's um but again you got
+
+1:23:36.7 --> 1:23:41.2
+to get we got to go through the education like bitcoin's boiling the oceans did you hear we're
+
+1:23:41.2 --> 1:23:47.2
+using the same amount of energy as a small country do we have to commit it
+
+1:23:49.4 --> 1:23:52.9
+um i guess before we wrap up here i have an interesting question for you guys what's the
+
+1:23:52.9 --> 1:23:57.8
+uh the most stressful like week or couple days or experience that you guys have had while working
+
+1:23:57.8 --> 1:24:03.9
+at slush pool like having to be on 24 7 um what's like the craziest emergency call the first two How would it be on 24-7?
+
+1:24:03.9 --> 1:24:12.4
+days it was 48 hours being up and like transferring the pool server that was
+
+1:24:12.4 --> 1:24:18.0
+like compromised and everything into different data centers so we were like I
+
+1:24:18.0 --> 1:24:21.5
+mean like the first day when we got involved it was at the time when
+
+1:24:21.5 --> 1:24:26.7
+something like went really bad so we were like up for 48 hours and working
+
+1:24:26.7 --> 1:24:31.5
+on the thing to make it run again because I mean you cannot shut it down
+
+1:24:31.5 --> 1:24:35.3
+the hashrate is gone how are you gonna convince the miners to connect again I
+
+1:24:35.3 --> 1:24:41.6
+mean some somehow he could but so I for me it was the first two days mm-hmm yeah
+
+1:24:41.6 --> 1:24:46.5
+and then like any other incident after that it I mean I we do remember
+
+1:24:46.5 --> 1:24:50.5
+incidents that would last for like a day or half a day but I don't remember like
+
+1:24:50.5 --> 1:24:56.3
+48 hours anymore yeah so the first two days were the worst yeah it was exciting
+
+1:24:56.3 --> 1:25:04.5
+We made an agreement about the whole pool and stuff like that, and then this incident
+
+1:25:04.5 --> 1:25:11.8
+came, the big hack of compromise of the single server of the pool at the time, and it was
+
+1:25:11.8 --> 1:25:13.2
+just, okay, now.
+
+1:25:14.8 --> 1:25:19.5
+And we jumped in, and yeah, it's the history from the time.
+
+1:25:20.4 --> 1:25:22.8
+So every single day is actually better than the first one?
+
+1:25:22.8 --> 1:25:26.8
+that's uh that's a good that's a good way i think i would rather have like the worst day of my job
+
+1:25:26.8 --> 1:25:32.1
+ever be the first day of the job you get it over with and then yeah it's all rosy from there um
+
+1:25:32.1 --> 1:25:37.3
+one thing we didn't get to maybe we could touch on here to end too is like coinbase messages like
+
+1:25:37.3 --> 1:25:43.2
+what what's going on there like the unknown uh the unknown blocks with nobody's sharing messages
+
+1:25:43.2 --> 1:25:51.1
+and the coinbase um starting to rise like as like during the the fork wars the segway 2x
+
+1:25:51.1 --> 1:25:55.5
+people were using the coinbase to sort of signal that they were willing to go
+
+1:25:55.5 --> 1:26:02.2
+for segment 2x or user activated soft fork as a pool putting stuff in the
+
+1:26:02.2 --> 1:26:05.7
+coinbase why are you guys doing this are you ever throwing people off your scent
+
+1:26:05.7 --> 1:26:09.6
+by putting somebody else's name in the coinbase or do you do this to signal to
+
+1:26:09.6 --> 1:26:13.5
+your clients or your users like hey we have this and could prove it with the
+
+1:26:13.5 --> 1:26:20.3
+coinbase you're basically allowing websites or other parties to understand
+
+1:26:20.3 --> 1:26:26.4
+who mined which blog. You can obviously say it from different sources, you can
+
+1:26:26.4 --> 1:26:30.9
+monitor what jobs the blog provides, but the easiest way for everybody is to
+
+1:26:30.9 --> 1:26:38.6
+just read information from Coinbase. We learned as a users or the
+
+1:26:38.6 --> 1:26:46.5
+community, we all learned a lesson from the drama about signaling SegWit, so I
+
+1:26:46.5 --> 1:26:53.1
+think there will be any similar situation in the future. We try to let
+
+1:26:53.1 --> 1:27:00.0
+our miners to choose what they want to signal but in general it's I think it's
+
+1:27:00.0 --> 1:27:06.9
+not a miners job to decide the direction. There is obviously a good thing about
+
+1:27:06.9 --> 1:27:12.6
+signaling that the mining industry is ready for a change but most of the
+
+1:27:12.6 --> 1:27:19.6
+hashrate is already company-based or their professional teams running the
+
+1:27:19.6 --> 1:27:24.9
+operations so if there is a change in the protocol they will do it properly
+
+1:27:24.9 --> 1:27:31.0
+there needs to be some communication but if the whole community decides about some
+
+1:27:31.9 --> 1:27:37.2
+future change I don't think miners would have a technical problem with it and
+
+1:27:37.2 --> 1:27:48.6
+And whether they should have a vote or not, it's a difficult or different question, but I don't think community should be taken as a hostage for miners.
+
+1:27:49.8 --> 1:27:57.3
+It's an interesting part of Bitcoin, like being able to signal and put a message into the Coinbase, like as you might have blocked.
+
+1:27:57.3 --> 1:28:15.4
+Signalling is one thing, but being able to vote, or what's the name, if you can prevent some change from happening,
+
+1:28:15.9 --> 1:28:19.9
+it's something different than voting that you want this or you want something else.
+
+1:28:20.9 --> 1:28:28.7
+I didn't study all the details on some game theory level but I don't think we
+
+1:28:28.7 --> 1:28:34.2
+would like to be in the same situations with SegWit2x. Back in the day when there
+
+1:28:34.2 --> 1:28:41.2
+was the SegWit wars going on with the signaling even though people were
+
+1:28:41.2 --> 1:28:49.3
+signaling and we had the bit 91 already deployed I mean the patch we were not
+
+1:28:49.3 --> 1:28:55.0
+sure to the very last day that this signaling was not false so even though you have signaling you
+
+1:28:55.0 --> 1:29:01.1
+just don't know i mean you cannot say that this is going to happen was it f2 pool with everybody
+
+1:29:01.1 --> 1:29:06.2
+like signaling for one way and then the other like everything already so many centers what can happen
+
+1:29:07.4 --> 1:29:13.8
+so so like signaling is just uh there is some probability that they're really running the
+
+1:29:13.8 --> 1:29:19.4
+software that would you know keep the rules and follow the signaling once it
+
+1:29:19.4 --> 1:29:28.5
+become active but but yeah you're not miners are in no way sort of held to what they signal at all
+
+1:29:28.5 --> 1:29:32.6
+they could signal do something there's no no cryptocurrency I'm sorry there's
+
+1:29:32.6 --> 1:29:42.2
+no cryptographic force making them switch the feature on so that's
+
+1:29:42.2 --> 1:29:46.7
+fascinating it's been a fascinating hour and a half pumped you guys came through here uh i want
+
+1:29:46.7 --> 1:29:50.8
+to let you get get on with your blockchain week though explore new york explore explore brooklyn
+
+1:29:50.8 --> 1:29:55.0
+uh i guess before we leave do you have like a parting note a parting message for the freaks
+
+1:29:55.0 --> 1:30:01.9
+out there uh the thoughts on where bitcoin is right now where it's going optimistic pessimistic
+
+1:30:01.9 --> 1:30:09.4
+it's your time to take the floor i'm really optimistic like i i i can see so much effort
+
+1:30:09.4 --> 1:30:15.1
+put into the right direction and so many people doing right stuff with Bitcoin and promoting it
+
+1:30:15.1 --> 1:30:23.6
+and trying to push it the right way so I'm really really optimistic my message is if you didn't get
+
+1:30:23.6 --> 1:30:30.2
+into Bitcoin just get some Bitcoin before you retire so this is the right time we're always
+
+1:30:30.2 --> 1:30:35.0
+stacking sats here at Tales from the Crypt it's a good way to end it gentlemen thank you for
+
+1:30:35.0 --> 1:30:37.0
+joining me. Thanks for
+
+1:30:37.0 --> 1:30:38.7
+having us here. Thanks for coming by.
+
+1:30:38.8 --> 1:30:39.8
+Peace and love, freaks.
