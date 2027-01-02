@@ -1,0 +1,3269 @@
+0:00:00.7 --> 0:00:07.6
+Hey, freaks. This is Matt here. We just recorded RHR. This episode is brought to you by Unchained Capital.
+
+0:00:08.3 --> 0:00:16.6
+Our good friends at Unchained Capital help you have a multi-sig vault where they control a single key in the quorum and you control two keys.
+
+0:00:16.9 --> 0:00:24.5
+So you never lose control of your Bitcoin, but they will help you use financial services with your Bitcoin.
+
+0:00:24.7 --> 0:00:27.7
+Marty, do you want to continue on this thread?
+
+0:00:27.7 --> 0:00:57.3
+Yeah. So on top of that, if you have your Bitcoin in a vault, you're also going to get access to their Bitcoin lending services. You don't need to be in a vault to get these services. But if you are in a vault, you're going to get them as well. And if you're not, you can get them anyway. All right. Their vault services can help you with multi-sig and then their lending service is going to help you not sell your Bitcoin. Friends don't let their friends sell Bitcoin. All right. What you do is you engage, you put Bitcoin up as collateral and you get liquidity right away. It's tax beneficial. You're going to be able to get liquidity and you're not going to have to sell your Bitcoin right away.
+
+0:00:58.0 --> 0:00:59.4
+Hopefully, you don't sell your Bitcoin at all.
+
+0:00:59.6 --> 0:01:00.9
+Eventually, you're able to pay back those loans.
+
+0:01:01.3 --> 0:01:03.4
+On top of that, they're doing a bunch of stuff in the open source world.
+
+0:01:03.5 --> 0:01:10.8
+The multi-sig quorum we were describing earlier can be created outside of Unchained using their Caravan desktop app.
+
+0:01:10.9 --> 0:01:15.1
+They've open sourced how they're creating these multi-sigs because they just love the community.
+
+0:01:15.3 --> 0:01:20.8
+On top of that, they've got Gradually Then Suddenly, which is an incredible blog series from our good friend Parker Lewis,
+
+0:01:21.0 --> 0:01:26.4
+who's just basically red-pilling everybody, excuse me, orange-pilling everybody one blog post at a time.
+
+0:01:26.4 --> 0:01:27.1
+Bullish as fuck.
+
+0:01:27.3 --> 0:01:29.5
+They've got Slip39, Hermit as well.
+
+0:01:29.7 --> 0:01:33.3
+They're really giving back to the community as they're building out these Bitcoin,
+
+0:01:33.7 --> 0:01:35.8
+excuse me, financial services for Bitcoiners.
+
+0:01:35.9 --> 0:01:39.5
+All right, go to www.unchained-capital.com.
+
+0:01:39.6 --> 0:01:42.7
+All right, www.unchained-capital.com.
+
+0:01:43.1 --> 0:01:46.1
+And got to give a shout out to our other sponsor, the Cash App.
+
+0:01:46.3 --> 0:01:47.0
+Oh, fuck us.
+
+0:01:47.3 --> 0:01:48.5
+All right, you know all about them.
+
+0:01:48.7 --> 0:01:50.1
+And if you don't, let me tell you about them.
+
+0:01:50.3 --> 0:01:52.0
+They're going to let you do many things on this app.
+
+0:01:52.1 --> 0:01:55.6
+I use this app every day, whether it be using the Boost program,
+
+0:01:55.6 --> 0:01:59.2
+i have my personalized debit card with my signature on it when i go to whole foods i
+
+0:01:59.2 --> 0:02:03.8
+click that whole foods boost when it's available it's been available a lot lately i've been saving
+
+0:02:03.8 --> 0:02:10.7
+10 couple that um with the one dollar off coffee and they've got amc rewards now too you're saving
+
+0:02:10.7 --> 0:02:14.2
+money wherever you go if you like go to the movies you go to the store you go to the coffee shop
+
+0:02:14.2 --> 0:02:18.4
+cash app boost programs helping you save money there on top of that they're letting you stack
+
+0:02:18.4 --> 0:02:25.4
+sats all right you can buy sell send receive bitcoin on the app as well okay uh and then
+
+0:02:25.4 --> 0:02:30.1
+they just introduced cash app investing if you want to stack slivers of stonks you can do that
+
+0:02:30.1 --> 0:02:34.6
+as well if your favorite stock's a little too expensive and you just want a little piece cash
+
+0:02:34.6 --> 0:02:39.6
+app investing is letting you invest as little as one dollar in that stonk if you so please you
+
+0:02:39.6 --> 0:02:45.1
+don't want to stack stonks it's available there with the boost program and stacking sats cash
+
+0:02:45.1 --> 0:02:50.0
+app investing is a subsidiary of square and member sipc remember you don't have to wait four to five
+
+0:02:50.0 --> 0:02:54.6
+day days for uh your money to get on the app you can start investing today whether it be sats
+
+0:02:54.6 --> 0:03:02.5
+uh stonks or just using the boost program use the code stacking sats that's one word s-t-a-c-k-i-n-g-s-a-t-s
+
+0:03:02.5 --> 0:03:06.9
+you're gonna get ten dollars and cash app's gonna be so kind to send ten dollars at our
+
+0:03:06.9 --> 0:03:09.6
+good friends at owls lacrosse owls lacrosse
+
+0:03:16.4 --> 0:03:24.2
+fuck stonks stack sats enjoy this app hey there freaks it's your boys marty and matt
+
+0:03:24.2 --> 0:03:29.2
+we're back for rabbit hole recap big week oh shit we're live we're live dude i just ninja
+
+0:03:29.2 --> 0:03:34.6
+launched you there um before we get into the topics matt is taking a sip of a delicious
+
+0:03:35.4 --> 0:03:41.6
+uh whiskey that was sent to us by a listener a mitcher's single barrel is it mictors
+
+0:03:42.5 --> 0:03:47.4
+mitchers i think mick mickers mictors mictors maybe well the freaks will let us know i think
+
+0:03:47.4 --> 0:03:55.8
+it's mictors mictors mictors uh by an at captain had a coal uh on twitter it's the best bottle
+
+0:03:55.8 --> 0:04:01.8
+we've ever received yeah marty told me that 1 p.m was too early to drink but i insisted so i am
+
+0:04:01.8 --> 0:04:06.1
+currently sipping on yeah i took some delicious bourbon i took a sip i taste tested it but i will
+
+0:04:06.1 --> 0:04:14.2
+not be uh drinking more than a sip this afternoon uh shout out to captain had a coal captain h-a-d-a-c-o-l
+
+0:04:14.2 --> 0:04:19.1
+on twitter thank you for this incredible gift i appreciate you dude this is fucking delicious
+
+0:04:19.1 --> 0:04:22.4
+appreciate all of you you don't have to send us whiskey for us appreciate you if you're here
+
+0:04:22.4 --> 0:04:26.8
+listening just know that we appreciate you too yeah but i might appreciate you a little bit more
+
+0:04:26.8 --> 0:04:36.0
+if you send us a bottle like this um big week big week um let's jump into let's check clark
+
+0:04:36.0 --> 0:04:41.8
+moody's dashboard too before we get into this he added some stuff this week i forget exactly what
+
+0:04:42.3 --> 0:04:45.2
+Current price is $10,222.
+
+0:04:47.6 --> 0:04:51.9
+Block height is currently $617,238.
+
+0:04:52.1 --> 0:04:53.0
+Getting closer, Freaks.
+
+0:04:53.2 --> 0:04:58.1
+22,762 blocks away from the halving.
+
+0:04:58.4 --> 0:04:59.3
+That was good math.
+
+0:04:59.3 --> 0:05:00.1
+You can check it.
+
+0:05:00.8 --> 0:05:02.9
+Clark actually provides that number for us, right?
+
+0:05:03.0 --> 0:05:04.2
+So you don't have to be crazy.
+
+0:05:04.6 --> 0:05:06.3
+Oh, where is it?
+
+0:05:06.3 --> 0:05:07.5
+You don't have to rely on your math.
+
+0:05:08.5 --> 0:05:09.4
+Let me find it.
+
+0:05:09.5 --> 0:05:10.1
+Let me find it.
+
+0:05:10.1 --> 0:05:19.3
+um oh yeah yeah 12 762 there you go no more on the fly math necessary not not necessary um shout
+
+0:05:19.3 --> 0:05:27.0
+out to clark keeps uh keeps adding to this every week um we're mining epoch 3 we'll be mining epoch
+
+0:05:27.0 --> 0:05:35.5
+4 uh very soon the estimate on the dashboard is may 9th 2020 um i saw like an estimate for late
+
+0:05:35.5 --> 0:05:42.7
+april at one point a couple weeks ago um but it seems to be early may now it keeps moving up
+
+0:05:42.7 --> 0:05:50.3
+right because yeah the difficulty keeps adjusting up well it's not the difficulty it's more the
+
+0:05:50.3 --> 0:05:54.5
+hash rate is for yeah that's for the hash rate goes up and then the difficulty goes up yeah
+
+0:05:54.5 --> 0:06:00.5
+yeah but between difficulties the hash rate's increasing right uh such that blocks are coming
+
+0:06:00.5 --> 0:06:05.0
+in a little quicker than 10 minutes so it's been constantly moving forward basically the block time
+
+0:06:05.0 --> 0:06:06.8
+this period during this difficulty adjustment
+
+0:06:06.8 --> 0:06:08.9
+it's actually 10 minutes and 10 seconds so a little higher
+
+0:06:08.9 --> 0:06:11.0
+than usual oh so man now it's moving back
+
+0:06:11.0 --> 0:06:12.8
+look at this dashboard we just have all this
+
+0:06:12.8 --> 0:06:14.7
+information at our fingertips
+
+0:06:14.7 --> 0:06:17.0
+bitcoin.clarkmoody.com slash dashboard
+
+0:06:17.0 --> 0:06:19.0
+check it out go check it out
+
+0:06:19.0 --> 0:06:19.8
+um
+
+0:06:21.3 --> 0:06:23.2
+um what's their tour percentage
+
+0:06:23.2 --> 0:06:24.7
+tour percentage
+
+0:06:24.7 --> 0:06:25.5
+on lightning
+
+0:06:26.7 --> 0:06:27.3
+um
+
+0:06:29.0 --> 0:06:31.1
+it's a top node on lightning
+
+0:06:31.1 --> 0:06:33.1
+it is tour nodes are
+
+0:06:33.1 --> 0:06:42.3
+39.6 percent creeping towards 40 percent i think it wasn't that uh that was my what like three
+
+0:06:42.3 --> 0:06:47.8
+weeks ago i was like let's get it over 40 you gotta have achievable goals almost there almost
+
+0:06:47.8 --> 0:06:55.9
+there i think we're at like 38.6 last week let's do it guys um yeah big big loud week
+
+0:06:55.9 --> 0:07:01.6
+from the government particularly a lot of agencies so we got a lot of stuff to talk
+
+0:07:02.8 --> 0:07:09.1
+um about and pertaining to the u.s government particularly uh posturing towards bitcoin
+
+0:07:09.1 --> 0:07:18.3
+and virtual currencies uh you want to start with the steve munching butts um the irs cftc
+
+0:07:18.3 --> 0:07:24.5
+i think let's let's first just jump right into the drop it ceo getting arrested okay yeah so that
+
+0:07:24.5 --> 0:07:31.2
+news uh it went i mean i think it went public earlier this week uh if you were like scouring
+
+0:07:31.2 --> 0:07:37.8
+uh indictments but i mean i think the bitcoin and twitter community was made aware last night
+
+0:07:37.8 --> 0:07:45.3
+when uh peter mccormick tweeted uh that the founder of drop it which owns a parent company
+
+0:07:45.3 --> 0:07:54.3
+coin ninja i believe was arrested uh for uh charges relating to a centralized mixer helix
+
+0:07:54.3 --> 0:07:57.9
+dot com is that what it was called i think it's but first of all i think it's the opposite right
+
+0:07:57.9 --> 0:08:02.6
+I think coin ninja is the parent company of drop it. Yeah, that's what I said
+
+0:08:04.1 --> 0:08:09.1
+Yeah, he so he wasn't arrested for running drop it, which is a
+
+0:08:10.0 --> 0:08:13.8
+Hybrid Bitcoin wallet mobile wallet where it has on chain
+
+0:08:13.8 --> 0:08:18.4
+It has a non custodial on chain wallet and then it has a custodial lightning wallet
+
+0:08:18.4 --> 0:08:27.3
+He apparently didn't get arrested for that. He got arrested for allegedly running a centralized mixing service called helix and he had a
+
+0:08:27.3 --> 0:08:32.7
+dark market search engine called Grams. And I think he shut both of them down in 2017.
+
+0:08:33.7 --> 0:08:40.8
+Yes. So if you read the indictment, who arrested the FBI? I think the FBI arrested them. They're
+
+0:08:40.8 --> 0:08:47.6
+saying that the Helix mixer was being used by criminals on Alpha Bay who were looking to,
+
+0:08:47.8 --> 0:08:54.6
+quote unquote, get clean coins. Again, this comes back to the verbiage of the marketing of
+
+0:08:54.6 --> 0:09:02.8
+of helix and the nature of centralized mixing services like that so um he uh was arrested uh
+
+0:09:02.8 --> 0:09:12.0
+particularly for enabling the dark uh dark net market users uh to mix their their coins after
+
+0:09:13.0 --> 0:09:18.5
+after acquiring them on dark net markets right so alpha bay was one of the leading dark markets at
+
+0:09:18.5 --> 0:09:24.4
+the time um the indictment alleges that he had some kind of partnership with them we're not
+
+0:09:24.4 --> 0:09:29.4
+sure what that is whether that was an advertisement that he had on Alpha Bay or if it went farther
+
+0:09:29.4 --> 0:09:37.1
+than that so Helix was a centralized mixer which is we've seen a lot of those in the past with
+
+0:09:37.1 --> 0:09:43.7
+Bitcoin they had a bit mixer Bitcoin fog best mixer which got shut down so this is it's there's
+
+0:09:43.7 --> 0:09:50.6
+some nuance here comparing it to the current Charmin coin joint implementations that we have
+
+0:09:50.6 --> 0:09:56.9
+these like Wasabi and Whirlpool because those aren't custodial this is a very
+
+0:09:56.9 --> 0:10:03.3
+simple custodial mixer where basically a user sends Bitcoin into the mixer and
+
+0:10:03.3 --> 0:10:08.8
+then the mixing the mixer operator sends them different Bitcoin and takes
+
+0:10:08.8 --> 0:10:15.4
+custody in between there so it's hopefully it doesn't set a precedent
+
+0:10:15.4 --> 0:10:19.7
+for non custodial options I mean it shouldn't they're different but don't be
+
+0:10:19.7 --> 0:10:24.1
+surprised if it does you never really know and then as you said the verbiage
+
+0:10:24.1 --> 0:10:30.8
+is important in how these services get marketed I never used Helix but some
+
+0:10:30.8 --> 0:10:35.5
+some people showed screenshots I'm not you know I wasn't able to verify whether
+
+0:10:35.5 --> 0:10:39.8
+those screenshots were correct but a lot of the verbiage on the website was about
+
+0:10:39.8 --> 0:10:44.9
+you know send your dirty coins receive your clean coins who knows if there was
+
+0:10:44.9 --> 0:10:52.3
+advertisements and stuff uh with similar verbiage uh like wording uh when you see someone like
+
+0:10:53.4 --> 0:10:57.4
+wasabi has gone in the exact opposite way and has gotten a lot of for it
+
+0:10:57.9 --> 0:11:01.9
+because like if you read their terms of service it says you know you can't use it for any illegal
+
+0:11:01.9 --> 0:11:08.1
+uses all this stuff um that is purely a privacy tool and i think that was probably part of the
+
+0:11:08.1 --> 0:11:11.4
+reason why you know they don't say that but i think it was part of the reason why they hung
+
+0:11:11.4 --> 0:11:17.0
+on to that fixed fee address for such a long time is that they're trying to um you know whether
+
+0:11:17.0 --> 0:11:22.8
+that's an effective strategy or not they're trying to approach it as a compliant privacy tool uh
+
+0:11:22.8 --> 0:11:28.9
+you know that pays all its taxes and reports everything that it does yeah it's this weird
+
+0:11:29.7 --> 0:11:34.6
+weird gray area we find ourselves in and i think that's like the theme of the week of all these
+
+0:11:36.6 --> 0:11:41.9
+announcements or news coming out from government agencies across the board is that there's just
+
+0:11:41.9 --> 0:11:47.3
+so much confusion around the definition of what these things are how we can use them and how we
+
+0:11:47.3 --> 0:11:57.2
+can most importantly use them correctly to uh to preserve privacy um so that's the the big thing
+
+0:11:57.2 --> 0:12:03.7
+i've taken out of this week is that i don't know if the confusion's on purpose or the lack of
+
+0:12:03.7 --> 0:12:13.3
+consistency across agencies and different sectors of the government but it's there's it's hard to
+
+0:12:13.3 --> 0:12:20.3
+be a bitcoiner and and actually know how you can actually use this without getting in trouble right
+
+0:12:20.3 --> 0:12:29.1
+now it's probably a little of both you know malice plus incompetence we've seen governments
+
+0:12:29.1 --> 0:12:35.0
+criminalized privacy has been an ongoing phenomenon um for basically our whole lifetimes
+
+0:12:35.0 --> 0:12:42.4
+and it keeps it keeps increasing and it keeps um escalating yeah even outside of the states uh
+
+0:12:42.4 --> 0:12:48.8
+roy sebag sebag i think that's how you pronounce his name from gold money and men a he hopped on
+
+0:12:48.8 --> 0:12:54.3
+twitter last week and basically said hey i just want to let my customers know that the canadian
+
+0:12:54.3 --> 0:13:02.9
+government is is uh forcing arduous and draconian aml kyc compliance on me and forcing me to shut
+
+0:13:02.9 --> 0:13:07.8
+down and he did like a minority report he like called it pre-crime right yeah he's like supposed
+
+0:13:07.8 --> 0:13:13.7
+to like guess the motives of his users yeah and that's mostly gold users uh many accepts bitcoin
+
+0:13:13.7 --> 0:13:21.3
+i think gold money does as well but uh it's it's majorly a gold platform uh to buy and sell gold
+
+0:13:21.3 --> 0:13:31.0
+uh and and at the same time while they have a lot of this vagueness um they're they are actively
+
+0:13:31.0 --> 0:13:34.7
+going after people and trying to set precedent here like they're throwing the book at this guy
+
+0:13:34.7 --> 0:13:40.1
+it's i mean they're going for 30 years i think took all this property yeah i mean it's it's it's
+
+0:13:40.1 --> 0:13:46.6
+worth it to keep in mind that they all of these you know unverified whatever but it's allegedly
+
+0:13:46.6 --> 0:13:51.7
+like they mixed a lot of coins too did you see the number it was like 300 million or something
+
+0:13:51.7 --> 0:13:57.4
+at current at that valuation then right now it's now it's like over a billion dollars worth was
+
+0:13:57.4 --> 0:14:02.7
+mixed well if he was doing it like december 2017 it could inflate that number as well could be
+
+0:14:02.7 --> 0:14:10.5
+yeah around there um but no i didn't yeah so that's one instance and let's be clear here like
+
+0:14:10.5 --> 0:14:16.4
+that uh helix weight market itself was very dumb and that's not how you should set up a mixing
+
+0:14:16.4 --> 0:14:24.6
+service like centralized mixing services uh are achilles heels and are uh subject to getting
+
+0:14:24.6 --> 0:14:29.3
+shut down pretty easily they're centralized services that's why chami and coin joins uh
+
+0:14:29.3 --> 0:14:36.6
+where users uh sign the transactions for the inputs and the outputs um the wasabi and whirlpool
+
+0:14:36.6 --> 0:14:45.4
+yeah it makes makes a lot more sense and and uh gives you better ability to uh argue that you
+
+0:14:45.4 --> 0:14:50.8
+were simply looking for privacy and weren't doing anything nefarious before that yeah I mean we've
+
+0:14:50.8 --> 0:14:55.0
+we've already seen regulators crack down on custodians as money transmitters right
+
+0:14:55.9 --> 0:15:00.2
+so it it does follow that it makes sense that they would crack down on
+
+0:15:00.6 --> 0:15:06.8
+Custodians that are also facilitating privacy. That's even you know more egregious to to regulators
+
+0:15:07.4 --> 0:15:08.9
+so, you know, hopefully
+
+0:15:10.9 --> 0:15:17.0
+You know, hopefully regulators understand the nuance there between custodial non-custodial right but who's you know
+
+0:15:18.8 --> 0:15:22.9
+You know you can't bank on regulators doing that right no
+
+0:15:22.9 --> 0:15:30.2
+I mean, let's move to picking up picking on the IRS. So the IRS this week is confusing the hell out of people there
+
+0:15:30.6 --> 0:15:35.8
+Um, they have, they've changed your guidelines at least three times since the beginning of
+
+0:15:35.8 --> 0:15:42.5
+the year, uh, in regards to, um, the definition of a virtual currency and how it should be
+
+0:15:42.5 --> 0:15:45.2
+reported, uh, on your taxes this year.
+
+0:15:45.4 --> 0:15:51.1
+And then we reported in the, uh, a couple episodes, a few episodes ago that, uh, the
+
+0:15:51.1 --> 0:15:56.1
+IRS here in the States is making it mandatory to, uh, basically check a box that says whether
+
+0:15:56.1 --> 0:16:02.6
+or not you have received bought uh transacted in crypto or excuse me virtual currencies um and
+
+0:16:02.6 --> 0:16:09.8
+since that box has been added to the 10 1044 form i believe um a lot of people are have been
+
+0:16:09.8 --> 0:16:18.2
+scrambling to uh figure out what the definition of a virtual currency is and um uh the irs has
+
+0:16:18.2 --> 0:16:25.3
+been changing the definition the first three two months of the year so uh earlier this week the
+
+0:16:25.3 --> 0:16:30.6
+definition included of virtual currencies included any virtual currency that's not legal tender
+
+0:16:30.6 --> 0:16:37.3
+including cryptocurrencies like bitcoin uh but also uh virtual currencies like vbucks and what's
+
+0:16:37.3 --> 0:16:44.4
+the other one robux roblox roblox they used them as examples yeah use them as examples but it seems
+
+0:16:44.4 --> 0:16:51.7
+um that they're trying to basically tax any money outside the u.s dollar that people are accruing
+
+0:16:51.7 --> 0:16:56.8
+but like how do vbucks work aren't they like stable coins as well yeah i mean it's a centralized
+
+0:16:56.8 --> 0:17:05.2
+token on on the fortnite platform uh you can't even you i i guess you can you can trade them
+
+0:17:05.2 --> 0:17:10.6
+through their platform you can like put in an email address to gift vbucks to someone um it's
+
+0:17:10.6 --> 0:17:15.9
+it's worth mentioning here that you know they haven't actually this isn't them necessarily
+
+0:17:15.9 --> 0:17:20.9
+taxing vbucks they just it's a box that just you you're supposed to check if you've sent received
+
+0:17:20.9 --> 0:17:26.0
+held used any virtual currency it's like the it's the step before they start
+
+0:17:26.0 --> 0:17:29.3
+saying you know next year maybe the year after that then they start going after
+
+0:17:29.3 --> 0:17:32.5
+people and say disclose addresses disclose holdings disclose all these
+
+0:17:32.5 --> 0:17:39.4
+things yeah but this is this is merely and it is you know a privacy transgression
+
+0:17:39.4 --> 0:17:44.6
+general and just a phishing expedition but they it's specifically a disclosure
+
+0:17:44.6 --> 0:17:50.2
+if you've if you've touched it right yes and and also the other thing is those
+
+0:17:50.2 --> 0:17:52.8
+What they've changed online isn't the official guidelines.
+
+0:17:53.1 --> 0:17:56.9
+It's like, that's not what you're supposed to officially go by, what they changed.
+
+0:17:57.0 --> 0:17:58.8
+That's like an extra context thing.
+
+0:17:59.4 --> 0:18:01.8
+That's what I saw on Twitter today from some lawyer.
+
+0:18:01.9 --> 0:18:03.2
+But it's so fucked, man.
+
+0:18:03.3 --> 0:18:05.7
+They've been changing the definition of this throughout the years.
+
+0:18:06.3 --> 0:18:11.9
+There was a thread a few weeks ago when the box became apparent to everybody.
+
+0:18:12.4 --> 0:18:18.2
+And Jeff Vandrew, who's obviously an accountant, has had to do taxes for people.
+
+0:18:19.7 --> 0:18:26.9
+particularly people who have bought or invested in speculated on cryptocurrencies and the
+
+0:18:26.9 --> 0:18:34.2
+definition uh uh last year or the year before i believe i forget which year it was but
+
+0:18:34.2 --> 0:18:42.6
+it like excluded any cryptocurrency that was uh regarded as legal tender in any country so i
+
+0:18:42.6 --> 0:18:46.3
+popped in there i was like oh bitcoin's legal tender in japan like is that like a loophole
+
+0:18:46.3 --> 0:18:52.6
+in this in this definition they changed it after that uh and so now uh the the guidelines say if
+
+0:18:52.6 --> 0:18:57.8
+it's not legal tender in the u.s uh you have to have to check the box i think basically the plan
+
+0:18:57.8 --> 0:19:03.8
+is to keep it as vague as possible so they can enforce it you know indiscriminately whenever
+
+0:19:03.8 --> 0:19:10.8
+they want um that's usually the mo here especially in like early industries stuff like you know with
+
+0:19:10.8 --> 0:19:19.1
+with bitcoin is and you know you you gotta yeah i we're not tax attorneys we're not lawyers or
+
+0:19:19.1 --> 0:19:23.7
+anything but yeah we can't give you any advice here but there is consult your accountant consult
+
+0:19:23.7 --> 0:19:29.8
+your accountant and there is apparently we haven't verified whether this is a legit um
+
+0:19:30.6 --> 0:19:35.6
+document or not but there is a document floating around reddit of somebody who claims to be
+
+0:19:37.0 --> 0:19:38.3
+under an audit of the IRS.
+
+0:19:39.5 --> 0:19:41.0
+It might be photoshopped,
+
+0:19:41.0 --> 0:19:44.4
+but regardless, I think this is what people should expect to see.
+
+0:19:45.2 --> 0:19:48.7
+So, you know, I think it should be a wake-up call for people
+
+0:19:48.7 --> 0:19:49.8
+whether or not it's fake.
+
+0:19:50.5 --> 0:19:50.6
+Yeah.
+
+0:19:51.6 --> 0:19:52.6
+Did fake yeah uh do you see what they asked for?
+
+0:19:52.6 --> 0:19:53.8
+Like, they wanted full addresses.
+
+0:19:53.8 --> 0:19:54.6
+Full addresses.
+
+0:19:54.9 --> 0:19:55.4
+Like, everything.
+
+0:19:55.4 --> 0:19:56.8
+They wanted everything, and then at the end,
+
+0:19:56.8 --> 0:19:58.6
+they were like, this may not even be all the information.
+
+0:19:58.6 --> 0:19:59.8
+It's not an exhaustive list.
+
+0:19:59.9 --> 0:20:01.0
+Give us more if you have it.
+
+0:20:01.2 --> 0:20:01.4
+Yeah.
+
+0:20:02.0 --> 0:20:03.7
+We may ask for more in the future,
+
+0:20:03.7 --> 0:20:05.0
+so definitely check that out.
+
+0:20:05.6 --> 0:20:07.4
+Breaking news here on Tales from the Crypt.
+
+0:20:07.6 --> 0:20:08.5
+I just ripped my pants.
+
+0:20:10.3 --> 0:20:11.3
+My balls are hanging out.
+
+0:20:11.3 --> 0:20:12.4
+It got too hot for them.
+
+0:20:12.9 --> 0:20:15.7
+One other thing, I just want to jump back to DropBit real quick.
+
+0:20:15.8 --> 0:20:21.2
+If you are using DropBit, the on-chain portion of the wallet is non-custodial,
+
+0:20:21.2 --> 0:20:25.1
+so funds shouldn't be at risk, but you should probably transfer them out anyway
+
+0:20:25.1 --> 0:20:27.4
+just to be sure to transfer them to a new wallet.
+
+0:20:27.6 --> 0:20:31.4
+The Lightning side is custodial, and those funds can be at risk
+
+0:20:31.4 --> 0:20:37.9
+uh if for some reason drop it assets are seized as part of this process um so you should there's
+
+0:20:37.9 --> 0:20:43.8
+like a withdraw to on-chain wallet from lightning withdraw from lightning button click that button
+
+0:20:43.8 --> 0:20:47.4
+withdraw it to the regular on-chain wallet and remove your funds as soon as possible
+
+0:20:47.4 --> 0:20:54.3
+yes not your keys not your coins um the next uh encroachment of the government is something i
+
+0:20:54.3 --> 0:20:59.8
+talked about in the uh bent today again we don't know exactly what's going to come out of it i felt
+
+0:21:01.6 --> 0:21:08.3
+compelled to just get ahead of it maybe overreact to the the headline but uh because i think it's
+
+0:21:08.3 --> 0:21:12.8
+important for people to speak up steve mnuchin i don't know how to say his name i'll get made
+
+0:21:12.8 --> 0:21:17.9
+fun of for it i think he's mnuchin all right maybe i got it right i wrote munching butts in
+
+0:21:17.9 --> 0:21:23.8
+the newsletter um he basically came out and said the trump administration is going to create new
+
+0:21:23.8 --> 0:21:32.4
+guidelines for cryptocurrencies in an attempt to prevent illicit activity and money laundering.
+
+0:21:32.5 --> 0:21:37.0
+So we don't know exactly what these guidelines are, what they're going to target yet, but it
+
+0:21:37.0 --> 0:21:43.0
+seems that at least the concept of cryptocurrencies is on the mind of the Trump administration.
+
+0:21:43.0 --> 0:21:47.4
+And I believe Trump has actually allocated a portion of the Secret Service budget this year
+
+0:21:47.4 --> 0:21:52.2
+to enforce these new guidelines that will be coming out.
+
+0:21:52.2 --> 0:22:11.0
+Yeah, so both that came out this week separately. The budget specifically mentions cryptocurrency regulation, further cryptocurrency regulation enforcement, specifically relating to the Secret Service being in charge of it rather than the Treasury Department.
+
+0:22:11.7 --> 0:22:17.4
+And then at the same time, Mnuchin had a speech where he mentioned this FinCEN regulation.
+
+0:22:17.8 --> 0:22:20.5
+There's no like actual official release of that.
+
+0:22:21.0 --> 0:22:33.0
+But he did use, I don't know if the freaks remember, he gave a speech maybe six months ago or five months ago where he was saying that Bitcoin and cryptocurrencies were being used for illicit use.
+
+0:22:33.2 --> 0:22:34.5
+That's when he did that interview.
+
+0:22:35.4 --> 0:22:36.4
+On CNBC.
+
+0:22:36.4 --> 0:23:00.6
+Yeah, where he said that like fiat is never US dollars is never used for legal purposes. And he's, he's parroting these same lines that we see in terms of saying that Bitcoin is used for money laundering, that it's used by terrorists and by criminals. And it's a way to, you know, paint it into a corner so that they can easier, it's easier for them to enforce these types of regulations.
+
+0:23:00.6 --> 0:23:11.4
+Yeah, and just a reminder that it has been proven that Bitcoin is not being used as much as people like to think it is for these types of activities.
+
+0:23:11.6 --> 0:23:19.7
+It certainly is in some instances, but it seems that the biggest use case, whether you like it or not right now, is speculation in a savings vehicle.
+
+0:23:19.7 --> 0:23:27.4
+we see this with pretty much every privacy and sovereignty technology governments will quickly
+
+0:23:27.4 --> 0:23:34.9
+paint it as a criminal use even though the overwhelming majority 99.9 percent of users
+
+0:23:34.9 --> 0:23:41.7
+are law-abiding users and it's it's bad for the users and it's bad for their citizens at the end
+
+0:23:41.7 --> 0:23:49.6
+of the day yeah and just think about this and in the context of where we are at this juncture in
+
+0:23:49.6 --> 0:23:55.6
+history like they need bitcoin is an affront to their ability to control the money supply and
+
+0:23:55.6 --> 0:23:59.8
+control the flow of the money importantly if you're using it in a closed loop type way
+
+0:24:00.4 --> 0:24:06.3
+and they're going to fight back and this is the i mean slowly but surely they've been
+
+0:24:07.8 --> 0:24:13.1
+they've been encroaching on this but it seems like it's starting to heat up their their attention
+
+0:24:13.1 --> 0:24:22.4
+on this space and always remember like financial privacy is okay we we need liberty in the digital
+
+0:24:22.4 --> 0:24:28.8
+age and it's something that we need to fight for and i me personally um i'll just speak for myself
+
+0:24:28.8 --> 0:24:34.6
+like i think bitcoin is imperative for uh preserving liberty in the digital age if we don't
+
+0:24:34.6 --> 0:24:42.4
+have bitcoin uh or something like it i think bitcoin's probably our only shot um we are doomed
+
+0:24:42.4 --> 0:24:44.5
+to live in a digital panopticon.
+
+0:24:44.7 --> 0:24:46.8
+I'd like to give a shout out to Alex Gladstein,
+
+0:24:46.9 --> 0:24:51.0
+who wrote a post basically working through
+
+0:24:51.0 --> 0:24:53.6
+the theoretical situation of a world without Bitcoin.
+
+0:24:53.6 --> 0:24:55.1
+And you're in the year 2030,
+
+0:24:56.0 --> 0:24:58.0
+and financial surveillance is everywhere,
+
+0:24:58.1 --> 0:25:01.0
+and we're all living in this panopticon,
+
+0:25:01.0 --> 0:25:02.5
+which we already are kind of living in,
+
+0:25:02.6 --> 0:25:04.5
+but it's just been escalating and getting worse
+
+0:25:04.5 --> 0:25:05.1
+and getting worse.
+
+0:25:05.2 --> 0:25:06.4
+And it's just a really good thought piece
+
+0:25:06.4 --> 0:25:07.4
+that everyone should check out.
+
+0:25:07.6 --> 0:25:10.8
+Yeah, I believe he read that
+
+0:25:10.8 --> 0:25:13.0
+for the Unchained podcast, too.
+
+0:25:13.3 --> 0:25:15.7
+Right, he wrote it and then read it on the podcast.
+
+0:25:15.9 --> 0:25:17.7
+Yes, so go check that out.
+
+0:25:18.3 --> 0:25:20.3
+We're not done with the government encroachment yet.
+
+0:25:20.3 --> 0:25:22.6
+The CFTC, this is actually brought to my attention
+
+0:25:22.6 --> 0:25:23.9
+right before we hit record
+
+0:25:26.0 --> 0:25:29.5
+by Misha Gutentag on Twitter.
+
+0:25:30.3 --> 0:25:32.0
+Earlier this week, the CFTC,
+
+0:25:34.2 --> 0:25:37.1
+basically, the TFTC announced
+
+0:25:37.1 --> 0:25:45.9
+that they are filing a civil enforcement action here in New York State
+
+0:25:45.9 --> 0:25:52.4
+against an LLC called Q3 Holdings LLC holdings llc uh for uh for raising money
+
+0:25:52.4 --> 0:25:56.6
+under the guise of trading it as a crypto hedge fund
+
+0:25:56.6 --> 0:25:58.2
+and then using the funds for something else.
+
+0:25:58.4 --> 0:26:01.6
+So that's why they're going after them.
+
+0:26:01.6 --> 0:26:09.6
+enforcement, they're going, excuse me, they are putting an enforcement action against
+
+0:26:09.6 --> 0:26:20.8
+them, but if you go and read the indictment, bullet point number 46 states that virtual
+
+0:26:20.8 --> 0:26:28.2
+currencies are encompassed in the definition of commodity under section 1A9 of Act 7,
+
+0:26:28.2 --> 0:26:30.8
+and USC 1A9-2018.
+
+0:26:31.4 --> 0:26:35.0
+So again, going back to the theme of confusion
+
+0:26:35.0 --> 0:26:39.1
+between agencies in the U.S. particularly,
+
+0:26:39.8 --> 0:26:42.4
+if virtual currencies are to be defined
+
+0:26:42.4 --> 0:26:43.9
+the way the IRS is defining it,
+
+0:26:44.1 --> 0:26:47.7
+this means that stuff like V-Bucks and Rollboxes
+
+0:26:47.7 --> 0:26:50.5
+are virtual commodities as well.
+
+0:26:52.1 --> 0:26:54.2
+Yeah, so everyone who uses those
+
+0:26:54.2 --> 0:26:55.4
+should also check the box.
+
+0:26:55.8 --> 0:26:56.2
+Yes.
+
+0:26:56.2 --> 0:27:02.2
+um i uh yeah so they're trying to set a precedent here i guess right it seems
+
+0:27:02.2 --> 0:27:08.1
+um i mean the cftc many precedents cftc has always been bitcoin's a commodity right that's
+
+0:27:08.1 --> 0:27:12.1
+how they get to because they're the commodities regulator right yeah but then irs says it's
+
+0:27:12.1 --> 0:27:18.8
+property right because they're the property taxer uh so all the agencies wanted to be under their
+
+0:27:18.8 --> 0:27:22.5
+their guys what the fuck is going on though they're hitting him from all the different
+
+0:27:23.1 --> 0:27:28.0
+As individuals, are we allowed to plead, like, confusion?
+
+0:27:28.3 --> 0:27:29.0
+Like, what is it?
+
+0:27:29.2 --> 0:27:29.8
+I don't think so.
+
+0:27:29.9 --> 0:27:32.4
+How do you not have succinct definitions across agencies?
+
+0:27:32.4 --> 0:27:33.1
+That's bullshit.
+
+0:27:33.3 --> 0:27:34.6
+I think you have to make at least a best attempt.
+
+0:27:35.2 --> 0:27:37.2
+You know, you have to make a best attempt here.
+
+0:27:37.3 --> 0:27:38.6
+How do you make a best attempt?
+
+0:27:38.9 --> 0:27:43.9
+You know, hopefully judges will realize what a best attempt is, right?
+
+0:27:44.2 --> 0:27:44.6
+Yeah.
+
+0:27:45.4 --> 0:27:47.0
+Hopefully people don't have to go in front of judges.
+
+0:27:47.1 --> 0:27:47.7
+That's the whole thing.
+
+0:27:47.8 --> 0:27:48.1
+No, I agree.
+
+0:27:48.1 --> 0:27:51.2
+All this confusion leads to, like,
+
+0:27:51.2 --> 0:27:56.9
+like and do we even leave live in a free country anymore i think it's important it's really
+
+0:27:56.9 --> 0:28:03.2
+important to be clear here that even if you live under the false assumption that you have nothing
+
+0:28:03.2 --> 0:28:10.5
+to hide and that you completely trust the u.s government um i disagree with you but that's fine
+
+0:28:10.5 --> 0:28:15.7
+if if you operate under that assumption you know we found out this week i have it later on the list
+
+0:28:15.7 --> 0:28:20.6
+but might as well bring it up now that the u.s government is is saying that the chinese allegedly
+
+0:28:20.6 --> 0:28:22.9
+were the ones behind hacking Equifax,
+
+0:28:23.0 --> 0:28:24.3
+that it was a state-sponsored hack.
+
+0:28:25.8 --> 0:28:29.2
+If the U.S. government can't keep our private information safe
+
+0:28:29.2 --> 0:28:31.5
+and we can't be private from the U.S. government,
+
+0:28:31.7 --> 0:28:35.2
+then we're basically saying that all of our citizens,
+
+0:28:35.4 --> 0:28:37.8
+that all Americans, it's completely fine
+
+0:28:37.8 --> 0:28:39.0
+that all of our Bitcoin transactions
+
+0:28:39.0 --> 0:28:42.0
+are going to be tracked and traced by the Chinese.
+
+0:28:42.4 --> 0:28:45.2
+When you submit all these KYC documents and stuff like that,
+
+0:28:45.2 --> 0:28:46.8
+you should just operate under the assumption
+
+0:28:46.8 --> 0:28:52.7
+that the chinese are eventually going to hack these these institutions i mean equifax had
+
+0:28:52.7 --> 0:28:58.2
+information on every single adult american all of our personal information and now and the chinese
+
+0:28:58.2 --> 0:29:05.7
+were able to hack that so um you yeah we can't have backdoors if we have these backdoors if we
+
+0:29:05.7 --> 0:29:12.0
+have these databases of private information then other nations other malicious actors will be able
+
+0:29:12.0 --> 0:29:18.6
+to take those and and it's it's a threat to all of us yeah and it's it's fucking bullshit like
+
+0:29:19.2 --> 0:29:25.9
+that's why uh again like this morning's bent may have been a bit of an overreaction because we
+
+0:29:25.9 --> 0:29:31.0
+don't know exactly what finceng the finceng islands are going to be but we need more people
+
+0:29:31.0 --> 0:29:37.0
+to speak up like this is not acceptable like are we the land of the free anymore like this is this
+
+0:29:37.0 --> 0:29:42.3
+doesn't make any fucking sense like and then actually i had lee quinn on from coin desk
+
+0:29:42.3 --> 0:29:48.1
+yesterday and we got on this this this topic as well like a lot of people like to talk about
+
+0:29:48.1 --> 0:29:54.6
+dystopian futures and history is written in retrospect like we may already be living in
+
+0:29:54.6 --> 0:30:02.1
+the dystopian world and we won't fully recognize it until decades from now that that we we are
+
+0:30:02.1 --> 0:30:04.0
+already in the panopticon and
+
+0:30:04.0 --> 0:30:05.9
+And if we are, like, do you want to live in it?
+
+0:30:07.4 --> 0:30:09.0
+How can we get out of it?
+
+0:30:09.1 --> 0:30:14.5
+And again, I think technologies like Bitcoin are imperative for preserving that liberty,
+
+0:30:14.5 --> 0:30:17.8
+which is being encroached upon every fucking day.
+
+0:30:18.1 --> 0:30:21.9
+I mean, look, I love this country, but we're clearly sliding in the wrong direction.
+
+0:30:23.3 --> 0:30:25.6
+And it's very much make or break.
+
+0:30:25.8 --> 0:30:30.7
+It's very much make or break, and people need to speak up and stand up for your rights.
+
+0:30:31.2 --> 0:30:31.5
+Yeah.
+
+0:30:32.5 --> 0:30:40.2
+so that was our almost half an hour spiel on the oh on the on the bright side if the u.s marshals
+
+0:30:40.2 --> 0:30:46.2
+hadn't sold all the bitcoin they seized it would be over 1.8 billion dollars right now so we got
+
+0:30:46.2 --> 0:30:52.0
+that's the bright side yeah so the u.s marshals they've uh all the bitcoin they've confiscated
+
+0:30:52.0 --> 0:30:58.2
+either from darknet markets or other uh operations they've taken down they've done uh they've done
+
+0:30:58.2 --> 0:31:04.7
+auctions throughout the years most famously i believe tim draper bought like 20 by 30 000
+
+0:31:04.7 --> 0:31:11.1
+bitcoin at 300 or something like that best trade ever yeah from the silk road auction yeah um and
+
+0:31:11.1 --> 0:31:15.7
+so they had another auction in january this year they sold 4 000 bitcoin i believe yeah so they
+
+0:31:15.7 --> 0:31:22.7
+seized in total they've seized 185 000 bitcoin that's a lot of fucking sats um and they've
+
+0:31:22.7 --> 0:31:27.7
+They've only made $151 million from those auctions
+
+0:31:27.7 --> 0:31:30.1
+because they pretty much auctioned it immediately following,
+
+0:31:30.5 --> 0:31:32.8
+as soon as possible after they seize it.
+
+0:31:33.3 --> 0:31:36.6
+And the current USD value is almost $1.9 billion.
+
+0:31:37.5 --> 0:31:41.4
+So they missed out on about $1.8 billion worth of gains.
+
+0:31:41.5 --> 0:31:43.0
+Talk about government incompetence.
+
+0:31:43.1 --> 0:31:43.4
+Yeah.
+
+0:31:43.6 --> 0:31:44.6
+They can't even trade.
+
+0:31:45.4 --> 0:31:49.7
+Yeah, and it's not even like they had to buy those funds.
+
+0:31:49.7 --> 0:31:50.9
+They seized those funds.
+
+0:31:51.2 --> 0:31:51.9
+Yeah, yeah.
+
+0:31:51.9 --> 0:31:53.9
+They could have huddled them.
+
+0:31:54.2 --> 0:31:57.0
+If you were talking about geopolitical game theory,
+
+0:31:57.1 --> 0:32:01.6
+they should have at least a little stash of those confiscated funds for themselves just in case.
+
+0:32:01.8 --> 0:32:06.8
+Talking about the debt crisis, if they were just huddling 185,000 Bitcoin, that would go a long way.
+
+0:32:07.1 --> 0:32:07.2
+Right.
+
+0:32:08.0 --> 0:32:09.5
+Yeah, the debt's getting worse.
+
+0:32:09.9 --> 0:32:11.2
+None of this is getting better.
+
+0:32:13.9 --> 0:32:14.4
+Yeah.
+
+0:32:14.7 --> 0:32:20.1
+Yeah, so that $30,000 that they sold to Tim Draper was $18.7 million.
+
+0:32:20.1 --> 0:32:29.0
+dollars holy shit 30 000 bitcoin um yeah and while we're still on the topic of this stuff too
+
+0:32:29.0 --> 0:32:35.0
+like if fincen if today's bent wasn't an overreaction um and they are going to release
+
+0:32:35.0 --> 0:32:42.7
+uh more stringent guidelines uh these guidelines are probably going to be um enforced at the
+
+0:32:42.7 --> 0:32:51.1
+exchange level so um just be aware like even cash app if they if they're forced to um uh
+
+0:32:51.1 --> 0:32:57.8
+operate under new guidelines like uh just think about how much money you have on that app or any
+
+0:32:57.8 --> 0:33:06.2
+other exchange and seriously think about uh your um taking your your sats into your own possession
+
+0:33:06.2 --> 0:33:08.1
+and self-custodying them.
+
+0:33:08.5 --> 0:33:12.6
+I mean, you should keep funds held on custodial services,
+
+0:33:12.6 --> 0:33:15.0
+whether that's an exchange or whether that's a wallet,
+
+0:33:15.2 --> 0:33:16.4
+to an absolute minimum.
+
+0:33:17.6 --> 0:33:20.2
+They could be blocked off from you without notice.
+
+0:33:20.2 --> 0:33:21.8
+You should just be constantly withdrawing
+
+0:33:21.8 --> 0:33:23.8
+if you do use a custodial service.
+
+0:33:25.2 --> 0:33:28.2
+And this is one of the things that I've always operated.
+
+0:33:28.4 --> 0:33:31.2
+I've operated under the assumption this whole time
+
+0:33:31.2 --> 0:33:32.8
+that I wasn't going to be able to buy Bitcoin
+
+0:33:33.6 --> 0:33:37.9
+or at least take self-custody of my bitcoin in the future and i'm just trying to accumulate as
+
+0:33:37.9 --> 0:33:44.0
+much as possible for that point which is also one of the reasons why i drown out the short-term noise
+
+0:33:44.0 --> 0:33:48.9
+in terms of like trading and whatnot because i think it's a more of a long-term game and you're
+
+0:33:48.9 --> 0:33:55.3
+just trying to get as much bitcoin before they they close the spigots um but yeah like that
+
+0:33:55.3 --> 0:33:59.4
+could happen that could happen at any time so people should just always be aware of that and
+
+0:33:59.4 --> 0:34:24.2
+And then the other thing is, if you don't CoinJoin after you pull from these services, if we do hit the point where they end up criminalizing CoinJoin, saying it's illegal to use CoinJoin, saying you have to disclose all of your addresses, then the overwhelming majority of people are going to have to comply with this stuff because they will know your addresses.
+
+0:34:24.2 --> 0:34:26.4
+If they see stuff move, they will know your addresses.
+
+0:34:27.0 --> 0:34:30.4
+They'll know all your past and future transactions if you don't use CoinJoin.
+
+0:34:30.6 --> 0:34:34.9
+And because of timing analysis, like this is something that you have to do ahead of time.
+
+0:34:35.1 --> 0:34:42.6
+Because if you try and move large amounts of Bitcoin through these services, it's relatively easy to then to base it off of timing.
+
+0:34:42.7 --> 0:34:45.8
+You know, you see five Bitcoin move through a service.
+
+0:34:45.9 --> 0:34:47.4
+You see five Bitcoin leave.
+
+0:34:48.5 --> 0:34:50.5
+And you're able to make some conclusions.
+
+0:34:50.5 --> 0:34:57.0
+So it needs to be done over time and you need to be prepared because if you're not prepared, you're fucked.
+
+0:34:57.3 --> 0:35:04.2
+Yeah. And then on top of that, also taking into consideration exchange limits with moving that stuff off as the price is going up.
+
+0:35:04.2 --> 0:35:07.8
+So you could think that you'll be able to move all your Bitcoin off at once at one point.
+
+0:35:07.9 --> 0:35:17.5
+But if the price jumps up unexpectedly, which tends to happen every once in a while, you can find that you're only able to move a portion of your money off.
+
+0:35:17.6 --> 0:35:19.0
+So to keep that in mind as well.
+
+0:35:19.0 --> 0:35:22.6
+And I know that Cash App is working on increasing those limits, Freaks.
+
+0:35:22.8 --> 0:35:24.9
+So, patience.
+
+0:35:25.1 --> 0:35:27.8
+And again, yeah, they don't like the limits as much as you don't.
+
+0:35:27.8 --> 0:35:29.4
+No, they wish there was no limits.
+
+0:35:29.6 --> 0:35:29.8
+Yeah.
+
+0:35:30.9 --> 0:35:32.5
+All right, let's get on to some rosier news.
+
+0:35:32.8 --> 0:35:34.0
+Yeah, let's get excited.
+
+0:35:34.6 --> 0:35:36.1
+I'm super bullish this week.
+
+0:35:36.2 --> 0:35:37.8
+Did you see the CNBC fucking clip?
+
+0:35:38.0 --> 0:35:38.6
+Yes, I did.
+
+0:35:38.9 --> 0:35:41.4
+I didn't retweet your tweet because I retweeted American HODLs,
+
+0:35:41.4 --> 0:35:42.4
+but I thought yours was good.
+
+0:35:42.5 --> 0:35:43.3
+Are we not?
+
+0:35:44.2 --> 0:35:46.1
+I've been trying to stay humble, man.
+
+0:35:46.2 --> 0:35:47.4
+I've been trying to stay humble.
+
+0:35:47.4 --> 0:35:53.4
+i we've been counter trading cnbc for the longest time and cnbc is bullish it's usually a time that
+
+0:35:53.4 --> 0:35:58.1
+the price is going to go down well i don't trade but just like mentally counter trading but i don't
+
+0:35:58.1 --> 0:36:06.0
+think we've ever really seen cnbc like a panelist panel of cnbc people be that woke that we saw on
+
+0:36:06.0 --> 0:36:11.2
+that like they some of those quotes that were in that that fucking clip were the most bullish thing
+
+0:36:11.2 --> 0:36:17.0
+ever we've never seen them uh they get the value prop that was that was something it's like in a
+
+0:36:17.0 --> 0:36:22.2
+world of fiat currencies bitcoin will be the victor you know they said safe haven they called
+
+0:36:22.2 --> 0:36:28.4
+it a safe haven asset no that was uh that was a guy adami who said that particularly uh about in
+
+0:36:28.4 --> 0:36:32.8
+the world of fiat currencies bitcoin is a safe haven he actually came out a few weeks earlier
+
+0:36:32.8 --> 0:36:37.4
+and i hopped in his men she's like let's go boy uh because he said like we're going to look back
+
+0:36:37.4 --> 0:36:42.8
+in history and the federal reserve and their actions are going to be uh i'm paraphrasing here
+
+0:36:42.8 --> 0:36:47.1
+are going to be looked at as some of the most evil things that ever existed on this earth
+
+0:36:47.9 --> 0:36:56.2
+yeah i i that was the most bullish fucking cnbc clip i've ever seen i think we can uh most
+
+0:36:56.2 --> 0:37:04.2
+bullish mainstream media clip i've ever fucking seen absolutely insane i don't we i am always
+
+0:37:04.2 --> 0:37:10.8
+bullish you freaks know that but this next cycle is gonna like absolutely knock our fucking socks
+
+0:37:10.8 --> 0:37:16.7
+off like it's going to be insane i don't even unfathomable i don't think we can really truly
+
+0:37:16.7 --> 0:37:21.8
+fathom what we're about to witness here let's not get too let's not get too ahead of ourselves i'm
+
+0:37:21.8 --> 0:37:26.2
+super bullish you don't think this government action can throw water on this i think the
+
+0:37:26.2 --> 0:37:33.0
+government action is a response to how bullish the fundamentals are you know right um i mean
+
+0:37:33.0 --> 0:37:36.8
+individual bitcoiners could still get fucked and the price could pump right we could be cut off
+
+0:37:36.8 --> 0:37:42.8
+from self-custody they could be forcing disclosures they could be selectively enforcing people lying
+
+0:37:42.8 --> 0:37:48.1
+about the disclosures throwing big precedents at people you know big cases and bitcoin could still
+
+0:37:48.1 --> 0:37:52.4
+be pumping right yeah i think we could take solace in the fact that brian kelly wasn't on that panel
+
+0:37:52.4 --> 0:37:58.8
+he's usually like the number one uh indicator or contraindicator at the top shilling ripple
+
+0:37:58.8 --> 0:38:04.5
+shilling like not shilling ripple telling people how to buy ripple step by step like how do you
+
+0:38:05.6 --> 0:38:07.3
+No, I'm PolaniX.
+
+0:38:08.2 --> 0:38:10.1
+And then Litecoin as well.
+
+0:38:10.2 --> 0:38:14.1
+He shilled that at the top as Charlie Lee was dumping on all of us.
+
+0:38:14.8 --> 0:38:16.3
+Or anybody who had Litecoin.
+
+0:38:18.7 --> 0:38:19.8
+Wasn't dumping on me.
+
+0:38:23.4 --> 0:38:24.6
+That clip was so good.
+
+0:38:24.7 --> 0:38:28.9
+That clip is worthy of a cold open, just play it at the beginning of the podcast.
+
+0:38:29.1 --> 0:38:29.7
+That was crazy.
+
+0:38:29.8 --> 0:38:30.1
+All right.
+
+0:38:30.2 --> 0:38:31.2
+This is what we can segue into.
+
+0:38:31.2 --> 0:38:35.7
+We don't have it on the list either, but Brendan's fire a thread this week, I think.
+
+0:38:36.0 --> 0:38:37.5
+How long has he been going off of Twitter?
+
+0:38:37.8 --> 0:38:38.8
+I think like six months at least.
+
+0:38:39.0 --> 0:38:40.9
+We're fortunate enough to have him in Telegram.
+
+0:38:41.2 --> 0:38:52.6
+He came out of nowhere and dropped a thread, basically explaining the demographic tectonic shift that we're running into here in the United States, particularly.
+
+0:38:52.6 --> 0:39:20.2
+We have all the boomers entering retirement, and they've been passively investing in stocks and bonds for the last few decades, and they're going to have to pull that money out to finance their retirement, and that is going to cause a huge void in these markets, and the Fed is going to have to step in and print insane amounts of money as the participation rate in the economy falls,
+
+0:39:20.2 --> 0:39:27.8
+because as these boomers retire, again, they've been a demographic tailwind for quite a while now,
+
+0:39:27.8 --> 0:39:37.4
+and population growth has been falling as they've been accumulating wealth passively for the last few decades.
+
+0:39:37.4 --> 0:39:41.8
+So as they start to retire and pull that money out of the stock markets and the bond markets,
+
+0:39:42.0 --> 0:39:46.7
+there simply aren't enough people to fill that void that's going to be created.
+
+0:39:46.7 --> 0:39:48.6
+We haven't been fucking enough.
+
+0:39:49.2 --> 0:39:55.1
+there hasn't been enough fucking no bitcoin is fuck a lot yeah or at least like baby making
+
+0:39:55.1 --> 0:40:01.6
+a lot of baby making baby making on this podcast or that's weird never mind there's no baby making
+
+0:40:01.6 --> 0:40:07.0
+on the podcast no individuals that participate in the podcast have been baby making yes yes
+
+0:40:07.0 --> 0:40:16.6
+that's true um but no so this demographic uh shift in the workforce is about to slap us in
+
+0:40:16.6 --> 0:40:20.9
+the face and so the fed is going to be for i mean and that's you see trump tweeting about the stock
+
+0:40:20.9 --> 0:40:28.8
+market all the time like it is brendan mentioned it in his thread it is a uh uh an issue of national
+
+0:40:28.8 --> 0:40:35.4
+security now did you see well first of all love brendan he's a friend a very good friend of both
+
+0:40:35.4 --> 0:40:40.5
+of ours um he always gets me bullish he like has a special place in my heart like next to parker
+
+0:40:40.5 --> 0:40:46.6
+him and parker are like um i read their shit i watch their presentations and i just get really
+
+0:40:46.6 --> 0:40:55.3
+bullish um and i i would what did crypto bobby said uh in my menchies under under the cnbc thing
+
+0:40:55.3 --> 0:40:59.3
+and he's not wrong he's like matt just wakes up in the morning looks at the mirrors like stay
+
+0:40:59.3 --> 0:41:04.2
+humble stack stats stay humble stack stats i'm trying to remind myself like guys stacking stats
+
+0:41:04.2 --> 0:41:11.4
+is the easy part staying humble is the hard part um we saw this week uh jerome powell the fed chair
+
+0:41:11.4 --> 0:41:17.8
+uh he was giving a speech right and the stock market was pumping and then the stock market
+
+0:41:17.8 --> 0:41:24.4
+dropped and bitcoin went up right um yeah because he said it's pretty crazy like from a mac like
+
+0:41:24.4 --> 0:41:28.7
+it's really becoming a macro asset like it's turning into this macro i think the comments
+
+0:41:28.7 --> 0:41:35.2
+the comments the particular comments he made were about uh the budget deficit and if it stays
+
+0:41:35.2 --> 0:41:40.2
+on the track that it is on now it's going to be unsustainable and i guess he didn't mention
+
+0:41:40.2 --> 0:41:46.8
+lowering rates right which the not mention hurt as well yeah and it's actually funny
+
+0:41:46.8 --> 0:41:53.5
+arbed out pointed this out in the thread uh comparing powell's um comments earlier this
+
+0:41:53.5 --> 0:42:00.3
+week he also mentioned um cryptocurrencies uh particularly central bank currencies um
+
+0:42:00.3 --> 0:42:09.0
+central bank digital currencies in his speech and so we have uh munching butts coming out and saying
+
+0:42:09.0 --> 0:42:12.8
+that we need to nip this in the butt because we can't let like anonymous and illicit transactions
+
+0:42:12.8 --> 0:42:18.6
+happening and then our doubt said contrast this with pal's comments a day earlier on chinese plans
+
+0:42:18.6 --> 0:42:23.9
+for a stable coin a ledger where you know everybody's payments is not something that
+
+0:42:23.9 --> 0:42:28.7
+would be particularly attractive in the context of the u.s so we have more contradiction across
+
+0:42:29.4 --> 0:42:37.6
+u.s agencies and banks or the central banking system and the government i i think like an
+
+0:42:37.6 --> 0:42:43.2
+important part of growing up and becoming an adult is realizing that no one has any fucking clue what
+
+0:42:43.2 --> 0:42:49.2
+the fuck is going on that is very right yes and everyone's kind of just making it up as they go
+
+0:42:49.2 --> 0:42:56.3
+along and pretending that they're not right so that was like a major realization for me so once
+
+0:42:56.3 --> 0:43:02.5
+once you realize that um it all makes a lot more sense like we have no idea what what the plan is
+
+0:43:02.5 --> 0:43:07.5
+no one has like even the smartest people in the country they have no idea what the plan they might
+
+0:43:07.5 --> 0:43:11.5
+not even be that smart no this is i can't even the smartest people that's what i'm saying like
+
+0:43:11.5 --> 0:43:17.2
+i'm not saying that the smartest people in the country have you know positions of power i'm just
+
+0:43:17.2 --> 0:43:22.1
+saying that even the smartest people have no idea what the next step is where what direction do you
+
+0:43:22.1 --> 0:43:27.2
+take because we've never been in this situation before no and that's actually how i came to that
+
+0:43:27.2 --> 0:43:31.4
+realization and holy shit nobody knows what they're doing is when i worked in finance particularly
+
+0:43:31.4 --> 0:43:35.4
+following the fed and in their policies i was like oh my god these motherfuckers don't know
+
+0:43:35.4 --> 0:43:40.2
+what's going on how the hell does this happen that's when i that's when i dove headfirst into
+
+0:43:40.2 --> 0:43:44.2
+the bitcoin yeah i think you it becomes really obvious if you're a fed tea leaf watcher right
+
+0:43:44.2 --> 0:43:51.3
+yeah it comes blatantly obvious uh more bullish news we had jack malers on uh he came to the
+
+0:43:51.3 --> 0:43:56.4
+studio last week dropped the episode on tuesday bullish on jack bullish on jack uh we talked
+
+0:43:56.4 --> 0:44:04.4
+about his app uh strike and uh the path he took to building that and sort of the the i think it's
+
+0:44:04.4 --> 0:44:09.5
+a really good episode if you want to know uh the trade-offs that exist with uh the lightning
+
+0:44:09.5 --> 0:44:15.7
+network and the services built on top of it we're still figuring out the best way to use this but
+
+0:44:15.7 --> 0:44:20.6
+with that being said lightning stripe allows you to connect your bank account bank account to the
+
+0:44:20.6 --> 0:44:26.6
+app and then pay lightning payments right away and then less than a week later iterative capital
+
+0:44:27.6 --> 0:44:33.4
+drop the beta for a very similar app escher hub does the same exact thing i'm getting access to
+
+0:44:33.4 --> 0:44:40.8
+that beta uh hopefully tomorrow and we'll start testing it out and i did they uh iterative uh
+
+0:44:40.8 --> 0:44:50.3
+teased it with a little demonstration video in which they um bought a gift card on fold and as
+
+0:44:50.3 --> 0:44:56.1
+somebody's using fold and currently using a debit card because i don't want to spend sats uh to get
+
+0:44:56.1 --> 0:45:03.0
+sats back um you get more sats back if you do use lightning i believe so you do using uh something
+
+0:45:03.0 --> 0:45:04.6
+like Escher or Stripe
+
+0:45:04.6 --> 0:45:05.7
+where you're actually paying.
+
+0:45:05.9 --> 0:45:06.2
+Stripe, yeah.
+
+0:45:06.6 --> 0:45:08.5
+Where you're paying, Stripe, yeah, that's what I said.
+
+0:45:09.1 --> 0:45:10.0
+you're paying strike yes i said where I think that's what I said.
+
+0:45:10.0 --> 0:45:10.8
+I think you said Stripe.
+
+0:45:10.9 --> 0:45:11.2
+Might have.
+
+0:45:11.2 --> 0:45:11.6
+I got you.
+
+0:45:11.7 --> 0:45:12.0
+No worries.
+
+0:45:13.2 --> 0:45:16.2
+So if you use these apps, you hook it up to your bank account,
+
+0:45:16.4 --> 0:45:18.5
+and Fold just sees you're paying with Lightning,
+
+0:45:18.5 --> 0:45:20.5
+so you get more sats back, but you're really paying in fiat.
+
+0:45:20.6 --> 0:45:23.6
+Basically, you change who does the payment processing, right?
+
+0:45:23.6 --> 0:45:26.5
+Because Fold's able to give you a better rate
+
+0:45:26.5 --> 0:45:28.9
+because they don't have to convert the fiat to Bitcoin.
+
+0:45:31.3 --> 0:45:34.9
+But if you're paying, it depends what your price and your fees are,
+
+0:45:34.9 --> 0:45:39.3
+if you're paying on the escher or the strike side right because you that's that's the difference in
+
+0:45:39.3 --> 0:45:47.6
+the sats back is is fiat based fees um and like fiat to bitcoin act you know uh spread and like
+
+0:45:47.6 --> 0:45:55.0
+how like how what price you can buy that they also demoed it uh with funding a um a breeze wallet
+
+0:45:55.0 --> 0:46:01.6
+invoice um which i you know i thought was also just basically any lightning invoice you can pay
+
+0:46:01.6 --> 0:46:03.8
+and I think with Escher
+
+0:46:03.8 --> 0:46:04.9
+they're using Zelle
+
+0:46:04.9 --> 0:46:06.5
+as their integration
+
+0:46:07.2 --> 0:46:08.4
+which I have still
+
+0:46:08.4 --> 0:46:09.8
+I've never used Zelle
+
+0:46:09.8 --> 0:46:11.1
+I think Zelle works well
+
+0:46:11.1 --> 0:46:12.8
+I don't think any of my banks
+
+0:46:12.8 --> 0:46:13.7
+support Zelle yet
+
+0:46:13.7 --> 0:46:14.6
+I think Zelle is supported
+
+0:46:14.6 --> 0:46:15.3
+by Bank of America
+
+0:46:15.3 --> 0:46:16.6
+and Wells Fargo right now
+
+0:46:16.6 --> 0:46:17.9
+but yeah
+
+0:46:18.8 --> 0:46:20.0
+it's good to see
+
+0:46:20.0 --> 0:46:20.6
+just
+
+0:46:21.6 --> 0:46:23.1
+extending out the ecosystem
+
+0:46:23.1 --> 0:46:24.7
+and allowing people to
+
+0:46:24.7 --> 0:46:25.8
+that accept Bitcoin
+
+0:46:25.8 --> 0:46:27.0
+to support more
+
+0:46:28.5 --> 0:46:29.1
+users
+
+0:46:29.1 --> 0:46:30.2
+users that have never
+
+0:46:30.2 --> 0:46:31.5
+necessarily used Bitcoin
+
+0:46:31.5 --> 0:46:33.4
+can pay Lightning invoices,
+
+0:46:33.4 --> 0:46:36.1
+which is a really fucking big deal, I think.
+
+0:46:36.8 --> 0:46:40.0
+And just to reiterate, January of last year,
+
+0:46:40.0 --> 0:46:42.8
+I said that no exchanges were going to support Lightning.
+
+0:46:43.6 --> 0:46:47.4
+At a live show hosted by Iterative.
+
+0:46:47.5 --> 0:46:49.9
+And now Iterative has Escher app,
+
+0:46:50.0 --> 0:46:54.3
+which allows you to seamlessly go from your bank account to Lightning.
+
+0:46:55.4 --> 0:46:58.0
+I was owned in the best way possible.
+
+0:46:59.9 --> 0:47:07.0
+um this looks cool cold car releases a psbt faker tool oh you got the acronym right yeah i
+
+0:47:07.0 --> 0:47:13.0
+always do now yeah so this is for testing purposes you can fake a psbt yeah if you want to practice
+
+0:47:13.0 --> 0:47:18.3
+practice makes perfect practice makes perfect practice practice practice um that's actually
+
+0:47:18.3 --> 0:47:23.8
+what lee said yesterday when we were talking is that as somebody who considers herself not as
+
+0:47:23.8 --> 0:47:29.1
+technical as your advanced bitcoin user she's become more comfortable over time as she's
+
+0:47:29.1 --> 0:47:33.9
+practiced that she's received and sent more transactions if you are out there and you're
+
+0:47:34.6 --> 0:47:38.5
+you're have your coins on exchange you're just nervous because you don't think you're technically
+
+0:47:38.5 --> 0:47:42.5
+competent enough to do this stuff practice practice practice it gets easier over time
+
+0:47:42.5 --> 0:47:48.6
+i will i will be drilling that into people's heads as much as i can because as somebody who
+
+0:47:48.6 --> 0:47:54.3
+was nervous himself at one point too again the more you send the more you receive the more
+
+0:47:54.3 --> 0:47:58.7
+comfortable you get get your fucking hands dirty and also there's only three spots left in the
+
+0:47:58.7 --> 0:48:08.1
+citadel workshop in san francisco during bitcoin 2020 newsflash um tor browser version 9.0.5 is
+
+0:48:08.1 --> 0:48:13.5
+out uh so with this new release what are we getting i don't know just update they updated
+
+0:48:13.5 --> 0:48:19.8
+firefox they update a bunch of things just update your shit tour browser is great um if you're using
+
+0:48:19.8 --> 0:48:26.4
+a mac or windows it's like the most private you're gonna get on those platforms so it's really a
+
+0:48:26.4 --> 0:48:34.8
+really good browser this release updates firefox to six 68.5.0 esr no script to 11.0.13 and on
+
+0:48:34.8 --> 0:48:41.8
+desktop tour to 0.4.2.6 yeah it's a maintenance release and then they released uh an update to
+
+0:48:41.8 --> 0:48:49.1
+tails which is a little bit bigger of a release for bitcoiners because so tails is the tour projects
+
+0:48:49.1 --> 0:48:56.4
+um operating system it's the idea is that you put tails on a usb stick you run on a computer
+
+0:48:56.4 --> 0:49:00.8
+it doesn't store anything on the computer when you pull the usb stick it's not supposed to store
+
+0:49:00.8 --> 0:49:05.0
+anything on the computer when you pull the usb stick it wipes everything um and it has tour
+
+0:49:05.0 --> 0:49:12.1
+built in and it has Electrum built in. So it was always a very user-friendly way to set up a pretty
+
+0:49:12.1 --> 0:49:16.3
+private cold storage wallet, especially if you never connected to the internet. But even if you
+
+0:49:16.3 --> 0:49:21.6
+connected to Tor, it would broadcast through Tor. You are trusting Electrum servers, which are
+
+0:49:21.6 --> 0:49:24.5
+probably run by chain analysis companies, but at least they don't have your IP address.
+
+0:49:24.8 --> 0:49:29.5
+One of the issues was if you wanted to use a hardware wallet, you had to install the packages
+
+0:49:29.5 --> 0:49:33.7
+separately every time because Tails doesn't remember anything. You had to do it every time.
+
+0:49:33.7 --> 0:49:37.4
+Now they have the Trezor package built in, so you run Tails.
+
+0:49:37.7 --> 0:49:43.2
+You can just immediately connect your Trezor to it without connecting it to the Internet or anything like that, which is pretty dope.
+
+0:49:43.4 --> 0:49:45.1
+Yeah, just a fantastic tool.
+
+0:49:45.9 --> 0:49:50.3
+Everyone should have just a USB drive with Tails on it just whenever they need it.
+
+0:49:51.6 --> 0:49:53.9
+You know, Tor has a lot of tradeoffs.
+
+0:49:54.6 --> 0:49:59.8
+Who knows if it's probably secure against everyone except the U.S. government.
+
+0:50:00.3 --> 0:50:02.3
+Maybe it's secure against the U.S. government.
+
+0:50:02.5 --> 0:50:03.2
+No one really knows.
+
+0:50:03.7 --> 0:50:09.7
+Um, but tails is the easiest way to do it without shooting yourself in the foot, uh,
+
+0:50:09.8 --> 0:50:14.7
+because it's just like, everything is purpose built to be as, as private as possible while
+
+0:50:14.7 --> 0:50:16.4
+still being relatively user friendly.
+
+0:50:16.6 --> 0:50:20.6
+Like it's, um, you know, my, my grandma can't use it.
+
+0:50:20.6 --> 0:50:25.6
+My mom can't use it, but a lot of my peers who are not necessarily that technically proficient
+
+0:50:25.6 --> 0:50:26.6
+are able to use tails.
+
+0:50:26.8 --> 0:50:27.3
+So check it out.
+
+0:50:27.4 --> 0:50:28.5
+Get your hands dirty freaks.
+
+0:50:28.6 --> 0:50:29.2
+Get your hands dirty.
+
+0:50:29.2 --> 0:50:35.5
+this is actually uh very uh encouraging to see too uh next release a wasabi wallet will be signed
+
+0:50:35.5 --> 0:50:41.4
+with the proper apple code sign so you're not going to get that weird uh this is untrusted
+
+0:50:41.4 --> 0:50:47.3
+application immediately throw it out and move it to the trash like dude so so this helps them with
+
+0:50:47.3 --> 0:50:52.4
+the virus scan things we were talking about supposedly um but it also helps because
+
+0:50:53.4 --> 0:50:58.0
+not enough of you freaks are verifying your pgp signatures which you should be doing
+
+0:50:58.0 --> 0:51:07.0
+so at least that it will be signed through this apple you know closed system bullshit it's like
+
+0:51:07.0 --> 0:51:13.7
+a closed centralized system um but at least it's some kind of check that's being done here if you're
+
+0:51:13.7 --> 0:51:18.9
+not verifying with pgp you should absolutely verify with pgp and then also on top of that it
+
+0:51:18.9 --> 0:51:25.0
+will it won't scare people out of using uh the software so it'd be nice if other bitcoin projects
+
+0:51:25.0 --> 0:51:30.2
+could try and go this route i understand a lot will be denied and apple might crack down on
+
+0:51:30.2 --> 0:51:36.2
+say that you're not allowed to um but if they're allowing wasabi then you know maybe others that
+
+0:51:36.2 --> 0:51:41.8
+aren't currently being um you know that aren't current part of the project i think you have to
+
+0:51:41.8 --> 0:51:46.6
+pay a little bit for it really it's like 100 a year or something like that we'll pay to play
+
+0:51:46.6 --> 0:51:54.0
+action um but it's just good it's good to have uh so that's it's really good to see yeah and again
+
+0:51:54.0 --> 0:51:59.2
+and there's a little bit of a little less fearful when you're downloading that software yeah and
+
+0:51:59.2 --> 0:52:05.8
+it's just nice that it has the built-in verification um you should still verify through pgp um if
+
+0:52:05.8 --> 0:52:15.2
+you're running a mac um i think it's gpgtools.org is the easiest way to use pgp on a mac um don't
+
+0:52:15.2 --> 0:52:20.3
+be overwhelmed it's not that difficult uh if you have any issues you can dm me you're gonna stop
+
+0:52:20.3 --> 0:52:24.8
+moving your face like away i keep moving my face away from the mic so i apologize to you guys for
+
+0:52:24.8 --> 0:52:30.0
+leaving you and coming back to you and leaving you and coming back to you but gpg tools check it out
+
+0:52:30.9 --> 0:52:38.5
+very easy to use um and verify your pgp signatures why do we verify our pgp signatures because if
+
+0:52:38.5 --> 0:52:46.1
+wasabi server that that gives you the download gets or any other server the server that gives
+
+0:52:46.1 --> 0:52:51.6
+your bitcoin core gets compromised and someone puts a fake bitcoin core up there that takes your
+
+0:52:51.6 --> 0:52:58.1
+money the only way to tell if it's been changed is verifying the pgp signature so so the person
+
+0:52:58.1 --> 0:53:05.4
+who uploaded the file could still fuck you but at least you know that it hasn't changed since the
+
+0:53:05.4 --> 0:53:09.3
+person uploaded the file you know someone malicious hasn't and we saw that with monero
+
+0:53:09.3 --> 0:53:14.7
+where someone malicious got onto monero's website switched the file so if you downloaded you
+
+0:53:14.7 --> 0:53:19.4
+downloaded a malicious file if you verified with pgp you would know that it got changed and someone
+
+0:53:19.4 --> 0:53:23.7
+did notice like a half an hour in because they verified it um so the more people we have
+
+0:53:23.7 --> 0:53:31.1
+verifying it it also gives like kind of a crowd immunity yes um i need to get more uh more up on
+
+0:53:31.1 --> 0:53:38.4
+my pgp i got you let's do it let's have a bitcoin day after the baby we do need that um another
+
+0:53:38.4 --> 0:53:45.0
+light news item here block stream announced that uh lbtc is now available on bisque so if you want
+
+0:53:45.0 --> 0:53:50.7
+to jump on the liquid network and trade via bisque uh you can do that now i actually i mean we talked
+
+0:53:50.7 --> 0:53:56.2
+about the btc pay integration i said it was like kind of non-story the combination of btc pay plus
+
+0:53:56.2 --> 0:54:03.0
+bisque is like kind of a nice one two punch to try and make liquid a little bit more censorship
+
+0:54:03.0 --> 0:54:10.0
+resistant. It is still semi-custodial. It's not as censorship resistant as Bitcoin. But if you
+
+0:54:10.0 --> 0:54:15.9
+have BISC, you can pretty much, you know, I mean, BISC doesn't have great liquidity, and I doubt
+
+0:54:15.9 --> 0:54:23.3
+they have much liquidity for liquid out of anything. But if they do get some kinds of
+
+0:54:23.3 --> 0:54:30.8
+liquidity there, then you're able to move in and out without any KYC, which is like a prerequisite
+
+0:54:30.8 --> 0:54:36.3
+to try and make this censorship resistant um and then with btc pay you're able to receive right
+
+0:54:36.3 --> 0:54:42.0
+you're able to receive it without kyc so yes it's an interesting one-two punch it's it's something
+
+0:54:42.0 --> 0:54:47.7
+to watch i i wonder if they're going to have a coin joint implementation um with so so liquid
+
+0:54:47.7 --> 0:54:53.9
+we've said this in the past has confidential transactions um so that masks the amount
+
+0:54:55.8 --> 0:54:58.2
+and masks the asset type.
+
+0:54:58.4 --> 0:55:02.4
+So you could be sending like bitsy, shitty exchange token
+
+0:55:02.4 --> 0:55:03.9
+or you could be sending LBTC.
+
+0:55:04.2 --> 0:55:06.9
+No one knows whether or not you're sending which
+
+0:55:06.9 --> 0:55:09.1
+or the amount, but they know sender and receiver.
+
+0:55:09.6 --> 0:55:11.4
+So you really get the privacy gains
+
+0:55:11.4 --> 0:55:13.0
+if you mix that with a coin join.
+
+0:55:14.1 --> 0:55:15.8
+Afterwards, when you get out of the exchange.
+
+0:55:16.0 --> 0:55:17.4
+Yeah, you like mix that with a coin join.
+
+0:55:17.6 --> 0:55:18.6
+So it should be interesting to see
+
+0:55:18.6 --> 0:55:20.8
+if they implement some kind of coin join implementation.
+
+0:55:22.4 --> 0:55:23.8
+Just something to be aware of
+
+0:55:23.8 --> 0:55:30.4
+and keep an eye on uh i don't really have like any day-to-day usage of liquid but i did try it
+
+0:55:30.4 --> 0:55:37.2
+with sideshift.ai and green wallet and the you know sideshift is completely centralized but they
+
+0:55:37.2 --> 0:55:42.3
+don't do kyc and it's relatively seamless experience yeah i've never i haven't tried
+
+0:55:42.3 --> 0:55:48.5
+out liquid yet either yeah um you should try with green wallet and sideshift just check it out i'll
+
+0:55:48.5 --> 0:55:48.9
+I'll check it out.
+
+0:55:49.0 --> 0:55:49.9
+I'll check it out this week.
+
+0:55:50.2 --> 0:55:51.2
+Bitcoin Saturdays.
+
+0:55:53.0 --> 0:55:54.4
+Another interesting news item.
+
+0:55:54.5 --> 0:55:55.9
+We want to keep you guys abreast of this.
+
+0:55:56.0 --> 0:56:01.2
+We've been talking about BipTapper, which recently got broken up into three Bips, Bip340 through 342.
+
+0:56:03.4 --> 0:56:18.4
+Brian Bishop, at Kanzure, K-A-N-Z-U-R-E on Twitter, announced Sunday afternoon that a group of anonymous, quote-unquote group of anonymous devs, was relaying a message through him to the Bitcoin mailing list.
+
+0:56:18.5 --> 0:56:22.8
+with critiques of these BIPs, BIP Taproot particularly.
+
+0:56:23.9 --> 0:56:26.8
+And the main claim, this is from Lucas Nuzzi,
+
+0:56:27.1 --> 0:56:28.1
+at Lucas Nuzzi on Twitter.
+
+0:56:29.3 --> 0:56:32.4
+So the main claim that this Anon group of developers is making
+
+0:56:32.4 --> 0:56:35.3
+is it would be safer to implement MAS,
+
+0:56:35.4 --> 0:56:37.5
+which is Merkulai's abstract syntax trees,
+
+0:56:37.8 --> 0:56:41.3
+the technology that enables Taproot as a standalone BIP
+
+0:56:41.3 --> 0:56:44.4
+as opposed to MAS plus Schnorr equals Taproot,
+
+0:56:44.7 --> 0:56:45.6
+albeit simpler.
+
+0:56:45.6 --> 0:56:52.0
+uh he lucas isn't convinced that's a good approach and uh i believe matt corallo and insta gibbs
+
+0:56:52.0 --> 0:56:58.5
+also came out publicly and on my radar and said they weren't convinced by the uh critiques either
+
+0:56:58.5 --> 0:57:04.6
+it does seem like it's a pretty big mass shill um but uh i just want you guys know that shill
+
+0:57:04.6 --> 0:57:11.8
+mast shill oh mast shill yeah um i just want to let you guys know this critique is out there
+
+0:57:11.8 --> 0:57:13.6
+It's good to see critiques in general.
+
+0:57:13.8 --> 0:57:14.4
+Yes, it is.
+
+0:57:15.1 --> 0:57:17.8
+I don't really know enough to discuss the actual critique,
+
+0:57:17.8 --> 0:57:19.2
+but it's good to see critiques.
+
+0:57:19.3 --> 0:57:21.8
+We've talked about this on the pod that we want to see more critiques.
+
+0:57:22.5 --> 0:57:26.8
+I think someone was footing it,
+
+0:57:27.0 --> 0:57:28.8
+saying that it could be a chain analysis.
+
+0:57:29.8 --> 0:57:30.5
+Did you see that?
+
+0:57:30.6 --> 0:57:31.4
+I did not see that.
+
+0:57:32.5 --> 0:57:34.6
+But since we can't explain it,
+
+0:57:34.6 --> 0:57:38.9
+I'll read why Lucas thinks that the critiques are not unwarranted,
+
+0:57:39.0 --> 0:57:40.7
+but aren't that good.
+
+0:57:40.7 --> 0:57:44.8
+mostly a complexity thing right yeah one of the biggest benefits of taproot is that it makes the
+
+0:57:44.8 --> 0:57:49.8
+outputs in a transaction indistinguishable from each other that necessarily requires snore's key
+
+0:57:49.8 --> 0:57:55.3
+aggregation within the tree it would be tricky to implement if both were to be separated i get the
+
+0:57:55.3 --> 0:57:59.7
+point on complexity and audibility and that the anon group is bringing up but to be frank
+
+0:57:59.7 --> 0:58:05.2
+there's a lot about taproot that i still don't understand what i have seen is that the current
+
+0:58:05.2 --> 0:58:10.2
+implementation path for these bips has already been simplified considerably even for dummies
+
+0:58:10.2 --> 0:58:15.5
+like me within the initial scope of snore for example was cross put excuse me cross input
+
+0:58:15.5 --> 0:58:20.0
+aggregation which is a way to aggregate all inputs in a transaction into a single one
+
+0:58:20.0 --> 0:58:25.3
+huge potential especially for coin joins but also very complex for this reason the current
+
+0:58:25.3 --> 0:58:31.0
+implementation is much simpler with moosig what peter willa and others discovered while
+
+0:58:31.0 --> 0:58:35.5
+researching snore was that cross input aggregation could be implemented via a generalized version of
+
+0:58:35.5 --> 0:58:40.8
+tap root g root which is yet another reason why mass can be an incredibly useful technology if
+
+0:58:40.8 --> 0:58:47.0
+combined with schnor lucas isn't convinced that the risk of splitting mast and schnor outweighs
+
+0:58:47.0 --> 0:58:50.9
+the potential benefits of both technologies combined especially when it comes to privacy
+
+0:58:50.9 --> 0:58:56.4
+having said that the point on the need for more thorough technical feedback on these bips still
+
+0:58:56.4 --> 0:59:03.0
+stands uh the more feedback the better the more clarity that comes out of it uh it's even if these
+
+0:59:03.0 --> 0:59:08.3
+questions are sure these concerns are shot down more clarity comes out of the stuff i i mean i
+
+0:59:08.3 --> 0:59:16.3
+have two two quick comments i mean the first thing is i fucking love um that bitcoiners are
+
+0:59:16.3 --> 0:59:21.1
+so ethical and the imposter syndrome is so real that we all consider ourselves dummies along the
+
+0:59:21.1 --> 0:59:25.7
+whole level of bitcoin understanding and it's just a bunch of dumb asses running the whole network
+
+0:59:25.7 --> 0:59:31.3
+because we're all um a lot of people are the majority of people are very humble about it and
+
+0:59:31.3 --> 0:59:35.7
+I really respect that like Lucas called himself a dummy there like he's not a
+
+0:59:35.7 --> 0:59:43.8
+dummy right and the the other thing is it really goes to show I think how great
+
+0:59:43.8 --> 0:59:50.0
+bitcoins bit processes evolved to this point where we could have you know people
+
+0:59:50.0 --> 0:59:55.8
+say you know I've just I mean me personally I've disagreed with so many
+
+0:59:55.8 --> 0:59:59.4
+things that pompous said so many things that other like crypto influencers have
+
+0:59:59.4 --> 1:00:03.6
+said and then people come and they go with a complaint what why do these
+
+1:00:03.6 --> 1:00:04.4
+people that are
+
+1:00:04.7 --> 1:00:09.4
+That are like targeting the lowest common denominator have an oversized voice in the community.
+
+1:00:09.8 --> 1:00:18.8
+But meanwhile, we have people who are just completely anonymous, a group of people or one person just submits this to the to the mailing list.
+
+1:00:18.9 --> 1:00:23.9
+Right. And it gets real responses. It gets real thought and real responses put towards it.
+
+1:00:23.9 --> 1:00:25.9
+This is just completely anonymous, though. Right.
+
+1:00:26.6 --> 1:00:36.5
+So it's literally the exact opposite of saying that a crypto influencer has oversized influence on actual real Bitcoin things, right?
+
+1:00:36.9 --> 1:00:38.3
+No, I completely agree.
+
+1:00:38.5 --> 1:00:39.2
+Really great to see.
+
+1:00:39.4 --> 1:00:40.2
+Very good to see.
+
+1:00:40.4 --> 1:00:42.6
+And yeah, we need to be as critical as possible.
+
+1:00:42.9 --> 1:00:48.1
+Again, I think this is an imperative technology and we should treat it as such.
+
+1:00:48.1 --> 1:00:54.3
+and that means scouring for any potential hiccups
+
+1:00:54.3 --> 1:00:56.3
+and any upgrades that we have going forward.
+
+1:00:57.2 --> 1:00:59.5
+So, yeah, this is out there.
+
+1:00:59.7 --> 1:01:04.3
+Be aware of it and do more research into Taproot
+
+1:01:04.3 --> 1:01:06.8
+and what it can enable.
+
+1:01:07.2 --> 1:01:10.4
+And, yeah, I just thought, just to put my two sats in there,
+
+1:01:10.6 --> 1:01:14.5
+after the vigorous review process that involved hundreds of people,
+
+1:01:14.9 --> 1:01:17.8
+I found it a little weird that this was coming out after that,
+
+1:01:17.8 --> 1:01:21.9
+like how come this wasn't brought up during the review process the reason the chain analysis
+
+1:01:23.4 --> 1:01:30.5
+uh fud was circulating was because it seemed like the person who responded wasn't aware of
+
+1:01:30.5 --> 1:01:37.7
+the privacy benefits of having them increase uh combined yeah um so so so it seems unlikely that
+
+1:01:37.7 --> 1:01:41.7
+they wouldn't be aware of it so maybe they're just disregarding that aspect because they're
+
+1:01:41.7 --> 1:01:47.0
+really trying to torpedo it was the reason but you know like look everyone should try and steelman
+
+1:01:47.0 --> 1:01:52.0
+the shit out of fucking taproot steel man it but before we implement it it's best that everyone
+
+1:01:52.0 --> 1:01:56.6
+tries to fucking steel man it i want i want as much as possible as much critique as possible
+
+1:01:56.6 --> 1:02:06.3
+yes um more critique the better uh speaking of chain analysis uh coindesk dropped a story uh
+
+1:02:06.3 --> 1:02:11.7
+basically broke down the government agencies that are paying for chain analysis chain analysis works
+
+1:02:11.7 --> 1:02:19.2
+for us we pay for chain analysis i helped pay for chain analysis through my tax dollars was it over
+
+1:02:19.2 --> 1:02:25.1
+10 million dollars they've received over the last four years from the irs alone i thought that was
+
+1:02:25.1 --> 1:02:33.0
+from everyone that's just the irs oh no no well no yeah just the irs since 20 i thought that was
+
+1:02:33.0 --> 1:02:40.4
+a cumulative number well in 2018 the irs paid 3.3 million dollars it might be cumulative it is
+
+1:02:40.4 --> 1:02:45.3
+cumulative you're right all the agencies overall four years is like 10 million but it's escalating
+
+1:02:45.3 --> 1:02:48.7
+they're paying more and more every year they're spending more and more money on this shit
+
+1:02:49.9 --> 1:02:56.2
+um and they're aware you know and if they don't understand bitcoin they pay chain analysis to
+
+1:02:56.2 --> 1:03:00.2
+understand it for them and they have this little tool it's they call a reactor and they get to see
+
+1:03:00.2 --> 1:03:04.9
+they get to click buttons and see the flow of the bitcoin transactions if you're working at
+
+1:03:04.9 --> 1:03:10.6
+chain analysis or any of these other chain analysis comp chain analysis like talk about like
+
+1:03:10.6 --> 1:03:16.7
+confusing there's a company chain alysis which does chain analysis it's a good name now there's
+
+1:03:16.7 --> 1:03:20.5
+others like elliptic if you're working for these companies and listen to these podcasts what the
+
+1:03:20.5 --> 1:03:24.7
+fuck are you doing like do you care about liberty in the digital age are you trying to
+
+1:03:25.2 --> 1:03:30.4
+fuck over your fellow humans just think about that you know the money they like the money yeah
+
+1:03:30.4 --> 1:04:00.3
+I that that's why I think you know fuck fuck appealing to ethics appealing to morality like we need to have the tools in place to to render their business obsolete that's the only real Bitcoin way to solve this that's the only real solution here but it is extremely frustrating to see our tax dollars being spent on on this kind of surveillance technology but but people have to realize like every single Bitcoin
+
+1:04:00.3 --> 1:04:06.3
+transaction you send is recorded on a ledger forever like we're all bullish on bitcoin here
+
+1:04:06.3 --> 1:04:11.3
+we think the bitcoin blockchain is going to last forever all of your transactions on this chain
+
+1:04:11.3 --> 1:04:18.4
+for fucking ever you submit kyc docs the chinese will get those kyc docs keep that in mind they
+
+1:04:18.4 --> 1:04:23.0
+will see all your past and future transactions if you do not educate yourself on bitcoin privacy
+
+1:04:23.6 --> 1:04:28.4
+then people you don't want to know all of your past future transactions your net worth your
+
+1:04:28.4 --> 1:04:33.3
+salary everything will be able to see that and you have to take it into your own hands
+
+1:04:33.3 --> 1:04:40.1
+are we larping here like is bitcoin sufficient enough we're half larping because we're very
+
+1:04:40.1 --> 1:04:47.6
+public bitcoiners so we could potentially get very fucked here and i'm aware of that freaks i know i
+
+1:04:47.6 --> 1:04:52.9
+know that we could get fucked here i do not want to go to jail for 30 years i am a patriot i love
+
+1:04:52.9 --> 1:04:57.2
+this country i wish this country went in a better direction i think we can push this country in a
+
+1:04:57.2 --> 1:05:01.2
+better direction it's important but it's also important that you take your rights into your
+
+1:05:01.2 --> 1:05:07.4
+own hands that you realize privacy isn't fucking criminal um and the first step there is to educate
+
+1:05:07.4 --> 1:05:16.1
+yourself 6102 bitcoin our buddy on twitter um has a a website that that lists very good privacy
+
+1:05:16.1 --> 1:05:23.5
+resources i i obviously have a vanity domain that connects to that's btcprivacy.org btcprivacy.org
+
+1:05:23.5 --> 1:05:29.3
+educate yourself and and stand up do you are you confident that bitcoin's privacy will get better
+
+1:05:29.3 --> 1:05:35.8
+throughout time i am no i am cautiously bullish as we said last i'm cautiously optimistic
+
+1:05:35.8 --> 1:05:40.9
+lightning specifically has made me way more optimistic than i was before
+
+1:05:40.9 --> 1:05:46.1
+and the privacy benefits that could potentially come from lightning but i think that people
+
+1:05:46.1 --> 1:05:54.1
+cannot get complacent this is the most uh important issue here in terms of bitcoin succeeding i mean
+
+1:05:54.1 --> 1:05:59.3
+i i think bitcoin's value prop fails if every single bitcoin holder gets is is easily identified
+
+1:05:59.3 --> 1:06:06.8
+and and attacked basically right yeah no i i agree i agree wholeheartedly that's what i mentioned in
+
+1:06:06.8 --> 1:06:12.9
+the bend today too like i see this is also a product of the era of bitcoin in which we live
+
+1:06:12.9 --> 1:06:17.6
+where we're highly dependent on these centralized services that take KYC, AML.
+
+1:06:17.7 --> 1:06:21.1
+As we move closer to a closed loop Bitcoin economy,
+
+1:06:21.6 --> 1:06:23.8
+I think this stuff will get better as well.
+
+1:06:24.3 --> 1:06:25.8
+Yeah, but the closed loop is far away, right?
+
+1:06:26.1 --> 1:06:26.7
+It is far away, yes.
+
+1:06:26.7 --> 1:06:31.2
+We need solutions here now for the people that will inevitably go through KYC.
+
+1:06:31.4 --> 1:06:35.1
+Bitcoiners like to talk a big game about being anti-KYC.
+
+1:06:35.2 --> 1:06:36.5
+I fucking hate KYC.
+
+1:06:36.7 --> 1:06:38.6
+I use Cash App, right?
+
+1:06:38.6 --> 1:06:39.9
+I use a KYC service.
+
+1:06:39.9 --> 1:06:44.0
+I try and limit my KYC exposure, but I have to use a KYC service.
+
+1:06:44.2 --> 1:06:49.0
+I think the majority of people listening to this podcast right now are buying their Bitcoin.
+
+1:06:49.3 --> 1:06:52.4
+They're stacking their sats through a KYC service.
+
+1:06:52.6 --> 1:06:58.5
+Even though we all hate KYC and we talk big games on Twitter, the majority of us are doing that.
+
+1:06:58.6 --> 1:07:05.8
+So we need to have solutions in place where people that are using KYC services can lessen their privacy burden.
+
+1:07:05.8 --> 1:07:13.2
+and that's why i'm really supportive of things like btc pay wasabi and and whirlpool and samurai
+
+1:07:13.2 --> 1:07:18.2
+just samurai in general that it's it's very important it's it's it's the most and join
+
+1:07:18.2 --> 1:07:22.0
+market i'm sorry guys i'm sorry i don't mention join market enough i think it could be more
+
+1:07:22.0 --> 1:07:28.7
+user-friendly we're thinking about starting some bounty programs uh in that regard but i i all of
+
+1:07:28.7 --> 1:07:33.4
+these services any and lightning you know all these services that help with privacy all these
+
+1:07:33.4 --> 1:07:37.8
+tools that help with privacy all these projects that help with privacy it's super important it is
+
+1:07:37.8 --> 1:07:42.6
+probably the most important aspect of bitcoin right now perfect segue into the next topic
+
+1:07:42.6 --> 1:07:52.2
+which is uh pay swap on lightning um our z-man our z-man our beast uh if we had val here she
+
+1:07:52.2 --> 1:08:00.0
+could tell us the exact z i'm gonna try and do z m n s c p no i think you missed a j
+
+1:08:00.0 --> 1:08:03.0
+No, did I isn't there a J in there? I don't know
+
+1:08:04.6 --> 1:08:08.0
+Z no, I got it right ZMN SCP X J
+
+1:08:08.7 --> 1:08:09.8
+The J was late
+
+1:08:11.3 --> 1:08:14.9
+Okay, freaks you decide if we give it to him or not. I don't know. I don't know better
+
+1:08:14.9 --> 1:08:19.3
+But Z man Z man proposed this it was his initial
+
+1:08:19.8 --> 1:08:25.0
+We talked about page swap which is on chain a page swap was inspired by this
+
+1:08:25.0 --> 1:08:35.1
+The idea is that you send a self-payment through Lightning, and then one of your routing fees to one of the nodes that routes you is actually the payment.
+
+1:08:35.3 --> 1:08:42.6
+So the payment's going along, it gets back to you, but on the way, it pays a routing fee to someone who is, that's the actual payment.
+
+1:08:42.8 --> 1:08:48.8
+Yeah, so it's a self-payment, and if there is a drawback to this, it's just it may be a little bit more expensive because you're making more hops.
+
+1:08:49.1 --> 1:08:50.3
+You have to pay fees along the way.
+
+1:08:51.1 --> 1:08:54.2
+But it does seem like it could help with privacy.
+
+1:08:55.0 --> 1:09:02.8
+Aaron Van Weirdem, the great Aaron Van Weirdem, wrote a piece on this particular proposal.
+
+1:09:02.8 --> 1:09:06.6
+So if you guys want to go check that out, we are definitely going to be linking that in the show notes.
+
+1:09:09.3 --> 1:09:11.0
+Oh, all right.
+
+1:09:11.3 --> 1:09:11.7
+What?
+
+1:09:11.9 --> 1:09:13.7
+What is this coronavirus close contact app?
+
+1:09:14.0 --> 1:09:15.2
+Did you not see this?
+
+1:09:15.4 --> 1:09:15.7
+No.
+
+1:09:16.0 --> 1:09:21.1
+So the Chinese government is leveraging their surveillance state to create this close contact app.
+
+1:09:21.1 --> 1:09:33.2
+You put in your government ID number, and it uses the surveillance of you and the surveillance of known infected people to tell you if you've been in close contact with those people.
+
+1:09:33.4 --> 1:09:37.3
+So it uses the surveillance on both sides, and they sell it to you as a benefit.
+
+1:09:37.6 --> 1:09:43.0
+But it's only possible because they track every single one of their citizens way too fucking much.
+
+1:09:43.3 --> 1:09:44.1
+That's scary.
+
+1:09:44.7 --> 1:09:46.1
+Scary as fuck.
+
+1:09:47.1 --> 1:09:54.7
+and uh another topic i talked about lee yesterday uh i officially am not going to be talking about
+
+1:09:54.7 --> 1:09:58.2
+the coronavirus on twitter anymore because i'm so fucking confused i have no idea what's going on
+
+1:09:58.2 --> 1:10:04.9
+i've had people in china uh and around china reach out to me and say uh some of the stuff
+
+1:10:04.9 --> 1:10:10.8
+i've been posting on twitter is a bit alarmist and uh probably shouldn't be i mean i don't know
+
+1:10:10.8 --> 1:10:14.8
+again i don't know i don't know what's going on i appreciate that as well i think i've uh
+
+1:10:15.4 --> 1:10:20.2
+reached out to you a little bit about it because because the problem is we can't verify any of this
+
+1:10:20.2 --> 1:10:27.7
+fucking information um i you know this is like really one of the first times where you see uh
+
+1:10:27.7 --> 1:10:35.1
+on social media the inability to verify video specifically there's a lot of video that's been
+
+1:10:35.1 --> 1:10:40.6
+coming out that we're we're not really sure where it's coming from what it's showing um and and this
+
+1:10:40.6 --> 1:10:46.1
+is before we we haven't even hit the deep fake era yet guys like we're about to hit the deep fake
+
+1:10:46.1 --> 1:10:51.0
+era but right now we're in the the era where you can post a video you can post an alarmist claim
+
+1:10:51.0 --> 1:10:55.8
+with it and no one really knows what the fuck is going on um and as bitcoiners we're not supposed
+
+1:10:55.8 --> 1:10:59.8
+to trust we're supposed to verify and it's just really hard to verify i'm gonna try and be better
+
+1:10:59.8 --> 1:11:05.6
+i'm gonna try and be better hand up hand up i could be better all right um and this is actually
+
+1:11:05.6 --> 1:11:11.5
+pretty fucked up talking about the government spying on you and backdooring shit the cio
+
+1:11:11.5 --> 1:11:17.6
+cio the cia uh owned an encryption company that was purported to be private and that was
+
+1:11:17.6 --> 1:11:23.6
+facilitating global like 70 years or something insane yeah they had a front company that was
+
+1:11:23.6 --> 1:11:28.6
+selling encryption uh technology to other governments around the world they were like
+
+1:11:28.6 --> 1:11:34.1
+the leading company yeah backdoor they had a backdoor they could read everything yeah crypto
+
+1:11:34.1 --> 1:11:40.4
+AG and they sold all their assets in 2018 so it was operating from like after
+
+1:11:40.4 --> 1:11:45.3
+World War two in partnership with the West German government which if you're
+
+1:11:45.3 --> 1:11:50.0
+part of our generation hasn't existed in our lifetime but they partnered with
+
+1:11:50.0 --> 1:11:54.6
+them and they sold this encryption technology starting from physical
+
+1:11:54.6 --> 1:11:59.4
+encryption all the way to chips in modern-day encryption to governments
+
+1:11:59.4 --> 1:12:05.5
+um not the two major adversaries not to china and russia because they understand do their own
+
+1:12:05.5 --> 1:12:10.7
+in-house stuff um but latin america to pretty much every other government and they were just
+
+1:12:10.7 --> 1:12:18.0
+tracking everything and this is why it's so ironic that the u.s government is scared about huawei
+
+1:12:18.0 --> 1:12:24.2
+having 5g access everywhere which i am also scared about huawei because they are definitely
+
+1:12:24.2 --> 1:12:29.9
+going to track everything and have backdoors to track everything um the u.s government knows that
+
+1:12:29.9 --> 1:12:34.7
+because we do that to everybody else right and we've been doing that to them for decades it's
+
+1:12:34.7 --> 1:12:40.7
+all fucked there's no such thing as a secure backdoor you have a backdoor if if we can access
+
+1:12:40.7 --> 1:12:46.6
+this backdoor then other other nation states other malicious individuals entities can then
+
+1:12:46.6 --> 1:12:52.4
+also access that backdoor um and everyone is less secure for it you can't secure the majority of
+
+1:12:52.4 --> 1:13:00.8
+people um if if you choose if if you're able to surveil everyone the majority of people will never
+
+1:13:00.8 --> 1:13:08.1
+be safe and so you have to prioritize the majority of people over um your will to have control over
+
+1:13:08.1 --> 1:13:13.4
+a small minority yeah and this is why open source is probably the best way forward as well yeah
+
+1:13:13.4 --> 1:13:18.9
+probably absolutely without a doubt the only way forward is free open source software you have to
+
+1:13:18.9 --> 1:13:23.8
+be able to read the code you have to be able to verify for yourself um because there's just too
+
+1:13:23.8 --> 1:13:28.4
+much there's just too much history here we can't just forget all the fucking history anything that's
+
+1:13:28.4 --> 1:13:32.9
+closed source is backdoor you should just assume that like maybe it's not but you should fucking
+
+1:13:32.9 --> 1:13:39.9
+assume it yep uh let's end on a good note here really cool markets being launched uh by ftx
+
+1:13:39.9 --> 1:13:45.1
+u.s election futures we actually have to end on a bad note if you're gonna go with there but yeah
+
+1:13:45.1 --> 1:13:50.8
+ftx is great why is that a bad note no this is great because you missed a bad note what uh yandex
+
+1:13:50.8 --> 1:13:56.2
+yeah did you see that no let's just jump back to yandex all right before we get to the elections
+
+1:13:56.2 --> 1:14:01.7
+yandex is russian google if you submit a selfie of yourself that's never been on the internet
+
+1:14:01.7 --> 1:14:08.3
+before nine times out of ten it will pull up your information yeah so eric wall at erc wl on twitter
+
+1:14:09.4 --> 1:14:15.5
+cryptocurrency researcher i like eric and uh so he he basically tested out yandex and did a google
+
+1:14:15.5 --> 1:14:20.8
+reverse image search versus yandex facial recognition search and he inputted a snapchat
+
+1:14:20.8 --> 1:14:27.4
+pick of his and google pretty much didn't bring up anything because google doesn't do it ethically
+
+1:14:27.4 --> 1:14:32.7
+for they don't do it for pr and ethical reasons they hold their technology back and they just
+
+1:14:32.7 --> 1:14:37.8
+say like oh a gentleman's in this picture yes but yandex doesn't have that reserve and they
+
+1:14:37.8 --> 1:14:42.1
+yandex which is probably has worse technology than google let's be honest it's russian google
+
+1:14:42.1 --> 1:14:47.6
+um they just pull up right away eric wall yeah they links to his coindesk articles bitcoin.com
+
+1:14:47.6 --> 1:14:53.9
+articles links to his twitter tweets uh so he makes the point like i guess he'll never be able
+
+1:14:53.9 --> 1:14:58.2
+to go on a dating app without giving away his full name social media home address and stuff
+
+1:14:58.2 --> 1:15:03.4
+be honest eric you in your dating app you definitely say like you're a cryptocurrency
+
+1:15:03.4 --> 1:15:06.0
+analyst no but um
+
+1:15:06.3 --> 1:15:11.9
+So whatever you guys do, do not upload your selfie to Yandex to test it out.
+
+1:15:12.0 --> 1:15:12.6
+Don't do it.
+
+1:15:13.0 --> 1:15:18.2
+If you have a friend that you don't really like and they have a closed Facebook profile,
+
+1:15:18.4 --> 1:15:19.4
+well, you should delete your Facebook.
+
+1:15:19.6 --> 1:15:22.6
+But let's say you still have your Facebook and you see them post a picture.
+
+1:15:22.8 --> 1:15:23.7
+Upload their picture.
+
+1:15:23.9 --> 1:15:25.0
+See if their name comes up.
+
+1:15:25.1 --> 1:15:25.6
+Don't do that.
+
+1:15:25.8 --> 1:15:26.2
+Don't be a dick.
+
+1:15:26.3 --> 1:15:27.3
+Don't upload your own picture.
+
+1:15:27.4 --> 1:15:28.7
+And then delete your Facebook.
+
+1:15:28.8 --> 1:15:29.8
+You shouldn't have a Facebook.
+
+1:15:30.0 --> 1:15:32.5
+But don't upload your own picture because then Yandex has it
+
+1:15:32.5 --> 1:15:35.8
+and they have it connected to an IP address, which you probably shouldn't do.
+
+1:15:35.8 --> 1:15:42.2
+so just be careful about that yeah now let's turn to the positive news futures futures markets for
+
+1:15:42.2 --> 1:15:49.9
+presidential candidates here in the in the states this will be the most accurate way to tell who's
+
+1:15:49.9 --> 1:15:54.3
+going to win this election i avoid all politics the freaks know i don't like talking about politics
+
+1:15:54.3 --> 1:16:00.5
+this is if if you want to avoid the noise you want to see who's winning you check the ftx markets uh
+
+1:16:00.5 --> 1:16:03.1
+And the reason is because they have a non-KYC.
+
+1:16:03.3 --> 1:16:07.8
+Technically, the majority of the world is not allowed to participate in FTX markets.
+
+1:16:08.6 --> 1:16:12.6
+They have the, you know, the verbiage, the wording there that says you're not allowed to.
+
+1:16:12.8 --> 1:16:21.8
+But they do have a non-KYC threshold where you're able to withdraw up to 2K a day if you have no KYC.
+
+1:16:22.0 --> 1:16:26.9
+So theoretically, they're never going to say this, but anyone in the world can access it if they have a VPN.
+
+1:16:27.7 --> 1:16:32.4
+and i think it will become quickly the most liquid prediction market in the world it will
+
+1:16:32.4 --> 1:16:37.4
+become more accurate than polls uh this is what auger was supposed to fix but auger is way too
+
+1:16:37.4 --> 1:16:44.0
+complicated and is not decentralized in the right ways you know it it's it attempts to be but it's
+
+1:16:44.0 --> 1:16:49.5
+just it's still centrally controlled and but not in the way that makes it easy to use you know so
+
+1:16:49.5 --> 1:16:56.2
+like this is like bitmex well that's ftx is a competitor but it's like bitmex for elections
+
+1:16:56.2 --> 1:17:01.1
+right yeah and i mean highlights that maybe sometimes these centralized services are better
+
+1:17:01.1 --> 1:17:06.2
+for these types of markets if they're able to evade uh getting shut down so right now according
+
+1:17:06.2 --> 1:17:11.5
+to this futures market uh trump has about a 64 and a half percent chance of winning the election
+
+1:17:11.5 --> 1:17:19.3
+in november yeah so it's not um great for the operator the operator is always at risk ftx is
+
+1:17:19.3 --> 1:17:25.7
+always at risk the users that has takes custodial risk you know what is it ftx does shotgun kyc they
+
+1:17:25.7 --> 1:17:32.4
+could they haven't but they could um you have all these issues but from a user-friendly perspective
+
+1:17:32.4 --> 1:17:38.9
+uh it once you have uncensored you know hard to censor money censorship resistant money
+
+1:17:38.9 --> 1:17:44.4
+that we could have bucket shops around the world that offer these kind of trading options right
+
+1:17:44.4 --> 1:17:51.4
+yeah um and you have vpns you have tor and all of a sudden you know um it's opened it's opened
+
+1:17:51.4 --> 1:17:56.2
+up globally. Uh, and when you have real skin in the game, the beauty of prediction markets in
+
+1:17:56.2 --> 1:18:00.2
+general is when you have real skin in the game, you see more accurate results. You know, we saw
+
+1:18:00.2 --> 1:18:06.0
+this with Trump last election where people won't answer polls, uh, accurately because they didn't
+
+1:18:06.0 --> 1:18:10.8
+want to be labeled as a Trump supporter. Um, but when you have skin in the game, you're just trying
+
+1:18:10.8 --> 1:18:15.8
+to make money. Uh, you're going to answer exactly accurately, like how you think, right? Yeah,
+
+1:18:15.8 --> 1:18:22.8
+yeah completely agree um so this contract will expire uh i guess when the election results are
+
+1:18:22.8 --> 1:18:29.9
+in and the way it works is uh a futures contract uh expires to one dollar if trump wins the the
+
+1:18:29.9 --> 1:18:34.7
+u.s election so right now it's trading at about 64 and a half cents and bloomberg's been pumping
+
+1:18:34.7 --> 1:18:39.8
+man did you see what he did bloomberg is bloomberg gonna start all season the bloomberg
+
+1:18:40.6 --> 1:18:41.8
+Where is Bloomberg?
+
+1:18:42.2 --> 1:18:44.1
+I can't find them on here.
+
+1:18:44.4 --> 1:18:46.0
+Bloomberg is currently trading.
+
+1:18:46.0 --> 1:18:47.5
+I have it open right now.
+
+1:18:48.4 --> 1:18:52.2
+Bloomberg is currently trading at 10.5%.
+
+1:18:53.2 --> 1:18:55.6
+And it opened at like 7%.
+
+1:18:55.6 --> 1:18:56.0
+Yeah.
+
+1:18:57.0 --> 1:18:59.1
+All of them are for to win the election.
+
+1:18:59.4 --> 1:19:03.0
+So on the Democratic side, there's five Democratic candidates.
+
+1:19:03.0 --> 1:19:05.9
+They do all the top candidates, top six candidates.
+
+1:19:05.9 --> 1:19:11.8
+um they're they're all discounted uh because they also have to win then not only do they have to win
+
+1:19:11.8 --> 1:19:17.1
+the primary they also have to win the general right yes but it's very simple it finishes if
+
+1:19:17.1 --> 1:19:22.6
+they win it finishes at one dollar if they lose it finishes at zero dollars and in classic shit
+
+1:19:22.6 --> 1:19:30.0
+coin casino fashion ftx allows you to do like 100x leverage on those as well which i you should not
+
+1:19:30.0 --> 1:19:36.6
+do you know but um yeah now have you seen bloomberg's like the latest uh the influencer
+
+1:19:36.6 --> 1:19:41.8
+strategy yeah did he reach out to you not yet i'm like i'm waiting for my million dollar cash out
+
+1:19:41.8 --> 1:19:48.3
+uh from is that what they're paying them no i don't know freaks i will never sell any of my
+
+1:19:48.3 --> 1:19:55.6
+tweet space or any of my neither will i but yeah no i think i've been actually pretty repulsed by
+
+1:19:55.6 --> 1:19:59.6
+all these influencers like posting these screenshots it's obviously an intern interacting
+
+1:19:59.6 --> 1:20:04.7
+with yeah and then like they post underneath like oh paid for by bloomberg but no one knows if that's
+
+1:20:04.7 --> 1:20:09.8
+like sincere or if it's a joke so most people don't think of it as a disclosure yeah but they
+
+1:20:09.8 --> 1:20:14.0
+have technically been disclosing whatever you can't like manufacture memes like that's what
+
+1:20:14.0 --> 1:20:18.7
+the ethereum guys tried to do like you can't you can't do that like memes are organic they just
+
+1:20:18.7 --> 1:20:22.6
+they just they get born the people that create them don't even know they're creating them when
+
+1:20:22.6 --> 1:20:29.3
+they get created exactly they're emergent true memes if you see people out there uh uh putting
+
+1:20:29.3 --> 1:20:35.7
+out contracts for memes mark them as an idiot that's not how memes are created i think we would
+
+1:20:35.7 --> 1:20:45.1
+be mistaken to not mention that talking to the mic i apologize freaks um like we should probably
+
+1:20:45.1 --> 1:20:55.0
+mention that it does feel like the 2017 chaos of alts and stuff is about to oh yeah come back in
+
+1:20:55.0 --> 1:21:03.0
+full full storm as much as we like uh we'd like uh these alts to die out because
+
+1:21:03.0 --> 1:21:10.0
+most of their all of them in my opinion don't have a lot of merit to them uh it's just inevitable
+
+1:21:10.0 --> 1:21:15.6
+it's this nature of these open source protocols and we could spin them up if exchange is going
+
+1:21:15.6 --> 1:21:21.0
+to offer uh the trading of them on their exchange uh people are going to trade them and it seems
+
+1:21:21.0 --> 1:21:25.6
+that alt season is starting and the the proof of stake pump that we've been talking about for a
+
+1:21:25.6 --> 1:21:31.6
+while here um where exchanges are incentivized to pump proof of stake chains yeah because it gives
+
+1:21:31.6 --> 1:21:38.2
+them more control influence and revenue um has also been the case i think brave new coin uh josh
+
+1:21:38.2 --> 1:21:46.2
+carpe knocked him on twitter um josh alschewitz yeah carpe knocked him right
+
+1:21:46.2 --> 1:21:56.0
+uh he posted that what 18 of all tezos are on are on exchanges right now yes staking through
+
+1:21:56.0 --> 1:22:03.3
+exchanges on exchanges in custodial wallets so exchanges have a have a direct benefit to shill
+
+1:22:03.3 --> 1:22:10.9
+you these proof of stake chains yes keep in mind that altcoins especially these super liquid shit
+
+1:22:10.9 --> 1:22:17.4
+bitcoins will will pump bigger than bitcoin in this next cycle for short periods of times
+
+1:22:17.4 --> 1:22:23.2
+and then they will dump bigger than bitcoin um that is a loser's game in my opinion all of these
+
+1:22:23.2 --> 1:22:28.0
+chains are trending to zero in bitcoin terms long term i think fucking real estate and stocks are
+
+1:22:28.0 --> 1:22:32.3
+trending to zero in bitcoin terms i think gold is trending to zero i think everything is but
+
+1:22:32.3 --> 1:22:38.2
+especially these altcoins so you know if you want to touch the fire touch the stove and get burnt
+
+1:22:38.2 --> 1:22:44.3
+by all means fucking do it but from my experience the overwhelming majority of people will have more
+
+1:22:44.3 --> 1:22:48.2
+money at the end of the day if they just fucking stay humble and stack sats and don't fuck with
+
+1:22:48.2 --> 1:22:53.2
+that shit i agree and this is part of the reason why we have cash app as a sponsor they don't
+
+1:22:53.2 --> 1:22:59.4
+confuse retail with a bunch of tokens uh it's only possible to buy bitcoin there uh hopefully
+
+1:22:59.4 --> 1:23:05.0
+it stays that way if it ever changes we probably will rethink our partnership with them um but uh
+
+1:23:05.0 --> 1:23:05.8
+Doge Toshi.
+
+1:23:06.1 --> 1:23:07.6
+Our boy, Doge Toshi.
+
+1:23:07.9 --> 1:23:08.1
+Yeah.
+
+1:23:08.5 --> 1:23:11.8
+Yeah, from the block, he pointed out, it's pretty crazy, actually.
+
+1:23:12.0 --> 1:23:16.2
+During the 2017 run-up on Coinbase, users had four options.
+
+1:23:16.4 --> 1:23:20.0
+They could buy, and they only had really three for most of the year.
+
+1:23:20.9 --> 1:23:24.1
+They could buy Bitcoin, Bitcoin Cash, Ethereum, or Litecoin.
+
+1:23:24.4 --> 1:23:29.6
+And now that's increased to four, five, six, seven, eight, nine, 10, 11, 12, 13, 14, 15,
+
+1:23:29.8 --> 1:23:33.2
+16, 17, 18, 19, 20, 21, 22, 23, 24.
+
+1:23:33.9 --> 1:23:34.5
+Fucked up.
+
+1:23:34.5 --> 1:23:39.4
+6x so they have 6x the the confusion and the options to pick from when they go to the app
+
+1:23:39.4 --> 1:23:44.7
+like the shittiest of shit well this is a good time to remind people of unit bias
+
+1:23:44.7 --> 1:23:51.4
+right so a lot of people that's the standard sats are the standard but uh unit bias a lot
+
+1:23:51.4 --> 1:23:56.8
+of people will go on coinbase and they'll see something trading at below a dollar zero ox
+
+1:23:56.8 --> 1:24:01.8
+zero ox trades at like seven cents or something yes and they'll think that's a cheap uh coin to
+
+1:24:01.8 --> 1:24:06.7
+buy that will have a potential to reach bitcoin's level why am i gonna buy bitcoin at ten thousand
+
+1:24:06.7 --> 1:24:12.4
+dollars when i could buy zero x at fucking seven cents maybe it'll hit ten thousand dollars one
+
+1:24:12.4 --> 1:24:18.0
+day exactly it's the fucking unit bias bullshit yeah that's why every single altcoin has a larger
+
+1:24:18.0 --> 1:24:24.5
+supply than bitcoin well not it's spoken absolute 99 of altcoins have a larger supply than bitcoin
+
+1:24:24.5 --> 1:24:29.7
+because of that fucking unit bias yes so this is why ripple a bunch of people pump ripple
+
+1:24:29.7 --> 1:24:31.7
+and they're like, Ripple's going to get to hundreds of dollars
+
+1:24:31.7 --> 1:24:33.6
+one day, not realizing that that would be
+
+1:24:34.8 --> 1:24:35.6
+a decadrillion
+
+1:24:35.6 --> 1:24:37.6
+dollar market, which is highly unlikely.
+
+1:24:37.9 --> 1:24:39.0
+Well, SATs are cheaper than XRP.
+
+1:24:39.6 --> 1:24:41.2
+Yes. SATs are standard.
+
+1:24:42.8 --> 1:24:43.8
+That was a long rip.
+
+1:24:43.9 --> 1:24:44.8
+We're almost an hour and a half in.
+
+1:24:45.2 --> 1:24:46.0
+Are we riffing on anything?
+
+1:24:47.0 --> 1:24:49.2
+We've been riffing for a fucking hour and a half.
+
+1:24:53.6 --> 1:24:55.2
+I really enjoyed this episode.
+
+1:24:55.4 --> 1:24:57.2
+This was a very good episode. I really enjoyed this
+
+1:24:57.2 --> 1:24:59.0
+fucking Mictors is what I really enjoyed.
+
+1:24:59.0 --> 1:25:01.6
+So I appreciate that Marty let me drink at 1 p.m.
+
+1:25:02.7 --> 1:25:04.3
+Hey, teach their own, man.
+
+1:25:04.8 --> 1:25:06.3
+It's your body, your choice.
+
+1:25:08.1 --> 1:25:10.0
+Yeah, my balls are hanging out of my pants.
+
+1:25:10.2 --> 1:25:11.3
+They ripped as soon as I hit.
+
+1:25:12.8 --> 1:25:13.9
+Oh, I have something.
+
+1:25:14.1 --> 1:25:14.6
+All right, here we go.
+
+1:25:15.0 --> 1:25:15.7
+That I wrote down.
+
+1:25:16.1 --> 1:25:19.0
+Do we want to talk about J.P. Morgan and consensus?
+
+1:25:19.2 --> 1:25:20.1
+Oh, my God.
+
+1:25:20.6 --> 1:25:21.6
+Well, let's talk about consensus.
+
+1:25:21.8 --> 1:25:26.5
+Last week announced another round of layoffs as they're trying to raise another round,
+
+1:25:26.6 --> 1:25:28.7
+I believe $200 million this time around.
+
+1:25:29.0 --> 1:25:32.0
+but I believe they laid off like 16% of their workforce
+
+1:25:32.0 --> 1:25:32.9
+or something like that.
+
+1:25:33.1 --> 1:25:36.3
+And then the block was reporting
+
+1:25:36.3 --> 1:25:38.9
+and Coindesk was reporting earlier this week
+
+1:25:38.9 --> 1:25:40.8
+that JP Morgan is thinking about
+
+1:25:40.8 --> 1:25:45.1
+selling their quorum blockchain unit to ConsenSys.
+
+1:25:45.3 --> 1:25:49.1
+That's their private corporate blockchain
+
+1:25:49.1 --> 1:25:50.2
+and centralized bullshit.
+
+1:25:50.2 --> 1:25:53.3
+Hey, the banks are using Ethereum, man.
+
+1:25:54.0 --> 1:25:55.0
+Is that bullish?
+
+1:25:56.1 --> 1:25:58.0
+If we're looking for a banker's chain,
+
+1:25:58.0 --> 1:26:04.2
+isn't that supposed to be ripple they own money grant he has to be aware um again that's it's
+
+1:26:04.2 --> 1:26:09.2
+garbage news it doesn't matter right it's bullshit it doesn't it's in the scheme of things it's
+
+1:26:09.2 --> 1:26:15.3
+complete non-story that doesn't fucking matter right exactly but uh again like so think about
+
+1:26:16.0 --> 1:26:26.2
+consensus like there you are a vc um bucket shop for focused on ethereum and bitcoin doesn't really
+
+1:26:26.2 --> 1:26:31.9
+have anything like that. And Alex Bosworth actually made a good point on Twitter earlier
+
+1:26:31.9 --> 1:26:37.0
+this week. He said, Bitcoin's strategy to defeat its competition is to wage a long war
+
+1:26:37.0 --> 1:26:42.4
+of attrition. Centralized governances will eventually die due to secession issues and
+
+1:26:42.4 --> 1:26:47.2
+corruption. People will give into temptations to hyperinflate. Marketing funds will run
+
+1:26:47.2 --> 1:26:51.5
+dry, and Bitcoin will still be here. So just keep that in mind, freaks.
+
+1:26:52.3 --> 1:26:53.5
+Stay on both stack sets.
+
+1:26:53.7 --> 1:26:54.3
+Peace and love.
+
+1:26:56.2 --> 1:26:58.3
+If you don't like that pica, too bad.
