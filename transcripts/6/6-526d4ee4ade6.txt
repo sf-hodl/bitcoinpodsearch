@@ -1,0 +1,5102 @@
+0:00:00.0 --> 0:00:03.9
+Well hey there freaks, it's your boy Marty Bent here to introduce this week's episode
+
+0:00:03.9 --> 0:00:05.3
+of Tales from the Crypt.
+
+0:00:05.6 --> 0:00:09.7
+I had the immense pleasure of sitting down with two gentlemen from the Shored Bits team.
+
+0:00:10.0 --> 0:00:15.9
+If you freaks remember last week's rabbit hole recap, Matt and I talked about the discrete
+
+0:00:15.9 --> 0:00:21.9
+log contracts demo that they put out, and if you remember correctly, we did a pretty
+
+0:00:21.9 --> 0:00:26.1
+poor job of describing what they were building.
+
+0:00:26.3 --> 0:00:29.6
+So, they were in town this week, headed to BitDevs tonight.
+
+0:00:30.0 --> 0:00:31.8
+and they swung by the studio last night.
+
+0:00:31.9 --> 0:00:33.7
+We had some coffee, some whiskey, some water,
+
+0:00:33.8 --> 0:00:35.8
+and we discussed all their building at Short Bits.
+
+0:00:35.9 --> 0:00:40.7
+It's a pretty robust product suite that they're working on there.
+
+0:00:41.8 --> 0:00:44.9
+Really cool backstory, too, on how Short Bits came to be.
+
+0:00:46.6 --> 0:00:48.7
+Long episode, over two hours.
+
+0:00:48.8 --> 0:00:50.0
+I think you guys are really going to like this.
+
+0:00:50.3 --> 0:00:54.9
+I learned more in this episode than I have in quite a while in this podcast.
+
+0:00:54.9 --> 0:00:57.9
+It was a very enjoyable conversation for me.
+
+0:00:58.0 --> 0:00:59.1
+I think you guys are going to like it, too.
+
+0:00:59.1 --> 0:01:01.9
+This episode of Tales from the Crypt is brought to you by the Cash App.
+
+0:01:02.0 --> 0:01:03.4
+You freaks already know all about them.
+
+0:01:03.6 --> 0:01:05.6
+And if you don't, let me tell you about them, all right?
+
+0:01:05.7 --> 0:01:09.0
+They're doing many things to help you save money, to help you stack sats,
+
+0:01:09.6 --> 0:01:11.5
+and now to help you stack stocks, all right?
+
+0:01:11.5 --> 0:01:12.6
+First, they got their boost program.
+
+0:01:13.5 --> 0:01:16.4
+You sign up for the Cash App, use the code stacking sats,
+
+0:01:16.7 --> 0:01:18.0
+then you get your boost card.
+
+0:01:18.2 --> 0:01:20.3
+You get a little personalized debit card, accepted anywhere.
+
+0:01:20.3 --> 0:01:22.7
+Visa is accepted, and they have their partner boost.
+
+0:01:23.9 --> 0:01:25.7
+You initiate your partner merchant boost,
+
+0:01:25.8 --> 0:01:28.5
+and you go spend some money there, whether it be your local coffee shop,
+
+0:01:29.2 --> 0:01:33.7
+There's a $5 off of there's a five dollar off any grocery store boost hovering around there every once in a while.
+
+0:01:33.8 --> 0:01:37.0
+They've got Nike, Chipotle, DoorDash, a bunch of other.
+
+0:01:37.1 --> 0:01:39.5
+They're always cycling through, so make sure you're checking your boost.
+
+0:01:39.6 --> 0:01:43.7
+When you go to the merchant with your boost on, you use your boost card.
+
+0:01:43.8 --> 0:01:44.6
+You save some money.
+
+0:01:44.7 --> 0:01:46.0
+So they're helping you save money that way.
+
+0:01:46.1 --> 0:01:47.3
+They're helping you stack sats.
+
+0:01:47.7 --> 0:01:51.3
+They're helping you use one of the best saving technologies to ever exist, Bitcoin.
+
+0:01:51.6 --> 0:01:57.2
+You can stack sats, send sats, receive sats, sell sats if you so please on the app.
+
+0:01:57.8 --> 0:02:01.7
+you can do that. And then on top of that, they're helping you stack slivers of stonks.
+
+0:02:02.3 --> 0:02:07.2
+If you want to get into the stonk market, probably not the best week. Maybe if you're
+
+0:02:07.2 --> 0:02:11.7
+buying dips, if you think this dip's going to go up, this is not financial advice, this is an ad
+
+0:02:11.7 --> 0:02:17.9
+read. Cash App is letting you invest in slivers of stonks. So if your favorite stock is a little
+
+0:02:17.9 --> 0:02:23.2
+too expensive, you can buy as little as $1 because there's no four to five day waiting period on the
+
+0:02:23.2 --> 0:02:28.8
+cash app you can start investing today cash app investing is subsidiary square and member sipc
+
+0:02:28.8 --> 0:02:33.4
+all right freaks use the code stacking sats when you download the app you're going to get ten
+
+0:02:33.4 --> 0:02:38.1
+dollars and ten dollars is going to go to our friends owls lacrosse that's owls with a no
+
+0:02:45.2 --> 0:02:52.4
+very good organization out of chicago nothing to do with owls lacrosse that's come back enjoy this
+
+0:02:52.4 --> 0:02:58.5
+episode again christen to dove uh beast out there short bits is one of the most underrated companies
+
+0:02:58.5 --> 0:03:02.6
+in the space in my opinion building dope shit they're helping educate bitcoiners
+
+0:03:03.2 --> 0:03:07.1
+and they helped educate me last night so here's our conversation
+
+0:03:16.8 --> 0:03:19.8
+you've had a dynamic where money's become freer than free
+
+0:03:19.8 --> 0:03:27.1
+if you talk about a fed just gone nuts all all the central banks going nuts so it's all acting
+
+0:03:27.1 --> 0:03:32.7
+like safe haven i believe that in a world where central bankers are tripping over themselves to
+
+0:03:32.7 --> 0:03:39.3
+devalue their currency bitcoin wins in the world of fiat currencies bitcoin is the victor i mean
+
+0:03:39.3 --> 0:03:44.1
+that's part of the bull case for bitcoin if you're not paying attention you probably should be
+
+0:03:46.1 --> 0:03:49.6
+what is up freaks welcome back to tales from the crypt it's your boy marty bent here
+
+0:03:49.6 --> 0:03:52.3
+on a rainy Tuesday afternoon.
+
+0:03:52.3 --> 0:03:52.9
+It's Tuesday.
+
+0:03:53.3 --> 0:03:54.1
+It's Tuesday.
+
+0:03:54.4 --> 0:03:56.1
+I'm losing track of my days here, boys.
+
+0:03:57.0 --> 0:03:58.1
+Very excited for this.
+
+0:03:58.5 --> 0:04:01.8
+If you freaks listen to Rabbit Hole recap last week,
+
+0:04:01.9 --> 0:04:02.8
+I'm going to post this tomorrow,
+
+0:04:02.8 --> 0:04:04.3
+so it is last week at this point.
+
+0:04:05.8 --> 0:04:07.7
+We talked about Short Bits
+
+0:04:07.7 --> 0:04:11.4
+and their experimentation with discrete log contracts,
+
+0:04:11.6 --> 0:04:14.0
+particularly their prototype and demo.
+
+0:04:14.1 --> 0:04:14.5
+Is that correct?
+
+0:04:14.8 --> 0:04:15.1
+Yeah.
+
+0:04:15.7 --> 0:04:16.4
+They launched.
+
+0:04:16.4 --> 0:04:23.5
+uh matt and i me particularly did a pretty terrible job of describing it so uh the short bit team is
+
+0:04:23.5 --> 0:04:27.8
+in new york this week so figured we'd sit down and actually get some good information here i'd
+
+0:04:27.8 --> 0:04:34.7
+like to introduce you freaks to chris stewart and adav cohen hey welcome to iowa boys yes sir
+
+0:04:34.7 --> 0:04:39.6
+chris was just describing to me how he grew up on a uh dairy farm let's dive into that what was
+
+0:04:39.6 --> 0:04:45.3
+that like how'd you go from dairy farming to bitcoin uh there's a there's a very direct
+
+0:04:45.3 --> 0:04:51.0
+relationship between dairy farming and Bitcoin. No. You know, I grew up, you know, you don't get
+
+0:04:51.0 --> 0:04:56.0
+to pick where you're born at. And I was fortunate enough to be born on a dairy farm and definitely
+
+0:04:56.0 --> 0:05:01.5
+have seen, you know, different aspects of life compared to most people that I interact with.
+
+0:05:01.7 --> 0:05:04.9
+I think it's here in the tech scene. I think it's a lot different than a Philly boy,
+
+0:05:05.1 --> 0:05:10.7
+a Philly experience. Yeah. You know, you grow up and just things are different. Like, you know,
+
+0:05:10.7 --> 0:05:16.3
+I guess as we were talking about before, it's like you're kind of out in, you know, very rural parts of America.
+
+0:05:16.7 --> 0:05:20.7
+You know, you got your land, which is, you know, kind of held as sacred.
+
+0:05:20.7 --> 0:05:21.7
+It's our land.
+
+0:05:21.8 --> 0:05:22.9
+What are you doing on our land?
+
+0:05:23.0 --> 0:05:25.7
+Like this is, you know, we can kind of do whatever we want with our land.
+
+0:05:26.8 --> 0:05:30.9
+And, you know, you also have this like independence streak when you live on a farm, too.
+
+0:05:31.0 --> 0:05:35.2
+Like you actually, you know, need to do you aren't reliant really on other people.
+
+0:05:36.4 --> 0:05:38.1
+You don't have anyone to look over to.
+
+0:05:38.3 --> 0:05:39.1
+It's like, can you please do that?
+
+0:05:39.1 --> 0:05:45.4
+It's like, no, you've got to do it at the end of the day and take responsibility for, you know, things that happen on the farm.
+
+0:05:46.8 --> 0:05:50.1
+What was, what's it like milking cows?
+
+0:05:50.6 --> 0:05:51.9
+How many cows did you guys have?
+
+0:05:52.0 --> 0:05:52.9
+Oh, man, we're getting into the.
+
+0:05:53.1 --> 0:05:53.4
+Or do you have?
+
+0:05:53.4 --> 0:05:54.4
+Does your family still has a farm uh no so have the farm?
+
+0:05:54.7 --> 0:05:55.1
+No.
+
+0:05:55.2 --> 0:06:00.6
+So actually, I like to joke about this, but I went to college in 2010.
+
+0:06:01.9 --> 0:06:06.8
+And my dad actually sold the cows in 2011 after his best employee left the farm.
+
+0:06:07.9 --> 0:06:08.7
+Dad sizing.
+
+0:06:08.7 --> 0:06:17.4
+yeah so he he just does crop farming now and uh he he doesn't have uh any animals anymore any uh
+
+0:06:17.4 --> 0:06:23.9
+dairy cows so um but milking a cow is quite the experience yeah everybody should do it at least
+
+0:06:23.9 --> 0:06:29.9
+once i think uh now we're talking i want to own a farm one day with cows and cattle particularly
+
+0:06:29.9 --> 0:06:36.2
+yeah beef cows or dairy cows i'm hoping beef i'm hoping beef much less work i need to learn
+
+0:06:36.2 --> 0:06:40.8
+not a butcher i need to get okay with blood first yeah that's uh yeah chris you haven't
+
+0:06:40.8 --> 0:06:47.8
+talked about the smell oh yeah the smells are wonderful it's uh uh it's uh something you
+
+0:06:47.8 --> 0:06:51.7
+become accustomed to i guess it's probably the best way but you know what's the most shocking
+
+0:06:51.7 --> 0:06:55.8
+thing is like you you grow up on a dairy farm and you're just basically used to it and then
+
+0:06:55.8 --> 0:07:03.2
+you go back and it's like oh my god jesus christ man this is uh pungent all right before we get
+
+0:07:03.2 --> 0:07:08.2
+to your transition from dairy farming to engineering and particularly engineering for
+
+0:07:08.2 --> 0:07:13.6
+Bitcoin to dive, what was your Iowa experience? Yeah, I had a very different Iowa experience. I
+
+0:07:13.6 --> 0:07:19.5
+grew up in Iowa city, which is a college town as Chris knows, cause he went to college there. Um,
+
+0:07:19.9 --> 0:07:27.7
+and, uh, both of my, uh, parents had graduate degrees and worked in the sciences. My dad was
+
+0:07:27.7 --> 0:07:37.0
+a chemist my mom does genome sequencing and so I they they actually both grew up
+
+0:07:37.0 --> 0:07:44.2
+in agricultural places though as well like on farms doing stuff so I was still
+
+0:07:44.2 --> 0:07:48.7
+treated with a lot of independence unlike a lot of people in Iowa City
+
+0:07:48.7 --> 0:07:52.0
+well I don't know I don't want to generalize for everyone in Iowa City but
+
+0:07:52.0 --> 0:07:57.7
+I felt like I didn't have most of the normal like cultural restrictions of
+
+0:07:57.7 --> 0:08:02.7
+like be home by you know in some reasonable hour etc they let you live
+
+0:08:02.7 --> 0:08:07.6
+yeah did you wind up going to Iowa too I did yeah oh yeah all right so how did
+
+0:08:07.6 --> 0:08:11.9
+you guys find Bitcoin we'll start with you Chris well the the bowels of the
+
+0:08:11.9 --> 0:08:21.7
+internet of course no so I was doing a internship in 2013 at an insurance
+
+0:08:21.7 --> 0:08:27.1
+company and like most other people came across it on the internet the price had
+
+0:08:27.1 --> 0:08:32.8
+gone up to like i think 200 bucks at the time it's like oh what's what's this and like you know
+
+0:08:32.8 --> 0:08:36.2
+read about it for like maybe a day or two it's like i don't understand this and it sounds like
+
+0:08:36.2 --> 0:08:42.2
+a ponzi scheme uh so like threw it away then like you know november of 2013 came back around like
+
+0:08:42.2 --> 0:08:47.6
+oh this shit's still popping like still happening and uh you know the price went up to a thousand
+
+0:08:47.6 --> 0:08:52.2
+dollars and i'm like i was getting a math and cs degree at the time i'm like well like i can
+
+0:08:52.2 --> 0:08:58.9
+actually maybe like see if this is like totally like just a scam or if it's a real thing.
+
+0:08:59.1 --> 0:09:05.5
+I started like looking deeper into, you know, like what the ideas behind Bitcoin were, like
+
+0:09:05.5 --> 0:09:10.4
+the story behind it with, you know, Satoshi Nakamoto, like how this code base is open
+
+0:09:10.4 --> 0:09:14.5
+source. You can actually audit this stuff and kind of just kept reading, kept reading,
+
+0:09:14.6 --> 0:09:21.4
+kept reading. And now I find myself here. And what's scary to say is 2020 still working
+
+0:09:21.4 --> 0:09:27.1
+on bitcoin i guess so uh seven years uh i guess it goes by that quick really quick that's about
+
+0:09:27.1 --> 0:09:33.2
+like when i found it yeah what were you we were young men back when we found bitcoin now we're
+
+0:09:33.2 --> 0:09:39.1
+old curmudgeons what uh what kind of software engineering were you doing before you found
+
+0:09:39.1 --> 0:09:45.0
+bitcoin uh so i worked at an insurance company just basic like java stuff they you know the
+
+0:09:45.0 --> 0:09:51.6
+insurance company was state farm huge uh behemoth of insurance company and i was just a small machine
+
+0:09:51.6 --> 0:09:59.8
+yeah jake from state farm jake ah yeah shrink it about those locs yeah so um nothing too
+
+0:09:59.8 --> 0:10:07.1
+interesting there but um the backstory of sherdbits actually kind of uh came out of that
+
+0:10:07.1 --> 0:10:18.4
+um it was the winter of wait winter of 2014 spring of 2015 uh i pitched a startup accelerator
+
+0:10:18.4 --> 0:10:25.6
+in california called boost vc and uh the first idea behind sherdbits was becoming an insurance
+
+0:10:25.6 --> 0:10:31.2
+company for bitcoin so exchanges you know they have all these bitcoin on their balance sheet
+
+0:10:31.2 --> 0:10:35.1
+it'd be really great if they could have insurance policies for that that was the original idea
+
+0:10:35.1 --> 0:10:36.5
+coming from an insurance company.
+
+0:10:36.6 --> 0:10:37.9
+He's like, oh yeah, this makes sense.
+
+0:10:39.2 --> 0:10:41.1
+Found out that the regulatory requirements
+
+0:10:41.1 --> 0:10:42.2
+for being an insurance company
+
+0:10:42.2 --> 0:10:43.3
+and the capital requirements
+
+0:10:43.3 --> 0:10:44.3
+for being an insurance company
+
+0:10:44.3 --> 0:10:45.8
+are extremely steep
+
+0:10:45.8 --> 0:10:47.8
+and that is still kind of
+
+0:10:47.8 --> 0:10:49.6
+not a solved problem in this space.
+
+0:10:49.8 --> 0:10:52.4
+So pivoted ShuredBits after that,
+
+0:10:52.6 --> 0:10:53.3
+went and focused back
+
+0:10:53.3 --> 0:10:54.4
+to kind of my technical roots,
+
+0:10:54.6 --> 0:10:55.2
+which is kind of, I guess,
+
+0:10:55.3 --> 0:10:57.0
+what we're here today talking about.
+
+0:10:57.1 --> 0:10:58.2
+Does that make ShuredBits
+
+0:10:58.2 --> 0:10:59.5
+make a lot more sense now?
+
+0:10:59.8 --> 0:11:00.1
+Yes.
+
+0:11:01.4 --> 0:11:02.5
+Sinadav, how did you find Bitcoin
+
+0:11:02.5 --> 0:11:03.4
+and end up at ShuredBits?
+
+0:11:04.0 --> 0:11:05.0
+Yeah, so those are actually
+
+0:11:05.0 --> 0:11:13.9
+the same thing, those two questions. And so I was at the University of Iowa doing math
+
+0:11:13.9 --> 0:11:20.1
+computer science. And I was doing some research with a professor in the CS department who
+
+0:11:20.1 --> 0:11:27.5
+had had Chris and who Chris keeps up with. And I was graduating somewhat abruptly. I
+
+0:11:27.5 --> 0:11:34.1
+made the decision to graduate when I did and kind of just applying to various jobs. And
+
+0:11:34.1 --> 0:11:40.1
+And the professor who was overseeing my work came up to me and was like, hey, what are your plans?
+
+0:11:40.2 --> 0:11:41.8
+You know, just kind of conversational.
+
+0:11:42.0 --> 0:11:46.8
+And then he mentioned that, you know, he had a past student who was like looking for, you know, good software engineers.
+
+0:11:46.8 --> 0:11:47.7
+I could put you in touch.
+
+0:11:47.8 --> 0:11:51.3
+And I'm like, well, my only requirement is that I want to live in Boulder.
+
+0:11:51.5 --> 0:11:55.5
+So if that's a possibility, I'm down for it.
+
+0:11:55.6 --> 0:12:02.2
+And so I met Chris at like an Iowa City Java house, just like he was wearing like a Vikings T-shirt.
+
+0:12:02.3 --> 0:12:03.0
+It was super chill.
+
+0:12:03.0 --> 0:12:09.5
+And, um, uh, yeah, we just chatted, uh, about various CS things.
+
+0:12:09.5 --> 0:12:15.4
+And I, I read the Bitcoin white paper in preparation for this, uh, meeting slash interview.
+
+0:12:15.7 --> 0:12:17.0
+Did you think it was a scam too?
+
+0:12:17.9 --> 0:12:21.0
+I guess, I mean, it's not that I hadn't heard of Bitcoin beforehand.
+
+0:12:21.0 --> 0:12:23.5
+I just hadn't really given it any thought.
+
+0:12:23.6 --> 0:12:30.9
+I, uh, didn't have too many financial or business inclinations prior to this.
+
+0:12:30.9 --> 0:12:36.0
+My plan had been to get a Ph.D. in math since I was a freshman in high school.
+
+0:12:36.9 --> 0:12:42.5
+So it kind of just happened, and then I met Chris and took the job at SharedBits
+
+0:12:42.5 --> 0:12:44.9
+and began learning what Bitcoin was after that.
+
+0:12:45.1 --> 0:12:47.1
+There's a lot of hard math in Bitcoin, did you find?
+
+0:12:48.7 --> 0:12:49.9
+The cryptography side?
+
+0:12:50.1 --> 0:12:51.1
+Don't get them started.
+
+0:12:52.7 --> 0:12:53.6
+Certainly there is.
+
+0:12:54.3 --> 0:12:57.8
+Yeah, it's not really where you start, though, I feel like.
+
+0:12:57.8 --> 0:13:05.0
+um but uh there's a bitcoin's what you make of it i guess so i like that certainly i've i've
+
+0:13:05.0 --> 0:13:09.3
+found myself in a place where i'm reading plenty of math papers yeah it seems like you're building
+
+0:13:09.3 --> 0:13:14.1
+dope shit too i really liked the uh discrete log contracts demo that you put out last week
+
+0:13:14.1 --> 0:13:18.6
+obviously wrote about it talked about a little bit but before we get to that let's talk about
+
+0:13:18.6 --> 0:13:23.8
+short bits pivoted away from an insurance company and now you guys got a sick suite of products it
+
+0:13:23.8 --> 0:13:28.0
+looks like and your ethos seems to be that you want bitcoin to succeed you think lightning is
+
+0:13:28.0 --> 0:13:32.2
+a good way to make that happening you're creating uh implementations libraries and
+
+0:13:32.2 --> 0:13:37.8
+messing around with uh i don't want to call it futuristic tech but tech that is not widespread
+
+0:13:37.8 --> 0:13:45.3
+within bitcoin yet well um i think uh you know our big bet is on lightning and uh you know our
+
+0:13:45.3 --> 0:13:51.6
+kind of core product what i feel like is data for uh payments over lightning for data um i'm a
+
+0:13:51.6 --> 0:13:57.1
+believer in anything that's kind of digitally native in exchange for cryptocurrency generally
+
+0:13:57.1 --> 0:14:03.2
+um like a machine payable web type thing. paywall type thing exactly exactly so like and then thinking about okay
+
+0:14:03.2 --> 0:14:07.7
+what kinds of data have inherent value to them uh financial data is one of those things that
+
+0:14:07.7 --> 0:14:12.3
+has inherent value to it as we see in the traditional finance space people pay a lot
+
+0:14:12.3 --> 0:14:19.1
+of money for data um certain sets of data anyway and uh you know i think where we're gonna see
+
+0:14:19.1 --> 0:14:24.7
+the space go to is you know the same thing with crypto exchanges right now get away a lot of their
+
+0:14:24.7 --> 0:14:29.8
+data for free um you know my pitch to exchanges is you should be setting up a lightning paywall
+
+0:14:29.8 --> 0:14:34.7
+for this stuff and charging for that as well as an additional revenue stream uh i'm a believer
+
+0:14:34.7 --> 0:14:38.2
+in the long term we're going to see competition between exchanges really heat up so you're going
+
+0:14:38.2 --> 0:14:42.7
+to look have to look for other sources of revenue but in the short term like where we're at with
+
+0:14:42.7 --> 0:14:48.2
+lightning is we just need to get more lightning adoption and so like whatever we can do to
+
+0:14:48.2 --> 0:14:52.0
+kind of facilitate more lightning adoption is what we're interested in
+
+0:14:52.0 --> 0:14:57.7
+doing so kind of over the last couple months we're maybe up to a year at this
+
+0:14:57.7 --> 0:15:02.1
+point we've been writing a lot about like how do you operate lightning at
+
+0:15:02.1 --> 0:15:03.3
+scale like
+
+0:15:03.3 --> 0:15:14.0
+What are the unique problems that big businesses have on Lightning that maybe if you're just kind of a hobbyist operator that you wouldn't run into?
+
+0:15:14.4 --> 0:15:25.4
+So that's another kind of active area of research that we've been working on over at Shared Bits, and we've written a blog post series, and I'll be talking about that at Bitdubs tomorrow night as well.
+
+0:15:26.0 --> 0:15:26.4
+Dope.
+
+0:15:26.7 --> 0:15:28.8
+And Lightning's, what, two years old now?
+
+0:15:29.9 --> 0:15:32.9
+Are you happy with its progress up to this point?
+
+0:15:33.0 --> 0:15:41.9
+I mean, I think one of the biggest milestones in 2019, I think this happened in 2019, was Bitfinex spinning up a Lightning node.
+
+0:15:44.7 --> 0:15:53.2
+I firmly, or I don't think it's a controversial point to say that most commerce that happens on cryptocurrency networks today, it flows through exchanges.
+
+0:15:53.6 --> 0:15:58.4
+So if you really want to see any product adopted, you need to get the exchanges on board for that.
+
+0:15:58.7 --> 0:16:02.4
+So we want to see Lightning adopted widely as a technology.
+
+0:16:02.4 --> 0:16:05.1
+We kind of have our business model riding on that.
+
+0:16:05.3 --> 0:16:23.6
+So we need to, you know, play a part in that ecosystem of getting exchange operators comfortable with the security model of this stuff, like how liquidity flows around the lighting network, the privacy stuff, the regulation stuff, all these kind of, like, questions that are still kind of open questions, in my opinion.
+
+0:16:23.8 --> 0:16:25.4
+Yeah, no, it's still coming together.
+
+0:16:25.4 --> 0:16:38.3
+Like we were talking to Jack Maulers a few weeks ago and he was just explaining like the, like, and the way I described what he was explaining is like, we're still discovering the edges of this network and how it works and best practices.
+
+0:16:38.4 --> 0:16:43.6
+And he was describing how maybe the way he made Olympus wasn't, wasn't the best for, there was trade-offs you make, right?
+
+0:16:43.7 --> 0:16:46.7
+When it comes to privacy and taxability.
+
+0:16:47.4 --> 0:16:47.5
+Yeah.
+
+0:16:47.5 --> 0:16:58.2
+Yeah, I mean, I think me and Jack in general agree a lot on the financial use cases of Lightning in kind of like the speculation sense.
+
+0:16:59.2 --> 0:17:02.0
+I think that's going to be an area.
+
+0:17:02.1 --> 0:17:06.4
+I think that's a pretty uncontroversial area that Lightning is going to be successful in.
+
+0:17:07.5 --> 0:17:09.4
+At least payment channel technology.
+
+0:17:09.4 --> 0:17:19.6
+like what I find when I talk to people about lightning is they often think I was trying to
+
+0:17:19.6 --> 0:17:24.8
+get a well-formulated I thought here like coming into this because it's like a really nuanced thing
+
+0:17:24.8 --> 0:17:30.6
+it's like almost when every blockchain technology thing like people just think of it as like
+
+0:17:30.6 --> 0:17:35.0
+technology but with the lightning network they think of it as like a network whereas I almost
+
+0:17:35.0 --> 0:17:38.1
+think with the lightning network you should be also just be thinking of the fundamental
+
+0:17:38.1 --> 0:17:43.1
+technology it is which is like instantly settled transactions with like little to no counterparty
+
+0:17:43.1 --> 0:17:49.9
+risk um and keyword it or the key point there is it's just faster than everything else yeah that's
+
+0:17:49.9 --> 0:17:56.2
+i mean like point blank just say that faster clearing of payment bitcoin payments like
+
+0:17:56.2 --> 0:18:03.1
+that is great no 10 minutes we're talking seconds i'm a happy lightning user we said like i've said
+
+0:18:03.1 --> 0:18:09.5
+this many times on this podcast like i set up our store node um for the tftc Murch store and
+
+0:18:09.5 --> 0:18:13.8
+our shout outs and all that on our website our website store our website node excuse me
+
+0:18:13.8 --> 0:18:18.2
+it's worked flawlessly like i just opened a couple i mean we're not like a huge economic
+
+0:18:18.2 --> 0:18:22.7
+actor in the space we don't have crazy amount of money flowing through our site change that guys
+
+0:18:22.7 --> 0:18:33.0
+go to tftc.com.io or .io .io .com's taken um help marty stack those millisats the millisats
+
+0:18:33.0 --> 0:18:39.4
+yeah it's a we got the dime bag you guys it's not quite milsats a lot more but um it's actually
+
+0:18:39.4 --> 0:18:47.0
+crazy uh 91 of our transactions through the site have been via lightning wow that's impressive
+
+0:18:47.0 --> 0:18:53.5
+uh but it makes up like uh 23 of the value or something that's interesting yeah maybe even less
+
+0:18:53.5 --> 0:18:57.8
+than that i pulled those up top of my head i have the spreadsheet somewhere but um people are using
+
+0:18:57.8 --> 0:19:01.7
+it people like experiment with the dime bag particularly but again going back to my original
+
+0:19:01.7 --> 0:19:06.5
+point like it's just worked for me but even with that being said it has its pain points right so
+
+0:19:06.5 --> 0:19:12.3
+what do you think uh is most pressing for the lightning network to solve in the short to medium
+
+0:19:12.3 --> 0:19:23.7
+term so i think again i want to draw distinctions between like smaller node operators in like large
+
+0:19:23.7 --> 0:19:30.0
+entities would be operating on lightning networks i do feel like there are different problems for
+
+0:19:30.0 --> 0:19:37.2
+those sets of people. What we've written about a lot over this past year is, you know, if you're
+
+0:19:37.2 --> 0:19:43.2
+in exchange using Lightning custing funds on behalf of, you know, other users, security is
+
+0:19:43.2 --> 0:19:47.6
+number one story, right? Yeah. And you got just launched a product that helps with redundancy.
+
+0:19:48.1 --> 0:19:56.5
+So that's another thing, but I just want to kind of talk specifically on the private key management
+
+0:19:56.5 --> 0:20:03.5
+and stuff here. So Lightning is a little bit different than a traditional Bitcoin hot wallet
+
+0:20:04.5 --> 0:20:11.7
+in the sense that why I bring this up is exchange operators, they're comfortable with the idea of a
+
+0:20:11.7 --> 0:20:17.0
+hot wallet. They understand they have these collection of keys. These keys control UTXOs
+
+0:20:17.0 --> 0:20:22.2
+and you got to keep the keys secure. You got to make sure that the addresses that your customers
+
+0:20:22.2 --> 0:20:26.9
+is input and flow through your system. Don't get changed somehow on the way to your actual
+
+0:20:26.9 --> 0:20:33.5
+signing logic. Those code paths are very important. With lightning, instead of having to worry
+
+0:20:33.5 --> 0:20:39.4
+about this one key, you have to worry about six different keys. So, some of those keys
+
+0:20:39.4 --> 0:20:46.7
+can be hot keys. Some of those keys must be hot keys. Some of those keys can be cold wallet
+
+0:20:46.7 --> 0:20:53.2
+keys and like this is something that i think uh you know before we wrote about it initially hadn't
+
+0:20:53.2 --> 0:20:58.4
+really been considered before um i know there's a couple guys out in san francisco now that are
+
+0:20:58.4 --> 0:21:05.5
+i think actively working on it uh ken sedgwick and dev random are their names but um that security
+
+0:21:05.5 --> 0:21:10.9
+story just from handling funds on lightning if you're going to be dealing with i mean i think
+
+0:21:10.9 --> 0:21:15.6
+hundreds to thousands of bitcoin on a lightning node someday like you need to have that story
+
+0:21:15.6 --> 0:21:22.3
+pin down. And you need to get these security professionals that operated these exchanges
+
+0:21:22.3 --> 0:21:29.0
+comfortable with that story. So, we wrote a blog post probably in the June timeframe
+
+0:21:29.0 --> 0:21:35.6
+of last year just year, just iterating or looking through these different keys, explaining what the key is for, what
+
+0:21:35.6 --> 0:21:40.1
+the purpose is, and then what can happen if that key is compromised. Like what funds can
+
+0:21:40.1 --> 0:21:46.0
+be stolen from your lightning node if they get a hold of this key but they didn't maybe compromise
+
+0:21:46.0 --> 0:21:51.3
+another key like what's the doomsday scenario in this uh channel so just a really thorough
+
+0:21:51.9 --> 0:21:58.3
+like thinking through uh yeah these different scenarios and trying to uh um promulgate that
+
+0:21:58.3 --> 0:22:03.4
+that information to the wider community i didn't know there were six keys i had to protect keys
+
+0:22:03.4 --> 0:22:09.5
+and secrets yeah i mean i think the commitment or per commitment secret is yeah so let's describe
+
+0:22:09.5 --> 0:22:14.1
+the keys what are okay here we go let's see if i can remember them off the top of my head
+
+0:22:14.1 --> 0:22:21.1
+so we got the pop quiz the pop quiz i guess i did leave myself yeah uh we got the funding private
+
+0:22:21.1 --> 0:22:27.3
+key which just means uh lightning channels are in a multi-sig output uh marty if you and me are
+
+0:22:27.3 --> 0:22:31.4
+in a lightning channel you would control one of those private keys i would construct control the
+
+0:22:31.4 --> 0:22:37.8
+other private key so it's our htlc no those are different that that that is the collateral that's
+
+0:22:37.8 --> 0:22:42.8
+backing our lightning channel so like let's say we opened a channel we're talking about the opening
+
+0:22:42.8 --> 0:22:48.4
+closing function exactly so like let's say i want to open a channel with you or the tftc store
+
+0:22:48.4 --> 0:22:55.4
+i put up one bitcoin in the channel because i'm going to be sending you a lot of sats um and uh
+
+0:22:55.4 --> 0:23:01.4
+that would be the the funding private key is the thing that controls that two of two output from
+
+0:23:01.4 --> 0:23:08.8
+my side and you would also have one um the next key is the two remote key so this is like getting
+
+0:23:08.8 --> 0:23:15.6
+into i want to try and not hopefully get too far in the weeds here we'll see how i get as far in
+
+0:23:15.6 --> 0:23:20.1
+the weeds as you need to see how i do so and and check him on the blog post because that's what
+
+0:23:20.1 --> 0:23:26.6
+that should be your source of truth not this podcast on a tuesday after waking up at three
+
+0:23:26.6 --> 0:23:32.7
+in the morning but so okay so there's the two remote key so what this means is if you go to
+
+0:23:32.7 --> 0:23:38.9
+the chain with your commitment transaction i can take that money immediately and send my rightfully
+
+0:23:38.9 --> 0:23:44.7
+earned money back to myself so that is the key that controls that output on your commitment
+
+0:23:44.7 --> 0:23:52.1
+transaction so lightning's hard to explain because there's these ideas of these asymmetric
+
+0:23:52.1 --> 0:24:01.0
+commitment transactions that are going on uh symmetric yeah um so uh the the next key is the
+
+0:24:01.0 --> 0:24:08.2
+two local key so on my commitment transaction output with that represent my rightfully earned
+
+0:24:08.2 --> 0:24:17.3
+bitcoin uh the two local key is how you claim money uh after the time lock expires when i close
+
+0:24:17.3 --> 0:24:25.3
+lightning channel okay so that's three there is the htlc base point secret which is what you were
+
+0:24:25.3 --> 0:24:29.8
+kind of referring to earlier when one of these htlcs is flying around the network we're transferring
+
+0:24:29.8 --> 0:24:35.3
+funds we get caught in this weird state where htlc is hanging off a commitment transaction and
+
+0:24:35.3 --> 0:24:43.0
+one of us go to the chain you use that private key to claim funds in the htlc itself so that can be a
+
+0:24:43.0 --> 0:24:50.6
+and that can be a cold key the two local key can be cold and the two remote key can be cold right
+
+0:24:50.6 --> 0:24:56.7
+so the three keys we've talked about actually can be cold i believe these are keys you send
+
+0:24:56.7 --> 0:25:03.1
+funds to not spend yeah so the funding private key must be hot the two local two remote htlc
+
+0:25:03.1 --> 0:25:11.5
+base point secret keys can be cold and okay what a per commitment secret that is the thing that
+
+0:25:13.0 --> 0:25:14.2
+enforces the revocation
+
+0:25:14.2 --> 0:25:15.5
+penalty mechanism on lightning?
+
+0:25:15.5 --> 0:25:17.4
+Chris just had his eyes closed. He's visualizing.
+
+0:25:17.4 --> 0:25:18.7
+I am visualizing.
+
+0:25:19.0 --> 0:25:21.3
+I have a talk about this in Germany, too.
+
+0:25:21.4 --> 0:25:21.8
+I'm like, ugh.
+
+0:25:21.8 --> 0:25:23.2
+He's just picturing sure if it's our contrast.
+
+0:25:23.2 --> 0:25:24.0
+Yeah, I know. Exactly.
+
+0:25:24.5 --> 0:25:25.6
+Photographic memory, don't.
+
+0:25:25.7 --> 0:25:25.8
+No.
+
+0:25:27.3 --> 0:25:29.7
+That's the thing that enforces the penalty mechanism.
+
+0:25:29.7 --> 0:25:31.0
+That has to be hot.
+
+0:25:31.3 --> 0:25:33.0
+It's not a private key, per se,
+
+0:25:33.2 --> 0:25:35.0
+but it kind of functions as one.
+
+0:25:35.7 --> 0:25:37.3
+And what is the last one?
+
+0:25:37.3 --> 0:25:38.3
+I am forgetting.
+
+0:25:39.4 --> 0:25:40.2
+Too local. Too remote.
+
+0:25:40.7 --> 0:25:42.5
+Is there a timeout one I'm forgetting?
+
+0:25:44.0 --> 0:25:44.8
+Oh, man.
+
+0:25:45.8 --> 0:25:48.9
+Well, this is what happens when you do it live and don't rehearse.
+
+0:25:49.0 --> 0:25:51.2
+While you're thinking of that, and Dov, I think that comment you made is,
+
+0:25:51.3 --> 0:25:56.6
+so is it split, the cold, hot keys split between spending and sending?
+
+0:25:57.0 --> 0:26:03.4
+So all of the cold keys only receive funds
+
+0:26:03.4 --> 0:26:07.4
+because anytime you need to spend funds from somewhere,
+
+0:26:07.5 --> 0:26:08.6
+you need to sign with those keys.
+
+0:26:10.2 --> 0:26:13.6
+Now, some of the hot keys do other things too.
+
+0:26:13.8 --> 0:26:18.6
+And this is why I kind of said keys and secrets is not all of them are keys in the traditional sense.
+
+0:26:18.8 --> 0:26:20.7
+Some of them are secrets.
+
+0:26:20.9 --> 0:26:27.1
+So, for example, the per-commitment secret is you generate for every single update of your commitment transaction,
+
+0:26:27.4 --> 0:26:31.8
+whether that's adding one HDLC or adding 10 or reverting one or whatever you're doing.
+
+0:26:32.0 --> 0:26:36.2
+Every time you update your commitment transaction, you generate a new per-commitment secret.
+
+0:26:38.0 --> 0:26:43.8
+and at all times you have one per commitment secret that only you know and your counterparty
+
+0:26:43.8 --> 0:26:48.8
+knows all of your previous per commitment secrets and part of the update mechanism is you reveal it
+
+0:26:48.8 --> 0:26:53.2
+to the counterparty so obviously once it's been revealed it's not private information anymore it
+
+0:26:53.2 --> 0:27:00.2
+doesn't matter if that gets leaked so this is kind of like a hot temporary key that only lives for
+
+0:27:00.2 --> 0:27:06.2
+the length of the next update and um just it's the last key to is that what you mix with the
+
+0:27:06.2 --> 0:27:11.2
+per commitment secret in the penalty scheme but now for the life of me i can't remember what it's
+
+0:27:11.2 --> 0:27:17.8
+yeah it's probably one of those it's like delayed payment base point or something uh you're right
+
+0:27:17.8 --> 0:27:22.4
+you're right yeah there's another base point um i can't remember yeah i mean so like this is like
+
+0:27:22.4 --> 0:27:26.8
+part of the problem with lightning is like you if you go to you know serious economic entities with
+
+0:27:26.8 --> 0:27:31.8
+this stuff and just being like oh hey there's like six private keys like wait which ones can
+
+0:27:31.8 --> 0:27:36.3
+be cold which ones can be hot we do study this before we talk to them so that we like actually
+
+0:27:36.3 --> 0:27:41.2
+have it prepared yeah and like so like this is like where we're trying to move the ball forward
+
+0:27:41.2 --> 0:27:45.9
+on this conversation of like how do we understand the security model of lightning like if you want
+
+0:27:45.9 --> 0:27:50.2
+to put you know funds like serious amounts of funds in these things like how do we get you
+
+0:27:50.2 --> 0:27:55.4
+comfortable with that and just come for come with abstracting that away well i mean can you
+
+0:27:55.4 --> 0:27:59.7
+track that away in a gui or something like that well for these security professionals that i guess
+
+0:27:59.7 --> 0:28:04.9
+we kind of have in mind it's they very much want to be custodying their own funds uh they do have
+
+0:28:04.9 --> 0:28:10.1
+like a savior coinbase um and you work on the security team there you need to understand this
+
+0:28:10.1 --> 0:28:15.5
+stuff like any anything that is uh you you don't want to be outsourcing to a third party unless
+
+0:28:15.5 --> 0:28:21.1
+you've decided to wholesale just bit go take my funds or whatever yeah but is there something like
+
+0:28:21.1 --> 0:28:26.6
+I'm thinking of Caravan that UnchainDrop for multi-sig and that software.
+
+0:28:26.6 --> 0:28:29.7
+I still control that whole process, but it's just made a lot easier.
+
+0:28:30.3 --> 0:28:40.4
+So I would imagine that Lightning operates at a speed that maybe isn't conducive to that.
+
+0:28:40.6 --> 0:28:45.0
+Because again, speed kills in some senses with security stuff, right?
+
+0:28:45.3 --> 0:28:47.2
+You're moving money very quickly.
+
+0:28:47.2 --> 0:29:10.6
+You need these keys accessible very quickly to be able to update your lightning transactions, which is at odds with what common security practices in the space are of I want to move slowly, keep my keys as far away from the Internet as possible, have, you know, only a little bit of money online.
+
+0:29:11.2 --> 0:29:16.2
+So there is kind of this ethos friction.
+
+0:29:16.2 --> 0:29:20.8
+yeah yeah there's this kind of trade-off here and yeah again it's not that exchanges
+
+0:29:21.6 --> 0:29:27.9
+can't do this i mean they they already operate wallets with thousands of bitcoin in them already
+
+0:29:27.9 --> 0:29:34.6
+it's just a matter of educating explaining like getting them comfortable with this stuff
+
+0:29:34.6 --> 0:29:41.5
+and uh just like uh we had to do you know in the 2012 2013 era of like talking about how do you
+
+0:29:41.5 --> 0:29:47.3
+operate a hot wallet properly yeah it's a big learning curve man yeah i mean like this is
+
+0:29:47.3 --> 0:29:52.3
+changing all the time yeah i mean and this is something we again like think that is very
+
+0:29:52.3 --> 0:29:56.9
+important for like widespread lightning adoption and this is table stakes like this is
+
+0:29:57.2 --> 0:30:07.3
+This is, you know, we put this in our lightning one on one blogs post series for exchanges, because like, that's the first question you should be asking if you're a responsible custodian of people's funds.
+
+0:30:07.3 --> 0:30:13.5
+It's like, how do we safely operate this stuff and minimize as much counterparty risk as possible?
+
+0:30:13.9 --> 0:30:16.1
+So answer that question for us.
+
+0:30:16.7 --> 0:30:22.4
+i mean i i think it's uh so you know our kind of plan of attack is to
+
+0:30:23.6 --> 0:30:29.7
+attempt to reduce the problem down to or reduce the number of keys first off that have to be hot
+
+0:30:29.7 --> 0:30:35.4
+like that's just yeah that makes things a lot simpler when you have to reason about less keys
+
+0:30:35.4 --> 0:30:42.0
+and then with the keys that must be hot like you we need to try and fit that into their existing
+
+0:30:42.0 --> 0:30:49.0
+wallet signing flow infrastructure uh so uh they can hopefully just leverage security practices
+
+0:30:49.0 --> 0:30:55.7
+that they have already with key handling stuff so um is there like a monetary thresholds too
+
+0:30:55.7 --> 0:31:00.9
+that come into play i'm not sure what you mean like how how much how many sats do you hold
+
+0:31:00.9 --> 0:31:11.6
+in a particular well this is um so yeah so yeah i mean there there of course is the consideration
+
+0:31:11.6 --> 0:31:18.0
+of, you know, you don't want an excess amount of capital on your lightning node, just, again,
+
+0:31:18.2 --> 0:31:23.2
+following good security hygiene practices of, you know, don't keep money on a hot wallet that you
+
+0:31:23.2 --> 0:31:29.1
+don't need to keep money on a hot wallet. With trade flows that, you know, you see through
+
+0:31:29.1 --> 0:31:35.4
+exchanges, like, I don't know what that number is. And like, this is just, I mean, for all of us,
+
+0:31:35.5 --> 0:31:39.2
+it's picking a number out of a hat at this point, because we don't really have a whole lot to go
+
+0:31:39.2 --> 0:31:46.5
+off of in terms of data so far. I think we'll see, you know, large capital transfers between
+
+0:31:46.5 --> 0:31:53.5
+exchanges by traders looking to arbitrage between exchanges. I also don't think those things are
+
+0:31:53.5 --> 0:31:57.3
+going to be happening on the public lightning network. I think those will probably be private
+
+0:31:57.3 --> 0:32:03.0
+channels between exchanges, maybe with some liquidity, private liquidity providers put in
+
+0:32:03.0 --> 0:32:08.7
+there. But again, this is all stuff that, you know, we're kind of all speculating on at this
+
+0:32:08.7 --> 0:32:14.4
+point because only bitfinex has adopted lightning as a withdrawal and deposit mechanism uh so far
+
+0:32:14.4 --> 0:32:19.0
+at least out of the big exchanges yeah no and i completely agree with that like the arbing between
+
+0:32:19.0 --> 0:32:26.4
+exchanges the uh utility that lightning provides with that use case particularly will drive people
+
+0:32:26.4 --> 0:32:33.1
+to adopt this i think yeah i mean i you know like we wrote um see we wrote a blog post a couple
+
+0:32:33.1 --> 0:32:37.6
+weeks ago about like just basically how people transfer capital and crypto right now and it's
+
+0:32:37.6 --> 0:32:40.8
+Like if you have fiat currency, you got the silver gate exchange you've got the Silvergate Exchange Network.
+
+0:32:41.2 --> 0:32:50.3
+If you've got stable coins, you can transfer like Gemini Dollar, Coinbase, USDC, Tether.
+
+0:32:50.7 --> 0:32:58.1
+But those coin transfers are limited by how fast the underlying blockchain can confirm funds.
+
+0:32:58.3 --> 0:33:02.6
+So if you're an ERC-20 token, you still need to be confirmed on the Ethereum chain.
+
+0:33:02.6 --> 0:33:17.7
+If you are if you're on the Bitcoin blockchain, you still need to be confirmed on the Bitcoin blockchain. So, you know, we're roughly talking tens of minutes here with, you know, a step in the right direction is Liquid with what Blockstream is offering.
+
+0:33:17.9 --> 0:33:19.0
+But that's still a minute, right?
+
+0:33:19.5 --> 0:33:19.9
+Say it again?
+
+0:33:20.0 --> 0:33:20.9
+That's still a minute, right?
+
+0:33:21.4 --> 0:33:28.3
+Exactly. And that's I mean, again, it's an order of magnitude improvement, but we can still go another order of magnitude improvement with Lightning.
+
+0:33:28.3 --> 0:33:38.9
+So Liquid is still interesting in the fact that you can do stable coins on top of Liquid with Lightning is my understanding.
+
+0:33:39.4 --> 0:33:45.6
+And you can probably also have kind of like a simpler security model for transactions where a minute is okay.
+
+0:33:45.9 --> 0:33:51.5
+But obviously if you're trying to like do ARB, that's just not going to be really...
+
+0:33:51.5 --> 0:33:52.4
+A minute's a long time.
+
+0:33:52.9 --> 0:33:55.3
+Yeah, I mean, if everybody else can transfer a second
+
+0:33:55.3 --> 0:33:56.4
+and you're transferring in a minute,
+
+0:33:57.7 --> 0:34:01.3
+if you are latency sensitive, I guess sometimes you aren't.
+
+0:34:01.3 --> 0:34:06.5
+Yeah, but if you're not, it certainly seems like there's some cases
+
+0:34:06.5 --> 0:34:09.1
+where that would definitely be the way to go.
+
+0:34:09.4 --> 0:34:12.5
+Yeah, no, and it's, again, like I think it's inevitable
+
+0:34:12.5 --> 0:34:18.0
+just because the utility provided is like it's so big
+
+0:34:18.0 --> 0:34:19.9
+that people will figure out a way to make it happen.
+
+0:34:19.9 --> 0:34:33.1
+Yeah, I mean, and this is, you know, being in Chicago, it's, you know, go talk to some trading firms that operate in the crypto space and say, like, you know, try and make both ends of the market meet, you know, talk to the exchanges, be like, hey, this is what traders can do with this.
+
+0:34:33.2 --> 0:34:35.6
+Go talk to the traders, but hey, this is what you can do with this too.
+
+0:34:37.1 --> 0:34:38.0
+Trying to sell that.
+
+0:34:38.1 --> 0:34:47.0
+I feel like a lot of people, you know, there's a lot of technology in this space and it's hard to stand out because I think a lot of people can't tell what's vaporware and what's like actually here.
+
+0:34:47.0 --> 0:34:53.0
+and i think that's a shame because lightning is like again is a technology works today and you
+
+0:34:53.0 --> 0:35:00.1
+can use it yeah that's like i had some trolls in my mentions the other day like hopping in my
+
+0:35:00.1 --> 0:35:04.4
+ethereum thread from that started in 2017 about them transitioning to proof of stake
+
+0:35:05.0 --> 0:35:08.8
+and not transitioning to proof of stake and they're like oh what about lightning i was like
+
+0:35:08.8 --> 0:35:15.8
+it works like i use it every day like what are you talking about it's here yeah um i i don't know
+
+0:35:15.8 --> 0:35:21.4
+what's gonna happen over the long term we'll see how technology emerges but I
+
+0:35:21.4 --> 0:35:25.3
+really I always like to say this is like I have a lot of respect for the Bitcoin
+
+0:35:25.3 --> 0:35:32.5
+developers in that 2015 2016 era of it was dark it was dark it was gloomy I was
+
+0:35:32.5 --> 0:35:41.3
+in Iowa and the you know the developers really had a great view on how to scale
+
+0:35:41.3 --> 0:35:47.6
+the system and like what the fundamental principles of were of a blockchain were and like even you
+
+0:35:47.6 --> 0:35:52.4
+know i didn't understand that the time and thoughts yeah let's just do this like why not why are we
+
+0:35:52.4 --> 0:35:57.1
+causing a big hubbub about this and i think it's really paid off over the long term and you know
+
+0:35:57.1 --> 0:36:01.5
+i i'm very bullish in the direction bitcoin's heading specifically me as well and actually
+
+0:36:01.5 --> 0:36:09.5
+you're i think this mindset and uh more importantly the creativity of developers working on the
+
+0:36:09.5 --> 0:36:14.1
+protocol level level is rubbing off on people developing a lightning network too because i
+
+0:36:14.1 --> 0:36:19.8
+saw alex bosworth tweeting about where he wrote it in his newsletter uh about updating commitments
+
+0:36:19.8 --> 0:36:24.5
+once we get a snore signatures a lot of people thought we were gonna have to uh channels were
+
+0:36:24.5 --> 0:36:27.9
+gonna have to shut down and you're gonna you're gonna have like a little bit of chaos on the
+
+0:36:27.9 --> 0:36:32.8
+lightning network but it seems like at least he believes that it may be possible to do that on the
+
+0:36:32.8 --> 0:36:39.0
+go well i mean i think uh fundamentally like you know i don't know if you know much about this but
+
+0:36:39.0 --> 0:36:40.9
+Yeah, I haven't seen the tweet in question.
+
+0:36:41.9 --> 0:36:51.8
+You can have the old HTLC scheme and the new PTLC scheme running concurrently, can't you?
+
+0:36:52.1 --> 0:36:53.7
+Yes and no.
+
+0:36:54.2 --> 0:37:01.0
+I mean, you can't route a PTLC through nodes that only know how to use HTLCs and stuff like that.
+
+0:37:01.1 --> 0:37:07.9
+So it's not simple, but certainly it's doable to have a smooth transition.
+
+0:37:07.9 --> 0:37:11.3
+I mean, we've got version bytes everywhere just waiting to be updated.
+
+0:37:11.8 --> 0:37:13.8
+Like, we thought ahead when we made this.
+
+0:37:13.9 --> 0:37:16.4
+No one thought that this was going to be the final version of Lightning.
+
+0:37:16.7 --> 0:37:18.6
+So what do you mean by that, the version bytes in place?
+
+0:37:19.0 --> 0:37:22.8
+So, you know, anywhere you look in the Lightning protocol,
+
+0:37:23.0 --> 0:37:27.4
+there's hardly a message to be seen anywhere that doesn't have a version byte involved with it.
+
+0:37:30.5 --> 0:37:32.7
+Is that similar to version bit at the protocol level?
+
+0:37:32.9 --> 0:37:34.6
+Oh, yeah, version bit, version byte.
+
+0:37:34.6 --> 0:37:40.4
+essentially just like a tag to say like how you should interpret this that is updatable
+
+0:37:40.4 --> 0:37:46.1
+and where you know if it's something new that you don't know about rather than just like being
+
+0:37:46.1 --> 0:37:53.2
+completely confused and there's also kind of this notion in the lightning spec that it's okay to be
+
+0:37:53.2 --> 0:37:59.8
+odd meaning if you receive an odd version byte or bit that you don't understand like if the number
+
+0:37:59.8 --> 0:38:05.2
+for that version is odd then you can safely ignore it and if it's even then you're supposed to like
+
+0:38:05.2 --> 0:38:13.0
+shut down like do not talk to that person um and that's kind of like the to make us i mean this is
+
+0:38:13.0 --> 0:38:18.3
+a bad analogy but like hard forks versus soft forks like you can update to make things break
+
+0:38:18.3 --> 0:38:24.7
+by using even version bytes and odd version bytes it's okay to live with uh without understanding
+
+0:38:24.7 --> 0:38:30.8
+what they are and yeah just generally uh we've i like to think that the the lightning spec has
+
+0:38:30.8 --> 0:38:37.9
+been built in such a way that it is changeable uh with some effort but uh doable now that i like
+
+0:38:37.9 --> 0:38:41.7
+that analogy it makes a lot of sense so let's talk about like the different lightning implementations
+
+0:38:41.7 --> 0:38:48.5
+to these buttheads a lot um are they going to live uh are they going to cohabit with each other
+
+0:38:48.5 --> 0:38:53.0
+well i think that's a that's an interesting question i think uh you know each of them
+
+0:38:53.0 --> 0:38:56.8
+Some have their own vision of where they want lightning to go.
+
+0:38:58.7 --> 0:39:03.8
+You see some features being incorporated in other nodes or in some implementations that
+
+0:39:03.8 --> 0:39:05.4
+aren't necessarily supported in other ones.
+
+0:39:06.1 --> 0:39:11.1
+And each of these teams have a limited amount of engineering resources, so you kind of got
+
+0:39:11.1 --> 0:39:11.7
+to pick and choose.
+
+0:39:12.7 --> 0:39:18.1
+I am hopeful that we can keep this core protocol together and keep the interoperable nature
+
+0:39:18.1 --> 0:39:23.4
+of Lightning while maybe having features enabled with certain sections of the network.
+
+0:39:24.2 --> 0:39:30.3
+So like if, say, LND has some new feature that they've come up with, they can implement
+
+0:39:30.3 --> 0:39:34.7
+it using a bunch of odd version bytes where they are not working under the assumption
+
+0:39:34.7 --> 0:39:36.2
+that everyone implements this.
+
+0:39:36.3 --> 0:39:40.5
+They only communicate with other nodes that do, and you can signal for features that you
+
+0:39:40.5 --> 0:39:42.5
+support on the network in your gossip.
+
+0:39:43.4 --> 0:40:01.8
+And so, you know, your L&D nodes can maybe at some small privacy loss, at least, you know, just to test stuff out, you can find other L&D nodes and test out your new features with and without kind of requiring that it become a part of like the bolts or something like that immediately.
+
+0:40:03.4 --> 0:40:09.6
+It's fascinating because that's like one of the big questions are like competing implementations.
+
+0:40:09.7 --> 0:40:10.4
+Can they live together?
+
+0:40:10.6 --> 0:40:12.2
+And that's been a question in Bitcoin.
+
+0:40:12.5 --> 0:40:17.4
+since it's as old as bitcoin the nice thing about like lightning is it is just a fundamentally
+
+0:40:17.4 --> 0:40:24.1
+different kind of network whereas uh you know bitcoin we all need to come to consensus on
+
+0:40:24.1 --> 0:40:29.9
+who has what um whereas lightning is kind of like this routed network where
+
+0:40:29.9 --> 0:40:37.5
+me and nadav can live in isolation and transact with each other without disturbing you ever you
+
+0:40:37.5 --> 0:40:44.1
+don't need to make sure we're not inflating money or whatever it's just on like say if Nadav was
+
+0:40:44.1 --> 0:40:49.2
+counterfeiting money and I didn't verify it I'd be out but the underlying blockchain itself
+
+0:40:49.2 --> 0:40:55.4
+Bitcoin or you as another lightning user would be fine with that so there is just less some
+
+0:40:56.0 --> 0:41:00.4
+dependence that flows through the network that everything is like properly accounted for I mean
+
+0:41:00.4 --> 0:41:04.3
+obviously if you're a direct counterparty to somebody you want to make sure that they do
+
+0:41:04.3 --> 0:41:09.0
+have the funds that they claim to have but you as a third party observer are not going to be harmed
+
+0:41:09.0 --> 0:41:14.2
+by that whereas in bitcoin you know you can print if there was an inflation bug like about a year
+
+0:41:14.2 --> 0:41:21.0
+ago uh that would have affected everybody because it was on the base blockchain level yeah so going
+
+0:41:21.0 --> 0:41:24.9
+back to auditing your peer and lightning network how would you do that opening a channel
+
+0:41:26.4 --> 0:41:30.5
+let's see if i can remember uh so the bolts keep changing so this might be an out of date
+
+0:41:30.5 --> 0:41:39.1
+view of how this works. So there's some information that is known about you as a node, assuming
+
+0:41:39.1 --> 0:41:44.5
+you're a public node, just from your kind of broadcast about yourself. There are these
+
+0:41:44.5 --> 0:41:50.1
+node announcements when a new node comes to the network and opens a channel that get gossiped
+
+0:41:50.1 --> 0:41:57.4
+around to everyone. And they, I believe, include some feature information. So that's one thing
+
+0:41:57.4 --> 0:42:00.6
+you can know then when you open a channel with someone, assuming it's a public channel.
+
+0:42:02.1 --> 0:42:06.3
+You also have a channel announcement that gets gossiped, which tells you about the version
+
+0:42:06.9 --> 0:42:12.7
+or the feature versioning information about that channel. But now, say you want to open
+
+0:42:12.7 --> 0:42:19.9
+a channel with a direct counterparty, I believe you negotiate these features during the open
+
+0:42:19.9 --> 0:42:25.2
+channel messages, but someone should definitely double check me on that. But by some, taking
+
+0:42:25.2 --> 0:42:31.8
+it a bit more abstract um essentially you via messages either from the counterparty or from
+
+0:42:31.8 --> 0:42:37.8
+gossip uh can gain information about uh which features they support and then furthermore i
+
+0:42:37.8 --> 0:42:42.5
+believe if it's like channel specific stuff that doesn't need to be gossiped when you reach out to
+
+0:42:42.5 --> 0:42:48.0
+them and you're like i want to open a channel then you specify like what features you want there and
+
+0:42:48.0 --> 0:42:54.7
+if there are any even features they don't know then they like i'm good cut you off it makes sense
+
+0:42:54.7 --> 0:42:58.6
+So if you're an open channel, it's like, hey, if I'm an open channel with you, I need to know this, this, this, and this.
+
+0:42:58.7 --> 0:43:06.1
+Yeah, so you can imagine in a future where we're using PTLCs, you know, Schnorr-based lightning channels, you could...
+
+0:43:06.1 --> 0:43:16.2
+Well, it depends on how they're implemented, but there is a world in which we transition via adding some feature stuff to channels
+
+0:43:16.2 --> 0:43:21.5
+where some channels support HTLCs, some channels support PTLCs.
+
+0:43:21.5 --> 0:43:26.6
+and i guess i just want to back it up a little bit here with like actually confirming that your
+
+0:43:26.6 --> 0:43:33.0
+user has the funds they claim to have because lightning had a big bug earlier about this
+
+0:43:33.0 --> 0:43:38.4
+rusty called that out right uh yeah so the funny thing is everybody had implemented the spec correctly
+
+0:43:38.4 --> 0:43:44.9
+but the spec was wrong so well it left something out yeah i call that wrong when you don't validate
+
+0:43:44.9 --> 0:43:49.0
+the other person actually has the money they claim to have but like so that that would have
+
+0:43:49.0 --> 0:43:56.9
+been an example of let's say again Nadav had opened a channel with me I didn't go verify on
+
+0:43:56.9 --> 0:44:01.0
+the blockchain that Nadav actually had the funds that he claimed to have and then he could start
+
+0:44:01.0 --> 0:44:07.5
+routing things through me uh and send I would be sent say he wanted to route something through me
+
+0:44:07.5 --> 0:44:13.7
+to pay you Marty or TFTC um I would you know how lightning works it works actually where I pay
+
+0:44:13.7 --> 0:44:20.8
+you and then nadav pays me however if nadav if i didn't actually validate it that nadav has the
+
+0:44:20.8 --> 0:44:27.4
+money he claims to have i would just be paying you and nadav would be like see ya it's just like
+
+0:44:27.4 --> 0:44:34.6
+it's just like a fuck you attack right yeah um so you going to the point of it is very important
+
+0:44:34.6 --> 0:44:39.9
+to validate that people have what have what they claim to have on the blockchain because that is
+
+0:44:39.9 --> 0:44:45.7
+the collateral that backs this entire system, and again, Lightning, I
+
+0:44:46.2 --> 0:44:49.0
+I think Rusty claimed responsibility for that,
+
+0:44:49.1 --> 0:44:53.8
+although it was a bad enough bug that somebody should have.
+
+0:44:53.8 --> 0:44:57.5
+Oh, I wasn't trying to blame Rusty.
+
+0:44:57.6 --> 0:44:59.7
+I was saying he made it aware on the mailing list.
+
+0:44:59.7 --> 0:45:01.3
+And all of the implementations had this.
+
+0:45:01.3 --> 0:45:03.7
+Yeah, it was just bad overall.
+
+0:45:03.9 --> 0:45:05.0
+Yeah, that's a bad fuck up there.
+
+0:45:05.1 --> 0:45:05.9
+Yeah, that's a bad fuck.
+
+0:45:05.9 --> 0:45:08.0
+I think I remember tweeting that, like, yeah, it's a bad look.
+
+0:45:08.1 --> 0:45:10.6
+But that's a good thing about the Lightning Network, right?
+
+0:45:10.7 --> 0:45:15.5
+Like, you get to export this experimentation above the protocol level.
+
+0:45:15.5 --> 0:45:25.2
+So, mistakes like this are less, I don't want to say severe, but catastrophic to the long-term survivability of this system.
+
+0:45:25.2 --> 0:45:32.5
+Yeah, and again, it's just, you know, the different kind of setups and architectures of these cryptocurrency networks.
+
+0:45:32.5 --> 0:45:34.5
+I think maybe that's the generic term.
+
+0:45:35.6 --> 0:45:39.8
+Whereas, again, a blockchain, everybody needs to know about everything that's happening there.
+
+0:45:39.8 --> 0:45:44.9
+where's lightning you can live in these little your own little universe without having to have
+
+0:45:44.9 --> 0:45:50.4
+everybody concerned about what's going on so that's and more and more so with the new proposals
+
+0:45:50.4 --> 0:45:58.3
+around trampoline routing and and various other ways of kind of being a a lighter node who only
+
+0:45:58.3 --> 0:46:05.4
+needs to know just about like their neighbors and some some other information and uh yeah there's
+
+0:46:05.4 --> 0:46:13.5
+there's no uh you know dark looming threat of consensus problems lying overhead well let's
+
+0:46:13.5 --> 0:46:19.0
+jump into that like routing the routing is like huge obviously it's a bit of a prop not a problem
+
+0:46:19.0 --> 0:46:24.9
+but it's could be a problem to be solved a problem to be solved exactly so things like channel
+
+0:46:24.9 --> 0:46:30.4
+factories help with this correct um depends what you're trying to do i guess uh are you talking
+
+0:46:30.4 --> 0:46:34.7
+about just like routing in general like liquidity management yeah just just making sure that when i
+
+0:46:34.7 --> 0:46:40.8
+go to pay an invoice it gets routed totally yeah so there's there's all sorts of considerations and
+
+0:46:40.8 --> 0:46:46.9
+tons of people working on this uh renee's he's getting his phd on this topic i think um renee
+
+0:46:46.9 --> 0:46:53.3
+picard yeah those that don't know go look at his demos on youtube totally um yeah but essentially
+
+0:46:53.3 --> 0:46:59.3
+you know there's the issue of managing your own liquidity which is kind of like there's uh this
+
+0:46:59.3 --> 0:47:06.2
+difference between inbound liquidity and outbound liquidity where some or all channels kind of have
+
+0:47:06.2 --> 0:47:12.5
+a fixed amount of money that can be in them but it's in its directional money so some money can
+
+0:47:12.5 --> 0:47:18.3
+be spent and some money can be received from my point of view and if I've got some channels where
+
+0:47:18.3 --> 0:47:22.8
+I only have spending money and some channels where I only have receiving money it's usually
+
+0:47:22.8 --> 0:47:26.4
+going to be in my best interest to kind of try and move my money from where I can send it to
+
+0:47:26.4 --> 0:47:30.4
+where I can receive it so that it's kind of balanced. So I've sending and receiving money
+
+0:47:30.4 --> 0:47:36.4
+everywhere, uh, so that people can use me for routing. Um, cause if I only have receiving
+
+0:47:36.4 --> 0:47:43.8
+money somewhere, then someone can't, uh, I can't route through that channel. Uh, but so there's
+
+0:47:44.4 --> 0:47:49.8
+proposals about doing that kind of generally via your like friend of a friend network, like keep
+
+0:47:49.8 --> 0:47:54.6
+a small picture of people you're connected to and who they're connected to. And then like, maybe we
+
+0:47:54.6 --> 0:47:59.3
+We all, because everyone will be doing this, do like kind of free payments to ourselves
+
+0:47:59.3 --> 0:48:03.0
+or maybe we like pay some tiny fees to just pay to ourselves.
+
+0:48:03.7 --> 0:48:10.4
+And then there's some proposals, I think JIT, just in time routing, is about kind of doing
+
+0:48:10.4 --> 0:48:16.1
+this rebalancing as I'm actually, so someone's trying to use me for routing and I'm not ready
+
+0:48:16.1 --> 0:48:16.6
+for it.
+
+0:48:16.7 --> 0:48:21.0
+I can like rebalance my channels and then finish the route rather than what we would
+
+0:48:21.0 --> 0:48:27.7
+do traditionally, which is just fail the payment. And there's lots of other kind of considerations
+
+0:48:27.7 --> 0:48:28.6
+going on there. but I think loop in, loop out stuff
+
+0:48:28.9 --> 0:48:30.0
+Like loop-in?
+
+0:48:30.6 --> 0:48:39.4
+Yeah. So I think loop-in, loop-out stuff applies more to channel or liquidity management
+
+0:48:39.4 --> 0:48:44.3
+in the sense not of where my money is on the Lightning Network, but whether it's on the
+
+0:48:44.3 --> 0:48:48.0
+Lightning Network. So I can take money off the Lightning Network and bring it on-chain,
+
+0:48:48.0 --> 0:48:55.0
+or I can take money that's on-chain and bring it onto the Lightning Network without having to open a new channel.
+
+0:48:56.9 --> 0:49:07.1
+Going back to big economic entities, the concern there is I started with a channel with somebody.
+
+0:49:07.4 --> 0:49:12.3
+They had a thousand Bitcoin on their side of the channel and then we've transacted a bunch
+
+0:49:12.3 --> 0:49:14.6
+and now I have a thousand Bitcoin on my side of the channel.
+
+0:49:14.6 --> 0:49:20.2
+like I don't want that on the like I want to take some of that money offline and that's where the
+
+0:49:20.2 --> 0:49:26.8
+loop product comes in going and just talking about you you were hinting at this earlier you know we've
+
+0:49:26.8 --> 0:49:32.9
+been writing a lot about this enterprise kind of great lightning node stuff and part of there's
+
+0:49:32.9 --> 0:49:39.6
+considerations in there with liquidity management as well you know so let's let's make an example
+
+0:49:39.6 --> 0:49:47.7
+out of this uh cash app great company cash app uh let's assume they were uh you know operating
+
+0:49:47.7 --> 0:49:53.6
+a very large lightning node and um you know they have people constantly transacting with them
+
+0:49:53.6 --> 0:50:02.2
+depositing money into cash app taking money out of cash app um they they again have different
+
+0:50:02.2 --> 0:50:06.7
+infrastructure requirements than like smaller economic entities have when operating a lightning
+
+0:50:06.7 --> 0:50:14.6
+So, this blog post series that we've kind of written about this enterprise-grade architecture
+
+0:50:14.6 --> 0:50:19.9
+came out of conversations we had at lightning conference with some of the biggest exchanges
+
+0:50:19.9 --> 0:50:24.0
+in the space about, like, hey, what are your baseline requirements for operating this stuff
+
+0:50:24.0 --> 0:50:24.9
+besides security?
+
+0:50:25.8 --> 0:50:31.1
+And like the first thing that they said was being able to fail over our nodes.
+
+0:50:31.2 --> 0:50:35.7
+And what that just means is if one node goes down, I need to be able to spin up another
+
+0:50:35.7 --> 0:50:37.6
+node within seconds and continue
+
+0:50:37.6 --> 0:50:39.3
+customer deposits and withdrawals.
+
+0:50:39.5 --> 0:50:41.1
+Preferably without a person involved.
+
+0:50:41.7 --> 0:50:43.1
+Preferably without a person involved.
+
+0:50:43.3 --> 0:50:44.3
+So I have like a kill switch already.
+
+0:50:45.0 --> 0:50:46.8
+Not a kill switch yet. A reboot switch.
+
+0:50:46.8 --> 0:50:48.7
+More like it. So like, you know, whatever
+
+0:50:48.7 --> 0:50:50.9
+happens, you know, stuff
+
+0:50:50.9 --> 0:50:53.0
+goes wrong in software and computers all the time.
+
+0:50:54.3 --> 0:50:54.4
+You
+
+0:50:54.4 --> 0:50:56.0
+plan for lightning strikes.
+
+0:50:58.1 --> 0:50:58.9
+That was a
+
+0:50:58.9 --> 0:50:59.6
+really bad one.
+
+0:51:00.4 --> 0:51:01.3
+I love it.
+
+0:51:01.9 --> 0:51:03.2
+Talk about dad jokes earlier.
+
+0:51:03.5 --> 0:51:04.2
+Yeah, right.
+
+0:51:07.6 --> 0:51:16.1
+Jeez. So yeah, you need to be able to reboot your node quickly and continue operations. And
+
+0:51:16.1 --> 0:51:22.5
+like, this really got us thinking, again, about what are the unique challenges that come with
+
+0:51:22.5 --> 0:51:29.3
+operating a Lightning wallet, compared to operating a normal on chain wallet. And, you know,
+
+0:51:29.3 --> 0:51:34.1
+we came out with a kind of a bunch of different answers. I'll talk to the liquidity management
+
+0:51:34.1 --> 0:51:41.3
+piece first because it's kind of what we were talking about before if you have a
+
+0:51:41.3 --> 0:51:44.6
+lightning node it's well connected there's a bunch of liquidity coming in
+
+0:51:44.6 --> 0:51:49.6
+going out of it your cash app you know you're doing business and that lightning
+
+0:51:49.6 --> 0:51:54.5
+node fails the naive thing to do is just spin up another lightning node instance
+
+0:51:54.5 --> 0:52:00.0
+right like you know you spin one up elsewhere on AWS you ask people to
+
+0:52:00.0 --> 0:52:05.4
+connect to that one then you got to wait the 60 minutes or whatever it is for confirmation time
+
+0:52:05.4 --> 0:52:08.7
+then you have to force close all the other channels you have to force close all the other
+
+0:52:08.7 --> 0:52:13.8
+channels move those funds into the new channels yeah it's you also have to have people just find
+
+0:52:13.8 --> 0:52:19.4
+the new node it's a new node id it's a new ip address possibly those fees someone's got to pay
+
+0:52:19.4 --> 0:52:27.0
+those fees um so you know we started looking at kind of generally how these nodes are structured
+
+0:52:27.0 --> 0:52:46.2
+And, like, how can we make it so that if node A crashes and burns, which is, say, cache apps main node, and we need to boot up node B, how do we make sure everything that was pointed at node A can be safely transferred over to node B as if nothing happened?
+
+0:52:46.2 --> 0:53:15.4
+And we figured out kind of the components of the lightning node architecture we need to tease out and pull out of that one machine that could possibly fail to be able to boot up this node B in a seamless way that allows people to continue operations in a matter of seconds rather than having this kind of purgatory where you've got all this liquidity going to a totally failed node and everybody needs to bootstrap liquidity around this new node.
+
+0:53:15.4 --> 0:53:20.0
+And to be clear, node A and node B are two users, the same node.
+
+0:53:21.4 --> 0:53:23.1
+They have the same pub keys.
+
+0:53:23.3 --> 0:53:24.3
+They have the same node ID.
+
+0:53:24.5 --> 0:53:25.3
+They look the same.
+
+0:53:25.5 --> 0:53:30.6
+The fact that they're different nodes is something that should only be known by the people who have a node fill.
+
+0:53:30.8 --> 0:53:32.7
+And let me try to describe how you guys set this up.
+
+0:53:32.8 --> 0:53:35.8
+So node B is getting updated every 30 seconds, correct?
+
+0:53:36.1 --> 0:53:38.9
+And it's got like a pro, how do you say protest?
+
+0:53:40.3 --> 0:53:40.7
+Prostagel?
+
+0:53:41.0 --> 0:53:42.7
+What's the database that you use in the back?
+
+0:53:42.8 --> 0:53:43.5
+Oh, Postgres.
+
+0:53:43.9 --> 0:53:44.3
+Postgres.
+
+0:53:44.3 --> 0:53:45.9
+Yes, there we go. I told you I'm not a good developer.
+
+0:53:47.7 --> 0:53:50.3
+Yeah, so the...
+
+0:53:50.3 --> 0:53:50.9
+Postgres.
+
+0:53:51.7 --> 0:53:56.8
+What Marty's kind of pointing to here is like the key part to take out of these current lightning nodes,
+
+0:53:56.8 --> 0:54:00.9
+the way they're all set up right now is the database lives on the same machine
+
+0:54:01.6 --> 0:54:06.3
+that the rest of the lightning application logic lives on as well.
+
+0:54:06.5 --> 0:54:13.3
+So if you make this database remote, that means you can now spin up another node in the cloud
+
+0:54:13.3 --> 0:54:17.8
+and then point that node at this already existing database and safely transfer over all that
+
+0:54:17.8 --> 0:54:22.7
+information there is a catch here though and this is the 30 seconds that you're hinting at
+
+0:54:23.3 --> 0:54:28.4
+you need to be very careful to make sure both of these nodes cannot access the database at the same
+
+0:54:28.4 --> 0:54:35.0
+time because if they do access the database at the same time this can cause a weird corrupted
+
+0:54:35.0 --> 0:54:39.8
+state on your lightning node which would mean that you possibly risk losing funds on the network
+
+0:54:39.8 --> 0:54:43.0
+because you are out of sync with your peer, more or less.
+
+0:54:43.1 --> 0:54:45.8
+So the 30 seconds is a lock timeout
+
+0:54:45.8 --> 0:54:49.7
+where node A has exclusive access on the database.
+
+0:54:50.2 --> 0:54:53.6
+If it doesn't update that lock, the lock expires,
+
+0:54:53.6 --> 0:54:55.7
+and node B can obtain that lock
+
+0:54:55.7 --> 0:54:57.4
+and then continue as if nothing happens.
+
+0:54:57.5 --> 0:54:58.1
+Just move from there.
+
+0:54:58.3 --> 0:55:01.9
+So if anything, there's maybe a 30-second delay
+
+0:55:01.9 --> 0:55:04.1
+in your node being operational.
+
+0:55:04.5 --> 0:55:07.3
+I think 30 seconds is conservative, personally.
+
+0:55:07.3 --> 0:55:12.8
+and also there's lots of optimizations right now we're literally just doing like one lock for the
+
+0:55:12.8 --> 0:55:19.0
+entire database we're not caring about like all the channels are lumped into one group etc and so
+
+0:55:19.8 --> 0:55:26.0
+this will certainly be improved upon a lot in the future but yeah so right now the thing that we're
+
+0:55:26.0 --> 0:55:31.1
+kind of describing the thing we have working has a is it 30 seconds on the thing that's working
+
+0:55:31.1 --> 0:55:36.7
+yeah has a 30 second delay for this for this failover to happen but that's just because we're
+
+0:55:36.7 --> 0:55:43.7
+being scared and i mean i think that our overarching goal here is to just make normal
+
+0:55:43.7 --> 0:55:50.7
+software people comfortable we're trying to reduce the problem of operating a lightning node down to
+
+0:55:50.7 --> 0:55:56.2
+common software problems that people face every day in the software engineering or devops industry
+
+0:55:56.2 --> 0:56:04.0
+we don't we want to reduce the number of problems that are specific to lightning to and uh so so
+
+0:56:04.0 --> 0:56:08.4
+people are just comfortable with this stuff so yeah so for example uh the thing we've described
+
+0:56:08.4 --> 0:56:14.6
+essentially is to make lightning nodes stateless and move the state elsewhere uh and then we can
+
+0:56:14.6 --> 0:56:18.8
+kind of take these stateless things and if one goes down we can boot up another one without
+
+0:56:18.8 --> 0:56:25.0
+having a state change and this doesn't solve the problem because now we have the problem of like
+
+0:56:25.0 --> 0:56:28.7
+well how do you maintain the state and make sure that isn't a problem but that is something that's
+
+0:56:28.7 --> 0:56:32.8
+already dealt with in industry all the time it's just like how do you manage a database when it
+
+0:56:32.8 --> 0:56:36.9
+needs to be up all the time and it needs redundancy and all these other things and there are just
+
+0:56:36.9 --> 0:56:43.0
+solutions out there for them yeah and it seems like the architecture of this uh fallback system
+
+0:56:43.0 --> 0:56:46.6
+is simple enough where you can have even more redundancies than just the one fallback
+
+0:56:46.6 --> 0:56:56.7
+exactly and um another like problem that's comes along with this going back to if node a and node
+
+0:56:56.7 --> 0:57:03.2
+B aren't the same node. Lightning has a unique problem where invoices are signed by the node
+
+0:57:03.2 --> 0:57:08.8
+that serves them. There's a digital signature on them. So that means node A and node B's invoices,
+
+0:57:08.8 --> 0:57:13.5
+if you aren't using the scheme we just talked about, are fundamentally incompatible with each
+
+0:57:13.5 --> 0:57:19.7
+other. That means you cannot pay an invoice that node A gave you. You cannot pay that to node B.
+
+0:57:19.8 --> 0:57:24.5
+Whereas Bitcoin addresses, it doesn't matter what wallet it's served from, right? Like you can get
+
+0:57:24.5 --> 0:57:30.5
+a bitcoin address from anybody's wallet you can always pay to it um you can imagine with large
+
+0:57:30.5 --> 0:57:36.5
+bitcoin exchanges like they have customer support ticket issues already where if anything is
+
+0:57:36.5 --> 0:57:40.5
+different or weird or comfortable you know things aren't confirming on the network they get a bunch
+
+0:57:40.5 --> 0:57:45.1
+of support tickets that's going to be something that ends up being a problem in like these fail
+
+0:57:45.1 --> 0:57:51.4
+over schemes uh as well so that's another thing that we uh think is like cleanly solved by this
+
+0:57:51.4 --> 0:57:57.9
+kind of um architecture that we're talking about yeah no it's i mean it seems like a no-brainer
+
+0:57:57.9 --> 0:58:04.1
+like a necessary uh product if we want to take it to the enterprise level right yeah yeah though
+
+0:58:04.1 --> 0:58:10.1
+it is probably worth mentioning that this isn't done without trade-offs and so the reason that
+
+0:58:10.1 --> 0:58:15.5
+you know you might not want this done to like your mobile wallet or at least not like your
+
+0:58:15.5 --> 0:58:21.7
+personal, like if you've got like a cost node at home or whatever. The issue is that, and
+
+0:58:21.7 --> 0:58:27.3
+this is kind of an issue more generally true for lightning channel backups, which is essentially
+
+0:58:27.3 --> 0:58:31.7
+what we're doing. By taking all of the state externally and making sure it's redundant
+
+0:58:31.7 --> 0:58:36.2
+and so on and so forth, as we get like backups for free. So we're doing backups and also
+
+0:58:36.2 --> 0:58:43.1
+a bunch of other stuff. So we've got these kind of enterprise standard backups. And the
+
+0:58:43.1 --> 0:58:50.6
+well-known cost on Lightning right now to doing backups is that you have to
+
+0:58:50.6 --> 0:58:55.2
+backup and write state externally to like a different machine in this case
+
+0:58:55.2 --> 0:59:01.1
+maybe in a different state maybe in a different country every time you update
+
+0:59:02.9 --> 0:59:07.0
+anything on any of your channels meaning if you're routing meaning if you're
+
+0:59:07.0 --> 0:59:11.4
+paying meaning if you're receiving and so if like every node on the network
+
+0:59:11.4 --> 0:59:14.7
+adopted these backups, suddenly routing would take forever.
+
+0:59:15.6 --> 0:59:17.9
+Because it would just fuck with latency.
+
+0:59:18.0 --> 0:59:22.0
+Yeah, because essentially, say you have some crazy 10-hop route.
+
+0:59:22.2 --> 0:59:26.1
+Now, every single node along the path,
+
+0:59:26.1 --> 0:59:29.8
+you're adding network latency of not just communicating between peers,
+
+0:59:30.0 --> 0:59:33.8
+but also each peer or each hop on this route
+
+0:59:33.8 --> 0:59:36.4
+also has to go talk to a database in some other place.
+
+0:59:37.1 --> 0:59:40.2
+so it's analogous to full nodes uh
+
+0:59:40.8 --> 0:59:46.9
+gossiping new blocks to each other uh is that correct would that be correct so the the difference
+
+0:59:46.9 --> 0:59:52.1
+here is that what we're adding is not more latency between peers but rather we're adding like a bunch
+
+0:59:52.1 --> 0:59:58.4
+of external network latency okay which is much slower and this may be something again like uh
+
+0:59:58.4 --> 1:00:04.3
+we are taking for granted because we went through like the steps for this but um there is a lot of
+
+1:00:04.3 --> 1:00:09.0
+messages that need to be sent back and forth between lightning nodes to actually complete a
+
+1:00:09.0 --> 1:00:16.0
+payment i think it's five it depends on when you start start and stop counting okay so i mean you
+
+1:00:16.0 --> 1:00:20.2
+can update a bunch of things at once and there's all sorts of other stuff going on and what nadav
+
+1:00:20.2 --> 1:00:25.2
+is talking about here is he's saying so there's let's just say five messages that need to be sent
+
+1:00:25.2 --> 1:00:30.0
+to complete a payment that means for every one of those five messages being sent you go to the
+
+1:00:30.0 --> 1:00:33.5
+database you send the message you go to the database you send the message you go to the
+
+1:00:33.5 --> 1:00:38.0
+database you send the message like so like that and that's just to do one payment so that kind
+
+1:00:38.0 --> 1:00:44.1
+of like adds up and again as nadab was kind of hinting at if you have this 10 route uh or 10
+
+1:00:44.1 --> 1:00:48.4
+hops on the routes that means everybody's doing that so it's like you kind of had this
+
+1:00:48.4 --> 1:00:55.7
+50 database rights yeah so um you know i don't know how many how much people this is i think an
+
+1:00:55.7 --> 1:01:01.9
+ongoing question with lightning and i'd like to hear your opinion on this but um this is i i don't
+
+1:01:01.9 --> 1:01:07.1
+know if i see a lot of concern about latency on the lightning network and do you like i don't know
+
+1:01:07.1 --> 1:01:12.7
+do you think that's a concern or not a concern or where's where's marty at on this or have you
+
+1:01:12.7 --> 1:01:16.4
+thought much about it and that's okay if you haven't i get pretty pissed off after five seconds
+
+1:01:17.5 --> 1:01:23.9
+yeah like with zap like i use zap uh this is my go-to lightning wallet and once the uh once the
+
+1:01:23.9 --> 1:01:28.0
+circle goes around the lightning bolt like yeah six to ten times i'm like what the hell is going
+
+1:01:28.0 --> 1:01:33.3
+on here and then i start worrying and i gotta go back to i switch to my invoice see if that got
+
+1:01:33.3 --> 1:01:39.0
+paid see if that was completed and back to zap that almost causes me more anxiety than uh like
+
+1:01:39.0 --> 1:01:43.5
+doing an on-chain transaction in that sense so like i mean this is something i want to make sure
+
+1:01:43.5 --> 1:01:49.1
+we as a network aren't totally forgetting about is like you know if we want this nice payment ux we
+
+1:01:49.1 --> 1:01:54.7
+need to make sure that the things that uh we know we're building in like don't incur like a ton of
+
+1:01:54.7 --> 1:01:59.7
+latency overhead too or at least we have systems or the network is somewhat designed around that
+
+1:01:59.7 --> 1:02:05.0
+stuff or at least you know put in as a consideration so and i think part of the issue is
+
+1:02:05.0 --> 1:02:13.0
+right now uh lightning isn't necessarily or most of lightning use isn't necessarily a bunch of like
+
+1:02:13.0 --> 1:02:17.8
+really latency sensitive activity it's like i'm gonna send you a little bit like just a little
+
+1:02:17.8 --> 1:02:23.8
+bit or uh yeah things like that you know y'alls things like this i mean it's not that these
+
+1:02:23.8 --> 1:02:28.9
+things aren't you know as you mentioned like if it's going longer than five seconds like that's
+
+1:02:28.9 --> 1:02:34.0
+too long but as opposed to like if currently all lightning was being used for was high frequency
+
+1:02:34.0 --> 1:02:38.9
+trading like we would be having a very different kind of tone around the discussion of like our
+
+1:02:38.9 --> 1:02:45.3
+backups okay yeah yeah no totally and it comes down to like who you have channel or channels
+
+1:02:45.3 --> 1:02:50.3
+open with right like i there was a new service new lightning service that spun up and i paid an
+
+1:02:50.3 --> 1:02:56.4
+invoice uh to that it just became like it becomes if you've used lightning long enough just became
+
+1:02:56.4 --> 1:03:01.0
+obvious that uh the channels i had opened were not connected to this node obviously i didn't
+
+1:03:01.0 --> 1:03:05.4
+have a direct channel open with this node and maybe it wasn't connected to the peers that i was
+
+1:03:06.3 --> 1:03:12.7
+um but i may be like a a more technical user than uh our target end user at the end of the day so
+
+1:03:12.7 --> 1:03:16.8
+i don't know if uh other people would recognize that and be like oh this is what's going on
+
+1:03:16.8 --> 1:03:25.5
+yeah i should open channel um i i agree with that um yeah the routing prop like i don't know
+
+1:03:26.1 --> 1:03:27.9
+there's also a security story
+
+1:03:27.9 --> 1:03:29.7
+on who you're opening channels with too
+
+1:03:29.7 --> 1:03:30.7
+like you have
+
+1:03:30.7 --> 1:03:32.9
+you probably should
+
+1:03:32.9 --> 1:03:35.4
+open channels with people you know
+
+1:03:35.4 --> 1:03:37.2
+especially if you have a lot of money on Lightning
+
+1:03:37.2 --> 1:03:39.4
+because the security model is
+
+1:03:39.4 --> 1:03:41.4
+slightly better going back to the private
+
+1:03:41.4 --> 1:03:42.8
+key stuff we were talking about earlier
+
+1:03:43.9 --> 1:03:45.2
+they can steal
+
+1:03:46.2 --> 1:03:47.5
+less money from
+
+1:03:47.5 --> 1:03:49.3
+you if it's somebody you have
+
+1:03:49.3 --> 1:03:50.5
+some trust in
+
+1:03:50.5 --> 1:03:53.4
+so essentially I think what you're
+
+1:03:53.4 --> 1:03:54.6
+referring to is that
+
+1:03:55.0 --> 1:03:58.4
+if you're, you know, you're looking at all the different keys, some, like, if you lose your
+
+1:03:58.4 --> 1:04:03.3
+funding private key, like, too bad, or no, actually, here, this is a great example, if you lose your
+
+1:04:03.3 --> 1:04:11.2
+funding private key, and you lost it to your counterparty, then too bad, they can just literally
+
+1:04:11.2 --> 1:04:16.1
+spend the two of two multi-sig on chain. Now, if you lose your funding private key not to your
+
+1:04:16.1 --> 1:04:20.2
+counterparty, or your counterparty's friendly, and it's someone you know, and someone you trust,
+
+1:04:20.2 --> 1:04:23.1
+then you are not at risk of losing those funds
+
+1:04:23.1 --> 1:04:24.7
+and you can just force close the channel
+
+1:04:24.7 --> 1:04:26.5
+or they can force close the channel
+
+1:04:28.1 --> 1:04:32.9
+without really any risk assuming that they are friendly to you.
+
+1:04:33.0 --> 1:04:35.8
+So the security story for whether or not
+
+1:04:35.8 --> 1:04:38.1
+your counterparty is someone who you trust
+
+1:04:38.1 --> 1:04:39.7
+really changes the game.
+
+1:04:40.1 --> 1:04:43.1
+And that might mean that in the future
+
+1:04:43.1 --> 1:04:46.1
+you have your larger channels with people you know
+
+1:04:46.1 --> 1:04:48.5
+and a bunch of small channels with people you don't
+
+1:04:48.5 --> 1:04:59.5
+So you could still have access to those funds, but without really exposing yourself as much to having those hotkeys be stolen.
+
+1:04:59.7 --> 1:05:06.1
+Because many of these hotkeys, if you trust your counterparty, they kind of act as like you're on a two-for-two multi-sig with them.
+
+1:05:06.2 --> 1:05:13.3
+And if you lose your keys, depending on which keys they are, then they can actually protect you from losing funds.
+
+1:05:14.0 --> 1:05:17.2
+Now, this just seems naturally how I created my channels.
+
+1:05:17.2 --> 1:05:23.4
+that fatter channels with people that i know it was meant to be which is i guess like how you'd
+
+1:05:23.4 --> 1:05:27.8
+expect things to work out i think if lightning does evolve as like a say retail payments network
+
+1:05:27.8 --> 1:05:32.8
+is like you probably connect to people you know or connect to you know retailers that you do a lot
+
+1:05:32.8 --> 1:05:37.9
+of business with or maybe liquidity providers along the way um i don't believe in the model
+
+1:05:37.9 --> 1:05:42.9
+of just like closing my eyes and like pointing into the network and just randomly connecting
+
+1:05:42.9 --> 1:05:48.4
+that's why i never liked autopilot yeah i think that's probably a little misguided i don't i think
+
+1:05:48.4 --> 1:05:54.7
+that is autopilot kind of going away or is it unpopular um it was very unpopular like i i shut
+
+1:05:54.7 --> 1:06:01.3
+it down as soon as i yeah i'm sure it'll get better eventually it's it's uh from what i've
+
+1:06:01.3 --> 1:06:09.0
+heard of of people who have used it and not liked it it uh it's not not ready for for prime time yet
+
+1:06:09.0 --> 1:06:16.0
+but uh i i i don't know i i can't imagine that like 20 years from now we don't have like an
+
+1:06:16.0 --> 1:06:20.9
+autopilot running our liquidity like there's no way that we're going to be managing all of our
+
+1:06:20.9 --> 1:06:26.4
+own liquidity as just normal users of the lightning network yeah but it's it's certainly
+
+1:06:26.4 --> 1:06:33.8
+a really hard problem no definitely but i think a lot of people who are like oh this needs to be
+
+1:06:33.8 --> 1:06:38.9
+perfect out of the box number one are impatient and number two well they're using lightning so
+
+1:06:38.9 --> 1:06:45.5
+might make sense yeah but but again like this is lightning you still are your own bank at the end
+
+1:06:45.5 --> 1:06:50.5
+of the day like i'm a company like when i was creating uh opening my channels when we first
+
+1:06:50.5 --> 1:06:55.9
+spun up our node like i treat it like i was opening like a company bank account opening the company
+
+1:06:55.9 --> 1:07:01.0
+bank account took me days where the checking account yeah exactly and uh opening the lightning
+
+1:07:01.0 --> 1:07:06.3
+channels only took me less than a day a few hours of just dming people being like hey i'm gonna open
+
+1:07:06.3 --> 1:07:10.7
+channel with you would you please up and back buying some liquidity on uh lightning power
+
+1:07:10.7 --> 1:07:17.4
+users buying some liquidity on bit refill um via thor um and like a lot of people like want this
+
+1:07:17.4 --> 1:07:22.4
+to be perfect out of the box but again if we are really taking this stuff into our own hands there
+
+1:07:22.4 --> 1:07:27.0
+is going to be some some work by the end user that needs to be done because the benefits of
+
+1:07:27.0 --> 1:07:31.7
+the network are such that it's worth it i think yeah and especially at this phase where like
+
+1:07:31.7 --> 1:07:42.3
+Like, I would be surprised if very much of, like, I think a vast majority of the words in the Bolts will be changed over the next couple of years.
+
+1:07:42.9 --> 1:07:51.0
+You know, we were, well, once we get Taproot, we'll have Schnorr and we'll be able to have PTLCs instead of HTLCs.
+
+1:07:52.3 --> 1:07:53.5
+What's the difference between them?
+
+1:07:53.7 --> 1:07:55.8
+Yes, so, sorry, my bad.
+
+1:07:56.1 --> 1:07:56.8
+No, that's not your bad.
+
+1:07:57.0 --> 1:07:59.6
+Yeah, HTLCs stand for hash time lock contracts.
+
+1:07:59.6 --> 1:08:07.6
+contracts. So that's essentially just a contract where the hash lock is you can have this money
+
+1:08:07.6 --> 1:08:12.6
+if you reveal the preimage to a specified hash. And then it's also time locked, meaning
+
+1:08:12.6 --> 1:08:16.5
+the other party can claw back the funds if you don't claim these funds with the preimage
+
+1:08:16.5 --> 1:08:23.2
+to the hash after some time lock. So that's an HTLC. A PTLC is very similar. It's a point
+
+1:08:23.2 --> 1:08:27.2
+time lock contract where instead of a hash lock, which says you can claim these funds
+
+1:08:27.2 --> 1:08:32.4
+if you have the pre-image to this hash. It's a point lock, meaning you can claim these
+
+1:08:32.4 --> 1:08:38.4
+funds if you have the pre-image to this point, where by pre-image I mean scalar, and by scalar
+
+1:08:38.4 --> 1:08:41.0
+and point, you want to think private key and public key.
+
+1:08:41.2 --> 1:08:45.8
+So like math speaking, you've got points on an elliptic curve. We have our numbers, which
+
+1:08:45.8 --> 1:08:50.5
+are private keys. You can turn any number into its corresponding public key, which is
+
+1:08:50.5 --> 1:08:57.8
+a one-way function or so we claim here in Bitcoin land and hashes are also one-way functions but
+
+1:08:57.8 --> 1:09:04.0
+they're quite destructive in that like you don't get any nice properties between your pre-image
+
+1:09:04.0 --> 1:09:09.2
+and after the function whereas when it comes to private keys and public keys they actually do
+
+1:09:09.2 --> 1:09:13.1
+have some nice properties like I can add two private keys together and then if I took the
+
+1:09:13.1 --> 1:09:18.2
+public key I'd get the same point as if I added the two public keys for those private keys together
+
+1:09:18.2 --> 1:09:23.7
+so you kind of when you're hashing you're destroying useful non-sensitive information
+
+1:09:24.3 --> 1:09:31.3
+and so by using points instead of hashes we still keep things one way like you can't compute the
+
+1:09:31.3 --> 1:09:35.4
+private key from a public key we've got much bigger problems than like how's lightning going
+
+1:09:35.4 --> 1:09:41.3
+to do if you could do this like that would just kill the base layer um but so you still have that
+
+1:09:41.3 --> 1:09:46.9
+one-way property uh where revealing the public key which tells you nothing about the private key
+
+1:09:46.9 --> 1:09:52.9
+but it still gives you these nice properties where you can do a bunch of stuff and so ptlcs are
+
+1:09:52.9 --> 1:09:59.0
+better in every way than htlcs uh for lots of reasons they actually seem easier to explain
+
+1:09:59.0 --> 1:10:04.8
+just point at a point on the curve yeah only totally so instead of using hashes as our kind
+
+1:10:04.8 --> 1:10:11.4
+of irreversible reveal the pre-image to this wonky one-way function rather than using hashes
+
+1:10:11.4 --> 1:10:15.7
+just use points or using public keys like reveal the private key to this public key to claim these
+
+1:10:15.7 --> 1:10:24.0
+and would a point be like a uh think like a public key yeah but i'm thinking like a bad
+
+1:10:24.0 --> 1:10:30.3
+analogy okay like uh you an analogy man too because i am um no i'm terrible at analogies
+
+1:10:30.3 --> 1:10:36.6
+but like a gps coordinate like on the hash curve a gps coordinate on what sorry on the curve
+
+1:10:37.7 --> 1:10:45.0
+like yeah yeah i mean it's coordinates yeah yeah there we go a pub key uh despite being like
+
+1:10:45.0 --> 1:10:47.3
+33 bytes of hex
+
+1:10:47.3 --> 1:10:48.1
+so like 66
+
+1:10:50.0 --> 1:10:51.2
+characters of hex
+
+1:10:51.9 --> 1:10:53.4
+that's actually just like
+
+1:10:53.4 --> 1:10:54.3
+an x coordinate
+
+1:10:55.5 --> 1:10:56.3
+and one
+
+1:10:58.0 --> 1:10:59.4
+hint that is all you
+
+1:10:59.4 --> 1:11:00.8
+need to compute the y coordinate
+
+1:11:00.8 --> 1:11:03.1
+why even bring GPS and just an x and y coordinate
+
+1:11:03.1 --> 1:11:04.5
+yeah I'm sorry
+
+1:11:04.5 --> 1:11:07.2
+I liked where you were trying to go with it
+
+1:11:07.2 --> 1:11:09.4
+I was like god that's a good idea we need to figure out a good
+
+1:11:09.4 --> 1:11:09.9
+analogy
+
+1:11:10.7 --> 1:11:12.8
+I think just using the x and y axis
+
+1:11:12.8 --> 1:11:20.2
+Yeah, it's all right. But yeah, essentially, right, point being lightning is going to change.
+
+1:11:20.5 --> 1:11:24.7
+And not only is like, you know, big structural stuff like that going to change, but we get
+
+1:11:24.7 --> 1:11:29.4
+changes in all the time. Like, I know this isn't recent anymore, but like TLVs got added. Now you
+
+1:11:29.4 --> 1:11:36.2
+can customize what's inside of your onion. We're adding new features all the time. I think some
+
+1:11:36.2 --> 1:11:40.3
+implementations have actually added support for these kinds of things. I know LND has.
+
+1:11:40.3 --> 1:11:47.7
+um and uh yeah just generally i mean we might be getting l2 someday if we ever get sig hash no
+
+1:11:47.7 --> 1:11:55.6
+input on chain that's e-l-t-o-o yes out there l2 i mean i i think um so have you heard of ptlcs or
+
+1:11:55.6 --> 1:12:01.6
+uh this idea of using points rather than like uh hashes you guys are like somebody who prides
+
+1:12:01.6 --> 1:12:06.8
+myself as uh this is like this is like a very interesting thing because i think this is like
+
+1:12:06.8 --> 1:12:13.1
+I think this is maybe the most significant thing that we can do on Lightning to improve just a bunch of stuff.
+
+1:12:13.2 --> 1:12:17.8
+And maybe the reason it doesn't get talked about more is because it requires a base layer change, right?
+
+1:12:18.8 --> 1:12:21.0
+Yes and no to almost everything you said.
+
+1:12:21.2 --> 1:12:23.0
+So let me get into it.
+
+1:12:25.4 --> 1:12:28.4
+It's criminally underpromoted, I feel like, these PTLCs.
+
+1:12:28.5 --> 1:12:30.2
+Are you saying I'm doing a bad job, Chris?
+
+1:12:30.4 --> 1:12:34.0
+Well, I mean, I feel like it's probably my responsibility.
+
+1:12:34.0 --> 1:12:37.8
+but like this is something i you know i hear that's kind of like rumblings in the technical
+
+1:12:37.8 --> 1:12:43.4
+community that is not necessarily for some reason is not making it to the forefront i don't know if
+
+1:12:43.4 --> 1:12:47.9
+it's just because we've been like ah like we need to change the base layer and we don't want to talk
+
+1:12:47.9 --> 1:12:53.2
+about things that like that require base layer change or yeah so there are a couple reasons um
+
+1:12:53.2 --> 1:13:00.6
+one is as you kind of mentioned it's not something we can do today uh as is so it's not something we
+
+1:13:00.6 --> 1:13:05.9
+necessarily require snore for there are other ways of achieving this but none of those are
+
+1:13:05.9 --> 1:13:10.8
+implemented either so seeing as snore does achieve this and it achieves it better than any of the
+
+1:13:10.8 --> 1:13:14.8
+alternatives no one's working on anything that could work today might as well wait seems like
+
+1:13:14.8 --> 1:13:22.9
+snore has a good chance of getting in yeah come on stop it with that okay no um all right quickly
+
+1:13:22.9 --> 1:13:28.3
+why not well i mean we're still changing the shore bit like it's not in any serious it got
+
+1:13:28.3 --> 1:13:36.5
+modified it was a tiny little tweak it'll happen it's it's fine okay i i am proposing uh a prop bet
+
+1:13:36.5 --> 1:13:41.7
+for everyone out there that's listening all your freaks we're gonna we're gonna make a dlc for this
+
+1:13:41.7 --> 1:13:48.3
+don't spam my twitter but spam spam marty's twitter and maybe nadav's about january 1st 2020
+
+1:13:48.3 --> 1:13:55.2
+have we deployed 21 that one uh i'll take you on the first one have we deployed the code to
+
+1:13:55.2 --> 1:14:01.7
+activate snore or not on the bitcoin network like our nodes not not having an act yeah yeah
+
+1:14:01.7 --> 1:14:08.9
+exactly is there a release of bitcoin core that contains the code to like have it activated i'm
+
+1:14:08.9 --> 1:14:14.3
+gonna let uh let people smarter than me debate about that that that's i've been i've actually
+
+1:14:14.3 --> 1:14:18.9
+moved the goalposts i've been asking people that question since october the clear over i used to
+
+1:14:18.9 --> 1:14:25.3
+say is it activated by january 1st 2021 almost everybody said after that and now i'm saying is
+
+1:14:25.3 --> 1:14:31.2
+it deployed by january like as in again a bitcoin core release that contains this stuff is it
+
+1:14:31.2 --> 1:14:35.6
+deployed by january 1st 2021 so i want to hear people's opinions segway took a lot longer than
+
+1:14:35.6 --> 1:14:38.2
+people thought it would guys
+
+1:14:38.2 --> 1:14:39.7
+Guys, let's not jinx it too much.
+
+1:14:39.9 --> 1:14:41.8
+Okay, sorry for interrupting.
+
+1:14:41.8 --> 1:14:43.3
+Yes and no to all my questions.
+
+1:14:43.7 --> 1:14:44.7
+Yeah, okay, PTLCs.
+
+1:14:45.4 --> 1:14:51.8
+Yeah, so the first thing is you need to be able to implement point locks on Bitcoin.
+
+1:14:51.8 --> 1:14:56.0
+This most likely comes in the form of what are called adapter signatures.
+
+1:14:56.7 --> 1:14:58.7
+Schnorr gives you adapter signatures for free.
+
+1:14:58.7 --> 1:15:05.6
+We could add some like zero knowledge, some relatively, so it's all relative, relatively
+
+1:15:05.6 --> 1:15:12.6
+light zero knowledge proofs to libsecpzkp and implement these things without Schnorr,
+
+1:15:12.7 --> 1:15:16.0
+but no one's going to actually work on that because we're working on Schnorr.
+
+1:15:16.6 --> 1:15:23.6
+So once we have adapter signatures, then we can now do a bunch of other stuff.
+
+1:15:23.7 --> 1:15:27.1
+But basically it's like once we have Schnorr, then we can do a bunch of work.
+
+1:15:27.1 --> 1:15:34.5
+and then after that we can like get all of the fruits of our labor so um kind of some things do
+
+1:15:34.5 --> 1:15:40.7
+come for free though so you get uh the moment we have a schnor uh payment decorrelation i feel like
+
+1:15:40.7 --> 1:15:47.2
+is is pretty well known and i'll explain what it is um amongst developers so right now the uh have
+
+1:15:47.2 --> 1:15:51.6
+you heard have you heard of payment decorrelation before marty i have not okay so payment correlation
+
+1:15:51.6 --> 1:15:56.2
+so you'll know what it is though it's um if you are paying someone on the lightning network it's
+
+1:15:56.2 --> 1:16:00.3
+going through a route, you're using a hash to synchronize all of these payments. Everyone's
+
+1:16:00.3 --> 1:16:07.2
+using an HTLC with the same hash. So that once the person getting paid reveals the pre-image,
+
+1:16:07.9 --> 1:16:12.6
+which is how they claim funds, in order to claim those funds, they must have revealed the pre-image,
+
+1:16:12.6 --> 1:16:15.7
+which means the next person can claim their funds, and it goes on and on and on.
+
+1:16:16.4 --> 1:16:22.1
+So the problem with this is that every single routed payment on the Lightning Network links
+
+1:16:22.1 --> 1:16:28.0
+every single hop if the hops along a route are communicating with each other say you have like
+
+1:16:28.0 --> 1:16:33.4
+two nodes and they're friends and they're like gossiping to each other real quick it's the same
+
+1:16:33.4 --> 1:16:39.3
+pre-image that's revealed through every yeah so you can only move it to the next stop if you
+
+1:16:39.3 --> 1:16:44.8
+reveal it yes or you can only claim your funds if you reveal the pre-image to the hash but if
+
+1:16:44.8 --> 1:16:49.2
+someone claims their funds from you that means you must have learned the pre-image and you can
+
+1:16:49.2 --> 1:16:54.8
+go claim your funds. So you're never at risk as a router, because you have the same hash set up
+
+1:16:54.8 --> 1:16:58.0
+on the person who you're receiving from and the person who you're sending to.
+
+1:16:58.9 --> 1:17:03.7
+And so that's what makes it atomic, is it's made atomic using this hash that's all the same.
+
+1:17:03.9 --> 1:17:09.8
+The problem is, if the hash is the same everywhere, say you have like, I'm, or someone's
+
+1:17:09.8 --> 1:17:15.8
+paying through the three of us. And me and Marty are sitting on the ends, by the way. And me and
+
+1:17:15.8 --> 1:17:20.5
+Marty are just chatting with each other about all the things that we see. And we both noticed that
+
+1:17:20.5 --> 1:17:26.0
+we both added an HTLC that has the same hash on it. And Chris is an innocent bystander in the
+
+1:17:26.0 --> 1:17:30.0
+middle. Chris is a poor little router in the middle just trying to make an honest day's fee work.
+
+1:17:31.6 --> 1:17:37.0
+And so what happens here is I set up an HTLC to Chris. Chris sets up an HTLC to Marty. Marty sets
+
+1:17:37.0 --> 1:17:41.4
+one up elsewhere. And someone has one set up to me before all of this. And they all have the same
+
+1:17:41.4 --> 1:17:46.4
+hash so we can immediately tell that we're on the same route and now when the claiming happens
+
+1:17:46.4 --> 1:17:50.4
+marty's the first person who learns the pre-image because the person who got paid claim their funds
+
+1:17:50.4 --> 1:17:56.4
+claim claim claim now you've claimed your or now you are ready to claim your funds um but what we
+
+1:17:56.4 --> 1:18:02.5
+can do if we cooperate is you can tell me what the pre-image is skipping over chris cut chris out so
+
+1:18:02.5 --> 1:18:07.1
+i'm supposed to go to chris but i can just hey you could just talk to me and give me i know that
+
+1:18:07.1 --> 1:18:13.0
+you know that i know and then i'll go claim my funds and like right we're cooperating we trust
+
+1:18:13.0 --> 1:18:18.1
+each other i'll send you the funds i would have had to send chris otherwise um and so on and so
+
+1:18:18.1 --> 1:18:23.4
+forth so what we've done here is a we've stolen all of the fees chris would have gotten and chris
+
+1:18:23.4 --> 1:18:27.4
+could be like a bunch of nodes in the middle right we're just like two nodes we don't even
+
+1:18:27.4 --> 1:18:31.3
+know how far apart we are on this route but we know we can steal the fees of everyone in between
+
+1:18:31.3 --> 1:18:36.4
+us and not only can we steal their fees but say marty's you know had a bad day feeling malicious
+
+1:18:36.4 --> 1:18:42.0
+he can like not fail malicious marty malicious marty that's a good uh yeah that's a good acronym
+
+1:18:42.0 --> 1:18:50.6
+right there um so he can decide not to fail his payment to chris and just like keep chris's funds
+
+1:18:50.6 --> 1:18:55.1
+locked up in their htlcs until the timeout of that payment which can be quite a while
+
+1:18:55.1 --> 1:19:02.1
+so it's a free attack it's a grieving attack as well as a fee stealing attack it's also a huge
+
+1:19:02.1 --> 1:19:07.6
+privacy problem because you can set up a bunch of nodes around the network to like and you're
+
+1:19:07.6 --> 1:19:13.5
+economically incentivized to do so because like you can make money by doing this by stealing fees
+
+1:19:13.5 --> 1:19:19.1
+um and you can just set up a bunch of nodes on the network listen around try and get on the same
+
+1:19:19.1 --> 1:19:23.7
+routes and also try and build a network of who's paying or a picture of who's paying who so this
+
+1:19:23.7 --> 1:19:30.3
+is in hash world now if we move over to ptlcs like i mentioned points have this property where
+
+1:19:30.3 --> 1:19:36.9
+if I add them together, the pre-image to my new addition point is actually just the sum,
+
+1:19:37.1 --> 1:19:43.6
+the addition of the two pre-images. So what this lets me do is me as the person setting up the
+
+1:19:43.6 --> 1:19:49.2
+payment to some other person on the network, I can add a random nonce to every single hop so that
+
+1:19:49.2 --> 1:19:53.9
+they all look completely different. Like I've added a random number at each step. And so no
+
+1:19:53.9 --> 1:19:59.6
+two people on the same route have recognizable linkage between one another, and more so they
+
+1:19:59.6 --> 1:20:03.0
+can't do this bypassing of the people in the middle because they literally have different
+
+1:20:03.0 --> 1:20:08.1
+pre-images the math would be wrong exactly and so the protocol works out so that every single hop
+
+1:20:08.1 --> 1:20:16.3
+when you're routing tweaks by their tweak um and you tell each hop what their one tweak is uh the
+
+1:20:16.3 --> 1:20:21.8
+pre-image to their tweak only um and then the person who you're paying you tell them the sum
+
+1:20:21.8 --> 1:20:29.1
+of all the tweaks so now they just have to reveal the one thing they know their pre-image plus the
+
+1:20:29.1 --> 1:20:31.5
+some of all the tweaks to the person before them,
+
+1:20:31.6 --> 1:20:33.9
+and then kind of the tweaks unfold on the way back.
+
+1:20:34.0 --> 1:20:36.0
+So we've added numbers on the way up,
+
+1:20:36.2 --> 1:20:38.6
+and then the numbers get subtracted on the way back
+
+1:20:38.6 --> 1:20:41.1
+to where I'm the only person who learns the pre-image
+
+1:20:41.1 --> 1:20:42.8
+to the thing that was in the invoice.
+
+1:20:43.7 --> 1:20:47.6
+So the tweaks, the nonce tweaks along the way,
+
+1:20:48.4 --> 1:20:51.1
+you may not necessarily know every node along the way,
+
+1:20:51.2 --> 1:20:54.0
+but you can say, hey, node one gets this tweak,
+
+1:20:54.1 --> 1:20:55.0
+node two gets this tweak.
+
+1:20:55.2 --> 1:20:57.2
+You don't necessarily know the specific nodes.
+
+1:20:57.8 --> 1:20:58.6
+Is that correct?
+
+1:20:59.1 --> 1:21:01.7
+In the Lightning Network, when you are setting up a payment
+
+1:21:01.7 --> 1:21:04.8
+and you are the person paying, like the originator of the onion,
+
+1:21:05.0 --> 1:21:07.7
+you set up the entire onion, you choose your route,
+
+1:21:07.8 --> 1:21:11.0
+and you know every single node along the route.
+
+1:21:11.1 --> 1:21:14.0
+Okay, so that happens upon initiation of the invoice.
+
+1:21:14.3 --> 1:21:16.4
+Yeah, so the person who sets up the payment
+
+1:21:17.8 --> 1:21:22.2
+is also the person who generates a bunch of random numbers
+
+1:21:22.2 --> 1:21:24.8
+and uses them to tweak everything along the route.
+
+1:21:24.8 --> 1:21:27.4
+and so that's kind of like the
+
+1:21:27.4 --> 1:21:29.3
+probably main motivation
+
+1:21:29.3 --> 1:21:31.7
+that is behind
+
+1:21:31.7 --> 1:21:32.9
+PTLCs like there's a
+
+1:21:32.9 --> 1:21:34.4
+paper called
+
+1:21:35.2 --> 1:21:37.8
+Atomic Multi-Hop Locks is I think
+
+1:21:37.8 --> 1:21:38.9
+where a lot of this
+
+1:21:38.9 --> 1:21:42.1
+I don't remember I'm sorry
+
+1:21:43.0 --> 1:21:44.0
+thanks though
+
+1:21:46.1 --> 1:21:47.3
+great work
+
+1:21:47.3 --> 1:21:49.3
+a lot of this stuff got formalized there
+
+1:21:49.3 --> 1:21:51.6
+with some security proofs and such
+
+1:21:51.6 --> 1:21:53.8
+and they also did a lot of
+
+1:21:53.8 --> 1:21:59.6
+work on kind of formalizing what a wormhole attack is and why it'll always happen in payment
+
+1:21:59.6 --> 1:22:06.3
+channel networks like the one we're in right now um but so now that this is out there uh it's it's
+
+1:22:06.3 --> 1:22:10.6
+been a while and we've come up with a bunch of like other new things that you can do with payment
+
+1:22:10.6 --> 1:22:18.4
+points segway segway segway we love segue segue segue segue we love segue to dlc oh okay yeah we can get there okay okay well
+
+1:22:18.4 --> 1:22:22.4
+that's what i was gonna say we've been getting uh very much into the nitty-gritty sorry yeah
+
+1:22:22.4 --> 1:22:23.8
+of the technical details
+
+1:22:23.8 --> 1:22:24.2
+but I'm happy
+
+1:22:24.2 --> 1:22:24.8
+I love getting into
+
+1:22:24.8 --> 1:22:25.5
+the technical details
+
+1:22:25.5 --> 1:22:26.4
+sorry about that
+
+1:22:26.4 --> 1:22:27.8
+that's my natural state
+
+1:22:27.8 --> 1:22:28.8
+but yeah let's
+
+1:22:28.8 --> 1:22:29.4
+what are we going to be able
+
+1:22:29.4 --> 1:22:30.1
+to do with this shit
+
+1:22:30.1 --> 1:22:31.4
+like what are the use cases
+
+1:22:31.4 --> 1:22:32.3
+totally so
+
+1:22:32.3 --> 1:22:33.2
+DLCs
+
+1:22:33.2 --> 1:22:34.3
+with these
+
+1:22:34.3 --> 1:22:36.3
+this nice additive property
+
+1:22:36.3 --> 1:22:36.9
+you can do
+
+1:22:36.9 --> 1:22:37.8
+a ton of stuff
+
+1:22:37.8 --> 1:22:38.6
+and I've written
+
+1:22:38.6 --> 1:22:39.8
+many blog posts
+
+1:22:39.8 --> 1:22:40.8
+and I'm in the process
+
+1:22:40.8 --> 1:22:41.8
+of finally getting around
+
+1:22:41.8 --> 1:22:42.6
+to the new series
+
+1:22:42.6 --> 1:22:43.9
+of payment point blog posts
+
+1:22:43.9 --> 1:22:44.8
+coming to you soon
+
+1:22:44.8 --> 1:22:45.9
+at Sherwoods.com
+
+1:22:45.9 --> 1:22:46.5
+slash blog
+
+1:22:46.5 --> 1:22:47.3
+but
+
+1:22:47.8 --> 1:22:48.5
+good show
+
+1:22:48.5 --> 1:22:49.0
+plug
+
+1:22:50.7 --> 1:22:51.9
+but yeah anyway
+
+1:22:53.3 --> 1:23:04.7
+Anyway, so you can, essentially, there are a lot of proposals out there right now where you sacrifice proof of payment in order to do something cool.
+
+1:23:04.8 --> 1:23:17.0
+So, for example, Atomic Multipath Payments, as they are implemented today, actually, as they're not implemented today, so that's Multipath Payments, AMP, the other proposal for how to do this stuff.
+
+1:23:18.1 --> 1:23:21.8
+and many proposals out there have this problem
+
+1:23:21.8 --> 1:23:24.7
+where since the person who's setting up the payment
+
+1:23:24.7 --> 1:23:26.7
+has to do a bunch of stuff,
+
+1:23:26.8 --> 1:23:29.6
+they actually end up having to know the pre-image to the hash
+
+1:23:29.6 --> 1:23:31.1
+in order to construct any of this.
+
+1:23:31.2 --> 1:23:33.3
+Now, that's not a problem if the sender knows it.
+
+1:23:33.4 --> 1:23:35.3
+It's only a problem if people along the route know it.
+
+1:23:35.4 --> 1:23:38.8
+But it is a problem because they can't actually learn anything
+
+1:23:38.8 --> 1:23:40.3
+atomic with payment completion.
+
+1:23:40.3 --> 1:23:42.5
+You don't get a receipt for your payment
+
+1:23:42.5 --> 1:23:44.7
+if you're doing an atomic multipath payment.
+
+1:23:44.7 --> 1:23:47.0
+It's called the proposals like OG AMP.
+
+1:23:47.2 --> 1:23:48.5
+They're like multiple AMP proposals.
+
+1:23:49.2 --> 1:23:50.7
+So you just know that it was paid.
+
+1:23:50.9 --> 1:23:52.3
+Yeah, and there are a lot of things like this.
+
+1:23:52.4 --> 1:23:54.5
+So a spontaneous payment is the simplest one.
+
+1:23:54.6 --> 1:23:57.2
+Just real quick, because you skipped over this really quickly,
+
+1:23:57.4 --> 1:24:03.0
+is a proof of payment is just this pre-image that we've been talking about being revealed
+
+1:24:03.0 --> 1:24:07.6
+or one of these private keys that are essentially being revealed along the route.
+
+1:24:07.7 --> 1:24:10.5
+Yeah, so today in the Lightning Network,
+
+1:24:10.5 --> 1:24:17.5
+you can use this hash preimage from the HTLC as a receipt of payment because you get it if and only
+
+1:24:17.5 --> 1:24:21.6
+if the payment completed because someone must have claimed their funds from you in order for you to
+
+1:24:21.6 --> 1:24:27.2
+receive this preimage. So it can be used as a receipt on the application layer and your accounting
+
+1:24:27.2 --> 1:24:33.2
+stuff. It can also be used to make things atomic with lightning payments. So say like I send you
+
+1:24:33.2 --> 1:24:38.5
+a bunch of data encrypted with the hash preimage and now only if you pay me can you get the key
+
+1:24:38.5 --> 1:24:42.6
+to decrypt this data and you can do a bunch of stuff like that but if you want to do say
+
+1:24:42.6 --> 1:24:47.7
+spontaneous payments or invoiceless payments where i just pay you without you having to invoice me
+
+1:24:47.7 --> 1:24:53.6
+i had to generate the hash and so i don't actually get a receipt for my payment okay so this is the
+
+1:24:53.6 --> 1:25:01.0
+easiest problem solved with ptlcs all we do is you add a point to it and then there's the thing i knew
+
+1:25:01.0 --> 1:25:06.9
+that i had to construct to make this proposal work but then you can always add something you know and
+
+1:25:06.9 --> 1:25:10.6
+I can use that as my proof of payment, because I know the rest. So I'll just subtract it away
+
+1:25:10.6 --> 1:25:14.2
+once I have the pre-image. And you just send that along with the payment, or you have...
+
+1:25:14.2 --> 1:25:20.6
+Yeah, it depends on the proposal for exactly how my stuff gets set up. But say you're doing an
+
+1:25:20.6 --> 1:25:26.6
+amp, I set up a bunch of you know different sub-payments, and then I send you something. And then only once
+
+1:25:26.6 --> 1:25:31.4
+you get all of those things, do you learn what my secret is. And beforehand, I knew your secret. And
+
+1:25:31.4 --> 1:25:35.6
+if you add those two things together, now you can claim it. And then I learn that sum,
+
+1:25:35.6 --> 1:25:37.4
+and I can just subtract my piece away,
+
+1:25:37.9 --> 1:25:40.4
+get a proof of payment or a receipt for my payment.
+
+1:25:40.5 --> 1:25:41.4
+So that's the first thing,
+
+1:25:41.6 --> 1:25:43.9
+which leads us into the next thing you can do,
+
+1:25:44.1 --> 1:25:45.8
+adding points to stuff.
+
+1:25:45.9 --> 1:25:49.2
+And that is, say you have an Oracle someplace
+
+1:25:49.2 --> 1:25:54.5
+that is just broadcasting Schnorr signatures of whatever.
+
+1:25:55.1 --> 1:25:59.3
+Say like, is the Bitcoin price going over 10K this weekend?
+
+1:25:59.7 --> 1:26:01.8
+This is the Hodlnot index, I think.
+
+1:26:02.0 --> 1:26:03.3
+It's like what they say on Twitter.
+
+1:26:03.5 --> 1:26:04.8
+Will it ever go up?
+
+1:26:06.2 --> 1:26:12.3
+yeah you've got to put a time lot time uh out on that for this to work but anyway um so say you
+
+1:26:12.3 --> 1:26:16.6
+have an oracle of something and you want or a better way of putting it you just want a payment
+
+1:26:16.6 --> 1:26:21.8
+to be contingent on a signature it can be from a person it can be from an oracle it can be from
+
+1:26:21.8 --> 1:26:25.8
+whatever so let's be specific with this ten thousand dollar example it could be something
+
+1:26:25.8 --> 1:26:30.0
+like kraken or cash app is using an oracle service like hey we're going to give you our
+
+1:26:30.0 --> 1:26:34.3
+price feed you can pay for that totally is that a good example uh yeah so they would have to do
+
+1:26:34.3 --> 1:26:39.8
+something specific where they are broadcasting Schnorr signatures of things in nice formats,
+
+1:26:40.1 --> 1:26:46.0
+but so long as they are following a spec that we're working on, that should be fine. Any person
+
+1:26:46.0 --> 1:26:51.1
+who has data can just sign that data, and then those signatures can be used to make contingent
+
+1:26:51.1 --> 1:26:57.0
+payments. So essentially, what I can do is I, Schnorr signatures have this nice property where
+
+1:26:57.7 --> 1:27:03.0
+a Schnorr signature is just a number, and every number has a point on an elliptic curve. If I
+
+1:27:03.0 --> 1:27:07.6
+treat it like a private key. I can compute its public key. And it turns out that the point
+
+1:27:07.6 --> 1:27:13.4
+associated with a Schnorr signature, you can get from just the person who's signing their public
+
+1:27:13.4 --> 1:27:19.0
+keys. I can use your public keys and the message that you might sign to compute this point whose
+
+1:27:19.0 --> 1:27:22.5
+pre-image is your signature. Let's be specific here. What's the message in our example? In this
+
+1:27:22.5 --> 1:27:28.2
+case, the message would be like, over 10K, three exclamation points. They're either going to sign
+
+1:27:28.2 --> 1:27:34.7
+that or they're going to sign sad. So those are the two options that they've said in their API
+
+1:27:34.7 --> 1:27:40.0
+docs or wherever else that are publicly known. They're going to sign one of these two messages
+
+1:27:40.0 --> 1:27:44.2
+and probably if they're responsible they should also serialize those messages into like hex or
+
+1:27:44.2 --> 1:27:48.6
+something so that people don't mess up when they're doing that. But anyway so we've got these
+
+1:27:48.6 --> 1:27:53.8
+messages that they are going to sign and they're going to sign one or the other and I want to make
+
+1:27:53.8 --> 1:28:02.7
+a payment contingent on the it's over 10k uh is that shoot was that what the message was triple
+
+1:28:02.7 --> 1:28:08.0
+explanation let's make sure we bound the time interval too totally yeah so it's it's uh by the
+
+1:28:08.0 --> 1:28:13.7
+end of this weekend specifically by block x right yeah by uh you could do a time stamp or whatever
+
+1:28:13.7 --> 1:28:19.9
+you want just broadcasting a signature um so you can you can do your time out however you want but
+
+1:28:19.9 --> 1:28:23.3
+you should make your event specific to like some time period or some
+
+1:28:23.3 --> 1:28:23.6
+interval.
+
+1:28:23.8 --> 1:28:26.2
+That's where I fucked up in my explanation.
+
+1:28:26.2 --> 1:28:27.8
+I think I thought it needed to be a block time.
+
+1:28:28.1 --> 1:28:28.9
+Got block height.
+
+1:28:29.0 --> 1:28:34.3
+There's just that there are block things and definitely could be and it
+
+1:28:34.3 --> 1:28:35.3
+could be a block time,
+
+1:28:35.3 --> 1:28:40.1
+but the actual Oracle who is specifying an event and assigning something for
+
+1:28:40.1 --> 1:28:40.4
+the event,
+
+1:28:40.6 --> 1:28:41.8
+they can do whatever they want.
+
+1:28:42.1 --> 1:28:45.7
+And like the key thing here is it just boils down to a digital signature is
+
+1:28:45.7 --> 1:28:47.8
+what the Oracle is serving.
+
+1:28:47.8 --> 1:28:54.1
+there is no like actual knowledge of the bitcoin network going on here other well no no yeah no
+
+1:28:54.1 --> 1:28:57.8
+there is literally no knowledge of the bitcoin this works they don't even know that you're
+
+1:28:57.8 --> 1:29:01.6
+interacting without a blockchain yeah no they don't know about us they're just going to post
+
+1:29:01.6 --> 1:29:06.6
+a signature up on the internet obviously since i care about my privacy i'm going to use like tor
+
+1:29:06.6 --> 1:29:12.0
+to go to that website so they don't even know that it's me if i want you don't have to but you can
+
+1:29:12.0 --> 1:29:15.9
+so yeah the oracle doesn't need to know about us they don't need to know that we're using them they
+
+1:29:15.9 --> 1:29:19.0
+don't need to know how we're using them. They don't need to know anything. All they're doing
+
+1:29:19.0 --> 1:29:24.2
+is they are putting up a Schnorr digital signature of, is it over 10k by the end of this weekend?
+
+1:29:24.4 --> 1:29:29.9
+And they're going to put it up at the end of this weekend. And so I make a payment on the
+
+1:29:29.9 --> 1:29:39.0
+Lightning Network in this PTLC world to Chris that has that signature's point as
+
+1:29:39.0 --> 1:29:45.1
+as the pre-image meaning he can only claim this money if he learns the pre-image to this point
+
+1:29:45.1 --> 1:29:50.7
+which where the pre-image can we can verify this is like not trusting the oracle this isn't trusting
+
+1:29:50.7 --> 1:29:56.0
+each other we can verify that this payment will only be claimed if he learns and reveals to me
+
+1:29:56.0 --> 1:30:01.1
+the signature where the signature would be kind of the proof and if we wanted to add another receipt
+
+1:30:01.1 --> 1:30:06.8
+from chris we could say like a point chris knows plus the signatures point and just like i mentioned
+
+1:30:06.8 --> 1:30:12.9
+And just, like, backing up and adding a little bit more commentary is, you know, we always need to design these protocols.
+
+1:30:14.2 --> 1:30:15.6
+Okay, backing up even more.
+
+1:30:16.9 --> 1:30:17.6
+That we do.
+
+1:30:17.8 --> 1:30:23.1
+We are working on a DLC specification, kind of in the same vein as the Bolt specification.
+
+1:30:23.2 --> 1:30:28.0
+With the Lightning Network, we would like these to be interoperable with, you know, everybody in the community.
+
+1:30:28.1 --> 1:30:30.9
+We have great partners with Crypto Garage, actually, over in Japan.
+
+1:30:30.9 --> 1:30:32.8
+So let's take an even further step back.
+
+1:30:33.1 --> 1:30:33.3
+Yeah.
+
+1:30:33.4 --> 1:30:34.9
+Discrete log contracts, all right?
+
+1:30:34.9 --> 1:30:35.2
+Yes.
+
+1:30:35.2 --> 1:30:44.0
+proposed by taj draja yep and at mit at mit in 2017 correct yeah that's a few years ago so this That was before me.
+
+1:30:44.0 --> 1:30:49.1
+is this is um this is something i want to like i like to think i'm like up with the tech and
+
+1:30:49.1 --> 1:30:55.0
+uh don't like to write about things uh unless they materialize like there's a lot of stuff
+
+1:30:55.0 --> 1:31:00.0
+that hasn't materialized and dlc is something that's discrete log contracts again we're using
+
+1:31:00.0 --> 1:31:04.8
+an abbreviation here um has been thrown around a lot but i was like yeah is that is that real
+
+1:31:04.8 --> 1:31:08.8
+And then until last week, until you posted that demo, I was like, oh, shit, this stuff looks real.
+
+1:31:10.0 --> 1:31:16.4
+So discrete log contracts, the way I described it in the newsletter, you guys can follow up and let me know if I'm wrong.
+
+1:31:16.7 --> 1:31:23.3
+They uh basically allow black basically allow blockchain agnostic, number one, and layer agnostic, it seems.
+
+1:31:23.5 --> 1:31:23.7
+Totally.
+
+1:31:23.8 --> 1:31:28.8
+They allow you to create more private, scalable smart contracts on these systems.
+
+1:31:29.0 --> 1:31:30.4
+Yeah, and specifically oracles.
+
+1:31:30.8 --> 1:31:36.7
+So essentially, if you read the DLC white paper by Tadge,
+
+1:31:36.8 --> 1:31:37.9
+it's, I think, five pages.
+
+1:31:37.9 --> 1:31:39.0
+It's not very long.
+
+1:31:39.1 --> 1:31:42.1
+And most of it is just describing what Schnorr signatures are.
+
+1:31:42.2 --> 1:31:44.4
+Like, I only realized halfway through it,
+
+1:31:44.4 --> 1:31:48.8
+I'm like, oh, wait, this is what all this Schnorr stuff people are talking.
+
+1:31:48.9 --> 1:31:50.0
+Like, that's just this?
+
+1:31:50.2 --> 1:31:51.4
+Okay, that's not bad.
+
+1:31:51.7 --> 1:31:54.4
+But yeah, so most of it is just a description of Schnorr signatures
+
+1:31:54.4 --> 1:31:58.2
+and a comment on how you can compute the public key for a Schnorr signature
+
+1:31:58.2 --> 1:32:00.0
+without knowing the Schnorr signature.
+
+1:32:00.0 --> 1:32:05.4
+you just need the point on the curve right yeah so you can you can you can compute the point on
+
+1:32:05.4 --> 1:32:11.0
+the curve that corresponds that whose pre-image is the signature just from the signer's public
+
+1:32:11.0 --> 1:32:18.6
+keys is is the nice property that schnor signatures have and then simply like the next step that uh
+
+1:32:18.6 --> 1:32:23.5
+this paper takes is and this is has nothing to do with lightning this is entirely on-chain workable
+
+1:32:23.5 --> 1:32:32.2
+today we've done it today um is you can create uh i'll simplify a little bit and then i can tell
+
+1:32:32.2 --> 1:32:40.1
+you where i lied but you can create say like a a two of two multi-sig where one of the keys is mine
+
+1:32:40.1 --> 1:32:45.9
+and one of the keys is just the point associated with a specific signature that the oracle could
+
+1:32:45.9 --> 1:32:53.8
+put out. And then I could throw that on an output that, say we're speculating on something
+
+1:32:53.8 --> 1:32:57.9
+that the Oracle might put out, whether it's above or under 10K by the end of this weekend,
+
+1:32:57.9 --> 1:33:04.8
+for example. And we could both put money down into a two-for-two multi-sig between us.
+
+1:33:04.9 --> 1:33:09.2
+And before we sign any of that, we create all these different things spending it,
+
+1:33:09.3 --> 1:33:15.4
+whose outputs use these various possible signature points, one per event that we care about.
+
+1:33:15.4 --> 1:33:18.0
+Think of it kind of like a lightning setup.
+
+1:33:18.3 --> 1:33:19.4
+Yeah, so in your demo, you set up...
+
+1:33:19.4 --> 1:33:20.1
+It's kind of off-chain.
+
+1:33:20.2 --> 1:33:22.0
+Alice sets up three transactions, right?
+
+1:33:22.2 --> 1:33:26.6
+Yeah, and so we sign all of these off-chain transactions that spend our funding.
+
+1:33:26.8 --> 1:33:30.4
+And then we sign our funding once we're all good, publish the funding, and then we wait.
+
+1:33:30.8 --> 1:33:35.2
+And now, if anybody broadcasts one of...
+
+1:33:35.2 --> 1:33:39.3
+Or actually, they're time-locked, so you can't even do that because we changed the spec, so it's good now.
+
+1:33:39.6 --> 1:33:39.9
+Never mind.
+
+1:33:41.2 --> 1:33:42.9
+so now we wait
+
+1:33:42.9 --> 1:33:44.8
+and then the oracle at the end of this weekend
+
+1:33:45.3 --> 1:33:46.3
+broadcasts a signature
+
+1:33:47.0 --> 1:33:48.2
+shout out cash out
+
+1:33:48.2 --> 1:33:48.6
+yeah
+
+1:33:50.4 --> 1:33:52.4
+pull that mic right in front of your face
+
+1:33:52.4 --> 1:33:53.8
+shout out cash out
+
+1:33:53.8 --> 1:33:55.1
+not for that particularly
+
+1:33:55.1 --> 1:33:56.3
+just in general
+
+1:33:56.8 --> 1:33:58.4
+you don't have to talk into it like this
+
+1:33:59.4 --> 1:34:00.4
+make sure you're
+
+1:34:01.6 --> 1:34:03.9
+I've been using the mic incorrectly
+
+1:34:04.5 --> 1:34:05.5
+is this good now
+
+1:34:06.2 --> 1:34:07.3
+awesome my bad
+
+1:34:08.1 --> 1:34:09.5
+you've been coming out loud and clear
+
+1:34:09.5 --> 1:34:25.1
+Cool. So essentially, once the Oracle has broadcasted one of these signatures, before they did this, first of all, if any of these ended up on chain, we wouldn't be able to spend them because it requires this key for this two of two multi-sig.
+
+1:34:26.1 --> 1:34:34.3
+But once they broadcast their signature, that signature is like a private key in this scheme, and I can use that weirdly.
+
+1:34:34.3 --> 1:34:40.3
+I used that signature to create another signature of the transaction, and now I can spend that
+
+1:34:40.3 --> 1:34:41.3
+2 of 2 multisig.
+
+1:34:41.6 --> 1:34:45.0
+Now, the problem with doing, I'll just tell you where I lied, the problem with doing a
+
+1:34:45.0 --> 1:34:50.2
+2 of 2 multisig is that you literally put the Oracle's signature points on the blockchain
+
+1:34:50.2 --> 1:34:52.6
+and tell everyone that you are using the Oracle.
+
+1:34:52.8 --> 1:34:58.9
+And this is a key thing, I think, to highlight here is the private nature of this scheme.
+
+1:34:59.2 --> 1:34:59.6
+The goals, yeah.
+
+1:34:59.6 --> 1:35:18.0
+Yeah. And like how it's maybe different than other Oracle schemes is like how Nadav is about to say how the Oracle does not know that you're using them and how important this is at the blockchain level so that the Oracle can't play games being like, oh, I see that Nadav is speculating on this 10k Bitcoin price.
+
+1:35:18.0 --> 1:35:23.6
+And maybe I want to say something different now that I see Nadav is like got this big old contract out there.
+
+1:35:23.8 --> 1:35:27.5
+Better could be like somebody outside the Oracle knowing that they should attack the Oracle.
+
+1:35:27.5 --> 1:35:32.2
+Totally. And so there's bribery, there's bug bounty, or not bug bounties, but just bounties.
+
+1:35:32.7 --> 1:35:37.5
+There's all sorts of these kinds of considerations. So the goal is the Oracle never learns who's
+
+1:35:37.5 --> 1:35:43.8
+using them. The Oracle never learns how it's being used. And the Oracle can't even see if
+
+1:35:43.8 --> 1:35:48.2
+there's like non-cooperation and you publish everything to the blockchain. They cannot see
+
+1:35:48.2 --> 1:35:54.6
+that they've been used. So it's fair to say in short, no blockchain taint, right? No, no footprint,
+
+1:35:54.6 --> 1:35:55.3
+No footprint.
+
+1:35:55.5 --> 1:35:55.9
+Yes.
+
+1:35:56.6 --> 1:35:57.5
+Of any kind.
+
+1:35:57.8 --> 1:36:04.1
+And so how we do this is we, rather than just using like a two of two multi-sig on chain,
+
+1:36:04.4 --> 1:36:08.2
+we like add my key to that point with some other stuff.
+
+1:36:08.3 --> 1:36:13.7
+Essentially, we just hide it with some random stuff in such a way that only I can spend it.
+
+1:36:13.8 --> 1:36:18.7
+So it has to include a public key for me in this composition that's going to happen off
+
+1:36:18.7 --> 1:36:20.1
+chain in a standard way.
+
+1:36:20.6 --> 1:36:24.4
+It has to include the oracle's point so that the signature is required.
+
+1:36:24.6 --> 1:36:26.9
+and then it has to be untraceable.
+
+1:36:27.0 --> 1:36:28.0
+It has to look random.
+
+1:36:28.2 --> 1:36:30.4
+It has to look like a normal public key on-chain.
+
+1:36:30.6 --> 1:36:33.3
+So on-chain, it looks like a single key spend.
+
+1:36:33.8 --> 1:36:38.2
+But it turns out that that public key is not actually mine.
+
+1:36:38.3 --> 1:36:41.5
+It's only something for whose keys I can compute
+
+1:36:41.5 --> 1:36:44.3
+if I get a signature from the Oracle.
+
+1:36:44.5 --> 1:36:46.2
+And it's untraceable otherwise.
+
+1:36:46.2 --> 1:36:47.4
+It looks completely random.
+
+1:36:48.2 --> 1:36:50.5
+And so all a DLC is,
+
+1:36:51.4 --> 1:36:53.5
+you've got a funding transaction on-chain,
+
+1:36:53.5 --> 1:36:56.0
+and then the Oracle broadcasts a signature
+
+1:36:56.0 --> 1:36:57.7
+on whatever you've been speculating on.
+
+1:36:58.4 --> 1:37:00.3
+And then normally two parties should cooperate
+
+1:37:00.3 --> 1:37:01.1
+just like in Lightning.
+
+1:37:01.4 --> 1:37:03.7
+We just like spend the two of two multi-sig
+
+1:37:03.7 --> 1:37:04.6
+as it should be.
+
+1:37:04.8 --> 1:37:06.2
+But if there's non-cooperation
+
+1:37:06.2 --> 1:37:07.4
+or someone disappears,
+
+1:37:07.7 --> 1:37:09.3
+then you don't need the other party.
+
+1:37:09.6 --> 1:37:11.2
+This can be executed unilaterally
+
+1:37:11.2 --> 1:37:13.5
+by just publishing one of these off-chain transactions
+
+1:37:13.5 --> 1:37:14.8
+that we signed early on.
+
+1:37:14.9 --> 1:37:17.6
+And that requires the use of the signature
+
+1:37:17.6 --> 1:37:21.4
+is how we actually enforce this contract.
+
+1:37:21.8 --> 1:37:23.0
+The signature from the Oracle.
+
+1:37:23.0 --> 1:37:30.8
+with the data yeah um yeah and that's that's what a discrete log contractor dlc is um it's
+
+1:37:30.8 --> 1:37:39.8
+it's essentially a comment on how you can use schnor signatures uh to do stuff with like points
+
+1:37:39.8 --> 1:37:43.8
+it kind of you can see how this relates to my work on the lightning network with ptlcs
+
+1:37:43.8 --> 1:37:51.4
+um but it also is is just a comment on how like if we had a bunch of standard oracles right this
+
+1:37:51.4 --> 1:37:58.4
+this is all just schnor signature stuff like public key elliptic curve math so this is not
+
+1:37:58.4 --> 1:38:04.2
+blockchain specific it's not layer specific you can use it anywhere one one discrete log contract
+
+1:38:04.2 --> 1:38:10.6
+oracle can be broadcasting signatures for like an unbounded number of use cases but guys the
+
+1:38:10.6 --> 1:38:16.0
+oracle needs to be decentralized well i mean the interesting thing about this is like you can
+
+1:38:16.0 --> 1:38:20.4
+actually aggregate you can aggregate oracles too it's like you solve this problem though like yeah
+
+1:38:20.4 --> 1:38:23.1
+some people may say
+
+1:38:23.1 --> 1:38:24.6
+the oracle should be decentralized
+
+1:38:24.6 --> 1:38:25.7
+and what they're saying is
+
+1:38:25.7 --> 1:38:26.4
+Is that even possible?
+
+1:38:26.8 --> 1:38:27.7
+yes and no
+
+1:38:27.7 --> 1:38:31.0
+which is my favorite answer to any yes or no question
+
+1:38:31.0 --> 1:38:33.0
+this is our slack Nadav
+
+1:38:33.0 --> 1:38:33.8
+yes and no
+
+1:38:34.7 --> 1:38:36.1
+my girlfriend's parents
+
+1:38:36.1 --> 1:38:38.5
+they say I say it depends
+
+1:38:39.1 --> 1:38:41.0
+it's a joke that I say it depends
+
+1:38:41.0 --> 1:38:41.7
+to everything
+
+1:38:42.8 --> 1:38:44.2
+they think I'm too political
+
+1:38:44.2 --> 1:38:45.0
+but oh well
+
+1:38:45.5 --> 1:38:46.8
+political is not the right word
+
+1:38:47.4 --> 1:38:49.5
+you're too good at maneuvering
+
+1:38:49.5 --> 1:38:55.6
+conversations yeah anyway smooth smooth that's what you like that's not what they say anyway
+
+1:38:56.7 --> 1:39:03.2
+um what was i saying oh yeah yes or no to should it be decentralized so um there are all sorts of
+
+1:39:03.2 --> 1:39:09.0
+can it be decentralized can it be yeah so there's all sorts of at a high like abstract level the
+
+1:39:09.0 --> 1:39:16.9
+question is my application requires trust right there's no way to do this on any blockchain like
+
+1:39:16.9 --> 1:39:21.6
+derivative or whatever without having a source of truth for what the price was
+
+1:39:21.6 --> 1:39:27.4
+at the time that the contract matured or whatever my application might be it
+
+1:39:27.4 --> 1:39:30.8
+requires a source of truth and it's since it's not something about the
+
+1:39:30.8 --> 1:39:33.9
+blockchain it needs to come from elsewhere and it needs to come in the
+
+1:39:33.9 --> 1:39:38.9
+form of a digital signature almost always so the problem is where do I put
+
+1:39:38.9 --> 1:39:43.2
+that trust and how do I mitigate that trust are kind of the two questions so
+
+1:39:43.2 --> 1:39:45.3
+So mitigating the trust is one thing,
+
+1:39:45.3 --> 1:39:46.6
+but where should I put that trust?
+
+1:39:46.8 --> 1:39:47.8
+So some might say,
+
+1:39:48.5 --> 1:39:49.6
+decentralize your oracle,
+
+1:39:49.8 --> 1:39:53.4
+which means take a bunch of untrustworthy sources
+
+1:39:53.4 --> 1:39:57.8
+and just spread your trust thin among all of those.
+
+1:39:59.9 --> 1:40:01.9
+Reasoning about security for these things,
+
+1:40:02.4 --> 1:40:05.0
+these decentralized things is a mess.
+
+1:40:05.2 --> 1:40:08.6
+Usually rich people can just decide what the truth is
+
+1:40:08.6 --> 1:40:10.1
+in most of these schemes.
+
+1:40:10.5 --> 1:40:12.0
+It's a giant mess.
+
+1:40:12.0 --> 1:40:13.7
+Yeah, that never really made sense to me.
+
+1:40:13.8 --> 1:40:19.4
+Yeah, and I think the reason that is is because we live in a world where there is trust.
+
+1:40:19.6 --> 1:40:22.5
+Like, we like to talk about, you know, trustless stuff all the time.
+
+1:40:22.8 --> 1:40:27.4
+But if you look at businesses today, like, A, they have recourse.
+
+1:40:27.7 --> 1:40:34.4
+And B, like, even in interpersonal relationships where, you know, I might not sue you if you cheat me out of something.
+
+1:40:34.6 --> 1:40:36.6
+But, like, it does have consequences.
+
+1:40:36.9 --> 1:40:38.9
+And just we have a trusting relationship, right?
+
+1:40:38.9 --> 1:40:55.7
+There's trust to be had in the world, and I advocate for rather than spreading your trust thin across random untrustworthy sources who could, you know, in these contexts always be just one very rich untrustworthy source.
+
+1:40:57.1 --> 1:41:05.0
+Instead, you should spread it, not too thin, but spread it amongst multiple trustworthy sources.
+
+1:41:05.0 --> 1:41:10.4
+and more importantly multiple trustworthy sources who are incentivized to give you good data and
+
+1:41:10.4 --> 1:41:16.2
+that's what i think totally your solution yeah uh really solves with the ability to blind tip
+
+1:41:16.2 --> 1:41:21.8
+these oracles yeah and and that um gets into kind of mitigating the trust so the first part is like
+
+1:41:21.8 --> 1:41:27.2
+how should you trust and in my opinion it shouldn't be randomly but not much it should be like
+
+1:41:27.2 --> 1:41:33.6
+a little bit more but spread out amongst trustworthy sources for which there will be
+
+1:41:33.6 --> 1:41:39.4
+some kind of recourse is kind of the first mitigation. But then you get into some more
+
+1:41:39.4 --> 1:41:43.1
+interesting mitigation. So like you kind of mentioned, using the lightning network, and I
+
+1:41:43.1 --> 1:41:48.4
+don't know of any other way of doing this other than using the lightning network. The lightning
+
+1:41:48.4 --> 1:41:54.1
+network has a property where if I pay someone on the lightning network, they don't know that it was
+
+1:41:54.1 --> 1:42:03.1
+me who paid them. Like the payee never learns the identity of the payer. There are caveats about Their caveats about
+
+1:42:03.1 --> 1:42:10.6
+information leakage all over the place, especially in HTLC land. But generally speaking, we have,
+
+1:42:11.0 --> 1:42:17.2
+you know, someday we'll have that property. I'll put it that way. And we're definitely near that
+
+1:42:17.2 --> 1:42:22.9
+property than anything I know of right now. So we have this property where I can pay somebody
+
+1:42:23.4 --> 1:42:27.9
+and they can know that they've been paid for a specific invoice that they put out there.
+
+1:42:28.8 --> 1:42:32.2
+and they don't even need to learn anything about me
+
+1:42:32.2 --> 1:42:35.1
+other than that I'm like within a radius of 20 hops
+
+1:42:35.1 --> 1:42:35.9
+on the network,
+
+1:42:36.1 --> 1:42:37.9
+which is probably like the whole network right now.
+
+1:42:39.4 --> 1:42:41.6
+It's probably more than the whole network right now.
+
+1:42:42.8 --> 1:42:44.8
+Yeah, it probably narrows it down to like,
+
+1:42:44.9 --> 1:42:46.6
+not those three nodes, but anyone else.
+
+1:42:47.5 --> 1:42:49.9
+Anyway, so you can do this thing
+
+1:42:49.9 --> 1:42:54.2
+where rather than just broadcasting the data,
+
+1:42:54.2 --> 1:42:59.9
+you go to the oracle via like tor or some other onion routed thing that also protects your
+
+1:42:59.9 --> 1:43:03.8
+identity or maybe on the lightning network once we have better messaging over the lightning network
+
+1:43:03.8 --> 1:43:10.9
+and you uh via them not learning who you are ask them for an invoice for this data
+
+1:43:10.9 --> 1:43:18.2
+and then atomically like we mentioned we're using pre-images you can pay them where they get paid
+
+1:43:18.2 --> 1:43:24.8
+a small amount and I get a signature in a trustless atomic way. And it's essentially
+
+1:43:24.8 --> 1:43:28.4
+the same thing as I described earlier with Chris, I'd make a contingent payment on them
+
+1:43:28.4 --> 1:43:34.0
+giving me that signature is all it is. And then once I have that signature, I can use
+
+1:43:34.0 --> 1:43:38.2
+it in DLC schemes. So that's one thing is we can incentivize them by like making it
+
+1:43:38.2 --> 1:43:43.0
+a profitable business, where a the reputation matters because they've got some stake, they'll
+
+1:43:43.0 --> 1:43:51.0
+lose business um and be like here's some money give me a valid signature please um just makes a
+
+1:43:51.0 --> 1:43:57.7
+lot of sense uh another mitigation is i can use multiple oracles um so there there are lots of
+
+1:43:57.7 --> 1:44:03.0
+ways this the easiest way is to just add them together uh make it like an n of n two of two
+
+1:44:03.0 --> 1:44:07.6
+within a certain variance or something like that uh say again like the the data being within a
+
+1:44:07.6 --> 1:44:12.6
+certain variance totally yeah so you can you can do ranges uh i do you have any sponsors besides
+
+1:44:12.6 --> 1:44:20.5
+cash app yeah unchained capital with it on sure sure bits yeah sure bits and cash app both uh
+
+1:44:20.5 --> 1:44:25.0
+have oracles for whether or not the price of bitcoin will be over 10k at the end of this
+
+1:44:25.0 --> 1:44:30.2
+weekend and you can set up your contract using both of those oracles where they both must sign
+
+1:44:30.2 --> 1:44:34.6
+the same message in order for this to work and like some refund or whatever you want to happen
+
+1:44:34.6 --> 1:44:35.2
+happens
+
+1:44:35.5 --> 1:44:42.4
+If they disagree or whatever, you can default to one of them. You can choose to just refund both parties, not execute the contract.
+
+1:44:42.5 --> 1:44:47.5
+You can do whatever you want. But the point here is that the oracles don't need to know that they were both used.
+
+1:44:47.6 --> 1:44:54.6
+The user doesn't need to tell anything to either of the oracles. The oracles can get paid if they set up this scheme using lightning.
+
+1:44:56.5 --> 1:45:02.8
+And they don't learn that they've been used, even in the case where people aren't cooperating and everything ends up on chain for everyone to see.
+
+1:45:02.8 --> 1:45:10.0
+um so there's that as well so another way of mitigating trust is use multiple things rather
+
+1:45:10.0 --> 1:45:14.6
+than just one and this is what you should always do you can even use thresholds so say like three
+
+1:45:14.6 --> 1:45:20.0
+of five four or five uh this gets much more complicated i won't explain how it works uh
+
+1:45:20.6 --> 1:45:27.5
+i'm not 100 certain in any of the possibilities but i'm sure one of them must work um and yeah
+
+1:45:27.5 --> 1:45:32.9
+so there's that the the really cool one that is kind of just for free because these are digital
+
+1:45:32.9 --> 1:45:40.1
+signatures is um uh digital signatures well any good digital not any good i shouldn't say that
+
+1:45:40.1 --> 1:45:45.3
+but schnor digital signatures ecdsa the signatures we use in bitcoin have the property that if you
+
+1:45:45.3 --> 1:45:52.4
+sign two different messages using the same keys then you leak your private keys so if you know
+
+1:45:52.4 --> 1:45:57.3
+i have my public key that's out there and people are expecting a signature with that key and if i
+
+1:45:57.3 --> 1:45:59.1
+using the same notes. Let's set this up with a
+
+1:45:59.1 --> 1:46:01.2
+concrete example around it. Yeah, so say, we can't use
+
+1:46:01.2 --> 1:46:03.3
+Cash App for this, though, because this is, like, bad acting.
+
+1:46:04.0 --> 1:46:05.2
+Shirtbits! No, no, we're not
+
+1:46:05.2 --> 1:46:06.3
+bad actors, either.
+
+1:46:07.8 --> 1:46:08.5
+App Cash.
+
+1:46:09.0 --> 1:46:11.0
+Mount Gox, okay, sure. Mount Gox, there we go.
+
+1:46:11.1 --> 1:46:12.9
+That's a good one. Yeah, Mount Gox
+
+1:46:13.5 --> 1:46:15.0
+is in Oracle now,
+
+1:46:15.0 --> 1:46:16.1
+and they
+
+1:46:17.0 --> 1:46:19.0
+are here to make money, and they
+
+1:46:19.0 --> 1:46:21.3
+are going to tell you one thing,
+
+1:46:21.4 --> 1:46:23.3
+and they're going to tell your counterparty something
+
+1:46:23.3 --> 1:46:25.4
+else. Maybe they're not even here to...
+
+1:46:25.4 --> 1:46:27.1
+Not even necessarily your counterparty.
+
+1:46:27.1 --> 1:46:35.7
+What it would be like maybe, let's say me and Nadav have a bet on Bitcoin price being over 10K. Oh, yeah, you're right.
+
+1:46:36.4 --> 1:46:42.3
+And then Nadav and Marty have a bet of Bitcoin price being over under 10K.
+
+1:46:43.2 --> 1:46:45.4
+Nadav is on both sides of the trade.
+
+1:46:45.6 --> 1:46:49.2
+So with Marty, he thinks the price is going to be under 10K.
+
+1:46:49.4 --> 1:46:53.2
+And then with me, he thinks the price is going to be over 10K.
+
+1:46:53.2 --> 1:46:54.6
+So I'm already being foolish.
+
+1:46:55.7 --> 1:46:57.3
+You could try to grease the oracle.
+
+1:46:57.4 --> 1:46:58.2
+Is that what we're saying?
+
+1:47:01.1 --> 1:47:06.4
+uh or so here's here's uh so So what we're actually saying is say that the oracle is being malicious in some other place.
+
+1:47:06.5 --> 1:47:09.0
+And say they tell you it was over 10K, Marty.
+
+1:47:09.3 --> 1:47:11.3
+And they tell Chris it was under 10K.
+
+1:47:11.6 --> 1:47:13.2
+I'm going to lose all my money.
+
+1:47:13.8 --> 1:47:15.0
+This isn't good for me.
+
+1:47:15.6 --> 1:47:17.9
+But I get a free mitigation against this.
+
+1:47:18.0 --> 1:47:19.0
+This is called equivocation.
+
+1:47:19.1 --> 1:47:20.5
+They're saying two different things happened.
+
+1:47:20.5 --> 1:47:27.2
+if i ever see two digital signatures of meaning the same keys different events different messages
+
+1:47:27.2 --> 1:47:32.5
+um if i ever see those two things it's like pretty simple math you just like subtract them
+
+1:47:32.5 --> 1:47:39.8
+do a quick and whatever you you plug it into lipsec p whatever um and it pops out the oracle's
+
+1:47:39.8 --> 1:47:46.1
+private keys if you see two signatures you get their private keys and so what oracles should do
+
+1:47:46.1 --> 1:47:47.6
+is they should just have pay-to-pub-key
+
+1:47:47.6 --> 1:47:49.6
+or pay-to-pub-key hashes on-chain.
+
+1:47:49.9 --> 1:47:53.0
+And so now I'm going to go over to Mt. Gox's funds
+
+1:47:53.0 --> 1:47:54.0
+and just take them.
+
+1:47:55.0 --> 1:47:55.4
+Boss.
+
+1:47:57.0 --> 1:47:59.7
+As repercussions for me losing all of my funds.
+
+1:47:59.8 --> 1:48:01.2
+This could be built in.
+
+1:48:01.5 --> 1:48:01.8
+Yes.
+
+1:48:02.1 --> 1:48:03.9
+It's actually, it's not that it can be built in.
+
+1:48:04.0 --> 1:48:06.3
+I can't think of a way that it can't be built in.
+
+1:48:06.3 --> 1:48:07.0
+It's inherent to the system.
+
+1:48:07.3 --> 1:48:07.9
+It's inherent to the signature system.
+
+1:48:07.9 --> 1:48:10.8
+So Mt. Gox does not necessarily have to,
+
+1:48:10.9 --> 1:48:12.7
+I don't know what the correct word is here,
+
+1:48:12.8 --> 1:48:14.9
+if it's like stake funds, bond funds,
+
+1:48:14.9 --> 1:48:21.0
+like, I don't know, escrow funds, publicly staked funds, they don't have to do this,
+
+1:48:21.1 --> 1:48:23.9
+but we think probably with oracle schemes, it'd probably be good.
+
+1:48:24.0 --> 1:48:27.1
+But they're incentivized to do so because why would I use your oracle if you're not
+
+1:48:27.1 --> 1:48:28.8
+staking funds and someone else is?
+
+1:48:29.6 --> 1:48:34.2
+And so essentially what it does is all of these are a way when you're reasoning about
+
+1:48:34.2 --> 1:48:38.2
+oracles, they raise the cost of bribery, right?
+
+1:48:38.3 --> 1:48:44.3
+You want the cost of bribing your oracle to be much higher than the amount of money tied
+
+1:48:44.3 --> 1:48:49.0
+up in that oracle right and so all of these ways splitting it up amongst different oracles lowers
+
+1:48:49.0 --> 1:48:55.3
+how much you get by bribing an oracle right uh having this non-equivocation built into it means
+
+1:48:55.3 --> 1:49:01.8
+that it costs a lot to lie in certain instances and uh there are other things you can do as well
+
+1:49:01.8 --> 1:49:06.4
+some of them get quite complicated and involve meta oracles which you know are reporting on
+
+1:49:06.4 --> 1:49:11.7
+the oracles you can also just have your normal like reputation systems and uh these kinds of
+
+1:49:11.7 --> 1:49:16.9
+things but it seems yeah it seems like a lot of a lot of people talk about them and no one wants
+
+1:49:16.9 --> 1:49:22.8
+to implement one but it seems like this the oracle problem has been uh complicated more than it needs
+
+1:49:22.8 --> 1:49:30.4
+to be yeah i mean at a high level all it is is you have to find somewhere to put your trust and
+
+1:49:30.4 --> 1:49:34.2
+you've got to find some way to mitigate that trust yeah you know i thought like you actually
+
+1:49:34.2 --> 1:49:38.4
+explained that pretty elegantly of like you know spreading your trust either very thinly across a
+
+1:49:38.4 --> 1:49:42.4
+bunch of people or you know maybe across a few people but you have more trust in them like
+
+1:49:42.4 --> 1:49:46.8
+it is a trade-off and again we are not trying to say in any sense that like this is completely
+
+1:49:46.8 --> 1:49:52.0
+trustless like they're we are trying to mitigate trust when you use this we we are trying to
+
+1:49:52.0 --> 1:49:57.8
+mitigate trust but we cannot uh extinguish it yeah yeah i think that's impossible gentlemen uh
+
+1:49:57.8 --> 1:50:02.5
+pee break yeah yeah sure yes please okay i'm gonna pause right now we'll be right back
+
+1:50:03.2 --> 1:50:08.4
+all right pee break done it was great it was a good one and then we had like a little much
+
+1:50:08.4 --> 1:50:12.5
+needed we had like another 20 minute conversation after we break we've got like three hours worth
+
+1:50:12.5 --> 1:50:18.8
+of content uh only an hour 45 recorded so far but i feel like we've been chatting oh did i speak too yeah too fast
+
+1:50:19.4 --> 1:50:24.9
+i feel like probably a lot of it was very dense content so thanks that's good no i was actually
+
+1:50:24.9 --> 1:50:29.4
+thinking of this as you guys were describing everything we ended on uh oracles there but
+
+1:50:29.4 --> 1:50:34.8
+i've learned the most uh from this conversation that i have in a while in this podcast yeah i mean
+
+1:50:34.8 --> 1:50:41.4
+i like to think we are thinking about uh i guess longer term stuff and and stuff that can be you
+
+1:50:41.4 --> 1:50:45.5
+know practical in the shorter term um you know one thing i guess i want to touch base on with
+
+1:50:45.5 --> 1:50:50.1
+the dlc stuff is again we're trying to make this specification that anybody can follow
+
+1:50:50.1 --> 1:50:56.3
+um you know putting out transaction formats kind of being thinking about this like we think about
+
+1:50:56.3 --> 1:51:02.0
+the bolts we're working with a company out of japan called crypto garage and they have actually
+
+1:51:02.0 --> 1:51:09.3
+executed some dlcs with blockstream and skew with different kinds of financial contracts so you can
+
+1:51:09.3 --> 1:51:14.5
+go find that if you want some like real world use cases of like what these dlcs have been used for
+
+1:51:14.5 --> 1:51:17.7
+already and yeah and they're working on implementations as well so we're kind of
+
+1:51:17.7 --> 1:51:23.8
+parallel working on implementations and then uh collaborating on specifying things and and again
+
+1:51:23.8 --> 1:51:28.9
+like the long-term goal of this specification is as with any protocol i think should we have the
+
+1:51:28.9 --> 1:51:35.1
+goal of lifting it up into layer two off the chain like we should only revert to the base layer when
+
+1:51:35.1 --> 1:51:40.8
+things go really wrong and we need to settle dispute um in the happy path uh there should
+
+1:51:40.8 --> 1:51:46.7
+really be nothing happening especially since the actual uh server-side oracle stuff is layer
+
+1:51:46.7 --> 1:51:52.3
+agnostic like might as well specify that and so this is the point i wanted to get to after all
+
+1:51:52.3 --> 1:51:59.6
+that oracle talk has been my thesis about bitcoin for a while especially in the overarching landscape
+
+1:51:59.6 --> 1:52:05.3
+of bitcoin and everything else is everything else is trying to uh build things that bitcoin is
+
+1:52:05.3 --> 1:52:12.9
+quote unquote unable to uh do or support but i've always said like eh over time this stuff will come
+
+1:52:12.9 --> 1:52:18.1
+in either the protocol or second or third layers and it seems like it's happening like do we need
+
+1:52:18.1 --> 1:52:20.3
+a world computer with its own
+
+1:52:20.3 --> 1:52:22.3
+scripting language that executes
+
+1:52:22.3 --> 1:52:23.9
+this on its own blockchain.
+
+1:52:24.1 --> 1:52:26.3
+Maybe in a future
+
+1:52:27.2 --> 1:52:28.2
+TFTC session
+
+1:52:28.2 --> 1:52:30.5
+we can go into some
+
+1:52:31.1 --> 1:52:32.4
+conspiracy theories of mine.
+
+1:52:33.0 --> 1:52:34.3
+Shirt bits research
+
+1:52:34.3 --> 1:52:36.4
+we'll call it that Nadav may
+
+1:52:36.4 --> 1:52:38.2
+have a blog post out on this pretty soon.
+
+1:52:38.2 --> 1:52:40.0
+My bold claim which I won't back up here
+
+1:52:40.0 --> 1:52:41.1
+is that
+
+1:52:41.8 --> 1:52:44.3
+if you have a solution, quote unquote solution
+
+1:52:44.3 --> 1:52:46.3
+like if you have some black box for the Oracle
+
+1:52:46.3 --> 1:52:52.4
+problem which is currently needed for anything you want to do on any fancy blockchain that's out
+
+1:52:52.4 --> 1:52:58.0
+there uh then you can do anything that's any that's on any fancy blockchain out there without
+
+1:52:58.0 --> 1:53:07.2
+the fancy blockchain let's dissect that let's say seriously um yeah i mean so at the i'll keep it
+
+1:53:07.2 --> 1:53:18.0
+short the basic like dumb way of doing it is just like pure escrow like if you have a nice way of
+
+1:53:18.0 --> 1:53:23.3
+like distributing your trust amongst a couple different trustworthy escrows with the right
+
+1:53:23.3 --> 1:53:27.0
+incentives with the right punishments with the right trust mitigation in the same way that we've
+
+1:53:27.0 --> 1:53:33.5
+been talking about oracles then you can do like a two of three multi-sig with another party and
+
+1:53:33.5 --> 1:53:37.7
+again, you, you hide the fact that it's a two of three multi-sig so that the escrow doesn't know
+
+1:53:37.7 --> 1:53:43.4
+it's been used. Or you can even, you know, do like a five of seven where it's us two and then a three
+
+1:53:43.4 --> 1:53:48.9
+of five escrows or something like that. But anyway, so you do like a two of three where it's me, you
+
+1:53:48.9 --> 1:53:54.2
+and an escrow. And like, if we're cooperating, cool. And all that can happen off chain, of course.
+
+1:53:54.3 --> 1:53:59.7
+And if we're not cooperating, either one of us can unilaterally go to the escrow, show them our
+
+1:53:59.7 --> 1:54:05.8
+commitment to like a contract written in c++ or whatever language you want and then they can sign
+
+1:54:05.8 --> 1:54:11.4
+off on it and so if you have a way of solving the oracle problem you don't need a blockchain to
+
+1:54:11.4 --> 1:54:16.5
+enforce contracts you only need a blockchain to enforce like digital signatures and the movement
+
+1:54:16.5 --> 1:54:21.8
+of funds from one place to another it seems more scalable that way too it kind of does yeah
+
+1:54:21.8 --> 1:54:28.3
+especially since all of that can happen off chain in any cooperative case yeah and there's a lot of
+
+1:54:28.3 --> 1:54:33.2
+people think otherwise so you need to do it all well i mean it feels like i mean if you're like
+
+1:54:33.2 --> 1:54:38.2
+what we're doing right now where we're like executing dlcs on chain like obviously that's
+
+1:54:38.2 --> 1:54:43.6
+the first place to start before we go off chain with anything but it kind of feels like going to
+
+1:54:43.6 --> 1:54:48.0
+the grocery store or someone this isn't my line it kind of feels like going to the grocery store
+
+1:54:48.0 --> 1:54:53.1
+with like a bulldozer and being like give me my groceries and they're like yes we want to give you
+
+1:54:53.1 --> 1:55:01.5
+your groceries you're paying us you don't have to bring your giant like tool to facilitate this
+
+1:55:01.5 --> 1:55:09.0
+interaction yeah yeah it seems clunky totally and that's i mean that's why dlcs were proposed by
+
+1:55:09.0 --> 1:55:17.6
+taj right to do it in a more scalable private way yeah yeah and uh these uh two of three escrow
+
+1:55:17.6 --> 1:55:22.5
+things have been thought out on how you do them using ptlcs and a certain blog post and mailing
+
+1:55:22.5 --> 1:55:28.6
+list post that's out there the mailing post is not mine but the blog post this is zman yeah so
+
+1:55:28.6 --> 1:55:37.2
+this is zman scpxj's uh idea yeah uh i memorized it it's always it's always uh uh we're matt and
+
+1:55:37.2 --> 1:55:46.4
+i always like try to do it on the go yeah zman xc p dmn scp xj xc it's zman like zman and then scp
+
+1:55:46.4 --> 1:55:52.2
+like server copy it's a command and a command line scp and then it's just xj you just like x sub j
+
+1:55:52.2 --> 1:55:53.8
+It's a normal math thing.
+
+1:55:53.9 --> 1:55:54.3
+Zman, S-E-P-H-A.
+
+1:55:54.4 --> 1:55:56.5
+If you look at it enough, you can remember it.
+
+1:55:56.5 --> 1:55:58.3
+He has nice capitalization in there.
+
+1:55:58.4 --> 1:56:01.2
+Yeah, if you're on the mailing list enough, it just happens.
+
+1:56:01.8 --> 1:56:06.4
+And this is the emails on the Lightning mailing list or the Bitcoin dev?
+
+1:56:06.5 --> 1:56:06.8
+Both.
+
+1:56:07.1 --> 1:56:11.2
+So the one on Bitcoin dev that I'm referencing with this two of three escrow stuff is called
+
+1:56:11.2 --> 1:56:12.6
+Smart Contracts Unchained.
+
+1:56:13.6 --> 1:56:18.5
+And then he wrote, aka Ethereum considered unnecessary or something like that.
+
+1:56:18.5 --> 1:56:18.8
+I forget.
+
+1:56:20.1 --> 1:56:20.9
+He's a savage.
+
+1:56:20.9 --> 1:56:32.3
+After that, there was a post on the Lightning Dev mailing list about taking it off of the base layer and just entirely onto payment channels.
+
+1:56:32.4 --> 1:56:33.8
+Z-Man seems like a beast.
+
+1:56:34.7 --> 1:56:37.2
+That man is a very productive guy.
+
+1:56:37.7 --> 1:56:40.7
+His Lightning Conference talk was hilarious.
+
+1:56:41.0 --> 1:56:42.9
+He's full-time by a square.
+
+1:56:43.1 --> 1:56:45.1
+I'm like, God, how are we ever going to keep...
+
+1:56:45.1 --> 1:56:46.3
+This guy was doing this part-time.
+
+1:56:46.4 --> 1:56:47.9
+How are we ever going to keep up with him?
+
+1:56:48.9 --> 1:56:50.5
+He's on every post.
+
+1:56:50.5 --> 1:56:55.5
+on me not every but most posts on the mailing list that guy is so productive but one other
+
+1:56:55.5 --> 1:57:01.8
+thing that i guess we're currently drafting is basic like logical structures like ands and ors
+
+1:57:01.8 --> 1:57:07.8
+using for payment points for payment points yeah which is i think it's fascinating because it's
+
+1:57:07.8 --> 1:57:13.9
+starting to get back to like you know basic like how how we represent basic computation stuff is
+
+1:57:13.9 --> 1:57:18.6
+like ands and ors it's kind of like how we you know a circuit's designed and specifically he's
+
+1:57:18.6 --> 1:57:23.4
+referring to like ands of points is just like adding them together and then ors is doing these
+
+1:57:23.4 --> 1:57:30.6
+like fancy secret exchange stuff that you can do with points as well which i am not going to have
+
+1:57:30.6 --> 1:57:35.4
+time to to talk about today but i am writing a blog post active area of research but like if we
+
+1:57:35.4 --> 1:57:38.6
+can actually get this right i think that starts thinking is like okay do we have this general
+
+1:57:38.6 --> 1:57:43.1
+computational model then if we can start like representing these things i think i think the
+
+1:57:43.8 --> 1:57:47.9
+a good point to take away from what you're talking about is that although we could just
+
+1:57:47.9 --> 1:57:52.7
+be using two of threes with a bunch of escrows and that's like in my mind like a proof that all
+
+1:57:52.7 --> 1:57:58.2
+you need is a solution to like the oracle problem to do anything that would require an oracle um
+
+1:57:58.2 --> 1:58:03.7
+that doesn't mean you should be doing that and like that there are better ways that uh have all
+
+1:58:03.7 --> 1:58:09.4
+sorts of like privacy properties and so on and so forth that can go completely off chain be
+
+1:58:09.4 --> 1:58:13.7
+interoperable not not just interoperable with lightning but like indistinguishable from normal
+
+1:58:13.7 --> 1:58:19.6
+lightning activity and stuff like that uh which is an active uh area of research and of course
+
+1:58:20.4 --> 1:58:25.2
+we can't really implement it today which is why it's just an active area of research but hopefully
+
+1:58:25.2 --> 1:58:30.9
+someday you know we'll pull dlcs up onto lightning we'll pull all sorts of stuff uh into lightning
+
+1:58:30.9 --> 1:58:34.1
+and most of it will just look like normal lightning which is already really private
+
+1:58:34.1 --> 1:58:41.8
+it's just gonna take time freaks why are people so fucking impatient because i want it now right
+
+1:58:41.8 --> 1:58:47.0
+they do though it's like it's so cool people think it's all gonna come out of the box so like
+
+1:58:47.0 --> 1:58:53.6
+how that just logically doesn't compute uh well at least we don't uh i feel like we kind of
+
+1:58:53.6 --> 1:58:58.8
+under promise and over deliver in bitcoin and not over promise and deliver nothing like some other
+
+1:58:58.8 --> 1:59:04.7
+chains so yeah throw in some shade sorry guys um no that's one thing actually somebody
+
+1:59:05.7 --> 1:59:11.0
+brought it up at last i don't even know who's lap last bit devs or somebody said it on twitter
+
+1:59:11.6 --> 1:59:16.1
+somebody's asked like uh like does the price reflect it might have been mackerel on this
+
+1:59:16.1 --> 1:59:20.0
+podcast actually does the price reflect like the development progress to date and people
+
+1:59:20.0 --> 1:59:24.0
+uh somebody i forget who it was does it or has it ever what's the question
+
+1:59:25.1 --> 1:59:25.5
+like
+
+1:59:25.6 --> 1:59:30.5
+the question is like does the price reflect development progress like the the utility of
+
+1:59:30.5 --> 1:59:35.6
+bitcoin no you think it's under oh oh i see what you're saying i thought you you're asking like
+
+1:59:35.6 --> 1:59:42.5
+does the movement reflect movement no no because it correlated no and this particular person again
+
+1:59:42.5 --> 1:59:48.0
+i don't know who i can't remember who it was said like if bitcoin was uh like orders of magnitude
+
+1:59:48.0 --> 1:59:53.2
+the price was orders of magnitude higher probably would be too high and wouldn't reflect like the
+
+1:59:53.2 --> 1:59:57.4
+pace of innovation happening like we're pacing nicely with the price right now at the protocol
+
+1:59:57.4 --> 2:00:03.1
+level which i feel like uh like development price discovery takes a while so yeah oh it's going to
+
+2:00:03.1 --> 2:00:07.5
+take quite a while i i think it would be more interesting relative proposition like relative
+
+2:00:07.5 --> 2:00:12.7
+to other chains like uh where where is it at like rather than just kind of like this absolute one of
+
+2:00:12.7 --> 2:00:19.3
+is bitcoin price where development is in bitcoin itself or index it against yeah like because like
+
+2:00:19.3 --> 2:00:21.0
+And then you've got something to compare it to, I guess.
+
+2:00:21.0 --> 2:00:23.2
+It's really easy to do a controlled experiment on
+
+2:00:23.2 --> 2:00:24.7
+because I can just fork Bitcoin,
+
+2:00:25.0 --> 2:00:27.4
+call it Nadav coin, and see what happens.
+
+2:00:27.9 --> 2:00:29.6
+It's happened many times, Nadav.
+
+2:00:30.3 --> 2:00:31.7
+I just want my own coin.
+
+2:00:31.8 --> 2:00:32.2
+No, I'm joking.
+
+2:00:35.4 --> 2:00:37.1
+It's actually quite shocking
+
+2:00:37.1 --> 2:00:38.4
+how many people have fallen for that.
+
+2:00:38.5 --> 2:00:40.0
+I thought that it would be successful.
+
+2:00:41.2 --> 2:00:42.0
+More speculation.
+
+2:00:43.0 --> 2:00:46.3
+So big thing in 2013 bull season was altcoins.
+
+2:00:46.5 --> 2:00:48.8
+Big thing in 2017 was ICOs.
+
+2:00:49.3 --> 2:00:57.9
+in 2021 what is the big thing that's like this like scam people were saying ios but i don't
+
+2:00:57.9 --> 2:01:03.8
+think that's really gonna be as big i don't know i don't know i i was kind of leaning towards stable
+
+2:01:03.8 --> 2:01:07.7
+like not the stable coins you necessarily have out now because i think for most part they're
+
+2:01:07.7 --> 2:01:13.6
+central bank coins yeah i think it's gonna be like a stable coins with like oh you're gonna
+
+2:01:13.6 --> 2:01:18.8
+get this yield on the stable coins so like deposit in here like things kind of those
+
+2:01:18.8 --> 2:01:25.3
+already here with like maker credit coins yeah i don't like that's the thing like these scammers
+
+2:01:25.3 --> 2:01:29.9
+are running out of narratives around this i think they're i think they're they their creativity is
+
+2:01:29.9 --> 2:01:42.6
+boundless right okay maybe it's uh like the dns and uh distributed compute right like the uh
+
+2:01:42.6 --> 2:01:46.8
+was that handshakes out right now people are getting all horny i don't know the shit coiners
+
+2:01:46.8 --> 2:01:53.5
+are at it again with like a a dns system an improved dns system with the blockchain with
+
+2:01:53.5 --> 2:01:58.4
+the token which doesn't make sense to me all the bad but um i don't know slide slide into
+
+2:01:58.4 --> 2:02:04.5
+marty's mentions and let him know what the next scam is going to be at him but no everybody i
+
+2:02:04.5 --> 2:02:10.8
+could ask that question a lot but honestly over time the seven years i've been studying the space
+
+2:02:10.8 --> 2:02:17.5
+like more particularly the last two and a half three years three years almost i've just decided
+
+2:02:17.5 --> 2:02:23.0
+to focus on bitcoin because like i've learned throughout time that like it's you do waste time
+
+2:02:23.0 --> 2:02:29.4
+wasting mental energy on that stuff and worrying about it and just heuristically over time
+
+2:02:30.0 --> 2:02:37.6
+focusing on bitcoin is a better uh better uh use of my time like that's why i only write about
+
+2:02:37.6 --> 2:02:44.0
+bitcoin only talk about bitcoin it's not worth i mean and not to say i'm not intellectually curious
+
+2:02:44.0 --> 2:02:51.3
+or or that i am just uh narrow-minded i've just been i've just seen i've been burnt personally
+
+2:02:51.3 --> 2:02:56.4
+and i've seen too many people get burnt it's like all right until something is like uh obviously
+
+2:02:57.0 --> 2:03:03.6
+better which i doubt will will will happen i gotta it's not worth allocating time to in my
+
+2:03:03.6 --> 2:03:10.2
+opinion yeah maybe especially if you're not interested in like some really high level
+
+2:03:10.2 --> 2:03:15.6
+application layer stuff because i feel like that's that's where like you know we're building
+
+2:03:15.6 --> 2:03:23.2
+out our solutions to our oracle problems in you know thoughtful ways and uh that kind of thing
+
+2:03:23.2 --> 2:03:30.0
+but uh that does mean that like we don't get around to like tons of various like user experiences
+
+2:03:30.0 --> 2:03:33.6
+and application layer stuff that we, you know,
+
+2:03:33.7 --> 2:03:36.7
+we'll get to eventually that, you know,
+
+2:03:36.9 --> 2:03:40.4
+is easily done poorly elsewhere.
+
+2:03:40.9 --> 2:03:43.8
+Yeah, no, there's an order of operations to this thing too.
+
+2:03:44.0 --> 2:03:45.8
+Like, and... um yeah and they're
+
+2:03:46.4 --> 2:03:50.0
+Yeah, it always, I get a little confused
+
+2:03:50.0 --> 2:03:53.5
+when I see, like, people who have their own coins.
+
+2:03:53.5 --> 2:03:57.2
+I won't name names, but, like, go on podcasts
+
+2:03:57.2 --> 2:03:59.9
+or interviews in general or, you know,
+
+2:04:00.0 --> 2:04:03.4
+record videos of themselves in which they refer to their thing as an
+
+2:04:03.4 --> 2:04:03.9
+experiment,
+
+2:04:03.9 --> 2:04:07.4
+but their thing has like billions of dollars in it or whatever.
+
+2:04:07.5 --> 2:04:07.9
+And I'm like,
+
+2:04:08.9 --> 2:04:10.1
+someone's being misled.
+
+2:04:10.8 --> 2:04:12.6
+Like it's okay to experiment.
+
+2:04:12.6 --> 2:04:13.8
+And I'm all for that.
+
+2:04:13.9 --> 2:04:15.1
+Plane is in the air though.
+
+2:04:15.2 --> 2:04:16.2
+But yeah.
+
+2:04:17.0 --> 2:04:17.4
+Yikes.
+
+2:04:18.0 --> 2:04:18.4
+Yeah.
+
+2:04:18.6 --> 2:04:19.0
+I mean,
+
+2:04:20.7 --> 2:04:20.8
+no,
+
+2:04:20.9 --> 2:04:22.7
+and that's what I've stopped calling Bitcoin an experiment.
+
+2:04:23.0 --> 2:04:25.1
+And that's why I'm bullish on DeFi.
+
+2:04:26.2 --> 2:04:26.8
+I mean,
+
+2:04:26.9 --> 2:04:27.3
+I am, you just had paul stork
+
+2:04:27.3 --> 2:04:28.3
+but that's not why.
+
+2:04:28.3 --> 2:04:32.6
+Paul Storka on recently, which, you know, he's kind of a hard advocate for things like
+
+2:04:32.6 --> 2:04:36.6
+sidechains, which is the original goal of sidechains was to allow experiment without
+
+2:04:37.2 --> 2:04:42.3
+redoing the monetary network effects of Bitcoin, but for various reasons.
+
+2:04:42.7 --> 2:04:46.2
+That's why I'm in it, is like, keep it simple, stupid, as long as we get sound money in the
+
+2:04:46.2 --> 2:04:52.0
+digital age, like, that's a big enough endeavor in itself, like, everything else is just extra.
+
+2:04:52.5 --> 2:04:53.9
+And Bitcoin has the best shot at doing that.
+
+2:04:53.9 --> 2:05:00.8
+the the one downside of not being able to just hard fork is it would be so nice if we could just
+
+2:05:00.8 --> 2:05:07.0
+take a year to like polish the bitcoin like code bases of the world and like get rid of all of our
+
+2:05:07.0 --> 2:05:13.4
+off by ones that are part of like consensus code and stuff like that but that's a pipe dream and
+
+2:05:13.4 --> 2:05:18.8
+i'll just live with the grime it's fine like people liked star wars because it looked lived in
+
+2:05:19.5 --> 2:05:24.6
+so well that's the only like bitcoin's imperfect like a like a lot of these competitors want to
+
+2:05:24.6 --> 2:05:28.2
+create a perfect system i just don't think that's going to happen yeah we're lucky to have people
+
+2:05:28.2 --> 2:05:34.9
+like uh russianovsky uh doing the hard grunt work to sort of separate that stuff and make it a little
+
+2:05:34.9 --> 2:05:41.3
+easier right yeah um it just takes time yeah russ is a legend russ if you're listening to this which
+
+2:05:41.3 --> 2:05:48.7
+i highly doubt russ has a life and like you know like he's a normal person just works hard on
+
+2:05:48.7 --> 2:05:52.8
+bitcoin all day goes out probably walks his dog or something yeah well thank you for doing what
+
+2:05:52.8 --> 2:05:57.2
+you do if you're listening yeah seriously um gentlemen we've been crushing this for more than
+
+2:05:57.2 --> 2:06:00.6
+two hours now what uh do you have any parting notes for the freaks out there anything you want
+
+2:06:00.6 --> 2:06:08.3
+to touch on anything yeah um i guess another thing i run is chicago bit devs um
+
+2:06:09.8 --> 2:06:14.8
+so if you're in chicago and listening to this uh we are actually just going to a new location
+
+2:06:14.8 --> 2:06:20.6
+Thanks to the Loyola folks, specifically Adam Patel is helping us organize that.
+
+2:06:20.9 --> 2:06:29.4
+So if you're technical in the Bitcoin community in Chicago or want to learn more about how Bitcoin works at a low level, come hang out with us.
+
+2:06:29.6 --> 2:06:34.6
+We do our best to replicate the excellent BitDevs you guys have here in New York City.
+
+2:06:35.1 --> 2:06:35.9
+We're spoiled.
+
+2:06:36.9 --> 2:06:41.2
+Everybody should come out to New York at least once and go to New York City BitDevs because it is an experience.
+
+2:06:41.2 --> 2:06:46.9
+so we don't have a bit devs out in boulder but we do have like essentially a weekly meetup and also
+
+2:06:46.9 --> 2:06:51.2
+occasionally i like throw a workshop together or someone does something cool so
+
+2:06:51.8 --> 2:06:55.6
+come to that if you're ever in colorado thank you for doing that and thank you for starting the
+
+2:06:55.6 --> 2:07:02.8
+chicago bit devs because my experience in chicago has always been blockchain not bitcoin yeah we're
+
+2:07:02.8 --> 2:07:07.5
+hopefully we're going to change that you know we've been going about seven or eight months now
+
+2:07:07.5 --> 2:07:11.4
+So we're still getting off the ground, but we've got 10 to 20 people that regularly show up.
+
+2:07:11.5 --> 2:07:15.5
+So we'll never be as big as New York, but we've got that core group,
+
+2:07:15.7 --> 2:07:18.1
+which is the hardest thing to get, frankly, when you're starting a meetup.
+
+2:07:18.6 --> 2:07:24.7
+Yeah, and don't con out hitting parody with the New York BitDevs at some point.
+
+2:07:25.1 --> 2:07:26.1
+You'd be surprised.
+
+2:07:27.8 --> 2:07:31.0
+I've been going to BitDevs since 2015 or 2016.
+
+2:07:33.0 --> 2:07:35.4
+And that core group is essential.
+
+2:07:35.4 --> 2:07:38.9
+Yeah, so any freaks in Chicago, make sure you check that out.
+
+2:07:39.1 --> 2:07:44.5
+And then otherwise, obviously, company showing shirt bits on twitter shilling ShredBits on Twitter, ShredBits.com.
+
+2:07:45.0 --> 2:07:46.6
+Is there any code review that can be helped with?
+
+2:07:47.4 --> 2:07:52.0
+Anyone who wants to contribute to the discrete log contract spec is more than welcome.
+
+2:07:52.2 --> 2:07:58.0
+Come join our Slack and chat with us, email us, post PRs, post issues.
+
+2:07:58.4 --> 2:07:59.8
+Bitcoin dev mailing list.
+
+2:08:00.4 --> 2:08:04.1
+I will personally respond, and I will not be mad at you.
+
+2:08:04.1 --> 2:08:06.3
+or, like, judgmental or anything.
+
+2:08:06.3 --> 2:08:09.7
+You can just, like, help me with some of my work, please.
+
+2:08:10.0 --> 2:08:10.3
+Thank you.
+
+2:08:11.2 --> 2:08:13.8
+Well, gentlemen, thank you for building short bits
+
+2:08:13.8 --> 2:08:15.0
+and helping Bitcoin out.
+
+2:08:15.3 --> 2:08:17.9
+This was, again, I learned more than I have
+
+2:08:17.9 --> 2:08:19.1
+in quite a while on this podcast.
+
+2:08:20.4 --> 2:08:22.4
+Yeah, hopefully it was good
+
+2:08:22.4 --> 2:08:24.0
+and we can do it again sometime
+
+2:08:24.0 --> 2:08:25.7
+and hopefully we'll have as much information
+
+2:08:25.7 --> 2:08:26.6
+as we did this time.
+
+2:08:26.8 --> 2:08:28.5
+Well, we'll find out if it was good tomorrow
+
+2:08:28.5 --> 2:08:29.2
+when we post that.
+
+2:08:29.3 --> 2:08:31.6
+I'm pretty confident it will be.
+
+2:08:32.5 --> 2:08:34.2
+again thank you guys for doing what you do
+
+2:08:34.2 --> 2:08:35.8
+and for swinging by the studio
+
+2:08:35.8 --> 2:08:38.3
+enjoy BitDevs the studio thanks for having us enjoy bit devs tomorrow night
+
+2:08:38.3 --> 2:08:39.4
+I'm not going to make it
+
+2:08:39.4 --> 2:08:41.2
+send my best to everybody
+
+2:08:42.4 --> 2:08:43.4
+peace and love freaks

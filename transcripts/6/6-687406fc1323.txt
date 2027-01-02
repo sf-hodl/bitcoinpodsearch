@@ -1,0 +1,5192 @@
+0:00:05.8 --> 0:00:09.2
+what up freaks it's your boy marty ben here to introduce this week's episode
+
+0:00:09.2 --> 0:00:13.6
+uh the immense pleasure of sitting down with somebody whose blog post i've been reading
+
+0:00:13.6 --> 0:00:17.4
+for quite some time somebody i've been conversing with on twitter for quite some time somebody who
+
+0:00:17.4 --> 0:00:22.0
+is a unique thinker in the bitcoin space he definitely ruffles some feathers from time to
+
+0:00:22.0 --> 0:00:27.6
+time he's ruffled my feathers before including last week which was the impetus uh for me reaching out
+
+0:00:27.6 --> 0:00:29.9
+and hopping on the mic with him.
+
+0:00:30.1 --> 0:00:31.7
+This week's episode of Tales from the Crypt,
+
+0:00:31.7 --> 0:00:35.8
+I sit down with Paul Stork, the creator of truthcoin.info,
+
+0:00:36.9 --> 0:00:41.2
+which is a wealth of knowledge, a bunch of hours-long blog posts
+
+0:00:41.2 --> 0:00:43.1
+that I highly recommend you read.
+
+0:00:43.3 --> 0:00:44.2
+It's been around for a while.
+
+0:00:45.3 --> 0:00:47.9
+Paul and I dive into some of them in this conversation.
+
+0:00:48.1 --> 0:00:52.4
+We talk about the fee market, the concept of drive change,
+
+0:00:52.5 --> 0:00:55.1
+which is his idea for applying MergeMind sidechain
+
+0:00:55.1 --> 0:01:00.9
+chain that he believes would help a fee market develop. That's a controversial topic because of
+
+0:01:00.9 --> 0:01:06.6
+the way miners could steal the coins. But we talk about all the scenarios and the disincentives for
+
+0:01:06.6 --> 0:01:11.2
+miners to do such a thing and the ways in which that could be prevented. On top of that, we talk
+
+0:01:11.2 --> 0:01:17.5
+about his hive mind project, which is the reason for the idea behind drive chains. He started with
+
+0:01:17.5 --> 0:01:23.0
+hive mind to work backwards from there. We went out of, we talked for, we didn't go at it. We had
+
+0:01:23.0 --> 0:01:29.1
+a conversation for two and a half hours uh most of which uh paul was speaking which is which is
+
+0:01:29.1 --> 0:01:35.2
+fine by me um because again this is somebody i've been following for quite some time and i'm very
+
+0:01:35.2 --> 0:01:41.7
+fascinated by by his ideas particularly around uh the cost of proof of stake first proof of work
+
+0:01:41.7 --> 0:01:48.7
+and why proof of stake is probably not that advantageous in the long run or uh less costly
+
+0:01:48.7 --> 0:01:54.8
+than proof of work. I hope you guys enjoy this episode. A lot of topics covered. This episode
+
+0:01:54.8 --> 0:01:58.3
+of Tales from the Crypt is brought to you by the Cash App. You freaks already know all about them,
+
+0:01:58.3 --> 0:02:01.6
+and if you don't, let me tell you about them, all right? They're letting you do a bunch of things,
+
+0:02:01.7 --> 0:02:04.9
+all right? You sign up. You can get their boost card, all right? You get their boost card. You
+
+0:02:04.9 --> 0:02:08.9
+put your signature on there, a little Bitcoin sign on there. You get the boost card delivered
+
+0:02:08.9 --> 0:02:13.8
+to you, and then you have it. You have money on your account, and then you can activate their
+
+0:02:13.8 --> 0:02:19.5
+boost. I just saved $5 at the grocery store the other day, activating my $5, uh, grocery store
+
+0:02:19.5 --> 0:02:25.7
+boost on top of that. They have partners like Chick-fil-A, uh, DoorDash, Nike from time to
+
+0:02:25.7 --> 0:02:30.7
+time, Whole Foods from time to time, bunch of partner merchants that you can use, uh, excuse
+
+0:02:30.7 --> 0:02:34.9
+me, that you can, uh, save money at when you're, when you're shopping at them with your cash card
+
+0:02:34.9 --> 0:02:39.7
+on top of that. Uh, they're letting you stack stats. You can stack stats, sell stats, receive
+
+0:02:39.7 --> 0:02:47.4
+sats send sats i sent some sats to to wasabi to mix the other day um yeah sending it you can send
+
+0:02:47.4 --> 0:02:53.7
+it off and and wasabi if you want to on top of that uh they have cash app investing which is new
+
+0:02:53.7 --> 0:03:00.0
+all right we know you like to stack stacks stack sats excuse me if you want to stack stonks cash
+
+0:03:00.0 --> 0:03:03.9
+app investing is letting you do that all right if your your favorite stock is a little too expensive
+
+0:03:03.9 --> 0:03:10.4
+a, you can stack as little as $1. You can stack a sliver of a stonk. Uh, on top of that, there's
+
+0:03:10.4 --> 0:03:14.3
+no four to five day waiting periods to start investing. Since Cash App is connected directly
+
+0:03:14.3 --> 0:03:19.3
+to your bank account, you can start investing today. All right. And Cash App investing is a
+
+0:03:19.3 --> 0:03:25.8
+subsidiary of Square, uh, and member SIPC. Okay. Use the code stacking sats. When you download
+
+0:03:25.8 --> 0:03:31.4
+the Cash App, if you haven't already, that's one word S T A C K I N G S A T S. Uh, you're going to
+
+0:03:31.4 --> 0:03:36.4
+get ten dollars and then catch up is going to be so kind to send ten dollars to our great friends
+
+0:03:36.4 --> 0:03:48.6
+at owls lacrosse owls lacrosse don't listen to that dirtbag al he's a scummy dude enjoy this
+
+0:03:48.6 --> 0:03:49.8
+episode take care
+
+0:03:58.4 --> 0:04:01.3
+you've had a dynamic where money's become freer than free
+
+0:04:01.3 --> 0:04:08.6
+if you talk about a fed just gone nuts all all the central banks going nuts so it's all acting
+
+0:04:08.6 --> 0:04:14.3
+like safe haven i believe that in a world where central bankers are tripping over themselves to
+
+0:04:14.3 --> 0:04:20.8
+devalue their currency bitcoin wins in the world of fiat currencies bitcoin is the victor i mean
+
+0:04:20.8 --> 0:04:25.6
+that's part of the bull case for bitcoin if you're not paying attention you probably should be
+
+0:04:28.6 --> 0:04:32.3
+what is up freaks welcome back to tales from the crypt it's your boy marty bent here
+
+0:04:32.3 --> 0:04:37.3
+on a friday afternoon uh very excited for this conversation i think this is going to be a long
+
+0:04:37.3 --> 0:04:42.6
+one uh if the pre-interview conversation is any indication it is going to be a long and very
+
+0:04:42.6 --> 0:04:46.3
+uh interesting podcast i'd like to introduce you freaks to paul stork
+
+0:04:46.3 --> 0:04:48.3
+making his second appearance on the podcast
+
+0:04:50.7 --> 0:04:55.6
+yes i remember that now yeah second appearance yeah i remember my line from the first one
+
+0:04:55.6 --> 0:04:57.3
+and things that you didn't even know you did right about a theorem um didn't want.
+
+0:04:57.4 --> 0:04:57.5
+Right.
+
+0:04:58.2 --> 0:04:59.1
+About Ethereum.
+
+0:05:00.2 --> 0:05:01.3
+Pretty freest I don't For you Freakstead, I remember.
+
+0:05:01.4 --> 0:05:04.5
+The first appearance was the rabbit hole recap
+
+0:05:04.5 --> 0:05:07.0
+on the roof of the Bitcoin 2019 conference.
+
+0:05:08.7 --> 0:05:12.9
+Paul made a guest appearance to talk about proof of stake.
+
+0:05:13.7 --> 0:05:15.3
+And we have a lot to talk about.
+
+0:05:15.6 --> 0:05:16.9
+It's three months away.
+
+0:05:17.1 --> 0:05:17.7
+It's three months away.
+
+0:05:17.9 --> 0:05:19.9
+Ethereum, it's three months from now,
+
+0:05:19.9 --> 0:05:21.0
+they'll have it all worked out.
+
+0:05:21.1 --> 0:05:21.2
+Yeah.
+
+0:05:22.3 --> 0:05:24.0
+And everything will work perfectly.
+
+0:05:24.0 --> 0:05:28.3
+And you just have to keep in mind that it's right around the corner any day now.
+
+0:05:28.5 --> 0:05:28.9
+It's coming.
+
+0:05:30.1 --> 0:05:31.4
+2020, that's what they say.
+
+0:05:33.1 --> 0:05:37.8
+Yeah, it's going to be quarter three of 2020, quarter two of 2020.
+
+0:05:38.1 --> 0:05:41.4
+I heard January 3rd at one point like a few months ago, but I keep pushing it back.
+
+0:05:42.9 --> 0:05:52.2
+It is sad that we have no real way of communicating to people just how often they have said that it is like right around the corner.
+
+0:05:52.2 --> 0:05:57.9
+They literally said that before Ethereum had even released in 2015 or something.
+
+0:05:58.1 --> 0:05:59.9
+They were like, oh, we'll do Proof of Stake really soon.
+
+0:05:59.9 --> 0:06:10.2
+Yeah, I believe their first goal pre-launch for Proof of Stake was like 18 months after launch, if I recall correctly.
+
+0:06:10.4 --> 0:06:14.2
+I've actually been keeping a thread since August 2017.
+
+0:06:15.8 --> 0:06:23.4
+yeah the twitter thread the twitter thread of like the uh and the steam 11 quote about that's
+
+0:06:23.4 --> 0:06:27.8
+the most beautiful it just it will just keep paying forever i mean that is the best way
+
+0:06:27.8 --> 0:06:32.8
+that is the best way of convincing of just and not convincing people it's not so much because
+
+0:06:32.8 --> 0:06:38.7
+they could eventually theoretically do it but it's hard to imagine a point of view having any
+
+0:06:38.7 --> 0:06:44.1
+less credibility than that one at this this particular point that is uh my magnum opus
+
+0:06:44.1 --> 0:06:50.0
+of a thread and actually it's a good segue yeah that's a wonderful thread it is it is really great
+
+0:06:50.0 --> 0:06:55.0
+it's a good one of the best one of the best threads on on crypto twitter ever i think well
+
+0:06:55.0 --> 0:07:01.0
+you have one of the best you have one of the best blogs uh in all of crypto i know it's very weird
+
+0:07:01.0 --> 0:07:05.9
+it's a very weird blog as i was telling you before it's a kind of like it's like a kind of
+
+0:07:06.6 --> 0:07:11.4
+art therapy or something where I have to just read about what people are talking about and
+
+0:07:11.4 --> 0:07:16.9
+then I'm like I don't really agree that I take notes and then I edit them into a blog and the
+
+0:07:16.9 --> 0:07:23.9
+blog posts will reach hundreds of pages of notes some of the posts are more than 100 pages long
+
+0:07:23.9 --> 0:07:28.6
+and they've been broke into sections of something the one about fraud broken into sections or something and what about fraud proofs it's like 48 pages long
+
+0:07:28.6 --> 0:07:35.6
+and it's just like me dumping stuff out of my head because it's driving me crazy but people end up
+
+0:07:36.2 --> 0:07:41.1
+appreciating it which i like and people people like different parts of it it's it's very
+
+0:07:41.1 --> 0:07:47.8
+interesting it's different people have quoted it at at points adam back quoted it a long time ago
+
+0:07:47.8 --> 0:07:54.1
+and also gavin andreason and roger veer like all these different people will they can find
+
+0:07:54.1 --> 0:07:59.8
+something in it they like so i don't know i must be doing something right or wrong depending on how
+
+0:07:59.8 --> 0:08:04.8
+you think about any of that no i was telling you and then the other posts other posts are like
+
+0:08:04.8 --> 0:08:10.4
+completely i never hear anyone talk about um some of them some of them have like a controversial
+
+0:08:10.4 --> 0:08:17.4
+element this proof of work proof of stake not people people love nothing is cheaper than proof
+
+0:08:17.4 --> 0:08:24.2
+of work i wrote one about asic boost that was like controversial and then some like no one really ever
+
+0:08:24.2 --> 0:08:29.5
+talks about well let's uh let's touch on like proof of stake isn't cheaper and isn't better
+
+0:08:29.5 --> 0:08:31.3
+than proof-of-work since we were talking about Ethereum.
+
+0:08:33.5 --> 0:08:35.4
+Yes, yeah, I think it's important.
+
+0:08:36.0 --> 0:08:36.7
+Yes, continue.
+
+0:08:38.2 --> 0:08:42.6
+I think it's funny that Ethereum has been trying so hard
+
+0:08:42.6 --> 0:08:47.4
+to transition a proof-of-stake when it seems to me
+
+0:08:47.4 --> 0:08:49.2
+to not be a valid consensus mechanism
+
+0:08:49.2 --> 0:08:51.3
+or a worthwhile consensus mechanism,
+
+0:08:51.3 --> 0:08:53.2
+and they are sort of digging this hole,
+
+0:08:53.7 --> 0:08:56.7
+trying to make this transition to this new consensus mechanism,
+
+0:08:56.7 --> 0:09:00.2
+and it may not even be worthwhile when they finally get there.
+
+0:09:00.4 --> 0:09:02.9
+So let's dissect that blog post in particular.
+
+0:09:03.5 --> 0:09:03.9
+Sure.
+
+0:09:04.4 --> 0:09:08.1
+Yeah, I think the deepest critique of Ethereum that one can make
+
+0:09:08.1 --> 0:09:11.2
+is that the community, it doesn't really have,
+
+0:09:11.4 --> 0:09:16.4
+the culture rewards like kind of these Hail Mary pass
+
+0:09:16.4 --> 0:09:29.3
+kind of um very um optimistic sort of way of uh of doing things that someone somewhere will invent
+
+0:09:29.9 --> 0:09:35.8
+something to fix this which is you know i admire the optimism and i mean that sincerely but it's
+
+0:09:35.8 --> 0:09:39.8
+also like you know you can't just say someone will invent something to solve this problem someone
+
+0:09:39.8 --> 0:09:44.8
+actually has to invent it at some point and the proof of stake there's a very long it came out in
+
+0:09:44.8 --> 0:09:51.0
+like 2010 you can read about this on bitcointalk.org if you go into the ancient archives of
+
+0:09:51.0 --> 0:09:57.5
+bitcointalk.org where every crypto idea was once posted at some point before being rediscovered
+
+0:09:58.3 --> 0:10:04.2
+you can find it and people are very enthusiastic about it at first but then problems started to
+
+0:10:04.2 --> 0:10:13.4
+emerge and then eventually Andrew Polster wrote I think in 2012 something on proof of stake where
+
+0:10:13.4 --> 0:10:21.1
+he argued that in practice because of stake grinding it just became proof of work and so
+
+0:10:21.1 --> 0:10:27.5
+it was ultimately pointless but people tried to get around that by then they they didn't really
+
+0:10:27.5 --> 0:10:33.2
+understand the substance of what Andrew Polster was saying and they said oh stake grinding is
+
+0:10:33.2 --> 0:10:37.4
+the problem so now we'll solve stake grinding and we'll do this slashing or we'll do these other
+
+0:10:37.4 --> 0:10:45.2
+things. And they were still like trying to solve proof of stake, even though it was it had a lot
+
+0:10:45.2 --> 0:10:53.1
+of, you know, conceptual holes in it. And so what I set out to do is I set out to say that since
+
+0:10:53.1 --> 0:10:57.1
+it's peer to peer and anyone can join or leave the network at any time, there's no privileged
+
+0:10:57.1 --> 0:11:03.4
+person in like a monopolized position. No matter what you do, these new blocks need to be found
+
+0:11:03.4 --> 0:11:12.4
+or produced by someone and so whatever that is it will involve people doing effort to game their
+
+0:11:12.4 --> 0:11:18.9
+chances and so i tried to set out and say look even if you fix all these problems you would still
+
+0:11:18.9 --> 0:11:24.9
+have this andrew polstra like regression thing and then i laid out all these examples about how
+
+0:11:24.9 --> 0:11:32.3
+it was not only not only would it happen but it had already happened with in in um um dan
+
+0:11:32.3 --> 0:11:37.6
+larimer's delegated proof of stake and then and then the locking up the idea of locking up
+
+0:11:38.2 --> 0:11:43.2
+the bonds in this so you could splash them later is that bit shares i wrote this big essay not
+
+0:11:43.9 --> 0:11:53.4
+yeah uh yes that was the era of bit shares this is like late 2014 early 2015 and so
+
+0:11:55.6 --> 0:12:00.8
+um but then again this like it's like it doesn't really work people who are in the
+
+0:12:02.5 --> 0:12:06.4
+you know, people get very optimistic and they have wishful thinking, especially when
+
+0:12:07.2 --> 0:12:13.2
+money is concerned. This happens to Bitcoiners as well. Happens to everyone. I think definitely
+
+0:12:13.2 --> 0:12:19.5
+the biggest critique of Bitcoin ever is if you watch the Flat Earth documentary and you just
+
+0:12:19.5 --> 0:12:23.3
+see these people and they're just so optimistic. And then they say things like, how long do you
+
+0:12:23.3 --> 0:12:30.3
+think it will be until, you know, the Flat Earth theory is taught in schools or is, you know,
+
+0:12:30.3 --> 0:12:34.8
+and then they'll be like yeah anytime it's just around the corner we just need to just keep
+
+0:12:35.7 --> 0:12:41.3
+everyone just keep you know keep hodling the flat earth theory and you're like oh no like this is
+
+0:12:41.3 --> 0:12:50.0
+what people can do but um but yeah the ethereum has this optimism and they're willing to try this
+
+0:12:50.0 --> 0:12:57.2
+these weird ideas it's extremely complex and it ultimately achieves basically nothing because
+
+0:12:57.2 --> 0:13:03.4
+ultimately you'll just waste a different resource with proof of work waste you know a lot of
+
+0:13:03.4 --> 0:13:11.9
+quotation marks around the word waste silicon and electrical energy um even if proof of stake worked
+
+0:13:11.9 --> 0:13:17.4
+and there was no way of gaming it which is something that i think no one believes but even
+
+0:13:17.4 --> 0:13:25.1
+if it did you would have situations where lots of working capital was uh locked up and we can talk
+
+0:13:25.1 --> 0:13:31.2
+about that the money more it's ironic the ethereum has now evolved to the point where it has uh it's
+
+0:13:31.2 --> 0:13:37.9
+gone from being having absolutely nothing at all to having you know the nothing plus the dow which
+
+0:13:37.9 --> 0:13:44.1
+was a disaster right now it has these weird very thin it has like kind of a money market but the
+
+0:13:44.1 --> 0:13:48.6
+money market actually proves in a weird way that i was right all along about because now if you
+
+0:13:48.6 --> 0:13:54.5
+have eth you can kind of lend it out using these weird loans i mean at least you can for now maybe
+
+0:13:54.5 --> 0:14:00.7
+they will decide to pull the plug on all this because it's it's just like it's been having a
+
+0:14:00.7 --> 0:14:06.4
+rough couple of weeks yeah they had uh but you can think yes they had they had one of their dApps
+
+0:14:06.4 --> 0:14:11.7
+somebody executed a trade and basically stole a bunch of ETH from the from the decentralized
+
+0:14:12.3 --> 0:14:18.6
+financial app right yes they have what they have this I don't fully understand it I have to
+
+0:14:18.6 --> 0:14:24.9
+to warn everyone but probably no one does but it's something like they have these areas where
+
+0:14:24.9 --> 0:14:32.4
+you can for very short periods of time loan eth or loan other assets and trade them and those
+
+0:14:32.4 --> 0:14:36.6
+assets have market prices and some people are using those market prices as inputs for
+
+0:14:37.6 --> 0:14:45.0
+collateral so they're like mark to market type situation and so as i understand it it's possible
+
+0:14:45.0 --> 0:14:52.0
+to borrow a lot of stuff anything ether or whatever for a very short while you put up some
+
+0:14:52.0 --> 0:14:58.2
+collateral you can borrow you say i only need to borrow this for like a day and so i only need
+
+0:14:58.2 --> 0:15:01.7
+a small amount's worth of interest you
+
+0:15:01.7 --> 0:15:06.7
+You know, you borrow all this stuff and then you sell it or you buy it or you do something
+
+0:15:06.7 --> 0:15:13.5
+to manipulate a price and that causes this cascade of basically margin calls on other
+
+0:15:13.5 --> 0:15:17.6
+people and you can then bet on those and use that to your advantage.
+
+0:15:18.0 --> 0:15:20.9
+And again, I have to stress that I don't really understand it.
+
+0:15:21.0 --> 0:15:26.8
+But the point is that they have an area where you can, it's now possible to loan ETH and
+
+0:15:26.8 --> 0:15:35.1
+earn a return on your money which is a lot like how the u.s money markets work and we have many
+
+0:15:35.1 --> 0:15:40.0
+of them and if you have a checking account or a savings account and you want to earn higher
+
+0:15:40.0 --> 0:15:47.3
+interest rate you can put your money in a money market mutual account and notwithstanding 2008
+
+0:15:47.3 --> 0:15:55.3
+financial crisis in which something very bizarre happened uh that i could explain and there was a
+
+0:15:55.3 --> 0:15:59.8
+weird kind of run on money market mutual funds because they were not fdic insured but there was
+
+0:15:59.8 --> 0:16:03.8
+no reason to think that it's a very long story but basically you can get a higher interest rate
+
+0:16:03.8 --> 0:16:10.4
+if you just want to say look i really don't need this cash but uh why don't you use it for something
+
+0:16:11.4 --> 0:16:15.6
+but um it's you know you see what i mean this is like a checking savings it's like the next thing
+
+0:16:15.6 --> 0:16:20.4
+and then with if with the proof of stake on ethereum you're supposed to be able to
+
+0:16:21.5 --> 0:16:27.6
+lock up money uh huge amounts of money much more than is spent on entire mining infrastructure
+
+0:16:29.2 --> 0:16:36.9
+and then you would um this money would be deleted if you didn't do the stake things properly but
+
+0:16:36.9 --> 0:16:42.4
+so much money would be locked up that it would end up wasting just as much of society's resources
+
+0:16:42.4 --> 0:16:48.7
+as as would if you just spent that money building a power plant that produced all the power used by
+
+0:16:48.7 --> 0:16:54.5
+all the proof of work minors and in practice i don't even think that any of this would work
+
+0:16:54.5 --> 0:17:00.4
+because proof of stake gives you an incentive to try various schemes like uh denial of service
+
+0:17:00.4 --> 0:17:08.2
+attacking people to make it look like they aren't holding up their end and really just uh it's
+
+0:17:08.2 --> 0:17:12.2
+possible that they will eventually figure it out but it's also possible that all the serious people
+
+0:17:12.2 --> 0:17:19.8
+who would have reviewed it have stopped paying attention a long time ago and uh insist that is
+
+0:17:19.8 --> 0:17:26.4
+another problem that uh bit shares had which is that the design would keep changing and so you'd
+
+0:17:26.4 --> 0:17:33.4
+just be like uh when we don't come back when it stops changing yeah that's that's the thing that
+
+0:17:33.4 --> 0:17:39.8
+perplexes me the most is how people can still uh be confident that it's right around the corner when
+
+0:17:39.8 --> 0:17:46.6
+when the specs have changed and the timelines changed and uh there was casper the constant
+
+0:17:46.6 --> 0:17:51.4
+there's a bunch of different implementations that they're trying to go after at the same time
+
+0:17:51.8 --> 0:17:56.7
+it's all very confusing i don't know if that's on purpose um but that's what i really liked about
+
+0:17:56.7 --> 0:18:00.6
+your blog post in particular is you point out like the whole the whole virtue signal of moving
+
+0:18:00.6 --> 0:18:05.3
+to proof of stake is because it's more energy efficient less capital intensive and better for
+
+0:18:05.3 --> 0:18:10.5
+the environment and you make a very compelling point that actually at the end of the day when
+
+0:18:10.5 --> 0:18:16.3
+you're locking up all the stake like you just said you'll be expending more energy than than
+
+0:18:16.3 --> 0:18:22.7
+is needed in a proof of work yeah it's not it is right it's not necessarily energy but it's
+
+0:18:22.7 --> 0:18:30.1
+something it's you have less capital available for funding projects so you so it means that
+
+0:18:30.1 --> 0:18:34.3
+economic growth would be slower and what's really better for the environment you know if we invent
+
+0:18:35.1 --> 0:18:41.2
+something like uh cold fusion or or just hot fusion now someone is building something in
+
+0:18:41.2 --> 0:18:49.3
+europe where it's like regular hot fusion but in there's some kind of chamber where it's but the
+
+0:18:49.3 --> 0:18:55.1
+point is you know with with fusion energy you can use there's like uh some isotope in seawater
+
+0:18:55.1 --> 0:19:00.4
+that could power the earth for like 3 000 times longer than the expected life of the universe or
+
+0:19:00.4 --> 0:19:08.0
+something so more than enough energy for all of uh mankind until the sun you know explodes
+
+0:19:08.0 --> 0:19:14.2
+in five billion years or so and that would be unbelievably cheap and then you could have all
+
+0:19:14.2 --> 0:19:18.4
+these things coming from cheap energy whatever the cheap energy source is if it's this fusion
+
+0:19:18.4 --> 0:19:23.9
+idea or something else you could have a you know vertical indoor farming and all this other stuff
+
+0:19:23.9 --> 0:19:29.0
+so what's really better for the environment uh to invent that technology like one year
+
+0:19:29.0 --> 0:19:38.6
+earlier than you otherwise would or you know and not and don't do the proof of work mining
+
+0:19:38.6 --> 0:19:43.9
+but have this technology be delayed a year or do proof of work mining but have this
+
+0:19:44.8 --> 0:19:48.1
+technology be invented a year earlier or two years earlier or whatever
+
+0:19:49.0 --> 0:19:55.7
+so even on the criterion of environmentalism it it's not clear that proof of stake is any better
+
+0:19:55.7 --> 0:20:06.4
+But even if you just say, if you just count up the waste in pure dollar terms, then it really can't be the same because the waste is equal to the block reward.
+
+0:20:07.2 --> 0:20:14.8
+So the block reward should probably have led with this for anyone who has no idea what we're even talking about and where this is even going.
+
+0:20:14.8 --> 0:20:17.6
+But the original, yeah, I was like a total nobody.
+
+0:20:17.6 --> 0:20:20.8
+And then I wrote this post and Adam Back quoted in a Bitcoin talk.
+
+0:20:20.9 --> 0:20:30.5
+And then people started to read my blog where I write about how the block reward, every Bitcoin block has a certain amount.
+
+0:20:30.7 --> 0:20:33.3
+Right now, 12.5 Bitcoin plus the fees.
+
+0:20:34.6 --> 0:20:41.5
+And those new blocks, you know, they're worth a certain amount of money, even in U.S. dollar terms.
+
+0:20:41.5 --> 0:20:45.0
+You just multiply by the exchange rate and their worth, whatever it is.
+
+0:20:45.1 --> 0:20:49.7
+So right now you take $10,000 and 12.5 plus one.
+
+0:20:49.8 --> 0:20:51.7
+And for fees, you have 13.5 BTC.
+
+0:20:51.7 --> 0:20:54.5
+And then you have $135,000.
+
+0:20:55.1 --> 0:20:57.2
+So it's like $135,000.
+
+0:20:57.2 --> 0:21:02.3
+It's like a briefcase full of cash that has $135,000 of cash in it.
+
+0:21:02.4 --> 0:21:03.6
+And you're auctioning it off.
+
+0:21:04.1 --> 0:21:06.5
+That's really what the blockchain is like.
+
+0:21:06.5 --> 0:21:14.2
+it's saying whoever finds the next block gets this cash and then you have all these people
+
+0:21:14.2 --> 0:21:18.8
+fighting over how to get it and they're basically bidding it up and what do you think the final bid
+
+0:21:18.8 --> 0:21:25.2
+price is going to be of course it's going to be like you know 134 dollars 99 it's going to be like
+
+0:21:25.2 --> 0:21:36.1
+bid up right up to what that um that number is and that uh is why it doesn't make any difference
+
+0:21:36.1 --> 0:21:39.8
+if you swap it from proof-of-work or proof-of-stake
+
+0:21:39.8 --> 0:21:41.3
+or really proof of anything else.
+
+0:21:41.8 --> 0:21:43.4
+Bram Cohen came very close.
+
+0:21:48.2 --> 0:21:48.7
+Excuse me.
+
+0:21:48.8 --> 0:21:50.6
+He said if we had a proof of space and time
+
+0:21:52.9 --> 0:21:56.4
+because he had this idea
+
+0:21:56.4 --> 0:21:59.6
+where you would use all this unused hard drive space.
+
+0:21:59.7 --> 0:22:03.6
+So he built this way of tapping hard drive space
+
+0:22:03.6 --> 0:22:08.3
+that wasn't used to try to do blockchain consensus,
+
+0:22:09.0 --> 0:22:10.6
+which is extremely interesting.
+
+0:22:10.9 --> 0:22:14.9
+But the way it works is by making unused hard drive space valuable
+
+0:22:14.9 --> 0:22:17.4
+and then immediately wasting all of that value.
+
+0:22:18.8 --> 0:22:22.0
+So if that were successful,
+
+0:22:22.0 --> 0:22:24.6
+all it would mean is something like David Vorek's project,
+
+0:22:25.3 --> 0:22:29.9
+the SIA project, which is like a very interesting project
+
+0:22:29.9 --> 0:22:33.0
+where you can sell your unused hard drive space.
+
+0:22:34.1 --> 0:22:38.0
+all that would mean is that his project would probably be successful and would probably create
+
+0:22:38.0 --> 0:22:44.2
+value and then that value would be the value that proof of space and time would destroy
+
+0:22:45.5 --> 0:22:54.8
+so it would still be equally um wasteful because you are just auctioning off this briefcase full
+
+0:22:54.8 --> 0:23:02.3
+cash and so you you're referring to chia particularly brain combs uh yes okay yeah so
+
+0:23:02.3 --> 0:23:08.6
+yeah so you're just basically getting at the fact that the cost of production is very close to the
+
+0:23:08.6 --> 0:23:15.9
+value of this briefcase yeah this ended up being summarized as this mc equals mr argument marginal
+
+0:23:15.9 --> 0:23:21.4
+cost equals marginal revenue which is something that is taught to like economics undergraduates
+
+0:23:21.4 --> 0:23:30.1
+or high school students like very early on um which is just that the blocks have this worth
+
+0:23:30.1 --> 0:23:34.6
+and so it wouldn't make any sense if you if the if you could earn a ton of money
+
+0:23:36.9 --> 0:23:44.6
+by making these blocks and and it was cheap to do so that situation doesn't make sense you sell
+
+0:23:44.6 --> 0:23:48.0
+the blocks for ten thousand dollars each and they cost a hundred dollars to produce
+
+0:23:48.6 --> 0:23:49.6
+you know why
+
+0:23:50.1 --> 0:23:51.9
+more people would want to get in on that
+
+0:23:52.4 --> 0:23:52.8
+scheme
+
+0:23:52.8 --> 0:23:55.7
+you just easily make a lot of money
+
+0:23:55.7 --> 0:23:58.0
+so those people will come in and they will
+
+0:23:58.0 --> 0:23:59.4
+do whatever it is
+
+0:23:59.9 --> 0:24:00.8
+you are doing
+
+0:24:02.4 --> 0:24:03.2
+and then some
+
+0:24:03.2 --> 0:24:06.0
+and that is where all the waste will start to leak
+
+0:24:06.0 --> 0:24:07.1
+leak out
+
+0:24:07.7 --> 0:24:09.6
+yes that's another thing that
+
+0:24:09.6 --> 0:24:11.6
+post you get to it'll be like an equal if
+
+0:24:11.6 --> 0:24:12.4
+there is
+
+0:24:14.4 --> 0:24:16.2
+a moment of disequilibrium
+
+0:24:16.2 --> 0:24:17.5
+that waste will get spread out
+
+0:24:17.5 --> 0:24:25.3
+and filled in in some places somewhere yeah it doesn't yeah well it's like with proof of work
+
+0:24:25.3 --> 0:24:33.0
+where it doesn't you don't know if it's some of it is electricity but you know that's actually not
+
+0:24:33.0 --> 0:24:38.4
+that's not all of it of course you have to make the chips people have to run there's labor involved
+
+0:24:38.4 --> 0:24:45.1
+there is you know the air circulation and all this other stuff you know they you have to maintain
+
+0:24:45.1 --> 0:24:52.3
+the chips you have to cool the chips so mining is not just electricity it's a lot of things
+
+0:24:54.6 --> 0:24:59.4
+um so all these things there's no guarantee that they'll take just one form as i mentioned
+
+0:24:59.4 --> 0:25:05.9
+proof of stake if you have to there's kind of a theory where you put up working capital
+
+0:25:07.8 --> 0:25:13.3
+and but you would also need to follow the rules of the blockchain system and
+
+0:25:16.3 --> 0:25:20.5
+um you need to produce blocks when you're told otherwise you lose your stake so people
+
+0:25:20.5 --> 0:25:28.9
+who's to say that people won't build elaborate systems for uh denial of service attacking you
+
+0:25:28.9 --> 0:25:32.2
+and stopping you from doing that because remember it's a huge amount of money are at stake
+
+0:25:32.2 --> 0:25:41.6
+uh in no pun intended but these you have a lot of money that's being earned because it's 13.5
+
+0:25:41.6 --> 0:25:46.2
+every 10 minutes bitcoin if you say 12.5 plus one in fees and you say that ethereum would be
+
+0:25:46.2 --> 0:25:53.2
+comparable so then it's ten thousand dollars for bitcoin it's 135 000 we're talking like 100 200
+
+0:25:53.2 --> 0:25:59.6
+000 per 10 minutes so there's 144 blocks a day so now we're two orders of magnitude higher already
+
+0:25:59.6 --> 0:26:07.6
+so we're talking like 20 30 million dollars a day is what you can earn if you're the only miner
+
+0:26:10.4 --> 0:26:14.6
+so in proof of work you want to mine really efficiently put everyone outside
+
+0:26:14.6 --> 0:26:20.6
+of business you get the 20 30 million for yourself and proof of stake you if
+
+0:26:20.6 --> 0:26:23.8
+you can shove out you can find a way to shove people off it's 20 30 million
+
+0:26:23.8 --> 0:26:29.7
+dollars a day in revenue for you so who you know what is it per year 365 days in
+
+0:26:29.7 --> 0:26:33.9
+a year you know two more orders of magnitude if not more so we're talking
+
+0:26:34.7 --> 0:26:39.7
+unbelievable amounts of money you know yeah you would be there would be professional people like
+
+0:26:39.7 --> 0:26:45.8
+figuring out exactly how to take other people off the network or exactly how to manipulate the
+
+0:26:45.8 --> 0:26:51.9
+randomness used to assign who finds blocks this is what i think people don't understand similar
+
+0:26:51.9 --> 0:26:59.3
+thing with um i mean i don't know the status of emin good sire's avalanche thing but he said
+
+0:26:59.3 --> 0:27:05.8
+something like it would be a proof of work competitor and some people he was in a conversation
+
+0:27:05.8 --> 0:27:12.8
+i was in and we were talking about it and you know i was like what about civil attacks or whatever
+
+0:27:13.3 --> 0:27:20.2
+and he you know he said that i at the time and i don't this was a six or eight months ago he was
+
+0:27:20.2 --> 0:27:25.0
+like well we have this this part closed source because we don't want people stealing it right
+
+0:27:25.0 --> 0:27:29.0
+and i kind of laughed too that was my reaction i was like okay well it's a non-starter
+
+0:27:29.0 --> 0:27:36.0
+okay maybe so right it is kind of a non-starter and uh you know maybe he'll publish it and then
+
+0:27:36.0 --> 0:27:41.9
+we can or has published it and i didn't notice and we can look at it more but what i was trying
+
+0:27:41.9 --> 0:27:45.9
+to give everyone in that conversation the impression is that this is a huge amount of
+
+0:27:45.9 --> 0:27:51.3
+money it's theoretically just let's give it the benefit of the doubt and we'll say avalanche
+
+0:27:51.3 --> 0:27:56.2
+replaces ethereum and bitcoin and everything it's and the u.s dollar and it's in this position
+
+0:27:56.2 --> 0:28:01.7
+where you have just the rewards that come in
+
+0:28:01.7 --> 0:28:04.5
+to distribute the coins or to process the fees
+
+0:28:05.9 --> 0:28:08.2
+will just give everything the benefit of the doubt
+
+0:28:08.2 --> 0:28:10.7
+and will just say that all that's outrageously successful.
+
+0:28:11.6 --> 0:28:13.8
+Well, now you have the situation where,
+
+0:28:14.3 --> 0:28:16.3
+you know, even with today's numbers,
+
+0:28:16.6 --> 0:28:19.5
+it's, you know, millions of dollars per day,
+
+0:28:19.6 --> 0:28:21.9
+$10, $20 million, $30 million per day.
+
+0:28:22.1 --> 0:28:25.1
+And if the price of Bitcoin goes up by 20 or 30%,
+
+0:28:25.1 --> 0:28:29.4
+then it's 20 or 30 percent more more than that obviously if it goes down it's less but
+
+0:28:29.9 --> 0:28:35.1
+you know a lot of people in mining believe in bitcoin and they are sort of half speculating
+
+0:28:35.1 --> 0:28:41.2
+that they they that it has potential and if they do a good job mining it will continue to go up
+
+0:28:42.1 --> 0:28:47.4
+they can get more of a return so you know this is a huge amount of money you know billions of
+
+0:28:47.4 --> 0:28:53.6
+dollars per year and the proof of stake is that is a kind of theory that just people running
+
+0:28:53.6 --> 0:29:00.8
+people will just volunteer run software on their computer and then it will just be this happy
+
+0:29:00.8 --> 0:29:08.5
+equilibrium where no one will try to seize more of this gigantic pie for themselves
+
+0:29:09.7 --> 0:29:13.8
+by just you know some people will be easier to know service attack than others it'll be like
+
+0:29:13.8 --> 0:29:19.6
+mining where some people got a business first the least efficient miners will go out of business
+
+0:29:19.6 --> 0:29:25.2
+is first there will be some new thing that will evolve around proof of stake that will involve
+
+0:29:25.2 --> 0:29:30.0
+it to work there will involve it people spending they'll involve people spending basically the
+
+0:29:30.0 --> 0:29:36.7
+two billion dollars that they earn it'd be just like auctioning the briefcase and so this is the
+
+0:29:36.7 --> 0:29:40.6
+point i've tried to convey and i'm sorry we did actually go on quite a bit of a tangent but
+
+0:29:40.6 --> 0:29:45.9
+you mentioned earlier that it's funny in the and i don't remember if this is before the
+
+0:29:45.9 --> 0:29:52.7
+you hit record, but people come in on the blog and I actually, Vitalik and Jay Kwan on the
+
+0:29:52.7 --> 0:29:57.6
+nothing is cheaper than proof of work, I thought that I had convinced them. It seemed, if you read
+
+0:29:57.6 --> 0:30:01.6
+the comments, that they ended up agreeing or they even said something like, well, of course, we've
+
+0:30:01.6 --> 0:30:03.4
+always believed that kind of line.
+
+0:30:03.7 --> 0:30:05.5
+I think Vitalik may have said something like that.
+
+0:30:06.1 --> 0:30:07.9
+Jay Kwan eventually was like,
+
+0:30:08.0 --> 0:30:10.2
+oh, do you think you can help us solve this problem?
+
+0:30:10.4 --> 0:30:11.6
+Which is like a different response.
+
+0:30:12.3 --> 0:30:14.6
+But those are the big people pushing Proof of Stake.
+
+0:30:15.1 --> 0:30:16.6
+And then that was like 2015.
+
+0:30:16.7 --> 0:30:17.9
+And then I saw them in,
+
+0:30:18.0 --> 0:30:21.4
+I remember I saw them in Consensus May 2016.
+
+0:30:21.7 --> 0:30:23.4
+And I was like in New York City.
+
+0:30:24.8 --> 0:30:28.0
+And I was like, why are you guys still doing Proof of Stake?
+
+0:30:28.1 --> 0:30:29.3
+Because I thought that you were convinced
+
+0:30:29.3 --> 0:30:30.3
+by what I had to say.
+
+0:30:31.1 --> 0:30:32.7
+And then they were like, well, we,
+
+0:30:32.7 --> 0:30:35.6
+I think actually Vlad Zampir said something like
+
+0:30:35.6 --> 0:30:37.1
+yeah but you know
+
+0:30:37.9 --> 0:30:39.6
+we're going to just like keep working
+
+0:30:39.6 --> 0:30:40.8
+on it because we think we can
+
+0:30:41.3 --> 0:30:43.2
+improve it. Dude's insufferable.
+
+0:30:43.5 --> 0:30:45.2
+I kind of shrugged and was kind of like
+
+0:30:45.2 --> 0:30:47.0
+shrugging and kind of saying like okay
+
+0:30:47.0 --> 0:30:49.4
+and I was like oh. Well how much
+
+0:30:49.4 --> 0:30:51.5
+I was like okay well that's kind of
+
+0:30:51.5 --> 0:30:52.2
+funny you know
+
+0:30:53.3 --> 0:30:55.5
+alright great well good luck with that you know.
+
+0:30:55.6 --> 0:30:57.6
+So how much is the probabilistic nature
+
+0:30:57.6 --> 0:30:59.5
+of SHA-256 proof of work mining
+
+0:31:00.0 --> 0:31:01.4
+was that sort of the
+
+0:31:01.9 --> 0:31:02.5
+differentiator there?
+
+0:31:02.7 --> 0:31:10.8
+the probabilistic nature of that um yeah well yeah uh what's nice about child 256 and mining
+
+0:31:10.8 --> 0:31:16.7
+is that yeah it's very hard to inject randomness into something but the hash function is already
+
+0:31:16.7 --> 0:31:24.7
+random on its interval so that takes care of that but the really cool thing about proof of work is
+
+0:31:24.7 --> 0:31:31.1
+that all of the work done by everyone all the waste is actually measurable in the form of the
+
+0:31:31.1 --> 0:31:39.0
+low hashes. And it's very imperfect. It is not perfect at all. But you have some measurement
+
+0:31:39.0 --> 0:31:45.6
+of it. And since the hashes are in the linked list, this Haber-Stornetta thing, where each
+
+0:31:45.6 --> 0:31:51.3
+block has the hash of the previous block, the work accumulates. So it's quite ingenious.
+
+0:31:51.8 --> 0:31:59.2
+You know, Satoshi obviously was quite a genius, and he worked this out. And so even though
+
+0:31:59.2 --> 0:32:04.2
+they're all equally wasteful oftentimes see here's the thing if you prove a
+
+0:32:04.2 --> 0:32:07.7
+stake and then people denial of service attack someone and then someone says look
+
+0:32:07.7 --> 0:32:11.2
+I was denial of service attacked you have no way of knowing if they really
+
+0:32:11.2 --> 0:32:16.3
+were or not you just have their evidence which you don't know how to interpret
+
+0:32:16.9 --> 0:32:19.6
+you don't know the context maybe they denial of service attack themselves
+
+0:32:19.6 --> 0:32:24.5
+maybe they unplug the router you know I don't know maybe they are just maybe
+
+0:32:24.5 --> 0:32:27.3
+they have no idea what they're talking about and they're just crazy you know
+
+0:32:27.3 --> 0:32:31.7
+they could be schizophrenic they could you have no idea so you have no idea what's going on but
+
+0:32:31.7 --> 0:32:38.5
+with proof of work you really do know um you do know all the headers and their hashes and they
+
+0:32:38.5 --> 0:32:47.9
+are all very low so all the work is piled into one easily measurable thing um which is which is
+
+0:32:47.9 --> 0:32:52.4
+ingenious um and it's great and it's a really clever thing about the way it's all set up is
+
+0:32:52.4 --> 0:33:00.0
+that it's very all the work is done on the headers which are these very short little 80 byte things
+
+0:33:01.2 --> 0:33:07.6
+that uh you know there i think it's like 4.7 megabytes per year to get an entire year of
+
+0:33:07.6 --> 0:33:12.6
+bitcoin headers so it's like a photograph or something you can easily get all the headers
+
+0:33:14.6 --> 0:33:21.7
+um and check and check the work on them if you so all the like you know 99 of the effort
+
+0:33:21.7 --> 0:33:28.8
+of constructing the block can be checked with you know uh you know 0.01 percent of the
+
+0:33:28.8 --> 0:33:36.6
+the effort let's see that's it's so it's very ingeniously all set up um with proof of stake
+
+0:33:36.6 --> 0:33:42.0
+i again it's not clear that's the case because again the design keeps changing but you have to
+
+0:33:42.0 --> 0:33:50.1
+have these um you know it's funny that talking about this i almost wanted to have um who is it
+
+0:33:50.1 --> 0:33:55.9
+that i think eric wall was he posted science but it's terrible if it was someone else but someone
+
+0:33:55.9 --> 0:34:02.3
+posted a thing where they said they actually thought it was um there there was still a
+
+0:34:02.3 --> 0:34:06.2
+difference in the type of waste and we were going to debate it on some podcasts but i forgot about
+
+0:34:06.2 --> 0:34:12.7
+it i wouldn't be surprised it was there but that would have been nice i could have um had my notes
+
+0:34:12.7 --> 0:34:16.5
+for that and we could have uh come on here and done it if this is such an old issue though i
+
+0:34:16.5 --> 0:34:20.3
+think for most people are just like so tired of hearing about it yeah i was almost tired of
+
+0:34:20.3 --> 0:34:26.0
+talking about it because people are like it's going on for so long they it's it is i i think
+
+0:34:26.0 --> 0:34:32.2
+it is an insult to people's intelligence that they keep saying that it's i mean i know that
+
+0:34:32.2 --> 0:34:37.8
+software is like this i feel the exact same way you know whenever anyone produces a piece of
+
+0:34:37.8 --> 0:34:43.4
+software they're always like well it's almost done it's almost done and that takes you know
+
+0:34:43.4 --> 0:34:47.1
+like 37 years later, you know, this is the first release.
+
+0:34:47.4 --> 0:34:52.8
+There's even that joke about if you wait until the first release is perfect
+
+0:34:52.8 --> 0:34:56.2
+and you wait it too long, things like that.
+
+0:34:57.0 --> 0:34:59.5
+So I realize, I understand that it takes a long time,
+
+0:34:59.6 --> 0:35:03.3
+but there does seem to be a total, like,
+
+0:35:03.4 --> 0:35:05.5
+there does seem to be like an insulting character.
+
+0:35:05.9 --> 0:35:06.5
+Yeah, I agree.
+
+0:35:06.6 --> 0:35:08.4
+And I think people in Ethereum like this.
+
+0:35:08.7 --> 0:35:13.0
+The other thing, Ethereum is, it's doing like some kind of clever mind games
+
+0:35:13.0 --> 0:35:18.3
+where it's like pretending that it's not a bitcoin competitor until it is and then you know there's
+
+0:35:18.3 --> 0:35:24.3
+no way that that stuff where they get up on sorry like dress up and i lost you at um we're still
+
+0:35:24.3 --> 0:35:31.8
+recording i lost you at uh they do funny stuff like dancing on oh there you go yeah they do like
+
+0:35:31.8 --> 0:35:36.9
+so why why are they why do they do that you know like is it because they're crazy i don't know i
+
+0:35:36.9 --> 0:35:43.3
+don't think so you know i think they i think they know that they have to appear like unthreatening
+
+0:35:43.3 --> 0:35:49.5
+to bitcoin until like the opportune moment i think it's like a yeah i think they do it on
+
+0:35:49.5 --> 0:35:55.5
+purpose a lot of the things they do have they're like it's almost like so dumb that you can't you
+
+0:35:55.5 --> 0:36:02.2
+have to be worried that oh what's going on there's some some scheme some scheme i mean it's always
+
+0:36:02.2 --> 0:36:09.3
+seemed very schemey to me at least uh i remember going to a consensus meetup here in new york in
+
+0:36:09.3 --> 0:36:15.2
+the summer of 2017 and they were like basically begging people companies startups that are well
+
+0:36:15.2 --> 0:36:20.4
+established already to launch icos and just felt like uh you're really going to tell people to
+
+0:36:20.4 --> 0:36:24.6
+launch blockchains for their companies and obviously that a lot of people went down that
+
+0:36:24.6 --> 0:36:30.4
+path we had the ico boom and bust and that's no longer narratives or no longer convincing people
+
+0:36:30.4 --> 0:36:37.4
+to launch icos on ethereum now it's defy um but one thing is i know but one thing you said like
+
+0:36:37.4 --> 0:36:42.4
+the thing that really irks me is and what i'm really happy you said about bitcoin and proof
+
+0:36:42.4 --> 0:36:48.3
+of work particularly is that proof of work's imperfect shot 256 is imperfect and that's
+
+0:36:48.3 --> 0:36:53.2
+something that bitcoiners and bitcoin as a project is up front where it's like hey it's not perfect
+
+0:36:53.2 --> 0:36:58.2
+but it works and it seems like with what they're trying to do with proof of stake is create a
+
+0:36:58.2 --> 0:37:07.1
+perfect system which i just heuristically think is is impossible yeah i think that's true um
+
+0:37:07.6 --> 0:37:11.2
+well yeah this this is this is something that's been said a lot about bitcoin that
+
+0:37:11.2 --> 0:37:18.1
+it a lot of people had really almost everyone had a hard time understanding it because it's
+
+0:37:18.1 --> 0:37:28.8
+just this crazy scheme and previous stuff was kind of it was like where you needed
+
+0:37:29.8 --> 0:37:36.5
+to break a hash function or a signature or something in order to break it so it had like
+
+0:37:36.5 --> 0:37:45.0
+perfect privacy and perfect everything but it had a server to mitigate double spends but other than
+
+0:37:45.0 --> 0:37:52.0
+matter was perfect and then bitcoin came along and it's this really weird other thing and
+
+0:37:53.0 --> 0:38:00.3
+it is very different and it's this weird kind of hayekian thing where it's kind of like
+
+0:38:00.3 --> 0:38:09.6
+sly roundabout way trial and trial and error and yeah it's kind of like yeah it is very sly
+
+0:38:10.3 --> 0:38:16.2
+but yeah i know what you're referring to that's yeah hayek i think hayek was right about that
+
+0:38:16.8 --> 0:38:23.9
+it's he he was a very good he knew culture i think he knew that culture evolved slowly
+
+0:38:25.2 --> 0:38:32.3
+due to all these little decisions that people made and that if it reaches if people's opinions
+
+0:38:32.3 --> 0:38:38.1
+reach like an equilibrium you can't get out of it he needed you needed a new he knew you needed a
+
+0:38:38.1 --> 0:38:48.0
+new subversive thing that the minority could use as it slowly became more popular and but see that's
+
+0:38:48.0 --> 0:38:53.0
+the same slyness that i'm talking about when you see people in costumes on ethereum stage and you're
+
+0:38:53.0 --> 0:38:57.6
+just like what is you know is this are we being like you know who is who's scamming who here
+
+0:38:57.6 --> 0:39:05.7
+because this is just so absurd that it almost can't be right uh it almost can't be legit
+
+0:39:07.1 --> 0:39:10.6
+so that's the only thing that has me worried about ethereum is how crazy it is are you that
+
+0:39:10.6 --> 0:39:18.2
+worried about it well i think that money has very strong network effects and i think that
+
+0:39:18.2 --> 0:39:25.9
+the difference is between you know i think if you had to group like the yen the us dollar ethereum
+
+0:39:25.9 --> 0:39:31.7
+and bitcoin into groups you know you would have ethereum and bitcoin in one group and then all
+
+0:39:31.7 --> 0:39:38.7
+fiat currencies in another group so i think the differences between crypto and fiat are much more
+
+0:39:38.7 --> 0:39:43.3
+profound than even the differences between bitcoin and ethereum so i do think that if
+
+0:39:44.0 --> 0:39:53.4
+ethereum became more popular um it would uh be on a sort of a path to success but fortunately for
+
+0:39:53.4 --> 0:40:00.8
+anyone who uh dislikes ethereum it doesn't really seem to actually be if you look at like google
+
+0:40:00.8 --> 0:40:06.7
+trends and things uh almost everyone who's like everyone is sort of ethereum has sort of bitcoin
+
+0:40:06.7 --> 0:40:12.0
+but it doesn't go the other way around and stuff like that but i do think it's theoretically
+
+0:40:12.0 --> 0:40:20.1
+possible i mean i mean think about this one way of putting it is to say is to add re-reformulate
+
+0:40:20.1 --> 0:40:26.9
+the question and say is it the case that no matter what mistakes the btc community makes
+
+0:40:26.9 --> 0:40:33.9
+it will inevitably triumph and i think the answer to that question is that it that it is possible
+
+0:40:33.9 --> 0:40:40.2
+to make a mistake that causes btc to fail i don't think that its success is completely inevitable
+
+0:40:40.2 --> 0:40:46.0
+i've been even though it's btc's game to lose yeah but i've been saying this for a while now
+
+0:40:46.0 --> 0:40:53.7
+uh wouldn't the failure of bitcoin erode confidence the whole uh idea of a cryptocurrency
+
+0:40:53.7 --> 0:41:00.0
+right it was i do think it would yes i've said similar things but i think those someone clever
+
+0:41:00.8 --> 0:41:07.4
+could come up with a way i mean one thing is a hard fork of bitcoin uh if if the victor
+
+0:41:08.5 --> 0:41:15.6
+you know project the project that triumphed over btc um you know if it was a hard fork and shared
+
+0:41:15.6 --> 0:41:20.5
+the utxo set most of the people you know it takes a long time for most people to split
+
+0:41:20.5 --> 0:41:25.5
+their coins it was very interesting i liked watching you could watch i think it was forks
+
+0:41:25.5 --> 0:41:32.3
+that network maybe i think forks that monitor oh is that jamie yeah or i think jameson lap
+
+0:41:32.3 --> 0:41:36.2
+may or someone i should really not say because i can't never i can never remember whose name
+
+0:41:36.2 --> 0:41:39.8
+is associated with what i'm terrible i was forgetting that and giving credit to the wrong
+
+0:41:39.8 --> 0:41:49.4
+people but you could watch the extent to which the utxos were the same because bch split off
+
+0:41:49.4 --> 0:41:58.0
+from btc august 2017 and then at that moment the utx other set was 100% identical replay protection
+
+0:41:58.0 --> 0:42:06.9
+right they yeah they intentionally did add replay protection i think they so they the transaction
+
+0:42:06.9 --> 0:42:13.4
+this is what makes it even more interesting which is that the transaction replay protection was on
+
+0:42:13.4 --> 0:42:19.7
+by default so if you made any transaction at all even if you just sent btc to yourself
+
+0:42:23.2 --> 0:42:29.4
+um it would split it would count the chains as split so if you had 10 btc you had the utxr that
+
+0:42:29.4 --> 0:42:35.2
+had 10 coins in it at the time of the fork you'd end up with 10 one that had 10 btc and one that
+
+0:42:35.2 --> 0:42:44.6
+10 bch and then if you just spent one of the if you spent like 0.01 btc you spend that somewhere
+
+0:42:44.6 --> 0:42:50.5
+and then you have 0.01 going to that destination and then 0.99 going back to u.s change
+
+0:42:51.4 --> 0:42:54.1
+it looked as though you split the full 10 interesting
+
+0:42:56.7 --> 0:43:02.1
+um and so it greatly overestimated the amount of splitting just looking at this utxo divergence
+
+0:43:02.6 --> 0:43:16.2
+So the UTXO divergence was just one way of looking at how much could, in the most extreme case, how separated have the communities gotten?
+
+0:43:16.8 --> 0:43:21.0
+And for a very long time, it was much less than 50%.
+
+0:43:21.0 --> 0:43:23.2
+It was, you know, mostly it was the same.
+
+0:43:23.4 --> 0:43:29.5
+It was the same owners and the same people, even though there was very loud disagreement online, of course.
+
+0:43:29.5 --> 0:43:38.9
+It was mostly the same people who are BTC people and BCH people, judging by that criterion of, did you own any?
+
+0:43:39.0 --> 0:43:42.3
+And that also misestimated various other things.
+
+0:43:42.4 --> 0:43:49.8
+So some people were on record, I believe Eric Voorhees, although, again, I'm getting all my names mixed up, so I can't remember who has said whatever.
+
+0:43:50.0 --> 0:43:54.5
+But I think Eric Voorhees said that he sold and then rebought and then sold or something.
+
+0:43:54.5 --> 0:44:01.0
+at various times he said that he owned different amounts of bch or something publicly and the point
+
+0:44:01.0 --> 0:44:07.5
+is not to you know critique or appraise or whatever any of those decisions but the point is just that
+
+0:44:07.5 --> 0:44:13.1
+that makes it look as though it's more split than it really is because if he intentionally moves the
+
+0:44:13.1 --> 0:44:20.2
+coins around and then unmoves them so that his accounting position is that he owns he's back to
+
+0:44:20.2 --> 0:44:24.4
+owning similar portions of BTC and BCH, now he's back to being equal.
+
+0:44:24.4 --> 0:44:28.0
+But in the meantime, he split a bunch of UTXOs, so it looks as though they diverged even though
+
+0:44:28.0 --> 0:44:28.4
+they did not.
+
+0:44:29.0 --> 0:44:33.2
+So the real communities, the bottom line is the real communities were more similar than
+
+0:44:33.2 --> 0:44:37.1
+even that metric suggested, which it suggested that they were very similar.
+
+0:44:37.4 --> 0:44:41.5
+And so to your point about would a failure of BTC
+
+0:44:45.4 --> 0:44:51.3
+like make imperil all the other projects you could have one way of getting you could have
+
+0:44:51.3 --> 0:44:55.6
+different ways of getting around that one of them would be to have this hard fork succeed and then
+
+0:44:55.6 --> 0:45:03.3
+you could say well almost everyone almost every single person who was in btc is in this project
+
+0:45:03.3 --> 0:45:06.9
+it's only a few people who intentionally split their coins
+
+0:45:07.5 --> 0:45:13.8
+in a speculative sense or who didn't hear about it in time or something so i think that that's
+
+0:45:13.8 --> 0:45:16.9
+one way but there are i think there are other ways there are other ways you could just say
+
+0:45:16.9 --> 0:45:22.0
+you could have some pretext or an excuse you could say this new project has something that btc
+
+0:45:22.4 --> 0:45:27.7
+could not have because of some reason that it could be a false reason or a true reason but
+
+0:45:27.7 --> 0:45:34.4
+you could just you just need a story that says well i took what was great from bitcoin and then
+
+0:45:34.4 --> 0:45:41.3
+i changed x uh so i think it's still possible to get around that story where you just say that
+
+0:45:41.3 --> 0:45:47.7
+you just have to attribute btc's failure to something else or you have to say that this
+
+0:45:47.7 --> 0:45:56.5
+new thing while it's not bitcoin it is uh it was so overwhelmingly overlapped with bitcoin
+
+0:45:56.5 --> 0:46:04.1
+that you know 95 of the coins and 99 of the users came along and it just then you can call it
+
+0:46:04.1 --> 0:46:09.8
+bitcoin 2.0 or whatever and you can just say that it was a rough transition but it was basically the
+
+0:46:09.8 --> 0:46:14.8
+same so i think it's possible to get around that although i do think that that is an element of it
+
+0:46:14.8 --> 0:46:23.8
+i think i think it's not the case that btc is totally immune to errors like completely you
+
+0:46:23.8 --> 0:46:31.3
+know if there's no error that btc can make that will lead to its death i think that it's naive
+
+0:46:31.3 --> 0:46:38.1
+definitely it's possible no i think it's definitely possible to commit suicide with btc
+
+0:46:38.1 --> 0:46:43.7
+it's important to be up front with that too right and actually that's sort of the reason why we're
+
+0:46:43.7 --> 0:46:49.1
+talking right now is the uh the thread i wrote about jevin's paradox and utxos and potential
+
+0:46:49.1 --> 0:46:55.4
+development of the fee market that could be one of the ways bitcoin dies if uh people are uh
+
+0:46:55.4 --> 0:47:01.9
+ardent about having a hard 21 million supply cap and a fee market doesn't develop maybe that's the
+
+0:47:01.9 --> 0:47:11.9
+case where you have a hard fork where that adds tail emissions and that is the the successor yes
+
+0:47:11.9 --> 0:47:17.1
+I'm really I'm quite proud of the fact that it never even occurred to me when I wrote that piece
+
+0:47:17.1 --> 0:47:24.8
+to write about adding inflation that's the thing that people always they run to and I didn't even
+
+0:47:24.8 --> 0:47:28.1
+didn't even occur to me and it doesn't appear anywhere in the in the piece so if you want a
+
+0:47:28.1 --> 0:47:34.6
+piece complaining about long-run security that does not have anything in it about violating the
+
+0:47:34.6 --> 0:47:40.1
+21 million coin limit uh even though probably people should at least talk about it i mean every
+
+0:47:40.1 --> 0:47:44.2
+idea you should talk about because every idea could be a good idea but uh yeah i wrote this
+
+0:47:44.2 --> 0:47:50.9
+piece security budget in the long run and that is what we were talking about on twitter and it has
+
+0:47:51.5 --> 0:48:01.8
+it's a great um it's a very interesting piece it does a lot of it did it had a lot of like
+
+0:48:01.8 --> 0:48:06.5
+interesting uh people interpreted it very different ways i mean one way is that you have
+
+0:48:06.5 --> 0:48:11.4
+these it was i think it was misinterpreted a lot of ways one was that you have these people who
+
+0:48:11.4 --> 0:48:16.8
+think that proof of work is very wasteful still and they complain about how much energy proof of
+
+0:48:16.8 --> 0:48:20.7
+work wastes and this piece goes right up to those people and just kind of slaps them in the face
+
+0:48:20.7 --> 0:48:28.8
+is that you were not we need to waste way more than we currently are and there's nowhere near
+
+0:48:28.8 --> 0:48:35.0
+enough and so those people are just i think just completely stunned most bitcoiners are not in that
+
+0:48:35.0 --> 0:48:41.2
+group but anyone who was would just have no idea what to say they'd be like speechless but another
+
+0:48:41.2 --> 0:48:48.3
+thing is that people have been trained to respond to any complaint about fees um in a certain way
+
+0:48:48.3 --> 0:48:54.7
+they're trained to say that lightning will bring them down or that uh channel factories will bring
+
+0:48:54.7 --> 0:49:01.0
+the fees down uh and that is the opposite of what the piece is saying the piece is saying that fees
+
+0:49:01.0 --> 0:49:08.2
+will be too low and so this puts people who have been jumping into that line of response
+
+0:49:08.2 --> 0:49:15.4
+it throws them into a kind of uh they're like the opposite of the point there can i push back on the
+
+0:49:15.4 --> 0:49:23.1
+lightning thing a bit yes so lightning when i think of lower like i think we do need higher
+
+0:49:23.1 --> 0:49:30.0
+fees at the base level if we do want to keep the 21 million supply cap and uh entice miners to keep
+
+0:49:30.0 --> 0:49:37.0
+mining the chain uh but when people say lightning will bring lower fees is is it lower fees on
+
+0:49:37.0 --> 0:49:40.2
+lightning so when they're transacting on the lightning network on the second layer
+
+0:49:40.2 --> 0:49:49.2
+fees will be lower but necessarily not necessarily saying uh the creation of the ht um lc would
+
+0:49:49.2 --> 0:49:56.0
+would be the fee uh creating that yeah you're you're completely right i say that in the piece
+
+0:49:56.0 --> 0:50:02.5
+i say like the immediate effect is to reduce demand for the block space but the long-term
+
+0:50:02.5 --> 0:50:09.1
+effect is to make it easier for people to tolerate high layer one fees because they would do most of
+
+0:50:09.1 --> 0:50:15.3
+they're transacting on the lightning network and so then they would be able to uh so yeah you're
+
+0:50:15.3 --> 0:50:19.6
+completely 100 right about that but it's just a lot of the people responding to the post
+
+0:50:19.6 --> 0:50:25.3
+on twitter or whatever people are just kind of used to thinking about the fee conversation that
+
+0:50:25.3 --> 0:50:29.8
+way and this is the opposite of how the fee conversation normally goes i'm saying that
+
+0:50:29.8 --> 0:50:35.6
+the fees are too low that and there's another issue is of course that the word fee is used in
+
+0:50:35.6 --> 0:50:43.1
+two completely different senses which is annoying it's used as a a price and as a revenue so like
+
+0:50:43.1 --> 0:50:49.3
+you know you'd have a very interesting point yeah walmart has low prices but it has high revenue
+
+0:50:49.3 --> 0:50:58.6
+because it makes a lot of sales but uh steinway and sons you buy 175 000 piano uh that the price
+
+0:50:58.6 --> 0:51:02.7
+is very high but i don't know if their revenue i would guess their revenue is much lower than
+
+0:51:02.7 --> 0:51:09.8
+walmart's by by quite a bit so fees are one sense used the price and i try to only use fee rate
+
+0:51:09.8 --> 0:51:16.3
+in the piece when i talk about that but i mentioned this explicitly but yeah what i'm talking about
+
+0:51:16.3 --> 0:51:22.5
+in the piece is revenues being too low the amount of money we pay miners is too low and not
+
+0:51:22.5 --> 0:51:28.5
+necessarily in making no mess not necessarily making any comment about the the price although
+
+0:51:28.5 --> 0:51:32.1
+So, of course, price times quantity sold equals revenue.
+
+0:51:33.0 --> 0:51:34.7
+But they are totally different units.
+
+0:51:35.0 --> 0:51:38.9
+So there's one is the Satoshi per byte fee rate,
+
+0:51:39.4 --> 0:51:42.0
+whereas I prefer to price it in dollars
+
+0:51:42.0 --> 0:51:44.0
+because it makes a lot more sense that way.
+
+0:51:44.9 --> 0:51:49.0
+But it's like dollars per transaction is really a better way to think about it.
+
+0:51:49.1 --> 0:51:50.3
+Is that viable in the long term, though?
+
+0:51:50.4 --> 0:51:53.0
+What if we go to a closed-loop Bitcoin economy?
+
+0:51:54.4 --> 0:51:57.0
+I think it still is because you just say that
+
+0:51:57.0 --> 0:52:02.8
+there are people in people in the economics profession there's like ways to deal with that
+
+0:52:02.8 --> 0:52:07.4
+because of all the these problems with how do you compare money supply with different countries that
+
+0:52:07.4 --> 0:52:13.8
+have different currencies forex so there's this idea of purchasing power parity and you can like
+
+0:52:13.8 --> 0:52:19.9
+you can say something like it's possible to construct a statement that goes something like
+
+0:52:19.9 --> 0:52:26.8
+you know the the money supply the euros money supply increased from whatever 10 trillion to
+
+0:52:26.8 --> 0:52:31.9
+20 trillion and then you just say u.s dollar purchasing power parity or you say some other
+
+0:52:31.9 --> 0:52:37.3
+thing so you can convert them all into comparable units so that people can understand what's going
+
+0:52:37.3 --> 0:52:44.7
+on even though of course the euro money supply isn't in u.s dollars it's it's in euros so but
+
+0:52:44.7 --> 0:52:51.1
+it's still possible to compare them all and it's what's important to keep in mind is that
+
+0:52:51.9 --> 0:52:55.6
+when the there's a difference between the block subsidy and the fees they're very different the
+
+0:52:55.6 --> 0:53:01.8
+block subsidy pays you 12.5 or whatever it is right now no matter what the exchange rate is
+
+0:53:01.8 --> 0:53:10.5
+no matter how high it climbs so the exchange rate climbs to um i don't know it doesn't matter
+
+0:53:10.5 --> 0:53:17.9
+anything 100 000 per bitcoin then it's 10 times higher than 10 000 per bitcoin but the block
+
+0:53:17.9 --> 0:53:25.0
+subsidy does not change still 12.5 so you see then the security budget went up by 10 because now
+
+0:53:25.0 --> 0:53:30.5
+mining is way more profitable than it was before you can buy more stuff you have a greater claim
+
+0:53:30.5 --> 0:53:37.1
+you have a greater purchasing power you can get more stuff you can get more houses you can get
+
+0:53:37.1 --> 0:53:41.9
+more shoes you can get more whatever lumber restaurant food you know you can get you get
+
+0:53:41.9 --> 0:53:47.5
+more stuff but with fees it's really not like that when you pay when the miners are in fees
+
+0:53:47.5 --> 0:53:52.9
+it's because someone else paid and so you cannot just say the exchange rate goes up and then
+
+0:53:52.9 --> 0:53:59.5
+And people willingly at the exact same time become, you know, the price of Bitcoin goes up by 10.
+
+0:53:59.8 --> 0:54:09.8
+It doesn't mean that you become 10 times more willing to pay, process a payment in Bitcoin relative to Visa or cash or something else.
+
+0:54:10.0 --> 0:54:17.0
+It doesn't change any of the relative factors of the payment world.
+
+0:54:18.2 --> 0:54:18.7
+so
+
+0:54:20.2 --> 0:54:21.1
+actually I think
+
+0:54:21.1 --> 0:54:23.2
+the fact that it is
+
+0:54:23.2 --> 0:54:25.4
+priced in satoshis per byte
+
+0:54:25.4 --> 0:54:26.7
+is actually misleading
+
+0:54:26.7 --> 0:54:29.0
+it's one of the things that I try to
+
+0:54:29.0 --> 0:54:31.4
+fight against in the post
+
+0:54:32.1 --> 0:54:32.6
+because
+
+0:54:33.3 --> 0:54:35.1
+it has to be in satoshis per byte
+
+0:54:35.1 --> 0:54:36.9
+because of course the software doesn't know
+
+0:54:36.9 --> 0:54:39.2
+the exchange rate without getting it from somewhere
+
+0:54:39.2 --> 0:54:40.4
+some exchange
+
+0:54:41.0 --> 0:54:42.9
+who's to say that exchange has run well
+
+0:54:42.9 --> 0:54:44.2
+or who's to say anything else
+
+0:54:45.0 --> 0:54:46.6
+so the software doesn't know
+
+0:54:47.7 --> 0:54:49.8
+how to price it in dollars per transaction
+
+0:54:49.8 --> 0:54:53.2
+because the transactions can take any number of bytes
+
+0:54:53.2 --> 0:54:55.8
+and it doesn't know what the exchange rate is anyway.
+
+0:54:55.9 --> 0:54:58.0
+It doesn't even know if you're American
+
+0:54:58.0 --> 0:54:59.9
+and you download Bitcoin Core.
+
+0:55:00.1 --> 0:55:01.7
+You could be living in Europe
+
+0:55:01.7 --> 0:55:02.7
+or you could be living in Japan.
+
+0:55:04.1 --> 0:55:06.9
+Obviously, you could build user-friendly software
+
+0:55:06.9 --> 0:55:08.1
+that tries to do these things,
+
+0:55:08.2 --> 0:55:10.8
+but fundamentally, the fees change
+
+0:55:10.8 --> 0:55:13.3
+as a result of people's willingness
+
+0:55:13.3 --> 0:55:15.5
+to use the payment network,
+
+0:55:15.5 --> 0:55:22.1
+the layer one payment network um and so they're driven by that and they if the exchange rate goes
+
+0:55:22.1 --> 0:55:29.2
+up by 10x then people won't suddenly want to pay 10x more for that they'll they'll reprice it so
+
+0:55:29.2 --> 0:55:33.9
+that it's always it's the same dollar amount that they were paying before so if there's a hyper
+
+0:55:33.9 --> 0:55:39.2
+bitcoinization world it's true that there won't literally be any wouldn't literally be any dollars
+
+0:55:39.2 --> 0:55:45.1
+in that hypothetical scenario but there would still be some unit of purchasing power that's
+
+0:55:45.1 --> 0:55:49.3
+comparable you could price it in hamburgers or something instead you just find something that
+
+0:55:49.3 --> 0:55:55.4
+costs about as much as what a bitcoin transaction is now and that would be what it would really be
+
+0:55:55.4 --> 0:56:00.7
+it would be something like do i want to give up one hamburger to use the layer one bitcoin
+
+0:56:02.1 --> 0:56:09.9
+at the current fees you know or at some rate so i think it really is priced in dollars per
+
+0:56:09.9 --> 0:56:15.7
+transaction and i think the security budget really is in in dollars and again that's not to say
+
+0:56:17.3 --> 0:56:22.9
+that it's literally in dollars uh in fact that's it's a way of trying to get around the fact that
+
+0:56:22.9 --> 0:56:28.3
+all these exchange rates exist and they keep changing so just put it in one one unit people
+
+0:56:28.3 --> 0:56:33.6
+understand because those exchange rate fluctuations confuse what's really going on
+
+0:56:35.0 --> 0:56:36.4
+so there's a difference
+
+0:56:36.4 --> 0:56:37.9
+the block subsidy
+
+0:56:37.9 --> 0:56:39.5
+the 12.5 does
+
+0:56:40.2 --> 0:56:42.2
+we do get that hits for full force
+
+0:56:42.2 --> 0:56:43.4
+no matter how high the exchange rate
+
+0:56:43.4 --> 0:56:45.8
+climbs but the fees do not
+
+0:56:45.8 --> 0:56:48.2
+so how does this problem alleviate in the long run
+
+0:56:48.2 --> 0:56:49.5
+do you think
+
+0:56:50.2 --> 0:56:52.1
+well you know I post about
+
+0:56:52.1 --> 0:56:54.2
+how layer twos need to
+
+0:56:54.2 --> 0:56:55.6
+absorb more transactions
+
+0:56:55.6 --> 0:56:57.5
+and then they settled layer one
+
+0:56:58.9 --> 0:57:00.2
+and one of the
+
+0:57:00.2 --> 0:57:02.2
+things that is problematic
+
+0:57:02.2 --> 0:57:02.9
+about the
+
+0:57:04.1 --> 0:57:08.8
+piece is that it does touch on this block size limit question because at the end i say well
+
+0:57:08.8 --> 0:57:16.3
+hypothetically what if you had the huge block chain um then and you charge and it was like a
+
+0:57:16.3 --> 0:57:23.9
+visa chain and it processes as many transactions as visa processes and it charges a similar amount
+
+0:57:24.9 --> 0:57:32.0
+then you would actually have much much more um and this inevitably causes it to intersect with
+
+0:57:32.0 --> 0:57:38.3
+to the block size debate which people already have made up their minds about one way or another
+
+0:57:38.3 --> 0:57:42.1
+and so it's very difficult for me because i have a third i have a very different point of view
+
+0:57:42.1 --> 0:57:48.7
+that's very different from both the mainstream small blocker point of view and large blocker
+
+0:57:48.7 --> 0:57:52.7
+point of view but i bring up that you could have merge mine side chain which is a large block
+
+0:57:53.6 --> 0:58:01.2
+side chain that um where it does not require anyone's full node to do any more work which i
+
+0:58:01.2 --> 0:58:05.9
+think is the major complaint that small blockers have about large blocks that it requires a hard
+
+0:58:05.9 --> 0:58:13.5
+fork and that it increased the cost of running a node so you can avoid both of those this optional
+
+0:58:13.5 --> 0:58:20.9
+sidechain extension block and at the same time it would have to settle the way blind merge mining
+
+0:58:20.9 --> 0:58:29.3
+which is something that i developed the way that works the miners um the main chain bitcoin charge
+
+0:58:29.3 --> 0:58:35.3
+256 miners end up getting all the revenues from all the side chains uh there's like a two-step
+
+0:58:35.3 --> 0:58:43.3
+thing but they end up with all of the money so so that is i but i don't i'm not trying to say
+
+0:58:43.3 --> 0:58:48.3
+that's the only way i mean i i point out i list lightning network and merge mine side chains as
+
+0:58:48.3 --> 0:58:58.3
+two um ways but i do say that lightning will probably be i i'm not sure exactly how lightning
+
+0:58:58.3 --> 0:59:05.9
+will be used uh in the real world i'm certain that it will have a lot of uses but i'm not sure
+
+0:59:05.9 --> 0:59:14.9
+that really the whole scaling bitcoin to many uh to worldwide adoption is is the lightning use case
+
+0:59:14.9 --> 0:59:20.1
+the people who invented the lightning network never claimed that it would be like that they
+
+0:59:20.1 --> 0:59:24.6
+said that it would allow a lot of transactions but they know of course that to onboard people
+
+0:59:24.6 --> 0:59:28.8
+you need a layer one transaction and whenever you need to edit your lightning channel you need
+
+0:59:28.8 --> 0:59:32.8
+another layer one transaction even if you want to do these loop out submarine swaps things
+
+0:59:32.8 --> 0:59:43.5
+those you still need some layer one transaction somewhere else and um even uh like jack mallers
+
+0:59:43.5 --> 0:59:49.8
+who's done probably the most for like the user-friendly lightning experience he kind of
+
+0:59:49.8 --> 0:59:56.1
+transformed it into this thing where people are paying if i understood him correctly and i perhaps
+
+0:59:56.1 --> 1:00:03.5
+i did not but i tried to i think his uh scheme is something like the merchant wants bitcoin
+
+1:00:04.2 --> 1:00:08.2
+and so he's really the payment processor he's like the point of sale terminal
+
+1:00:08.2 --> 1:00:08.9
+people
+
+1:00:08.9 --> 1:00:16.7
+people pay him in fiat through his app with like a debit card and then he pays the merchant with
+
+1:00:16.7 --> 1:00:24.7
+lightning so he's so even in that that case that is uh it's very user-friendly but it isn't like
+
+1:00:24.7 --> 1:00:30.4
+using lightning like uh you know it's way most people envision it for like the full the full
+
+1:00:30.4 --> 1:00:38.6
+circuit of the economic transaction it's still like half fiat that's no critique really i'm
+
+1:00:38.6 --> 1:00:43.9
+just you know i think that was probably it's probably lightning is this you know i also worry
+
+1:00:43.9 --> 1:00:49.7
+like is bitcoin really hard to use for for people already lightning you need you need to be online
+
+1:00:49.7 --> 1:00:55.0
+to receive money you need to interact to receive money whenever you either spend or or receive
+
+1:00:55.0 --> 1:01:01.8
+money you have to sign a new message with your private key so you have to do a lot of work um
+
+1:01:01.8 --> 1:01:06.6
+It's possible that all these things will be fixed,
+
+1:01:08.6 --> 1:01:12.7
+but the sidechain doesn't have a lot of those properties.
+
+1:01:12.8 --> 1:01:15.3
+You can onboard people without layer one,
+
+1:01:16.0 --> 1:01:18.6
+and you do not have to be online to receive money.
+
+1:01:18.8 --> 1:01:21.4
+And so it's obviously a big song and dance
+
+1:01:21.4 --> 1:01:23.8
+whether or not people believe that sidechains are viable.
+
+1:01:24.8 --> 1:01:28.2
+side chains are viable uh I'm kind of kicking that conversation out,
+
+1:01:28.3 --> 1:01:30.2
+which is perhaps a little unfair,
+
+1:01:30.2 --> 1:01:34.0
+But I did want to end it on an optimistic note because I do not believe,
+
+1:01:34.3 --> 1:01:38.1
+contrary to what a lot of people did think that I was saying the end is near
+
+1:01:38.1 --> 1:01:39.2
+and we should all give up.
+
+1:01:39.7 --> 1:01:41.8
+First of all, we have a very long time to figure it out
+
+1:01:41.8 --> 1:01:46.0
+because the block subsidy doesn't have for a long time.
+
+1:01:47.1 --> 1:01:49.4
+Although I think I see I printed it out somewhere.
+
+1:01:50.1 --> 1:01:53.3
+In the beginning, I talk about how big it is right now.
+
+1:01:53.8 --> 1:01:58.8
+Even if you include the block subsidy, the 12.5, and what did I do?
+
+1:01:58.8 --> 1:02:08.9
+I printed it out what was it last year 2.6 billion yeah 2018 so in 2018 2.6 billion per year
+
+1:02:09.7 --> 1:02:16.4
+that's for the entire year that's all the money that we pay to miners that's all the money that
+
+1:02:16.4 --> 1:02:22.7
+miners spend by that long conversation we had before the marginal cost equals marginal revenue
+
+1:02:23.5 --> 1:02:27.8
+it's all the money that we pay to miners and it's all the money that the miners spend fighting
+
+1:02:27.8 --> 1:02:33.8
+amongst themselves to see who will produce the blocks and spend on shout 256 so it's also the
+
+1:02:33.8 --> 1:02:42.2
+amount that any attacker has to spend to buy theoretically 100 of the hash rate or do something
+
+1:02:42.2 --> 1:02:48.0
+very similar to that so that's the only two 2.6 billion per year really isn't it's a lot it's an
+
+1:02:48.0 --> 1:02:52.8
+awful lot of money but it's not that much i mean i don't you know i don't know what calvin air's
+
+1:02:52.8 --> 1:02:58.3
+net worth is but i think it's more than that so if you wanted to spend more i think he has more
+
+1:02:58.3 --> 1:03:02.4
+than i doesn't have three or so billion dollars i don't know i have no idea what i'm talking about
+
+1:03:02.4 --> 1:03:07.0
+people but he's a billionaire i don't know how much i don't know how much money roger veer has
+
+1:03:07.0 --> 1:03:11.9
+i don't know how much money i mean we know that what is it michael bloomberg uh running for
+
+1:03:11.9 --> 1:03:17.2
+president now everyone knows that he has whatever 60 something billion dollars so you know that's
+
+1:03:17.2 --> 1:03:22.8
+for the entire year and that's with the security budget included so i think this is another problem
+
+1:03:22.8 --> 1:03:27.7
+with the piece but you know problem with how effective it is that a lot of people
+
+1:03:28.4 --> 1:03:35.0
+have this mindset that finally i have bitcoin this is this immovable object this anchor of
+
+1:03:35.0 --> 1:03:40.9
+absolute truth in my life and i can build my whole life on this foundation and no one can mess with
+
+1:03:40.9 --> 1:03:45.4
+your stuff and that the bitcoin not affect the user not affected meme that it's one of my favorite
+
+1:03:45.4 --> 1:03:51.1
+memes of all time now we can't even do it anymore because it seems like after segway 2x and stuff
+
+1:03:51.1 --> 1:03:55.3
+people seems like people are constantly being affected by things and constantly needing to
+
+1:03:55.3 --> 1:04:02.0
+do various things um but uh i think this challenge is that this says well it just
+
+1:04:02.0 --> 1:04:10.0
+tangibly costs some amount of dollars to to to mess with bitcoin and potentially shut it off
+
+1:04:10.0 --> 1:04:15.9
+but i wanted to say i liked so when i ended the piece with this whole what if we had visa
+
+1:04:17.8 --> 1:04:23.1
+transaction fees i wanted to kind of end it in a way that said we could amp this number
+
+1:04:23.1 --> 1:04:28.6
+way up if we could do something like that and there are many other things as well that we have
+
+1:04:28.6 --> 1:04:34.9
+um there are a lot of other layer twos i like reuben samson's state chains i'm not sure that
+
+1:04:34.9 --> 1:04:42.1
+they i don't actually quite remember um i think with those see some of these have the property
+
+1:04:42.1 --> 1:04:50.7
+that they do not pay the fees to miners so lm you you can tolerate a higher layer one fee and with
+
+1:04:50.7 --> 1:04:56.0
+state chains if you need a layer one you don't need it as often so you can pay more you can pay
+
+1:04:56.0 --> 1:05:02.9
+a higher layer one fee but um the fees that are paid when you do your lightning fees which are
+
+1:05:02.9 --> 1:05:08.6
+lower those go to the lightning node operators who front working capital so they don't go to
+
+1:05:08.6 --> 1:05:15.5
+miners so that's fine but it's good for them but it's not good for the miners or the security budget
+
+1:05:15.5 --> 1:05:23.0
+on which the foundation depends so yeah there's kind of a lot of stuff in this little piece uh
+
+1:05:23.0 --> 1:05:27.3
+but it was very fun to write and i think yeah i think it was a mistake and then and then you were
+
+1:05:27.3 --> 1:05:33.5
+saying online like you know you were like oh this is like just all those people are complaining at
+
+1:05:33.5 --> 1:05:37.3
+it that's just fud and those people don't know what they're talking about but there are a lot
+
+1:05:37.3 --> 1:05:42.6
+of people do take this point of view that I expressed including people like
+
+1:05:42.6 --> 1:05:46.7
+Rusty Russell in particular who's like a big huge lightning guy huge block
+
+1:05:46.7 --> 1:05:53.1
+stream guy I think he's got quite a resume in fact and the reputation he's
+
+1:05:53.1 --> 1:05:57.7
+super nice guy and then he wrote he wrote that thing about like people should
+
+1:05:57.7 --> 1:06:01.2
+worry about it so it was that in particular where I was like reading your
+
+1:06:01.2 --> 1:06:06.4
+tweet and I was like I have to push back on this a little bit because there are a
+
+1:06:06.4 --> 1:06:13.0
+lot of people who do worry about this um who do think about it and i think it is a case where
+
+1:06:13.7 --> 1:06:19.8
+you know i if i had to guess i would say that probably even though i you know i pointed a lot
+
+1:06:19.8 --> 1:06:26.5
+of this stuff out in writing a lot and people have have taken it however they however they like
+
+1:06:26.5 --> 1:06:30.6
+but i wrote some things i write about you know one of the things i wrote things i wrote about
+
+1:06:30.6 --> 1:06:35.2
+is that how satoshi was the one who put the one megabyte block size limit in place because people
+
+1:06:35.2 --> 1:06:43.3
+write about how satoshi's vision was unlimited block size but in july 2010 he was the one who
+
+1:06:43.3 --> 1:06:50.9
+put the limit and noticing the potential for spam attacks so so well yes then you can read and talk
+
+1:06:50.9 --> 1:06:58.5
+about which justifications he felt comfortable writing on the forum post and and to what extent
+
+1:06:59.3 --> 1:07:08.6
+you believe any of them which is those are very difficult questions to answer but yeah it seems
+
+1:07:08.6 --> 1:07:15.8
+as though his original vision really was for it to be processing lots of payments and he really
+
+1:07:15.8 --> 1:07:21.8
+didn't he really was not concerned about the block size getting very large and then at some point
+
+1:07:21.8 --> 1:07:30.1
+he sort of had a crisis of confidence about that he put this limit in and even though he could have
+
+1:07:30.1 --> 1:07:35.9
+coded it to expire or he could have coded it to he could have put it in permanently and then
+
+1:07:35.9 --> 1:07:46.2
+coded it to expire later like right before leaving he didn't and um that's not to say that either of
+
+1:07:46.2 --> 1:07:52.8
+those you know either the large blocker or small blocker point of view is right or justified by
+
+1:07:52.8 --> 1:07:59.3
+satoshi or that satoshi was right or that satoshi never makes any mistakes or any of that but um
+
+1:07:59.3 --> 1:08:09.3
+it seems as though that's kind of what he thought and so when the one megabyte limit was put in
+
+1:08:09.3 --> 1:08:14.3
+place it was thought that other things it's a point that hal finney makes other people make
+
+1:08:15.8 --> 1:08:22.3
+that and peter todd made this in a funny video he made in 2013 to keep bitcoin free video that's i
+
+1:08:22.3 --> 1:08:26.5
+think it's great it's a really charming little video but it's also a cool piece of like bitcoin
+
+1:08:27.6 --> 1:08:33.6
+history and um so you can look it up on it's like two minutes long and it's like a funny little
+
+1:08:34.8 --> 1:08:40.2
+xylophone and like cartoons and stuff it's great it's and so they're saying like we could have
+
+1:08:41.8 --> 1:08:48.4
+other stuff on top and people would only use this to settle and there would be layers and
+
+1:08:49.2 --> 1:08:55.4
+one of the all that this is this is related to the point that i was trying to make earlier which
+
+1:08:55.4 --> 1:09:02.8
+is that btc could make an error and destroy itself and one error would just be if no suitable
+
+1:09:04.0 --> 1:09:05.2
+payment scheme
+
+1:09:05.2 --> 1:09:06.7
+ever materializes
+
+1:09:08.9 --> 1:09:09.8
+but again
+
+1:09:09.8 --> 1:09:11.5
+probably at that point someone would
+
+1:09:11.5 --> 1:09:13.0
+just hard fork again and
+
+1:09:13.0 --> 1:09:15.4
+run with the block size strategy
+
+1:09:16.2 --> 1:09:17.7
+after at that point
+
+1:09:17.7 --> 1:09:19.5
+and so
+
+1:09:19.5 --> 1:09:21.2
+you know it's still then you'd have
+
+1:09:21.2 --> 1:09:23.4
+the BTC UTXOs they would have
+
+1:09:23.4 --> 1:09:25.6
+to compete with these BCH
+
+1:09:25.6 --> 1:09:27.4
+BSV UTXOs but they'd probably still
+
+1:09:27.4 --> 1:09:29.3
+do very well because I think that
+
+1:09:29.3 --> 1:09:31.1
+the money supply is
+
+1:09:31.1 --> 1:09:39.2
+excuse me the network effects are so important to the viability of money um that you know even if
+
+1:09:39.2 --> 1:09:46.8
+you if you hard forked btc to large block size today would probably still do better than the
+
+1:09:46.8 --> 1:09:55.0
+you know i feel bad saying this i feel bad for the bch bsv people often uh but you know if it
+
+1:09:55.0 --> 1:10:01.8
+if btc hard forked to larger block size it would probably do better than this just has a network
+
+1:10:01.8 --> 1:10:06.9
+effect just just as like if you just you did if you did a slightly different way where you
+
+1:10:06.9 --> 1:10:10.8
+announced it months in advance and there was a lot of discussion and it was like there really
+
+1:10:10.8 --> 1:10:16.2
+is no other way we tried all these other things but of course we you know we have barely scratched
+
+1:10:16.2 --> 1:10:22.6
+the surface of trying yeah a lot of other things obviously one thing that i think is kind of silly
+
+1:10:22.6 --> 1:10:29.8
+is the you know lightning gets ridiculous amounts of praise and and attention i think a lot of it is
+
+1:10:29.8 --> 1:10:35.4
+deserved but i think people are really like just banking on it there people are just thinking
+
+1:10:35.4 --> 1:10:41.2
+they're just thinking lightning equals good and then they have decided not to think much more
+
+1:10:41.2 --> 1:10:46.6
+past that and so as a result why don't we we never hear about like what happened to reuben
+
+1:10:46.6 --> 1:10:51.0
+sompson's state chains idea like we don't hear about it i think it's really good idea too
+
+1:10:52.4 --> 1:10:58.6
+you know it's really weird because you need fixed size utxos that's a really weird quirk but other
+
+1:10:58.6 --> 1:11:04.1
+than that it's better than a federated chain in literally like every possible way it's exactly
+
+1:11:04.1 --> 1:11:10.0
+what that is except except much better and they with state chains are just trading private keys
+
+1:11:10.0 --> 1:11:15.2
+really at the end of the day right the his blind state chains you have they have the servers have
+
+1:11:15.2 --> 1:11:20.2
+no idea what they're signing at all they have no idea if it's even a bitcoin message or anything
+
+1:11:20.2 --> 1:11:29.0
+um they it's very difficult they have to collude with it's very difficult for them to steal
+
+1:11:29.0 --> 1:11:34.5
+your money they they almost never end up with it they just have to they can like reset it to the
+
+1:11:34.5 --> 1:11:44.3
+very first state um so it's it's much more secure much more private um they don't know
+
+1:11:44.3 --> 1:11:52.0
+they don't necessarily know how much money is even in this system it does require uh my
+
+1:11:52.0 --> 1:11:59.6
+understanding is it requires hard hard requirement for schnor and some other things but so you can't
+
+1:11:59.6 --> 1:12:04.4
+currently do it well so but uh yeah i think that's a good idea but why do you think people are
+
+1:12:04.4 --> 1:12:12.2
+apprehensive to try things like uh blind merge side chains uh oh yeah blind yeah blind merge
+
+1:12:12.2 --> 1:12:22.4
+mind sidechains well um there are you know i do keep like an faq and there are yeah uh one
+
+1:12:23.6 --> 1:12:31.0
+i have a peer reviews on drivechain.info i have a peer review section but i replaced it with a new
+
+1:12:31.0 --> 1:12:37.8
+one because i feel like you could boil it down to these two objections the big one is that with
+
+1:12:39.4 --> 1:12:40.8
+merge mine side chains
+
+1:12:40.8 --> 1:12:43.0
+there's this complaint about miners being
+
+1:12:43.0 --> 1:12:44.7
+able to steal the
+
+1:12:44.7 --> 1:12:46.0
+side chain funds
+
+1:12:48.2 --> 1:12:49.0
+which is
+
+1:12:49.0 --> 1:12:51.1
+technically true but very misleading
+
+1:12:51.1 --> 1:12:52.6
+because it's
+
+1:12:52.6 --> 1:12:54.0
+you know it's like
+
+1:12:54.0 --> 1:12:56.3
+one analogy I give is that it's like
+
+1:12:56.3 --> 1:12:58.9
+it's like someone asking does the free market
+
+1:12:58.9 --> 1:13:00.8
+allow entrepreneurs to go bankrupt
+
+1:13:01.8 --> 1:13:02.4
+because
+
+1:13:02.4 --> 1:13:05.0
+it does but that's kind of the whole point
+
+1:13:05.0 --> 1:13:06.5
+you know the whole point is that
+
+1:13:06.5 --> 1:13:16.7
+the threat of bankruptcy is what enforces quality um and so the uh the it's you have to induce
+
+1:13:17.6 --> 1:13:25.4
+in some way of of of needing of keeping the junk software out of the system and
+
+1:13:25.4 --> 1:13:32.8
+that i you know it's kind of frustrating because when i wrote the post in november 2015
+
+1:13:32.8 --> 1:13:38.0
+i knew that people would have this misunderstanding about it and so i wrote a large section about it
+
+1:13:38.0 --> 1:13:44.8
+back then and if i read it now it really holds up very well because it's just it is all the stuff
+
+1:13:44.8 --> 1:13:51.4
+that everyone this line that the miners can steal line that people complain a lot of people think
+
+1:13:51.4 --> 1:13:56.4
+that oh if miners can steal then that means there's there's 100 bitcoin in it and then the
+
+1:13:56.4 --> 1:14:01.6
+very next block the my why wouldn't the miners just take that money and give it to themselves
+
+1:14:02.8 --> 1:14:10.3
+immediately and am i assuming that the miners are altruistic the answer is absolutely not i'm
+
+1:14:10.3 --> 1:14:15.4
+assuming in fact relying on the miners to be as self-interested as possible as possible
+
+1:14:17.0 --> 1:14:20.2
+so in their self-interest they wouldn't steal because it would
+
+1:14:22.0 --> 1:14:25.9
+well first of all it's much more difficult to steal than i think people really appreciate they
+
+1:14:25.9 --> 1:14:32.2
+have to the miners have to work together on a given withdrawal they converge on a withdrawal
+
+1:14:32.2 --> 1:14:40.7
+over three to six months so it they can't just like withdraw the next block they have to announce
+
+1:14:40.7 --> 1:14:46.8
+this thing and then wait a very long time uh with it hanging in the air the whole time like
+
+1:14:46.8 --> 1:14:54.8
+very visibly to everyone that the withdrawal that they are trying to ram through does not match what
+
+1:14:54.8 --> 1:15:02.1
+is reported by a side chain full nodes, the full nodes of a given side chain. So, so that's, you
+
+1:15:02.1 --> 1:15:05.7
+know, that's kind of one of the points. I think a more important point to make, though, is that
+
+1:15:05.7 --> 1:15:08.0
+it's, if we wanted to change
+
+1:15:08.4 --> 1:15:14.8
+drive chain which is my side chains idea that we're talking about is if we wanted to change it
+
+1:15:14.8 --> 1:15:22.0
+so that it would be impossible for miners to steal funds that would be extremely easy that would be
+
+1:15:22.0 --> 1:15:28.7
+like one line of code or something or even zero lines of code because it could be just redrawing
+
+1:15:28.7 --> 1:15:33.6
+the definition of bitcoin to include all the side chains and then your full node would be responsible
+
+1:15:35.1 --> 1:15:40.0
+for every sidechain, all the sidechain code.
+
+1:15:40.4 --> 1:15:42.5
+And it would be more like Ethereum
+
+1:15:42.5 --> 1:15:44.9
+where people could run all this code
+
+1:15:44.9 --> 1:15:46.5
+and you'd be responsible for all of it.
+
+1:15:46.6 --> 1:15:48.3
+And the validation costs would just grow
+
+1:15:48.3 --> 1:15:51.6
+and grow and grow forever.
+
+1:15:51.6 --> 1:15:53.5
+And that's why it's bad.
+
+1:15:53.5 --> 1:15:56.3
+And we need a way for your full node
+
+1:15:56.3 --> 1:16:00.0
+to ignore what other people are doing
+
+1:16:00.0 --> 1:16:00.8
+on other sidechains.
+
+1:16:00.9 --> 1:16:03.3
+So that's really the heart and soul of sidechains
+
+1:16:03.3 --> 1:16:09.4
+is your sovereignty as a user it's really it's really trying to prevent funds from being stolen
+
+1:16:09.4 --> 1:16:17.7
+in in a sense of creeping this other uh code in or stuff like these hard fork campaigns like
+
+1:16:17.7 --> 1:16:22.1
+segway 2x see if you had side chains there wouldn't be any need for segway 2x people just
+
+1:16:22.1 --> 1:16:29.8
+make a side chain that had large blocks they'd go off on their own system in this ideal in this
+
+1:16:29.8 --> 1:16:36.0
+ideal world i'm pitching they just go off and um be opt-in right and then they would they would
+
+1:16:36.0 --> 1:16:41.3
+never need to hard fork the entire network so you'd stay people could stay in their small block
+
+1:16:41.3 --> 1:16:46.5
+world but the people who wanted to go to large block world they would go over there and then
+
+1:16:46.5 --> 1:16:52.3
+you just have two separate worlds that interacted and they share 21 21 million coins but otherwise
+
+1:16:52.3 --> 1:17:03.5
+they don't care as much about what each other do now um you know how is the case see it if with
+
+1:17:03.5 --> 1:17:07.0
+altcoins we already have that situation but with sidechains you need to have it be the case that
+
+1:17:07.0 --> 1:17:14.1
+they share 21 million coins so if some people acquire the sidechain coins they and they want
+
+1:17:14.1 --> 1:17:18.2
+main chain coins they need to be able to get them back if they go brian armstrong gives them
+
+1:17:18.2 --> 1:17:27.0
+20 btc or it would really be something like if brian armstrong gives them 20 you know uh drive
+
+1:17:27.0 --> 1:17:33.1
+two dash btc or something you know a side chain in the second drive chain slot or something it
+
+1:17:33.1 --> 1:17:39.6
+would be slightly different the same way that liquid has lbtc um you get that but they but it
+
+1:17:39.6 --> 1:17:46.5
+would be very much like btc because like lbtc it has to trade at par with main chain bitcoin you
+
+1:17:46.5 --> 1:17:53.8
+have to be able to redeem these 20 bitcoin that you got from brian armstrong because he loves
+
+1:17:53.8 --> 1:18:00.3
+large blocks so much or roger veer they give you you know they give you 40 bitcoin you want to be
+
+1:18:00.3 --> 1:18:10.2
+able to say okay you know thanks but no thanks i want 40 on you know the luke jr tiny tiniest
+
+1:18:10.2 --> 1:18:16.4
+blockchain in the world 350k whatever blockchain so you have to be able to exchange them one
+
+1:18:16.4 --> 1:18:25.4
+at a one-to-one rate and how can you do that uh is the big question of sidechains and one easy way
+
+1:18:25.4 --> 1:18:32.2
+is just to make it so that you actually check you check every sidechain's rules and all their
+
+1:18:32.2 --> 1:18:38.1
+software but that just that just cheats and just staples it just you basically got a hard fork
+
+1:18:39.1 --> 1:18:44.5
+you know that's basically just hard fork into a larger block size just in a sneaky way so you
+
+1:18:44.5 --> 1:18:51.6
+can't have that so what you need is some way of uh what would bitcoin core the main chain full
+
+1:18:51.6 --> 1:18:58.2
+nodes need is some way of figuring out whether or not these withdrawals are real um that doesn't
+
+1:18:58.2 --> 1:19:04.8
+involve caring about anything else that the sidechain might do because you don't care yeah
+
+1:19:04.8 --> 1:19:12.2
+and well yeah the way it works is this spv proof that this is like a much older thing satoshi
+
+1:19:12.2 --> 1:19:18.0
+invented it and then blockstream wrote a paper about it in october 2014 which is that it's easy
+
+1:19:18.0 --> 1:19:23.0
+to only check the work as we were explaining earlier the headers have all the work the headers
+
+1:19:23.0 --> 1:19:30.6
+are just 80 bytes that's four megabytes per year very very easy to check and that was through all
+
+1:19:30.6 --> 1:19:36.6
+the effort was placed yeah so it's very very unlikely that someone would go through all that
+
+1:19:36.6 --> 1:19:42.8
+effort to create blocks that were invalid although it's certainly possible nothing stops it from
+
+1:19:42.8 --> 1:19:50.1
+being possible and it has occasionally happened by accident it happened in july 2015 i think
+
+1:19:50.1 --> 1:19:56.5
+around the 4th of july there was something funny happened where someone actually minor created an
+
+1:19:56.5 --> 1:20:02.0
+invalid block that had the same proof of work that had valid proof of work by accident on
+
+1:20:02.0 --> 1:20:07.8
+mainchain BTC so it does occasionally happen and it could happen and that is
+
+1:20:07.8 --> 1:20:11.2
+why running full nodes is important because you need some negative feedback
+
+1:20:11.2 --> 1:20:20.1
+loop to prevent that from taking everything off the rails so the point is
+
+1:20:20.1 --> 1:20:23.7
+that the yeah the way to check the withdrawals is with some SPV proof and
+
+1:20:23.7 --> 1:20:28.1
+the SPV proof that I use is I just say every I just say every time a mainchain
+
+1:20:28.1 --> 1:20:33.7
+block is found that counts as an SPV proof. So this is a little complicated because what I had
+
+1:20:33.7 --> 1:20:40.6
+to do when I invented DriveChain was acknowledge a lot of the previous work, but also undo parts of
+
+1:20:40.6 --> 1:20:45.6
+it that I didn't like. So if someone is coming at it fresh, they will not be able to really
+
+1:20:45.6 --> 1:20:51.1
+understand what I'm talking about because I would introduce things and then I would say why I don't
+
+1:20:51.1 --> 1:20:56.3
+do them. And that would be confusing for people. But I guess the best way of explaining it, I had
+
+1:20:56.3 --> 1:21:01.5
+this funny little train metaphor but there's like a train going from new york to los angeles
+
+1:21:03.1 --> 1:21:08.2
+and the train everyone's withdrawals in this individual withdrawals in the side chain they're
+
+1:21:08.2 --> 1:21:14.4
+like passengers on this train the train leaves once every three months passengers get on the
+
+1:21:14.4 --> 1:21:20.9
+train and then everyone can watch as it very slowly in full view of everyone this one little
+
+1:21:20.9 --> 1:21:31.8
+32-byte hash withdrawal moves slowly from New York to LA. And there's many other details about
+
+1:21:31.8 --> 1:21:40.0
+it as well. But basically, what I'm suggesting is that the miners would not want to allow,
+
+1:21:40.7 --> 1:21:46.3
+and there's a big difference between just miners not thinking about it and miners thinking about
+
+1:21:46.3 --> 1:21:49.8
+it. Because if they don't think about it, they have pretext to say it was a mistake or
+
+1:21:49.8 --> 1:21:54.4
+that someone snuck something by but if it's very slow and they can only do one at a time
+
+1:21:54.4 --> 1:21:59.4
+then they are endorsing it they're in fact endorsing it it cannot if there's no way it can
+
+1:21:59.4 --> 1:22:07.2
+go three months on this long journey without all the miners consciously saying that they have no
+
+1:22:07.2 --> 1:22:13.8
+problem with this hash so this hash is conjectured and then if it if miners have a problem with it
+
+1:22:13.8 --> 1:22:18.6
+they could stop the train or even send it backwards and after six six months the train just
+
+1:22:19.3 --> 1:22:20.6
+evaporates. So how would they do that?
+
+1:22:21.1 --> 1:22:22.2
+Would they just re-org?
+
+1:22:24.2 --> 1:22:24.6
+No,
+
+1:22:24.8 --> 1:22:26.6
+that would not work at all. If they re-org,
+
+1:22:26.8 --> 1:22:28.7
+then it would be affecting the main chain,
+
+1:22:28.8 --> 1:22:30.5
+which is the whole design
+
+1:22:30.5 --> 1:22:32.5
+criterion is that someone
+
+1:22:32.5 --> 1:22:34.3
+should, in fact, as a soft fork,
+
+1:22:34.6 --> 1:22:36.6
+you should be able to not even upgrade your software
+
+1:22:37.1 --> 1:22:38.6
+to any code
+
+1:22:38.6 --> 1:22:40.0
+that had drive-chained in it at all,
+
+1:22:40.6 --> 1:22:41.0
+and
+
+1:22:42.6 --> 1:22:44.0
+everything should still work for you.
+
+1:22:45.0 --> 1:22:46.6
+So you shouldn't even have to
+
+1:22:46.6 --> 1:22:47.2
+notice this.
+
+1:22:48.7 --> 1:22:55.9
+so reorgs would be people noticing it and that's no good so but there is a inside that i have this
+
+1:22:55.9 --> 1:23:01.4
+little game where each with these withdrawals show up side chains have there's you know it's
+
+1:23:01.4 --> 1:23:06.2
+kind of hard to explain to a wide audience because i don't know what background knowledge they already
+
+1:23:06.2 --> 1:23:11.6
+have but drive chain kind of makes 256 slots it says that you could have 256 side chains if you
+
+1:23:11.6 --> 1:23:18.9
+wanted them and then you turn one on there's has there's some hash commitments to the software
+
+1:23:18.9 --> 1:23:26.3
+so that people can at least know if they someone says if brian armstrong says this is funny because
+
+1:23:26.3 --> 1:23:30.6
+this is happening now this is the live by the fork die by the fork problem if roger veer says
+
+1:23:30.6 --> 1:23:38.9
+this is bch but then armory says this is this other thing is bch how do you know which piece
+
+1:23:38.9 --> 1:23:44.3
+the software really was the sidechain so they kind of have that at the very beginning you get to hash
+
+1:23:44.3 --> 1:23:51.2
+the tarball and the github uh the latest commit and you can those are all optional but highly
+
+1:23:51.2 --> 1:23:58.3
+highly recommended because uh there's no real way to enforce software has bitcoin core has no idea
+
+1:23:58.3 --> 1:24:04.4
+what you you know are doing with your sidechain but highly recommended that you do those things
+
+1:24:04.4 --> 1:24:06.4
+And then people deposit money into it.
+
+1:24:06.5 --> 1:24:08.1
+It all rolls into this output.
+
+1:24:10.0 --> 1:24:13.4
+This Bitcoin, money goes into this box.
+
+1:24:14.3 --> 1:24:16.2
+And then if you want to withdraw,
+
+1:24:18.1 --> 1:24:20.2
+the sidechain will assemble a transaction
+
+1:24:20.2 --> 1:24:21.4
+that pays out all these people.
+
+1:24:21.5 --> 1:24:23.4
+So if you have 17 different people that want to withdraw,
+
+1:24:24.2 --> 1:24:25.9
+the sidechain software that we wrote,
+
+1:24:25.9 --> 1:24:27.5
+it will automatically figure out what to do.
+
+1:24:27.8 --> 1:24:32.0
+It'll say, select this box and pay out these 17 people.
+
+1:24:33.5 --> 1:24:40.7
+here's the transaction that does that and here's the hash of that or a hash 32 bytes that
+
+1:24:40.7 --> 1:24:48.5
+correspond to that those 32 bytes can then be proposed anyone can do this at any time
+
+1:24:48.5 --> 1:24:53.3
+they propose these 32 bytes and they those 32 bytes will stick around for
+
+1:24:53.3 --> 1:25:00.8
+six months and then they expire and go away but when they're proposed miners can there's a little
+
+1:25:00.8 --> 1:25:07.8
+score and there's a score and if the score goes up they can move the score up by one each block
+
+1:25:07.8 --> 1:25:13.5
+or keep it the same if they do nothing or even move it down they can upvote it or downvote it
+
+1:25:13.5 --> 1:25:21.1
+once per block and if the score climbs up to 13,150 which is three months then you can three
+
+1:25:21.1 --> 1:25:28.2
+months with the blocks three months where the main chain btc blocks you can then if that once
+
+1:25:28.2 --> 1:25:37.0
+it's in that state you can include that withdrawal transaction that pays the 17 people okay so there's
+
+1:25:37.0 --> 1:25:43.8
+delayed gratification built into it it's extremely delayed yes and this is yeah this is why adam back
+
+1:25:43.8 --> 1:25:49.7
+often calls it the slow return he is the basically the first person even before me
+
+1:25:49.7 --> 1:25:54.4
+to identify that that was even though i designed it he was like this is what really makes it
+
+1:25:54.4 --> 1:26:03.2
+different sort of what makes it work which i think is is correct um now if you can only within each
+
+1:26:03.2 --> 1:26:09.8
+side chain group there's 256 slots so if you propose two withdrawals from from a given side
+
+1:26:09.8 --> 1:26:15.2
+chain at the same time only one of them can get can move up and score the others automatically
+
+1:26:15.2 --> 1:26:22.4
+move down so it's extremely rate limited not only can it doesn't take three months but you can only
+
+1:26:22.4 --> 1:26:30.6
+do one withdrawal per three months so it's very very slow and so this is to address the this
+
+1:26:30.6 --> 1:26:35.3
+question of well how do i know the miners won't steal the money well it's very difficult for
+
+1:26:35.3 --> 1:26:43.3
+anyone to get any money out let alone the miners um and uh but the other angle is that it's very
+
+1:26:43.3 --> 1:26:47.0
+difficult it's kind of you have a prison metaphor in some slides that i use where there's like these
+
+1:26:47.0 --> 1:26:52.1
+gates you know these transparent gates with chains and you have to go through 13 000 gates
+
+1:26:52.1 --> 1:26:56.1
+to get out of the prison you know because some people have to get out the employees the lawyers
+
+1:26:56.5 --> 1:27:01.3
+they have to let people in and out of the prison but you know they have buzzers and things you know
+
+1:27:01.3 --> 1:27:05.2
+when the door opens there's a buzzer and you walk through the next gate and you can't just
+
+1:27:05.2 --> 1:27:10.1
+waltz out but it's but it nonetheless is possible to leave certain people have to be able to leave
+
+1:27:10.1 --> 1:27:15.4
+the prison eventually unless you're sentenced to life you know the time is up and you have to get
+
+1:27:15.4 --> 1:27:22.3
+out but the prisons are the side chains and they they generate money for they generate money for
+
+1:27:22.3 --> 1:27:29.9
+the miners they have transaction fees and they should amp the exchange rate because a token
+
+1:27:29.9 --> 1:27:37.6
+that can do anything could do anything it's more useful should be worth more yeah it should be
+
+1:27:37.6 --> 1:27:45.2
+worth more so by attacking a popular side chain it should decrease uh actually miners revenues maybe
+
+1:27:45.2 --> 1:27:53.7
+not by enough but perhaps um it's you see this is what actually depends i have a meme on drive
+
+1:27:53.7 --> 1:27:58.9
+chain.info i have memes i think they're some some of them are made by other people some of them are
+
+1:27:58.9 --> 1:28:03.8
+made by me i made one of them one of them i call skimming the vital few i'm looking at them right
+
+1:28:03.8 --> 1:28:08.5
+now and yeah do you see this one there's one with like a little bell curve and it's called
+
+1:28:08.5 --> 1:28:17.0
+skimming the vital few and most sidechain designs will be terrible and so the design criterion of
+
+1:28:17.0 --> 1:28:22.0
+drive chain is that only a few will actually be viable enough it's like most businesses
+
+1:28:22.0 --> 1:28:28.5
+of all the theoretically possible businesses in the world most would fail you know but we
+
+1:28:28.5 --> 1:28:33.6
+in the real world we interact with only the ones that succeeded so certainly it's important for
+
+1:28:33.6 --> 1:28:38.4
+people to understand that they're taking a big risk at first but if the sidechain does become
+
+1:28:38.4 --> 1:28:43.2
+unpopular or if it just has some theoretical justification for existing like for example a
+
+1:28:43.2 --> 1:28:48.6
+zcash side chain that people just use to like launder their toxic sludge coins that they know
+
+1:28:48.6 --> 1:28:55.2
+already that someone someone knows that they own these utxos so they're doomed they can't their
+
+1:28:55.2 --> 1:29:00.9
+privacy is already lost what can they do they can't you know they can try to send them to
+
+1:29:00.9 --> 1:29:06.9
+themselves you know even see like blacklisted coins you send them to a zcash side chain and
+
+1:29:06.9 --> 1:29:11.8
+then now what is people going to do when they come back no one will know what happened where
+
+1:29:11.8 --> 1:29:16.2
+they were going you know what happened to them it's while they were in the zcash sidechain so
+
+1:29:16.2 --> 1:29:22.2
+if a sidechain has some theoretical reason for existing you see there's a problem with zcash
+
+1:29:22.2 --> 1:29:28.3
+there's a problem with a lot of the crypto is that it allows inflation but drive chain does
+
+1:29:28.3 --> 1:29:33.5
+the accounting for the 21 million coins that's one of the few things that is checked across all the
+
+1:29:34.5 --> 1:29:40.2
+uh all the chains in fact it must because there is no way it could they could be valid bitcoin
+
+1:29:40.2 --> 1:29:47.5
+transactions if you could pay 10 bitcoin into some mysterious script and then get 15 back out
+
+1:29:47.5 --> 1:29:55.0
+every other node would reject that so um so there is no possibility of inflation with
+
+1:29:56.0 --> 1:30:01.3
+in the broader system someone could easily make a mistake on a side chain where they accidentally
+
+1:30:01.3 --> 1:30:05.1
+created inflation. That would lead immediately to the death of that sidechain because everyone
+
+1:30:05.1 --> 1:30:07.8
+would run. There'd basically be a bank run and
+
+1:30:07.8 --> 1:30:09.2
+And people would withdraw their money.
+
+1:30:09.3 --> 1:30:11.2
+But you see, then what would happen?
+
+1:30:11.5 --> 1:30:17.4
+The developers or whoever and the promoters, they would be blamed for that,
+
+1:30:17.4 --> 1:30:20.5
+which is very healthy because then someone would make a new sidechain
+
+1:30:20.5 --> 1:30:24.6
+or all the existing sidechains that did a better job would get more credit
+
+1:30:25.1 --> 1:30:26.4
+for doing it the right way.
+
+1:30:27.0 --> 1:30:29.4
+So it's a very healthy, anti-fragile thing.
+
+1:30:29.5 --> 1:30:29.6
+Yeah.
+
+1:30:30.2 --> 1:30:32.3
+Well, so that's the idea.
+
+1:30:32.5 --> 1:30:35.8
+And many of these, you know, I don't think, I think it's, you know,
+
+1:30:35.8 --> 1:30:43.8
+the ethereum concept that whatever how bad wherever bad your code is will will support it 100 that
+
+1:30:43.8 --> 1:30:49.6
+has that definitely has pros that is you know that has advantages but of course then you have
+
+1:30:49.6 --> 1:30:54.5
+something like the dow and then they did have to hard fork the whole thing or reorg the whole state
+
+1:30:54.5 --> 1:31:02.6
+transition so it has its pretty big disadvantages as well state transition um yeah right here stage
+
+1:31:02.6 --> 1:31:04.9
+That's right. Yeah, yeah, yeah. Some euphemism.
+
+1:31:05.4 --> 1:31:09.3
+So with DriveChain, what you want is the miners can steal
+
+1:31:09.3 --> 1:31:13.2
+because what that means is that it's not your problem.
+
+1:31:13.9 --> 1:31:15.8
+It's like, you know, sorry for your loss.
+
+1:31:16.0 --> 1:31:18.8
+That's what Bitcoin kind of means to me, really,
+
+1:31:18.8 --> 1:31:21.7
+is that some other people tried some weird thing.
+
+1:31:21.9 --> 1:31:23.0
+It didn't work out.
+
+1:31:23.2 --> 1:31:24.0
+Died off.
+
+1:31:24.2 --> 1:31:25.0
+They lost their money.
+
+1:31:25.3 --> 1:31:31.2
+But miners can't steal any money that's not deposited into a DriveChain.
+
+1:31:31.2 --> 1:31:37.4
+it's completely unchanged for every so the way it is now it's if you're just if you just like
+
+1:31:37.4 --> 1:31:44.5
+using layer one you have really no basis for complaining about what other people do if other
+
+1:31:44.5 --> 1:31:49.7
+people are allowed this i asked this question to a lot of smart people including peter weill and
+
+1:31:49.7 --> 1:31:57.6
+andrew polstra and i because we're we talk about these types of things from time to time and i
+
+1:31:57.6 --> 1:32:01.8
+remember i asked him in amsterdam i was like well you know you think that people should be allowed
+
+1:32:01.8 --> 1:32:09.3
+to sell their btc for u.s dollar right you know yes and you think that people should be allowed
+
+1:32:10.0 --> 1:32:16.8
+to sell their btc for you know litecoin or ethereum or some other dumb project
+
+1:32:16.8 --> 1:32:21.9
+and of course the answer is yes because it's your money it's your sovereign money if you want to
+
+1:32:22.4 --> 1:32:29.8
+sell it and buy something else with it you know that must be allowed but all i'm saying with
+
+1:32:29.8 --> 1:32:36.9
+drive change you should be allowed to spend it to a weird script and uh so but apparently that is
+
+1:32:36.9 --> 1:32:42.2
+that is people just that is the main sticking point for people they they really think because
+
+1:32:42.2 --> 1:32:49.2
+miners can steal it's just three words and so there's actually a pact with nuance it's easy
+
+1:32:49.2 --> 1:32:51.1
+you could easily change it so that
+
+1:32:51.1 --> 1:32:53.3
+miners couldn't steal, but that would be
+
+1:32:53.3 --> 1:32:55.3
+a mistake. It would be a much, it would be a more
+
+1:32:55.3 --> 1:32:57.5
+horrific mistake. Sacrificing latency
+
+1:32:57.5 --> 1:32:59.2
+and the ability to download a full node.
+
+1:33:00.3 --> 1:33:01.2
+You would, yeah,
+
+1:33:01.2 --> 1:33:03.6
+it would turn every, everyone's
+
+1:33:03.6 --> 1:33:05.1
+weird pet project
+
+1:33:06.3 --> 1:33:07.4
+into a mandatory
+
+1:33:07.4 --> 1:33:08.4
+hard fork of Bitcoin.
+
+1:33:10.1 --> 1:33:11.0
+That's a nightmare.
+
+1:33:11.4 --> 1:33:13.5
+And especially if you don't like large
+
+1:33:13.5 --> 1:33:15.5
+blocks, we're way past
+
+1:33:15.5 --> 1:33:17.6
+that. Now you not only have to download everyone's block
+
+1:33:17.6 --> 1:33:22.0
+data, but you have to perform whatever weird computations they think you should perform.
+
+1:33:24.1 --> 1:33:29.1
+And the other angle is that it's not actually very easy for anyone to get money out of the
+
+1:33:29.1 --> 1:33:31.8
+system because you can only do it four times a year.
+
+1:33:32.1 --> 1:33:35.0
+It takes forever, at most.
+
+1:33:35.3 --> 1:33:40.2
+If they fight and they start moving this train forward and back, it could take six months
+
+1:33:40.2 --> 1:33:43.6
+or never because it expires after six months.
+
+1:33:43.6 --> 1:33:48.0
+So you could have multiple attempts to get a train from New York to L.A. that all fail.
+
+1:33:49.2 --> 1:33:52.4
+And at which point, no one's money is everyone's money everyone's money is still safe.
+
+1:33:52.4 --> 1:33:54.8
+It's all protected by the respective full nodes.
+
+1:33:55.6 --> 1:33:59.8
+So if there's dissent, it just maintains the status quo, which I think is great.
+
+1:34:00.4 --> 1:34:04.6
+Usually this leads people to believe that, isn't that such a dumb idea?
+
+1:34:05.2 --> 1:34:07.2
+Money will never come back from the sidechain.
+
+1:34:07.5 --> 1:34:09.3
+Who would ever deposit the sidechain?
+
+1:34:09.6 --> 1:34:11.1
+And how would I ever get my money back?
+
+1:34:11.2 --> 1:34:12.2
+So why would I do any of this?
+
+1:34:12.3 --> 1:34:13.1
+This is a dumb idea.
+
+1:34:13.1 --> 1:34:19.2
+but that's very easy to fix um in fact we already did it it was the origin of uh andrea spreckens
+
+1:34:19.2 --> 1:34:25.7
+project side shift that ai which now is like a shape shift competitor but he just you know it
+
+1:34:25.7 --> 1:34:29.9
+was originally i was sort of explaining this little idea to him and he kind of coded it up in
+
+1:34:29.9 --> 1:34:37.1
+like a weekend or something but then the idea is that you'd have someone like you don't need a
+
+1:34:37.1 --> 1:34:40.8
+shape shift or whatever but for user friendliness reasons people would probably do something like
+
+1:34:40.8 --> 1:34:46.3
+that you could do um you could do it completely with crypto and with atomic swaps and things but
+
+1:34:46.3 --> 1:34:51.6
+you'd have on the side chain people would they would basically sell they go to something like
+
+1:34:51.6 --> 1:34:56.7
+shapeshift and instead of selling at a complete one-to-one ratio they'd sell for like 99 cents
+
+1:34:56.7 --> 1:35:02.5
+on the dollar or something they'd say i don't want to wait three months i have brian armstrong gave
+
+1:35:02.5 --> 1:35:13.4
+me 20 btc all right 20 large block btc but i want a original main chain btc i don't want i don't
+
+1:35:13.4 --> 1:35:18.0
+believe in drive chain and i don't believe in large blocks and i don't believe in whatever blah blah
+
+1:35:18.0 --> 1:35:23.9
+blah so you'd say okay so i tell you okay well look here's what you can do you can put your
+
+1:35:23.9 --> 1:35:30.3
+money on this train and hope for the best it might get there in three months and the or you can go
+
+1:35:31.2 --> 1:35:32.4
+to, you know,
+
+1:35:32.5 --> 1:35:34.2
+sideship.ai or whatever
+
+1:35:34.2 --> 1:35:36.2
+or shapeshift.io or whatever
+
+1:35:36.2 --> 1:35:38.7
+and someone will buy them for you
+
+1:35:38.7 --> 1:35:40.5
+you know, basically
+
+1:35:40.5 --> 1:35:42.6
+immediately. They'd be earning
+
+1:35:42.6 --> 1:35:44.4
+time value of money because
+
+1:35:45.2 --> 1:35:46.5
+this would be very
+
+1:35:46.5 --> 1:35:48.5
+competitive. They're taking that risk. You see, anyone can
+
+1:35:48.5 --> 1:35:50.5
+do this. Exactly. Anyone
+
+1:35:50.5 --> 1:35:52.4
+with mainchain BTC could do this.
+
+1:35:52.7 --> 1:35:54.2
+They assemble
+
+1:35:54.2 --> 1:35:56.4
+everyone's transactions in a big pile
+
+1:35:57.5 --> 1:35:58.4
+and they may
+
+1:35:58.4 --> 1:36:00.0
+own many UTXOs
+
+1:36:00.8 --> 1:36:09.0
+um they may own like 20 000 utxos of various shapes and sizes on the side chain but when
+
+1:36:09.0 --> 1:36:15.7
+they withdraw they're just going to withdraw the sum presumably to themselves so when it comes back
+
+1:36:15.7 --> 1:36:20.4
+on the main chain it's actually already shrunk everyone all the entire activity of the three
+
+1:36:20.4 --> 1:36:26.7
+months from all these people into just one transaction which is kind of crazy they say
+
+1:36:26.7 --> 1:36:32.6
+this andreas brecken or whoever it is they have all these things they paid 99 cents on the dollar
+
+1:36:32.6 --> 1:36:40.8
+then they watch they care very much that this train thing works as advertised but most people
+
+1:36:40.8 --> 1:36:46.6
+would not really need to care no well and i think this actually really highlights the thread that i
+
+1:36:46.6 --> 1:36:51.2
+wrote that we that brought us here is like we want these utxos that have more utility
+
+1:36:52.3 --> 1:36:54.4
+because then it will drive fees up on the main chain.
+
+1:36:54.6 --> 1:36:57.4
+It seems like, at least the way you're explaining it,
+
+1:36:57.4 --> 1:36:58.7
+these sidechains would do that.
+
+1:36:59.7 --> 1:37:01.6
+Yes, the sidechains all pay.
+
+1:37:02.1 --> 1:37:03.0
+I mean, it's possible.
+
+1:37:03.2 --> 1:37:04.7
+It's theoretically possible to have...
+
+1:37:05.5 --> 1:37:07.4
+This is like the goal of sidechains
+
+1:37:07.4 --> 1:37:10.4
+is to let people try all of their crazy ideas
+
+1:37:10.4 --> 1:37:12.8
+because it's like a Friedrich Hayek thing.
+
+1:37:13.3 --> 1:37:14.8
+Try whatever idea you want.
+
+1:37:14.9 --> 1:37:15.9
+Something will work, right?
+
+1:37:16.0 --> 1:37:18.0
+People were skeptical of Bitcoin when it first came out,
+
+1:37:18.1 --> 1:37:18.5
+blah, blah, blah.
+
+1:37:18.5 --> 1:37:26.7
+but it would be terrible if you weren't allowed to try this or that who knows you know society is
+
+1:37:26.7 --> 1:37:33.8
+built on crazy people trying crazy things so you could there's a lot of flexibility you could make
+
+1:37:33.8 --> 1:37:37.9
+a side chain that has proof of stake you could make a section that has a different proof of work
+
+1:37:37.9 --> 1:37:45.7
+all of it would be very weird um and possibly a waste of time because the main chain miners 51
+
+1:37:45.7 --> 1:37:51.2
+percent of main chain miners can always in all circumstances filter out any
+
+1:37:51.2 --> 1:37:55.6
+message that they don't like they just have to not mine on any block that has
+
+1:37:55.6 --> 1:38:01.5
+that message and that's all they need to do so they that's already given so I
+
+1:38:01.5 --> 1:38:06.3
+don't know why you would involve more people it's like more people because
+
+1:38:06.3 --> 1:38:10.3
+ultimately when you try to move back to the main chain you have to get through
+
+1:38:10.3 --> 1:38:15.2
+this first group so I find that so you know the many designs are possible I
+
+1:38:15.2 --> 1:38:20.4
+I tweaked there was originally of course merge mining which was invented by
+
+1:38:20.4 --> 1:38:26.8
+Satoshi for name coin and I tweaked it a little bit to take advantage of the
+
+1:38:26.8 --> 1:38:33.7
+fact that in my in side chains and we're in drive chain that in sidechains, or in DriveChain at any rate in order to
+
+1:38:33.7 --> 1:38:39.7
+run a full node of any side chain you must run a full node of all the parent
+
+1:38:39.7 --> 1:38:44.1
+any parent chains so if you have BTC is the ultimate parent and then if you have
+
+1:38:44.1 --> 1:38:49.7
+a side chain of that you need to run its full node and the bitcoin full node and then you could
+
+1:38:49.7 --> 1:38:56.0
+have a side chain of a side chain in which case you would need to run three full nodes to really
+
+1:38:56.0 --> 1:39:02.5
+understand what's going on so it goes in one direction it's you can ignore everything but
+
+1:39:02.5 --> 1:39:07.8
+in another direction everything is mandatory so in the downstream and that's exactly how lightning
+
+1:39:07.8 --> 1:39:11.9
+works as well you know you need to run your lightning node but lightning node doesn't work
+
+1:39:11.9 --> 1:39:16.8
+unless you have the bitcoin full node so did satoshi bring up merge mining because namecoin
+
+1:39:16.8 --> 1:39:24.6
+was shot 256 too and he just didn't want them stealing hash power he yes um that was in the
+
+1:39:24.6 --> 1:39:29.7
+original bitcoin talk thread as i remember it that was a major consideration that people complained
+
+1:39:29.7 --> 1:39:35.5
+about the hash power being split he said actually we don't need to split the hash power we can pile
+
+1:39:35.5 --> 1:39:42.1
+it all uh they can all share hash power it's funny in that thread he also said that piling
+
+1:39:42.9 --> 1:39:47.8
+everything into one chain won't scale which is one of his big see you can line up all these
+
+1:39:47.8 --> 1:39:54.8
+different quotes about was satoshi a large block or a small block which is very fun pastime but
+
+1:39:54.8 --> 1:40:01.0
+yeah satoshi actually invented the phrase side chain with a space in that thread also so there's
+
+1:40:01.0 --> 1:40:06.6
+a lot of weird trivia going on in that that namecoin thread which is very interesting because
+
+1:40:06.6 --> 1:40:13.9
+it shows just how open and and people are very excited about uh namecoin and i i i'm also excited
+
+1:40:13.9 --> 1:40:20.0
+by it i think it has potential for especially bitcoin has a kind of affinity with the dark net
+
+1:40:21.6 --> 1:40:27.8
+and and it's annoying to type these onion addresses and i think somehow it could it could
+
+1:40:27.8 --> 1:40:33.6
+work you know the way dns works um it costs a lot of money to buy domains you have to renew them
+
+1:40:34.5 --> 1:40:38.5
+yes it was it's that's a really good read for anyone who wants to read about it because you
+
+1:40:38.5 --> 1:40:44.9
+can read about people's attempts to redesign a second chain that's not bitcoin and they invent
+
+1:40:44.9 --> 1:40:50.5
+all this cool stuff including merge mining collectively in the thread and then they debate
+
+1:40:50.5 --> 1:40:55.4
+it and it's a very interesting debate if you're interested in that if you're interested in stuff
+
+1:40:55.4 --> 1:41:00.1
+Stuff like proof of work versus proof of stake, I think this is much better than that.
+
+1:41:00.3 --> 1:41:04.4
+You know, it's much higher quality of discussion, you know, because a lot of that stuff ended
+
+1:41:04.4 --> 1:41:09.2
+up being very quickly turned into a real project, Namecoin.
+
+1:41:10.2 --> 1:41:11.7
+It was successfully merged mine.
+
+1:41:12.0 --> 1:41:13.2
+I mean, it still is.
+
+1:41:13.9 --> 1:41:19.0
+And it occasionally has the hilarious property that, in fact, it's happening again.
+
+1:41:19.3 --> 1:41:20.4
+I had a tweet about this.
+
+1:41:20.4 --> 1:41:26.8
+one of my favorite tweets ever where as from jeremy rand who's the one of the basically the
+
+1:41:26.8 --> 1:41:35.1
+chief namecoin guy he's an awesome guy he's a super nice guy he's very smart and um he found
+
+1:41:35.1 --> 1:41:44.2
+out that he watches namecoin very carefully and after the split the bch btc august 2017 split
+
+1:41:44.2 --> 1:41:51.4
+But because of the way NameCoins merged mining works, pools were configured to do it.
+
+1:41:51.6 --> 1:41:52.5
+This is fascinating.
+
+1:41:53.0 --> 1:42:03.7
+And the pools were also configured to switch between BTC and BCH based on the fact that the profitability changed.
+
+1:42:04.0 --> 1:42:10.5
+Because the difficulty resets, as we have talked to death a lot about already, difficulty resets to erase all the profits.
+
+1:42:10.5 --> 1:42:24.9
+So even though BTC had a much higher price, BCH came out with a low difficulty and a low price, but then its price currently quickly went up, and then so it became relatively more profitable, and so it was switching back and forth.
+
+1:42:24.9 --> 1:42:35.1
+the pools kept merge mining um and because it didn't matter if they were mining on btc or bch
+
+1:42:35.1 --> 1:42:43.6
+it ended up being the case that the hash rate on namecoin was higher than both btc and bch
+
+1:42:43.6 --> 1:42:49.5
+which had the hilarious property because you had all those people who were saying that that that
+
+1:42:49.5 --> 1:42:57.2
+was also around the time when the meme of the most hash rate determines which Bitcoin is the
+
+1:42:57.2 --> 1:43:06.4
+real Bitcoin or whatever, that meme. And the most hash rate in a kind of who cares how it was
+
+1:43:06.4 --> 1:43:11.4
+calculated way, like the hash rate of what? Of what? The Bitcoin headers? How do you know that
+
+1:43:11.4 --> 1:43:16.3
+it's a Bitcoin header? So this view was always wrong. It didn't make any sense. But it became
+
+1:43:16.3 --> 1:43:20.8
+temporarily absurd completely because it would have claimed that name coin was actually because
+
+1:43:20.8 --> 1:43:24.9
+it's being merge mind on both something that literally no one believes it would have the
+
+1:43:24.9 --> 1:43:30.7
+highest hash rate um and it hacked this has been happening again actually because of or i think
+
+1:43:30.7 --> 1:43:37.0
+this just happened uh jeremy just pinned pinged me on on reddit to tell me that it's happening
+
+1:43:37.0 --> 1:43:43.5
+again because this happens when because so it's very funny because even though name coin the the
+
+1:43:43.5 --> 1:43:47.6
+block rewards were only ever worth like five dollars or something some microscopic amount of
+
+1:43:47.6 --> 1:43:53.2
+money uh and this is there was a time when bitcoin's block rewards were worth like five
+
+1:43:53.2 --> 1:44:01.1
+thousand dollars total because it was like 25 bitcoin it was like 25.1 bitcoin times some small
+
+1:44:01.1 --> 1:44:07.8
+number and it was like five thousand dollars per block whereas today of course it's like 135
+
+1:44:07.8 --> 1:44:09.4
+$45,000 per block or something.
+
+1:44:10.6 --> 1:44:13.6
+But there was a time when it was like $5,000 for BTC
+
+1:44:14.3 --> 1:44:17.5
+and then plus $5 for a name coin.
+
+1:44:18.2 --> 1:44:21.1
+There was this tiniest amount of money possible.
+
+1:44:22.0 --> 1:44:29.2
+And and uh yet it um yet it was still like 56% of the network
+
+1:44:30.9 --> 1:44:32.5
+participated in this merge mining.
+
+1:44:33.4 --> 1:44:34.9
+But anyway, that was a bit of a tangent.
+
+1:44:35.1 --> 1:44:36.4
+All I was saying is I tweaked it a little bit
+
+1:44:36.4 --> 1:44:43.9
+to try and take advantage of the fad this setup and what i took advantage of and enables the
+
+1:44:43.9 --> 1:44:49.0
+miners to be paid see because when you get blind merge mining you get paid in name coin you get
+
+1:44:49.0 --> 1:44:53.8
+five dollars worth of name coin that you have to sell but with blind merge mining you get paid on
+
+1:44:53.8 --> 1:44:58.6
+layer one actually so you don't have to worry about you have to worry even less about what the
+
+1:44:59.1 --> 1:45:02.9
+sidechain is doing and in fact believe it or not it's possible to blind merge mine
+
+1:45:02.9 --> 1:45:07.9
+And with regular merge mining, you had to run a Namecoin node so that you would know
+
+1:45:07.9 --> 1:45:09.8
+how to assemble the blocks and
+
+1:45:09.8 --> 1:45:13.1
+and collect the transaction fees and make sure that the blocks were valid.
+
+1:45:13.4 --> 1:45:15.6
+With blind merge mining, hence the name,
+
+1:45:16.0 --> 1:45:19.4
+you do not actually need to look at sidechain blocks at all.
+
+1:45:19.6 --> 1:45:23.8
+You can sell that risk to someone else who is running a sidechain full node,
+
+1:45:24.0 --> 1:45:25.6
+which is all the people who are using it already.
+
+1:45:26.1 --> 1:45:28.5
+So the blind merge mining is kind of clever because
+
+1:45:29.8 --> 1:45:33.0
+everyone who's using the sidechain is already running a full node for free
+
+1:45:33.7 --> 1:45:34.8
+just to use it.
+
+1:45:35.7 --> 1:45:38.2
+So I exploit that fact and I say,
+
+1:45:39.2 --> 1:45:43.6
+okay everyone running a sidechain node who wants to participate in this weird scheme
+
+1:45:45.0 --> 1:45:51.4
+if you have mainchain btc so you have to run you have to be a sidechain user and you have to have
+
+1:45:51.4 --> 1:45:56.8
+mainchain btc but remember everyone who's using my scheme unlike namecoin everyone who uses a
+
+1:45:56.8 --> 1:46:01.6
+sidechain is also a user of the mainchain so everyone has to have mainchain btc to even
+
+1:46:01.6 --> 1:46:06.5
+deposit it to the sidechain in the first place so yes it's possible they deposit 100 percent of
+
+1:46:06.5 --> 1:46:11.2
+their btc to the side chain but many people will have most of their btc on the main chain
+
+1:46:11.2 --> 1:46:15.8
+and just some in the side chain the same way you have some in your checking account and some in
+
+1:46:15.8 --> 1:46:22.0
+your lightning you don't put all of the btc and when you say like on the side chain is that like
+
+1:46:22.0 --> 1:46:29.6
+locked up in some correct i mean that is in the box just like you deposited to this special script
+
+1:46:29.6 --> 1:46:36.8
+so of course it's basically still in the main chain sort of but it's in this
+
+1:46:36.8 --> 1:46:39.5
+state where it can only be removed very slowly
+
+1:46:42.2 --> 1:46:46.5
+and so it's basically frozen in place and then at that once it's frozen in
+
+1:46:46.5 --> 1:46:51.8
+place the sidechain credits you over there and the sidechain starts with
+
+1:46:51.8 --> 1:46:56.4
+zero btc and it ends with zero btc so it doesn't have
+
+1:46:56.4 --> 1:47:03.4
+its own block reward which is a little scary but ultimately bitcoin will have that fate so
+
+1:47:03.4 --> 1:47:08.8
+we should try to learn about it sooner rather than later and so anyway with blind merge mining
+
+1:47:08.8 --> 1:47:14.6
+what you do is you have someone alice has sidechain node and they have some main chain btc
+
+1:47:14.6 --> 1:47:20.8
+they assemble a sidechain block that pays themselves the seven bitcoin and fees and then
+
+1:47:20.8 --> 1:47:29.1
+they pay 6.99 over on the main chain separately they say to the miner they say I'll pay you 6.99
+
+1:47:29.1 --> 1:47:36.4
+if you include this exact hash giving me this block this sidechain block over here and the
+
+1:47:36.4 --> 1:47:43.1
+miners just say okay because they get 6.99 for one transaction but of course to stop various
+
+1:47:43.1 --> 1:47:48.8
+gaming there's all these rules so they can only take it there's 20 remember there's 256 sidechain
+
+1:47:48.8 --> 1:47:58.0
+slots in drive chain so they um they can only take one of those per block per slot so of course
+
+1:47:58.0 --> 1:48:05.7
+they can only find one side chain block per main chain block hopefully that's not too confusing
+
+1:48:05.7 --> 1:48:10.1
+but you see the point is you can't have someone bid 6.99 and someone else bid 6.8 and then have
+
+1:48:10.1 --> 1:48:15.5
+the miners to take both of them include both the side change or drive change setup would have to
+
+1:48:15.5 --> 1:48:21.2
+compete to get their transactions in a block yeah everyone who's running exactly all the people who
+
+1:48:21.2 --> 1:48:27.6
+want to do this on the side chain if they want you know they'll start bidding it up so they start
+
+1:48:27.6 --> 1:48:33.9
+collecting the transactions into blocks if there are many and they pay themselves now they're paying
+
+1:48:33.9 --> 1:48:39.4
+themselves half a bitcoin 0.6 bitcoin 0.7 bitcoin 0.8 and then they keep increasing their bid as
+
+1:48:39.4 --> 1:48:43.8
+well because they know the miner is only going to take one and they'll only take the highest one and
+
+1:48:43.8 --> 1:48:52.7
+the other ones become discarded they're like yeah they could try again next block um yeah so if this
+
+1:48:52.7 --> 1:48:56.9
+this is actually a good thing i think this is another thing that's misunderstood if the
+
+1:48:57.8 --> 1:49:04.1
+sidechain node is very difficult to run it actually lets people compensates people for
+
+1:49:04.1 --> 1:49:10.8
+running it actually because they they can make the delta a little bigger um so if the if the
+
+1:49:12.0 --> 1:49:18.9
+it's no cost to the main chain miners but it's a shift of who pays so it's quite a neat idea
+
+1:49:18.9 --> 1:49:25.6
+because it let's say that the sidechain blocks always pay seven bitcoin and fees even though
+
+1:49:25.6 --> 1:49:29.8
+that doesn't make any sense but we'll just say hypothetically they do and we'll say that the
+
+1:49:29.8 --> 1:49:36.5
+sidechain node is so difficult to run it's like this espn 4k broadcast sports thing and it costs
+
+1:49:36.5 --> 1:49:41.6
+it takes it costs millions and billions of dollars to run a year so it costs basically one
+
+1:49:42.9 --> 1:49:48.6
+bitcoin or half a bitcoin every 10 minutes to run it has a lot of operating costs
+
+1:49:50.1 --> 1:49:54.6
+so instead of paying instead of bidding up when you when you're earning seven instead of bidding
+
+1:49:54.6 --> 1:50:02.2
+up to 6.99 you can just bid up to 6.49 okay and then you can just say i'm breaking even
+
+1:50:02.7 --> 1:50:06.8
+and then the miner can say they can say well hey wait a minute i'm getting less than i got before
+
+1:50:06.8 --> 1:50:12.9
+but there really aren't because what they could do is run the node themselves and then they'd have
+
+1:50:12.9 --> 1:50:19.6
+to pay they have to pay the 0.5 and so they would earn seven but they'd have to pay 0.5 and they'd
+
+1:50:19.6 --> 1:50:24.6
+be back where they were starting they can of course also run the node in spv mode sidechain
+
+1:50:24.6 --> 1:50:32.1
+node and spv node and be truly blind and depraved not caring at all about what goes in these
+
+1:50:32.1 --> 1:50:38.6
+blocks if they're valid or not um they are at that point they're likely to find invalid sidechain
+
+1:50:38.6 --> 1:50:44.3
+blocks which means that they will not get paid the sidechain fees so then they'd be so there's
+
+1:50:44.3 --> 1:50:49.6
+actually kind of a lot of cool little equilibrium like feedback stuff that's kind of neat how do we
+
+1:50:50.3 --> 1:50:57.0
+so how do we get this stuff live like um why is nobody well you know i've been focused on just
+
+1:50:57.0 --> 1:51:07.0
+making it all and basically cryptx does all the work he's a developer friend who has contributed
+
+1:51:07.0 --> 1:51:12.6
+to several bitcoin core releases he really does all the c plus plus and so i've just been focusing
+
+1:51:12.6 --> 1:51:17.8
+on making it better and i get invited to talk about it from time to time if i'd like to talk
+
+1:51:17.8 --> 1:51:23.1
+about it with other people but i think the important thing we have a couple test nets so
+
+1:51:23.1 --> 1:51:29.9
+if you go to drivechain.info you can find the github and you can find those releases and there's
+
+1:51:29.9 --> 1:51:37.4
+like a little guide on how to create turn it on and create a sidechain send money to it and get
+
+1:51:37.4 --> 1:51:42.3
+it back and then in test mode i've changed it it's not three months that would be impossible to test
+
+1:51:42.3 --> 1:51:48.5
+change it's like uh we make it like 140 blocks and then the difficulty is faster so it's like
+
+1:51:48.5 --> 1:51:54.8
+only like a few hours otherwise it would be completely impossible to ever test but yeah
+
+1:51:54.8 --> 1:52:00.6
+still um we've been i think we've basically finished uh i hate to say that because it's
+
+1:52:00.6 --> 1:52:05.3
+cursed right around the corner but we've been we've been yeah exactly we've been debugging
+
+1:52:05.3 --> 1:52:11.2
+but i'm instead going to say that instead of being right around the corner i sort of is kind of done
+
+1:52:11.2 --> 1:52:16.6
+we have to put out this release because our version is not obviously we only put out the
+
+1:52:16.6 --> 1:52:25.2
+releases after we've buried all the buried all the bodies our way and no one can see all the
+
+1:52:25.2 --> 1:52:30.6
+mistakes um but yeah we have to put our new release and it looks pretty good and of course
+
+1:52:30.6 --> 1:52:37.4
+the you know the thing is um consensus is very important in the btc community so one thing that
+
+1:52:37.4 --> 1:52:42.9
+many people have complimented me on is that they're like well you know uh especially adam
+
+1:52:42.9 --> 1:52:47.0
+back brings this up from time to time he's like well you know paul never tried to like ram this
+
+1:52:47.0 --> 1:52:53.8
+through uh like segway 2x style or whatever he's just like slowly working on it so is it is a soft
+
+1:52:53.8 --> 1:52:58.7
+work necessary to make this happen yeah it is there is a soft work that is required to enforce
+
+1:52:58.7 --> 1:53:03.3
+the rules about the the three-month withdrawal and to enforce the rules the the fill or kill
+
+1:53:03.3 --> 1:53:08.8
+rules for the blind bridge mining i have a bip and you know it took a while to get the bip numbers
+
+1:53:08.8 --> 1:53:12.6
+but it's actually a good thing because when i reread earlier drafts of the bip they are
+
+1:53:12.6 --> 1:53:17.4
+terrible and they're like horribly long and eventually made it much shorter so finally
+
+1:53:17.4 --> 1:53:27.0
+earlier um a few months ago we got bit numbers 300 and 301 so 300 is called for hash rate escrows
+
+1:53:27.0 --> 1:53:34.6
+which is like the drive chain the 256 slots and then blind merge mining is 301 so that took a
+
+1:53:34.6 --> 1:53:41.6
+little while but that was a good thing because we you know just made a couple tweaks to the design
+
+1:53:43.0 --> 1:53:44.9
+that all things considered were pretty minor,
+
+1:53:44.9 --> 1:53:47.4
+but they did change the way the BIPs had to be written.
+
+1:53:47.6 --> 1:53:49.8
+And my writing of the BIPs, I think,
+
+1:53:49.9 --> 1:53:53.8
+was atrocious on the first two or three drafts.
+
+1:53:53.8 --> 1:53:55.5
+And I made a mistake in the BIPs
+
+1:53:55.5 --> 1:53:57.0
+where I tried to explain and justify everything.
+
+1:53:57.0 --> 1:53:58.8
+Were you writing five-hour BIPs?
+
+1:53:59.6 --> 1:54:00.7
+Yeah, it was.
+
+1:54:00.7 --> 1:54:01.3
+It was terrible.
+
+1:54:01.6 --> 1:54:03.8
+And I was like, that's not what people want out of the BIP.
+
+1:54:03.9 --> 1:54:06.2
+They just want this is what the bytes are,
+
+1:54:06.3 --> 1:54:07.8
+and this is what they do,
+
+1:54:07.8 --> 1:54:09.4
+and here's a list of the functions.
+
+1:54:10.7 --> 1:54:11.7
+and then
+
+1:54:11.7 --> 1:54:12.5
+the VIP.
+
+1:54:14.1 --> 1:54:15.8
+They're much shorter. They're actually very
+
+1:54:15.8 --> 1:54:17.6
+readable now. You can find them. If you go to
+
+1:54:17.6 --> 1:54:19.7
+DriveChain.info, I packed everything onto the front
+
+1:54:19.7 --> 1:54:21.3
+page, so you can find
+
+1:54:21.3 --> 1:54:22.8
+the VIPs.
+
+1:54:24.0 --> 1:54:25.8
+The front page on DriveChain.info
+
+1:54:25.8 --> 1:54:26.8
+is packed with links.
+
+1:54:27.8 --> 1:54:29.2
+I don't think it's that long.
+
+1:54:29.8 --> 1:54:31.8
+There are some memes. There are some great memes.
+
+1:54:32.5 --> 1:54:33.5
+I like the one
+
+1:54:33.5 --> 1:54:35.6
+with the piano versus the
+
+1:54:35.6 --> 1:54:36.4
+synthesizer.
+
+1:54:37.6 --> 1:54:39.3
+It can do a piano sound.
+
+1:54:39.4 --> 1:54:44.6
+or it can do other sounds and i was like oh there you go it's a meme someone else had that idea
+
+1:54:44.6 --> 1:54:49.6
+then i have what i think i some of them i've edited it over the years some of them were mike
+
+1:54:49.6 --> 1:54:58.6
+in space weirdo memes i like the galaxy brain meme yeah i like that one too yeah that's the
+
+1:54:58.6 --> 1:55:06.8
+miners can steal reaction meme i try valiantly to get people to avoid thinking about that um
+
+1:55:06.8 --> 1:55:13.4
+um i want to end it on a couple things uh one of the applications of drive chain that you're
+
+1:55:13.4 --> 1:55:19.3
+working on to the hive mind and then yes that's what's interesting i hate to interrupt but it's
+
+1:55:19.3 --> 1:55:25.1
+it's just such a weird i have a very weird story in bitcoin and my interest in drive chain really
+
+1:55:25.1 --> 1:55:31.2
+has nothing to do with drive chain at all i want to use it for so the specific other thing which
+
+1:55:31.2 --> 1:55:38.3
+i kind of think is a good sign because we have an overabundance of projects that are like solutions
+
+1:55:38.3 --> 1:55:44.0
+looking for a problem i think in the wider crypto world you know people are like oh well blockchain
+
+1:55:44.0 --> 1:55:52.0
+healthcare and i've even been invited many times in over the years in various contexts you would go
+
+1:55:52.0 --> 1:55:56.6
+and someone would want to meet with you and they'd say how can we use blockchain to improve whatever
+
+1:55:56.6 --> 1:56:00.0
+I had somebody ask me how they could improve a paper company today.
+
+1:56:00.2 --> 1:56:01.4
+I was like, ah, don't do it.
+
+1:56:02.3 --> 1:56:06.8
+Yeah, but you see, this is a style of solving problems that is very strange, isn't it?
+
+1:56:07.4 --> 1:56:10.0
+Normally, and I think most people don't notice it,
+
+1:56:10.1 --> 1:56:13.7
+and I think it's really worth pointing out because I think it will improve your life a lot
+
+1:56:13.7 --> 1:56:19.7
+if you get on the right track with this, which is that knowledge is about problems.
+
+1:56:19.7 --> 1:56:21.3
+It doesn't go the other way.
+
+1:56:21.5 --> 1:56:24.7
+You start with the problem first, and then you say, what will solve this?
+
+1:56:25.1 --> 1:56:26.4
+Then you invent some new thing.
+
+1:56:27.0 --> 1:56:33.6
+or you take an old thing and a new application of an old thing you say oh my garage door doesn't
+
+1:56:33.6 --> 1:56:40.1
+work okay maybe I need a screwdriver maybe I need I don't know a multimeter I don't know
+
+1:56:40.1 --> 1:56:44.1
+you don't know what you need maybe you need to check the breakers you know but you start with
+
+1:56:44.1 --> 1:56:49.4
+the problem first and then you look for the solution but you don't say like how do we use
+
+1:56:49.9 --> 1:56:55.8
+screwdrivers to fix garage doors like you don't know that you need a screwdriver yet maybe it
+
+1:56:55.8 --> 1:57:01.2
+won't help at all you know maybe it will but the point is it's a weird way of uh but this is this
+
+1:57:01.2 --> 1:57:06.6
+thing that people are determined to do and that's one of the things that kind of keeps me motivated
+
+1:57:06.6 --> 1:57:13.7
+for drive chain is i have this other project which is extremely uh it's very high risk and very high
+
+1:57:13.7 --> 1:57:19.2
+reward and it has very ambitious and insane and it's weird because i've drawn on lots of different
+
+1:57:19.2 --> 1:57:25.4
+experts in various completely different areas and i've combined it into this very weird thing
+
+1:57:26.1 --> 1:57:33.7
+but i believe in it a lot and i have this is the bitcoin hive mind idea this is a bitcoin
+
+1:57:33.7 --> 1:57:39.2
+hive mind.com and i have that 20 minute video which i hope you were able to walk watch because
+
+1:57:39.2 --> 1:57:44.8
+i was able to sort of pack the point of the project your presentation at archipelago last
+
+1:57:44.8 --> 1:57:53.0
+summer that was really good and so yeah let's just focus on that you uh explain hive mind in
+
+1:57:53.0 --> 1:58:02.0
+the context of U.S. elections? Yeah, it's funny because Hivebind is yet another thing where
+
+1:58:02.0 --> 1:58:08.2
+it creates this general purpose thing. But again, I intend to only use it or mainly use it
+
+1:58:09.4 --> 1:58:16.0
+in service of exploring this concept of futarchy. It's not limited to elections, but
+
+1:58:17.4 --> 1:58:21.6
+I thought that would be wonderful for Anarchapulco. And I think that's probably the biggest
+
+1:58:21.6 --> 1:58:32.4
+value extraction. But there's many situations where we face these problems. Elections is one,
+
+1:58:32.5 --> 1:58:39.4
+but we also elect board members for corporations. So it's the same process of just shareholders
+
+1:58:39.4 --> 1:58:44.4
+vote, but the shareholders have no idea who any of these people are. If you've ever owned
+
+1:58:44.4 --> 1:58:52.8
+a company i used to own u.s steel because after the financial crisis it was like one dollar a
+
+1:58:52.8 --> 1:58:56.6
+share or something insane and it's it was like its price to earnings multiple was like one
+
+1:58:56.6 --> 1:58:59.5
+or some absurdly low amount so i bought some u.s steel
+
+1:59:01.5 --> 1:59:05.4
+and even even if you own one millionth of a percent they send you this stuff in the mail
+
+1:59:06.3 --> 1:59:12.3
+when you're asked to vote for the board of directors with your microscopic vote amount
+
+1:59:12.3 --> 1:59:16.5
+and you have no idea who these people are and almost everyone just throws this straight into
+
+1:59:16.5 --> 1:59:22.7
+the trash because it's a waste of time to figure out with voting on elections is a similar thing
+
+1:59:22.7 --> 1:59:29.8
+so anyway to get back to your question there was this website called in trade a long time ago and
+
+1:59:29.8 --> 1:59:35.6
+closed down in 2012 but in trade was a place where you could bet on election results and
+
+1:59:35.6 --> 1:59:43.3
+elections are one of those things where people's iq points collapse because they you know people
+
+1:59:43.3 --> 1:59:49.4
+get it was partially by design this the the politicians are pros at manipulating people
+
+1:59:49.4 --> 1:59:55.7
+and getting people to think that they are trustworthy and that their rivals are the
+
+1:59:55.7 --> 2:00:02.5
+devil incarnate and that everyone is conspiring against them and have to move quickly to protect
+
+2:00:02.5 --> 2:00:02.9
+their
+
+2:00:04.5 --> 2:00:06.5
+freedoms or their family or their rights or whatever
+
+2:00:06.5 --> 2:00:08.4
+it is. It's always very
+
+2:00:08.4 --> 2:00:08.9
+lofty.
+
+2:00:09.1 --> 2:00:14.9
+it's never anything specific you know it's always a vague vague save the children but
+
+2:00:15.9 --> 2:00:24.9
+and yeah right uh the children with a capital t and a capital c um or the people or the
+
+2:00:24.9 --> 2:00:30.9
+corporations right is never you know they'll never say like this corporation underpaid their taxes
+
+2:00:30.9 --> 2:00:38.6
+by exactly whatever 13.8 million dollars or it's never anything like that it's vague but
+
+2:00:38.6 --> 2:00:41.9
+But the point is, these people are pros at manipulating everyone's brain.
+
+2:00:42.2 --> 2:00:45.4
+And you have a very small ability to affect the outcome when you vote.
+
+2:00:45.6 --> 2:00:50.5
+And you have no incentive to do research as a result.
+
+2:00:51.1 --> 2:00:58.1
+And so we end up with the situation where no one is happy with what happens.
+
+2:00:58.7 --> 2:01:01.7
+Everyone hates the congressional approval ratings are low.
+
+2:01:01.7 --> 2:01:07.4
+and then you have i brought up the simpsons characters that the mayor quimby and the police
+
+2:01:07.4 --> 2:01:14.6
+chief wiggum who are you know those are like usually elected musicians but everyone's just
+
+2:01:14.6 --> 2:01:19.3
+like you know the reason that that's those jokes are funny is because everyone kind of you know
+
+2:01:19.3 --> 2:01:26.0
+everyone kind of knows that actually mayor quimby is not too far off of what they kind of suspect
+
+2:01:26.0 --> 2:01:30.1
+their own mayor is doing but they're just kind of like whatever look the other way and
+
+2:01:31.3 --> 2:01:37.1
+and so the future i'm not sure like in what order is best i would yeah i think the video is a good
+
+2:01:37.1 --> 2:01:43.7
+way because i like wrote this sort of script for a target audience of people that uh but
+
+2:01:43.7 --> 2:01:48.4
+maybe it's easier if i just answer any questions you or you should frame it because you just
+
+2:01:48.4 --> 2:01:53.9
+watched it or something and maybe you know what people would be interested in hive mind is a
+
+2:01:53.9 --> 2:02:00.8
+project for peer-to-peer oracle so it's just it's just it's itself this weird econ statistics
+
+2:02:00.8 --> 2:02:07.9
+project for figuring out what happened in the real world and that has you know i don't want
+
+2:02:07.9 --> 2:02:14.8
+to say endorsements but i have some quotes on the front page from people like andrew paulstra and
+
+2:02:14.8 --> 2:02:22.2
+even peter todd um about whether or not it's sort of viable they sort of think it is and
+
+2:02:23.2 --> 2:02:27.4
+that's the best i can do in a short podcast you know otherwise i mean the white paper for
+
+2:02:27.4 --> 2:02:32.7
+truth coin that was the original the origin of the name truth coin and that that is a very long
+
+2:02:33.7 --> 2:02:39.1
+paper that involves a lot of explaining as to why i think that that will work but in addition
+
+2:02:39.1 --> 2:02:45.2
+to the oracle the oracle is deciding what whether or not certain events happen there's markets for
+
+2:02:45.2 --> 2:02:50.6
+betting on whether or not those things happen in various combinations of each other produces this
+
+2:02:50.6 --> 2:03:00.2
+so peer-to-peer oracle and event derivative marketplace is like the whole thing and then
+
+2:03:00.2 --> 2:03:10.2
+some of the derivatives you can make are about election betting which are um like we have we
+
+2:03:10.2 --> 2:03:14.4
+have these already and i post to election betting odds.com i tweet about it a lot because i find it
+
+2:03:14.4 --> 2:03:18.7
+so interesting um you can bet on who you think will win various things but what i want to do is
+
+2:03:18.7 --> 2:03:25.7
+go beyond winning and say if someone wins what are we what outcomes are likely yeah take place
+
+2:03:25.7 --> 2:03:29.6
+and which and so then we just vote for whoever has the better numbers and that's like the whole
+
+2:03:29.6 --> 2:03:34.6
+thing yes so let's very brief nutshell but probably you can frame it probably a lot better than
+
+2:03:34.6 --> 2:03:40.9
+well i think your your poor audience i think the a good idea would be to hone in on the one slide
+
+2:03:40.9 --> 2:03:48.1
+where what you just described where post-election you had the results where um the country be more
+
+2:03:48.1 --> 2:03:55.3
+profitable um less people would die yes yeah i think that is a good slide you're right um yeah
+
+2:03:55.3 --> 2:03:59.9
+so i and i had before that i had like the menu i was trying to like make a joke it's like you
+
+2:03:59.9 --> 2:04:05.4
+you're going on you're buying breakfast and you have a menu and you can buy an omelet or whatever
+
+2:04:05.8 --> 2:04:09.9
+you have some idea of what you're going to get and how much it's going to cost but then you walk
+
+2:04:09.9 --> 2:04:16.0
+into the voting booth and a lot of these you know i've had many people admit to me because i talk
+
+2:04:16.0 --> 2:04:20.0
+about I've been talking about this for a long time and I said yeah some people do they vote
+
+2:04:20.0 --> 2:04:24.3
+for president but then they didn't really remember they forgot about they have to vote on all these
+
+2:04:24.3 --> 2:04:28.5
+other positions alderman and all this other nonsense right so some people have admitted
+
+2:04:28.5 --> 2:04:33.9
+to me that they do like zigzags or they do whose name they like you know like they don't have any
+
+2:04:33.9 --> 2:04:40.6
+idea they do vote completely on party lines or they just leave it blank so the real one the real
+
+2:04:40.6 --> 2:04:46.2
+sad things are the that congress is actually much more important most people can't name their
+
+2:04:46.9 --> 2:04:50.3
+representative or their senator and those are the people who make the rules and they're very
+
+2:04:50.3 --> 2:04:54.1
+important and the turnout for those are laws so you have the situation where people don't they
+
+2:04:54.1 --> 2:04:57.5
+walk in to vote and they don't really even know what they're they don't really know what they're
+
+2:04:57.5 --> 2:05:04.7
+doing they remember some vague images and things and so the core idea is that they can look up
+
+2:05:06.0 --> 2:05:08.3
+and find very reliable information
+
+2:05:08.3 --> 2:05:11.4
+that's very, very difficult to manipulate,
+
+2:05:12.5 --> 2:05:14.0
+I would say almost impossible,
+
+2:05:14.6 --> 2:05:15.9
+which is a tall order.
+
+2:05:16.0 --> 2:05:18.1
+But the information is of the following form.
+
+2:05:18.1 --> 2:05:20.0
+As you say, you basically have,
+
+2:05:20.1 --> 2:05:21.9
+in a two-party system, you could just subtract.
+
+2:05:22.1 --> 2:05:24.8
+But if you had more than two parties,
+
+2:05:24.8 --> 2:05:27.4
+you'd have columns, Republican, Democrat,
+
+2:05:28.5 --> 2:05:31.6
+Libertarian, whatever, Green, Labor, blah, blah, blah.
+
+2:05:31.9 --> 2:05:33.3
+But in a two-party system,
+
+2:05:33.3 --> 2:05:37.2
+you would probably want to do is just subtract and just see the net but these you'd have these
+
+2:05:37.2 --> 2:05:43.4
+columns and then the rows would be various metrics and they'd say like if you vote for the republican
+
+2:05:43.4 --> 2:05:49.2
+candidate this is how much money the government is going to spend like per person so whatever
+
+2:05:49.7 --> 2:05:59.5
+you know 26 000 per year or whatever it is and this is how much this is what gdp will be this
+
+2:05:59.5 --> 2:06:06.9
+This is how much money everyone will earn in the entire United States over the next few
+
+2:06:06.9 --> 2:06:11.7
+years or over the next four years or the next six years if it's a senator or the next whatever.
+
+2:06:11.9 --> 2:06:16.2
+And then this is how much the value of the land will appreciate.
+
+2:06:16.6 --> 2:06:18.3
+This is what the unemployment rate will be.
+
+2:06:18.9 --> 2:06:26.7
+This is how many people will die in all various ways, plague, war, whatever, mental health.
+
+2:06:27.2 --> 2:06:32.0
+so you can just look at the numbers and you can just say well this group has a better number than
+
+2:06:32.0 --> 2:06:36.4
+another group and if enough people start to do that then the politicians will have to compete
+
+2:06:36.4 --> 2:06:42.7
+on those numbers and um and there's a long precedent for this the medium is the message
+
+2:06:42.7 --> 2:06:48.5
+so to speak the united states was built in a world where everything was done by the newspaper
+
+2:06:49.1 --> 2:06:53.5
+and i can get into that there's a lot of interesting history with that but then eventually
+
+2:06:53.5 --> 2:07:01.3
+you had radio and fdr and then it's well known that the invention of television changed a lot
+
+2:07:01.3 --> 2:07:08.0
+with the election of richard nixon and ronald reagan and then it's well known that
+
+2:07:08.0 --> 2:07:14.9
+ron paul and barack obama were getting out the vote via internet in 2008 and now it's
+
+2:07:14.9 --> 2:07:21.0
+unavoidably known that donald trump with his use of twitter like like changed the game yet again
+
+2:07:21.0 --> 2:07:26.6
+so the game there's a long precedent of changing the game with a different medium of getting
+
+2:07:28.9 --> 2:07:35.4
+your message out to to voters and so this is a kind of it's kind of aiming at that and um so
+
+2:07:35.4 --> 2:07:40.5
+yeah and these rows can be anything anything that's measurable post-hoc and they don't settle
+
+2:07:40.5 --> 2:07:44.9
+the cool thing is they don't settle until after the presidency so this is where my question is
+
+2:07:44.9 --> 2:07:50.1
+how are those numbers determined are people putting skin in the game of course yes absolutely
+
+2:07:50.1 --> 2:07:55.3
+So, yeah, so I open, I kind of put that at the beginning of the slide and I say, well, here's the end result.
+
+2:07:57.0 --> 2:08:01.5
+And this will all be, these numbers will all be accurate and they won't be able to, won't be able to manipulate them.
+
+2:08:01.6 --> 2:08:09.4
+And then, of course, the question is, well, that just kind of passes the buck to the explanation where those numbers come from.
+
+2:08:10.2 --> 2:08:12.2
+Where they come from are these conditional bets.
+
+2:08:12.2 --> 2:08:18.3
+so someone is making a bet that you have to understand a little bit about
+
+2:08:18.3 --> 2:08:27.1
+conditional probability and about how asset prices work just a little bit but
+
+2:08:27.1 --> 2:08:32.5
+basically if you bet on a coin flip then you should be at most willing for the
+
+2:08:32.5 --> 2:08:38.0
+heads share you should be willing to pay about 50 cents on the dollar and for the
+
+2:08:38.0 --> 2:08:44.1
+tail share you should pay 50 cents on the dollar and if you've been on a dice roll you should pay
+
+2:08:44.1 --> 2:08:52.6
+about one sixth of a dollar on the dollar and so forth so the prices co-vary with the likelihood
+
+2:08:53.6 --> 2:09:01.1
+but what I do is you you you build this kind of grid and you have these joint events which is
+
+2:09:01.1 --> 2:09:06.3
+very easy to do it's annoying because this project tries to move the needle forward in a lot of
+
+2:09:06.3 --> 2:09:12.6
+different ways at once but ignoring other questions of liquidity and how the oracle handles all this
+
+2:09:12.6 --> 2:09:19.0
+which is actually very easy to do but I'm going to avoid explaining it because we haven't even
+
+2:09:19.0 --> 2:09:23.6
+gotten there yet if we ever get there but this is all written down and you can check all this
+
+2:09:23.6 --> 2:09:30.1
+stuff out on the site if you if you are interested and I hope you are but the grid is you make these
+
+2:09:30.1 --> 2:09:34.3
+different events and then you say the asset only pays if they both happen so you have what's called
+
+2:09:34.3 --> 2:09:40.7
+in statistics the joint probability. And from the joint probability, you say this pays if it's heads
+
+2:09:40.7 --> 2:09:48.0
+and you roll a two on the dice. So make a grid that's like six units in one direction and heads
+
+2:09:48.0 --> 2:09:53.7
+and tails two units in another direction. You have 12 squares. And then they each have something like
+
+2:09:53.7 --> 2:09:59.3
+a 12th. And if you take from this grid, you can get everything you had before and more. You can
+
+2:09:59.3 --> 2:10:05.9
+get what you had before by just summing up along a dimension. So you add up six twelfths, you get
+
+2:10:05.9 --> 2:10:12.6
+the halves for heads and tails. And if you add column-wise or however the other way is, you can
+
+2:10:12.6 --> 2:10:23.5
+get one-sixth for the dice. And so you have everything you had before. But a dice and a coin
+
+2:10:23.5 --> 2:10:27.9
+are independent. So they're just diffused. There's just these numbers that are just the same in every
+
+2:10:27.9 --> 2:10:35.7
+sell but if the events are related the numbers will clump up on a line in the in the and some
+
+2:10:35.7 --> 2:10:43.0
+kind of diagonal line through this grid like it because it'll be saying that although some you
+
+2:10:43.0 --> 2:10:48.7
+know maybe something's not likely maybe the good economy isn't likely and electing whoever it is
+
+2:10:48.7 --> 2:10:55.1
+take your pick you know andrew yang is is unlikely they could both be unlikely but maybe there's only
+
+2:10:55.1 --> 2:11:00.4
+a 5% chance that the economy will be good, maybe every single one of those five percentage
+
+2:11:00.4 --> 2:11:05.7
+points out of the total hundred that occupy the grid, maybe all of those are in the Andrew
+
+2:11:05.7 --> 2:11:07.5
+Yang gets elected grid.
+
+2:11:08.3 --> 2:11:12.6
+And that takes them out of the other grids, and so then this forces this line to appear.
+
+2:11:14.0 --> 2:11:19.6
+And if you know, maybe, you know, if people just Google joint probability and marginal
+
+2:11:19.6 --> 2:11:24.2
+probability and conditional probability, they'll see that it's extremely simple math
+
+2:11:24.2 --> 2:11:32.3
+to just um get these numbers out of this grid yeah it's now of course where are these numbers
+
+2:11:32.3 --> 2:11:38.2
+coming from people are trading they're betting someone is betting i think that because this is
+
+2:11:38.2 --> 2:11:41.8
+infinitely regressing even further because it's like sure i have to say this is clumping on a
+
+2:11:41.8 --> 2:11:47.3
+line but where's the clumping where's the line coming from well people will be able to bet
+
+2:11:47.3 --> 2:11:56.0
+they'd be able to say i want to pay five cents for this contract it pays me money if
+
+2:11:56.7 --> 2:12:04.1
+andrew yang is not elected or if andrew yang is elected and the economy does well
+
+2:12:04.1 --> 2:12:10.7
+in fact the only way i lose money is if andrew yang is elected and the economy does poorly
+
+2:12:12.1 --> 2:12:16.7
+that's the only way you lose so you can buy that and then people are buying and selling all these
+
+2:12:16.7 --> 2:12:21.5
+things. So it's a contract that pays you, no matter what, before the election or before the
+
+2:12:21.5 --> 2:12:26.1
+primary or before anything, you're betting on these things. They won't settle until long after
+
+2:12:26.1 --> 2:12:31.9
+the election is over and the presidency is over because you need to check. There's a very
+
+2:12:31.9 --> 2:12:39.0
+complicated timeline here. They don't settle until the far future, but you can buy and sell
+
+2:12:39.0 --> 2:12:44.9
+them today. And so they should have different prices. And so you can pay something that pays
+
+2:12:44.9 --> 2:12:53.5
+you in it pays you more money in every scenario except the one where your guy is elected and does
+
+2:12:53.5 --> 2:13:01.1
+a bad job and so the theory here is that because people are putting money down putting skin in the
+
+2:13:01.1 --> 2:13:07.6
+game if you will you're going to get better information yeah you should get the best
+
+2:13:07.6 --> 2:13:12.7
+information because if anyone has any information at all they should be willing to trade in this
+
+2:13:12.7 --> 2:13:15.5
+or partner with some rich person who will invest on their behalf.
+
+2:13:16.4 --> 2:13:19.2
+And again, out of this grid, you can get everything you had before.
+
+2:13:19.2 --> 2:13:21.4
+You get the likelihood that the economy does well,
+
+2:13:21.4 --> 2:13:24.2
+and you get the likelihood of everyone getting elected.
+
+2:13:25.4 --> 2:13:28.1
+Those would be the heads and tails and the dice in this.
+
+2:13:28.4 --> 2:13:31.7
+So a lot of people already only want to bet on one of those two things.
+
+2:13:32.2 --> 2:13:36.1
+So this is actually kind of combining three completely different things
+
+2:13:36.1 --> 2:13:39.2
+into one thing, which is clever.
+
+2:13:39.4 --> 2:13:42.1
+There's all this thing I could say about market scoring rules
+
+2:13:42.1 --> 2:13:47.7
+and liquidity where it's actually much, much better than you could ever imagine being possible.
+
+2:13:48.4 --> 2:13:52.8
+Still not great, but the whole interesting conversation in itself.
+
+2:13:53.6 --> 2:13:56.0
+But yeah, think about it.
+
+2:13:56.0 --> 2:13:57.9
+These assets will all have different price.
+
+2:13:58.3 --> 2:14:01.8
+So this is the Andrew Yang does well for the economy asset.
+
+2:14:02.0 --> 2:14:05.4
+And then you have the Bernie Sanders does well for the economy.
+
+2:14:05.7 --> 2:14:07.9
+Donald Trump does well for the economy asset.
+
+2:14:08.2 --> 2:14:09.3
+They all have prices.
+
+2:14:10.2 --> 2:14:16.4
+and what they can't all be a tie for a hundred percent you know someone's got to have the best
+
+2:14:16.4 --> 2:14:23.6
+price yeah no and that's only if you have this one criteria that's only on one criterion really
+
+2:14:23.6 --> 2:14:29.8
+some people would be different some people would be better than on different things than others
+
+2:14:29.8 --> 2:14:36.5
+some people might have you know i don't know some people might be more likely to get us into a war
+
+2:14:36.5 --> 2:14:42.6
+so they might be more likely to spend a lot of the government's money and have more deaths or
+
+2:14:42.6 --> 2:14:48.1
+something but they might be better for i don't know income or whatever unemployment who knows
+
+2:14:48.1 --> 2:14:52.3
+there could be all these different dimensions so it wouldn't be it still would be when you go in
+
+2:14:52.3 --> 2:14:56.9
+to vote you'd still have a little thinking to do but you would you there would be you wouldn't need
+
+2:14:56.9 --> 2:15:01.4
+to understand this complicated world that we live in to a great extent this idea is that
+
+2:15:01.4 --> 2:15:06.9
+But what happens is that my sort of political theory is that it actually does mostly work
+
+2:15:06.9 --> 2:15:08.0
+the way it's designed,
+
+2:15:08.3 --> 2:15:12.2
+which is that the democracy represents the consent of the governed,
+
+2:15:12.6 --> 2:15:17.4
+but it's that the governed are just too busy to look into this economy
+
+2:15:17.4 --> 2:15:23.0
+so complicated these days, and people know that they have no rational reason
+
+2:15:23.0 --> 2:15:27.6
+to put in a lot of research effort, and the politicians are professional liars
+
+2:15:27.6 --> 2:15:32.6
+who are confusing them at every turn and turning them against their family
+
+2:15:32.6 --> 2:15:36.3
+and whatever, so they are building these weird cults
+
+2:15:37.0 --> 2:15:41.6
+because they're professionals you know you can't win unless you're like a cult leader
+
+2:15:43.3 --> 2:15:49.0
+so um it's impossible for people to so the governed the population is you know they're
+
+2:15:49.0 --> 2:15:54.2
+doing their best to decide what they want but what they want is poorly thought out so what i'm just
+
+2:15:54.2 --> 2:16:00.5
+trying to say is bring them super high quality the best quality information there's if anyone
+
+2:16:00.5 --> 2:16:02.4
+disagrees with any of these prices
+
+2:16:02.4 --> 2:16:04.8
+and they're right they can make money
+
+2:16:04.8 --> 2:16:06.2
+you see you only
+
+2:16:06.2 --> 2:16:08.7
+this thing you still make money if you're
+
+2:16:08.7 --> 2:16:10.4
+in the counterfactual case where you say
+
+2:16:11.0 --> 2:16:11.2
+that
+
+2:16:12.5 --> 2:16:14.7
+Andrew Yang would be great and he isn't
+
+2:16:14.7 --> 2:16:16.5
+chosen by either the
+
+2:16:16.5 --> 2:16:17.8
+primary or the
+
+2:16:17.8 --> 2:16:20.8
+general election you're still making money
+
+2:16:20.8 --> 2:16:22.4
+so now you're hoping
+
+2:16:22.4 --> 2:16:23.6
+you're like whatever
+
+2:16:24.9 --> 2:16:25.5
+happens
+
+2:16:26.6 --> 2:16:28.3
+and to lose the money
+
+2:16:29.6 --> 2:16:30.2
+right
+
+2:16:32.1 --> 2:16:36.4
+let's not even focus in on like the granular any more like granular details how does this work
+
+2:16:36.4 --> 2:16:40.7
+like how do you envision this changing the world obviously we just focused on elections there but
+
+2:16:40.7 --> 2:16:46.3
+beyond elections of course the yeah it's not limited to elections and you know it's not really
+
+2:16:47.1 --> 2:16:56.4
+limited to u.s it's it's really any policy where um you'd want it's it works best when you have
+
+2:16:56.4 --> 2:17:01.8
+really measurable criteria for success so really the best place is actually the stock market
+
+2:17:03.2 --> 2:17:09.6
+because you have the the best criterion is the market cap of the corporation yeah with this uh
+
+2:17:09.6 --> 2:17:14.9
+with the stock market uh act like it would today you basically say yeah i think well i think
+
+2:17:14.9 --> 2:17:20.7
+everything we have a lot of i think we have actually a lot of corruption and with uh ceos
+
+2:17:20.7 --> 2:17:25.2
+and i think most ceos are great and they do a good job but i think this is a game that every ceo
+
+2:17:25.2 --> 2:17:33.7
+plays firms are not really as efficient as economics textbook would imply they do lots
+
+2:17:33.7 --> 2:17:41.5
+of clever little things to avoid blame and entrench themselves which is which i think is
+
+2:17:41.5 --> 2:17:48.0
+partially makes some sense because you want the ceo to be in there for the long haul you want
+
+2:17:48.0 --> 2:17:53.9
+someone like elon musk maybe who really believes in the vision but many times you know the ceos
+
+2:17:53.9 --> 2:18:00.2
+are paid a ton of money and they elect their friends and the board is their friend. And
+
+2:18:00.7 --> 2:18:05.3
+they not only pay themselves tons of money, wasting that money, but they don't run the
+
+2:18:05.3 --> 2:18:13.7
+company very well. And with this, you could just say, you have one single market. Should
+
+2:18:13.7 --> 2:18:19.1
+we fire the CEO against the stock price? And then people would be able to bet, well, if
+
+2:18:19.1 --> 2:18:26.1
+you fired the CEO and replaced him with the number two person then the stock price would go up and
+
+2:18:26.1 --> 2:18:31.5
+then you make money if they ignore you or if they follow your advice and you're right and if they
+
+2:18:31.5 --> 2:18:35.0
+follow your advice and fire the CEO and the stock price goes down then you lose a ton of money
+
+2:18:35.0 --> 2:18:41.4
+but you only lose money if you're wrong which is desirable I mean that's the way it should work
+
+2:18:43.0 --> 2:18:48.4
+and you know I think corporations just think about how innovative a corporation can be when
+
+2:18:48.4 --> 2:18:59.6
+And it has a good leader, which good is obviously with a lot of, you know, quotation marks and qualifiers and things around.
+
+2:18:59.8 --> 2:19:11.1
+But if you have basically someone who has united people around a vision and people are no longer infighting and they are committed to one vision, that I think is a good place to start.
+
+2:19:11.9 --> 2:19:15.7
+You have like Steve Jobs and you have like Elon Musk, something like that.
+
+2:19:15.8 --> 2:19:16.9
+Yes, sure.
+
+2:19:16.9 --> 2:19:21.6
+and that makes a big difference think about how big the iphone changed everyone no one there was
+
+2:19:21.6 --> 2:19:28.9
+no app store there were no apps there was no like touchscreen phone before the iphone you know so
+
+2:19:28.9 --> 2:19:35.7
+yeah you're there were no tablets before the ipad and you know elon musk when he he lands those
+
+2:19:35.7 --> 2:19:44.6
+rockets you know like like landing a pencil on an eraser so cool to me it's so cool and then you're
+
+2:19:44.6 --> 2:19:47.8
+just like electric cars, America will never do it.
+
+2:19:47.9 --> 2:19:50.2
+And then he just, he just did it. You know, he just like,
+
+2:19:50.8 --> 2:19:54.5
+somehow you just do these things. And I think every company could be like that.
+
+2:19:54.6 --> 2:19:55.4
+He's so contentious though.
+
+2:19:56.6 --> 2:19:57.9
+I know. Yeah. He's crazy.
+
+2:19:58.3 --> 2:20:00.4
+No. And that's, that's fascinating. Like.
+
+2:20:02.7 --> 2:20:04.6
+But yeah, I think there's obviously so much,
+
+2:20:04.7 --> 2:20:06.4
+some people have done estimates.
+
+2:20:06.8 --> 2:20:09.4
+I have this link somewhere because I like this so much.
+
+2:20:09.5 --> 2:20:13.5
+I have like the prediction market propaganda folder,
+
+2:20:13.5 --> 2:20:18.2
+but i don't remember where i put it but it's um but there's someone did a study you can look this
+
+2:20:18.2 --> 2:20:24.0
+up of like various um projects the government could do and their hypothetical return on
+
+2:20:24.0 --> 2:20:27.7
+investment so it was kind of tongue-in-cheek because it was done by it was done by like
+
+2:20:27.7 --> 2:20:34.4
+brookings or something some like econ style place but relatively mainstream but in framing it as
+
+2:20:34.4 --> 2:20:38.0
+return on investment they were being kind of clever about it they were like because they're
+
+2:20:38.0 --> 2:20:42.8
+like they know that's not the real stated goal of the government is to like make all this money or
+
+2:20:42.8 --> 2:20:48.5
+whatever but they were there were some things on there like global free trade unrestricted movement
+
+2:20:48.5 --> 2:20:54.7
+of labor and capital like open borders and stuff where like the return on investment is like 15
+
+2:20:54.7 --> 2:21:00.0
+million percent or like some absurd number and there's all these other these other like there's
+
+2:21:00.0 --> 2:21:04.3
+tons of stuff that the government could do policies that would be a little different
+
+2:21:05.3 --> 2:21:11.4
+um changing why is our tax system so bad it's like the worst tax system in the universe it's
+
+2:21:11.4 --> 2:21:17.5
+why you know adam smith had land value taxes and it's so stressful hundred hundreds of years ago
+
+2:21:17.5 --> 2:21:25.0
+and we still don't do still don't do them that's you know this weird bureaucracy instead
+
+2:21:25.0 --> 2:21:28.8
+weird bureaucracy that makes it very hard to do your taxes
+
+2:21:31.1 --> 2:21:37.4
+yeah a lot of one major function of the tax system is to punish and reward certain groups of people
+
+2:21:37.4 --> 2:21:41.8
+it's not really even to this is not the most efficient way of raising money some of it's
+
+2:21:41.8 --> 2:21:48.2
+just absurd the payroll tax makes no sense it's a tax on employing people it's a tax on being poor
+
+2:21:48.2 --> 2:21:53.4
+it's a tax on it doesn't it's just like nothing about it makes any sense it's like universal
+
+2:21:53.4 --> 2:21:58.8
+agreement that it should be just deleted and the corporate the idea of the corporate
+
+2:21:59.4 --> 2:22:05.6
+income tax is also a lie there is no evidence that most corporations don't even pay it even
+
+2:22:05.6 --> 2:22:09.4
+When they do, they just take their money away from either the customers
+
+2:22:09.4 --> 2:22:11.7
+through higher prices or through their employees.
+
+2:22:12.2 --> 2:22:17.6
+There's many tax things where there's wide agreement across all –
+
+2:22:18.8 --> 2:22:23.3
+many experts across the political spectrum that certain things should just –
+
+2:22:23.3 --> 2:22:26.2
+you should just delete them and just not even replace them with anything
+
+2:22:26.2 --> 2:22:28.2
+because they do such a bad job.
+
+2:22:30.8 --> 2:22:33.3
+But, yeah, we have all these weird things.
+
+2:22:34.1 --> 2:22:38.8
+Yeah, it would be nice to make the tax structure more efficient.
+
+2:22:41.8 --> 2:22:42.3
+Interesting.
+
+2:22:42.5 --> 2:22:43.6
+It's been a fascinating conversation.
+
+2:22:43.7 --> 2:22:48.3
+I have one last question to ask you because I've always been fascinated
+
+2:22:48.3 --> 2:22:53.6
+because you have the economics background and it seems like the computer science design background,
+
+2:22:53.8 --> 2:22:56.9
+at least engineering design with drive chain and stuff like that.
+
+2:22:57.0 --> 2:22:58.5
+What interests you about Bitcoin more?
+
+2:22:58.7 --> 2:23:01.4
+The economic side of it or the technical side of it?
+
+2:23:03.7 --> 2:23:19.0
+Oh, that's a good question. Yeah, it's funny. It's weird. I have a lot of mainstream economics training, and yet I'm in the Bitcoin world, which is very funny.
+
+2:23:20.8 --> 2:23:27.5
+ultimately i do think that um a lot of the disputes in economics so these these schools
+
+2:23:27.5 --> 2:23:35.4
+um you know whether or not uh whatever austrian economics or neoclassical economics or whatever
+
+2:23:35.4 --> 2:23:40.5
+is right about any i think most of that doesn't really even matter because we have a kind of
+
+2:23:42.4 --> 2:23:54.6
+scheme where your cash is being inflation taxed away. And so there's no reason not to look for
+
+2:23:54.6 --> 2:23:59.9
+an alternative. And you have a payment system where, I mean, Silk Road is a big eye opener
+
+2:23:59.9 --> 2:24:04.9
+where it's like you can't use credit cards for that. So the payment system actually is a subset
+
+2:24:04.9 --> 2:24:11.3
+of what is politically feasible and election betting is banned in the united states is heavily
+
+2:24:11.3 --> 2:24:17.1
+restricted by a cftc so this is my favorite website in trade but you could you had to go you
+
+2:24:17.1 --> 2:24:25.8
+had to wire money to this company in ireland to use in trade um and even though it was not a
+
+2:24:25.8 --> 2:24:32.3
+it was a company in ireland it still you would get harassed if you did anything with it even
+
+2:24:32.3 --> 2:24:37.1
+cnbc would do stories about it in the united states it's not even a u.s company and it would
+
+2:24:37.1 --> 2:24:43.3
+still get harassed so i'm kind of interested in uh it just by being interested in election
+
+2:24:43.3 --> 2:24:50.5
+betting i kind of became sort of more interested in in bitcoin but yeah i don't know the i think
+
+2:24:50.5 --> 2:24:56.6
+definitely the for me i'm more interested in the economics um of bitcoin than the computer science
+
+2:24:56.6 --> 2:25:03.1
+a lot of it a lot of even though i knew some computer science a lot of the cryptography and
+
+2:25:03.1 --> 2:25:08.5
+stuff i did not know at all i had to learn when i was learning bitcoin i was like amazed that
+
+2:25:09.1 --> 2:25:12.8
+i kind of always knew like that there were hash functions because if you'd ever used
+
+2:25:12.8 --> 2:25:17.0
+a bit torrent or something you would kind of but i kind of didn't really realize what they could do
+
+2:25:17.0 --> 2:25:23.2
+before and now they seem like all right post bitcoin they seem way more impressive so a lot
+
+2:25:23.2 --> 2:25:25.9
+of that stuff i didn't know when i was still getting into bitcoin really what did it for me
+
+2:25:25.9 --> 2:25:35.9
+was the Silk Road article as someone who never really used Silk Road ever. But just seeing that
+
+2:25:35.9 --> 2:25:41.0
+you could have people, you know, you had people who are like drug addicts and they could somehow
+
+2:25:41.0 --> 2:25:45.5
+get all of this stuff to work, you know, and they were like the early adopters on the cutting edge.
+
+2:25:46.0 --> 2:25:51.0
+And then I was like, holy crap, there must be something really interesting going on here.
+
+2:25:51.0 --> 2:25:52.6
+and there was and it was
+
+2:25:53.6 --> 2:25:54.8
+more interesting than
+
+2:25:55.3 --> 2:25:57.4
+I could have ever imagined at the time
+
+2:25:57.4 --> 2:25:58.7
+yeah well
+
+2:25:59.2 --> 2:26:01.4
+thank you for getting interested in this and sharing
+
+2:26:01.4 --> 2:26:03.6
+your crazy thoughts on your blog
+
+2:26:03.6 --> 2:26:05.6
+on drivechain.info
+
+2:26:06.9 --> 2:26:07.4
+bitcoinhivemine
+
+2:26:07.4 --> 2:26:08.7
+.info or .com
+
+2:26:10.6 --> 2:26:11.1
+.com
+
+2:26:11.1 --> 2:26:13.4
+but they all link to each other I have like a lot of
+
+2:26:13.4 --> 2:26:15.4
+different and then you can see on the sidebar
+
+2:26:15.4 --> 2:26:17.5
+I have them all linked so if you go astray
+
+2:26:17.5 --> 2:26:19.7
+you can find your way back pretty easily
+
+2:26:19.7 --> 2:26:24.2
+um no this has been paul it's always a pleasure uh conversing with you on twitter
+
+2:26:25.0 --> 2:26:31.6
+uh and uh in person is there any like parting notes that you want to get out there i don't know
+
+2:26:33.3 --> 2:26:36.2
+i don't know i don't think so i mean i have all the stuff on
+
+2:26:36.2 --> 2:26:43.0
+on drivechain.info and on bitcoinhighway.com can you get the video and there's uh can people
+
+2:26:43.0 --> 2:26:48.0
+help you review the bips or anything like that definitely yes i think uh well i think uh if you
+
+2:26:48.0 --> 2:26:52.9
+want to know exactly what's going on and you don't like you're like some weird podcast explanation
+
+2:26:52.9 --> 2:26:57.6
+you're like i just want to know exactly what is going on the bips i think you actually do a decent
+
+2:26:57.6 --> 2:27:04.4
+job i'm telling you what what what is technically exactly happening and then we have releases so
+
+2:27:04.4 --> 2:27:09.3
+you could download them and play with them and we have we even have we have guis because cryptax is
+
+2:27:09.3 --> 2:27:15.2
+great with qt so we have everything has buttons that you can click and stuff it's kind of uh
+
+2:27:15.2 --> 2:27:19.6
+I dare say it's possible for someone to use
+
+2:27:19.6 --> 2:27:21.7
+yeah you don't need to
+
+2:27:22.5 --> 2:27:27.2
+there's RPC commands for I think everything at this point
+
+2:27:27.2 --> 2:27:28.9
+so you can do either
+
+2:27:30.6 --> 2:27:35.9
+well freaks if you haven't gone and checked out Paul's blog yet
+
+2:27:35.9 --> 2:27:37.6
+go read it it's going to take us some time to get through
+
+2:27:37.6 --> 2:27:42.0
+but it's really helped me understand a lot of these concepts
+
+2:27:42.0 --> 2:27:46.3
+particularly pertaining to consensus networks, proof of stake versus proof of work.
+
+2:27:48.0 --> 2:27:51.7
+That's one of my favorite blog posts on any subject in Bitcoin.
+
+2:27:53.4 --> 2:27:54.5
+Thank you so much.
+
+2:27:54.9 --> 2:28:02.4
+Yeah, again, it is, be warned that it is writing therapy for Paul when you open it.
+
+2:28:02.6 --> 2:28:05.1
+It's me dumping his thoughts out of my head.
+
+2:28:05.6 --> 2:28:07.2
+So I don't have to think about them anymore.
+
+2:28:07.6 --> 2:28:08.7
+Pushing them into your hand.
+
+2:28:09.1 --> 2:28:11.0
+So be aware of that.
+
+2:28:11.0 --> 2:28:16.0
+on the actual post go into the comments of the post too because there's some some of them are
+
+2:28:16.0 --> 2:28:20.6
+great yeah some of them are really funny the proof of work for proof of stake one is funny where
+
+2:28:21.1 --> 2:28:27.8
+vitalik and vlad and jquan are like in there and then i thought they you know it's well we talked
+
+2:28:27.8 --> 2:28:33.9
+about it already but sometimes the comments are really something um paul thank you for all that
+
+2:28:33.9 --> 2:28:41.5
+you do i'm very interested to see uh drive chain and hopefully in the future uh the hive mind
+
+2:28:41.5 --> 2:28:48.6
+progress um yeah yeah they're i mean they're both pretty polished off i mean even hive mind if you
+
+2:28:48.6 --> 2:28:56.3
+go on the site you can see we have charts and things we have screenshots you know so it's kind
+
+2:28:56.3 --> 2:29:01.9
+of not i'm kind of proud of the fact that i don't uh i try not to talk about things while they're
+
+2:29:01.9 --> 2:29:05.8
+still vaporware so you can actually go and you can just take a look just look at some screenshots
+
+2:29:05.8 --> 2:29:12.0
+at least some beautiful screenshots big fan of screenshots that's what uh half the bent is
+
+2:29:12.0 --> 2:29:18.4
+usually screenshots yeah um paul thank you so much for having me that's all we got this week
+
+2:29:18.4 --> 2:29:19.2
+peace and love

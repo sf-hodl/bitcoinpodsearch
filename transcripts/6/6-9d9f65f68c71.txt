@@ -1,0 +1,2828 @@
+0:00:00.7 --> 0:00:06.0
+Sup Freaks, it's your boy Marty here to introduce this week's episode of Rabbit Hole Recap, not
+
+0:00:06.0 --> 0:00:12.9
+the Stimulus Package, programming as scheduled previously before Matt and I met over the
+
+0:00:12.9 --> 0:00:16.9
+internet and met with some whiskey glasses in hand for the first time in quite a while.
+
+0:00:17.5 --> 0:00:20.2
+Ya boy got a little riled up on a couple topics tonight.
+
+0:00:20.3 --> 0:00:23.8
+If you guys are really going to like this episode, sorry it's getting out a little late.
+
+0:00:23.9 --> 0:00:24.4
+We've been busy.
+
+0:00:25.0 --> 0:00:29.6
+Things are obviously hectic around the world and within the Bitcoin world.
+
+0:00:29.6 --> 0:00:35.6
+and the podcasting or all the content or all the content content content huge content week uh as
+
+0:00:35.6 --> 0:00:40.1
+people are dying and thirsting for information dying was probably a bad word there i'm sorry
+
+0:00:40.1 --> 0:00:46.2
+i don't have time to record re-record this uh this pre-record uh so i'm just going to keep that in
+
+0:00:46.2 --> 0:00:51.1
+there please forgive me that was a lapse of judgment in the moment this episode of tales
+
+0:00:51.1 --> 0:00:55.3
+from the crypt was brought to you or rabbit hole recap this edition of rabbit hole recap was brought
+
+0:00:55.3 --> 0:00:58.7
+to you by good friends at unchained capital you freaks already know all about them they're providing
+
+0:00:58.7 --> 0:01:05.0
+financial services for bitcoiners bitcoiners in mind security first in mind they got their
+
+0:01:05.0 --> 0:01:10.4
+vault program which is allowing you to engage in a multi-sig quorum a two or three quorum in which
+
+0:01:10.4 --> 0:01:16.8
+you hold two keys you can use a ledger or treasure soon to be a cold card as well you have two keys
+
+0:01:16.8 --> 0:01:21.6
+unchained has one key all right if you want to move your bitcoin out of the vault you can do so
+
+0:01:21.6 --> 0:01:27.2
+by yourself with your two keys if you ever need unchained to come in and sign the second of the
+
+0:01:27.2 --> 0:01:31.6
+two or three quorum, they are there for you. All right. That's the way the vault works. On top of
+
+0:01:31.6 --> 0:01:35.2
+that, they're providing loan services for you freaks too. If you don't want to sell your Bitcoin,
+
+0:01:35.9 --> 0:01:41.0
+you're able to put your Bitcoin up as collateral for a US dollar loan. You get same day liquidity,
+
+0:01:41.8 --> 0:01:48.0
+cash liquidity. That is, you put Bitcoin up 150% collateral, you get cash in your bank account.
+
+0:01:48.1 --> 0:01:52.4
+And then on top of that, they're working on the open source side of Bitcoin. Like I mentioned
+
+0:01:52.4 --> 0:01:57.8
+earlier their open source excuse me their vault program is open source via caravan caravan if you
+
+0:01:57.8 --> 0:02:02.4
+don't want unchained involved in your multi-sea quorum you can download caravan as a desktop app
+
+0:02:02.4 --> 0:02:08.3
+and set up a multi-sea quorum by yourself uh they've open sourced that product for you top
+
+0:02:08.3 --> 0:02:12.3
+of that they're working on slip 39 hermit and a bunch of other stuff they got a dope blog
+
+0:02:12.3 --> 0:02:19.0
+our boy parker lewis uh has gradually then suddenly which is incredible orange pill for
+
+0:02:19.0 --> 0:02:24.6
+any newbies out there. And then on top of that, Phil Geiger, Will Cole, Drew Bonsall, Joe Kelly,
+
+0:02:24.8 --> 0:02:32.7
+all putting out dope content as well. Go to www.unchained-capital.com. Unchained-capital.com.
+
+0:02:32.8 --> 0:02:37.5
+Go check them out. This episode of Rabbit Hole Recap is also brought to you by our great friends
+
+0:02:37.5 --> 0:02:43.8
+at the Cash App. All right. You freaks already know all about them. We did not talk about this
+
+0:02:43.8 --> 0:02:47.9
+on the podcast, but yesterday Square got a banking license. I don't know what's going to happen after
+
+0:02:47.9 --> 0:02:55.4
+that. Pretty dope though. Cash App is a square company and Cash App lets you do a bunch of dope
+
+0:02:55.4 --> 0:02:59.7
+shit. You can stack sats on the Cash App. You can stack sats, you can send sats, you can receive
+
+0:02:59.7 --> 0:03:06.5
+sats, you can sell sats if you so please. On top of that, letting you stack slivers of stocks. If
+
+0:03:06.5 --> 0:03:13.1
+you've been buying the dips and the stock market, the stock discounts are still a little too
+
+0:03:13.1 --> 0:03:18.5
+expensive for you you can buy as little as one dollar of each stock of your favorite stocks you
+
+0:03:18.5 --> 0:03:24.7
+can stack slivers of stocks now on the cash app via cash app investing and because the cash app
+
+0:03:24.7 --> 0:03:28.4
+is directly connected to your bank account there's no four to five day waiting periods
+
+0:03:28.4 --> 0:03:33.5
+for the money to hit your account and to start investing you can start fucking investing today
+
+0:03:33.5 --> 0:03:44.4
+if you wanted to start stacking sats too uh not gonna not gonna uh uh imbue my my bias on this
+
+0:03:44.4 --> 0:03:49.3
+ad read okay but i think you freaks know where i stand uh on top of that they have the boost program
+
+0:03:49.3 --> 0:03:53.7
+you get a partner uh merchants door dash is probably the most advantageous right now
+
+0:03:53.7 --> 0:03:59.2
+you turn that boost on you use your cash card and you save a bunch of money or you save whatever the
+
+0:03:59.2 --> 0:04:05.1
+boost money is on that transaction up to a certain extent use the code stacking sats that's one word
+
+0:04:05.1 --> 0:04:09.7
+when you download the cash app if you haven't done already stacking sats that's one word
+
+0:04:09.7 --> 0:04:12.9
+you're going to get ten dollars and ten dollars going to go to our good friends
+
+0:04:12.9 --> 0:04:14.9
+at owls lacrosse in chicago
+
+0:04:23.0 --> 0:04:28.2
+download the cash app from your local app store today enjoy this rip of rabbit hole recap
+
+0:04:29.0 --> 0:04:30.2
+Sorry for the drunk ad reads
+
+0:04:38.8 --> 0:04:41.7
+You've had a dynamic where money's become freer than free.
+
+0:04:42.0 --> 0:04:48.6
+When you talk about a Fed just gone nuts, all the central banks going nuts, so it's
+
+0:04:48.6 --> 0:04:49.7
+all acting like safe haven.
+
+0:04:50.2 --> 0:04:55.3
+I believe that in a world where central bankers are tripping over themselves to devalue their
+
+0:04:55.3 --> 0:04:57.0
+currency, Bitcoin wins.
+
+0:04:57.1 --> 0:04:58.2
+In the world of fiat
+
+0:04:58.3 --> 0:05:04.1
+currencies bitcoin is the victor i mean that's part of the bull case for bitcoin if you're not
+
+0:05:04.1 --> 0:05:10.2
+paying attention you probably should be probably should be how we surviving out there freaks
+
+0:05:13.4 --> 0:05:18.1
+i'm surviving i'm surviving i'm getting through it i'm a little tired how you doing matt
+
+0:05:20.7 --> 0:05:26.5
+matt's pouring himself some whiskey he's finally he's finally drinking with me it's been
+
+0:05:26.5 --> 0:05:32.5
+how long has it been since you've had a drink with me like a month probably about a month yeah
+
+0:05:32.5 --> 0:05:38.2
+yeah it's been tense but uh i'm at my wits end this week long week a lot of interviews
+
+0:05:39.0 --> 0:05:46.1
+a lot of content a lot of writing a lot of recording a lot of shit going on between all
+
+0:05:46.1 --> 0:05:50.7
+that trying to keep up with everything that's happening in the world right now things are still
+
+0:05:50.7 --> 0:05:55.9
+as crazy as they were when we met on monday if not crazier actually i don't want to be i don't
+
+0:05:55.9 --> 0:06:02.1
+want to be spreading fear or anything like that things are going on as uh you may assume they are
+
+0:06:02.1 --> 0:06:07.5
+and when you have a global pandemic on the list the craziest flat is that where we're going with
+
+0:06:07.5 --> 0:06:16.8
+this it's flat since monday yeah yeah the crazy is is in a is in a stasis right now i don't know
+
+0:06:16.8 --> 0:06:22.1
+nice it's been ridiculous it's been a ridiculous fucking week man and uh
+
+0:06:23.8 --> 0:06:35.4
+Yeah, I just, it's pretty, I think that people are still very much underestimating how long this can go on for and how bad it could get.
+
+0:06:36.4 --> 0:06:48.6
+And that worries me, but I do see better mobilization than I expected, at least in terms of the virus specifically.
+
+0:06:49.4 --> 0:06:57.6
+as far as how the fed is reacting here um you know it's kind of like a chicken with its head
+
+0:06:57.6 --> 0:07:04.0
+cut off right like it could go anywhere i don't even know you know what short term what happens
+
+0:07:04.0 --> 0:07:12.9
+in the next two weeks in terms of both markets and like our society no idea yeah a lot of unknowns
+
+0:07:12.9 --> 0:07:17.1
+out there we'll get to the developments in the macro world a lot has happened since we
+
+0:07:17.8 --> 0:07:23.7
+met on monday um first let's start out as we always do on clark moody's bitcoin dashboard
+
+0:07:23.7 --> 0:07:28.9
+a bit of a pump 15 pump today in the bitcoin price are we decoupling that's the question
+
+0:07:28.9 --> 0:07:33.9
+we're asking out there the price right now is six thousand two hundred nine dollars uh sixteen
+
+0:07:33.9 --> 0:07:40.6
+thousand one hundred six sats per dollar market caps around 113 and a half bill uh and it's
+
+0:07:40.6 --> 0:07:49.2
+actually a bit promising this week um mining economics the average fee versus subsidy has
+
+0:07:49.2 --> 0:07:56.4
+gone up to 2.59 i believe there were a couple blocks where uh fees reached one bitcoin and
+
+0:07:56.4 --> 0:08:01.8
+higher which is which is interesting to see as uh obviously bitcoin's price has been volatile
+
+0:08:01.8 --> 0:08:07.4
+we're all the fee skeptics this week fees have gone up tremendously
+
+0:08:08.7 --> 0:08:14.5
+well this week their fees are too high fees are too high oh yeah now now our fees too high
+
+0:08:14.5 --> 0:08:22.0
+but last week was fees too low yes yeah yeah we have um the you know you gotta adapt your fud
+
+0:08:22.0 --> 0:08:28.7
+the nice thing about recording at this time is uh the new york stock exchange is closed right
+
+0:08:28.7 --> 0:08:36.0
+so they finished up a half a percent and bitcoin right now is up 14 and a half percent
+
+0:08:36.0 --> 0:08:41.7
+but crude oil is up 24 percent is is oil the new shit coin
+
+0:08:43.5 --> 0:08:48.3
+no i think it's just uh reacting to news uh i believe trump said something about
+
+0:08:49.6 --> 0:08:53.4
+uh import taxes or something like that today i forget exactly what it was but
+
+0:08:53.4 --> 0:08:59.1
+um just reacting to news and that's like the the thing that markets are doing
+
+0:08:59.1 --> 0:09:07.3
+they're very reflexive to to headlines uh these days everybody's on edge waiting to hear what the
+
+0:09:07.3 --> 0:09:13.8
+federal government and the federal reserve is going to do to mitigate this economic uh crisis
+
+0:09:13.8 --> 0:09:22.3
+in the face of a global pandemic by the name of covid19 uh a lot of some people calling it the
+
+0:09:22.3 --> 0:09:28.5
+chinese virus trump is uh trying to trigger people with that uh this week i think we've been guilty
+
+0:09:28.5 --> 0:09:34.7
+of that or at least i called it the china flu a couple times well that's where it originated i
+
+0:09:34.7 --> 0:09:43.2
+mean what does mers stand for middle east respiratory syndrome yeah i'm i'm not my ire
+
+0:09:43.2 --> 0:09:48.0
+is aimed at the ccp and their reaction to everything they uh they definitely could
+
+0:09:48.0 --> 0:09:56.1
+have reacted better and and help the world prevent this uh with more ample time but we're not here
+
+0:09:56.1 --> 0:10:01.8
+to dive into that debate here to talk about the other stuff i like calling it the rona i feel
+
+0:10:01.8 --> 0:10:07.9
+like it's like a nice little bit yeah it's what the millennials are calling it apparently the
+
+0:10:07.9 --> 0:10:13.7
+zoomers are calling it the uh the boomer death disease or something like that boomer remover
+
+0:10:13.7 --> 0:10:20.1
+they're calling it it's fucking heartless it's fucking heartless hey you young zoomers listen
+
+0:10:20.1 --> 0:10:24.2
+to this podcast out there think about your grandparents have some goddamn respect
+
+0:10:25.2 --> 0:10:29.7
+please and if you're not going to at least run a node you know play around with coin join
+
+0:10:32.1 --> 0:10:36.2
+control your keys contribute contribute to bitcoin if you're if you're going to be an
+
+0:10:36.2 --> 0:10:41.5
+asshole um yeah so let's start with the macro stuff i believe since we met wait we have a
+
+0:10:41.5 --> 0:10:47.9
+shout out uh oh we do have a shout out we could have got to that later no but here it is good
+
+0:10:47.9 --> 0:10:54.6
+time you got a big front and center anonymous shout out bitcoin will fix the financial mess
+
+0:10:54.6 --> 0:11:00.0
+after covid19 but can't fix the virus itself so instead of spending a couple of months hunkering
+
+0:11:00.0 --> 0:11:05.6
+down refreshing the bitcoin ticker let's find ways we can help fight the virus like the 3d printer
+
+0:11:05.6 --> 0:11:11.6
+guys in italy referring to the 3d printed ventilation valves that we talked about on
+
+0:11:11.6 --> 0:11:16.0
+monday really cool i believe bitcoiners will spend the next generation using our resources
+
+0:11:16.0 --> 0:11:22.2
+to build a better world and this is our big chance to prove to ourselves as the world changes our
+
+0:11:22.2 --> 0:11:28.6
+million dollar bitcoin will be all the sweeter for it that's a very bullish uh very bullish freak
+
+0:11:29.4 --> 0:11:35.9
+anonymous freak i have one correction i mean it sat sent parody is really not not million
+
+0:11:35.9 --> 0:11:42.9
+dollar bitcoin it's it's it's when one sat equals one cent it'll be all this all the sweeter then
+
+0:11:43.4 --> 0:11:48.1
+i mean it's the same it's the same price right but i think at that point we won't be talking
+
+0:11:48.1 --> 0:11:56.2
+about million dollar bitcoin we'll be talking about yeah one cent sat yeah um speaking yeah
+
+0:11:56.2 --> 0:12:03.1
+i mean i'm all for bitcoiners trying to help fight the virus i think actually bitcoiners have
+
+0:12:03.1 --> 0:12:07.6
+been ahead of the curve when it comes to warning about the virus even though i'm not going to say
+
+0:12:07.6 --> 0:12:14.6
+me me particularly i was very confused up until a couple weeks ago um but uh my my alarm system
+
+0:12:14.6 --> 0:12:18.7
+was definitely going off due to information bitcoiners have been sharing since the middle
+
+0:12:18.7 --> 0:12:25.2
+of january and then on top of that this has been making the rounds i don't know the validity of
+
+0:12:25.2 --> 0:12:33.3
+this study um i don't know uh how much weight we should put behind it but i mean one of the guys
+
+0:12:33.3 --> 0:12:39.4
+pushing the study forward was on tucker carlson last night uh saying that there may be a cure
+
+0:12:40.5 --> 0:12:47.9
+to covet 19 in the form of uh a malaria drug that if taken in conjunction with
+
+0:12:47.9 --> 0:12:54.1
+something like zinc i believe it's like chloroquine right yeah chloroquine elon was pumping it
+
+0:12:54.1 --> 0:13:02.8
+the other day yeah uh apparently there's anecdotes and apparently a study a very a study with a very
+
+0:13:02.8 --> 0:13:10.2
+small, um, uh, testing group, mind you, that is, is claiming that a hundred percent of the people
+
+0:13:10.2 --> 0:13:18.1
+that took this medicine for at least six days were cured of the virus. This would be the second,
+
+0:13:18.3 --> 0:13:24.1
+uh, viral cure ever discovered behind hepatitis C. I believe if it comes to fruition again,
+
+0:13:24.4 --> 0:13:30.5
+I'm not a medical doctor. Uh, I have not seen this play out in real life, but apparently,
+
+0:13:30.5 --> 0:13:36.8
+um that is floating around out there which god i hope it is correct it would be incredible
+
+0:13:37.5 --> 0:13:42.1
+if if it does work and apparently the drug's cheap as fuck so it would wouldn't be hard to
+
+0:13:42.1 --> 0:13:49.3
+proliferate if it is uh successful at curing this virus but keep your skeptical alarms on uh this
+
+0:13:49.3 --> 0:13:55.8
+has yet to be proven in in mass i mean i didn't see it pitched really as a cure like as much as
+
+0:13:55.8 --> 0:14:02.7
+like uh like it reduces everything right so you're like you're like don't die and the symptoms
+
+0:14:02.7 --> 0:14:11.3
+aren't as bad right now during uh during a tucker carlson segment last night some guy got on there
+
+0:14:11.3 --> 0:14:17.3
+and like claimed it was a cure yeah well i don't know i guess we'll see we'll see hopefully hopefully
+
+0:14:17.3 --> 0:14:25.0
+um you know more tangible level goals i spoke to a freak this week who um has been helping out his
+
+0:14:25.0 --> 0:14:30.7
+local grocery store by sanitizing it helping them sanitize the grocery store doesn't take any
+
+0:14:30.7 --> 0:14:38.0
+coating it doesn't take you know it just takes good human you know kindness just kindness just
+
+0:14:38.0 --> 0:14:43.2
+helping out your fellow human and i think that's really powerful yeah i spoke to that freak as well
+
+0:14:43.2 --> 0:14:49.0
+shout out to you we're not gonna dox your twitter handle or anything but uh admirable i told him
+
+0:14:49.0 --> 0:14:55.2
+you're a better man than I I'm just here behind a mic I have not stepped out to uh to clean the
+
+0:14:55.2 --> 0:15:00.9
+community uh where I am made me feel a little a little guilty that I'm not doing enough
+
+0:15:02.7 --> 0:15:09.9
+no yeah i was really proud of that dude cheers to you dude and then another thing we were we
+
+0:15:09.9 --> 0:15:13.6
+were rapping about this before we hit record this is something you're more aware of than i am
+
+0:15:13.6 --> 0:15:22.2
+apparently there's um an open source uh uh crowdsource supercomputer like tech or folding
+
+0:15:22.2 --> 0:15:29.9
+software the yeah explain this folding at home i was obsessed with folding at home before bitcoin
+
+0:15:29.9 --> 0:15:39.7
+um it is the idea is that you can basically lend out your spare compute like your your computer is
+
+0:15:39.7 --> 0:15:44.5
+just sitting there not doing anything um some medical researcher in another part of the world
+
+0:15:44.5 --> 0:15:50.0
+can use your computer to research whatever they're trying to research a lot of times it's
+
+0:15:50.0 --> 0:15:56.5
+sequencing like genetic data and stuff like that um so there's right now there is a coronavirus
+
+0:15:56.5 --> 0:16:04.6
+virus um a bunch of teams researching coronavirus using folding at home and basically like imagine
+
+0:16:04.6 --> 0:16:10.9
+like you're some medical researcher somewhere and you need to access a supercomputer to do
+
+0:16:10.9 --> 0:16:15.7
+your research and to crunch some numbers and you don't have access to it so folding at home allows
+
+0:16:15.7 --> 0:16:21.5
+people to basically donate their computer to that cause it's really cool it it does you know it's
+
+0:16:21.5 --> 0:16:26.8
+not like distributed proof of work it does require trusted third parties but uh it's pretty powerful
+
+0:16:26.8 --> 0:16:32.8
+shit and i encourage everyone to participate if you have you know you have a computer just sitting
+
+0:16:32.8 --> 0:16:38.7
+around you might as well just run folding at home on it and connect yeah that seems really cool
+
+0:16:38.7 --> 0:16:43.4
+something i haven't heard of until somebody brought it up in our our menchies uh i believe
+
+0:16:43.4 --> 0:16:50.8
+on tuesday um what else could we do and we have uh we have people 3d printing there's like people
+
+0:16:50.8 --> 0:16:58.0
+3d printing n95 masks now um on top of the ventilators did you see elon said he's gonna
+
+0:16:58.0 --> 0:17:06.2
+make ventilators as well yes and then well i saw that and on top of the ventilator valves that you're
+
+0:17:06.2 --> 0:17:11.8
+talking about but on top of that i saw gg tweet out uh basically an open source github repository
+
+0:17:11.8 --> 0:17:19.3
+that like we can do it my node to make uh a bitcoin full node from spare parts uh apparently
+
+0:17:19.3 --> 0:17:23.4
+there's a way to make a at-home ventilator from spare parts and there's a github page
+
+0:17:23.4 --> 0:17:28.7
+that gg was sharing um that that shares what you need to buy and how you put it together
+
+0:17:28.7 --> 0:17:35.5
+to create a ventilator at home it's pretty great seeing all these people come together
+
+0:17:35.5 --> 0:17:40.8
+it's not great seeing boston reports out of boston new york that they're already running
+
+0:17:40.8 --> 0:17:47.4
+out of masks and ventilators and basic items um but it is amazing to see the community come
+
+0:17:47.4 --> 0:17:52.3
+together especially since you know a lot of this stuff is protected under patents and everything
+
+0:17:52.3 --> 0:17:58.6
+and people are putting their necks on the line um and that's one of the beauties of 3d printing
+
+0:17:58.6 --> 0:18:03.3
+and free open source software is that you can do it relatively anonymously if you know what you're
+
+0:18:03.3 --> 0:18:10.4
+doing um and the code's out there so uh it's really hard to to stop people from spreading
+
+0:18:10.4 --> 0:18:17.7
+this information especially in times like this uh i mean i think that everyone agrees that any
+
+0:18:17.7 --> 0:18:24.1
+companies that go after these people can go fuck themselves so yeah at a time like this throw all
+
+0:18:24.1 --> 0:18:31.0
+patent inhibitions to the wit and just fuck fuck the patents just go for it send it um that's what
+
+0:18:31.0 --> 0:18:37.7
+like the we talked about it on monday like the ventilator valve producer didn't want to share
+
+0:18:37.7 --> 0:18:46.4
+uh the blueprints to produce the vows yeah fuck them uh so we'll see we'll see this is progressing
+
+0:18:46.4 --> 0:18:56.3
+new york's becoming a bit of a hot spot uh a hub i believe on a more positive note what do you what
+
+0:18:56.3 --> 0:19:05.0
+do you think like i i so so our shout out today very inspiring shout out i think that uh he he
+
+0:19:05.0 --> 0:19:08.9
+hit a good point you know there's going to be a lot of change in this world I think because of
+
+0:19:08.9 --> 0:19:17.8
+this the combination of both the pandemic with the market crisis just markets and turmoil all
+
+0:19:17.8 --> 0:19:23.3
+around the world this house of cards just falling apart we're going to see major major change I
+
+0:19:23.3 --> 0:19:28.3
+think that that gets hastened right that that happens over a short period of time and we've
+
+0:19:28.3 --> 0:19:33.4
+been seeing that over these last couple weeks and I think that will accelerate like what what kind
+
+0:19:33.4 --> 0:19:39.0
+of uh we have 3d printing i think is going to get really big right like video video conferencing
+
+0:19:39.0 --> 0:19:44.9
+will probably get a lot better stuff like vr things like that um you know i was i was watching
+
+0:19:44.9 --> 0:19:53.9
+a movie earlier and people you know the the oscars forbids you from you you can't win an oscar if you
+
+0:19:53.9 --> 0:20:01.4
+don't go to theaters first right but theaters are all closed down right now so does this hasten the
+
+0:20:01.4 --> 0:20:07.3
+ability like is there going to become a renewed focus now on video on demand getting the videos
+
+0:20:07.3 --> 0:20:12.2
+directly online to these online platforms and cutting out theaters uh little things like that
+
+0:20:12.2 --> 0:20:16.0
+like there's going to be all these different industries are going to have major major change
+
+0:20:16.6 --> 0:20:23.5
+and a lot of times in good ways i think that and there may be there may be some turbulence before
+
+0:20:23.5 --> 0:20:27.4
+we get to the good things one thing that this crisis is showing as everybody goes to work
+
+0:20:27.4 --> 0:20:36.1
+uh from home is that it's putting a load on the internet um malik maniunk i believe i'm probably
+
+0:20:36.1 --> 0:20:41.5
+butchering that but he's a bitcoiner uh and he he was describing that he works for an internet
+
+0:20:41.5 --> 0:20:48.0
+service provider and they've had to rush to get uh hardware in place to to keep up with the demand
+
+0:20:48.0 --> 0:20:53.8
+of of a bunch of people using the internet at the same time who would not have been um because of
+
+0:20:53.8 --> 0:20:59.6
+the work from home and everybody being quarantined to their houses uh so there's some externalities
+
+0:20:59.6 --> 0:21:06.3
+there but uh as as people rush to meet the demand of this it'll definitely strengthen the internet
+
+0:21:06.3 --> 0:21:12.1
+uh in the long run in my opinion netflix had to reduce their internet uh their streaming quality
+
+0:21:12.1 --> 0:21:16.9
+in europe because too many people are watching netflix at the same time like 4k netflix
+
+0:21:18.4 --> 0:21:26.3
+yeah it's uh again i mean we're gonna we're gonna find uh a lot of pain points
+
+0:21:26.3 --> 0:21:33.2
+uh like supply chain is one internet uh scalability is another and hopefully
+
+0:21:33.2 --> 0:21:40.2
+work to fix those moving forward um i'm searching here on uh michael krieger's page
+
+0:21:40.2 --> 0:21:49.9
+because i saw he was in a discussion earlier today um yeah so with uh long short trader
+
+0:21:49.9 --> 0:21:58.6
+on twitter and long short trader uh basically tweeted out this is not ideal but it is an
+
+0:21:58.6 --> 0:22:05.2
+externality that has existed in pandemics of of uh past of history you know the black death
+
+0:22:05.2 --> 0:22:11.8
+reduced inequality asset values decline cost of labor spike tremendously um and that helped end
+
+0:22:11.8 --> 0:22:17.1
+feudalism labor gain relative bargaining power and that's what we're seeing now as everybody goes
+
+0:22:17.1 --> 0:22:23.7
+home and people are basically going to be watching like that tweet you shared in a group that we were
+
+0:22:23.7 --> 0:22:29.2
+in earlier as people watch these corporations get bailed out and the rentier class get bailed out
+
+0:22:29.2 --> 0:22:39.1
+And then in turn, they have their landlords coming and asking for rent at the same time.
+
+0:22:39.2 --> 0:22:50.6
+It's going to sort of induce a leverage that hasn't existed before for people who are renting places.
+
+0:22:50.6 --> 0:22:56.8
+and if they if they were to all at once not pay rent it's like the flattening of the curve beam
+
+0:22:56.8 --> 0:23:03.0
+but it was applied to uh paying your rent yeah that was a there's a very clever meme i agree
+
+0:23:03.0 --> 0:23:07.8
+that was a very clever meme um sorry for putting you on the spot there no i mean i think people
+
+0:23:07.8 --> 0:23:16.6
+should you know uh but like there's gonna have to be the the ripple effects of this thing is
+
+0:23:16.6 --> 0:23:20.5
+gonna be for so long people don't realize that that's like it's gonna affect the elections that
+
+0:23:20.5 --> 0:23:26.1
+or november it's going to affect things for years because we have people living paycheck to paycheck
+
+0:23:26.1 --> 0:23:32.3
+we already had this we had this house of cards economic system that was just everyone said it
+
+0:23:32.3 --> 0:23:38.9
+was doing great but it really wasn't right so you have these people that your small businesses are
+
+0:23:38.9 --> 0:23:44.8
+getting fucking wrecked right so all this is going to ripple down um we're going to see lots of store
+
+0:23:44.8 --> 0:23:50.5
+vacancies we're going to you know the real estate market is going to get wrecked um and and this is
+
+0:23:50.5 --> 0:23:56.9
+this is one of those things it's like the real estate is a significant competitor to bitcoin in
+
+0:23:56.9 --> 0:24:02.5
+terms of the store value market and you know i one of the things i like to say about bitcoin is
+
+0:24:02.5 --> 0:24:08.1
+is someone can't slip on on the sidewalk outside of your bitcoin and sue you right but that can
+
+0:24:08.1 --> 0:24:12.5
+happen with real estate and there's all these other externalities like this where it can affect
+
+0:24:12.5 --> 0:24:16.7
+your real estate what happens if your mayor says that you can't collect rent for three months what
+
+0:24:16.7 --> 0:24:22.3
+if your mayor says you can't hike rent or raise rent or do all these other things that can happen
+
+0:24:22.3 --> 0:24:28.0
+with your bitcoin if you self-custody and you take privacy into consideration and all these other
+
+0:24:28.0 --> 0:24:34.6
+things but still it's a significant step up improvement over real estate the other thing is
+
+0:24:34.6 --> 0:24:43.1
+just on a positive note have you noticed there that what gg our boy gg went viral on his
+
+0:24:43.1 --> 0:24:50.6
+dolphins returning to italy's coasts italy um it's amazing what like a little bit of economic
+
+0:24:50.6 --> 0:24:56.3
+disruption can do for the environment like just cleans all the waterways the air gets really nice
+
+0:24:56.3 --> 0:25:04.4
+and everything um so that i guess that's yeah yeah that that tweet was a response to a tweet
+
+0:25:04.4 --> 0:25:10.8
+about the rivers in venice finally being clear for the first time canals for the first time in
+
+0:25:10.8 --> 0:25:16.0
+ages you could see the minnows and the swans returned to the canals for the first time in
+
+0:25:16.0 --> 0:25:22.8
+quite a while um so the the human viruses has persisted for for a little bit and and
+
+0:25:22.8 --> 0:25:28.1
+mother nature is getting back to normal and there's i saw a chart on like the smog over
+
+0:25:28.1 --> 0:25:34.2
+china and it was just like completely cleared up and it's just all gone yeah that's it and there
+
+0:25:34.2 --> 0:25:40.7
+was a stat thrown out there that that like the reduction in uh pollution over the last couple
+
+0:25:40.7 --> 0:25:46.8
+months with china may actually wind up saving 77 000 lives in the long run um just from the
+
+0:25:46.8 --> 0:25:55.9
+reduction of inhaling that pollution um but back to long short trader and michael krieger's
+
+0:25:55.9 --> 0:26:03.8
+discussion um so the the black death uh reduced inequality cost of labor spiked tremendously
+
+0:26:03.8 --> 0:26:08.3
+it helped end feudalism and that paved the way for the protestant reformation
+
+0:26:08.3 --> 0:26:13.7
+and we could honestly like we've been describing you could see something similar play out this time
+
+0:26:13.7 --> 0:26:20.9
+around um and maybe this is what is needed for the bitcoin reformation and that's one thing that
+
+0:26:20.9 --> 0:26:26.7
+tour de meester wrote about uh as a parallel to bitcoin's revolution is the the protestant
+
+0:26:26.7 --> 0:26:32.0
+reformation but as shit hits the fan humpty dumpty falls off the wall all the pieces are
+
+0:26:32.0 --> 0:26:37.4
+laid bare on the ground and as people really begin to understand that hey our financial system and
+
+0:26:37.4 --> 0:26:45.5
+our economy was not really stable or healthy at all? How come a slowdown of a few weeks to a
+
+0:26:45.5 --> 0:26:51.5
+couple of months completely bankrupted a financial system and individuals within that system and
+
+0:26:51.5 --> 0:26:57.0
+corporations within that system? How is that possible? How could we not have the ability to
+
+0:26:57.0 --> 0:27:02.4
+take a break for only a couple weeks? Like you have Boeing asking for bailouts, cruise liners
+
+0:27:02.4 --> 0:27:08.8
+asking for bailouts airlines asking for bailouts it's it's insanity that nobody had cash fuck
+
+0:27:08.8 --> 0:27:16.7
+them let them fail let them hit bankruptcy let somebody else swoop in buy up their their assets
+
+0:27:16.7 --> 0:27:24.3
+and try to run a better business and if i think this is the i mean hurts to say obviously but i
+
+0:27:24.3 --> 0:27:29.4
+mean that's what's got to happen yeah i don't think bailouts continuing to bail out these
+
+0:27:29.4 --> 0:27:36.9
+companies is really going to work and is the cruise line industry really uh really systemically
+
+0:27:36.9 --> 0:27:41.2
+important to our economy i really don't think so i mean definitely fuck the cruise lines right
+
+0:27:41.2 --> 0:27:46.2
+they can just go bankrupt we'll have new cruise lines no one's gonna be short of cruise lines
+
+0:27:46.2 --> 0:27:53.1
+like there'll be plenty but stuff like boeing um i am in the camp of fuck them let them fail
+
+0:27:53.1 --> 0:27:57.7
+but they're just gonna get they're gonna get scooped up by chinese investors that's what's
+
+0:27:57.7 --> 0:27:58.2
+gonna happen
+
+0:28:00.3 --> 0:28:01.8
+China's just gonna come in here
+
+0:28:01.8 --> 0:28:03.5
+and just clean house
+
+0:28:05.9 --> 0:28:06.4
+yeah
+
+0:28:08.2 --> 0:28:08.7
+yeah
+
+0:28:09.9 --> 0:28:10.9
+I mean you could
+
+0:28:10.9 --> 0:28:13.7
+I mean if they're American businesses you could
+
+0:28:13.7 --> 0:28:15.5
+maybe try to I don't know is the government
+
+0:28:15.5 --> 0:28:17.7
+overstepping then if you try to institute something
+
+0:28:17.7 --> 0:28:18.3
+where only
+
+0:28:20.2 --> 0:28:20.8
+American
+
+0:28:22.6 --> 0:28:23.8
+asset holders can buy
+
+0:28:23.8 --> 0:28:24.6
+that who knows
+
+0:28:25.7 --> 0:28:26.6
+that's a good point
+
+0:28:27.5 --> 0:28:31.7
+but don't forget china's shadow banking system they've been buying it with shitty money and
+
+0:28:32.3 --> 0:28:37.6
+they'd be buying it with inflated fiat money as well so that's a oh of course very interesting
+
+0:28:37.6 --> 0:28:44.6
+point you brought up but um no there there is a law in place that for certain national security
+
+0:28:44.6 --> 0:28:51.8
+related issues you can't uh you can't buy you know like foreign investors can't take a majority
+
+0:28:51.8 --> 0:28:55.8
+stake so i wonder if they'll enact that i mean i look it looks like they're just going to bail
+
+0:28:55.8 --> 0:29:01.0
+them all out they're just gonna completely bail them all out then they'll send us each a check
+
+0:29:01.0 --> 0:29:09.4
+for two thousand dollars um and call it even and that'll be that yeah so let's talk about that two
+
+0:29:09.4 --> 0:29:16.3
+trillion dollar uh stimulus package from the federal government some fiscal stimulus uh they
+
+0:29:16.3 --> 0:29:21.7
+want to do some small business loans i think to the tune of 500 billion uh maybe more potentially
+
+0:29:21.7 --> 0:29:27.9
+more i forget exactly the exact numbers but i want to extend small business loans and then
+
+0:29:27.9 --> 0:29:31.8
+uh make sure people have paid sick leave and stuff like that and then
+
+0:29:33.0 --> 0:29:37.3
+helicopter movies helicopter movie helicopter money is on the table as well like you just
+
+0:29:37.3 --> 0:29:44.6
+described uh freedom dividend freedom dividend american adults are going to get two thousand
+
+0:29:44.6 --> 0:29:50.7
+dollars a month is that one thousand every two weeks and a thousand dollars for each child as
+
+0:29:50.7 --> 0:29:55.5
+well so my wife and i are going to bank five thousand dollars a month uh if this if this
+
+0:29:55.5 --> 0:30:02.3
+does get passed again it has been presented to what awful brag it has been presented to
+
+0:30:02.8 --> 0:30:08.8
+uh congress i believe it passed the house now it's sitting in congress and just whether or not
+
+0:30:08.8 --> 0:30:12.5
+that's going to pass and that's actually a good segue into the price of bitcoin today like
+
+0:30:12.5 --> 0:30:20.9
+again we don't like to uh especially during intraday moves try to uh explain why the price
+
+0:30:20.9 --> 0:30:26.8
+moved with certain narratives but uh we have been saying that bitcoin would sell off in a recession
+
+0:30:27.7 --> 0:30:32.9
+and that has played out it's been moving in lockstep with equities and other asset classes
+
+0:30:32.9 --> 0:30:40.5
+as the markets have been falling bitcoin really is an insurance policy against really fucking up
+
+0:30:40.5 --> 0:30:44.7
+the money and a lot of people seem to think that ubi would be really fucking up the money
+
+0:30:44.7 --> 0:30:49.5
+printing money out of thin air and just dropping it air dropping it in people's bank accounts
+
+0:30:50.2 --> 0:30:56.5
+that is more of an impetus for a bullish run of bitcoin in my opinion and today and again this
+
+0:30:56.5 --> 0:31:03.3
+intraday one day uh it seems that bitcoin sort of broke away from the the lockstep correlation
+
+0:31:03.3 --> 0:31:09.0
+with equities that has been following for the last couple weeks the smp didn't dump six percent
+
+0:31:09.0 --> 0:31:15.6
+it was up half a percent right so it's like kinda it's like kinda decoupling a little bit
+
+0:31:15.6 --> 0:31:21.8
+um but i mean look if they want to give if they want to give your family 90 million sats
+
+0:31:22.6 --> 0:31:28.0
+um then so be it you know like they're just hastening the fall of the u.s dollar in comparison
+
+0:31:28.0 --> 0:31:33.8
+to bitcoin um but are we bad are we bad people if we take our freedom dividend by stack sats with it
+
+0:31:33.8 --> 0:31:38.9
+i already did i i'm hoping they i hope they follow through on their fucking plans because
+
+0:31:38.9 --> 0:31:42.5
+i already spent it on bitcoin i already converted my bad money into good money
+
+0:31:43.4 --> 0:31:51.6
+and you know i look at the end of the day we had a panic there's a pandemic um obviously bitcoin's
+
+0:31:51.6 --> 0:31:57.0
+going to sell off it sold off more than everything else because it's a fucking free market right
+
+0:31:57.0 --> 0:32:02.8
+it's free market money going through its adoption phase heavy volatility in times of volatile times
+
+0:32:02.8 --> 0:32:09.0
+right and it actually got to rip off the band-aid right it got to fall 50 there's no circuit breakers
+
+0:32:09.0 --> 0:32:16.3
+in bitcoin it trades 24 7 so every while everything else is going to keep grinding down bitcoin got
+
+0:32:16.3 --> 0:32:24.6
+hit hard already so it could set up this situation here um where the leveraged people the weak hands
+
+0:32:24.6 --> 0:32:32.1
+they all sold in that that bloodbath and and now we have people you know there's stories all over
+
+0:32:32.1 --> 0:32:38.8
+of people you know trying to get cash out of banks um i i see that as a parallel to bitcoin
+
+0:32:38.8 --> 0:32:43.7
+because with bitcoin there's two ways to get there's two ways to get money out of your bank
+
+0:32:43.7 --> 0:32:49.4
+account you can withdraw cash or you can withdraw bitcoin you can convert it into bitcoin and take
+
+0:32:49.4 --> 0:32:52.6
+custody of that bitcoin those are the only two ways you can take money out of your bank account
+
+0:32:54.9 --> 0:33:04.3
+yeah and i think that the mad dash for cash uh is a bit overblown like it the banking system is such
+
+0:33:04.3 --> 0:33:08.7
+that it doesn't really matter if you have cash like they're gonna keep the digital banking system
+
+0:33:08.7 --> 0:33:15.0
+to float like it's just numbers in a computer at this point like the cash runs on banks during the
+
+0:33:15.0 --> 0:33:20.0
+depression era were actually important because they had to have gold reserves to back up that
+
+0:33:20.0 --> 0:33:25.0
+cash where today that just simply isn't true there's zero reserve requirements um they'll just
+
+0:33:25.0 --> 0:33:30.2
+they'll just put the numbers in the computer and just print more cash and put it in the atms
+
+0:33:30.2 --> 0:33:38.8
+i had this i had this thought process yesterday that there's no way to hold fiat in a non-custodial
+
+0:33:38.8 --> 0:33:45.5
+way like even if you hold cash they can just increase the numbers on the other side so it
+
+0:33:45.5 --> 0:33:51.8
+doesn't really there's no non-custodial way the only way you can non-custodial store your wealth
+
+0:33:51.8 --> 0:33:58.3
+is is bitcoin because even with real estate you have to rely on you know an authority of you know
+
+0:33:58.3 --> 0:34:04.1
+whatever your region is that dictates that you own that real estate and gold gold that's oh yeah
+
+0:34:04.1 --> 0:34:11.9
+and gold of course gold and silver and copper right yeah metals yeah that's actually another
+
+0:34:11.9 --> 0:34:18.2
+important thing um the the paper price of gold was definitely falling this week but there there
+
+0:34:18.2 --> 0:34:23.4
+were reports that actually acquiring physical bullion was quite hard and the premiums on the
+
+0:34:23.4 --> 0:34:30.7
+physical gold compared to the paper gold prices was was uh there was a big delta there in in the
+
+0:34:30.7 --> 0:34:38.1
+difference of prices that you see on c cnbc's ticker and what actual uh physical bullion
+
+0:34:38.1 --> 0:34:43.5
+salespeople were selling the gold for yeah and it was sold out in a lot of places you couldn't
+
+0:34:43.5 --> 0:34:53.0
+get physical gold but meanwhile gold didn't really move today gold is down 0.8 percent today
+
+0:34:54.1 --> 0:34:55.3
+Again, it's claims on
+
+0:34:55.3 --> 0:34:57.0
+It's paper claims on gold
+
+0:34:57.7 --> 0:34:59.2
+Gold ETFs and stuff like that
+
+0:34:59.2 --> 0:34:59.8
+Sure
+
+0:35:00.9 --> 0:35:02.6
+You have to go to your local bullion dealer
+
+0:35:02.6 --> 0:35:04.7
+To get an actual price of the physical
+
+0:35:05.5 --> 0:35:07.3
+Sounds like a major negative to me
+
+0:35:08.3 --> 0:35:08.9
+Yeah, yeah
+
+0:35:08.9 --> 0:35:11.2
+I mean, it's much easier to stack sats
+
+0:35:11.2 --> 0:35:12.4
+And send them to a personal wallet
+
+0:35:14.4 --> 0:35:15.4
+Use the cash app
+
+0:35:16.5 --> 0:35:17.7
+What else was I going to go into?
+
+0:35:17.8 --> 0:35:18.3
+I had something
+
+0:35:19.3 --> 0:35:20.6
+Something I wanted to roll into
+
+0:35:22.1 --> 0:35:29.3
+think marty think can't think we can talk about how they're gonna a little hazy take away all of
+
+0:35:29.3 --> 0:35:34.5
+our privacy using the that is what i wanted to roll into that is what i wanted to roll into
+
+0:35:34.5 --> 0:35:39.4
+thank you we're on the same wavelength here yes be aware um there are many reports it's already
+
+0:35:39.4 --> 0:35:45.8
+happening in israel israel gave up uh israel citizens uh basically are being their cell
+
+0:35:45.8 --> 0:35:51.7
+phone data is being tracked so that they can try to and austria and china and austria and china
+
+0:35:51.7 --> 0:35:57.2
+china was the first to do it but they're using cell phone tracking data to identify who's got
+
+0:35:57.2 --> 0:36:03.4
+the rona and who you need to stay away from uh and that they're thinking about doing it here in
+
+0:36:03.4 --> 0:36:09.0
+the states there was reports of the government speaking with google facebook other uh internet
+
+0:36:09.0 --> 0:36:14.3
+probably tech companies apple was left out of that article but i would be surprised if apple wasn't
+
+0:36:14.3 --> 0:36:18.6
+uh consult yeah so the conversations are underway and then there's rumors
+
+0:36:18.6 --> 0:36:25.7
+there's an ama thread with uh bill gates oh my god about about his response to
+
+0:36:25.7 --> 0:36:35.3
+uh the coronavirus and he's talking about digital certificates which uh which let the rest of the
+
+0:36:35.3 --> 0:36:40.9
+world know whether or not you had corona were cured of it and then if their vaccine comes out
+
+0:36:40.9 --> 0:36:46.8
+whether or not you got the vaccine and then people below that ama comment from bill gates
+
+0:36:46.8 --> 0:36:54.0
+basically shared some patents uh of that around his id 2020 campaign which want to microchip you
+
+0:36:54.0 --> 0:36:58.4
+i'm not i'm not getting the chip i'm not getting the chip i'm not gonna live in the pod i'm not
+
+0:36:58.4 --> 0:37:06.0
+gonna eat the bugs i'm not getting the chip yeah so be aware this is i mean we've said this last
+
+0:37:06.0 --> 0:37:10.8
+couple of weeks it's black it is a very tense situation yeah it's black mirror but it's it's
+
+0:37:10.8 --> 0:37:16.7
+very tense situation it's very confusing situation there's a lot of fear out there and fear is used
+
+0:37:16.7 --> 0:37:21.0
+in leverage to take away your civil liberties it happened after 9-11 with the patriot act
+
+0:37:21.0 --> 0:37:27.1
+and you would be naive to think that the powers that be would not leverage the fear around this
+
+0:37:27.1 --> 0:37:31.5
+virus to take away some more of your civil liberties at the very least they're definitely
+
+0:37:31.5 --> 0:37:38.1
+going to pass that earn it act that's going through right now which are they really it's
+
+0:37:38.1 --> 0:37:44.6
+anti-encryption and also social media moderation stuff so you you mix those two together right now
+
+0:37:44.6 --> 0:37:51.2
+during this crisis and uh because like i look i love free speech and i'm full support of free
+
+0:37:51.2 --> 0:37:58.1
+speech but social media is a fucking cesspool right now so they're going to be able to and and
+
+0:37:58.1 --> 0:38:04.5
+i i respect the right for it to be accessible you know and i think it should always be and
+
+0:38:04.5 --> 0:38:08.8
+no one should be able to control it but they're going to use that they're going to use that they're
+
+0:38:08.8 --> 0:38:14.8
+going to use this fear and earn it act will definitely pass and and you know and i think
+
+0:38:14.8 --> 0:38:18.8
+they're going to go farther it's going to be bad like they're going to go hard and at the end of
+
+0:38:18.8 --> 0:38:25.2
+the day like the only really way the only real way to fight back is free open source software
+
+0:38:25.2 --> 0:38:31.8
+and and and running it and contributing to it and supporting it like that's the only way we
+
+0:38:31.8 --> 0:38:37.2
+move forward here um and and hopefully open hardware to you know leveraging 3d printing
+
+0:38:37.2 --> 0:38:42.9
+and whatnot um because it's a very defeatist mindset there's no way we could stop the erin
+
+0:38:42.9 --> 0:38:47.7
+act from getting through you know we can try we should try everyone should try you know call your
+
+0:38:47.7 --> 0:38:56.8
+local congressman but i you know bitcoin is what keeps me sane right now free open source software
+
+0:38:56.8 --> 0:39:03.5
+is what keeps me sane because that we is tangible we can do that uh the whole politics thing you
+
+0:39:03.5 --> 0:39:10.6
+know seems like it's uh a bit of a lost cause especially when you see like you see some you
+
+0:39:10.6 --> 0:39:15.7
+see so many bitcoiners are just calling on the government to just come in you know and
+
+0:39:15.7 --> 0:39:23.5
+and we're supposed to be on the extreme side of that uh so i don't know we'll see hope i'm wrong
+
+0:39:24.8 --> 0:39:29.0
+i've done a pretty good job of self-quarantine without the government telling me what to do
+
+0:39:30.1 --> 0:39:37.8
+it's not that hard freaks no i didn't i mean hopefully the calamity of the situation the
+
+0:39:37.8 --> 0:39:44.7
+financial calamity that's unfolding right now again induces a crisis of confidence in these
+
+0:39:44.7 --> 0:39:49.4
+institutions that makes anything they pass ephemeral it's just like all right fuck you
+
+0:39:49.4 --> 0:39:54.3
+you don't know what you're doing you guys have that's something i love that i'm drinking whiskey
+
+0:39:54.3 --> 0:40:02.1
+on this one i'm getting all riled up me too bro me too like fuck these people they got us into
+
+0:40:02.1 --> 0:40:07.5
+this situation they like their incompetence has led us to the state of fear and they want to
+
+0:40:08.4 --> 0:40:09.7
+increase their power
+
+0:40:10.4 --> 0:40:11.7
+leveraging that fear
+
+0:40:11.7 --> 0:40:14.5
+to be more
+
+0:40:14.5 --> 0:40:16.8
+incompetent in the future and more Orwellian
+
+0:40:16.8 --> 0:40:18.6
+in the future. Don't let them. Fuck these
+
+0:40:18.6 --> 0:40:19.8
+people. And hopefully
+
+0:40:20.9 --> 0:40:22.7
+I mean I don't want
+
+0:40:23.4 --> 0:40:24.7
+I don't want to say hopefully
+
+0:40:24.7 --> 0:40:26.5
+but hopefully if
+
+0:40:26.5 --> 0:40:28.7
+the financial system does
+
+0:40:28.7 --> 0:40:30.7
+falter to a certain extent
+
+0:40:30.7 --> 0:40:32.5
+people do realize
+
+0:40:32.5 --> 0:40:34.5
+who the culprits are and why it got
+
+0:40:34.5 --> 0:40:35.9
+that bad and it was
+
+0:40:35.9 --> 0:40:45.1
+uh kleptocrats kleptocratic elites uh with very bad incentives and a lust for power psychopaths
+
+0:40:45.1 --> 0:40:50.6
+with the lust for power who got us in this position you me the average joe the freaks
+
+0:40:50.6 --> 0:40:54.6
+listening to this podcast we just want to go about our lives hang out with our families be good
+
+0:40:54.6 --> 0:41:00.4
+people hold the door the people in charge have a lust for power they are psychopaths and they want
+
+0:41:00.4 --> 0:41:06.8
+to control you and the fucked up thing is they're going to use this shit to try and leverage your
+
+0:41:06.8 --> 0:41:11.2
+fear to try to control you more it's fucked up successful marty they're going to be successful
+
+0:41:11.2 --> 0:41:15.8
+we're going to get we're going to get a lot new people a lot of new people who realize all of
+
+0:41:15.8 --> 0:41:21.4
+this you know but there's going to be way more that are just scared and just want to go into the
+
+0:41:21.4 --> 0:41:27.3
+arms um of those of those of those people that's what's going to happen right we're going to see
+
+0:41:27.3 --> 0:41:31.8
+that we saw that after september 11th we see that after every major crisis and it's going to happen
+
+0:41:31.8 --> 0:41:37.2
+again and and i i already see them rewriting have you like if you look at mainstream media right now
+
+0:41:37.2 --> 0:41:43.0
+like how could no one could have known it was going to be this bad a month ago two months ago
+
+0:41:43.0 --> 0:41:47.3
+no one could have known no one saw it coming there was no way to prepare more than this
+
+0:41:47.3 --> 0:41:52.2
+right and read the bent read the bent the market was in perfect condition and it just
+
+0:41:52.2 --> 0:41:58.5
+just this the rona came out of nowhere just hit it we no one could have expected that it was a
+
+0:41:58.5 --> 0:42:03.2
+black swan no one could have expected it we're already seeing it happen we're already seeing
+
+0:42:03.2 --> 0:42:09.8
+it play out we're just here for your safety you know what we got to attack that black swan with
+
+0:42:09.8 --> 0:42:15.3
+another black swan of people uh learning about what's up and actually standing up for their
+
+0:42:15.3 --> 0:42:19.0
+rights speak up freaks we say this a lot they're coming for this shit
+
+0:42:21.2 --> 0:42:25.7
+they're gonna they're gonna take your civil liberties more and they're gonna put the chip
+
+0:42:25.7 --> 0:42:29.8
+in you they're about to put a fucking chip in you do you want the chip in you i will not have the
+
+0:42:29.8 --> 0:42:37.1
+chip no chip for me the patent for the chip is there they're just waiting for for you to be
+
+0:42:37.1 --> 0:42:42.0
+afraid enough to be like okay put the chip at me if you're scared if you want to have a discussion
+
+0:42:42.0 --> 0:42:47.0
+about a chip it needs to be free open source software then we could have a discussion about
+
+0:42:47.0 --> 0:42:54.8
+the chip but just still not gonna happen ah fuck man all right let's get on to some bitcoin stuff
+
+0:42:54.8 --> 0:43:00.4
+i'm getting too riled up here i'm sure i'll go on another rant later uh this is pretty dope casa
+
+0:43:00.4 --> 0:43:05.0
+they open source their node um so now you can build your own casa node something we've all
+
+0:43:05.0 --> 0:43:08.9
+been waiting for uh you got cc'd in their tweet when they announced that how'd that feel
+
+0:43:10.2 --> 0:43:18.5
+i made it ma it happened um i actually was about to get my casa node 2 and then the rona hit and
+
+0:43:18.5 --> 0:43:24.3
+i didn't get it um so i'm not sure if they cc'd me for that or they cc'd me because i
+
+0:43:24.3 --> 0:43:31.6
+have i plan uh for this quarantine i plan to make you freaks a bunch of build your own node videos
+
+0:43:32.3 --> 0:43:40.1
+um we have ronin dojo my node and raspi blitz and now i will also do this one as well we will also
+
+0:43:40.1 --> 0:43:46.1
+we'll build a casa node um also shout out to crypto cloaks who made a pretty cool
+
+0:43:46.8 --> 0:43:52.7
+pretty cool case for them uh and crypto cloaks is sending me one i told them they were like what do
+
+0:43:52.7 --> 0:43:58.0
+you want it to be designed as i was like surprise me i just want to i want to get surprised so i'm
+
+0:43:58.0 --> 0:44:03.4
+excited to so i'm gonna i'll showcase that in the guide as well um but so crypto cloaks what they do
+
+0:44:03.4 --> 0:44:10.4
+is they 3d print different bitcoin accessories so the the main things are like node cases and
+
+0:44:10.4 --> 0:44:16.3
+hardware while it mounts pretty cool yeah it's pretty dope pretty dope company shout out the
+
+0:44:16.3 --> 0:44:23.4
+crypto cloaks um i'm excited for the my node uh tutorial my my node is on its way with my google
+
+0:44:24.2 --> 0:44:29.1
+uh what did i get a pixel 3a is that what you got oh yeah low time preference very good
+
+0:44:30.7 --> 0:44:36.9
+yeah i'm so very excited to get that going uh i got i got some cold card mark threes on the way
+
+0:44:36.9 --> 0:44:44.1
+too i forgot to mention that to you you spoke to rodolfo yeah awesome who speaking of rodolfo
+
+0:44:44.1 --> 0:44:48.3
+we're gonna hop on on the horn with him next week just have a powwow with him early next week
+
+0:44:48.3 --> 0:44:50.1
+That'll be out on Tuesday, I believe.
+
+0:44:50.9 --> 0:44:53.7
+You got very giddy about the nitrile gloves reference.
+
+0:44:54.6 --> 0:44:56.7
+Everyone go, buy nitrile gloves.
+
+0:44:56.7 --> 0:44:57.5
+They're the best gloves.
+
+0:44:59.0 --> 0:45:01.5
+They break way less than latex gloves.
+
+0:45:01.9 --> 0:45:07.1
+um yeah no the casa node open sourcing the casa node is very good you know for them it was it
+
+0:45:07.1 --> 0:45:12.5
+seems like it was it was more of a distraction and and this way anyone can build it if they
+
+0:45:12.5 --> 0:45:17.6
+want to build it and they can focus on the the multi-sig side i do hope that in the future we
+
+0:45:17.6 --> 0:45:21.3
+we do see them make it so you can use their multi-sig product with your own node
+
+0:45:21.3 --> 0:45:28.2
+um so hopefully that's not out of the question yet we shall see um i will post uh in the show
+
+0:45:28.2 --> 0:45:35.2
+notes uh we will we'll post links to how to uh which parts to buy if you want to build your own
+
+0:45:35.2 --> 0:45:41.2
+node um and follow along with the guides so if you want to do that you should go do that
+
+0:45:41.2 --> 0:45:48.4
+um supposedly amazon isn't going to allow non-emergency products to be fulfilled through
+
+0:45:48.4 --> 0:45:53.3
+their shipping centers so sellers will have to sell directly uh will have to ship directly
+
+0:45:53.3 --> 0:46:00.6
+um so there might be like a run on raspberry pi 4s so if you are consider following along in the
+
+0:46:00.6 --> 0:46:08.0
+guide maybe go out and buy it that the total cost of of my parts list is like 260 you can get it a
+
+0:46:08.0 --> 0:46:15.2
+little bit lower um but i like getting a bougie ssd i think it's important so i just you know
+
+0:46:15.2 --> 0:46:22.0
+low time preference you don't want your ssd to be a shitty ssd yeah don't skip on the ssd
+
+0:46:23.1 --> 0:46:29.4
+uh but if you if you if you have to skimp on it don't worry about it this was really this was
+
+0:46:29.4 --> 0:46:35.0
+really encouraging to see a couple of lawyers did an op-ed on bitcoin magazine this week talking
+
+0:46:35.0 --> 0:46:40.9
+about bitcoin fungibility mixing and legal limits on maintaining privacy sasha hotter and rafael
+
+0:46:40.9 --> 0:46:46.2
+yacobi and it was just a very encouraging article to see from from lawyers and and how they're
+
+0:46:46.2 --> 0:46:51.9
+approaching coin joining and the importance for privacy uh in free speech at the end of the day
+
+0:46:51.9 --> 0:46:58.7
+when it comes to bitcoin no and it's what we've said on here a lot is that coin join isn't mixing
+
+0:46:58.7 --> 0:47:05.4
+it's it's it's just an it's a it's a bitcoin batch it's a transaction type yeah it's just
+
+0:47:05.4 --> 0:47:12.8
+you're just sending bitcoin um with a with a group of people uh and and what they said really
+
+0:47:12.8 --> 0:47:18.3
+i i thought it was well framed the way they said it was that it's no different than telling people
+
+0:47:18.3 --> 0:47:22.8
+they shouldn't reuse addresses like we don't go all we don't all go around reusing addresses
+
+0:47:24.3 --> 0:47:31.2
+unless it's ethereum and then you know because you're just exposing all of you we don't have
+
+0:47:31.2 --> 0:47:35.8
+that on us we're going to talk about that what are we going to talk about oh the the rube goldberg
+
+0:47:35.8 --> 0:47:42.6
+machine yeah yeah we will talk about that but anyway it's back to an important topic marty
+
+0:47:42.6 --> 0:47:48.8
+um i guess i kind of side railed us it's it's just like telling people not to reuse addresses
+
+0:47:48.8 --> 0:47:56.6
+it's it's common sense privacy benefit and it's it's not a suspicious transaction and
+
+0:47:56.6 --> 0:48:04.2
+shouldn't be treated as a suspicious transaction yes and i i really liked uh the second paragraph
+
+0:48:04.2 --> 0:48:08.6
+of the conclusion maintaining bitcoin's fungibility is arguably a necessity for
+
+0:48:08.6 --> 0:48:13.3
+bitcoin to achieve one of its core value propositions freedom bitcoin is the currency
+
+0:48:13.3 --> 0:48:18.1
+of the internet and the internet is or should be free and global not all countries have the benefit
+
+0:48:18.1 --> 0:48:23.0
+of a strong and stable financial system or a trustworthy government when privacy is eroded
+
+0:48:23.0 --> 0:48:28.9
+so is freedom of speech and association we lose our privacy every day as we agree to use custodial
+
+0:48:28.9 --> 0:48:34.2
+bitcoin solutions privacy and data security are not suspicious they are responsible actions that
+
+0:48:34.2 --> 0:48:38.6
+individuals should be encouraged to take to help protect our identities against hackers from
+
+0:48:38.6 --> 0:48:50.1
+america and abroad fuck yes i agree shout out to um sasha and rafael did you meet rafael
+
+0:48:52.2 --> 0:48:58.4
+i think i met him in san francisco i met him in san francisco i don't want to i don't want to say
+
+0:48:58.4 --> 0:49:03.2
+no if i have met him before i said i said i thought i met him in dallas but i met him in
+
+0:49:03.2 --> 0:49:09.9
+san francisco he's a good dude um but yeah it was everyone should go read that uh they did a really
+
+0:49:09.9 --> 0:49:14.6
+great job with it it was a really good write-up uh yeah obviously we'll link to that in the show
+
+0:49:14.6 --> 0:49:22.8
+notes and on that on that note whirlpool volume is we we're about to break or probably broke during
+
+0:49:22.8 --> 0:49:32.1
+this podcast um the all-time high of january and february combined uh on march 19th we still have
+
+0:49:32.1 --> 0:49:37.6
+10 days left and the volume has has breached that so it's good to see i think you know maybe this
+
+0:49:37.6 --> 0:49:42.6
+quarantine is leading more people to running their nodes running their own node and and using coin
+
+0:49:42.6 --> 0:49:50.0
+join for the first time and uh like yes i want to see that line go vertical i am uh i'm going to be
+
+0:49:50.0 --> 0:49:57.1
+joining the the people adding to that line as soon as my node gets here awesome i'm excited this
+
+0:49:57.1 --> 0:50:01.8
+this is something i'm very excited to hear your thoughts on you you had your first bitcoin
+
+0:50:01.8 --> 0:50:08.2
+vr meetup experience this week there's another one on saturday it's a btc pay vr presentation
+
+0:50:08.2 --> 0:50:16.5
+you attended the socratic meetup uh on tuesday what was that like dude well first of all i was
+
+0:50:16.5 --> 0:50:21.4
+one of the few people in there that have been i mean i i doubt that many people in there had
+
+0:50:21.4 --> 0:50:26.5
+been to bit devs specifically in new york bit devs which is the original the original bit devs
+
+0:50:26.5 --> 0:50:35.5
+um it was awesome it beat my expectations they did a great job um udi uh michael folkson
+
+0:50:35.5 --> 0:50:41.8
+e-currency holder andrew yang i saw i saw andrew chow was giving a presentation
+
+0:50:41.8 --> 0:50:50.1
+yeah well andrew was there he was in the audience but he spoke a lot um open noms was there spoke a
+
+0:50:50.1 --> 0:50:57.0
+lot which is really good uh who's great waxwing was there um it was fantastic my eyes hurt a
+
+0:50:57.0 --> 0:51:02.9
+little bit afterwards uh you couldn't get drinks with the boys afterwards you know and girls like
+
+0:51:02.9 --> 0:51:08.4
+you couldn't like that was just obviously we're in virtual reality and i love that part of bit devs
+
+0:51:08.4 --> 0:51:17.6
+right um the actual looking at people and seeing who was speaking was more difficult uh than real
+
+0:51:17.6 --> 0:51:24.3
+life when you can clearly tell who is speaking um well even even epic devs new york when the
+
+0:51:24.3 --> 0:51:28.8
+mics are in play you really don't know where it's coming from yeah sometimes you don't uh but it's
+
+0:51:28.8 --> 0:51:33.9
+way easier to figure out and pinpoint on on this they try and be subtle about it there's like you
+
+0:51:33.9 --> 0:51:37.7
+can see their mouths move and stuff but it's like you got to look at all the different avatars to
+
+0:51:37.7 --> 0:51:42.5
+figure out whose mouth's moving like it should have like a little mic on the top um but it was
+
+0:51:42.5 --> 0:51:49.0
+great i thought it was really cool um and it and it is a glimpse into the future you know i was
+
+0:51:49.0 --> 0:51:54.8
+honored to be a part of the first one and i look forward to the next one hopefully we have a real
+
+0:51:54.8 --> 0:52:03.0
+bit dev soon uh because it this this did help my withdrawal pangs but i would i you know i miss my
+
+0:52:03.0 --> 0:52:11.9
+my uh the new york city bitcoiners um but it was it was good and the headset dude fuck facebook
+
+0:52:11.9 --> 0:52:18.0
+but they made a nice vr headset like this thing is like you can tell the tech you're gonna be
+
+0:52:18.0 --> 0:52:22.1
+you're gonna be one of the facebook drones in that picture of zuck walking by everybody wearing
+
+0:52:22.1 --> 0:52:27.6
+the oculus dude no no no i don't have a facebook account i don't have an instagram account i have
+
+0:52:27.6 --> 0:52:33.4
+an oculus account which is a subsidiary of facebook but but the the quality of the hardware
+
+0:52:33.4 --> 0:52:38.5
+is just it's fantastic like it tracks your motion really well it is pretty immersive like the
+
+0:52:38.5 --> 0:52:43.0
+graphics could be a little bit better um you know all these little things could be better it's
+
+0:52:43.0 --> 0:52:48.3
+clearly like a proof of concept but it's a very strong proof of concept you're getting in the pod
+
+0:52:48.3 --> 0:52:53.7
+bro i'm getting i'm not in the pod yet i'm not in the bottom i'm not in a pod i'm just got goggles
+
+0:52:53.7 --> 0:53:01.1
+on and and two handheld things the motion tracking on the hands great fantastic you see i'm yanking
+
+0:53:01.1 --> 0:53:06.8
+your leg here i've been buying so much hardware in this quarantine like i'm like fuck can i can
+
+0:53:06.8 --> 0:53:08.6
+Can I justify buying an Oculus now at this point?
+
+0:53:08.8 --> 0:53:09.6
+I think I'm going to have to.
+
+0:53:09.8 --> 0:53:10.8
+Are they going to get expensive?
+
+0:53:11.7 --> 0:53:13.9
+Yeah, I mean, I FOMO bought one last weekend
+
+0:53:13.9 --> 0:53:15.5
+because I thought they were going to go up in price.
+
+0:53:15.6 --> 0:53:19.7
+They were already having a supply shortage before it happened.
+
+0:53:21.4 --> 0:53:24.1
+But yeah, like I said, I'm really impressed with it.
+
+0:53:24.1 --> 0:53:28.4
+I had low expectations for whatever it's worth, but they beat them. it you know the most
+
+0:53:29.4 --> 0:53:31.8
+In terms of games and stuff, it's like whatever.
+
+0:53:32.4 --> 0:53:33.8
+Maybe you'll like one or two games.
+
+0:53:33.8 --> 0:53:41.8
+uh but the but the actual like it it is a step above video conferencing it feels more
+
+0:53:43.4 --> 0:53:50.2
+real right it feels more like what what a in-person kind of relationship would be like
+
+0:53:51.9 --> 0:53:57.9
+yeah so um if you guys want to go to the next vr meetup shout out to udi worth myers really
+
+0:53:57.9 --> 0:54:02.1
+taking this bull by the horns and set up a lot of these and try to push this forward
+
+0:54:02.1 --> 0:54:09.5
+brick kelly from btc pay server uh will be hosting this saturday's vr meetup and they're going to
+
+0:54:09.5 --> 0:54:14.8
+talk about btc pay new features that make it uh much more than just a payment processor yeah and
+
+0:54:14.8 --> 0:54:20.5
+that's basically the gist of this meetup is btc pay server beyond a payment processor and actually
+
+0:54:20.5 --> 0:54:24.8
+helping you build a full business stack what's really cool i just want to add one more thing
+
+0:54:24.8 --> 0:54:31.3
+what's really cool is you put on the headset and you it has like six cameras on the front which is
+
+0:54:31.3 --> 0:54:38.3
+not really cool because it's facebook cameras so whatever uh take that into account um but you can
+
+0:54:38.3 --> 0:54:44.9
+you draw a line around like your living room area about like where you're going to hit the things
+
+0:54:45.4 --> 0:54:50.5
+and it warns you in the headset if you like walk if you're about to like walk into the wall or
+
+0:54:50.5 --> 0:54:56.2
+something you're about to walk into the tv walk into the couch a wall shows up and like when you
+
+0:54:56.2 --> 0:55:00.3
+stick your head through it activates the cameras and you can see around you it like completely
+
+0:55:00.3 --> 0:55:05.1
+alerts you when you're walking through that thing and i think that's a key element here because
+
+0:55:05.7 --> 0:55:11.6
+we aren't in pods right we aren't in like a safe place when we're in this vr and you need to make
+
+0:55:11.6 --> 0:55:17.0
+stop trying to rationalize it man and the other thing is the other thing is they say no pets but
+
+0:55:17.0 --> 0:55:21.4
+like fuck that shit i'm in quarantine i have dogs i love my dogs like i'm not gonna like lock them
+
+0:55:21.4 --> 0:55:27.2
+out of the room when i do vr it is very dangerous when you do have the dogs uh they get attracted
+
+0:55:27.2 --> 0:55:32.0
+to you like moving your hands and shit and like they come in and trip you and yeah when you have
+
+0:55:32.0 --> 0:55:37.9
+the vr on but overall great experience hey practice some safety with your dogs all right can you can
+
+0:55:37.9 --> 0:55:42.3
+you put any trackers on your dog so you can see them in the vr space uh me and my lady we practice
+
+0:55:42.3 --> 0:55:47.5
+a very important rule i think in dog ownership is that you should be able to trip over your dog in
+
+0:55:47.5 --> 0:55:53.5
+the kitchen and hurt yourself not the dog that's like that's my size rule when it comes to dogs
+
+0:55:53.5 --> 0:55:56.2
+You should be the one who gets hurt, not the dog.
+
+0:55:56.4 --> 0:55:57.4
+So I'm cool with it.
+
+0:55:57.8 --> 0:55:58.6
+Take that risk.
+
+0:55:58.8 --> 0:55:59.7
+Don't buy little shit dogs.
+
+0:56:01.1 --> 0:56:04.6
+Yeah, I'm a fan of that that i'm a stick as well and that that rule um heuristic as well, that rule.
+
+0:56:06.7 --> 0:56:11.8
+Staying on the Bitcoin news, or not news, Bitcoin topics.
+
+0:56:12.2 --> 0:56:13.4
+I wrote about this in today's bent.
+
+0:56:13.6 --> 0:56:16.6
+Sorry that the bents have been getting out later and later,
+
+0:56:16.6 --> 0:56:17.9
+the last couple of weeks.
+
+0:56:18.0 --> 0:56:19.8
+The adjustment to quarantine life has been...
+
+0:56:19.8 --> 0:56:21.6
+You released it at 3.30.
+
+0:56:23.8 --> 0:56:28.9
+released at 3 30 well this morning in my defense uh this morning i woke up to a text from a good friend from
+
+0:56:28.9 --> 0:56:34.4
+barstool sports caleb presley he texted me at 9 a.m was like it was like yo do you want to do
+
+0:56:34.4 --> 0:56:39.6
+uh you want to hop on my new podcast to talk about bitcoin i'm not sure what his podcast name is
+
+0:56:39.6 --> 0:56:44.1
+he's doing it he's doing caleb's crypto corner it's like a series of blogs did you tell him to
+
+0:56:44.1 --> 0:56:49.4
+get rid of crypto i didn't have time to i didn't have time to i'm gonna i'm gonna ease into it
+
+0:56:49.4 --> 0:56:54.1
+you got to ease into it okay you can't inundate this crowd with too much information at once you
+
+0:56:54.1 --> 0:56:59.8
+ease into it uh so he texted me at 9 a.m we were chatting yesterday and he was like yo let's let's
+
+0:56:59.8 --> 0:57:05.1
+let's do an episode so i was like yeah let's do it at like 1 p.m he's like no let's do it at 9 45
+
+0:57:05.6 --> 0:57:13.6
+so i obliged the opportunity to get back on barstool um is is something you don't pass on
+
+0:57:13.6 --> 0:57:18.8
+in this day and age so we recorded at 9 45 and then i actually had the pleasure immense pleasure
+
+0:57:18.8 --> 0:57:23.1
+of sitting down with a new Bitcoiner, not a new Bitcoiner, excuse me, a Bitcoiner who
+
+0:57:23.1 --> 0:57:24.7
+has hopped on my radar recently.
+
+0:57:25.0 --> 0:57:30.4
+She's been around for a while, Elizabeth Prefrontain, founder of The Octonomics.
+
+0:57:30.8 --> 0:57:35.3
+She's up in Montreal and has written some great content about Bitcoin.
+
+0:57:35.5 --> 0:57:38.7
+And we did an interview at 11 a.m. and that took up a bunch of time.
+
+0:57:39.1 --> 0:57:40.2
+Then I had to feed my son.
+
+0:57:40.8 --> 0:57:46.4
+And then by the time I got around to writing the bent, I decided to focus on the next topic
+
+0:57:46.4 --> 0:57:48.6
+we're going to talk about on Rabbit Hole Recap right now.
+
+0:57:48.8 --> 0:57:51.6
+which was some great mining research that came out,
+
+0:57:51.6 --> 0:57:54.1
+and I wanted to make sure I checked all my boxes
+
+0:57:54.1 --> 0:57:55.5
+and actually read the research.
+
+0:57:56.0 --> 0:57:59.8
+So I had to read 26 pages of ARK Invest research
+
+0:57:59.8 --> 0:58:01.8
+from our good boy Yassine and Derek.
+
+0:58:01.8 --> 0:58:02.0
+Fuck you, Marty.
+
+0:58:02.1 --> 0:58:06.3
+Our boys, Yassine and Derek Su.
+
+0:58:08.6 --> 0:58:10.9
+And it took up some time.
+
+0:58:11.1 --> 0:58:12.6
+So I bent it again until 3.30 today.
+
+0:58:12.8 --> 0:58:14.5
+On top of that, adjusting to quarantine life.
+
+0:58:14.5 --> 0:58:14.8
+I fucking love the hustle.
+
+0:58:15.1 --> 0:58:15.8
+Fuck you, bro.
+
+0:58:16.2 --> 0:58:16.8
+Fuck you, bro.
+
+0:58:16.9 --> 0:58:17.6
+I love the hustle.
+
+0:58:17.7 --> 0:58:18.2
+It was very good.
+
+0:58:18.2 --> 0:58:23.0
+it was a good response you had a good response very productive day we don't give you shit for
+
+0:58:23.0 --> 0:58:29.4
+that i i retract my shit for your 3 30 bent it was oh i'm not i'm not i'm not refuting your shit
+
+0:58:29.4 --> 0:58:38.1
+i i honestly did you did you did successfully i um i i i feel bad when it gets out too late like
+
+0:58:38.1 --> 0:58:43.2
+it's like stale at a point but i feel like today uh was a good message and again the content of
+
+0:58:43.2 --> 0:58:49.4
+that bent was about quality mining research that's come out from two teams ark invest and to be fair
+
+0:58:49.4 --> 0:58:56.4
+ark invest uh published the research but derek zarek su from blockchain capital contributed to
+
+0:58:56.4 --> 0:59:03.4
+the research with our boy yasin uh two pen grads showing up putting out some quality research they
+
+0:59:03.4 --> 0:59:12.9
+focused on disclosure yasin's our boy there you go yeah yeah disclosure um but uh they
+
+0:59:13.9 --> 0:59:22.6
+They did a very comprehensive research paper going from the history of Bitcoin mining hardware to where it is now, how it's improved over time.
+
+0:59:22.9 --> 0:59:24.2
+It talked about that.
+
+0:59:24.4 --> 0:59:30.0
+They talked about Bitcoin mining pools, how they need to be more competitive and things like BetterHash help with that.
+
+0:59:30.0 --> 0:59:36.0
+talked about hash rate the dynamics of the foundries and um how they are probably the
+
+0:59:36.0 --> 0:59:42.5
+most centralizing part of the bitcoin mining ecosystem uh energy prices where it's profitable
+
+0:59:42.5 --> 0:59:51.8
+to mine uh what else they talk about in that um uh they they they debunked the bitcoin uh mining
+
+0:59:51.8 --> 0:59:56.6
+death spiral fud which we've been like lamenting a lot about on this podcast and in the bent as well
+
+0:59:56.6 --> 1:00:04.2
+and described basically the commodification of the ASIC hardware moving forward
+
+1:00:04.2 --> 1:00:08.6
+and the competition for hardware development is going to heat up
+
+1:00:08.6 --> 1:00:09.9
+and keep getting more competitive
+
+1:00:09.9 --> 1:00:15.6
+and the actual hashing of hashes
+
+1:00:15.6 --> 1:00:19.7
+of hashes is going to get more competitive as well and bitcoin individual bitcoin miners are
+
+1:00:19.7 --> 1:00:26.1
+become more competitive and we just need to focus on the foundries and decentralizing the mining
+
+1:00:26.1 --> 1:00:31.2
+pools more with things like better hash and stratum b2 and the graphs are dope
+
+1:00:32.6 --> 1:00:38.8
+graphs are very dope data provided by coin metrics founded by our other boy nick carter
+
+1:00:38.8 --> 1:00:50.1
+And then the other mining research paper that was dropped was by a company I was unaware of until a couple days ago.
+
+1:00:50.2 --> 1:00:56.6
+This came across my radar in a telegram group the other day, Blockware Solutions out of Chicago.
+
+1:00:56.6 --> 1:01:08.0
+They dropped a research piece which really honed in and focused on the profitability of each model of miner that's on the market right now.
+
+1:01:08.0 --> 1:01:14.8
+how bitcoin miners affect uh the bitcoin price debunking the rumor of them sitting the price
+
+1:01:14.8 --> 1:01:22.7
+floor and then diving into uh the dynamics of the having and how the the mining landscape will be
+
+1:01:22.7 --> 1:01:33.0
+affected by that yeah they both seem like really good i i didn't they missed my radar until you're
+
+1:01:33.0 --> 1:01:38.9
+bent at 3 30 and we started recording at 4 15 so i barely just skimmed through it but they both look
+
+1:01:38.9 --> 1:01:43.0
+very interesting i mean i don't i don't think i don't believe in the mining death spiral so
+
+1:01:44.2 --> 1:01:50.1
+no neither do i i'm happy to back that up with data yeah the one thing that stuck out to me
+
+1:01:50.1 --> 1:01:56.9
+which actually surprised me which in a good way i thought this would have been uh the amount of
+
+1:01:56.9 --> 1:02:02.5
+miners mining at this level would have been a lot less uh 57 and a half percent of miners right now
+
+1:02:02.5 --> 1:02:09.3
+are mining above five cents per kilowatt hour for energy prices which which is surprising to me you
+
+1:02:09.3 --> 1:02:15.7
+hear a lot mining profitably above that price point you hear a lot about needing to get below
+
+1:02:15.7 --> 1:02:21.9
+three and a half cents if you really want to be profitable but it seems using the data that
+
+1:02:21.9 --> 1:02:28.8
+they're providing that at least some people mining at a higher energy cost rate are are
+
+1:02:28.8 --> 1:02:36.1
+being profitable and those tend to be uh the newer models of miners your m20s's s17s etc
+
+1:02:36.1 --> 1:02:42.1
+i mean i think there's two other things here too right is that first of all there's only a limited
+
+1:02:42.1 --> 1:02:49.5
+amount of hash you can get you know in any kind of energy location um so like there are miners
+
+1:02:49.5 --> 1:02:55.6
+that are probably mining at two cents two and a half cents uh maybe even less right but they don't
+
+1:02:55.6 --> 1:03:01.1
+make a bulk of the miners and then the second thing is i wonder how much of it is just miners
+
+1:03:01.1 --> 1:03:06.4
+doing the typical like big dick thing like over exaggerating how cheap their energy is
+
+1:03:06.4 --> 1:03:12.2
+uh in in comparison to other people because most of these books are just completely unknown to us
+
+1:03:12.2 --> 1:03:18.6
+right like we have uh hut 8 or whatever in canada that's a public company that really has to release
+
+1:03:18.6 --> 1:03:24.6
+all their information but we don't really have blockchain here in america what's right blockchain
+
+1:03:24.6 --> 1:03:31.7
+too right they trade on the nasdaq and they're they're pivoting to focus more on mining so
+
+1:03:31.7 --> 1:03:37.5
+they'll have more uh tangible data as well coming out of their their financial records uh from here
+
+1:03:37.5 --> 1:03:42.7
+on out they were they're a little scatterbrained but have consolidated around mining uh moving
+
+1:03:42.7 --> 1:03:50.0
+forward but this like whole idea that like there's this the minor break-even price like if you ever
+
+1:03:50.0 --> 1:03:55.5
+hear anyone talk about like we're very close to the minor break-even price like you know they're
+
+1:03:55.5 --> 1:03:59.3
+full they don't know what they're talking about because every minor has a different situation
+
+1:03:59.3 --> 1:04:04.5
+they're like a different person in a different place that has different costs and different
+
+1:04:04.5 --> 1:04:10.7
+hardware like what the fuck like there's no price that's like the minor break-even price
+
+1:04:11.4 --> 1:04:15.8
+doesn't exist all right now that now that i've got enough whiskey in my stomach i think it's
+
+1:04:15.8 --> 1:04:19.5
+time we tell the freaks what i've been doing outside of the podcast oh shit letter let's go
+
+1:04:20.4 --> 1:04:25.9
+yeah so i work for a company great american mining gam.ai if you want to check the website and
+
+1:04:25.9 --> 1:04:34.0
+we've been on a journey to bring bitcoin mining to north america united states specifically for
+
+1:04:34.0 --> 1:04:39.1
+the last two and a half years and that's why i feel so strongly writing about mining and
+
+1:04:40.0 --> 1:04:43.4
+combating fud on twitter about mining is because i've seen it up close and personal
+
+1:04:43.4 --> 1:04:53.8
+And we are bringing the natural gas flare mitigation as a service via Bitcoin mining to fruition.
+
+1:04:53.8 --> 1:05:02.3
+So we're working with oil companies in America consuming gas that would have otherwise been vented or flared, which is extremely cheap.
+
+1:05:02.4 --> 1:05:09.4
+So cheap to the point that sometimes some oil fields will even pay you to take the gas and turning that into Bitcoin.
+
+1:05:09.4 --> 1:05:21.2
+And actually, there's so much room for this industry to grow around the oil and gas industry, specifically, that it is mind boggling.
+
+1:05:21.4 --> 1:05:38.6
+And I think in the future, it is going to be insane looking back and looking at this mining death spiral FUD, considering the externalities that Bitcoin, the positive externalities that present themselves via Bitcoin mining.
+
+1:05:38.6 --> 1:05:49.0
+And so the oil and gas industry here in North America, particularly due to emissions laws, has a very strong incentive to reduce their flare and vent.
+
+1:05:49.1 --> 1:05:54.3
+And flare and vent, vent particularly, is very bad for the atmosphere.
+
+1:05:54.5 --> 1:05:59.6
+It is 40 to 50 times worse than capturing the gas and actually consuming it.
+
+1:06:00.0 --> 1:06:02.7
+Flare, not as bad, but you're just wasting gas.
+
+1:06:02.8 --> 1:06:07.0
+You're just burning it off and actually spending money to waste energy.
+
+1:06:07.0 --> 1:06:25.5
+Bitcoin mining provides an incentive to show up and actually make economic use of that energy to make it more efficient, more efficient use of that energy. And it's happening, freaks. It's it's even though the oil and gas industry right now is getting molly whopped by the OPEC plus wars that are going on.
+
+1:06:25.5 --> 1:06:33.0
+uh i don't think uh i don't think you should be worried about the state of of bitcoin mining on
+
+1:06:33.0 --> 1:06:37.2
+those oil fields in the future because the incentives are just too strong and it just
+
+1:06:37.2 --> 1:06:42.2
+makes way too much sense and uh from what i've seen it seems like oil and gas companies are
+
+1:06:42.2 --> 1:06:47.4
+beginning to wake up to this i mean if bitcoin starts pumping they might have more you know
+
+1:06:47.4 --> 1:06:51.7
+they might make more money if they just convert wholeheartedly to bitcoin mining than if they distribute.
+
+1:06:53.2 --> 1:07:00.4
+yeah yeah no no that's our that's our long-term thesis is that oil gas companies are going to
+
+1:07:00.4 --> 1:07:06.0
+become some of the largest bitcoin miners in the world in the future and we're trying to help them
+
+1:07:06.0 --> 1:07:12.2
+realize the benefits of bitcoin mining faster we're trying to expedite that process for them
+
+1:07:12.2 --> 1:07:18.6
+because again the incentives are just so strong that it's it's going to happen anyway freaks now
+
+1:07:18.6 --> 1:07:27.8
+you know why marty has been very pro-minor lately um yeah pro pro-minor for a while we know we've
+
+1:07:27.8 --> 1:07:34.2
+been we've been um we've been laying low for quite a while yeah i fuck bitmane but i love
+
+1:07:34.2 --> 1:07:42.4
+all the other miners fuck bitmane but they do produce some very good hardware um repent shame
+
+1:07:44.8 --> 1:07:46.4
+I'm very excited for you guys.
+
+1:07:46.5 --> 1:07:49.5
+I think you guys are going to give Peter Thiel a run for his money.
+
+1:07:51.7 --> 1:07:52.5
+I hope they're ready.
+
+1:07:52.5 --> 1:07:55.2
+Dude, I'm not even worried for that.
+
+1:07:55.4 --> 1:07:56.7
+There's so much out there.
+
+1:07:57.2 --> 1:08:01.3
+Again, like I said, there's so much.
+
+1:08:03.4 --> 1:08:05.8
+Like Yassine and Derek mentioned in their paper,
+
+1:08:06.0 --> 1:08:07.2
+competition is going to heat up.
+
+1:08:07.5 --> 1:08:09.0
+There's so much room for competition.
+
+1:08:09.5 --> 1:08:11.3
+There's so many efficiencies to be gained.
+
+1:08:11.4 --> 1:08:12.1
+I'm excited.
+
+1:08:12.4 --> 1:08:18.6
+um for the prospect of bringing a lot of hash rate to north america and i think one of the
+
+1:08:18.6 --> 1:08:23.1
+other underappreciated things about mining which we've mentioned multiple times on this podcast i
+
+1:08:23.1 --> 1:08:31.0
+mentioned on twitter um is you don't pay you don't get kyc'd right so you get bitcoin without kyc
+
+1:08:31.0 --> 1:08:39.9
+so even if you mine at 15 cents a kilowatt hour or 20 cents you know you pay 40 40 percent over
+
+1:08:39.9 --> 1:08:46.3
+market price maybe that's worth it for non-kyc bitcoin like that doesn't seem like that crazy
+
+1:08:46.3 --> 1:08:52.6
+of a premium to me for non-kyc bitcoin so uh you'll always have that market there as well that
+
+1:08:52.6 --> 1:08:59.1
+that does give it a slight premium advantage i think yeah it's probably got a premium parity
+
+1:08:59.1 --> 1:09:05.8
+with otc person-to-person trades like at the end of the day yeah i mean i think it's even better
+
+1:09:05.8 --> 1:09:12.4
+than otc because otc you got the other guy right that you're trading with who knows who knows your
+
+1:09:12.4 --> 1:09:19.7
+with mining you don't with mining you don't mining is permissionless you know there's no third party
+
+1:09:19.7 --> 1:09:30.2
+there that's pretty crazy and that is uh that is value in itself yes um yeah don't don't sleep on
+
+1:09:30.2 --> 1:09:35.2
+bitcoin mining don't fall for the the death spiral fud it's been around for quite a while
+
+1:09:35.2 --> 1:09:41.4
+dan mccardle has been talking about it for quite a while um he's a bitcoin algae let's get let's
+
+1:09:41.4 --> 1:09:47.4
+let's cheers to dan mccardle uh from asari he's uh he's been a solid bitcoiner for quite some time
+
+1:09:47.4 --> 1:09:53.0
+and has done a great job of producing twitter content particularly that front runs a lot of
+
+1:09:53.0 --> 1:10:02.3
+fud he uh he frant ran he frant frant ran frant ran again he front ran uh the the bitcoin is a
+
+1:10:02.3 --> 1:10:08.3
+hedge against recession fud isn't a hedge against recession fud and really made it clear over two
+
+1:10:08.3 --> 1:10:14.1
+years ago that it really is a hedge against fucking up the money in an inflationary uh
+
+1:10:15.1 --> 1:10:20.7
+hyperinflationary situation the only part of massari i like is dan let's let's don't say that
+
+1:10:20.7 --> 1:10:25.6
+they got beautiful charts yeah and they got they got they got some good researchers over there too
+
+1:10:25.6 --> 1:10:32.8
+on chain fx is great it's fucking fantastic um yeah well what was the other thing oh i wanted
+
+1:10:32.8 --> 1:10:39.4
+to mention uh whirlpool has like an s code system set up where they can give discount codes for their
+
+1:10:39.4 --> 1:10:47.1
+coin join fees uh so that you get 10 off if you use wash your hands as your sk
+
+1:10:48.4 --> 1:10:54.7
+great s code uh for the times right now but uh that expires in 24 hours and this is not a sponsored
+
+1:10:54.7 --> 1:11:00.0
+whatever you know my only i just want more bitcoiners to care about their privacy that's
+
+1:11:00.0 --> 1:11:06.3
+my incentive we get no monetary gain from spreading this promo code yeah if you do want
+
+1:11:06.3 --> 1:11:12.4
+to help us get monetary gain use the code stacking sats on cash or tftc at cold card
+
+1:11:13.9 --> 1:11:19.6
+um well we've never shilled that one before we never have it's the first time we've ever
+
+1:11:19.6 --> 1:11:25.6
+shilled that ref code people just do it i know it's beautiful that's why i'm a little bit angry
+
+1:11:25.6 --> 1:11:33.0
+at you it was like our secret it was our secret ref ref link i can cut it out i'm not a ref link
+
+1:11:33.0 --> 1:11:37.5
+whore no we're not we're not gonna cut it out we're not gonna cut it out but you can just leave
+
+1:11:37.5 --> 1:11:38.8
+but then we don't cut things.
+
+1:11:39.6 --> 1:11:40.8
+I don't like cutting things.
+
+1:11:40.8 --> 1:11:41.0
+All right.
+
+1:11:41.6 --> 1:11:43.6
+We're an hour and seven minutes in right now.
+
+1:11:43.7 --> 1:11:44.0
+What are we,
+
+1:11:44.0 --> 1:11:45.5
+what are we riffing on to end it on?
+
+1:11:51.3 --> 1:11:57.3
+I've been fucking stacking like no other this week.
+
+1:11:58.1 --> 1:11:59.6
+I don't know what it is.
+
+1:12:00.0 --> 1:12:02.2
+I haven't done it like this in a while.
+
+1:12:02.5 --> 1:12:04.0
+It's like the good old days.
+
+1:12:04.2 --> 1:12:04.8
+You know,
+
+1:12:05.0 --> 1:12:05.4
+I just,
+
+1:12:05.6 --> 1:12:06.6
+it just feels right.
+
+1:12:06.6 --> 1:12:14.0
+it feels right i i keep thinking we're gonna dump because every time i every time i deviate off of
+
+1:12:14.0 --> 1:12:22.8
+my automatic dca we always dump it's like tradition you know and this time i've been
+
+1:12:22.8 --> 1:12:30.6
+doing it since the 50 drop i've just been everything's been accelerated um and we
+
+1:12:30.6 --> 1:12:36.4
+so fingers crossed let's see how that goes i've been in i've been in the same boat i've been
+
+1:12:36.4 --> 1:12:42.8
+i don't want to say panic stacking but i've been stacking aggressively i feel fomo right now do
+
+1:12:42.8 --> 1:12:49.8
+you feel fomo why do i feel right now i don't know i mean because i think i think it's because
+
+1:12:49.8 --> 1:12:55.3
+we understand that the fundamentals are stronger than they've ever been and there's no i mean
+
+1:12:55.3 --> 1:13:00.2
+there are some reasons why the price can fall as far as it has but i don't think bitcoin's gonna
+
+1:13:00.2 --> 1:13:06.8
+die let's be honest it gets short term i think bitcoin's chances of dying are are lowest now
+
+1:13:06.8 --> 1:13:11.5
+than they ever have been this is like lower now than they ever have been the most bullish like
+
+1:13:11.5 --> 1:13:18.3
+setup ever what the fuck like everything that's going on how it like i don't know i don't know
+
+1:13:18.3 --> 1:13:25.2
+man but like just like 11 years out this kind of setup who could have ever predicted that like
+
+1:13:25.2 --> 1:13:33.6
+that's it's crazy to me it's it's playing far yeah like i and i'm not yeah it's important uh
+
+1:13:33.6 --> 1:13:42.3
+to stay humble here it's important to realize that um we shouldn't be cheering on like the
+
+1:13:42.3 --> 1:13:49.1
+collapse of world economies uh someone posted uh we're not cheering on the collapse of world yeah
+
+1:13:49.1 --> 1:13:53.4
+we're being descriptive we're not we're not saying hey we need the world economy collapse
+
+1:13:53.4 --> 1:13:58.6
+for bitcoin takeoff we're saying hey it is collapsing bitcoin's a good safe haven find
+
+1:13:58.6 --> 1:14:05.5
+safety in sats yeah what i'm saying is i'm grateful that i have the opportunity and the ability to opt
+
+1:14:05.5 --> 1:14:12.1
+out and move to this money that is independent of world governments and corporations like i am
+
+1:14:12.1 --> 1:14:19.4
+i'm very grateful for that um and i think it's key to ground it in that in that in that perspective
+
+1:14:19.4 --> 1:14:27.0
+um but yeah like i my bitcoin i feel like my bitcoin is the safest part of my
+
+1:14:28.1 --> 1:14:33.3
+like asset makeup like the safest part of my portfolio i'm not worried about my
+
+1:14:33.3 --> 1:14:38.0
+we talked we talked about this last week and i wrote about in the bent last week bitcoin provides
+
+1:14:38.0 --> 1:14:43.2
+a deep safety that is not that does does it does not exist in the traditional system like
+
+1:14:43.2 --> 1:14:49.0
+the traditional system on a technical and financial level literally cannot provide it
+
+1:14:49.0 --> 1:14:55.7
+like it does not have the ability to due to the amount of debt and money that has been created
+
+1:14:55.7 --> 1:15:01.7
+bitcoin provides a deep safety safety because it's distributed because you have people protecting
+
+1:15:01.7 --> 1:15:07.2
+the consensus rules within that distributed system and because nobody can come in and
+
+1:15:07.2 --> 1:15:13.0
+tinker with it that is a deep safety that does not exist in the traditional system more and more
+
+1:15:13.0 --> 1:15:16.6
+people are going to begin waking up to this and i think the reason why
+
+1:15:16.9 --> 1:15:20.8
+we've been aggressively stacking this last week i'll speak for myself i won't speak for you
+
+1:15:20.8 --> 1:15:24.8
+manz because we know those fundamentals exist i know those fundamentals exist
+
+1:15:24.8 --> 1:15:30.2
+and i don't think they're changing anytime soon yeah i mean look i'm not looking to
+
+1:15:30.2 --> 1:15:34.6
+redeploy in the stock market right now but i'm feeling fomo on the bitcoin price going up
+
+1:15:34.6 --> 1:15:41.7
+uh i i just i i feel like i feel like we're entering an era where we don't have to shill
+
+1:15:41.7 --> 1:15:48.4
+bitcoin anymore they world governments have just shilled it for us they have just completely
+
+1:15:48.4 --> 1:15:53.8
+shown their hand about why it's important to have a money that's independent of world governments
+
+1:15:53.8 --> 1:16:01.6
+and corporations like that is a paradigm shift over the last two months uh and we're just in
+
+1:16:01.6 --> 1:16:07.0
+the first inning i and we're going to the halving but that's priced in but we're going into the
+
+1:16:07.0 --> 1:16:15.8
+having like that's crazy uh yeah i'm excited for that aspect i'm not excited for suffering and
+
+1:16:15.8 --> 1:16:24.4
+whatnot i feel for people no no and if you are struggling out there
+
+1:16:26.4 --> 1:16:32.2
+like we i i feel for you too i get it i mean i i i family members that are struggling right
+
+1:16:32.2 --> 1:16:38.2
+how my dad had to fucking lay off he's general manager at a couple restaurants friends a coffee
+
+1:16:38.2 --> 1:16:44.0
+shop and they had to shut down and this is affecting my family uh pretty directly right now
+
+1:16:44.0 --> 1:16:50.8
+um and it's it's not fun and talking to my parents day in and day out you can you can hear the stress
+
+1:16:50.8 --> 1:16:55.0
+in their voice and there are a lot of people going through this this a similar struggle and
+
+1:16:55.9 --> 1:17:03.0
+again that's why we do this podcast and and why we're we're upping the content uh throughout this
+
+1:17:03.0 --> 1:17:10.4
+crisis because we really do believe that a system like bitcoin and uh open source software and
+
+1:17:10.4 --> 1:17:18.5
+hardware like it is the way to change the world for the better and um if it ever sounds like we're
+
+1:17:18.5 --> 1:17:24.9
+gloating i hope it doesn't come off that way it's just passion to help people uh come to
+
+1:17:24.9 --> 1:17:30.4
+the realization that this is what we believe to be the way out i might be gloating but i try and
+
+1:17:30.4 --> 1:17:38.8
+check myself which is why i say stay humble all the time um but uh yeah definitely i look i'm
+
+1:17:38.8 --> 1:17:46.9
+my sister's in la right now we're like worried about her she's by herself um and i'm i know a
+
+1:17:46.9 --> 1:17:50.7
+lot of small business owners that are like feeling the pain right now i wish the pandemic didn't
+
+1:17:50.7 --> 1:17:59.7
+happen at the same time as the financial collapse just makes everything more extreme right and and
+
+1:17:59.7 --> 1:18:08.4
+worse uh but it is what it is you know this was the hand that we were all dealt um and we should
+
+1:18:08.4 --> 1:18:15.3
+just i'm personally grateful that bitcoin exists i'm personally grateful that bitcoiners exist
+
+1:18:16.2 --> 1:18:23.4
+and i'm bullish on that i'm bullish on that and that gives me hope and that's why more more now
+
+1:18:23.4 --> 1:18:32.0
+than ever you know bitcoin is a safe haven to me i agree i agree like i don't know what the hell
+
+1:18:32.0 --> 1:18:38.2
+would we do without bitcoin will we be gold bugs i was never really a gold bug i became like neither
+
+1:18:38.2 --> 1:18:45.0
+was i i became like a half chub gold bug after bitcoin like i have a little bit of gold but like
+
+1:18:45.0 --> 1:18:52.2
+to me it's it was never the it was it was never really anything to me it's it's it was it was
+
+1:18:52.2 --> 1:18:56.7
+post bitcoin that i really discovered it cared about you know what we're an hour and 15 minute
+
+1:18:56.7 --> 1:19:01.4
+let's keep going in because i had this thought today there may be like and after speaking to
+
+1:19:01.4 --> 1:19:07.2
+elizabeth this morning like bitcoin the protocol the software it may not be ready for the masses
+
+1:19:07.2 --> 1:19:12.9
+to transition onto it and actually go to a full bitcoin standard so i was thinking after that
+
+1:19:12.9 --> 1:19:18.8
+conversation if literally the software and the the infrastructure of the network isn't ready for
+
+1:19:18.8 --> 1:19:26.1
+transition and the economy which is not a foregone conclusion uh completely implodes and the financial
+
+1:19:26.1 --> 1:19:32.4
+system completely implodes potential that we see like a reversion to the gold standard in
+
+1:19:33.0 --> 1:19:37.5
+as a stepping stone towards the bitcoin standard hey this is just a thought that went through my
+
+1:19:37.5 --> 1:19:42.4
+mind i was thinking of it well first of all hey we're never going to have a bitcoin standard
+
+1:19:42.4 --> 1:19:48.4
+we're gonna have a sat standard this is what we're gonna have um and then the second of all
+
+1:19:48.4 --> 1:19:53.5
+you know i i don't think this it doesn't things are happening quickly right now but
+
+1:19:53.5 --> 1:19:59.1
+it's just hastening the change that's going to happen over the next five ten years right like
+
+1:19:59.1 --> 1:20:04.1
+it's still not um we're not getting off the dollar so quickly like people are trying to
+
+1:20:04.1 --> 1:20:09.1
+withdraw cash from their bank accounts more than they're trying to would you know convert it to
+
+1:20:09.1 --> 1:20:19.6
+bitcoin um we're still a tiny little pond uh in a big ass ocean so it will still take time we still
+
+1:20:19.6 --> 1:20:26.4
+have some time on our hands um and you know if if if money dictates that we need to move quicker
+
+1:20:26.4 --> 1:20:34.0
+then people will find a way people always find a way uh you know i i think that incentivizes all
+
+1:20:34.0 --> 1:20:40.7
+this development here if if wallet developers and all the side developers make more money because
+
+1:20:40.7 --> 1:20:48.4
+there's more people using all of their stuff then things move quicker in that regard yes and i i
+
+1:20:48.4 --> 1:20:52.3
+hate to keep you longer even though i know you love to stay longer but another topic that we
+
+1:20:52.3 --> 1:20:56.7
+did not throw on the list i think we should probably talk about is the uh forensic work
+
+1:20:56.7 --> 1:21:02.3
+that unchained capital did this week disclaimer their their sponsor but they they did some hodl
+
+1:21:02.3 --> 1:21:09.5
+waves uh research on who was moving bitcoin during the huge sell-off last thursday night
+
+1:21:09.5 --> 1:21:15.9
+and it turned out that uh the majority of volatility came from utxos that were six
+
+1:21:15.9 --> 1:21:24.2
+months old or younger uh between three march 11th and march 15th which is pretty crazy so that that
+
+1:21:24.2 --> 1:21:30.5
+signals to to me that it was short-term traders who were probably trading with high leverage that
+
+1:21:30.5 --> 1:21:33.9
+That really induced that strong 50% movement to the downside.
+
+1:21:34.2 --> 1:21:38.6
+And not really, you didn't see a bunch of long-term hodlers move any of their Bitcoin.
+
+1:21:40.1 --> 1:21:51.2
+Over the course of the last year, the percent of Bitcoin, UTXOs, excuse me, that are older than five years increased from 20.37% to 21.65%.
+
+1:21:51.2 --> 1:22:00.2
+So the long-term hodlers, if you are able to assume that most of those UTXOs have not been lost but are just being held, seems to have gotten stronger.
+
+1:22:00.9 --> 1:22:09.4
+look i think the humble sat stackers set the floor um we come out there we we we buy on a
+
+1:22:09.4 --> 1:22:14.6
+regular basis and we take self-custody ourselves so there's no fractional reserve bullshit going
+
+1:22:14.6 --> 1:22:21.1
+on there's no leverage bullshit going on uh we can't get burned in these high volatility times
+
+1:22:21.1 --> 1:22:29.6
+uh because we own everything in full and we have custody um as for huddle waves i love their work
+
+1:22:29.6 --> 1:22:35.5
+i would like to see less five-year pluses because you people should be coin joining
+
+1:22:36.0 --> 1:22:40.2
+you know especially if you use join market and whirlpool it should just be constant
+
+1:22:40.2 --> 1:22:46.3
+your coins should just be constantly moving um so i i would like to i actually
+
+1:22:46.9 --> 1:22:50.8
+those bands for me are bittersweet because i want to see those motherfuckers coin joining
+
+1:22:50.8 --> 1:22:56.5
+uh and i hopefully that happens well that's actually a very good point you bring up too
+
+1:22:56.5 --> 1:23:01.4
+while we're coin joining too we should take into consideration the amount of utxos in existence
+
+1:23:01.4 --> 1:23:07.1
+like should you combine and coin join instead of coin join and break it out into smaller
+
+1:23:07.1 --> 1:23:12.9
+denominations thinking of the chain state uh keeping the chain state in mind well with join
+
+1:23:12.9 --> 1:23:18.8
+market um they they take that very much into consideration and you can do like you can do
+
+1:23:18.8 --> 1:23:25.2
+large utxos uh at at a single time and then with whirlpool what's really nice is they do have the
+
+1:23:25.2 --> 1:23:29.6
+the different size pools so they have the 50 million sat pool they have the 5 million sat
+
+1:23:29.6 --> 1:23:34.0
+pool and they have the 1 million sat pool uh so if you're concerned about that then use the 50
+
+1:23:34.0 --> 1:23:39.8
+million sat pool you use whatever pool is you know works works for you and how much you have
+
+1:23:39.8 --> 1:23:46.4
+uh and so so coin join doesn't necessarily mean you you're gonna you you will bloat the chain
+
+1:23:46.4 --> 1:23:52.6
+more than if you're completely privacy averse and you consolidate all your utxos into a single
+
+1:23:52.6 --> 1:24:00.2
+fucking output um but that's just a poor way of using bitcoin so it is what it is you know
+
+1:24:01.7 --> 1:24:05.4
+no yeah i mean it's trade-offs that have to be taken into consideration though right
+
+1:24:05.9 --> 1:24:12.0
+definitely be wary of the chain state and your your impact on that um well i mean this is something
+
+1:24:12.0 --> 1:24:16.2
+that came on the top of my head i mean i think individual users shouldn't worry about the chain
+
+1:24:16.2 --> 1:24:21.4
+state but they should worry about the fact that if you have multiple inputs in a transaction
+
+1:24:21.4 --> 1:24:28.2
+then your transaction fees will be higher right so if transaction fees go up minor fees go up
+
+1:24:28.2 --> 1:24:33.0
+then you will have to pay more if you have to combine multiple outputs and you know multiple
+
+1:24:33.0 --> 1:24:41.0
+inputs into your transaction so just outputs into an input yeah you yeah you use your outputs as
+
+1:24:41.0 --> 1:24:46.8
+inputs but yeah so if you're combining multiple transactions into one you're going to pay more
+
+1:24:46.8 --> 1:24:52.6
+as as the number of inputs you have in a transaction the higher your fees
+
+1:24:52.6 --> 1:25:01.0
+um so that's why you don't want to have like lots of small little uh outputs um but you know the
+
+1:25:01.0 --> 1:25:06.8
+price goes up those small outputs might become big outputs so you got to like keep all this in mind
+
+1:25:06.8 --> 1:25:14.0
+um as you proceed and as fees do inevitably go up they will go up people will complain about high
+
+1:25:14.0 --> 1:25:21.0
+fees this whole idea that low fees is an issue is not is not an issue people will very soon be
+
+1:25:21.0 --> 1:25:26.9
+complaining about high fees it's already beginning fees are already an issue whether they're low or
+
+1:25:26.9 --> 1:25:35.4
+high it's just always the issue it's very direct like people feel the fees they have daily you
+
+1:25:35.4 --> 1:25:39.0
+know every time they interact with bitcoin they interact with the fees it's something that's
+
+1:25:39.0 --> 1:25:46.1
+tangible that they can feel so obviously they have an opinion on it um but i it is what it is
+
+1:25:46.1 --> 1:25:51.2
+you know that's how much it costs to send bitcoin at any given time lower your time preference yeah
+
+1:25:52.9 --> 1:25:56.4
+yeah no that's actually something alex bosworth tweeted out this week which
+
+1:25:57.0 --> 1:26:04.7
+really is something that we should make or put a megaphone behind is if you're sending bitcoin
+
+1:26:04.7 --> 1:26:07.8
+and fees are high at a certain, at any given point in time,
+
+1:26:08.0 --> 1:26:11.4
+depending on your time preference, you can still send low-fee Bitcoin.
+
+1:26:11.4 --> 1:26:13.4
+You just may have to wait a little bit longer.
+
+1:26:13.6 --> 1:26:15.5
+So take that into consideration, too.
+
+1:26:15.6 --> 1:26:20.0
+If you're willing to wait for your UTXOs to move to your wallet,
+
+1:26:20.0 --> 1:26:23.9
+if you're moving it to cold storage and fees are high at the time
+
+1:26:23.9 --> 1:26:27.6
+at which you want to move from your custodian to your wallet,
+
+1:26:27.8 --> 1:26:29.7
+just set a low fee, if possible.
+
+1:26:30.0 --> 1:26:31.6
+And the funds are never at risk.
+
+1:26:32.0 --> 1:26:34.4
+They just might take a while to confirm.
+
+1:26:34.7 --> 1:26:37.3
+You might have to resend it at a later date.
+
+1:26:37.6 --> 1:26:38.6
+But they're never at risk.
+
+1:26:38.6 --> 1:26:39.7
+You might have to do a replace by fee.
+
+1:26:40.1 --> 1:26:40.4
+Yeah.
+
+1:26:41.1 --> 1:26:42.5
+You have the private key still.
+
+1:26:42.7 --> 1:26:47.7
+You can not double spend it, but you can send a replace by fee transaction and get it pushed through.
+
+1:26:47.7 --> 1:26:48.8
+Or you could double spend it.
+
+1:26:49.1 --> 1:26:51.4
+You could just good old-fashioned double spend that motherfucker.
+
+1:26:52.4 --> 1:26:53.4
+You could triple spend it.
+
+1:26:53.4 --> 1:26:53.8
+Yeah, that as well.
+
+1:26:55.4 --> 1:26:56.0
+It's true.
+
+1:26:56.9 --> 1:26:57.4
+All right.
+
+1:26:58.6 --> 1:27:01.0
+We're almost an hour and 25 minutes and now we're gonna we're gonna in now.
+
+1:27:01.2 --> 1:27:03.7
+We're going to spare you freaks of our ramblings.
+
+1:27:03.8 --> 1:27:04.4
+It's fun.
+
+1:27:04.9 --> 1:27:07.1
+Maybe I should drink whiskey more often on this podcast
+
+1:27:07.1 --> 1:27:09.2
+You should, I enjoyed this one
+
+1:27:09.2 --> 1:27:10.9
+Love to all you freaks out there
+
+1:27:10.9 --> 1:27:12.0
+Stay safe out there
+
+1:27:12.0 --> 1:27:13.6
+Be kind but not naive
+
+1:27:13.6 --> 1:27:15.3
+Stay humble, Stack Sets
+
+1:27:16.8 --> 1:27:18.5
+Yes, and if you guys are liking this
+
+1:27:18.5 --> 1:27:20.7
+Please, if people are
+
+1:27:20.7 --> 1:27:22.2
+Turning to you like, hey
+
+1:27:22.2 --> 1:27:23.4
+How do we learn about Bitcoin?
+
+1:27:23.8 --> 1:27:25.0
+Point them in our direction
+
+1:27:25.7 --> 1:27:28.7
+If you think it's worthwhile, I think it's worthwhile
+
+1:27:28.7 --> 1:27:30.3
+If you are liking it
+
+1:27:30.3 --> 1:27:30.8
+Please
+
+1:27:32.4 --> 1:27:37.2
+subscribe on your local podcasting network whatever you like whatever you prefer give us a
+
+1:27:37.2 --> 1:27:42.9
+rating if you feel so compelled every little bit helps we're trying to blow this up we're trying to
+
+1:27:42.9 --> 1:27:47.6
+help people get better information throughout all this and every little bit that you freaks do
+
+1:27:47.6 --> 1:27:52.9
+to help make us more visible on these platforms really goes a long way and we again like matt
+
+1:27:52.9 --> 1:27:57.3
+just said we we really appreciate you guys and and love the love that you send us and
+
+1:27:58.0 --> 1:28:00.0
+that's why we show up week in a week out
+
+1:28:00.0 --> 1:28:01.0
+now twice a week
+
+1:28:02.0 --> 1:28:03.4
+yeah I fucking love you guys
+
+1:28:03.4 --> 1:28:04.7
+I fucking love you guys
